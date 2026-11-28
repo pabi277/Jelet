@@ -24,7 +24,7 @@ class P14ImageDistance(BaseGenerator):
         return {
             "stem": (
                 f"A thin lens has focal length $f={f}$ and an object is placed at distance "
-                f"$u={u}$. The image distance $v$ is"
+                f"$u={u}$. The image distance $v$ is (all distances in the same unit, SI units)"
             ),
             "options": options,
             "correct_letters": correct,
@@ -54,7 +54,7 @@ class P14LensPower(BaseGenerator):
         return {
             "stem": (
                 f"A thin lens in air has focal length $f={f}\\,\\text{{cm}}$. "
-                f"The power $P$ of the lens is (in dioptres, with $f$ in metres)"
+                f"The power $P$ of the lens is (in dioptres, with $f$ in metres) (all distances in the same unit, SI units)"
             ),
             "options": options,
             "correct_letters": correct,
@@ -86,7 +86,7 @@ class P14LensMaker(BaseGenerator):
         return {
             "stem": (
                 f"A thin lens is made of material with refractive index $n={latex_expr(n)}$ and "
-                f"radii of curvature $R_1={R1}$, $R_2={R2}$. Its focal length $f$ is"
+                f"radii of curvature $R_1={R1}$, $R_2={R2}$. Its focal length $f$ is (all distances in the same unit, SI units)"
             ),
             "options": options,
             "correct_letters": correct,
@@ -118,7 +118,7 @@ class P14Magnification(BaseGenerator):
         return {
             "stem": (
                 f"A thin lens has focal length $f={f}$ and an object is at $u={u}$. "
-                f"The linear magnification $m$ produced is"
+                f"The linear magnification $m$ produced is (all distances in the same unit, SI units)"
             ),
             "options": options,
             "correct_letters": correct,

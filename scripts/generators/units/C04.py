@@ -26,7 +26,7 @@ class C04OxidationNumber(BaseGenerator):
         return {
             "stem": (
                 f"In a compound the sum of oxidation numbers is ${total}$. The other atoms sum to "
-                f"${known}$ and there are $n={n}$ atoms of the unknown element. Its oxidation number is"
+                f"${known}$ and there are $n={n}$ atoms of the unknown element. Its oxidation number is (SI units throughout)"
             ),
             "options": options,
             "correct_letters": correct,
@@ -57,7 +57,7 @@ class C04FaradaysLaw(BaseGenerator):
         return {
             "stem": (
                 f"In an electrolysis, the electrochemical equivalent is $Z={latex_expr(Z)}\\,\\text{{g/C}}$, "
-                f"current $I={I}\\,\\text{{A}}$ and time $t={t}\\,\\text{{s}}$. The mass $m$ deposited is"
+                f"current $I={I}\\,\\text{{A}}$ and time $t={t}\\,\\text{{s}}$. The mass $m$ deposited is (SI units throughout)"
             ),
             "options": options,
             "correct_letters": correct,
@@ -87,7 +87,7 @@ class C04EquivalentWeight(BaseGenerator):
         return {
             "stem": (
                 f"A substance has molar mass $M={MM}\\,\\text{{g/mol}}$ and $n$-factor $n={nf}$. "
-                f"The equivalent weight $EW$ is"
+                f"The equivalent weight $EW$ is (SI units throughout)"
             ),
             "options": options,
             "correct_letters": correct,
@@ -115,7 +115,7 @@ class C04ChargePassed(BaseGenerator):
             values = [Q, Q + 1, Q - 1, Q + 2]
         options, correct = build_options(rng, values, [0])
         return {
-            "stem": f"A current $I={I}\\,\\text{{A}}$ flows for $t={t}\\,\\text{{s}}$. The charge $Q$ passed is",
+            "stem": f"A current $I={I}\\,\\text{{A}}$ flows for $t={t}\\,\\text{{s}}$. The charge $Q$ passed is (SI units throughout)",
             "options": options,
             "correct_letters": correct,
             "solution": {

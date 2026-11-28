@@ -4,17 +4,25 @@
 > **Status:** Execution-ready. Slices 16A–16C below are the authoritative build order.
 
 ## Goal
-Wire the Phase 15 `unlimited-<unitId>` banks (7 units, 280 SymPy-verified questions)
-into `#/practice` as a dedicated **"Unlimited Unit Practice (∞)"** card, without breaking
+Wire the Phase 15 `unlimited-<unitId>` banks (all 42 units after the Phase 15C
+extension, 1,672 SymPy-verified questions) into `#/practice` as a dedicated
+**"Unlimited Unit Practice (∞)"** card, without breaking
 the existing 5-destination nav (Today · Learn · Practice · Papers · You) or the
 token/CSS laws (no hardcoded hex, tokens-only styling).
+
+> **Amendment A (2026-11-28):** Slices 16A–16C were originally scoped to the 7 Phase-15A
+> units (`E07, P12, C07, M08, C06, P09, P10`; 280 questions). The Phase 15C generator
+> extension added the remaining 35 units, so the card now offers **all 42 units**
+> (1,672 questions). All "7 units / 280 questions" references below refer to the original
+> 16A baseline; the shipped card iterates every `unlimited-<unitId>` set in the manifest.
 
 ## What ships (slices)
 
 ### Slice 16A — Unlimited Unit Practice card (core UI)
 1. New **Practice mode card "Unlimited Unit Practice (∞)"** in `assets/js/views/practice.js`
    (`renderModeCards()`), placed alongside the existing mode cards.
-2. **Unit selector** — the 7 Phase-15 units (`E07, P12, C07, M08, C06, P09, P10`) plus
+2. **Unit selector** — every Phase-15 unit (15A scarce 7 + 15C remaining 35; see the
+   manifest `practiceSets[]` entries carrying `sourceType === "unlimited-unit"`), plus
    "All Units". Each entry shows unit id, subject, and available question count.
 3. **Batch selector** — `10 / 20 / 30 / 50`.
 4. Launch → `createSession({ kind: "unlimited", ... })` → `#/practice-run/:sessionId`.

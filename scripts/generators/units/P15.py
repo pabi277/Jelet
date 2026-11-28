@@ -24,7 +24,7 @@ class P15PhotonEnergy(BaseGenerator):
         return {
             "stem": (
                 f"A photon has frequency $\\nu={nu}$ and Planck's constant $h={h}$. "
-                f"The energy $E$ of the photon is"
+                f"The energy $E$ of the photon is (energy in joules, consistent SI units)"
             ),
             "options": options,
             "correct_letters": correct,
@@ -58,7 +58,7 @@ class P15KineticEnergy(BaseGenerator):
             "stem": (
                 f"Light of frequency $\\nu={nu}$ falls on a metal with work function "
                 f"$\\phi_0={phi}$ and $h={h}$. The maximum kinetic energy $K_{{\\max}}$ of the "
-                f"emitted electrons is"
+                f"emitted electrons is (energy in joules, consistent SI units)"
             ),
             "options": options,
             "correct_letters": correct,
@@ -90,7 +90,7 @@ class P15StoppingPotential(BaseGenerator):
         return {
             "stem": (
                 f"Light of frequency $\\nu={nu}$ falls on a metal with work function "
-                f"$\\phi_0={phi}$ and $h={h}$. The stopping potential $V_0$ is (with $e=1$)"
+                f"$\\phi_0={phi}$ and $h={h}$. The stopping potential $V_0$ is (with $e=1$) (energy in joules, consistent SI units)"
             ),
             "options": options,
             "correct_letters": correct,
@@ -120,7 +120,7 @@ class P15ThresholdFrequency(BaseGenerator):
         return {
             "stem": (
                 f"A metal has work function $\\phi_0={phi}$ and $h={h}$. "
-                f"The threshold frequency $\\nu_0$ is"
+                f"The threshold frequency $\\nu_0$ is (energy in joules, consistent SI units)"
             ),
             "options": options,
             "correct_letters": correct,

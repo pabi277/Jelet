@@ -22,7 +22,7 @@ import {
   getQuestionIndex,
   loadSolutionForQuestion,
 } from "../core/data-loader.js";
-import { rephraseStem, isAiTwistAvailable } from "../core/ai-twist.js";
+import { rephraseStem, isAiTwistAvailable, isAiTwistAutoSend } from "../core/ai-twist.js";
 import { renderLatex, escapeHtml } from "../core/math.js";
 import {
   scoreQuestion,
@@ -155,6 +155,80 @@ export async function renderPracticeArena(main, query) {
       if (s) pool.push(...(s.questions || []));
     }
     return pool.filter((q) => !isVoidedQuestion(q));
+  }
+
+  /**
+   * WBJEE-JEE Twist difficulty weight — biases the draw toward harder,
+   * multi-concept items (Category-II, hard difficulty) so the Twist mode is a
+   * genuine "harder multi-concept framing" rather than a plain reseed.
+   */
+  function twistWeight(q) {
+    if (Number(q.category) === 2) return 6;
+    if (q.difficulty === "hard") return 3;
+    if (q.difficulty === "medium") return 2;
+    return 1;
+  }
+
+  /** Weighted sample without replacement using a seeded PRNG. */
+  function weightedSampleNoReplace(items, count, rng) {
+    const remaining = items.map((it) => ({ it, w: Math.max(0, it.w) }));
+    const picked = [];
+    while (picked.length < count && remaining.length) {
+      let total = 0;
+      for (const r of remaining) total += r.w;
+      if (total <= 0) {
+        // all weights exhausted: fall back to uniform for the rest
+        const idx = Math.floor(rng() * remaining.length);
+        picked.push(remaining.splice(idx, 1)[0].it);
+        continue;
+      }
+      let threshold = rng() * total;
+      let chosen = remaining.length - 1;
+      for (let i = 0; i < remaining.length; i++) {
+        threshold -= remaining[i].w;
+        if (threshold <= 0) {
+          chosen = i;
+          break;
+        }
+      }
+      picked.push(remaining.splice(chosen, 1)[0].it);
+    }
+    return picked;
+  }
+
+  /**
+   * Stratified sample: split the pool by difficulty, shuffle each stratum with
+   * the seeded PRNG, then take round-robin so the batch "mixes" across
+   * difficulties/templates rather than drawing uniformly from the whole bank.
+   */
+  function stratifiedSample(pool, count, rng) {
+    const strata = { easy: [], medium: [], hard: [] };
+    for (const q of pool) {
+      const key = strata[q.difficulty] ? q.difficulty : "easy";
+      strata[key].push(q);
+    }
+    for (const k of Object.keys(strata)) {
+      for (let i = strata[k].length - 1; i > 0; i--) {
+        const j = Math.floor(rng() * (i + 1));
+        [strata[k][i], strata[k][j]] = [strata[k][j], strata[k][i]];
+      }
+    }
+    const keys = Object.keys(strata).filter((k) => strata[k].length);
+    const picked = [];
+    let cursor = 0;
+    while (picked.length < count) {
+      let advanced = false;
+      for (let i = 0; i < keys.length && picked.length < count; i++) {
+        const k = keys[(cursor + i) % keys.length];
+        if (strata[k].length) {
+          picked.push(strata[k].shift());
+          advanced = true;
+        }
+      }
+      if (!advanced) break;
+      cursor++;
+    }
+    return picked;
   }
 
   function getEffectiveRouting() {
@@ -321,27 +395,29 @@ export async function renderPracticeArena(main, query) {
       return;
     }
 
-    // Three genuinely distinct variants (docs/phases/phase-16/plan.md item 3):
-    //  - Standard: default routing-strategy sample of the selected bank.
-    //  - WBJEE-JEE Twist: same bank, but a seeded PRNG draw so the subset/order
-    //    is genuinely different each launch (not a no-op array rotation).
-    //  - Mixed: honors the selected unit, then a uniform balanced shuffle so the
-    //    sample "mixes" across the bank rather than being adaptively weighted.
-    const sampleOpts = {
-      strategy: routingStrategy,
-      mode,
-      questionStats: snapshot.questionStats,
-    };
+    // Three genuinely distinct selection modes (docs/phases/phase-16/plan.md):
+    //  - Standard: default routing-strategy sample (adaptive weighting or a
+    //    balanced shuffle) of the selected bank — the vanilla draw.
+    //  - WBJEE-JEE Twist: weighted draw biased toward harder / multi-concept
+    //    items (Category-II, hard) with a seeded PRNG — a genuine "harder
+    //    multi-concept framing", not a plain reseed of the same distribution.
+    //  - Mixed: stratified round-robin across difficulty strata so the batch
+    //    mixes templates/difficulties, with a seeded PRNG — distinct from both.
+    let sampled;
     if (unlimitedMode === "twist") {
-      // Fresh twist seed each launch → distinct draw from Standard.
-      sampleOpts.rng = mulberry32((Date.now() ^ 0x9e3779b9) >>> 0);
+      const rng = mulberry32((Date.now() ^ 0x9e3779b9) >>> 0);
+      const weighted = pool.map((q) => ({ q, w: twistWeight(q) }));
+      sampled = { questions: weightedSampleNoReplace(weighted, unlimitedBatch, rng) };
     } else if (unlimitedMode === "mixed") {
-      // Mixed honors the selected unit (pool already scoped) and mixes via a
-      // uniform shuffle regardless of the adaptive routing strategy.
-      sampleOpts.strategy = "balanced";
-      sampleOpts.rng = mulberry32((Date.now() ^ 0x1234567) >>> 0);
+      const rng = mulberry32((Date.now() ^ 0x1234567) >>> 0);
+      sampled = { questions: stratifiedSample(pool, unlimitedBatch, rng) };
+    } else {
+      sampled = samplePracticeQuestions(pool, unlimitedBatch, {
+        strategy: routingStrategy,
+        mode,
+        questionStats: snapshot.questionStats,
+      });
     }
-    const sampled = samplePracticeQuestions(pool, unlimitedBatch, sampleOpts);
     const modeLabel =
       unlimitedMode === "standard"
         ? "Standard"
@@ -447,13 +523,13 @@ export async function renderPracticeArena(main, query) {
             </div>
             <div class="cluster-xs" style="margin-top:var(--space-xs);flex-wrap:wrap">
               <span class="form-label">Mode</span>
-              <div class="segmented segmented--compact" id="unlimitedModeToggle" role="tablist" aria-label="Unlimited practice mode">
-                <button type="button" class="segmented__opt ${unlimitedMode === "standard" ? "is-active" : ""}" role="tab" aria-selected="${unlimitedMode === "standard" ? "true" : "false"}" data-mode="standard">Standard</button>
-                <button type="button" class="segmented__opt ${unlimitedMode === "twist" ? "is-active" : ""}" role="tab" aria-selected="${unlimitedMode === "twist" ? "true" : "false"}" data-mode="twist">WBJEE-JEE Twist</button>
-                <button type="button" class="segmented__opt ${unlimitedMode === "mixed" ? "is-active" : ""}" role="tab" aria-selected="${unlimitedMode === "mixed" ? "true" : "false"}" data-mode="mixed">Mixed</button>
+              <div class="segmented segmented--compact" id="unlimitedModeToggle" role="radiogroup" aria-label="Unlimited practice mode">
+                <button type="button" class="segmented__opt ${unlimitedMode === "standard" ? "is-active" : ""}" role="radio" aria-checked="${unlimitedMode === "standard" ? "true" : "false"}" data-mode="standard">Standard</button>
+                <button type="button" class="segmented__opt ${unlimitedMode === "twist" ? "is-active" : ""}" role="radio" aria-checked="${unlimitedMode === "twist" ? "true" : "false"}" data-mode="twist">WBJEE-JEE Twist</button>
+                <button type="button" class="segmented__opt ${unlimitedMode === "mixed" ? "is-active" : ""}" role="radio" aria-checked="${unlimitedMode === "mixed" ? "true" : "false"}" data-mode="mixed">Mixed</button>
               </div>
             </div>
-            <label class="form-field" style="margin-top:var(--space-xs)">
+            <label class="form-field ai-twist-row" style="margin-top:var(--space-xs)">
               <span class="form-label" style="display:flex;align-items:center;gap:var(--space-xs)">
                 <input type="checkbox" id="unlimitedAiTwistChk" ${unlimitedAiTwist && aiTwistAvailable ? "checked" : ""} ${aiTwistAvailable ? "" : "disabled"} title="${aiTwistAvailable ? "Requires an unlocked BYOK vault key" : "Add a saved BYOK API key and accept the AI welcome to enable AI Twist"}" style="width:auto" />
                 BYOK AI Twist (rephrase stem, ground-locked)
@@ -494,11 +570,25 @@ export async function renderPracticeArena(main, query) {
         unlimitedBatch = Number(ev.target.value);
         renderModeCards();
       });
-      unlimitedCard.querySelectorAll("#unlimitedModeToggle .segmented__opt").forEach((btn) => {
+      const modeRadios = Array.from(
+        unlimitedCard.querySelectorAll("#unlimitedModeToggle .segmented__opt")
+      );
+      modeRadios.forEach((btn) => {
         btn.addEventListener("click", () => {
           unlimitedMode = btn.dataset.mode;
           renderModeCards();
         });
+      });
+      // Keyboard-compliant radiogroup: arrow keys move focus + selection.
+      unlimitedCard.querySelector("#unlimitedModeToggle")?.addEventListener("keydown", (ev) => {
+        const keys = ["ArrowRight", "ArrowLeft", "ArrowUp", "ArrowDown"];
+        if (!keys.includes(ev.key)) return;
+        ev.preventDefault();
+        const idx = modeRadios.findIndex((b) => b === document.activeElement);
+        const next = (idx + (ev.key === "ArrowRight" || ev.key === "ArrowDown" ? 1 : -1) + modeRadios.length) % modeRadios.length;
+        modeRadios[next].focus();
+        unlimitedMode = modeRadios[next].dataset.mode;
+        renderModeCards();
       });
       $(`#unlimitedAiTwistChk`, unlimitedCard)?.addEventListener("change", (ev) => {
         unlimitedAiTwist = ev.target.checked;
@@ -1000,30 +1090,66 @@ export async function renderPracticeRunner(main, sessionId, { openAiTutor } = {}
 
   // Phase 16 — AI Twist: display-only stem rephrase (key/options never altered).
   const aiTwistEnabled = Boolean(session.aiTwist) && isAiTwistAvailable();
+  // Auto-send is gated on prompt-preview-before-send being OFF; when preview is
+  // required we hold the rephrase and show the original stem + a notice.
+  const aiTwistAutoSend = Boolean(session.aiTwist) && isAiTwistAutoSend();
   const rephraseCache = new Map(); // qId -> { text: string|null, done: boolean }
-  // Abort any in-flight rephrase when a new one starts (or on navigation).
+  // Abort any in-flight rephrase when a new one starts or on route exit.
   let rephraseAbort = null;
+  let previewNotified = false;
+
+  /** Abort any in-flight rephrase (called on route exit / teardown). */
+  function teardownRephrase() {
+    if (rephraseAbort) {
+      try {
+        rephraseAbort.abort();
+      } catch {
+        /* already aborted */
+      }
+      rephraseAbort = null;
+    }
+  }
 
   async function ensureRephrase(q) {
     if (!aiTwistEnabled || !q) return;
     if (rephraseCache.has(q.id)) return; // already requested
+    if (!aiTwistAutoSend) {
+      // Preview-before-send is on: do not transmit silently. Show the original
+      // stem and a one-time notice; the user must preview via the AI tutor flow.
+      rephraseCache.set(q.id, { text: null, done: true });
+      if (!previewNotified) {
+        previewNotified = true;
+        showToast("AI Twist preview mode is on — rephrases require prompt preview; showing the original stem.");
+      }
+      if (questions[currentIndex] && questions[currentIndex].id === q.id) {
+        refreshRephraseDisplay(q);
+      }
+      return;
+    }
     // Mark loading, then fire the governed rephrase request in the background.
     rephraseCache.set(q.id, { text: null, done: false });
+    // Create the controller FIRST so the abort signal guards the entire async
+    // operation (including the solution preload), and supersede any in-flight
+    // request immediately — no out-of-order resolution on rapid clicks.
+    if (rephraseAbort) rephraseAbort.abort();
+    const myController = new AbortController();
+    rephraseAbort = myController;
     // Stop Independent-mode solution preloading: in Independent mode we do NOT
     // load the worked solution into the session (it would leak the answer); the
     // rephrase is grounded only on the question itself. Assisted mode may preload.
     let solution = null;
-    if (isSessionAssisted) {
+    if (isSessionAssisted && !myController.signal.aborted) {
       try {
-        solution = await loadSolutionForQuestion(q);
+        solution = await loadSolutionForQuestion(q, { signal: myController.signal });
       } catch {
         solution = null;
       }
     }
-    // Abort any previous in-flight request before starting a new one.
-    if (rephraseAbort) rephraseAbort.abort();
-    rephraseAbort = new AbortController();
-    const rephrased = await rephraseStem(q, solution, { signal: rephraseAbort.signal });
+    if (myController.signal.aborted) return; // superseded or route-exited
+    const rephrased = await rephraseStem(q, solution, { signal: myController.signal });
+    // If this request was aborted (navigation / superseded), do NOT cache the
+    // null result or emit a failure toast — it was a deliberate cancellation.
+    if (myController.signal.aborted) return;
     rephraseCache.set(q.id, { text: rephrased, done: true });
     if (!rephrased) {
       // Fallback: the model returned nothing usable — keep the original stem.
@@ -1448,6 +1574,16 @@ export async function renderPracticeRunner(main, sessionId, { openAiTutor } = {}
       await finishDrill();
     }
   });
+
+  // Abort any in-flight AI-Twist rephrase when the user leaves this runner
+  // route (self-removing so it does not leak across renders).
+  const onRunnerExit = () => {
+    if (!location.hash.startsWith("#/practice-run/")) {
+      teardownRephrase();
+      window.removeEventListener("hashchange", onRunnerExit);
+    }
+  };
+  window.addEventListener("hashchange", onRunnerExit);
 
   await renderCurrent();
 }

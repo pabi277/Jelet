@@ -19,6 +19,7 @@ import {
   WELCOME_VERSION,
 } from "./ai-vault.js";
 import { sendGovernedAiRequest } from "./ai-governor-runtime.js";
+import katex from "../../vendor/katex/katex.mjs";
 
 /**
  * True when a BYOK vault with an unlocked API key is configured AND the user has
@@ -30,6 +31,24 @@ export function isAiTwistAvailable() {
     if (!vault || !vault.apiKey || !String(vault.apiKey).trim()) return false;
     if (vault.keyLocked) return false;
     if (Number(vault.acceptedWelcomeVersion || 0) < WELCOME_VERSION) return false;
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+/**
+ * True when AI Twist may auto-send a background rephrase. Requires an unlocked
+ * key + accepted welcome (isAiTwistAvailable) AND the user has NOT enabled
+ * mandatory prompt-preview-before-send (vault.previewPrompt). When preview is
+ * required, the caller must not transmit silently — it shows the original stem
+ * and a notice instead (AGENTS.md §4.3).
+ */
+export function isAiTwistAutoSend() {
+  try {
+    const vault = readAiVault();
+    if (!isAiTwistAvailable()) return false;
+    if (vault && vault.previewPrompt) return false;
     return true;
   } catch {
     return false;
@@ -65,6 +84,9 @@ export async function rephraseStem(question, solution, { signal } = {}) {
   if (!vault || !vault.apiKey || !String(vault.apiKey).trim()) return null;
   if (vault.keyLocked) return null;
   if (Number(vault.acceptedWelcomeVersion || 0) < WELCOME_VERSION) return null;
+  // Honor mandatory prompt-preview-before-send: never transmit silently when the
+  // user has enabled preview — the caller must present the prompt first.
+  if (vault.previewPrompt) return null;
 
   const sysPrompt = buildGroundTruthSystemPrompt({
     question,
@@ -121,44 +143,109 @@ export async function rephraseStem(question, solution, { signal } = {}) {
 }
 
 /**
+ * Strip markdown code fences (```lang ... ```) that LLMs often wrap around
+ * math responses — they are not part of the stem and would break rendering.
+ */
+function _stripFences(s) {
+  return s
+    .replace(/```[a-zA-Z0-9_+-]*\r?\n?/g, "")
+    .replace(/```/g, "")
+    .trim();
+}
+
+/** True when `inner` (a math span's content, no $ delimiters) renders in KaTeX. */
+function _validMath(inner) {
+  try {
+    katex.renderToString(inner, { throwOnError: true, displayMode: false });
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+/**
  * Validate and clean a model-returned rephrased stem.
  *
  * The repository stem format is mixed English prose with inline `$...$` math
- * spans. We must NOT extract only the first `$...$` span (that would drop all
- * surrounding prose and every later math expression, making the question
- * unsolvable), and we must NOT wrap a bare English sentence in a single `$...$`
- * math span (that feeds prose into KaTeX math mode, stripping spaces).
+ * spans (and occasionally display `$$...$$`). We must NOT extract only the
+ * first `$...$` span, and we must NOT wrap a bare English sentence in math mode.
  *
- * Returns the cleaned stem string, or null on empty / sentinel / unbalanced
- * delimiters so the caller falls back to the original stem.
+ * This function:
+ *   - strips markdown code fences,
+ *   - parses `$...$` / `$$...$$` delimiter pairs properly (rejecting mismatched
+ *     or unbalanced pairs),
+ *   - validates EVERY extracted math span with KaTeX (throwOnError) so broken
+ *     LaTeX never reaches the runner,
+ *   - rejects a whole-stem `$...$` / `$$...$$` prose wrap,
+ *   - returns the full mixed-prose string, or null on empty / sentinel / invalid.
  */
 export function cleanRephrase(text) {
   if (!text) return null;
-  const trimmed = String(text).trim();
-  if (!trimmed) return null;
-  // Provider sentinel for an empty completion — fall back, never overwrite.
-  if (EMPTY_SENTINELS.has(trimmed.toLowerCase())) return null;
+  let s = String(text).trim();
+  if (!s) return null;
+  if (EMPTY_SENTINELS.has(s.toLowerCase())) return null;
+  s = _stripFences(s);
+  if (!s) return null;
+  if (EMPTY_SENTINELS.has(s.toLowerCase())) return null;
 
-  // Reject outputs that are nothing but a single $...$ wrapper around prose:
-  // a stem must contain prose outside math, so the count of $ must be even and
-  // >= 2, and there must be non-math text. A lone $...$ span with no other
-  // delimiters is treated as a malformed wrap.
-  const dollarCount = (trimmed.match(/\$/g) || []).length;
-  if (dollarCount === 0) {
+  // Tokenize into prose / math segments, validating each math span as we go.
+  const segments = [];
+  let prose = "";
+  let i = 0;
+  while (i < s.length) {
+    if (s[i] === "$") {
+      if (s[i + 1] === "$") {
+        // display math $$...$$
+        const end = s.indexOf("$$", i + 2);
+        if (end === -1) return null; // unmatched $$
+        const inner = s.slice(i + 2, end);
+        if (!_validMath(inner)) return null;
+        if (prose) {
+          segments.push({ type: "prose", text: prose });
+          prose = "";
+        }
+        segments.push({ type: "math", text: inner, display: true });
+        i = end + 2;
+      } else {
+        // inline math $...$
+        const end = s.indexOf("$", i + 1);
+        if (end === -1) return null; // unmatched $
+        const inner = s.slice(i + 1, end);
+        if (!_validMath(inner)) return null;
+        if (prose) {
+          segments.push({ type: "prose", text: prose });
+          prose = "";
+        }
+        segments.push({ type: "math", text: inner, display: false });
+        i = end + 1;
+      }
+    } else {
+      prose += s[i];
+      i += 1;
+    }
+  }
+  if (prose) segments.push({ type: "prose", text: prose });
+
+  const mathSegs = segments.filter((seg) => seg.type === "math");
+  if (mathSegs.length === 0) {
     // Bare prose with no math: keep it only if it is short and stem-like.
-    if (trimmed.length > 0 && trimmed.length < 4000) return trimmed;
+    if (s.length > 0 && s.length < 4000) return s;
     return null;
   }
-  if (dollarCount % 2 !== 0) {
-    // Unbalanced math delimiters — unsafe to render.
-    return null;
-  }
-  // A lone single $...$ wrapper around the whole output is the model wrapping a
-  // bare sentence in math mode — reject it rather than feeding prose to KaTeX.
-  if (dollarCount === 2 && /^\$[^$]+\$$/.test(trimmed)) {
-    return null;
-  }
-  // Otherwise preserve the FULL mixed text (prose + all inline math spans).
-  if (trimmed.length > 8000) return null;
-  return trimmed;
+  // A single math span wrapping the whole output is the model wrapping a bare
+  // sentence in math mode — reject rather than feeding prose to KaTeX.
+  if (segments.length === 1 && segments[0].type === "math") return null;
+
+  // Reconstruct the full mixed text (prose + all validated math spans).
+  const out = segments
+    .map((seg) =>
+      seg.type === "math"
+        ? seg.display
+          ? `$$${seg.text}$$`
+          : `$${seg.text}$`
+        : seg.text
+    )
+    .join("");
+  if (out.length > 8000) return null;
+  return out;
 }

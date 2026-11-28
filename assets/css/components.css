@@ -2576,6 +2576,24 @@
   cursor: not-allowed;
 }
 
+/* AI-Twist checkbox row: full 48px tap target (AGENTS.md §15) */
+.ai-twist-row {
+  min-height: var(--tap-min);
+  display: flex;
+  align-items: center;
+}
+.ai-twist-row .form-label {
+  min-height: var(--tap-min);
+  align-items: center;
+}
+.ai-twist-row input[type="checkbox"] {
+  /* enlarge the hit area beyond the 13px glyph */
+  min-width: 22px;
+  min-height: 22px;
+  margin: 0;
+  flex: 0 0 auto;
+}
+
 .mistake-notebook-item {
   display: flex;
   flex-wrap: wrap;

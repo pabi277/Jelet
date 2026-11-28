@@ -29,7 +29,7 @@ class P13SnellIndex(BaseGenerator):
         return {
             "stem": (
                 f"A ray enters a medium from air with $\\sin i={latex_expr(si)}$ and "
-                f"$\\sin r={latex_expr(sr)}$. The refractive index $n$ of the medium is"
+                f"$\\sin r={latex_expr(sr)}$. The refractive index $n$ of the medium is (SI units; angles in radians)"
             ),
             "options": options,
             "correct_letters": correct,
@@ -58,7 +58,7 @@ class P13RefractiveSpeed(BaseGenerator):
         return {
             "stem": (
                 f"The speed of light in vacuum is $c=3\\times 10^8\\,\\text{{m/s}}$. In a medium "
-                f"of refractive index $n={n}$, the speed $v$ is (in units of $10^8\\,\\text{{m/s}}$)"
+                f"of refractive index $n={n}$, the speed $v$ is (in units of $10^8\\,\\text{{m/s}}$) (SI units; angles in radians)"
             ),
             "options": options,
             "correct_letters": correct,
@@ -87,7 +87,7 @@ class P13CriticalAngle(BaseGenerator):
         return {
             "stem": (
                 f"A medium has refractive index $n={n}$. The critical angle $\\theta_c$ for "
-                f"total internal reflection is"
+                f"total internal reflection is (SI units; angles in radians)"
             ),
             "options": options,
             "correct_letters": correct,
@@ -119,7 +119,7 @@ class P13RefractiveIndex(BaseGenerator):
         return {
             "stem": (
                 f"Light travels in a medium at speed $v={latex_expr(v)}\\times 10^8\\,\\text{{m/s}}$. "
-                f"With $c=3\\times 10^8\\,\\text{{m/s}}$, the refractive index $n$ is"
+                f"With $c=3\\times 10^8\\,\\text{{m/s}}$, the refractive index $n$ is (SI units; angles in radians)"
             ),
             "options": options,
             "correct_letters": correct,

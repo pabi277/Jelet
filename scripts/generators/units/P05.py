@@ -26,7 +26,7 @@ class P05GravForce(BaseGenerator):
         return {
             "stem": (
                 f"Two point masses attract each other with $GM={GM}$, the attracted mass "
-                f"$m={m}$ and separation $r={r}$. The gravitational force $F$ is"
+                f"$m={m}$ and separation $r={r}$. The gravitational force $F$ is (all quantities in consistent SI units)"
             ),
             "options": options,
             "correct_letters": correct,
@@ -56,7 +56,7 @@ class P05GravAccel(BaseGenerator):
         return {
             "stem": (
                 f"A planet has $GM={GM}$ and radius $r={r}$. The acceleration due to gravity "
-                f"$g$ at its surface is"
+                f"$g$ at its surface is (all quantities in consistent SI units)"
             ),
             "options": options,
             "correct_letters": correct,
@@ -86,7 +86,7 @@ class P05EscapeSpeed(BaseGenerator):
         return {
             "stem": (
                 f"A body is at distance $r={r}$ from the centre of a body with $GM={GM}$. "
-                f"The escape speed $v$ is"
+                f"The escape speed $v$ is (all quantities in consistent SI units)"
             ),
             "options": options,
             "correct_letters": correct,
@@ -116,7 +116,7 @@ class P05OrbitalPeriod(BaseGenerator):
         return {
             "stem": (
                 f"A satellite orbits at radius $r={r}$ around a body with $GM={GM}$. "
-                f"The orbital period $T$ is"
+                f"The orbital period $T$ is (all quantities in consistent SI units)"
             ),
             "options": options,
             "correct_letters": correct,

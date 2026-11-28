@@ -25,7 +25,7 @@ class P06HookeForce(BaseGenerator):
         return {
             "stem": (
                 f"A wire has Young's modulus $Y={Y}$, cross-section $A={A}$, length $L_0={L0}$ "
-                f"and is stretched by $\\Delta L={delta}$. The restoring force $F$ is"
+                f"and is stretched by $\\Delta L={delta}$. The restoring force $F$ is (take all lengths in metres and forces in newtons)"
             ),
             "options": options,
             "correct_letters": correct,
@@ -57,7 +57,7 @@ class P06YoungModulus(BaseGenerator):
         return {
             "stem": (
                 f"A wire of length $L_0={L0}$ and area $A={A}$ is stretched by $\\Delta L={delta}$ "
-                f"under a load $F={F}$. Young's modulus $Y$ is"
+                f"under a load $F={F}$. Young's modulus $Y$ is (take all lengths in metres and forces in newtons)"
             ),
             "options": options,
             "correct_letters": correct,
@@ -85,7 +85,7 @@ class P06Stress(BaseGenerator):
             values = [sig, sig + 1, sig - 1, sig + 2]
         options, correct = build_options(rng, values, [0])
         return {
-            "stem": f"A force $F={F}\\,\\text{{N}}$ acts on a cross-section $A={A}\\,\\text{{m}}^2$. The stress $\\sigma$ is",
+            "stem": f"A force $F={F}\\,\\text{{N}}$ acts on a cross-section $A={A}\\,\\text{{m}}^2$. The stress $\\sigma$ is (take all lengths in metres and forces in newtons)",
             "options": options,
             "correct_letters": correct,
             "solution": {
@@ -114,7 +114,7 @@ class P06Strain(BaseGenerator):
         return {
             "stem": (
                 f"A wire of original length $L_0={L0}$ is stretched to a change $\\Delta L={delta}$. "
-                f"The longitudinal strain $\\varepsilon$ is"
+                f"The longitudinal strain $\\varepsilon$ is (take all lengths in metres and forces in newtons)"
             ),
             "options": options,
             "correct_letters": correct,

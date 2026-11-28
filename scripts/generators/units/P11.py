@@ -27,7 +27,7 @@ class P11Heat(BaseGenerator):
         return {
             "stem": (
                 f"A mass $m={m}\\,\\text{{kg}}$ is heated with specific heat $c={c}\\,\\text{{J/(kg\\cdot K)}}$ "
-                f"through a temperature rise $\\Delta T={dT}\\,\\text{{K}}$. The heat $Q$ supplied is"
+                f"through a temperature rise $\\Delta T={dT}\\,\\text{{K}}$. The heat $Q$ supplied is (SI units throughout)"
             ),
             "options": options,
             "correct_letters": correct,
@@ -60,7 +60,7 @@ class P11InternalEnergy(BaseGenerator):
                 f"An ideal gas has $n={n}$ moles, molar heat capacity at constant volume "
                 f"$C_v={Cv}\\,\\text{{J/(mol\\cdot K)}}$ and is heated through "
                 f"$\\Delta T={dT}\\,\\text{{K}}$. The change in internal energy "
-                f"$\\Delta U$ is"
+                f"$\\Delta U$ is (SI units throughout)"
             ),
             "options": options,
             "correct_letters": correct,
@@ -90,7 +90,7 @@ class P11WorkIsothermal(BaseGenerator):
         return {
             "stem": (
                 f"A gas expands at constant pressure $P={P}\\,\\text{{Pa}}$ through a volume "
-                f"change $\\Delta V={dV}\\,\\text{{m}}^3$. The work $W$ done by the gas is"
+                f"change $\\Delta V={dV}\\,\\text{{m}}^3$. The work $W$ done by the gas is (SI units throughout)"
             ),
             "options": options,
             "correct_letters": correct,
@@ -122,7 +122,7 @@ class P11MayerRelation(BaseGenerator):
                 f"For an ideal gas the molar heat capacity at constant volume is "
                 f"$C_v={latex_expr(Cv)}\\,\\text{{J/(mol\\cdot K)}}$ and "
                 f"$R=8.314\\,\\text{{J/(mol\\cdot K)}}$. The molar heat capacity at constant "
-                f"pressure $C_p$ is"
+                f"pressure $C_p$ is (SI units throughout)"
             ),
             "options": options,
             "correct_letters": correct,
