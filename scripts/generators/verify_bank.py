@@ -756,6 +756,129 @@ SPECS = {
         "params": {"C": r"C_(\d+)", "H": r"H_(\d+)", "O": r"O_(\d+)"},
         "compute": lambda p: 12 * p["C"] + p["H"] + 16 * p["O"],
     },
+    # E01
+    "elec_ohms_law": {
+        "params": {"R": r"\$R=(\d+)", "I": r"\$I=(\d+)"},
+        "compute": lambda p: p["I"] * p["R"],
+    },
+    "elec_series_r": {
+        "params": {"R1": r"\$R_1=(\d+)", "R2": r"\$R_2=(\d+)"},
+        "compute": lambda p: p["R1"] + p["R2"],
+    },
+    "elec_parallel_r": {
+        "params": {"R1": r"\$R_1=(\d+)", "R2": r"\$R_2=(\d+)"},
+        "compute": lambda p: 1 / (sp.Rational(1, p["R1"]) + sp.Rational(1, p["R2"])),
+    },
+    "elec_wheatstone": {
+        "params": {"R1": r"\$R_1=(\d+)", "R2": r"\$R_2=(\d+)", "R3": r"\$R_3=(\d+)"},
+        "compute": lambda p: sp.Rational(p["R2"] * p["R3"], p["R1"]),
+    },
+    # E02
+    "xfmr_ratio": {
+        "params": {"N1": r"\$N_1=(\d+)", "N2": r"\$N_2=(\d+)"},
+        "compute": lambda p: sp.Rational(p["N2"], p["N1"]),
+    },
+    "xfmr_v2": {
+        "params": {"V1": r"\$V_1=(\d+)", "N1": r"\$N_1=(\d+)", "N2": r"\$N_2=(\d+)"},
+        "compute": lambda p: sp.Rational(p["V1"] * p["N2"], p["N1"]),
+    },
+    "xfmr_current_ratio": {
+        "params": {"I1": r"\$I_1=(\d+)", "I2": r"\$I_2=(\d+)"},
+        "compute": lambda p: sp.Rational(p["I2"], p["I1"]),
+    },
+    "xfmr_copper_loss": {
+        "params": {"I": r"\$I=(\d+)", "R": r"\$R=(\d+)"},
+        "compute": lambda p: p["I"] ** 2 * p["R"],
+    },
+    # E03
+    "mach_sync_speed": {
+        "params": {"f": r"\$f=(\d+)", "P": r"\$P=(\d+)"},
+        "compute": lambda p: sp.Rational(120 * p["f"], p["P"]),
+    },
+    "mach_back_emf": {
+        "params": {"V": r"\$V=(\d+)", "Ia": r"\$I_a=(\d+)", "Ra": r"\$R_a=(\d+)"},
+        "compute": lambda p: p["V"] - p["Ia"] * p["Ra"],
+    },
+    "mach_torque": {
+        "params": {"P": r"\$P=(\d+)", "w": r"\$\\omega=(\d+)"},
+        "compute": lambda p: sp.Rational(p["P"], p["w"]),
+    },
+    "mach_armature_current": {
+        "params": {"V": r"\$V=(\d+)", "Eb": r"\$E_b=(\d+)", "Ra": r"\$R_a=(\d+)"},
+        "compute": lambda p: sp.Rational(p["V"] - p["Eb"], p["Ra"]),
+    },
+    # E04
+    "dc_rc_tau": {
+        "params": {"R": r"\$R=(\d+)", "C": r"\$C=(\d+)"},
+        "compute": lambda p: p["R"] * p["C"],
+    },
+    "dc_rl_tau": {
+        "params": {"L": r"\$L=(\d+)", "R": r"\$R=(\d+)"},
+        "compute": lambda p: sp.Rational(p["L"], p["R"]),
+    },
+    "dc_thevenin_r": {
+        "params": {"R1": r"\$R_1=(\d+)", "R2": r"\$R_2=(\d+)"},
+        "compute": lambda p: 1 / (sp.Rational(1, p["R1"]) + sp.Rational(1, p["R2"])),
+    },
+    "dc_current_divider": {
+        "params": {"I": r"\$I=(\d+)", "R1": r"\$R_1=(\d+)", "R2": r"\$R_2=(\d+)"},
+        "compute": lambda p: sp.Rational(p["I"] * p["R1"], p["R1"] + p["R2"]),
+    },
+    # E05
+    "ac_rms": {
+        "params": {"Vp": r"\$V_\{p\}=(\d+)"},
+        "compute": lambda p: sp.Rational(p["Vp"]) / sp.sqrt(2),
+    },
+    "ac_xl": {
+        "params": {"f": r"\$f=(\d+)", "L": r"\$L=(\d+)"},
+        "compute": lambda p: 2 * sp.pi * p["f"] * p["L"],
+    },
+    "ac_xc": {
+        "params": {"f": r"\$f=(\d+)", "C": r"\$C=([^$]+)"},
+        "compute": lambda p: 1 / (2 * sp.pi * p["f"] * p["C"]),
+    },
+    "ac_rl_impedance": {
+        "params": {"R": r"\$R=(\d+)", "XL": r"\$X_L=(\d+)"},
+        "compute": lambda p: sp.sqrt(p["R"] ** 2 + p["XL"] ** 2),
+    },
+    # E06
+    "semi_ic_beta": {
+        "params": {"beta": r"\\beta=(\d+)", "IB": r"\$I_B=([^$]+)"},
+        "compute": lambda p: p["beta"] * p["IB"],
+    },
+    "semi_alpha_beta": {
+        "params": {"alpha": r"\\alpha=([^$]+)"},
+        "compute": lambda p: p["alpha"] / (1 - p["alpha"]),
+    },
+    "semi_ie_ib": {
+        "params": {"IE": r"\$I_E=(\d+)", "IB": r"\$I_B=([^$]+)"},
+        "compute": lambda p: p["IE"] - p["IB"],
+    },
+    "semi_bias_current": {
+        "params": {"V": r"\$V=(\d+)", "R": r"\$R=(\d+)"},
+        "compute": lambda p: sp.Rational(p["V"], p["R"]),
+    },
+    # E08
+    "dig_demorgan": {
+        "params": {"a": r"\$A=(\d)", "b": r"\$B=(\d)", "c": r"\$C=(\d)"},
+        "compute": lambda p: sp.Integer(1) if not (bool(p["a"]) and bool(p["b"]) and bool(p["c"])) else sp.Integer(0),
+    },
+    "dig_and_gate": {
+        "params": {"a": r"\$A=(\d)", "b": r"\$B=(\d)", "c": r"\$C=(\d)"},
+        "compute": lambda p: sp.Integer(1) if (bool(p["a"]) and bool(p["b"]) and bool(p["c"])) else sp.Integer(0),
+    },
+    "dig_or_gate": {
+        "params": {"a": r"\$A=(\d)", "b": r"\$B=(\d)", "c": r"\$C=(\d)"},
+        "compute": lambda p: sp.Integer(1) if (bool(p["a"]) or bool(p["b"]) or bool(p["c"])) else sp.Integer(0),
+    },
+    "dig_truth_rows": {
+        "params": {"n": r"\$=(\d+)\$ input"},
+        "compute": lambda p: 2 ** p["n"],
+    },
+    "dig_minterms": {
+        "params": {"n": r"\$=(\d+)\$ variables"},
+        "compute": lambda p: 2 ** p["n"],
+    },
 }
 
 # Category-II opamp_facts: canonical statements and their truth as functions of params.
@@ -826,7 +949,28 @@ def _verify_answer(q, fails):
             if set(q["key"]["correct"]) != expected:
                 fails.append(f"{where}: Cat-II key {q['key']['correct']} != re-derived {sorted(expected)}")
             return
-        fails.append(f"{where}: unhandled Cat-II template {tpl}")
+        # Generic Cat-II: re-derive the expected boolean value via SPEC, then
+        # match it to the option whose latex (stripped) equals str(expected).
+        spec = SPECS.get(tpl)
+        if not spec:
+            fails.append(f"{where}: unhandled Cat-II template {tpl}")
+            return
+        params = _extract_params(spec, q["stemLatex"])
+        if params is None:
+            fails.append(f"{where}: could not extract parameters for {tpl} from stem")
+            return
+        try:
+            expected = sp.simplify(spec["compute"](params))
+        except Exception as e:
+            fails.append(f"{where}: re-derivation error for {tpl}: {e}")
+            return
+        exp_str = str(int(expected)) if expected in (0, 1) else str(expected)
+        matched = [o["id"] for o in options if o["latex"].strip("$").strip() == exp_str]
+        if not matched:
+            fails.append(f"{where}: no Cat-II option matches re-derived value {expected} (tpl {tpl})")
+            return
+        if set(q["key"]["correct"]) != set(matched):
+            fails.append(f"{where}: Cat-II key {q['key']['correct']} != re-derived {matched} (tpl {tpl})")
         return
     spec = SPECS.get(tpl)
     if not spec:

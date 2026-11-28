@@ -62,9 +62,16 @@ UNITS = {
     "C04": ("CHEM", "Oxidation, Reduction & Electrochemistry"),
     "C05": ("CHEM", "Chemical Equilibrium"),
     "C08": ("CHEM", "Organic Chemistry"),
+    "E01": ("FEEE", "Electrical Components & Measuring Instruments"),
+    "E02": ("FEEE", "Transformers"),
+    "E03": ("FEEE", "Electrical Machines"),
+    "E04": ("FEEE", "DC Sources & Circuits"),
+    "E05": ("FEEE", "AC Sources & Circuits"),
+    "E06": ("FEEE", "Basic Semiconductor Devices"),
+    "E08": ("FEEE", "Digital Electronics"),
 }
 
-UNITS_ORDER = ["E07", "P12", "C07", "M08", "C06", "P09", "P10", "M01", "M02", "M03", "M04", "M05", "M06", "M07", "M09", "M10", "M11", "P01", "P02", "P03", "P04", "P05", "P06", "P07", "P08", "P11", "P13", "P14", "P15", "C01", "C02", "C03", "C04", "C05", "C08"]
+UNITS_ORDER = ["E07", "P12", "C07", "M08", "C06", "P09", "P10", "M01", "M02", "M03", "M04", "M05", "M06", "M07", "M09", "M10", "M11", "P01", "P02", "P03", "P04", "P05", "P06", "P07", "P08", "P11", "P13", "P14", "P15", "C01", "C02", "C03", "C04", "C05", "C08", "E01", "E02", "E03", "E04", "E05", "E06", "E08"]
 # questions per template so each unit reaches >= 40 distinct items
 # (E07 has 5 templates -> 8 each = 40; the rest have 4 templates -> 10 each = 40)
 PER_TEMPLATE = {"E07": 8}

@@ -1,0 +1,1898 @@
+{
+  "setId": "unlimited-E06",
+  "sourceType": "unlimited-unit",
+  "setKind": "unlimited-unit",
+  "title": "Unlimited Unit Practice · Basic Semiconductor Devices",
+  "subjectIds": [
+    "FEEE"
+  ],
+  "unitIds": [
+    "E06"
+  ],
+  "questionCount": 40,
+  "maxTwelfths": 480,
+  "recommendedMinutes": 80,
+  "authoringNote": "Procedurally generated, 100% originally authored, SymPy-verified (40 questions).",
+  "questions": [
+    {
+      "id": "unlim-E06-q001",
+      "qNumber": 1,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A BJT has current gain $\\beta=50$ and base current $I_B=\\frac{1}{2000}\\,\\text{A}$. The collector current $I_C=\\beta I_B$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{80}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$100000$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{40}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{41}{40}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator semi_ic_beta (seed=49000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "semiconductors",
+        "bjt"
+      ]
+    },
+    {
+      "id": "unlim-E06-q002",
+      "qNumber": 2,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A BJT has current gain $\\beta=200$ and base current $I_B=\\frac{1}{500}\\,\\text{A}$. The collector current $I_C=\\beta I_B$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$100000$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{2}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{7}{5}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator semi_ic_beta (seed=49100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "semiconductors",
+        "bjt"
+      ]
+    },
+    {
+      "id": "unlim-E06-q003",
+      "qNumber": 3,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A BJT has current gain $\\beta=50$ and base current $I_B=\\frac{3}{1000}\\,\\text{A}$. The collector current $I_C=\\beta I_B$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{23}{20}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{3}{20}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{3}{40}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{50000}{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator semi_ic_beta (seed=49200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "semiconductors",
+        "bjt"
+      ]
+    },
+    {
+      "id": "unlim-E06-q004",
+      "qNumber": 4,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A BJT has current gain $\\beta=100$ and base current $I_B=\\frac{3}{1000}\\,\\text{A}$. The collector current $I_C=\\beta I_B$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{13}{10}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{3}{20}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{3}{10}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{100000}{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator semi_ic_beta (seed=49300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "semiconductors",
+        "bjt"
+      ]
+    },
+    {
+      "id": "unlim-E06-q005",
+      "qNumber": 5,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A BJT has current gain $\\beta=100$ and base current $I_B=\\frac{1}{1000}\\,\\text{A}$. The collector current $I_C=\\beta I_B$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{20}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{10}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$100000$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{11}{10}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator semi_ic_beta (seed=49400)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "semiconductors",
+        "bjt"
+      ]
+    },
+    {
+      "id": "unlim-E06-q006",
+      "qNumber": 6,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A BJT has current gain $\\beta=200$ and base current $I_B=\\frac{3}{2000}\\,\\text{A}$. The collector current $I_C=\\beta I_B$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{13}{10}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{400000}{3}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{3}{10}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{3}{20}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator semi_ic_beta (seed=49501)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "semiconductors",
+        "bjt"
+      ]
+    },
+    {
+      "id": "unlim-E06-q007",
+      "qNumber": 7,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A BJT has current gain $\\beta=50$ and base current $I_B=\\frac{1}{500}\\,\\text{A}$. The collector current $I_C=\\beta I_B$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{20}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$25000$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{10}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{11}{10}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator semi_ic_beta (seed=49600)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "semiconductors",
+        "bjt"
+      ]
+    },
+    {
+      "id": "unlim-E06-q008",
+      "qNumber": 8,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A BJT has current gain $\\beta=200$ and base current $I_B=\\frac{1}{1000}\\,\\text{A}$. The collector current $I_C=\\beta I_B$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{10}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$200000$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{6}{5}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator semi_ic_beta (seed=49700)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "semiconductors",
+        "bjt"
+      ]
+    },
+    {
+      "id": "unlim-E06-q009",
+      "qNumber": 9,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A BJT has current gain $\\beta=100$ and base current $I_B=\\frac{1}{500}\\,\\text{A}$. The collector current $I_C=\\beta I_B$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{10}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{6}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$50000$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{5}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator semi_ic_beta (seed=49800)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "semiconductors",
+        "bjt"
+      ]
+    },
+    {
+      "id": "unlim-E06-q010",
+      "qNumber": 10,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A BJT has current gain $\\beta=100$ and base current $I_B=\\frac{3}{2000}\\,\\text{A}$. The collector current $I_C=\\beta I_B$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{3}{20}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{23}{20}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{3}{40}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{200000}{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator semi_ic_beta (seed=49904)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "semiconductors",
+        "bjt"
+      ]
+    },
+    {
+      "id": "unlim-E06-q011",
+      "qNumber": 11,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A BJT has current gain $\\alpha=\\frac{17}{20}$. The relation $\\beta=\\dfrac{\\alpha}{1-\\alpha}$ gives $\\beta$ as",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{14}{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{20}{3}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{23}{3}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{17}{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator semi_alpha_beta (seed=50000)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "semiconductors",
+        "alpha"
+      ]
+    },
+    {
+      "id": "unlim-E06-q012",
+      "qNumber": 12,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A BJT has current gain $\\alpha=\\frac{93}{100}$. The relation $\\beta=\\dfrac{\\alpha}{1-\\alpha}$ gives $\\beta$ as",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{107}{7}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{100}{7}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{86}{7}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{93}{7}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator semi_alpha_beta (seed=50100)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "semiconductors",
+        "alpha"
+      ]
+    },
+    {
+      "id": "unlim-E06-q013",
+      "qNumber": 13,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A BJT has current gain $\\alpha=\\frac{19}{20}$. The relation $\\beta=\\dfrac{\\alpha}{1-\\alpha}$ gives $\\beta$ as",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$18$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$19$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$21$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$20$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator semi_alpha_beta (seed=50200)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "semiconductors",
+        "alpha"
+      ]
+    },
+    {
+      "id": "unlim-E06-q014",
+      "qNumber": 14,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A BJT has current gain $\\alpha=\\frac{99}{100}$. The relation $\\beta=\\dfrac{\\alpha}{1-\\alpha}$ gives $\\beta$ as",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$99$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$100$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$101$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$98$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator semi_alpha_beta (seed=50300)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "semiconductors",
+        "alpha"
+      ]
+    },
+    {
+      "id": "unlim-E06-q015",
+      "qNumber": 15,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A BJT has current gain $\\alpha=\\frac{49}{50}$. The relation $\\beta=\\dfrac{\\alpha}{1-\\alpha}$ gives $\\beta$ as",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$48$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$50$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$49$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$51$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator semi_alpha_beta (seed=50403)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "semiconductors",
+        "alpha"
+      ]
+    },
+    {
+      "id": "unlim-E06-q016",
+      "qNumber": 16,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A BJT has current gain $\\alpha=\\frac{24}{25}$. The relation $\\beta=\\dfrac{\\alpha}{1-\\alpha}$ gives $\\beta$ as",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$23$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$24$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$26$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$25$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator semi_alpha_beta (seed=50501)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "semiconductors",
+        "alpha"
+      ]
+    },
+    {
+      "id": "unlim-E06-q017",
+      "qNumber": 17,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A BJT has current gain $\\alpha=\\frac{4}{5}$. The relation $\\beta=\\dfrac{\\alpha}{1-\\alpha}$ gives $\\beta$ as",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator semi_alpha_beta (seed=50602)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "semiconductors",
+        "alpha"
+      ]
+    },
+    {
+      "id": "unlim-E06-q018",
+      "qNumber": 18,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A BJT has current gain $\\alpha=\\frac{23}{25}$. The relation $\\beta=\\dfrac{\\alpha}{1-\\alpha}$ gives $\\beta$ as",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{25}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{21}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{27}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{23}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator semi_alpha_beta (seed=50706)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "semiconductors",
+        "alpha"
+      ]
+    },
+    {
+      "id": "unlim-E06-q019",
+      "qNumber": 19,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A BJT has current gain $\\alpha=\\frac{22}{25}$. The relation $\\beta=\\dfrac{\\alpha}{1-\\alpha}$ gives $\\beta$ as",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{25}{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{22}{3}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{19}{3}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{28}{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator semi_alpha_beta (seed=50805)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "semiconductors",
+        "alpha"
+      ]
+    },
+    {
+      "id": "unlim-E06-q020",
+      "qNumber": 20,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A BJT has current gain $\\alpha=\\frac{9}{10}$. The relation $\\beta=\\dfrac{\\alpha}{1-\\alpha}$ gives $\\beta$ as",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$11$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$9$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$8$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator semi_alpha_beta (seed=50908)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "semiconductors",
+        "alpha"
+      ]
+    },
+    {
+      "id": "unlim-E06-q021",
+      "qNumber": 21,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A BJT has emitter current $I_E=2\\,\\text{mA}$ and base current $I_B=\\frac{1}{100}\\,\\text{mA}$. Since $I_C=I_E-I_B$, the collector current is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{299}{100}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{199}{100}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{201}{100}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{199}{200}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator semi_ie_ib (seed=51000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "semiconductors",
+        "bjt"
+      ]
+    },
+    {
+      "id": "unlim-E06-q022",
+      "qNumber": 22,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A BJT has emitter current $I_E=5\\,\\text{mA}$ and base current $I_B=\\frac{1}{50}\\,\\text{mA}$. Since $I_C=I_E-I_B$, the collector current is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{249}{100}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{249}{50}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{299}{50}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{251}{50}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator semi_ie_ib (seed=51100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "semiconductors",
+        "bjt"
+      ]
+    },
+    {
+      "id": "unlim-E06-q023",
+      "qNumber": 23,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A BJT has emitter current $I_E=2\\,\\text{mA}$ and base current $I_B=\\frac{1}{50}\\,\\text{mA}$. Since $I_C=I_E-I_B$, the collector current is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{99}{100}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{149}{50}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{101}{50}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{99}{50}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator semi_ie_ib (seed=51201)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "semiconductors",
+        "bjt"
+      ]
+    },
+    {
+      "id": "unlim-E06-q024",
+      "qNumber": 24,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A BJT has emitter current $I_E=3\\,\\text{mA}$ and base current $I_B=\\frac{1}{100}\\,\\text{mA}$. Since $I_C=I_E-I_B$, the collector current is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{299}{200}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{301}{100}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{399}{100}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{299}{100}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator semi_ie_ib (seed=51300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "semiconductors",
+        "bjt"
+      ]
+    },
+    {
+      "id": "unlim-E06-q025",
+      "qNumber": 25,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A BJT has emitter current $I_E=4\\,\\text{mA}$ and base current $I_B=\\frac{1}{200}\\,\\text{mA}$. Since $I_C=I_E-I_B$, the collector current is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{799}{400}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{799}{200}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{801}{200}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{999}{200}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator semi_ie_ib (seed=51400)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "semiconductors",
+        "bjt"
+      ]
+    },
+    {
+      "id": "unlim-E06-q026",
+      "qNumber": 26,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A BJT has emitter current $I_E=3\\,\\text{mA}$ and base current $I_B=\\frac{1}{200}\\,\\text{mA}$. Since $I_C=I_E-I_B$, the collector current is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{601}{200}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{799}{200}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{599}{400}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{599}{200}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator semi_ie_ib (seed=51500)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "semiconductors",
+        "bjt"
+      ]
+    },
+    {
+      "id": "unlim-E06-q027",
+      "qNumber": 27,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A BJT has emitter current $I_E=4\\,\\text{mA}$ and base current $I_B=\\frac{1}{100}\\,\\text{mA}$. Since $I_C=I_E-I_B$, the collector current is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{401}{100}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{399}{200}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{399}{100}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{499}{100}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator semi_ie_ib (seed=51601)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "semiconductors",
+        "bjt"
+      ]
+    },
+    {
+      "id": "unlim-E06-q028",
+      "qNumber": 28,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A BJT has emitter current $I_E=5\\,\\text{mA}$ and base current $I_B=\\frac{1}{100}\\,\\text{mA}$. Since $I_C=I_E-I_B$, the collector current is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{499}{200}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{499}{100}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{501}{100}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{599}{100}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator semi_ie_ib (seed=51700)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "semiconductors",
+        "bjt"
+      ]
+    },
+    {
+      "id": "unlim-E06-q029",
+      "qNumber": 29,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A BJT has emitter current $I_E=5\\,\\text{mA}$ and base current $I_B=\\frac{1}{200}\\,\\text{mA}$. Since $I_C=I_E-I_B$, the collector current is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1199}{200}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{999}{400}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{999}{200}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1001}{200}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator semi_ie_ib (seed=51800)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "semiconductors",
+        "bjt"
+      ]
+    },
+    {
+      "id": "unlim-E06-q030",
+      "qNumber": 30,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A BJT has emitter current $I_E=3\\,\\text{mA}$ and base current $I_B=\\frac{1}{50}\\,\\text{mA}$. Since $I_C=I_E-I_B$, the collector current is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{199}{50}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{149}{50}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{151}{50}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{149}{100}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator semi_ie_ib (seed=51900)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "semiconductors",
+        "bjt"
+      ]
+    },
+    {
+      "id": "unlim-E06-q031",
+      "qNumber": 31,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A bias resistor $R=4\\,\\Omega$ is connected across a supply $V=10\\,\\text{V}$. The current $I=V/R$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{7}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{5}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{5}{4}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$40$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator semi_bias_current (seed=52000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "semiconductors",
+        "bias"
+      ]
+    },
+    {
+      "id": "unlim-E06-q032",
+      "qNumber": 32,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A bias resistor $R=5\\,\\Omega$ is connected across a supply $V=5\\,\\text{V}$. The current $I=V/R$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$25$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator semi_bias_current (seed=52100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "semiconductors",
+        "bias"
+      ]
+    },
+    {
+      "id": "unlim-E06-q033",
+      "qNumber": 33,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A bias resistor $R=1\\,\\Omega$ is connected across a supply $V=20\\,\\text{V}$. The current $I=V/R$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$22$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$19$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$21$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator semi_bias_current (seed=52200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "semiconductors",
+        "bias"
+      ]
+    },
+    {
+      "id": "unlim-E06-q034",
+      "qNumber": 34,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A bias resistor $R=5\\,\\Omega$ is connected across a supply $V=10\\,\\text{V}$. The current $I=V/R$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$50$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$1$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator semi_bias_current (seed=52300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "semiconductors",
+        "bias"
+      ]
+    },
+    {
+      "id": "unlim-E06-q035",
+      "qNumber": 35,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A bias resistor $R=2\\,\\Omega$ is connected across a supply $V=20\\,\\text{V}$. The current $I=V/R$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$11$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$40$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator semi_bias_current (seed=52400)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "semiconductors",
+        "bias"
+      ]
+    },
+    {
+      "id": "unlim-E06-q036",
+      "qNumber": 36,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A bias resistor $R=1\\,\\Omega$ is connected across a supply $V=10\\,\\text{V}$. The current $I=V/R$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$12$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$11$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$9$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator semi_bias_current (seed=52500)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "semiconductors",
+        "bias"
+      ]
+    },
+    {
+      "id": "unlim-E06-q037",
+      "qNumber": 37,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A bias resistor $R=5\\,\\Omega$ is connected across a supply $V=20\\,\\text{V}$. The current $I=V/R$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$100$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator semi_bias_current (seed=52602)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "semiconductors",
+        "bias"
+      ]
+    },
+    {
+      "id": "unlim-E06-q038",
+      "qNumber": 38,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A bias resistor $R=4\\,\\Omega$ is connected across a supply $V=20\\,\\text{V}$. The current $I=V/R$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$80$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{5}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator semi_bias_current (seed=52700)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "semiconductors",
+        "bias"
+      ]
+    },
+    {
+      "id": "unlim-E06-q039",
+      "qNumber": 39,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A bias resistor $R=5\\,\\Omega$ is connected across a supply $V=12\\,\\text{V}$. The current $I=V/R$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{12}{5}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{17}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{6}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$60$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator semi_bias_current (seed=52800)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "semiconductors",
+        "bias"
+      ]
+    },
+    {
+      "id": "unlim-E06-q040",
+      "qNumber": 40,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A bias resistor $R=4\\,\\Omega$ is connected across a supply $V=12\\,\\text{V}$. The current $I=V/R$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{3}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$48$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator semi_bias_current (seed=52900)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "semiconductors",
+        "bias"
+      ]
+    }
+  ]
+}

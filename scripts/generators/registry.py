@@ -104,6 +104,27 @@ from .units.C05 import (
 from .units.C08 import (
     C08DegreeUnsaturation, C08AlkaneHydrogens, C08CombustionCO2, C08MolecularMass,
 )
+from .units.E01 import (
+    E01OhmsLaw, E01SeriesResistance, E01ParallelResistance, E01WheatstoneBalance,
+)
+from .units.E02 import (
+    E02TransformationRatio, E02SecondaryVoltage, E02TurnsFromCurrent, E02CopperLoss,
+)
+from .units.E03 import (
+    E03SyncSpeed, E03BackEMF, E03Torque, E03ArmatureCurrent,
+)
+from .units.E04 import (
+    E04RCTimeConstant, E04RLTimeConstant, E04TheveninResistance, E04CurrentDivider,
+)
+from .units.E05 import (
+    E05RmsValue, E05InductiveReactance, E05CapacitiveReactance, E05RLImpedance,
+)
+from .units.E06 import (
+    E06CollectorCurrent, E06AlphaBeta, E06EmitterCurrent, E06BiasCurrent,
+)
+from .units.E08 import (
+    E08DeMorgan, E08AndGate, E08OrGate, E08TruthTableRows, E08Minterms,
+)
 from .units.C06 import (
     C06Ellingham, C06Calcination, C06BlisterCopper, C06Cyanidation,
 )
@@ -277,6 +298,42 @@ REGISTRY = [
     (C08AlkaneHydrogens, "org_alkane_h"),
     (C08CombustionCO2, "org_combustion_co2"),
     (C08MolecularMass, "org_molar_mass"),
+    # E01 · Electrical Components & Measuring Instruments
+    (E01OhmsLaw, "elec_ohms_law"),
+    (E01SeriesResistance, "elec_series_r"),
+    (E01ParallelResistance, "elec_parallel_r"),
+    (E01WheatstoneBalance, "elec_wheatstone"),
+    # E02 · Transformers
+    (E02TransformationRatio, "xfmr_ratio"),
+    (E02SecondaryVoltage, "xfmr_v2"),
+    (E02TurnsFromCurrent, "xfmr_current_ratio"),
+    (E02CopperLoss, "xfmr_copper_loss"),
+    # E03 · Electrical Machines
+    (E03SyncSpeed, "mach_sync_speed"),
+    (E03BackEMF, "mach_back_emf"),
+    (E03Torque, "mach_torque"),
+    (E03ArmatureCurrent, "mach_armature_current"),
+    # E04 · DC Sources & Circuits
+    (E04RCTimeConstant, "dc_rc_tau"),
+    (E04RLTimeConstant, "dc_rl_tau"),
+    (E04TheveninResistance, "dc_thevenin_r"),
+    (E04CurrentDivider, "dc_current_divider"),
+    # E05 · AC Sources & Circuits
+    (E05RmsValue, "ac_rms"),
+    (E05InductiveReactance, "ac_xl"),
+    (E05CapacitiveReactance, "ac_xc"),
+    (E05RLImpedance, "ac_rl_impedance"),
+    # E06 · Basic Semiconductor Devices
+    (E06CollectorCurrent, "semi_ic_beta"),
+    (E06AlphaBeta, "semi_alpha_beta"),
+    (E06EmitterCurrent, "semi_ie_ib"),
+    (E06BiasCurrent, "semi_bias_current"),
+    # E08 · Digital Electronics
+    (E08DeMorgan, "dig_demorgan"),
+    (E08AndGate, "dig_and_gate"),
+    (E08OrGate, "dig_or_gate"),
+    (E08TruthTableRows, "dig_truth_rows"),
+    (E08Minterms, "dig_minterms"),
     # C06 · Metallurgy
     (C06Ellingham, "ellingham_stability"),
     (C06Calcination, "calcination_cao"),

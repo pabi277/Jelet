@@ -1,0 +1,1898 @@
+{
+  "setId": "unlimited-E03",
+  "sourceType": "unlimited-unit",
+  "setKind": "unlimited-unit",
+  "title": "Unlimited Unit Practice · Electrical Machines",
+  "subjectIds": [
+    "FEEE"
+  ],
+  "unitIds": [
+    "E03"
+  ],
+  "questionCount": 40,
+  "maxTwelfths": 480,
+  "recommendedMinutes": 80,
+  "authoringNote": "Procedurally generated, 100% originally authored, SymPy-verified (40 questions).",
+  "questions": [
+    {
+      "id": "unlim-E03-q001",
+      "qNumber": 1,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A 3-phase induction motor runs on a supply of frequency $f=80\\,\\text{Hz}$ with $P=12$ poles. The synchronous speed $N_s=\\dfrac{120f}{P}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$400$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$800$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$9600$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$801$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator mach_sync_speed (seed=46000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "machines",
+        "speed"
+      ]
+    },
+    {
+      "id": "unlim-E03-q002",
+      "qNumber": 2,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A 3-phase induction motor runs on a supply of frequency $f=60\\,\\text{Hz}$ with $P=2$ poles. The synchronous speed $N_s=\\dfrac{120f}{P}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1800$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$3600$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$3601$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$7200$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator mach_sync_speed (seed=46100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "machines",
+        "speed"
+      ]
+    },
+    {
+      "id": "unlim-E03-q003",
+      "qNumber": 3,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A 3-phase induction motor runs on a supply of frequency $f=70\\,\\text{Hz}$ with $P=8$ poles. The synchronous speed $N_s=\\dfrac{120f}{P}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1051$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$525$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$1050$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$8400$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator mach_sync_speed (seed=46200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "machines",
+        "speed"
+      ]
+    },
+    {
+      "id": "unlim-E03-q004",
+      "qNumber": 4,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A 3-phase induction motor runs on a supply of frequency $f=50\\,\\text{Hz}$ with $P=10$ poles. The synchronous speed $N_s=\\dfrac{120f}{P}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$6000$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$600$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$601$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$300$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator mach_sync_speed (seed=46300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "machines",
+        "speed"
+      ]
+    },
+    {
+      "id": "unlim-E03-q005",
+      "qNumber": 5,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A 3-phase induction motor runs on a supply of frequency $f=50\\,\\text{Hz}$ with $P=12$ poles. The synchronous speed $N_s=\\dfrac{120f}{P}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$500$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$250$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$501$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$6000$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator mach_sync_speed (seed=46401)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "machines",
+        "speed"
+      ]
+    },
+    {
+      "id": "unlim-E03-q006",
+      "qNumber": 6,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A 3-phase induction motor runs on a supply of frequency $f=70\\,\\text{Hz}$ with $P=10$ poles. The synchronous speed $N_s=\\dfrac{120f}{P}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$841$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$420$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$840$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$8400$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator mach_sync_speed (seed=46500)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "machines",
+        "speed"
+      ]
+    },
+    {
+      "id": "unlim-E03-q007",
+      "qNumber": 7,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A 3-phase induction motor runs on a supply of frequency $f=60\\,\\text{Hz}$ with $P=8$ poles. The synchronous speed $N_s=\\dfrac{120f}{P}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$450$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$7200$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$901$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$900$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator mach_sync_speed (seed=46600)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "machines",
+        "speed"
+      ]
+    },
+    {
+      "id": "unlim-E03-q008",
+      "qNumber": 8,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A 3-phase induction motor runs on a supply of frequency $f=60\\,\\text{Hz}$ with $P=4$ poles. The synchronous speed $N_s=\\dfrac{120f}{P}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$7200$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$1801$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$1800$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$900$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator mach_sync_speed (seed=46702)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "machines",
+        "speed"
+      ]
+    },
+    {
+      "id": "unlim-E03-q009",
+      "qNumber": 9,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A 3-phase induction motor runs on a supply of frequency $f=80\\,\\text{Hz}$ with $P=10$ poles. The synchronous speed $N_s=\\dfrac{120f}{P}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$9600$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$961$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$480$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$960$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator mach_sync_speed (seed=46800)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "machines",
+        "speed"
+      ]
+    },
+    {
+      "id": "unlim-E03-q010",
+      "qNumber": 10,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A 3-phase induction motor runs on a supply of frequency $f=60\\,\\text{Hz}$ with $P=6$ poles. The synchronous speed $N_s=\\dfrac{120f}{P}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1201$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$1200$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$600$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$7200$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator mach_sync_speed (seed=46900)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "machines",
+        "speed"
+      ]
+    },
+    {
+      "id": "unlim-E03-q011",
+      "qNumber": 11,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A DC motor has supply voltage $V=100\\,\\text{V}$, armature current $I_a=2\\,\\text{A}$ and armature resistance $R_a=2\\,\\Omega$. The back-EMF $E_b=V-I_aR_a$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$104$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$48$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$96$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$97$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator mach_back_emf (seed=47000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "machines",
+        "emf"
+      ]
+    },
+    {
+      "id": "unlim-E03-q012",
+      "qNumber": 12,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A DC motor has supply voltage $V=220\\,\\text{V}$, armature current $I_a=2\\,\\text{A}$ and armature resistance $R_a=2\\,\\Omega$. The back-EMF $E_b=V-I_aR_a$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$216$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$224$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$108$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$217$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator mach_back_emf (seed=47100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "machines",
+        "emf"
+      ]
+    },
+    {
+      "id": "unlim-E03-q013",
+      "qNumber": 13,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A DC motor has supply voltage $V=220\\,\\text{V}$, armature current $I_a=5\\,\\text{A}$ and armature resistance $R_a=5\\,\\Omega$. The back-EMF $E_b=V-I_aR_a$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{195}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$195$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$245$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$196$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator mach_back_emf (seed=47200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "machines",
+        "emf"
+      ]
+    },
+    {
+      "id": "unlim-E03-q014",
+      "qNumber": 14,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A DC motor has supply voltage $V=200\\,\\text{V}$, armature current $I_a=5\\,\\text{A}$ and armature resistance $R_a=4\\,\\Omega$. The back-EMF $E_b=V-I_aR_a$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$90$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$181$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$180$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$220$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator mach_back_emf (seed=47300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "machines",
+        "emf"
+      ]
+    },
+    {
+      "id": "unlim-E03-q015",
+      "qNumber": 15,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A DC motor has supply voltage $V=220\\,\\text{V}$, armature current $I_a=4\\,\\text{A}$ and armature resistance $R_a=5\\,\\Omega$. The back-EMF $E_b=V-I_aR_a$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$200$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$240$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$201$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$100$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator mach_back_emf (seed=47400)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "machines",
+        "emf"
+      ]
+    },
+    {
+      "id": "unlim-E03-q016",
+      "qNumber": 16,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A DC motor has supply voltage $V=200\\,\\text{V}$, armature current $I_a=5\\,\\text{A}$ and armature resistance $R_a=2\\,\\Omega$. The back-EMF $E_b=V-I_aR_a$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$95$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$191$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$210$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$190$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator mach_back_emf (seed=47500)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "machines",
+        "emf"
+      ]
+    },
+    {
+      "id": "unlim-E03-q017",
+      "qNumber": 17,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A DC motor has supply voltage $V=200\\,\\text{V}$, armature current $I_a=2\\,\\text{A}$ and armature resistance $R_a=5\\,\\Omega$. The back-EMF $E_b=V-I_aR_a$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$210$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$191$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$190$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$95$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator mach_back_emf (seed=47600)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "machines",
+        "emf"
+      ]
+    },
+    {
+      "id": "unlim-E03-q018",
+      "qNumber": 18,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A DC motor has supply voltage $V=200\\,\\text{V}$, armature current $I_a=4\\,\\text{A}$ and armature resistance $R_a=5\\,\\Omega$. The back-EMF $E_b=V-I_aR_a$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$181$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$180$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$90$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$220$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator mach_back_emf (seed=47700)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "machines",
+        "emf"
+      ]
+    },
+    {
+      "id": "unlim-E03-q019",
+      "qNumber": 19,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A DC motor has supply voltage $V=200\\,\\text{V}$, armature current $I_a=2\\,\\text{A}$ and armature resistance $R_a=4\\,\\Omega$. The back-EMF $E_b=V-I_aR_a$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$96$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$208$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$192$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$193$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator mach_back_emf (seed=47800)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "machines",
+        "emf"
+      ]
+    },
+    {
+      "id": "unlim-E03-q020",
+      "qNumber": 20,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A DC motor has supply voltage $V=100\\,\\text{V}$, armature current $I_a=4\\,\\text{A}$ and armature resistance $R_a=2\\,\\Omega$. The back-EMF $E_b=V-I_aR_a$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$93$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$92$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$108$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$46$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator mach_back_emf (seed=47900)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "machines",
+        "emf"
+      ]
+    },
+    {
+      "id": "unlim-E03-q021",
+      "qNumber": 21,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A motor develops mechanical power $P=200\\,\\text{W}$ at angular speed $\\omega=25\\,\\text{rad/s}$. The torque $T=P/\\omega$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$9$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$5000$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator mach_torque (seed=48000)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "machines",
+        "torque"
+      ]
+    },
+    {
+      "id": "unlim-E03-q022",
+      "qNumber": 22,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A motor develops mechanical power $P=200\\,\\text{W}$ at angular speed $\\omega=20\\,\\text{rad/s}$. The torque $T=P/\\omega$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4000$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$11$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$5$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator mach_torque (seed=48100)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "machines",
+        "torque"
+      ]
+    },
+    {
+      "id": "unlim-E03-q023",
+      "qNumber": 23,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A motor develops mechanical power $P=400\\,\\text{W}$ at angular speed $\\omega=25\\,\\text{rad/s}$. The torque $T=P/\\omega$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$17$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$10000$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$16$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator mach_torque (seed=48200)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "machines",
+        "torque"
+      ]
+    },
+    {
+      "id": "unlim-E03-q024",
+      "qNumber": 24,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A motor develops mechanical power $P=300\\,\\text{W}$ at angular speed $\\omega=10\\,\\text{rad/s}$. The torque $T=P/\\omega$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$30$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$3000$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$15$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$31$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator mach_torque (seed=48300)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "machines",
+        "torque"
+      ]
+    },
+    {
+      "id": "unlim-E03-q025",
+      "qNumber": 25,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A motor develops mechanical power $P=300\\,\\text{W}$ at angular speed $\\omega=40\\,\\text{rad/s}$. The torque $T=P/\\omega$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{15}{4}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$12000$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{17}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{15}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator mach_torque (seed=48400)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "machines",
+        "torque"
+      ]
+    },
+    {
+      "id": "unlim-E03-q026",
+      "qNumber": 26,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A motor develops mechanical power $P=400\\,\\text{W}$ at angular speed $\\omega=10\\,\\text{rad/s}$. The torque $T=P/\\omega$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4000$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$40$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$41$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator mach_torque (seed=48500)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "machines",
+        "torque"
+      ]
+    },
+    {
+      "id": "unlim-E03-q027",
+      "qNumber": 27,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A motor develops mechanical power $P=100\\,\\text{W}$ at angular speed $\\omega=25\\,\\text{rad/s}$. The torque $T=P/\\omega$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$2500$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$2$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator mach_torque (seed=48601)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "machines",
+        "torque"
+      ]
+    },
+    {
+      "id": "unlim-E03-q028",
+      "qNumber": 28,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A motor develops mechanical power $P=300\\,\\text{W}$ at angular speed $\\omega=20\\,\\text{rad/s}$. The torque $T=P/\\omega$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$16$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$15$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$6000$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{15}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator mach_torque (seed=48700)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "machines",
+        "torque"
+      ]
+    },
+    {
+      "id": "unlim-E03-q029",
+      "qNumber": 29,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A motor develops mechanical power $P=200\\,\\text{W}$ at angular speed $\\omega=40\\,\\text{rad/s}$. The torque $T=P/\\omega$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$8000$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{5}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator mach_torque (seed=48800)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "machines",
+        "torque"
+      ]
+    },
+    {
+      "id": "unlim-E03-q030",
+      "qNumber": 30,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A motor develops mechanical power $P=100\\,\\text{W}$ at angular speed $\\omega=10\\,\\text{rad/s}$. The torque $T=P/\\omega$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$1000$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$11$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator mach_torque (seed=48901)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "machines",
+        "torque"
+      ]
+    },
+    {
+      "id": "unlim-E03-q031",
+      "qNumber": 31,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A DC motor has supply $V=100\\,\\text{V}$, back-EMF $E_b=80\\,\\text{V}$ and armature resistance $R_a=5\\,\\Omega$. The armature current $I_a=(V-E_b)/R_a$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$100$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$5$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator mach_armature_current (seed=49000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "machines",
+        "current"
+      ]
+    },
+    {
+      "id": "unlim-E03-q032",
+      "qNumber": 32,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A DC motor has supply $V=220\\,\\text{V}$, back-EMF $E_b=180\\,\\text{V}$ and armature resistance $R_a=2\\,\\Omega$. The armature current $I_a=(V-E_b)/R_a$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$80$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$21$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator mach_armature_current (seed=49100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "machines",
+        "current"
+      ]
+    },
+    {
+      "id": "unlim-E03-q033",
+      "qNumber": 33,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A DC motor has supply $V=100\\,\\text{V}$, back-EMF $E_b=150\\,\\text{V}$ and armature resistance $R_a=4\\,\\Omega$. The armature current $I_a=(V-E_b)/R_a$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$- \\frac{23}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$- \\frac{25}{4}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-200$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$- \\frac{25}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator mach_armature_current (seed=49200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "machines",
+        "current"
+      ]
+    },
+    {
+      "id": "unlim-E03-q034",
+      "qNumber": 34,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A DC motor has supply $V=200\\,\\text{V}$, back-EMF $E_b=80\\,\\text{V}$ and armature resistance $R_a=4\\,\\Omega$. The armature current $I_a=(V-E_b)/R_a$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$31$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$15$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$30$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$480$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator mach_armature_current (seed=49300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "machines",
+        "current"
+      ]
+    },
+    {
+      "id": "unlim-E03-q035",
+      "qNumber": 35,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A DC motor has supply $V=200\\,\\text{V}$, back-EMF $E_b=150\\,\\text{V}$ and armature resistance $R_a=2\\,\\Omega$. The armature current $I_a=(V-E_b)/R_a$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{25}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$25$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$100$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$26$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator mach_armature_current (seed=49400)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "machines",
+        "current"
+      ]
+    },
+    {
+      "id": "unlim-E03-q036",
+      "qNumber": 36,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A DC motor has supply $V=220\\,\\text{V}$, back-EMF $E_b=200\\,\\text{V}$ and armature resistance $R_a=5\\,\\Omega$. The armature current $I_a=(V-E_b)/R_a$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$100$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator mach_armature_current (seed=49501)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "machines",
+        "current"
+      ]
+    },
+    {
+      "id": "unlim-E03-q037",
+      "qNumber": 37,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A DC motor has supply $V=100\\,\\text{V}$, back-EMF $E_b=180\\,\\text{V}$ and armature resistance $R_a=2\\,\\Omega$. The armature current $I_a=(V-E_b)/R_a$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-20$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-160$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-40$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-39$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator mach_armature_current (seed=49600)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "machines",
+        "current"
+      ]
+    },
+    {
+      "id": "unlim-E03-q038",
+      "qNumber": 38,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A DC motor has supply $V=220\\,\\text{V}$, back-EMF $E_b=150\\,\\text{V}$ and armature resistance $R_a=4\\,\\Omega$. The armature current $I_a=(V-E_b)/R_a$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{35}{4}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$280$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{35}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{37}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator mach_armature_current (seed=49700)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "machines",
+        "current"
+      ]
+    },
+    {
+      "id": "unlim-E03-q039",
+      "qNumber": 39,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A DC motor has supply $V=200\\,\\text{V}$, back-EMF $E_b=200\\,\\text{V}$ and armature resistance $R_a=4\\,\\Omega$. The armature current $I_a=(V-E_b)/R_a$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-1$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$0$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator mach_armature_current (seed=49800)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "machines",
+        "current"
+      ]
+    },
+    {
+      "id": "unlim-E03-q040",
+      "qNumber": 40,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A DC motor has supply $V=100\\,\\text{V}$, back-EMF $E_b=180\\,\\text{V}$ and armature resistance $R_a=4\\,\\Omega$. The armature current $I_a=(V-E_b)/R_a$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-320$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-20$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-10$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-19$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator mach_armature_current (seed=49900)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "machines",
+        "current"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2086 @@
+{
+  "setId": "unlimited-E08",
+  "sourceType": "unlimited-unit",
+  "setKind": "unlimited-unit",
+  "title": "Unlimited Unit Practice · Digital Electronics",
+  "subjectIds": [
+    "FEEE"
+  ],
+  "unitIds": [
+    "E08"
+  ],
+  "questionCount": 44,
+  "maxTwelfths": 816,
+  "recommendedMinutes": 88,
+  "authoringNote": "Procedurally generated, 100% originally authored, SymPy-verified (44 questions).",
+  "questions": [
+    {
+      "id": "unlim-E08-q001",
+      "qNumber": 1,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E08",
+      "category": 2,
+      "fullTwelfths": 24,
+      "negativeTwelfths": 0,
+      "stemLatex": "For inputs $A=0$, $B=1$ and $C=1$, De Morgan's theorem states $\\overline{A\\cdot B\\cdot C}=\\overline{A}+\\overline{B}+\\overline{C}$. The value of $\\overline{A\\cdot B\\cdot C}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "1",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "0",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$A\\cdot B\\cdot C$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$A+B+C$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dig_demorgan (seed=50000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "digital",
+        "demorgan"
+      ]
+    },
+    {
+      "id": "unlim-E08-q002",
+      "qNumber": 2,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E08",
+      "category": 2,
+      "fullTwelfths": 24,
+      "negativeTwelfths": 0,
+      "stemLatex": "For inputs $A=1$, $B=0$ and $C=0$, De Morgan's theorem states $\\overline{A\\cdot B\\cdot C}=\\overline{A}+\\overline{B}+\\overline{C}$. The value of $\\overline{A\\cdot B\\cdot C}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "0",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$A\\cdot B\\cdot C$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "1",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$A+B+C$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dig_demorgan (seed=50100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "digital",
+        "demorgan"
+      ]
+    },
+    {
+      "id": "unlim-E08-q003",
+      "qNumber": 3,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E08",
+      "category": 2,
+      "fullTwelfths": 24,
+      "negativeTwelfths": 0,
+      "stemLatex": "For inputs $A=1$, $B=1$ and $C=0$, De Morgan's theorem states $\\overline{A\\cdot B\\cdot C}=\\overline{A}+\\overline{B}+\\overline{C}$. The value of $\\overline{A\\cdot B\\cdot C}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$A+B+C$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$A\\cdot B\\cdot C$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "1",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "0",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dig_demorgan (seed=50200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "digital",
+        "demorgan"
+      ]
+    },
+    {
+      "id": "unlim-E08-q004",
+      "qNumber": 4,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E08",
+      "category": 2,
+      "fullTwelfths": 24,
+      "negativeTwelfths": 0,
+      "stemLatex": "For inputs $A=0$, $B=0$ and $C=0$, De Morgan's theorem states $\\overline{A\\cdot B\\cdot C}=\\overline{A}+\\overline{B}+\\overline{C}$. The value of $\\overline{A\\cdot B\\cdot C}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$A\\cdot B\\cdot C$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "0",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "1",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$A+B+C$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dig_demorgan (seed=50300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "digital",
+        "demorgan"
+      ]
+    },
+    {
+      "id": "unlim-E08-q005",
+      "qNumber": 5,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E08",
+      "category": 2,
+      "fullTwelfths": 24,
+      "negativeTwelfths": 0,
+      "stemLatex": "For inputs $A=0$, $B=1$ and $C=0$, De Morgan's theorem states $\\overline{A\\cdot B\\cdot C}=\\overline{A}+\\overline{B}+\\overline{C}$. The value of $\\overline{A\\cdot B\\cdot C}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "1",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$A+B+C$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "0",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$A\\cdot B\\cdot C$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dig_demorgan (seed=50401)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "digital",
+        "demorgan"
+      ]
+    },
+    {
+      "id": "unlim-E08-q006",
+      "qNumber": 6,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E08",
+      "category": 2,
+      "fullTwelfths": 24,
+      "negativeTwelfths": 0,
+      "stemLatex": "For inputs $A=1$, $B=1$ and $C=1$, De Morgan's theorem states $\\overline{A\\cdot B\\cdot C}=\\overline{A}+\\overline{B}+\\overline{C}$. The value of $\\overline{A\\cdot B\\cdot C}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$A+B+C$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$A\\cdot B\\cdot C$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "1",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "0",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dig_demorgan (seed=50505)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "digital",
+        "demorgan"
+      ]
+    },
+    {
+      "id": "unlim-E08-q007",
+      "qNumber": 7,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E08",
+      "category": 2,
+      "fullTwelfths": 24,
+      "negativeTwelfths": 0,
+      "stemLatex": "For inputs $A=0$, $B=0$ and $C=1$, De Morgan's theorem states $\\overline{A\\cdot B\\cdot C}=\\overline{A}+\\overline{B}+\\overline{C}$. The value of $\\overline{A\\cdot B\\cdot C}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "1",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$A\\cdot B\\cdot C$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$A+B+C$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "0",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dig_demorgan (seed=50601)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "digital",
+        "demorgan"
+      ]
+    },
+    {
+      "id": "unlim-E08-q008",
+      "qNumber": 8,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E08",
+      "category": 2,
+      "fullTwelfths": 24,
+      "negativeTwelfths": 0,
+      "stemLatex": "For inputs $A=1$, $B=0$ and $C=1$, De Morgan's theorem states $\\overline{A\\cdot B\\cdot C}=\\overline{A}+\\overline{B}+\\overline{C}$. The value of $\\overline{A\\cdot B\\cdot C}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$A\\cdot B\\cdot C$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$A+B+C$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "0",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "1",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dig_demorgan (seed=50713)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "digital",
+        "demorgan"
+      ]
+    },
+    {
+      "id": "unlim-E08-q009",
+      "qNumber": 9,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E08",
+      "category": 2,
+      "fullTwelfths": 24,
+      "negativeTwelfths": 0,
+      "stemLatex": "A 3-input AND gate has inputs $A=1$, $B=1$ and $C=1$. The output $A\\cdot B\\cdot C$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\overline{A}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "1",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "0",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$A+B+C$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dig_and_gate (seed=51000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "digital",
+        "and"
+      ]
+    },
+    {
+      "id": "unlim-E08-q010",
+      "qNumber": 10,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E08",
+      "category": 2,
+      "fullTwelfths": 24,
+      "negativeTwelfths": 0,
+      "stemLatex": "A 3-input AND gate has inputs $A=0$, $B=0$ and $C=1$. The output $A\\cdot B\\cdot C$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$A+B+C$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "0",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\overline{A}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "1",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dig_and_gate (seed=51100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "digital",
+        "and"
+      ]
+    },
+    {
+      "id": "unlim-E08-q011",
+      "qNumber": 11,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E08",
+      "category": 2,
+      "fullTwelfths": 24,
+      "negativeTwelfths": 0,
+      "stemLatex": "A 3-input AND gate has inputs $A=1$, $B=0$ and $C=1$. The output $A\\cdot B\\cdot C$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$A+B+C$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\overline{A}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "1",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "0",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dig_and_gate (seed=51201)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "digital",
+        "and"
+      ]
+    },
+    {
+      "id": "unlim-E08-q012",
+      "qNumber": 12,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E08",
+      "category": 2,
+      "fullTwelfths": 24,
+      "negativeTwelfths": 0,
+      "stemLatex": "A 3-input AND gate has inputs $A=0$, $B=1$ and $C=1$. The output $A\\cdot B\\cdot C$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$A+B+C$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "0",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\overline{A}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "1",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dig_and_gate (seed=51302)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "digital",
+        "and"
+      ]
+    },
+    {
+      "id": "unlim-E08-q013",
+      "qNumber": 13,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E08",
+      "category": 2,
+      "fullTwelfths": 24,
+      "negativeTwelfths": 0,
+      "stemLatex": "A 3-input AND gate has inputs $A=0$, $B=1$ and $C=0$. The output $A\\cdot B\\cdot C$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$A+B+C$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "0",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "1",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\overline{A}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dig_and_gate (seed=51400)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "digital",
+        "and"
+      ]
+    },
+    {
+      "id": "unlim-E08-q014",
+      "qNumber": 14,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E08",
+      "category": 2,
+      "fullTwelfths": 24,
+      "negativeTwelfths": 0,
+      "stemLatex": "A 3-input AND gate has inputs $A=1$, $B=1$ and $C=0$. The output $A\\cdot B\\cdot C$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "1",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\overline{A}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$A+B+C$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "0",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dig_and_gate (seed=51500)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "digital",
+        "and"
+      ]
+    },
+    {
+      "id": "unlim-E08-q015",
+      "qNumber": 15,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E08",
+      "category": 2,
+      "fullTwelfths": 24,
+      "negativeTwelfths": 0,
+      "stemLatex": "A 3-input AND gate has inputs $A=1$, $B=0$ and $C=0$. The output $A\\cdot B\\cdot C$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$A+B+C$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "0",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\overline{A}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "1",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dig_and_gate (seed=51600)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "digital",
+        "and"
+      ]
+    },
+    {
+      "id": "unlim-E08-q016",
+      "qNumber": 16,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E08",
+      "category": 2,
+      "fullTwelfths": 24,
+      "negativeTwelfths": 0,
+      "stemLatex": "A 3-input AND gate has inputs $A=0$, $B=0$ and $C=0$. The output $A\\cdot B\\cdot C$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$A+B+C$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "0",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\overline{A}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "1",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dig_and_gate (seed=51702)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "digital",
+        "and"
+      ]
+    },
+    {
+      "id": "unlim-E08-q017",
+      "qNumber": 17,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E08",
+      "category": 2,
+      "fullTwelfths": 24,
+      "negativeTwelfths": 0,
+      "stemLatex": "A 3-input OR gate has inputs $A=1$, $B=0$ and $C=1$. The output $A+B+C$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\overline{A+B+C}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "0",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$A\\cdot B\\cdot C$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "1",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dig_or_gate (seed=52000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "digital",
+        "or"
+      ]
+    },
+    {
+      "id": "unlim-E08-q018",
+      "qNumber": 18,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E08",
+      "category": 2,
+      "fullTwelfths": 24,
+      "negativeTwelfths": 0,
+      "stemLatex": "A 3-input OR gate has inputs $A=1$, $B=0$ and $C=0$. The output $A+B+C$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$A\\cdot B\\cdot C$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "1",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "0",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\overline{A+B+C}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dig_or_gate (seed=52100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "digital",
+        "or"
+      ]
+    },
+    {
+      "id": "unlim-E08-q019",
+      "qNumber": 19,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E08",
+      "category": 2,
+      "fullTwelfths": 24,
+      "negativeTwelfths": 0,
+      "stemLatex": "A 3-input OR gate has inputs $A=0$, $B=1$ and $C=1$. The output $A+B+C$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "1",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$A\\cdot B\\cdot C$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "0",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\overline{A+B+C}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dig_or_gate (seed=52200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "digital",
+        "or"
+      ]
+    },
+    {
+      "id": "unlim-E08-q020",
+      "qNumber": 20,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E08",
+      "category": 2,
+      "fullTwelfths": 24,
+      "negativeTwelfths": 0,
+      "stemLatex": "A 3-input OR gate has inputs $A=1$, $B=1$ and $C=1$. The output $A+B+C$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\overline{A+B+C}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$A\\cdot B\\cdot C$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "0",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "1",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dig_or_gate (seed=52301)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "digital",
+        "or"
+      ]
+    },
+    {
+      "id": "unlim-E08-q021",
+      "qNumber": 21,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E08",
+      "category": 2,
+      "fullTwelfths": 24,
+      "negativeTwelfths": 0,
+      "stemLatex": "A 3-input OR gate has inputs $A=0$, $B=0$ and $C=1$. The output $A+B+C$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$A\\cdot B\\cdot C$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "1",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "0",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\overline{A+B+C}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dig_or_gate (seed=52404)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "digital",
+        "or"
+      ]
+    },
+    {
+      "id": "unlim-E08-q022",
+      "qNumber": 22,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E08",
+      "category": 2,
+      "fullTwelfths": 24,
+      "negativeTwelfths": 0,
+      "stemLatex": "A 3-input OR gate has inputs $A=1$, $B=1$ and $C=0$. The output $A+B+C$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "1",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "0",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$A\\cdot B\\cdot C$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\overline{A+B+C}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dig_or_gate (seed=52500)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "digital",
+        "or"
+      ]
+    },
+    {
+      "id": "unlim-E08-q023",
+      "qNumber": 23,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E08",
+      "category": 2,
+      "fullTwelfths": 24,
+      "negativeTwelfths": 0,
+      "stemLatex": "A 3-input OR gate has inputs $A=0$, $B=1$ and $C=0$. The output $A+B+C$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "1",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$A\\cdot B\\cdot C$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\overline{A+B+C}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "0",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dig_or_gate (seed=52616)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "digital",
+        "or"
+      ]
+    },
+    {
+      "id": "unlim-E08-q024",
+      "qNumber": 24,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E08",
+      "category": 2,
+      "fullTwelfths": 24,
+      "negativeTwelfths": 0,
+      "stemLatex": "A 3-input OR gate has inputs $A=0$, $B=0$ and $C=0$. The output $A+B+C$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$A\\cdot B\\cdot C$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\overline{A+B+C}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "0",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "1",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dig_or_gate (seed=52700)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "digital",
+        "or"
+      ]
+    },
+    {
+      "id": "unlim-E08-q025",
+      "qNumber": 25,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A Boolean function has $=8$ input variables. The number of rows in its truth table is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$128$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$256$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$257$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$16$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dig_truth_rows (seed=53000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "digital",
+        "truth-table"
+      ]
+    },
+    {
+      "id": "unlim-E08-q026",
+      "qNumber": 26,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A Boolean function has $=2$ input variables. The number of rows in its truth table is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$5$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dig_truth_rows (seed=53100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "digital",
+        "truth-table"
+      ]
+    },
+    {
+      "id": "unlim-E08-q027",
+      "qNumber": 27,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A Boolean function has $=3$ input variables. The number of rows in its truth table is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$9$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dig_truth_rows (seed=53201)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "digital",
+        "truth-table"
+      ]
+    },
+    {
+      "id": "unlim-E08-q028",
+      "qNumber": 28,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A Boolean function has $=6$ input variables. The number of rows in its truth table is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$64$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$12$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$65$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$32$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dig_truth_rows (seed=53300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "digital",
+        "truth-table"
+      ]
+    },
+    {
+      "id": "unlim-E08-q029",
+      "qNumber": 29,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A Boolean function has $=9$ input variables. The number of rows in its truth table is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$512$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$256$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$18$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$513$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dig_truth_rows (seed=53400)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "digital",
+        "truth-table"
+      ]
+    },
+    {
+      "id": "unlim-E08-q030",
+      "qNumber": 30,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A Boolean function has $=11$ input variables. The number of rows in its truth table is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$2049$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$1024$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$22$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$2048$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dig_truth_rows (seed=53501)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "digital",
+        "truth-table"
+      ]
+    },
+    {
+      "id": "unlim-E08-q031",
+      "qNumber": 31,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A Boolean function has $=4$ input variables. The number of rows in its truth table is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$17$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$15$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$18$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$16$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dig_truth_rows (seed=53600)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "digital",
+        "truth-table"
+      ]
+    },
+    {
+      "id": "unlim-E08-q032",
+      "qNumber": 32,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A Boolean function has $=5$ input variables. The number of rows in its truth table is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$32$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$33$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$16$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$10$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dig_truth_rows (seed=53701)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "digital",
+        "truth-table"
+      ]
+    },
+    {
+      "id": "unlim-E08-q033",
+      "qNumber": 33,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A Boolean function has $=7$ input variables. The number of rows in its truth table is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$129$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$14$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$128$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$64$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dig_truth_rows (seed=53802)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "digital",
+        "truth-table"
+      ]
+    },
+    {
+      "id": "unlim-E08-q034",
+      "qNumber": 34,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A Boolean function has $=10$ input variables. The number of rows in its truth table is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$1024$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$512$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$1025$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dig_truth_rows (seed=53904)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "digital",
+        "truth-table"
+      ]
+    },
+    {
+      "id": "unlim-E08-q035",
+      "qNumber": 35,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A Boolean function of $=10$ variables has a sum-of-products form. The maximum number of minterms in its truth table is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1024$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$1025$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$512$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dig_minterms (seed=54000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "digital",
+        "minterms"
+      ]
+    },
+    {
+      "id": "unlim-E08-q036",
+      "qNumber": 36,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A Boolean function of $=8$ variables has a sum-of-products form. The maximum number of minterms in its truth table is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$128$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$257$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$256$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$16$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dig_minterms (seed=54100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "digital",
+        "minterms"
+      ]
+    },
+    {
+      "id": "unlim-E08-q037",
+      "qNumber": 37,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A Boolean function of $=7$ variables has a sum-of-products form. The maximum number of minterms in its truth table is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$129$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$128$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$64$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$14$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dig_minterms (seed=54202)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "digital",
+        "minterms"
+      ]
+    },
+    {
+      "id": "unlim-E08-q038",
+      "qNumber": 38,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A Boolean function of $=9$ variables has a sum-of-products form. The maximum number of minterms in its truth table is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$512$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$513$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$18$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$256$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dig_minterms (seed=54300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "digital",
+        "minterms"
+      ]
+    },
+    {
+      "id": "unlim-E08-q039",
+      "qNumber": 39,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A Boolean function of $=4$ variables has a sum-of-products form. The maximum number of minterms in its truth table is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$17$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$16$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$18$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$15$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dig_minterms (seed=54400)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "digital",
+        "minterms"
+      ]
+    },
+    {
+      "id": "unlim-E08-q040",
+      "qNumber": 40,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A Boolean function of $=6$ variables has a sum-of-products form. The maximum number of minterms in its truth table is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$32$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$12$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$64$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$65$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dig_minterms (seed=54501)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "digital",
+        "minterms"
+      ]
+    },
+    {
+      "id": "unlim-E08-q041",
+      "qNumber": 41,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A Boolean function of $=2$ variables has a sum-of-products form. The maximum number of minterms in its truth table is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$5$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dig_minterms (seed=54600)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "digital",
+        "minterms"
+      ]
+    },
+    {
+      "id": "unlim-E08-q042",
+      "qNumber": 42,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A Boolean function of $=3$ variables has a sum-of-products form. The maximum number of minterms in its truth table is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$9$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$8$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dig_minterms (seed=54700)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "digital",
+        "minterms"
+      ]
+    },
+    {
+      "id": "unlim-E08-q043",
+      "qNumber": 43,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A Boolean function of $=5$ variables has a sum-of-products form. The maximum number of minterms in its truth table is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$33$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$32$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$16$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$10$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dig_minterms (seed=54805)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "digital",
+        "minterms"
+      ]
+    },
+    {
+      "id": "unlim-E08-q044",
+      "qNumber": 44,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A Boolean function of $=11$ variables has a sum-of-products form. The maximum number of minterms in its truth table is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$2048$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$22$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$2049$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$1024$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dig_minterms (seed=54902)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "digital",
+        "minterms"
+      ]
+    }
+  ]
+}
