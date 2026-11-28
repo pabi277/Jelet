@@ -63,7 +63,7 @@ class P02Displacement(BaseGenerator):
                 "conceptSummary": "$s=ut+\\dfrac{1}{2}at^2$.",
                 "steps": [
                     {"stepNumber": 1, "title": "Apply s = ut + at²/2",
-                     "bodyLatex": f"$s = {u}\cdot{t} + \frac{{a\cdot t^2}}{{2}} = {latex_expr(s)}\,\\text{{m}}$."},
+                     "bodyLatex": f"$s = {u}\cdot{t} + \\frac{{a\cdot t^2}}{{2}} = {latex_expr(s)}\,\\text{{m}}$."},
                 ],
                 "verification_note": f"sympy: s = u*t + a*t^2/2 = {s}.",
             },

@@ -91,7 +91,7 @@ class P13CriticalAngle(BaseGenerator):
                 "conceptSummary": "$\\theta_c=\\arcsin\\left(\\dfrac{1}{n}\\right)$.",
                 "steps": [
                     {"stepNumber": 1, "title": "Apply θc = arcsin(1/n)",
-                     "bodyLatex": f"$\\theta_c = \\arcsin\\left(\\frac{{1}}{{{n}}}\right) = {latex_expr(theta)}$."},
+                     "bodyLatex": f"$\\theta_c = \\arcsin\\left(\\frac{{1}}{{{n}}}\\right) = {latex_expr(theta)}$."},
                 ],
                 "verification_note": f"sympy: theta_c = asin(1/n) = {theta}.",
             },

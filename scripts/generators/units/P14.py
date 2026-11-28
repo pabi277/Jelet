@@ -93,7 +93,7 @@ class P14LensMaker(BaseGenerator):
                 "conceptSummary": "$\\dfrac{1}{f}=(n-1)\\left(\\dfrac{1}{R_1}-\\dfrac{1}{R_2}\\right)$.",
                 "steps": [
                     {"stepNumber": 1, "title": "Apply lens-maker formula",
-                     "bodyLatex": f"$\\frac{{1}}{{f}} = ({latex_expr(n)}-1)\\left(\\frac{{1}}{{{R1}}}-\\frac{{1}}{{{R2}}}\right) = {latex_expr(invf)}$, so $f={latex_expr(f)}$."},
+                     "bodyLatex": f"$\\frac{{1}}{{f}} = ({latex_expr(n)}-1)\\left(\\frac{{1}}{{{R1}}}-\\frac{{1}}{{{R2}}}\\right) = {latex_expr(invf)}$, so $f={latex_expr(f)}$."},
                 ],
                 "verification_note": f"sympy: 1/f = (n-1)(1/R1-1/R2) = {invf}; f = {f}.",
             },

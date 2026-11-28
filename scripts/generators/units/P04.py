@@ -63,7 +63,7 @@ class P04KineticEnergy(BaseGenerator):
                 "conceptSummary": "$KE=\\dfrac{1}{2}mv^2$.",
                 "steps": [
                     {"stepNumber": 1, "title": "Apply KE = mv²/2",
-                     "bodyLatex": f"$KE = \frac{{m\cdot v^2}}{{2}} = {latex_expr(KE)}\,\\text{{J}}$."},
+                     "bodyLatex": f"$KE = \\frac{{m\cdot v^2}}{{2}} = {latex_expr(KE)}\,\\text{{J}}$."},
                 ],
                 "verification_note": f"sympy: KE = m*v^2/2 = {KE}.",
             },
