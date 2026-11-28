@@ -48,8 +48,8 @@
  */
 
 export const APP_VERSION = "3.0.0";
-export const APP_BUILD = "2026-11-26-a1";
-export const APP_SW_VERSION = "jelet-v3-sw-31";
+export const APP_BUILD = "2026-11-28-6690403";
+export const APP_SW_VERSION = "jelet-v3-sw-32";
 
 const RELOAD_GUARD_KEY = "jelet_last_reload_build";
 const CHECK_INTERVAL_MS = 30 * 60 * 1000; // 30 minutes

@@ -170,7 +170,10 @@
 /* Segmented toggle (Independent vs With assistance) */
 .segmented {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  /* auto-fit so the control never wraps into a broken 2-row pill when a
+     3-option variant (e.g. Unlimited mode) is used — one row, N equal columns */
+  grid-template-columns: repeat(auto-fit, minmax(0, 1fr));
+  min-height: var(--tap-min);
   gap: var(--space-2xs);
   background: var(--bg-surface-subtle);
   border-radius: var(--radius-pill);
@@ -185,6 +188,7 @@
   font: inherit;
   font-weight: var(--fw-semibold);
   cursor: pointer;
+  min-width: 0;
 }
 .segmented__opt.is-active {
   background: var(--bg-surface);
@@ -2562,7 +2566,8 @@
   min-width: 190px;
 }
 .segmented--compact .segmented__opt {
-  min-height: 36px;
+  /* keep the full 48px tap target even in the compact variant (Phase 16) */
+  min-height: var(--tap-min);
   padding: 0 var(--space-s);
   font-size: var(--fs-caption);
 }

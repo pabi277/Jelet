@@ -22,7 +22,7 @@ import {
   getQuestionIndex,
   loadSolutionForQuestion,
 } from "../core/data-loader.js";
-import { rephraseStem } from "../core/ai-twist.js";
+import { rephraseStem, isAiTwistAvailable } from "../core/ai-twist.js";
 import { renderLatex, escapeHtml } from "../core/math.js";
 import {
   scoreQuestion,
@@ -112,14 +112,49 @@ export async function renderPracticeArena(main, query) {
   const allPyqs = papers.flatMap((p) => p.questions);
   const pyqById = new Map(allPyqs.map((q) => [q.id, q]));
   const unitById = new Map(allUnits.map((u) => [u.unitId, u]));
-  const allPracticeQs = practiceSets.flatMap((s) => s.questions || []);
+  // Keep curated-practice and unlimited-unit strictly separate (docs/phases/phase-16/plan.md item 4).
+  const curatedPracticeQs = practiceSets
+    .filter((s) => s.sourceType === "curated-practice")
+    .flatMap((s) => s.questions || []);
+  const unlimitedPracticeQs = practiceSets
+    .filter((s) => s.sourceType === "unlimited-unit")
+    .flatMap((s) => s.questions || []);
+  const allPracticeQs = [...curatedPracticeQs, ...unlimitedPracticeQs];
   const allQuestionsMap = new Map([...allPyqs, ...allPracticeQs].map((q) => [q.id, q]));
 
   // Phase 16 — map the Phase-15 unlimited-unit packs by their unit id
   const unlimitedSets = practiceSets.filter((s) => s.sourceType === "unlimited-unit");
+  const curatedSets = practiceSets.filter((s) => s.sourceType === "curated-practice");
   const unitToUnlimitedSet = new Map();
   for (const s of unlimitedSets) {
     for (const uid of s.unitIds || []) unitToUnlimitedSet.set(uid, s);
+  }
+
+  /**
+   * Deterministic seeded PRNG (mulberry32) — gives the WBJEE-JEE Twist variant
+   * a genuinely different draw each launch. Rotating the pool array before an
+   * order-independent sample is a no-op (same distribution as Standard), so we
+   * reseed the RNG instead (docs/phases/phase-16/plan.md item 3).
+   */
+  function mulberry32(seed) {
+    let a = seed >>> 0;
+    return function () {
+      a |= 0;
+      a = (a + 0x6d2b79f5) | 0;
+      let t = Math.imul(a ^ (a >>> 15), 1 | a);
+      t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+    };
+  }
+
+  /** The verified unlimited-unit pool for the currently selected unit (or ALL). */
+  function getUnlimitedPool(unit = unlimitedUnit) {
+    const src = unit === "ALL" ? unlimitedSets : [unitToUnlimitedSet.get(unit)];
+    const pool = [];
+    for (const s of src) {
+      if (s) pool.push(...(s.questions || []));
+    }
+    return pool.filter((q) => !isVoidedQuestion(q));
   }
 
   function getEffectiveRouting() {
@@ -130,7 +165,7 @@ export async function renderPracticeArena(main, query) {
 
   function getSourcePool() {
     if (sourceFilter === "official-pyq") return allPyqs;
-    if (sourceFilter === "curated-practice") return allPracticeQs;
+    if (sourceFilter === "curated-practice") return curatedPracticeQs;
     return [...allPyqs, ...allPracticeQs];
   }
 
@@ -221,7 +256,7 @@ export async function renderPracticeArena(main, query) {
     row.innerHTML = "";
     const chips = [
       { id: "official-pyq", label: `Official PYQs (${allPyqs.length})` },
-      { id: "curated-practice", label: `Practice Sets (${allPracticeQs.length})` },
+      { id: "curated-practice", label: `Practice Sets (${curatedPracticeQs.length})` },
       { id: "combined", label: "Combined" },
     ];
     for (const c of chips) {
@@ -275,32 +310,38 @@ export async function renderPracticeArena(main, query) {
   }
 
   async function launchUnlimitedPractice() {
-    // Build the verified pool from the Phase-15 unlimited-unit banks.
-    // Twists only reseed/reorder the SAME SymPy-verified bank — key.correct and
-    // sourceType are never altered (AGENTS §4.3 Ground-Truth Lock).
-    let pool = [];
+    // Build the verified pool from the Phase-15 unlimited-unit banks for the
+    // currently selected unit (or ALL). Twists only reseed/reorder the SAME
+    // SymPy-verified bank — key.correct and sourceType are never altered
+    // (AGENTS §4.3 Ground-Truth Lock).
     const labelUnit = unlimitedUnit === "ALL" ? "All Units" : unlimitedUnit;
-    if (unlimitedMode === "mixed" || unlimitedUnit === "ALL") {
-      for (const s of unlimitedSets) pool.push(...(s.questions || []));
-    } else {
-      const s = unitToUnlimitedSet.get(unlimitedUnit);
-      if (s) pool.push(...(s.questions || []));
-    }
-    pool = pool.filter((q) => !isVoidedQuestion(q));
+    const pool = getUnlimitedPool(unlimitedUnit);
     if (!pool.length) {
       showToast("No unlimited-unit questions available for this selection.");
       return;
     }
-    // WBJEE-JEE Twist: rotate the verified bank for a different subset/order.
-    if (unlimitedMode === "twist") {
-      const offset = 7;
-      pool = [...pool.slice(offset), ...pool.slice(0, offset)];
-    }
-    const sampled = samplePracticeQuestions(pool, unlimitedBatch, {
+
+    // Three genuinely distinct variants (docs/phases/phase-16/plan.md item 3):
+    //  - Standard: default routing-strategy sample of the selected bank.
+    //  - WBJEE-JEE Twist: same bank, but a seeded PRNG draw so the subset/order
+    //    is genuinely different each launch (not a no-op array rotation).
+    //  - Mixed: honors the selected unit, then a uniform balanced shuffle so the
+    //    sample "mixes" across the bank rather than being adaptively weighted.
+    const sampleOpts = {
       strategy: routingStrategy,
       mode,
       questionStats: snapshot.questionStats,
-    });
+    };
+    if (unlimitedMode === "twist") {
+      // Fresh twist seed each launch → distinct draw from Standard.
+      sampleOpts.rng = mulberry32((Date.now() ^ 0x9e3779b9) >>> 0);
+    } else if (unlimitedMode === "mixed") {
+      // Mixed honors the selected unit (pool already scoped) and mixes via a
+      // uniform shuffle regardless of the adaptive routing strategy.
+      sampleOpts.strategy = "balanced";
+      sampleOpts.rng = mulberry32((Date.now() ^ 0x1234567) >>> 0);
+    }
+    const sampled = samplePracticeQuestions(pool, unlimitedBatch, sampleOpts);
     const modeLabel =
       unlimitedMode === "standard"
         ? "Standard"
@@ -360,6 +401,9 @@ export async function renderPracticeArena(main, query) {
         (n, s) => n + (s.questions || []).length,
         0
       );
+      // Launch-button count reflects the ACTIVE filtered pool (selected unit or
+      // ALL), not the grand total — so the label matches what will be sampled.
+      const activeUnlimitedCount = getUnlimitedPool().length;
       const unitsForUnlimited = unitOptions
         .map((uid) => {
           const u = unitById.get(uid);
@@ -368,7 +412,10 @@ export async function renderPracticeArena(main, query) {
         })
         .join("");
 
-      const aiTwistAvailable = true; // shown only as a note; gated at launch by vault
+      // BYOK governance (docs/phases/phase-16/plan.md item 2): AI Twist is only
+      // truly available when an unlocked vault key exists and the user has
+      // accepted the current AI welcome. Otherwise the checkbox is disabled.
+      const aiTwistAvailable = isAiTwistAvailable();
       const unlimitedCard = el(`
         <div class="card stack-s">
           <button type="button" class="mode-card-btn" id="toggleUnlimitedPanel">
@@ -401,28 +448,33 @@ export async function renderPracticeArena(main, query) {
             <div class="cluster-xs" style="margin-top:var(--space-xs);flex-wrap:wrap">
               <span class="form-label">Mode</span>
               <div class="segmented segmented--compact" id="unlimitedModeToggle" role="tablist" aria-label="Unlimited practice mode">
-                <button type="button" class="segmented__opt ${unlimitedMode === "standard" ? "is-active" : ""}" data-mode="standard">Standard</button>
-                <button type="button" class="segmented__opt ${unlimitedMode === "twist" ? "is-active" : ""}" data-mode="twist">WBJEE-JEE Twist</button>
-                <button type="button" class="segmented__opt ${unlimitedMode === "mixed" ? "is-active" : ""}" data-mode="mixed">Mixed</button>
+                <button type="button" class="segmented__opt ${unlimitedMode === "standard" ? "is-active" : ""}" role="tab" aria-selected="${unlimitedMode === "standard" ? "true" : "false"}" data-mode="standard">Standard</button>
+                <button type="button" class="segmented__opt ${unlimitedMode === "twist" ? "is-active" : ""}" role="tab" aria-selected="${unlimitedMode === "twist" ? "true" : "false"}" data-mode="twist">WBJEE-JEE Twist</button>
+                <button type="button" class="segmented__opt ${unlimitedMode === "mixed" ? "is-active" : ""}" role="tab" aria-selected="${unlimitedMode === "mixed" ? "true" : "false"}" data-mode="mixed">Mixed</button>
               </div>
             </div>
             <label class="form-field" style="margin-top:var(--space-xs)">
               <span class="form-label" style="display:flex;align-items:center;gap:var(--space-xs)">
-                <input type="checkbox" id="unlimitedAiTwistChk" ${unlimitedAiTwist ? "checked" : ""} style="width:auto" />
+                <input type="checkbox" id="unlimitedAiTwistChk" ${unlimitedAiTwist && aiTwistAvailable ? "checked" : ""} ${aiTwistAvailable ? "" : "disabled"} title="${aiTwistAvailable ? "Requires an unlocked BYOK vault key" : "Add a saved BYOK API key and accept the AI welcome to enable AI Twist"}" style="width:auto" />
                 BYOK AI Twist (rephrase stem, ground-locked)
               </span>
             </label>
             <p class="card__meta" id="unlimitedAiTwistNote"></p>
             <button type="button" class="btn btn--primary btn--block" id="launchUnlimitedBtn" style="margin-top:var(--space-xs)">
-              ${icon("icon-play")} Start Unlimited Practice (${Math.min(unlimitedBatch, totalUnlimitedQs)} Qs)
+              ${icon("icon-play")} Start Unlimited Practice (${Math.min(unlimitedBatch, activeUnlimitedCount)} Qs)
             </button>
           </div>
         </div>
       `);
 
-      // AI-Twist availability note (requires a configured BYOK vault)
+      // AI-Twist availability note (requires an unlocked BYOK vault)
       const aiNote = $(`#unlimitedAiTwistNote`, unlimitedCard);
-      if (unlimitedAiTwist) {
+      if (!aiTwistAvailable) {
+        // No unlocked key or welcome not accepted → gate off with an explanation.
+        if (unlimitedAiTwist) unlimitedAiTwist = false; // never claim AI is on without a key
+        aiNote.textContent =
+          "AI Twist is disabled: add a saved BYOK API key in the AI Vault and accept the AI welcome to rephrase stems (verified key is never altered).";
+      } else if (unlimitedAiTwist) {
         aiNote.textContent =
           "AI Twist is on: stems are rephrased by your BYOK model with the verified answer locked. Fallback to the original stem if the model is unavailable.";
       } else {
@@ -592,7 +644,9 @@ export async function renderPracticeArena(main, query) {
     });
     slot.appendChild(cat2Card);
 
-    // 3. Extra Practice Question Sets (`_data/practice-sets/`)
+    // 3. Extra Practice Question Sets (`_data/practice-sets/`, curated-practice only)
+    //    Unlimited-unit banks are listed separately in the ∞ card above — never
+    //    conflated with curated Booster / Mock packs (docs/phases/phase-16/plan.md item 4).
     const setsCard = el(`
       <div class="card stack-s">
         <button type="button" class="mode-card-btn" id="toggleSetsPanel">
@@ -600,8 +654,8 @@ export async function renderPracticeArena(main, query) {
           <span class="mode-card-btn__body">
             <span class="mode-card-btn__title">Extra Practice Question Sets</span>
             <span class="mode-card-btn__desc">${
-              practiceSets.length
-                ? `${practiceSets.length} curated Booster / Mock pack(s) ready`
+              curatedSets.length
+                ? `${curatedSets.length} curated Booster / Mock pack(s) ready`
                 : "Drop-in Unit Boosters & JU Ranker Mocks (kept separate from Official PYQs)"
             }</span>
           </span>
@@ -609,8 +663,8 @@ export async function renderPracticeArena(main, query) {
         </button>
         <div class="mode-config" ${expandedPanel === "sets" ? "" : "hidden"}>
           ${
-            practiceSets.length
-              ? practiceSets
+            curatedSets.length
+              ? curatedSets
                   .map(
                     (ps) => `
                   <div class="row-between" style="padding:var(--space-xs) 0;border-bottom:1px solid var(--border-subtle)">
@@ -622,7 +676,7 @@ export async function renderPracticeArena(main, query) {
                   </div>`
                   )
                   .join("")
-              : `<p class="card__meta">Currently 0 extra packs installed in <span class="mono">_data/practice-sets/</span>. Your <strong>Official PYQs Practiced (/400)</strong> counter remains 100% reserved for genuine WBJEEB papers (2022–2025); any future JSON pack added to <span class="mono">manifest.practiceSets[]</span> appears here automatically.</p>`
+              : `<p class="card__meta">Currently 0 curated packs installed in <span class="mono">_data/practice-sets/</span>. Your <strong>Official PYQs Practiced (/400)</strong> counter remains 100% reserved for genuine WBJEEB papers (2022–2025); any future curated JSON pack added to <span class="mono">manifest.practiceSets[]</span> appears here automatically. Unlimited-unit banks appear in the ∞ card above.</p>`
           }
         </div>
       </div>
@@ -633,7 +687,7 @@ export async function renderPracticeArena(main, query) {
     });
     setsCard.querySelectorAll(".js-start-pset").forEach((btn) => {
       btn.addEventListener("click", () => {
-        const ps = practiceSets.find((x) => x.setId === btn.dataset.set);
+        const ps = curatedSets.find((x) => x.setId === btn.dataset.set);
         if (ps) {
           startPracticeSession({
             kind: "practice-set",
@@ -945,17 +999,36 @@ export async function renderPracticeRunner(main, sessionId, { openAiTutor } = {}
   let submitting = false; // double-submit guard for Finish & Score
 
   // Phase 16 — AI Twist: display-only stem rephrase (key/options never altered).
-  const aiTwistEnabled = Boolean(session.aiTwist);
+  const aiTwistEnabled = Boolean(session.aiTwist) && isAiTwistAvailable();
   const rephraseCache = new Map(); // qId -> { text: string|null, done: boolean }
+  // Abort any in-flight rephrase when a new one starts (or on navigation).
+  let rephraseAbort = null;
 
   async function ensureRephrase(q) {
     if (!aiTwistEnabled || !q) return;
     if (rephraseCache.has(q.id)) return; // already requested
     // Mark loading, then fire the governed rephrase request in the background.
     rephraseCache.set(q.id, { text: null, done: false });
-    const sol = await loadSolutionForQuestion(q);
-    const rephrased = await rephraseStem(q, sol);
+    // Stop Independent-mode solution preloading: in Independent mode we do NOT
+    // load the worked solution into the session (it would leak the answer); the
+    // rephrase is grounded only on the question itself. Assisted mode may preload.
+    let solution = null;
+    if (isSessionAssisted) {
+      try {
+        solution = await loadSolutionForQuestion(q);
+      } catch {
+        solution = null;
+      }
+    }
+    // Abort any previous in-flight request before starting a new one.
+    if (rephraseAbort) rephraseAbort.abort();
+    rephraseAbort = new AbortController();
+    const rephrased = await rephraseStem(q, solution, { signal: rephraseAbort.signal });
     rephraseCache.set(q.id, { text: rephrased, done: true });
+    if (!rephrased) {
+      // Fallback: the model returned nothing usable — keep the original stem.
+      showToast("AI Twist unavailable — showing the original stem.");
+    }
     // If the user is still on this question, refresh the stem display.
     if (questions[currentIndex] && questions[currentIndex].id === q.id) {
       refreshRephraseDisplay(q);

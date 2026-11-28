@@ -16,18 +16,33 @@ import {
   buildGroundTruthSystemPrompt,
   buildAiRequestPayload,
   withAiRequestKey,
+  WELCOME_VERSION,
 } from "./ai-vault.js";
 import { sendGovernedAiRequest } from "./ai-governor-runtime.js";
 
-/** True when a BYOK vault with an API key is configured. */
+/**
+ * True when a BYOK vault with an unlocked API key is configured AND the user has
+ * accepted the current "Before you ask" welcome version (AGENTS §4.3).
+ */
 export function isAiTwistAvailable() {
   try {
     const vault = readAiVault();
-    return Boolean(vault && vault.apiKey && String(vault.apiKey).trim());
+    if (!vault || !vault.apiKey || !String(vault.apiKey).trim()) return false;
+    if (vault.keyLocked) return false;
+    if (Number(vault.acceptedWelcomeVersion || 0) < WELCOME_VERSION) return false;
+    return true;
   } catch {
     return false;
   }
 }
+
+/** Sentinel text some providers return when the completion is empty. */
+const EMPTY_SENTINELS = new Set([
+  "no response text returned.",
+  "no response.",
+  "(no response)",
+  "error: no response",
+]);
 
 /**
  * Rephrase a question's stem for exam-variety, ground-locked to the verified
@@ -46,7 +61,10 @@ export async function rephraseStem(question, solution, { signal } = {}) {
   } catch {
     return null;
   }
+  // Governance gate (AGENTS §4.3): unlocked BYOK key + accepted welcome version.
   if (!vault || !vault.apiKey || !String(vault.apiKey).trim()) return null;
+  if (vault.keyLocked) return null;
+  if (Number(vault.acceptedWelcomeVersion || 0) < WELCOME_VERSION) return null;
 
   const sysPrompt = buildGroundTruthSystemPrompt({
     question,
@@ -59,7 +77,9 @@ export async function rephraseStem(question, solution, { signal } = {}) {
     "Rewrite ONLY the wording of the question stem above for exam-variety practice.",
     "Keep every number, symbol, unit, option letter, and math expression byte-identical.",
     "Do NOT change the options or the correct answer in any way.",
-    "Return ONLY the rewritten stem in valid KaTeX, wrapped in a single $...$ span. No commentary.",
+    "Return the rewritten stem as normal mixed English prose with inline $...$ math",
+    "expressions exactly as the original — do NOT wrap the whole sentence in a single",
+    "$...$ math span, do NOT add commentary, and keep all original math delimiters.",
   ].join("\n");
 
   // Try the active key first, then any other stored key for the same provider.
@@ -101,15 +121,44 @@ export async function rephraseStem(question, solution, { signal } = {}) {
 }
 
 /**
- * Extract a single $...$ span from the model output. If the model wraps the
- * stem in prose, pull the first math span; if it returns bare text, wrap it.
+ * Validate and clean a model-returned rephrased stem.
+ *
+ * The repository stem format is mixed English prose with inline `$...$` math
+ * spans. We must NOT extract only the first `$...$` span (that would drop all
+ * surrounding prose and every later math expression, making the question
+ * unsolvable), and we must NOT wrap a bare English sentence in a single `$...$`
+ * math span (that feeds prose into KaTeX math mode, stripping spaces).
+ *
+ * Returns the cleaned stem string, or null on empty / sentinel / unbalanced
+ * delimiters so the caller falls back to the original stem.
  */
-function cleanRephrase(text) {
+export function cleanRephrase(text) {
   if (!text) return null;
-  const trimmed = text.trim();
-  const span = trimmed.match(/\$([^$]+)\$/);
-  if (span) return `$${span[1]}$`;
-  // Bare text (no math span): return as-is only if it looks like a stem.
-  if (trimmed.length && trimmed.length < 4000) return `$${trimmed}$`;
-  return null;
+  const trimmed = String(text).trim();
+  if (!trimmed) return null;
+  // Provider sentinel for an empty completion — fall back, never overwrite.
+  if (EMPTY_SENTINELS.has(trimmed.toLowerCase())) return null;
+
+  // Reject outputs that are nothing but a single $...$ wrapper around prose:
+  // a stem must contain prose outside math, so the count of $ must be even and
+  // >= 2, and there must be non-math text. A lone $...$ span with no other
+  // delimiters is treated as a malformed wrap.
+  const dollarCount = (trimmed.match(/\$/g) || []).length;
+  if (dollarCount === 0) {
+    // Bare prose with no math: keep it only if it is short and stem-like.
+    if (trimmed.length > 0 && trimmed.length < 4000) return trimmed;
+    return null;
+  }
+  if (dollarCount % 2 !== 0) {
+    // Unbalanced math delimiters — unsafe to render.
+    return null;
+  }
+  // A lone single $...$ wrapper around the whole output is the model wrapping a
+  // bare sentence in math mode — reject it rather than feeding prose to KaTeX.
+  if (dollarCount === 2 && /^\$[^$]+\$$/.test(trimmed)) {
+    return null;
+  }
+  // Otherwise preserve the FULL mixed text (prose + all inline math spans).
+  if (trimmed.length > 8000) return null;
+  return trimmed;
 }
