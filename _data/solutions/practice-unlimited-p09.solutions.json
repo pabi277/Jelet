@@ -1,0 +1,394 @@
+{
+  "solutions": {
+    "P09-LIN01": {
+      "conceptSummary": "Linear expansion: $\\Delta L = \\alpha L_0 \\Delta T$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the formula",
+          "bodyLatex": "$\\Delta L = \\frac{13}{1000000}\\cdot 300 \\cdot 50 = \\frac{39}{200}\\,\\text{cm}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dL = alpha*L0*dT = 39/200 cm."
+      }
+    },
+    "P09-LIN02": {
+      "conceptSummary": "Linear expansion: $\\Delta L = \\alpha L_0 \\Delta T$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the formula",
+          "bodyLatex": "$\\Delta L = \\frac{11}{1000000}\\cdot 200 \\cdot 30 = \\frac{33}{500}\\,\\text{cm}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dL = alpha*L0*dT = 33/500 cm."
+      }
+    },
+    "P09-LIN03": {
+      "conceptSummary": "Linear expansion: $\\Delta L = \\alpha L_0 \\Delta T$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the formula",
+          "bodyLatex": "$\\Delta L = \\frac{11}{1000000}\\cdot 300 \\cdot 20 = \\frac{33}{500}\\,\\text{cm}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dL = alpha*L0*dT = 33/500 cm."
+      }
+    },
+    "P09-LIN04": {
+      "conceptSummary": "Linear expansion: $\\Delta L = \\alpha L_0 \\Delta T$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the formula",
+          "bodyLatex": "$\\Delta L = \\frac{13}{1000000}\\cdot 100 \\cdot 30 = \\frac{39}{1000}\\,\\text{cm}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dL = alpha*L0*dT = 39/1000 cm."
+      }
+    },
+    "P09-LIN05": {
+      "conceptSummary": "Linear expansion: $\\Delta L = \\alpha L_0 \\Delta T$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the formula",
+          "bodyLatex": "$\\Delta L = \\frac{3}{250000}\\cdot 200 \\cdot 50 = \\frac{3}{25}\\,\\text{cm}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dL = alpha*L0*dT = 3/25 cm."
+      }
+    },
+    "P09-LIN06": {
+      "conceptSummary": "Linear expansion: $\\Delta L = \\alpha L_0 \\Delta T$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the formula",
+          "bodyLatex": "$\\Delta L = \\frac{13}{1000000}\\cdot 100 \\cdot 30 = \\frac{39}{1000}\\,\\text{cm}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dL = alpha*L0*dT = 39/1000 cm."
+      }
+    },
+    "P09-ARE01": {
+      "conceptSummary": "Area expansion coefficient $\\beta \\approx 2\\alpha$, so $\\Delta A = 2\\alpha A_0 \\Delta T$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the formula",
+          "bodyLatex": "$\\Delta A = 2\\cdot\\frac{11}{1000000}\\cdot100\\cdot50 = \\frac{11}{100}\\,\\text{cm}^2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dA = 2*alpha*A0*dT = 11/100."
+      }
+    },
+    "P09-ARE02": {
+      "conceptSummary": "Area expansion coefficient $\\beta \\approx 2\\alpha$, so $\\Delta A = 2\\alpha A_0 \\Delta T$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the formula",
+          "bodyLatex": "$\\Delta A = 2\\cdot\\frac{13}{1000000}\\cdot200\\cdot20 = \\frac{13}{125}\\,\\text{cm}^2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dA = 2*alpha*A0*dT = 13/125."
+      }
+    },
+    "P09-ARE03": {
+      "conceptSummary": "Area expansion coefficient $\\beta \\approx 2\\alpha$, so $\\Delta A = 2\\alpha A_0 \\Delta T$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the formula",
+          "bodyLatex": "$\\Delta A = 2\\cdot\\frac{11}{1000000}\\cdot100\\cdot20 = \\frac{11}{250}\\,\\text{cm}^2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dA = 2*alpha*A0*dT = 11/250."
+      }
+    },
+    "P09-ARE04": {
+      "conceptSummary": "Area expansion coefficient $\\beta \\approx 2\\alpha$, so $\\Delta A = 2\\alpha A_0 \\Delta T$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the formula",
+          "bodyLatex": "$\\Delta A = 2\\cdot\\frac{11}{1000000}\\cdot200\\cdot50 = \\frac{11}{50}\\,\\text{cm}^2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dA = 2*alpha*A0*dT = 11/50."
+      }
+    },
+    "P09-ARE05": {
+      "conceptSummary": "Area expansion coefficient $\\beta \\approx 2\\alpha$, so $\\Delta A = 2\\alpha A_0 \\Delta T$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the formula",
+          "bodyLatex": "$\\Delta A = 2\\cdot\\frac{11}{1000000}\\cdot200\\cdot20 = \\frac{11}{125}\\,\\text{cm}^2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dA = 2*alpha*A0*dT = 11/125."
+      }
+    },
+    "P09-ARE06": {
+      "conceptSummary": "Area expansion coefficient $\\beta \\approx 2\\alpha$, so $\\Delta A = 2\\alpha A_0 \\Delta T$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the formula",
+          "bodyLatex": "$\\Delta A = 2\\cdot\\frac{11}{1000000}\\cdot100\\cdot40 = \\frac{11}{125}\\,\\text{cm}^2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dA = 2*alpha*A0*dT = 11/125."
+      }
+    },
+    "P09-VOL01": {
+      "conceptSummary": "Volume expansion coefficient $\\gamma \\approx 3\\alpha$, so $\\Delta V = 3\\alpha V_0 \\Delta T$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the formula",
+          "bodyLatex": "$\\Delta V = 3\\cdot\\frac{11}{1000000}\\cdot100\\cdot50 = \\frac{33}{200}\\,\\text{cm}^3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dV = 3*alpha*V0*dT = 33/200."
+      }
+    },
+    "P09-VOL02": {
+      "conceptSummary": "Volume expansion coefficient $\\gamma \\approx 3\\alpha$, so $\\Delta V = 3\\alpha V_0 \\Delta T$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the formula",
+          "bodyLatex": "$\\Delta V = 3\\cdot\\frac{13}{1000000}\\cdot200\\cdot40 = \\frac{39}{125}\\,\\text{cm}^3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dV = 3*alpha*V0*dT = 39/125."
+      }
+    },
+    "P09-VOL03": {
+      "conceptSummary": "Volume expansion coefficient $\\gamma \\approx 3\\alpha$, so $\\Delta V = 3\\alpha V_0 \\Delta T$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the formula",
+          "bodyLatex": "$\\Delta V = 3\\cdot\\frac{13}{1000000}\\cdot100\\cdot40 = \\frac{39}{250}\\,\\text{cm}^3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dV = 3*alpha*V0*dT = 39/250."
+      }
+    },
+    "P09-VOL04": {
+      "conceptSummary": "Volume expansion coefficient $\\gamma \\approx 3\\alpha$, so $\\Delta V = 3\\alpha V_0 \\Delta T$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the formula",
+          "bodyLatex": "$\\Delta V = 3\\cdot\\frac{3}{250000}\\cdot100\\cdot40 = \\frac{18}{125}\\,\\text{cm}^3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dV = 3*alpha*V0*dT = 18/125."
+      }
+    },
+    "P09-VOL05": {
+      "conceptSummary": "Volume expansion coefficient $\\gamma \\approx 3\\alpha$, so $\\Delta V = 3\\alpha V_0 \\Delta T$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the formula",
+          "bodyLatex": "$\\Delta V = 3\\cdot\\frac{11}{1000000}\\cdot100\\cdot50 = \\frac{33}{200}\\,\\text{cm}^3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dV = 3*alpha*V0*dT = 33/200."
+      }
+    },
+    "P09-VOL06": {
+      "conceptSummary": "Volume expansion coefficient $\\gamma \\approx 3\\alpha$, so $\\Delta V = 3\\alpha V_0 \\Delta T$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the formula",
+          "bodyLatex": "$\\Delta V = 3\\cdot\\frac{11}{1000000}\\cdot200\\cdot40 = \\frac{33}{125}\\,\\text{cm}^3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dV = 3*alpha*V0*dT = 33/125."
+      }
+    },
+    "P09-PEN01": {
+      "conceptSummary": "$T \\propto \\sqrt{L}$, so $\\Delta T/T = \\tfrac12 \\Delta L/L = \\tfrac12 \\alpha \\Delta T$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Length change",
+          "bodyLatex": "$\\dfrac{\\Delta L}{L} = \\alpha \\Delta T = \\frac{13}{1000000}\\cdot10$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Period change",
+          "bodyLatex": "$\\dfrac{\\Delta T_{p}}{T} = \\tfrac{1}{2}\\alpha \\Delta T = \\frac{13}{200000}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: frac = alpha*dT/2 = 13/200000."
+      }
+    },
+    "P09-PEN02": {
+      "conceptSummary": "$T \\propto \\sqrt{L}$, so $\\Delta T/T = \\tfrac12 \\Delta L/L = \\tfrac12 \\alpha \\Delta T$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Length change",
+          "bodyLatex": "$\\dfrac{\\Delta L}{L} = \\alpha \\Delta T = \\frac{13}{1000000}\\cdot20$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Period change",
+          "bodyLatex": "$\\dfrac{\\Delta T_{p}}{T} = \\tfrac{1}{2}\\alpha \\Delta T = \\frac{13}{100000}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: frac = alpha*dT/2 = 13/100000."
+      }
+    },
+    "P09-PEN03": {
+      "conceptSummary": "$T \\propto \\sqrt{L}$, so $\\Delta T/T = \\tfrac12 \\Delta L/L = \\tfrac12 \\alpha \\Delta T$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Length change",
+          "bodyLatex": "$\\dfrac{\\Delta L}{L} = \\alpha \\Delta T = \\frac{3}{250000}\\cdot40$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Period change",
+          "bodyLatex": "$\\dfrac{\\Delta T_{p}}{T} = \\tfrac{1}{2}\\alpha \\Delta T = \\frac{3}{12500}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: frac = alpha*dT/2 = 3/12500."
+      }
+    },
+    "P09-PEN04": {
+      "conceptSummary": "$T \\propto \\sqrt{L}$, so $\\Delta T/T = \\tfrac12 \\Delta L/L = \\tfrac12 \\alpha \\Delta T$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Length change",
+          "bodyLatex": "$\\dfrac{\\Delta L}{L} = \\alpha \\Delta T = \\frac{3}{250000}\\cdot20$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Period change",
+          "bodyLatex": "$\\dfrac{\\Delta T_{p}}{T} = \\tfrac{1}{2}\\alpha \\Delta T = \\frac{3}{25000}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: frac = alpha*dT/2 = 3/25000."
+      }
+    },
+    "P09-PEN05": {
+      "conceptSummary": "$T \\propto \\sqrt{L}$, so $\\Delta T/T = \\tfrac12 \\Delta L/L = \\tfrac12 \\alpha \\Delta T$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Length change",
+          "bodyLatex": "$\\dfrac{\\Delta L}{L} = \\alpha \\Delta T = \\frac{11}{1000000}\\cdot20$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Period change",
+          "bodyLatex": "$\\dfrac{\\Delta T_{p}}{T} = \\tfrac{1}{2}\\alpha \\Delta T = \\frac{11}{100000}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: frac = alpha*dT/2 = 11/100000."
+      }
+    },
+    "P09-PEN06": {
+      "conceptSummary": "$T \\propto \\sqrt{L}$, so $\\Delta T/T = \\tfrac12 \\Delta L/L = \\tfrac12 \\alpha \\Delta T$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Length change",
+          "bodyLatex": "$\\dfrac{\\Delta L}{L} = \\alpha \\Delta T = \\frac{3}{250000}\\cdot10$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Period change",
+          "bodyLatex": "$\\dfrac{\\Delta T_{p}}{T} = \\tfrac{1}{2}\\alpha \\Delta T = \\frac{3}{50000}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: frac = alpha*dT/2 = 3/50000."
+      }
+    }
+  }
+}

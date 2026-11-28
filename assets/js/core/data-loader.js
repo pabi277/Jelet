@@ -321,13 +321,16 @@ export async function loadPracticeSet(setId) {
   const entry = (manifest.practiceSets || []).find((s) => s.setId === setId);
   const filePath = entry?.dataFile || `./_data/practice-sets/${setId}.json`;
   const raw = await fetchJson(filePath);
+  // Preserve the sourceType declared by the set (e.g. "unlimited-unit"); fall back
+  // to "curated-practice" for legacy curated packs that don't declare one.
+  const declared = raw.sourceType || "curated-practice";
   const enriched = {
     ...raw,
-    sourceType: "curated-practice",
+    sourceType: declared,
     questions: (raw.questions || []).map((q) => ({
       ...q,
       setId: raw.setId || setId,
-      sourceType: "curated-practice",
+      sourceType: q.sourceType || declared,
     })),
   };
   _cache.practiceSets.set(setId, enriched);
