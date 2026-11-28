@@ -1,0 +1,1938 @@
+{
+  "setId": "unlimited-P10",
+  "sourceType": "unlimited-unit",
+  "setKind": "unlimited-unit",
+  "title": "Unlimited Unit Practice · Transmission of Heat",
+  "subjectIds": [
+    "PHYS"
+  ],
+  "unitIds": [
+    "P10"
+  ],
+  "questionCount": 40,
+  "maxTwelfths": 480,
+  "recommendedMinutes": 80,
+  "authoringNote": "Procedurally generated, 100% originally authored, SymPy-verified (40 questions).",
+  "questions": [
+    {
+      "id": "unlim-P10-q001",
+      "qNumber": 1,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "a black body of area $A=2\\,\\text{m}^2$ at temperature $T=300\\,\\text{K}$ with emissivity $e=1$ radiates at a rate $P = e\\sigma A T^4$ ($\\sigma = 5.67\\times 10^{-8}$ W/m²·K⁴). The rate of radiation is (in W)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{45927}{50}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{45927}{200}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{91854}{25}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{15309}{5000}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator stefan_boltzmann (seed=15000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "transmission-of-heat",
+        "stefan-boltzmann",
+        "radiation"
+      ]
+    },
+    {
+      "id": "unlim-P10-q002",
+      "qNumber": 2,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "a black body of area $A=5\\,\\text{m}^2$ at temperature $T=100\\,\\text{K}$ with emissivity $e=1$ radiates at a rate $P = e\\sigma A T^4$ ($\\sigma = 5.67\\times 10^{-8}$ W/m²·K⁴). The rate of radiation is (in W)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{567}{5}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{567}{20}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{567}{2000}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{567}{80}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator stefan_boltzmann (seed=15100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "transmission-of-heat",
+        "stefan-boltzmann",
+        "radiation"
+      ]
+    },
+    {
+      "id": "unlim-P10-q003",
+      "qNumber": 3,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "a black body of area $A=5\\,\\text{m}^2$ at temperature $T=300\\,\\text{K}$ with emissivity $e=1$ radiates at a rate $P = e\\sigma A T^4$ ($\\sigma = 5.67\\times 10^{-8}$ W/m²·K⁴). The rate of radiation is (in W)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{45927}{80}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{15309}{2000}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{45927}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{45927}{20}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator stefan_boltzmann (seed=15200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "transmission-of-heat",
+        "stefan-boltzmann",
+        "radiation"
+      ]
+    },
+    {
+      "id": "unlim-P10-q004",
+      "qNumber": 4,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "a grey body of area $A=1\\,\\text{m}^2$ at temperature $T=100\\,\\text{K}$ with emissivity $e=\\frac{1}{10}$ radiates at a rate $P = e\\sigma A T^4$ ($\\sigma = 5.67\\times 10^{-8}$ W/m²·K⁴). The rate of radiation is (in W)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{567}{1000}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{567}{4000}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{567}{250}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{567}{100000}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator stefan_boltzmann (seed=15300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "transmission-of-heat",
+        "stefan-boltzmann",
+        "radiation"
+      ]
+    },
+    {
+      "id": "unlim-P10-q005",
+      "qNumber": 5,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "a black body of area $A=2\\,\\text{m}^2$ at temperature $T=200\\,\\text{K}$ with emissivity $e=1$ radiates at a rate $P = e\\sigma A T^4$ ($\\sigma = 5.67\\times 10^{-8}$ W/m²·K⁴). The rate of radiation is (in W)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1134}{25}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{567}{625}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{4536}{25}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{18144}{25}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator stefan_boltzmann (seed=15401)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "transmission-of-heat",
+        "stefan-boltzmann",
+        "radiation"
+      ]
+    },
+    {
+      "id": "unlim-P10-q006",
+      "qNumber": 6,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "a grey body of area $A=2\\,\\text{m}^2$ at temperature $T=200\\,\\text{K}$ with emissivity $e=\\frac{1}{10}$ radiates at a rate $P = e\\sigma A T^4$ ($\\sigma = 5.67\\times 10^{-8}$ W/m²·K⁴). The rate of radiation is (in W)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{9072}{125}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{567}{125}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{2268}{125}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{567}{6250}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator stefan_boltzmann (seed=15500)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "transmission-of-heat",
+        "stefan-boltzmann",
+        "radiation"
+      ]
+    },
+    {
+      "id": "unlim-P10-q007",
+      "qNumber": 7,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "a grey body of area $A=1\\,\\text{m}^2$ at temperature $T=200\\,\\text{K}$ with emissivity $e=\\frac{3}{10}$ radiates at a rate $P = e\\sigma A T^4$ ($\\sigma = 5.67\\times 10^{-8}$ W/m²·K⁴). The rate of radiation is (in W)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1701}{250}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{13608}{125}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1701}{12500}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{3402}{125}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator stefan_boltzmann (seed=15600)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "transmission-of-heat",
+        "stefan-boltzmann",
+        "radiation"
+      ]
+    },
+    {
+      "id": "unlim-P10-q008",
+      "qNumber": 8,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "a grey body of area $A=5\\,\\text{m}^2$ at temperature $T=200\\,\\text{K}$ with emissivity $e=\\frac{1}{10}$ radiates at a rate $P = e\\sigma A T^4$ ($\\sigma = 5.67\\times 10^{-8}$ W/m²·K⁴). The rate of radiation is (in W)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{4536}{25}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1134}{25}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{567}{2500}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{567}{50}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator stefan_boltzmann (seed=15700)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "transmission-of-heat",
+        "stefan-boltzmann",
+        "radiation"
+      ]
+    },
+    {
+      "id": "unlim-P10-q009",
+      "qNumber": 9,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "a grey body of area $A=5\\,\\text{m}^2$ at temperature $T=100\\,\\text{K}$ with emissivity $e=\\frac{3}{10}$ radiates at a rate $P = e\\sigma A T^4$ ($\\sigma = 5.67\\times 10^{-8}$ W/m²·K⁴). The rate of radiation is (in W)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1701}{20000}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1701}{200}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1701}{800}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1701}{50}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator stefan_boltzmann (seed=15800)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "transmission-of-heat",
+        "stefan-boltzmann",
+        "radiation"
+      ]
+    },
+    {
+      "id": "unlim-P10-q010",
+      "qNumber": 10,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "a grey body of area $A=5\\,\\text{m}^2$ at temperature $T=100\\,\\text{K}$ with emissivity $e=\\frac{1}{10}$ radiates at a rate $P = e\\sigma A T^4$ ($\\sigma = 5.67\\times 10^{-8}$ W/m²·K⁴). The rate of radiation is (in W)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{567}{200}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{567}{50}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{567}{800}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{567}{20000}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator stefan_boltzmann (seed=15904)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "transmission-of-heat",
+        "stefan-boltzmann",
+        "radiation"
+      ]
+    },
+    {
+      "id": "unlim-P10-q011",
+      "qNumber": 11,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A body initially $20^\\circ\\text{C}$ above its surroundings cools so that its excess temperature halves every $10\\,\\text{min}$. After $t=20\\,\\text{min}$, the body's excess temperature above the surroundings is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{5}{4}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{5}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$5$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator newton_cooling (seed=16000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "transmission-of-heat",
+        "newton-cooling",
+        "cooling-time"
+      ]
+    },
+    {
+      "id": "unlim-P10-q012",
+      "qNumber": 12,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A body initially $30^\\circ\\text{C}$ above its surroundings cools so that its excess temperature halves every $10\\,\\text{min}$. After $t=40\\,\\text{min}$, the body's excess temperature above the surroundings is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{15}{32}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{15}{8}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$15$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{15}{16}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator newton_cooling (seed=16100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "transmission-of-heat",
+        "newton-cooling",
+        "cooling-time"
+      ]
+    },
+    {
+      "id": "unlim-P10-q013",
+      "qNumber": 13,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A body initially $30^\\circ\\text{C}$ above its surroundings cools so that its excess temperature halves every $10\\,\\text{min}$. After $t=20\\,\\text{min}$, the body's excess temperature above the surroundings is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{15}{4}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$15$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{15}{8}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{15}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator newton_cooling (seed=16200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "transmission-of-heat",
+        "newton-cooling",
+        "cooling-time"
+      ]
+    },
+    {
+      "id": "unlim-P10-q014",
+      "qNumber": 14,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A body initially $40^\\circ\\text{C}$ above its surroundings cools so that its excess temperature halves every $10\\,\\text{min}$. After $t=30\\,\\text{min}$, the body's excess temperature above the surroundings is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{5}{4}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{5}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator newton_cooling (seed=16301)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "transmission-of-heat",
+        "newton-cooling",
+        "cooling-time"
+      ]
+    },
+    {
+      "id": "unlim-P10-q015",
+      "qNumber": 15,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A body initially $30^\\circ\\text{C}$ above its surroundings cools so that its excess temperature halves every $10\\,\\text{min}$. After $t=30\\,\\text{min}$, the body's excess temperature above the surroundings is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$15$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{15}{16}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{15}{8}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{15}{4}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator newton_cooling (seed=16400)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "transmission-of-heat",
+        "newton-cooling",
+        "cooling-time"
+      ]
+    },
+    {
+      "id": "unlim-P10-q016",
+      "qNumber": 16,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A body initially $50^\\circ\\text{C}$ above its surroundings cools so that its excess temperature halves every $10\\,\\text{min}$. After $t=20\\,\\text{min}$, the body's excess temperature above the surroundings is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{25}{4}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$25$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{25}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{25}{8}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator newton_cooling (seed=16500)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "transmission-of-heat",
+        "newton-cooling",
+        "cooling-time"
+      ]
+    },
+    {
+      "id": "unlim-P10-q017",
+      "qNumber": 17,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A body initially $50^\\circ\\text{C}$ above its surroundings cools so that its excess temperature halves every $10\\,\\text{min}$. After $t=30\\,\\text{min}$, the body's excess temperature above the surroundings is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{25}{16}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$25$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{25}{8}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{25}{4}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator newton_cooling (seed=16600)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "transmission-of-heat",
+        "newton-cooling",
+        "cooling-time"
+      ]
+    },
+    {
+      "id": "unlim-P10-q018",
+      "qNumber": 18,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A body initially $40^\\circ\\text{C}$ above its surroundings cools so that its excess temperature halves every $10\\,\\text{min}$. After $t=40\\,\\text{min}$, the body's excess temperature above the surroundings is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{5}{4}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{5}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{5}{8}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator newton_cooling (seed=16702)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "transmission-of-heat",
+        "newton-cooling",
+        "cooling-time"
+      ]
+    },
+    {
+      "id": "unlim-P10-q019",
+      "qNumber": 19,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A body initially $40^\\circ\\text{C}$ above its surroundings cools so that its excess temperature halves every $10\\,\\text{min}$. After $t=20\\,\\text{min}$, the body's excess temperature above the surroundings is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{5}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$5$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator newton_cooling (seed=16801)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "transmission-of-heat",
+        "newton-cooling",
+        "cooling-time"
+      ]
+    },
+    {
+      "id": "unlim-P10-q020",
+      "qNumber": 20,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A body initially $20^\\circ\\text{C}$ above its surroundings cools so that its excess temperature halves every $10\\,\\text{min}$. After $t=30\\,\\text{min}$, the body's excess temperature above the surroundings is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{5}{4}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{5}{8}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{5}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator newton_cooling (seed=16901)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "transmission-of-heat",
+        "newton-cooling",
+        "cooling-time"
+      ]
+    },
+    {
+      "id": "unlim-P10-q021",
+      "qNumber": 21,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A rod of length $L=10\\,\\text{cm}$ and cross-section $A=2\\,\\text{cm}^2$ has a temperature difference $\\Delta T=30\\,\\text{K}$ across its ends. With thermal conductivity $k=8$, the rate of heat conducted (in the same units, $H = kA\\Delta T/L$) is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{16}{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$48$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$24$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$96$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator conduction_rate (seed=17000)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "transmission-of-heat",
+        "conduction",
+        "rod"
+      ]
+    },
+    {
+      "id": "unlim-P10-q022",
+      "qNumber": 22,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A rod of length $L=20\\,\\text{cm}$ and cross-section $A=1\\,\\text{cm}^2$ has a temperature difference $\\Delta T=30\\,\\text{K}$ across its ends. With thermal conductivity $k=8$, the rate of heat conducted (in the same units, $H = kA\\Delta T/L$) is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$24$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{16}{3}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$12$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator conduction_rate (seed=17100)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "transmission-of-heat",
+        "conduction",
+        "rod"
+      ]
+    },
+    {
+      "id": "unlim-P10-q023",
+      "qNumber": 23,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A rod of length $L=10\\,\\text{cm}$ and cross-section $A=2\\,\\text{cm}^2$ has a temperature difference $\\Delta T=20\\,\\text{K}$ across its ends. With thermal conductivity $k=8$, the rate of heat conducted (in the same units, $H = kA\\Delta T/L$) is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$32$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$16$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$64$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$8$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator conduction_rate (seed=17200)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "transmission-of-heat",
+        "conduction",
+        "rod"
+      ]
+    },
+    {
+      "id": "unlim-P10-q024",
+      "qNumber": 24,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A rod of length $L=20\\,\\text{cm}$ and cross-section $A=4\\,\\text{cm}^2$ has a temperature difference $\\Delta T=30\\,\\text{K}$ across its ends. With thermal conductivity $k=8$, the rate of heat conducted (in the same units, $H = kA\\Delta T/L$) is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$96$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$24$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$48$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{64}{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator conduction_rate (seed=17300)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "transmission-of-heat",
+        "conduction",
+        "rod"
+      ]
+    },
+    {
+      "id": "unlim-P10-q025",
+      "qNumber": 25,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A rod of length $L=20\\,\\text{cm}$ and cross-section $A=4\\,\\text{cm}^2$ has a temperature difference $\\Delta T=40\\,\\text{K}$ across its ends. With thermal conductivity $k=8$, the rate of heat conducted (in the same units, $H = kA\\Delta T/L$) is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$32$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$128$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$16$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$64$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator conduction_rate (seed=17400)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "transmission-of-heat",
+        "conduction",
+        "rod"
+      ]
+    },
+    {
+      "id": "unlim-P10-q026",
+      "qNumber": 26,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A rod of length $L=10\\,\\text{cm}$ and cross-section $A=1\\,\\text{cm}^2$ has a temperature difference $\\Delta T=20\\,\\text{K}$ across its ends. With thermal conductivity $k=8$, the rate of heat conducted (in the same units, $H = kA\\Delta T/L$) is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$32$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$16$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator conduction_rate (seed=17502)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "transmission-of-heat",
+        "conduction",
+        "rod"
+      ]
+    },
+    {
+      "id": "unlim-P10-q027",
+      "qNumber": 27,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A rod of length $L=10\\,\\text{cm}$ and cross-section $A=4\\,\\text{cm}^2$ has a temperature difference $\\Delta T=30\\,\\text{K}$ across its ends. With thermal conductivity $k=8$, the rate of heat conducted (in the same units, $H = kA\\Delta T/L$) is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{32}{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$48$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$96$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$192$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator conduction_rate (seed=17600)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "transmission-of-heat",
+        "conduction",
+        "rod"
+      ]
+    },
+    {
+      "id": "unlim-P10-q028",
+      "qNumber": 28,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A rod of length $L=10\\,\\text{cm}$ and cross-section $A=1\\,\\text{cm}^2$ has a temperature difference $\\Delta T=40\\,\\text{K}$ across its ends. With thermal conductivity $k=8$, the rate of heat conducted (in the same units, $H = kA\\Delta T/L$) is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$64$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$16$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$32$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator conduction_rate (seed=17701)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "transmission-of-heat",
+        "conduction",
+        "rod"
+      ]
+    },
+    {
+      "id": "unlim-P10-q029",
+      "qNumber": 29,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A rod of length $L=10\\,\\text{cm}$ and cross-section $A=2\\,\\text{cm}^2$ has a temperature difference $\\Delta T=40\\,\\text{K}$ across its ends. With thermal conductivity $k=8$, the rate of heat conducted (in the same units, $H = kA\\Delta T/L$) is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$64$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$128$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$32$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator conduction_rate (seed=17800)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "transmission-of-heat",
+        "conduction",
+        "rod"
+      ]
+    },
+    {
+      "id": "unlim-P10-q030",
+      "qNumber": 30,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A rod of length $L=20\\,\\text{cm}$ and cross-section $A=1\\,\\text{cm}^2$ has a temperature difference $\\Delta T=40\\,\\text{K}$ across its ends. With thermal conductivity $k=8$, the rate of heat conducted (in the same units, $H = kA\\Delta T/L$) is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$32$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$16$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator conduction_rate (seed=17902)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "transmission-of-heat",
+        "conduction",
+        "rod"
+      ]
+    },
+    {
+      "id": "unlim-P10-q031",
+      "qNumber": 31,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Two rods of equal area $A=1\\,\\text{cm}^2$ are joined in series; a temperature difference $\\Delta T=60\\,\\text{K}$ is maintained across the whole combination. Rod 1: thermal conductivity $k_1=3$, length $L_1=10\\,\\text{cm}$; rod 2: $k_2=1$, $L_2=10\\,\\text{cm}$. If $H_1$ and $H_2$ are the heat-flow rates the individual rods would carry ($H_i = k_i A\\Delta T/L_i$), the rate $H$ of the series combination ($\\tfrac1H = \\tfrac1{H_1} + \\tfrac1{H_2}$) is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$24$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{9}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$18$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$6$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator compound_bar (seed=18000)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "transmission-of-heat",
+        "compound-bar",
+        "series"
+      ]
+    },
+    {
+      "id": "unlim-P10-q032",
+      "qNumber": 32,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Two rods of equal area $A=1\\,\\text{cm}^2$ are joined in series; a temperature difference $\\Delta T=60\\,\\text{K}$ is maintained across the whole combination. Rod 1: thermal conductivity $k_1=3$, length $L_1=20\\,\\text{cm}$; rod 2: $k_2=2$, $L_2=10\\,\\text{cm}$. If $H_1$ and $H_2$ are the heat-flow rates the individual rods would carry ($H_i = k_i A\\Delta T/L_i$), the rate $H$ of the series combination ($\\tfrac1H = \\tfrac1{H_1} + \\tfrac1{H_2}$) is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$9$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{36}{7}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$21$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$12$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator compound_bar (seed=18103)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "transmission-of-heat",
+        "compound-bar",
+        "series"
+      ]
+    },
+    {
+      "id": "unlim-P10-q033",
+      "qNumber": 33,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Two rods of equal area $A=1\\,\\text{cm}^2$ are joined in series; a temperature difference $\\Delta T=60\\,\\text{K}$ is maintained across the whole combination. Rod 1: thermal conductivity $k_1=4$, length $L_1=10\\,\\text{cm}$; rod 2: $k_2=1$, $L_2=20\\,\\text{cm}$. If $H_1$ and $H_2$ are the heat-flow rates the individual rods would carry ($H_i = k_i A\\Delta T/L_i$), the rate $H$ of the series combination ($\\tfrac1H = \\tfrac1{H_1} + \\tfrac1{H_2}$) is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$27$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$24$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{8}{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator compound_bar (seed=18202)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "transmission-of-heat",
+        "compound-bar",
+        "series"
+      ]
+    },
+    {
+      "id": "unlim-P10-q034",
+      "qNumber": 34,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Two rods of equal area $A=1\\,\\text{cm}^2$ are joined in series; a temperature difference $\\Delta T=60\\,\\text{K}$ is maintained across the whole combination. Rod 1: thermal conductivity $k_1=3$, length $L_1=20\\,\\text{cm}$; rod 2: $k_2=1$, $L_2=10\\,\\text{cm}$. If $H_1$ and $H_2$ are the heat-flow rates the individual rods would carry ($H_i = k_i A\\Delta T/L_i$), the rate $H$ of the series combination ($\\tfrac1H = \\tfrac1{H_1} + \\tfrac1{H_2}$) is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{18}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$15$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$9$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator compound_bar (seed=18301)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "transmission-of-heat",
+        "compound-bar",
+        "series"
+      ]
+    },
+    {
+      "id": "unlim-P10-q035",
+      "qNumber": 35,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Two rods of equal area $A=1\\,\\text{cm}^2$ are joined in series; a temperature difference $\\Delta T=60\\,\\text{K}$ is maintained across the whole combination. Rod 1: thermal conductivity $k_1=3$, length $L_1=20\\,\\text{cm}$; rod 2: $k_2=4$, $L_2=20\\,\\text{cm}$. If $H_1$ and $H_2$ are the heat-flow rates the individual rods would carry ($H_i = k_i A\\Delta T/L_i$), the rate $H$ of the series combination ($\\tfrac1H = \\tfrac1{H_1} + \\tfrac1{H_2}$) is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$9$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$21$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{36}{7}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$12$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator compound_bar (seed=18400)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "transmission-of-heat",
+        "compound-bar",
+        "series"
+      ]
+    },
+    {
+      "id": "unlim-P10-q036",
+      "qNumber": 36,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Two rods of equal area $A=1\\,\\text{cm}^2$ are joined in series; a temperature difference $\\Delta T=60\\,\\text{K}$ is maintained across the whole combination. Rod 1: thermal conductivity $k_1=2$, length $L_1=10\\,\\text{cm}$; rod 2: $k_2=2$, $L_2=20\\,\\text{cm}$. If $H_1$ and $H_2$ are the heat-flow rates the individual rods would carry ($H_i = k_i A\\Delta T/L_i$), the rate $H$ of the series combination ($\\tfrac1H = \\tfrac1{H_1} + \\tfrac1{H_2}$) is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$12$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$18$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator compound_bar (seed=18500)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "transmission-of-heat",
+        "compound-bar",
+        "series"
+      ]
+    },
+    {
+      "id": "unlim-P10-q037",
+      "qNumber": 37,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Two rods of equal area $A=1\\,\\text{cm}^2$ are joined in series; a temperature difference $\\Delta T=60\\,\\text{K}$ is maintained across the whole combination. Rod 1: thermal conductivity $k_1=4$, length $L_1=10\\,\\text{cm}$; rod 2: $k_2=4$, $L_2=20\\,\\text{cm}$. If $H_1$ and $H_2$ are the heat-flow rates the individual rods would carry ($H_i = k_i A\\Delta T/L_i$), the rate $H$ of the series combination ($\\tfrac1H = \\tfrac1{H_1} + \\tfrac1{H_2}$) is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$24$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$36$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$12$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator compound_bar (seed=18600)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "transmission-of-heat",
+        "compound-bar",
+        "series"
+      ]
+    },
+    {
+      "id": "unlim-P10-q038",
+      "qNumber": 38,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Two rods of equal area $A=1\\,\\text{cm}^2$ are joined in series; a temperature difference $\\Delta T=60\\,\\text{K}$ is maintained across the whole combination. Rod 1: thermal conductivity $k_1=3$, length $L_1=10\\,\\text{cm}$; rod 2: $k_2=1$, $L_2=20\\,\\text{cm}$. If $H_1$ and $H_2$ are the heat-flow rates the individual rods would carry ($H_i = k_i A\\Delta T/L_i$), the rate $H$ of the series combination ($\\tfrac1H = \\tfrac1{H_1} + \\tfrac1{H_2}$) is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$18$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{18}{7}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$21$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$3$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator compound_bar (seed=18700)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "transmission-of-heat",
+        "compound-bar",
+        "series"
+      ]
+    },
+    {
+      "id": "unlim-P10-q039",
+      "qNumber": 39,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Two rods of equal area $A=1\\,\\text{cm}^2$ are joined in series; a temperature difference $\\Delta T=60\\,\\text{K}$ is maintained across the whole combination. Rod 1: thermal conductivity $k_1=3$, length $L_1=10\\,\\text{cm}$; rod 2: $k_2=4$, $L_2=20\\,\\text{cm}$. If $H_1$ and $H_2$ are the heat-flow rates the individual rods would carry ($H_i = k_i A\\Delta T/L_i$), the rate $H$ of the series combination ($\\tfrac1H = \\tfrac1{H_1} + \\tfrac1{H_2}$) is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$18$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$30$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{36}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$12$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator compound_bar (seed=18800)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "transmission-of-heat",
+        "compound-bar",
+        "series"
+      ]
+    },
+    {
+      "id": "unlim-P10-q040",
+      "qNumber": 40,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Two rods of equal area $A=1\\,\\text{cm}^2$ are joined in series; a temperature difference $\\Delta T=60\\,\\text{K}$ is maintained across the whole combination. Rod 1: thermal conductivity $k_1=2$, length $L_1=20\\,\\text{cm}$; rod 2: $k_2=4$, $L_2=10\\,\\text{cm}$. If $H_1$ and $H_2$ are the heat-flow rates the individual rods would carry ($H_i = k_i A\\Delta T/L_i$), the rate $H$ of the series combination ($\\tfrac1H = \\tfrac1{H_1} + \\tfrac1{H_2}$) is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{24}{5}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$30$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$24$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$6$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator compound_bar (seed=18902)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "transmission-of-heat",
+        "compound-bar",
+        "series"
+      ]
+    }
+  ]
+}

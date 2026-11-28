@@ -34,10 +34,14 @@ class SeededRNG:
 
 
 def latex_expr(e) -> str:
-    """Render a sympy expression to LaTeX (clean fractions, dot multiplication)."""
+    """Render a sympy expression to LaTeX (clean fractions, dot multiplication).
+
+    Uses the ``"dot"`` mul-symbol preset so the output is ``\\cdot x`` (valid LaTeX),
+    never the broken ``\\cdotx`` produced by a raw ``"\\cdot"`` string.
+    """
     return sp.latex(
         sp.simplify(e),
-        mul_symbol="\\cdot",
+        mul_symbol="dot",
         fold_frac_powers=True,
         ln_notation=True,
         mat_str="pmatrix",
@@ -49,19 +53,38 @@ def tex(e) -> str:
     return "$" + latex_expr(e) + "$"
 
 
+def _is_finite(v) -> bool:
+    """True when a sympy value is a finite real number (no zoo/oo/nan)."""
+    if v is None:
+        return False
+    try:
+        f = sp.nsimplify(sp.N(v))
+    except (TypeError, ValueError):
+        return False
+    # reject complex infinity / oo / nan
+    if v in (sp.zoo, sp.oo, -sp.oo, sp.nan):
+        return False
+    return v.is_real and v.is_finite
+
+
 def assert_distinct(values, ctx: str = "") -> None:
+    """Assert all option values are pairwise distinct finite numbers."""
     for i in range(len(values)):
         for j in range(i + 1, len(values)):
             if sp.simplify(values[i] - values[j]) == 0:
                 raise AssertionError(
                     f"Duplicate option values: {values[i]} == {values[j]} {ctx}"
                 )
+    for v in values:
+        if not _is_finite(v):
+            raise AssertionError(f"Non-finite option value {v} {ctx}")
 
 
 def build_options(rng: SeededRNG, values, correct_indices):
     """Shuffle `values` (sympy exprs); return (options, correct_letters).
 
     `correct_indices` are canonical positions in `values` whose latex is the key.
+    All values must be distinct finite numbers (enforced by assert_distinct).
     """
     n = len(values)
     assert_distinct(values, ctx=f"n={n}")
@@ -79,6 +102,25 @@ def build_options(rng: SeededRNG, values, correct_indices):
     return options, correct_letters
 
 
+def build_options_cat2(rng: SeededRNG, items):
+    """Category-II option builder for statement-based (boolean) questions.
+
+    `items` is a list of (latex_str, truth_bool). The truth-valued statements are
+    keyed; options are shuffled (by their latex) so the key letter varies by seed.
+    All option latex strings must be distinct.
+    """
+    latex_list = [it[0] for it in items]
+    if len(set(latex_list)) != len(latex_list):
+        raise AssertionError("Duplicate Category-II option statements")
+    order = list(range(len(items)))
+    rng.shuffle(order)
+    letters = LETTERS[:len(items)]
+    options = [{"id": letters[pos], "latex": latex_list[src], "figure": None}
+               for pos, src in enumerate(order)]
+    correct = [letters[pos] for pos, src in enumerate(order) if items[src][1]]
+    return options, correct
+
+
 def verification(note: str) -> dict:
     return {"method": "sympy", "verifiedAt": "2026-11-28", "note": note}
 
@@ -91,9 +133,7 @@ class BaseGenerator:
     template: str = "base"
     category: int = 1  # 1 = single-correct (+12/-3); 2 = multi-correct (+24*c/C, 0 neg)
     difficulty: str = "medium"
-    tags: list = []
-    # Optional independent checks: list of (seed, expected_correct_letters)
-    EXAMPLES: list = []
+    tags: tuple = ()
 
     def make(self, rng: SeededRNG) -> dict:
         raise NotImplementedError

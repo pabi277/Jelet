@@ -44,14 +44,14 @@ class C06Calcination(BaseGenerator):
     difficulty = "easy"; tags = ["metallurgy", "calcination", "cao"]
 
     def make(self, rng: SeededRNG):
-        m = sp.Integer(rng.choice([50, 100, 150, 200]))   # g CaCO3
+        m = sp.Integer(rng.choice([50, 100, 150, 200, 250, 300, 350, 400, 450, 500, 550]))   # g CaCO3
         cao = m * 56 / 100
         values = [cao, m * 44 / 100, m * 56 / 44, m]
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
                 f"On calcination, $\\text{{CaCO}}_3 \\rightarrow \\text{{CaO}} + \\text{{CO}}_2$. From ${m}\\,\\text{{g}}$ of "
-                f"$\\text{{CaCO}}_3$ (molar mass $100$), the mass of $\\text{{CaO}}$ (molar mass $56$) obtained is"
+                f"$\\text{{CaCO}}_3$ (molar mass $100$), the mass of $\\text{{CaO}}$ (molar mass $56$) obtained is (in g)"
             ),
             "options": options,
             "correct_letters": correct,
@@ -70,23 +70,23 @@ class C06BlisterCopper(BaseGenerator):
     difficulty = "hard"; tags = ["metallurgy", "self-reduction", "copper"]
 
     def make(self, rng: SeededRNG):
-        x = sp.Integer(rng.choice([1, 2, 3, 4]))   # mol Cu2S
-        # self-reduction: 3 Cu2S -> 6 Cu  (net 2 mol Cu per mol Cu2S)
+        x = sp.Integer(rng.choice([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]))   # mol Cu2S
+        # overall balanced roasting/reduction: Cu2S + O2 -> 2 Cu + SO2 (1 mol Cu2S -> 2 mol Cu)
         cu = 2 * x
         values = [cu, x, 3 * x, 6 * x]
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
-                f"In blister-copper extraction, self-reduction of cuprous sulphide ultimately yields copper as "
-                f"$3\\,\\text{{Cu}}_2\\text{{S}} \\rightarrow 6\\,\\text{{Cu}} + \\text{{SO}}_2$. From ${x}\\,\\text{{mol}}$ of "
+                f"In blister-copper extraction the overall roasting-and-reduction is balanced as "
+                f"$\\text{{Cu}}_2\\text{{S}} + \\text{{O}}_2 \\rightarrow 2\\,\\text{{Cu}} + \\text{{SO}}_2$. From ${x}\\,\\text{{mol}}$ of "
                 f"$\\text{{Cu}}_2\\text{{S}}$, the moles of Cu produced are"
             ),
             "options": options,
             "correct_letters": correct,
             "solution": {
-                "conceptSummary": "Net reaction gives 6 mol Cu from 3 mol Cu2S ⇒ 2 mol Cu per mol Cu2S.",
+                "conceptSummary": "The balanced equation gives 2 mol Cu from 1 mol Cu2S.",
                 "steps": [
-                    {"stepNumber": 1, "title": "Stoichiometry", "bodyLatex": f"$\\dfrac{{6\\,\\text{{mol Cu}}}}{{3\\,\\text{{mol Cu}}_2\\text{{S}}}} \\times {x} = {latex_expr(cu)}\\,\\text{{mol Cu}}$."},
+                    {"stepNumber": 1, "title": "Stoichiometric ratio", "bodyLatex": f"$\\dfrac{{2\\,\\text{{mol Cu}}}}{{1\\,\\text{{mol Cu}}_2\\text{{S}}}} \\times {x} = {latex_expr(cu)}\\,\\text{{mol Cu}}$."},
                 ],
                 "verification_note": f"sympy: 2*x = {cu} mol Cu.",
             },
@@ -98,7 +98,7 @@ class C06Cyanidation(BaseGenerator):
     difficulty = "medium"; tags = ["metallurgy", "leaching", "cyanidation"]
 
     def make(self, rng: SeededRNG):
-        x = sp.Integer(rng.choice([1, 2, 3, 4]))   # mol Au
+        x = sp.Integer(rng.choice([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]))   # mol Au
         # 4 Au + 8 NaCN + O2 + 2 H2O -> 4 Na[Au(CN)2] + 4 NaOH : 1 mol Au needs 2 mol NaCN
         nacn = 2 * x
         values = [nacn, x, 4 * x, x / 2]

@@ -1,8 +1,8 @@
 """P12 · Reflection of Light — SymPy-verified procedural generators.
 
-Plane-mirror image geometry, inclined-mirror image count, and spherical-mirror
-(mirror formula / magnification) using the real-is-positive convention (all
-distances positive for a real object and real image, so no sign ambiguity).
+Plane-mirror image geometry, inclined-mirror image count (object on the angle
+bisector so the image count is unambiguous), and spherical-mirror image distance
+& magnification (magnitude-based, sign-convention-free).
 """
 from __future__ import annotations
 import sympy as sp
@@ -14,14 +14,14 @@ class P12PlaneMirrorDistance(BaseGenerator):
     difficulty = "easy"; tags = ["plane-mirror", "image-distance"]
 
     def make(self, rng: SeededRNG):
-        d = sp.Integer(rng.choice([10, 15, 20, 25, 30, 40, 50]))
+        d = sp.Integer(rng.choice([8, 10, 12, 15, 20, 25, 30, 40, 50, 60, 75, 80]))
         ans = 2 * d
         values = [ans, d, d / 2, 3 * d]
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
                 f"A point object is placed ${d}\\,\\text{{cm}}$ in front of a plane mirror. "
-                f"The distance between the object and its image is"
+                f"The distance between the object and its image is (in cm)"
             ),
             "options": options,
             "correct_letters": correct,
@@ -41,21 +41,23 @@ class P12InclinedMirrors(BaseGenerator):
     difficulty = "medium"; tags = ["inclined-mirrors", "number-of-images"]
 
     def make(self, rng: SeededRNG):
-        theta = sp.Integer(rng.choice([30, 45, 60, 90, 120]))  # all divide 360
-        n = 360 // theta - 1
+        # theta divides 360; object specified on the angle bisector so the count is n = m - 1
+        theta = sp.Integer(rng.choice([10, 12, 15, 18, 20, 24, 30, 36, 40, 45, 60, 72, 90, 120, 180]))
+        m = 360 // theta
+        n = m - 1
         values = [n, n + 1, n - 1, n + 2]
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
-                f"Two plane mirrors are inclined at an angle $\\theta = {theta}^\\circ$. "
-                f"The number of images formed of an object placed between them is"
+                f"Two plane mirrors are inclined at an angle $\\theta = {theta}^\\circ$. An object is placed "
+                f"on the angle bisector of the two mirrors. The number of images formed is"
             ),
             "options": options,
             "correct_letters": correct,
             "solution": {
-                "conceptSummary": "For $\\theta$ dividing $360^\\circ$, number of images $n = 360/\\theta - 1$.",
+                "conceptSummary": "With the object on the angle bisector and $\\theta$ dividing $360^\\circ$, the number of images is $n = 360/\\theta - 1$.",
                 "steps": [
-                    {"stepNumber": 1, "title": "Apply the formula", "bodyLatex": f"$n = \\dfrac{{360}}{{{theta}}} - 1 = {360 // theta} - 1 = {latex_expr(n)}$."},
+                    {"stepNumber": 1, "title": "Apply the formula", "bodyLatex": f"$m = \\dfrac{{360}}{{{theta}}} = {m}$, so $n = m - 1 = {latex_expr(n)}$."},
                 ],
                 "verification_note": f"sympy: 360//theta - 1 = {n}.",
             },
@@ -67,27 +69,27 @@ class P12SphericalMirrorV(BaseGenerator):
     difficulty = "medium"; tags = ["concave-mirror", "mirror-formula", "image-distance"]
 
     def make(self, rng: SeededRNG):
-        f = sp.Integer(rng.choice([10, 15, 20, 25]))
-        u = sp.Integer(rng.choice([30, 40, 50, 60]))
-        while u <= f:
-            u = sp.Integer(rng.choice([30, 40, 50, 60]))
+        f = sp.Integer(rng.choice([10, 12, 15, 20]))
+        u = sp.Integer(rng.choice([25, 30, 40, 50, 60]))
+        while u <= 2 * f:
+            u = sp.Integer(rng.choice([25, 30, 40, 50, 60]))
         v = u * f / (u - f)
-        values = [v, u * f / (f - u), (u - f) / (u * f), f - u]
+        values = [v, v / 2, 2 * v, u * f / (u + f)]
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
                 f"A concave mirror of focal length $f={f}\\,\\text{{cm}}$ forms an image of an "
-                f"object placed $u={u}\\,\\text{{cm}}$ in front of it. The image distance $v$ "
-                f"(using $1/f = 1/u + 1/v$) is"
+                f"object placed $u={u}\\,\\text{{cm}}$ in front of it. Using $\\dfrac{{1}}{{f}} = \\dfrac{{1}}{{u}} + \\dfrac{{1}}{{v}}$, "
+                f"the magnitude of the image distance $|v|$ (in cm) is"
             ),
             "options": options,
             "correct_letters": correct,
             "solution": {
-                "conceptSummary": "Mirror formula $\\frac{1}{f}=\\frac{1}{u}+\\frac{1}{v}$ gives $v = \\frac{uf}{u-f}$.",
+                "conceptSummary": "Mirror formula $\\dfrac{1}{f}=\\dfrac{1}{u}+\dfrac{1}{v}$ gives $|v| = \\dfrac{uf}{u-f}$.",
                 "steps": [
-                    {"stepNumber": 1, "title": "Solve for v", "bodyLatex": f"$\\dfrac{{1}}{{v}} = \\dfrac{{1}}{{f}} - \\dfrac{{1}}{{u}} = \\dfrac{{u-f}}{{uf}}$, so $v = \\dfrac{{uf}}{{u-f}} = \\dfrac{{{u}\\cdot{f}}}{{{u}-{f}}} = {latex_expr(v)}\\,\\text{{cm}}$."},
+                    {"stepNumber": 1, "title": "Solve for |v|", "bodyLatex": f"$\\dfrac{{1}}{{v}} = \\dfrac{{1}}{{f}} - \\dfrac{{1}}{{u}} = \\dfrac{{u-f}}{{uf}}$, so $|v| = \\dfrac{{uf}}{{u-f}} = \\dfrac{{{u}\\cdot{f}}}{{{u}-{f}}} = {latex_expr(v)}\\,\\text{{cm}}$."},
                 ],
-                "verification_note": f"sympy: v = u*f/(u-f) = {v} cm.",
+                "verification_note": f"sympy: |v| = u*f/(u-f) = {v} cm.",
             },
         }
 
@@ -97,23 +99,23 @@ class P12SphericalMirrorMag(BaseGenerator):
     difficulty = "hard"; tags = ["concave-mirror", "magnification"]
 
     def make(self, rng: SeededRNG):
-        f = sp.Integer(rng.choice([10, 15, 20]))
-        u = sp.Integer(rng.choice([30, 40, 50, 60]))
+        f = sp.Integer(rng.choice([10, 12, 15, 20]))
+        u = sp.Integer(rng.choice([25, 30, 40, 50, 60]))
         while u <= 2 * f:
-            u = sp.Integer(rng.choice([30, 40, 50, 60]))
+            u = sp.Integer(rng.choice([25, 30, 40, 50, 60]))
         v = u * f / (u - f)
-        m = v / u  # = f/(u-f)  (magnitude)
+        m = v / u  # = f/(u-f)  (magnitude, < 1 for u > 2f)
         values = [m, -m, 2 * m, 1 / m]
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
-                f"For the same concave mirror ($f={f}\\,\\text{{cm}}$, object at $u={u}\\,\\text{{cm}}$), "
-                f"the magnitude of the linear magnification $|m| = |v/u|$ is"
+                f"For a concave mirror of focal length $f={f}\\,\\text{{cm}}$ with an object placed $u={u}\\,\\text{{cm}}$ "
+                f"in front of it, the magnitude of the linear magnification $|m| = |v/u|$ is"
             ),
             "options": options,
             "correct_letters": correct,
             "solution": {
-                "conceptSummary": "Magnification $|m| = v/u = f/(u-f)$.",
+                "conceptSummary": "Magnitude $|m| = v/u = f/(u-f)$.",
                 "steps": [
                     {"stepNumber": 1, "title": "Use v from the mirror formula", "bodyLatex": f"$v = {latex_expr(v)}\\,\\text{{cm}}$, so $|m| = \\dfrac{{v}}{{u}} = \\dfrac{{{latex_expr(v)}}}{{{u}}} = {latex_expr(m)}$."},
                 ],

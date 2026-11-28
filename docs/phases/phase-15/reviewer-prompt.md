@@ -20,12 +20,12 @@ This phase builds offline **SymPy-verified procedural practice generators** for 
 units, wiring them into the app's `#/practice` view. Review these artifacts:
 
 - `scripts/generators/base.py` — RNG, LaTeX helpers, option builder, verification.
-- `scripts/generators/registry.py` — template registry (7 units, 27 templates).
+- `scripts/generators/registry.py` — template registry (7 units, 29 templates).
 - `scripts/generators/bank_builder.py` — emits set JSON + companion solution files;
   updates the manifest.
 - `scripts/generators/verify_bank.py` — independent SymPy re-derivation gate.
-- `scripts/generators/units/{E07,P12,C07,M08,C06,P09,P10}.py` — the 27 generators.
-- `_data/practice-sets/unlimited-{e07,p12,c07,m08,c06,p09,p10}.json` — the 174 generated
+- `scripts/generators/units/{E07,P12,C07,M08,C06,P09,P10}.py` — the 29 generators.
+- `_data/practice-sets/unlimited-{e07,p12,c07,m08,c06,p09,p10}.json` — the 280 generated
   questions (docs/03 §2.5 schema).
 - `_data/solutions/practice-unlimited-<unit>.solutions.json` — companion worked solutions
   (docs/03 §2.3 schema).

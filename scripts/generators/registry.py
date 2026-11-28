@@ -1,8 +1,8 @@
 """Phase 15 generator registry: every generator class tagged with unit/template.
 
-Each entry: (generator_class, unit_id, template). The bank_builder iterates this
-registry, generating N questions per generator from a seeded RNG and writing the
-practice-set JSON.
+Each entry is a 2-tuple ``(generator_class, template_name)``. The bank_builder
+iterates this registry, generating N questions per generator from a seeded RNG and
+writing the practice-set JSON.
 """
 from __future__ import annotations
 from .units.E07 import (

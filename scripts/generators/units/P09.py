@@ -53,7 +53,7 @@ class P09Area(BaseGenerator):
         return {
             "stem": (
                 f"A metal sheet of area $A_0={A0}\\,\\text{{cm}}^2$ is heated by $\\Delta T={dT}\\,\\text{{K}}$ with "
-                f"$\\alpha = {p}\\times 10^{{-6}}\\,\\text{{K}}^{{-1}}$. Its increase in area, $\\Delta A \\approx 2\\alpha A_0 \\Delta T$, is"
+                f"$\\alpha = {p}\\times 10^{{-6}}\\,\\text{{K}}^{{-1}}$. Its increase in area, $\\Delta A \\approx 2\\alpha A_0 \\Delta T$, is (in cm²)"
             ),
             "options": options,
             "correct_letters": correct,
@@ -82,7 +82,7 @@ class P09Volume(BaseGenerator):
         return {
             "stem": (
                 f"A solid block of volume $V_0={V0}\\,\\text{{cm}}^3$ is heated by $\\Delta T={dT}\\,\\text{{K}}$ with "
-                f"$\\alpha = {p}\\times 10^{{-6}}\\,\\text{{K}}^{{-1}}$. Its increase in volume, $\\Delta V \\approx 3\\alpha V_0 \\Delta T$, is"
+                f"$\\alpha = {p}\\times 10^{{-6}}\\,\\text{{K}}^{{-1}}$. Its increase in volume, $\\Delta V \\approx 3\\alpha V_0 \\Delta T$, is (in cm³)"
             ),
             "options": options,
             "correct_letters": correct,
@@ -101,7 +101,7 @@ class P09PendulumError(BaseGenerator):
     difficulty = "hard"; tags = ["thermal-expansion", "pendulum", "clock-error"]
 
     def make(self, rng: SeededRNG):
-        p = sp.Integer(rng.choice([11, 12, 13]))
+        p = sp.Integer(rng.choice([11, 12, 13, 14]))
         dT = sp.Integer(rng.choice([10, 20, 40]))
         alpha = sp.Rational(p, 10**6)
         frac = sp.simplify(alpha * dT / 2)         # fractional change in time period T

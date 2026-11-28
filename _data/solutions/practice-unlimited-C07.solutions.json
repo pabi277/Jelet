@@ -1,0 +1,705 @@
+{
+  "setId": "unlimited-C07",
+  "solutions": {
+    "unlim-C07-q001": {
+      "conceptSummary": "Hardness as CaCO3 = $\\sum \\text{mass}_i \\cdot \\frac{50\\,\\text{valency}_i}{\\text{atomic}_i}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Ca contribution",
+          "bodyLatex": "$\\text{Ca}: 10 \\times \\dfrac{50\\times 2}{40} = 25\\,\\text{mg/L}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Mg contribution",
+          "bodyLatex": "$\\text{Mg}: 72.9 \\times \\dfrac{50\\times 2}{24.3} = 300\\,\\text{mg/L}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Total",
+          "bodyLatex": "Total $= 25 + 300 = 325\\,\\text{mg/L}$ as $\\text{CaCO}_3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: total = 325 mg/L as CaCO3."
+      }
+    },
+    "unlim-C07-q002": {
+      "conceptSummary": "Hardness as CaCO3 = $\\sum \\text{mass}_i \\cdot \\frac{50\\,\\text{valency}_i}{\\text{atomic}_i}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Ca contribution",
+          "bodyLatex": "$\\text{Ca}: 50 \\times \\dfrac{50\\times 2}{40} = 125\\,\\text{mg/L}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Mg contribution",
+          "bodyLatex": "$\\text{Mg}: 24.3 \\times \\dfrac{50\\times 2}{24.3} = 100\\,\\text{mg/L}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Total",
+          "bodyLatex": "Total $= 125 + 100 = 225\\,\\text{mg/L}$ as $\\text{CaCO}_3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: total = 225 mg/L as CaCO3."
+      }
+    },
+    "unlim-C07-q003": {
+      "conceptSummary": "Hardness as CaCO3 = $\\sum \\text{mass}_i \\cdot \\frac{50\\,\\text{valency}_i}{\\text{atomic}_i}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Ca contribution",
+          "bodyLatex": "$\\text{Ca}: 30 \\times \\dfrac{50\\times 2}{40} = 75\\,\\text{mg/L}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Mg contribution",
+          "bodyLatex": "$\\text{Mg}: 24.3 \\times \\dfrac{50\\times 2}{24.3} = 100\\,\\text{mg/L}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Total",
+          "bodyLatex": "Total $= 75 + 100 = 175\\,\\text{mg/L}$ as $\\text{CaCO}_3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: total = 175 mg/L as CaCO3."
+      }
+    },
+    "unlim-C07-q004": {
+      "conceptSummary": "Hardness as CaCO3 = $\\sum \\text{mass}_i \\cdot \\frac{50\\,\\text{valency}_i}{\\text{atomic}_i}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Ca contribution",
+          "bodyLatex": "$\\text{Ca}: 20 \\times \\dfrac{50\\times 2}{40} = 50\\,\\text{mg/L}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Mg contribution",
+          "bodyLatex": "$\\text{Mg}: 72.9 \\times \\dfrac{50\\times 2}{24.3} = 300\\,\\text{mg/L}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Total",
+          "bodyLatex": "Total $= 50 + 300 = 350\\,\\text{mg/L}$ as $\\text{CaCO}_3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: total = 350 mg/L as CaCO3."
+      }
+    },
+    "unlim-C07-q005": {
+      "conceptSummary": "Hardness as CaCO3 = $\\sum \\text{mass}_i \\cdot \\frac{50\\,\\text{valency}_i}{\\text{atomic}_i}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Ca contribution",
+          "bodyLatex": "$\\text{Ca}: 40 \\times \\dfrac{50\\times 2}{40} = 100\\,\\text{mg/L}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Mg contribution",
+          "bodyLatex": "$\\text{Mg}: 48.6 \\times \\dfrac{50\\times 2}{24.3} = 200\\,\\text{mg/L}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Total",
+          "bodyLatex": "Total $= 100 + 200 = 300\\,\\text{mg/L}$ as $\\text{CaCO}_3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: total = 300 mg/L as CaCO3."
+      }
+    },
+    "unlim-C07-q006": {
+      "conceptSummary": "Hardness as CaCO3 = $\\sum \\text{mass}_i \\cdot \\frac{50\\,\\text{valency}_i}{\\text{atomic}_i}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Ca contribution",
+          "bodyLatex": "$\\text{Ca}: 20 \\times \\dfrac{50\\times 2}{40} = 50\\,\\text{mg/L}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Mg contribution",
+          "bodyLatex": "$\\text{Mg}: 24.3 \\times \\dfrac{50\\times 2}{24.3} = 100\\,\\text{mg/L}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Total",
+          "bodyLatex": "Total $= 50 + 100 = 150\\,\\text{mg/L}$ as $\\text{CaCO}_3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: total = 150 mg/L as CaCO3."
+      }
+    },
+    "unlim-C07-q007": {
+      "conceptSummary": "Hardness as CaCO3 = $\\sum \\text{mass}_i \\cdot \\frac{50\\,\\text{valency}_i}{\\text{atomic}_i}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Ca contribution",
+          "bodyLatex": "$\\text{Ca}: 10 \\times \\dfrac{50\\times 2}{40} = 25\\,\\text{mg/L}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Mg contribution",
+          "bodyLatex": "$\\text{Mg}: 24.3 \\times \\dfrac{50\\times 2}{24.3} = 100\\,\\text{mg/L}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Total",
+          "bodyLatex": "Total $= 25 + 100 = 125\\,\\text{mg/L}$ as $\\text{CaCO}_3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: total = 125 mg/L as CaCO3."
+      }
+    },
+    "unlim-C07-q008": {
+      "conceptSummary": "Hardness as CaCO3 = $\\sum \\text{mass}_i \\cdot \\frac{50\\,\\text{valency}_i}{\\text{atomic}_i}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Ca contribution",
+          "bodyLatex": "$\\text{Ca}: 60 \\times \\dfrac{50\\times 2}{40} = 150\\,\\text{mg/L}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Mg contribution",
+          "bodyLatex": "$\\text{Mg}: 48.6 \\times \\dfrac{50\\times 2}{24.3} = 200\\,\\text{mg/L}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Total",
+          "bodyLatex": "Total $= 150 + 200 = 350\\,\\text{mg/L}$ as $\\text{CaCO}_3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: total = 350 mg/L as CaCO3."
+      }
+    },
+    "unlim-C07-q009": {
+      "conceptSummary": "Hardness as CaCO3 = $\\sum \\text{mass}_i \\cdot \\frac{50\\,\\text{valency}_i}{\\text{atomic}_i}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Ca contribution",
+          "bodyLatex": "$\\text{Ca}: 50 \\times \\dfrac{50\\times 2}{40} = 125\\,\\text{mg/L}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Mg contribution",
+          "bodyLatex": "$\\text{Mg}: 72.9 \\times \\dfrac{50\\times 2}{24.3} = 300\\,\\text{mg/L}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Total",
+          "bodyLatex": "Total $= 125 + 300 = 425\\,\\text{mg/L}$ as $\\text{CaCO}_3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: total = 425 mg/L as CaCO3."
+      }
+    },
+    "unlim-C07-q010": {
+      "conceptSummary": "Hardness as CaCO3 = $\\sum \\text{mass}_i \\cdot \\frac{50\\,\\text{valency}_i}{\\text{atomic}_i}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Ca contribution",
+          "bodyLatex": "$\\text{Ca}: 60 \\times \\dfrac{50\\times 2}{40} = 150\\,\\text{mg/L}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Mg contribution",
+          "bodyLatex": "$\\text{Mg}: 24.3 \\times \\dfrac{50\\times 2}{24.3} = 100\\,\\text{mg/L}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Total",
+          "bodyLatex": "Total $= 150 + 100 = 250\\,\\text{mg/L}$ as $\\text{CaCO}_3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: total = 250 mg/L as CaCO3."
+      }
+    },
+    "unlim-C07-q011": {
+      "conceptSummary": "Temporary hardness = total hardness − permanent hardness.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Subtract",
+          "bodyLatex": "Temporary $= H - P = 200 - 80 = 120\\,\\text{mg/L}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: T = H - P = 120."
+      }
+    },
+    "unlim-C07-q012": {
+      "conceptSummary": "Temporary hardness = total hardness − permanent hardness.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Subtract",
+          "bodyLatex": "Temporary $= H - P = 200 - 50 = 150\\,\\text{mg/L}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: T = H - P = 150."
+      }
+    },
+    "unlim-C07-q013": {
+      "conceptSummary": "Temporary hardness = total hardness − permanent hardness.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Subtract",
+          "bodyLatex": "Temporary $= H - P = 250 - 50 = 200\\,\\text{mg/L}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: T = H - P = 200."
+      }
+    },
+    "unlim-C07-q014": {
+      "conceptSummary": "Temporary hardness = total hardness − permanent hardness.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Subtract",
+          "bodyLatex": "Temporary $= H - P = 300 - 100 = 200\\,\\text{mg/L}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: T = H - P = 200."
+      }
+    },
+    "unlim-C07-q015": {
+      "conceptSummary": "Temporary hardness = total hardness − permanent hardness.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Subtract",
+          "bodyLatex": "Temporary $= H - P = 300 - 50 = 250\\,\\text{mg/L}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: T = H - P = 250."
+      }
+    },
+    "unlim-C07-q016": {
+      "conceptSummary": "Temporary hardness = total hardness − permanent hardness.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Subtract",
+          "bodyLatex": "Temporary $= H - P = 250 - 120 = 130\\,\\text{mg/L}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: T = H - P = 130."
+      }
+    },
+    "unlim-C07-q017": {
+      "conceptSummary": "Temporary hardness = total hardness − permanent hardness.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Subtract",
+          "bodyLatex": "Temporary $= H - P = 300 - 80 = 220\\,\\text{mg/L}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: T = H - P = 220."
+      }
+    },
+    "unlim-C07-q018": {
+      "conceptSummary": "Temporary hardness = total hardness − permanent hardness.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Subtract",
+          "bodyLatex": "Temporary $= H - P = 400 - 80 = 320\\,\\text{mg/L}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: T = H - P = 320."
+      }
+    },
+    "unlim-C07-q019": {
+      "conceptSummary": "Temporary hardness = total hardness − permanent hardness.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Subtract",
+          "bodyLatex": "Temporary $= H - P = 400 - 120 = 280\\,\\text{mg/L}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: T = H - P = 280."
+      }
+    },
+    "unlim-C07-q020": {
+      "conceptSummary": "Temporary hardness = total hardness − permanent hardness.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Subtract",
+          "bodyLatex": "Temporary $= H - P = 300 - 120 = 180\\,\\text{mg/L}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: T = H - P = 180."
+      }
+    },
+    "unlim-C07-q021": {
+      "conceptSummary": "Applied dose = chlorine demand + desired residual.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Dose",
+          "bodyLatex": "Dose $= D + R = 6 + 2 = 8\\,\\text{mg/L}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dose = D + R = 8."
+      }
+    },
+    "unlim-C07-q022": {
+      "conceptSummary": "Applied dose = chlorine demand + desired residual.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Dose",
+          "bodyLatex": "Dose $= D + R = 4 + 3 = 7\\,\\text{mg/L}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dose = D + R = 7."
+      }
+    },
+    "unlim-C07-q023": {
+      "conceptSummary": "Applied dose = chlorine demand + desired residual.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Dose",
+          "bodyLatex": "Dose $= D + R = 4 + 1 = 5\\,\\text{mg/L}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dose = D + R = 5."
+      }
+    },
+    "unlim-C07-q024": {
+      "conceptSummary": "Applied dose = chlorine demand + desired residual.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Dose",
+          "bodyLatex": "Dose $= D + R = 5 + 2 = 7\\,\\text{mg/L}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dose = D + R = 7."
+      }
+    },
+    "unlim-C07-q025": {
+      "conceptSummary": "Applied dose = chlorine demand + desired residual.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Dose",
+          "bodyLatex": "Dose $= D + R = 5 + 3 = 8\\,\\text{mg/L}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dose = D + R = 8."
+      }
+    },
+    "unlim-C07-q026": {
+      "conceptSummary": "Applied dose = chlorine demand + desired residual.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Dose",
+          "bodyLatex": "Dose $= D + R = 3 + 1 = 4\\,\\text{mg/L}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dose = D + R = 4."
+      }
+    },
+    "unlim-C07-q027": {
+      "conceptSummary": "Applied dose = chlorine demand + desired residual.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Dose",
+          "bodyLatex": "Dose $= D + R = 5 + 1 = 6\\,\\text{mg/L}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dose = D + R = 6."
+      }
+    },
+    "unlim-C07-q028": {
+      "conceptSummary": "Applied dose = chlorine demand + desired residual.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Dose",
+          "bodyLatex": "Dose $= D + R = 6 + 1 = 7\\,\\text{mg/L}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dose = D + R = 7."
+      }
+    },
+    "unlim-C07-q029": {
+      "conceptSummary": "Applied dose = chlorine demand + desired residual.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Dose",
+          "bodyLatex": "Dose $= D + R = 3 + 2 = 5\\,\\text{mg/L}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dose = D + R = 5."
+      }
+    },
+    "unlim-C07-q030": {
+      "conceptSummary": "Applied dose = chlorine demand + desired residual.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Dose",
+          "bodyLatex": "Dose $= D + R = 2 + 3 = 5\\,\\text{mg/L}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dose = D + R = 5."
+      }
+    },
+    "unlim-C07-q031": {
+      "conceptSummary": "Hardness (mg/L as CaCO3) $= \\dfrac{V_{\\text{EDTA}}\\cdot M_{\\text{EDTA}}\\cdot 100000}{V_{\\text{sample}}}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the EDTA formula",
+          "bodyLatex": "Hardness $= \\dfrac{15\\times 0.01 \\times 100000}{100} = 150\\,\\text{mg/L}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: hard = V*M*100000/Vs = 150 mg/L."
+      }
+    },
+    "unlim-C07-q032": {
+      "conceptSummary": "Hardness (mg/L as CaCO3) $= \\dfrac{V_{\\text{EDTA}}\\cdot M_{\\text{EDTA}}\\cdot 100000}{V_{\\text{sample}}}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the EDTA formula",
+          "bodyLatex": "Hardness $= \\dfrac{45\\times 0.01 \\times 100000}{100} = 450\\,\\text{mg/L}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: hard = V*M*100000/Vs = 450 mg/L."
+      }
+    },
+    "unlim-C07-q033": {
+      "conceptSummary": "Hardness (mg/L as CaCO3) $= \\dfrac{V_{\\text{EDTA}}\\cdot M_{\\text{EDTA}}\\cdot 100000}{V_{\\text{sample}}}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the EDTA formula",
+          "bodyLatex": "Hardness $= \\dfrac{30\\times 0.01 \\times 100000}{100} = 300\\,\\text{mg/L}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: hard = V*M*100000/Vs = 300 mg/L."
+      }
+    },
+    "unlim-C07-q034": {
+      "conceptSummary": "Hardness (mg/L as CaCO3) $= \\dfrac{V_{\\text{EDTA}}\\cdot M_{\\text{EDTA}}\\cdot 100000}{V_{\\text{sample}}}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the EDTA formula",
+          "bodyLatex": "Hardness $= \\dfrac{25\\times 0.01 \\times 100000}{100} = 250\\,\\text{mg/L}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: hard = V*M*100000/Vs = 250 mg/L."
+      }
+    },
+    "unlim-C07-q035": {
+      "conceptSummary": "Hardness (mg/L as CaCO3) $= \\dfrac{V_{\\text{EDTA}}\\cdot M_{\\text{EDTA}}\\cdot 100000}{V_{\\text{sample}}}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the EDTA formula",
+          "bodyLatex": "Hardness $= \\dfrac{5\\times 0.01 \\times 100000}{100} = 50\\,\\text{mg/L}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: hard = V*M*100000/Vs = 50 mg/L."
+      }
+    },
+    "unlim-C07-q036": {
+      "conceptSummary": "Hardness (mg/L as CaCO3) $= \\dfrac{V_{\\text{EDTA}}\\cdot M_{\\text{EDTA}}\\cdot 100000}{V_{\\text{sample}}}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the EDTA formula",
+          "bodyLatex": "Hardness $= \\dfrac{55\\times 0.01 \\times 100000}{100} = 550\\,\\text{mg/L}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: hard = V*M*100000/Vs = 550 mg/L."
+      }
+    },
+    "unlim-C07-q037": {
+      "conceptSummary": "Hardness (mg/L as CaCO3) $= \\dfrac{V_{\\text{EDTA}}\\cdot M_{\\text{EDTA}}\\cdot 100000}{V_{\\text{sample}}}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the EDTA formula",
+          "bodyLatex": "Hardness $= \\dfrac{50\\times 0.01 \\times 100000}{100} = 500\\,\\text{mg/L}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: hard = V*M*100000/Vs = 500 mg/L."
+      }
+    },
+    "unlim-C07-q038": {
+      "conceptSummary": "Hardness (mg/L as CaCO3) $= \\dfrac{V_{\\text{EDTA}}\\cdot M_{\\text{EDTA}}\\cdot 100000}{V_{\\text{sample}}}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the EDTA formula",
+          "bodyLatex": "Hardness $= \\dfrac{10\\times 0.01 \\times 100000}{100} = 100\\,\\text{mg/L}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: hard = V*M*100000/Vs = 100 mg/L."
+      }
+    },
+    "unlim-C07-q039": {
+      "conceptSummary": "Hardness (mg/L as CaCO3) $= \\dfrac{V_{\\text{EDTA}}\\cdot M_{\\text{EDTA}}\\cdot 100000}{V_{\\text{sample}}}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the EDTA formula",
+          "bodyLatex": "Hardness $= \\dfrac{40\\times 0.01 \\times 100000}{100} = 400\\,\\text{mg/L}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: hard = V*M*100000/Vs = 400 mg/L."
+      }
+    },
+    "unlim-C07-q040": {
+      "conceptSummary": "Hardness (mg/L as CaCO3) $= \\dfrac{V_{\\text{EDTA}}\\cdot M_{\\text{EDTA}}\\cdot 100000}{V_{\\text{sample}}}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the EDTA formula",
+          "bodyLatex": "Hardness $= \\dfrac{20\\times 0.01 \\times 100000}{100} = 200\\,\\text{mg/L}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: hard = V*M*100000/Vs = 200 mg/L."
+      }
+    }
+  }
+}

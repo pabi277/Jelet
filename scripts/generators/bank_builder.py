@@ -2,7 +2,16 @@
 
 For each scarce unit (E07, P12, C07, M08, C06, P09, P10) it runs every matching
 generator over seeded RNGs and writes one practice-set JSON file per unit,
-following the docs/03 §2.5 schema with sourceType "unlimited-unit".
+following the docs/03 §2.5 schema with sourceType "unlimited-unit". Companion
+worked solutions are written to _data/solutions/practice-<setId>.solutions.json
+(schema §2.3).
+
+Invariants enforced here:
+- Question IDs are globally unique (sequential ``unlim-<UNIT>-qNNN``) and never collide
+  across templates within a set or across sets.
+- maxTwelfths = sum of per-question fullTwelfths.
+- Disjoint seed windows per (template, index) so retries cannot clone a neighbour.
+- Stem-level deduplication so no two emitted questions share a stem.
 """
 from __future__ import annotations
 import json
@@ -27,8 +36,15 @@ UNITS = {
     "P10": ("PHYS", "Transmission of Heat"),
 }
 
-PER_TEMPLATE = 6          # questions per template
+UNITS_ORDER = ["E07", "P12", "C07", "M08", "C06", "P09", "P10"]
+# questions per template so each unit reaches >= 40 distinct items
+# (E07 has 5 templates -> 8 each = 40; the rest have 4 templates -> 10 each = 40)
+PER_TEMPLATE = {"E07": 8}
+DEFAULT_PER_TEMPLATE = 10
 SEED_BASE = 9000
+SEED_STRIDE_TEMPLATE = 1000   # separate seed windows per template
+SEED_STRIDE_INDEX = 100       # separate seed windows per question index (> max retries)
+MAX_RETRIES = 60
 
 
 def unit_classes(unit_id: str):
@@ -36,27 +52,42 @@ def unit_classes(unit_id: str):
             if cls.unit_id == unit_id]
 
 
+def _make_with_seed(cls, seed):
+    """Generate one question from `cls` at `seed`, raising on duplicate/non-finite options."""
+    rng = SeededRNG(seed)
+    return cls().generate(rng)
+
+
 def build_unit(unit_id: str):
     subject_id, title = UNITS[unit_id]
     entries = unit_classes(unit_id)
     questions, solutions = [], {}
+    seen_stems = set()
+    seed_offset = SEED_BASE + UNITS_ORDER.index(unit_id) * 1000
     seq = 0
-    seed_offset = SEED_BASE + UNITS_ORDER.index(unit_id) * 100 if unit_id in UNITS_ORDER else 0
     for ci, (cls, tpl) in enumerate(entries):
-        for k in range(PER_TEMPLATE):
-            seed = seed_offset + ci * 10 + k
+        per_tpl = PER_TEMPLATE.get(unit_id, DEFAULT_PER_TEMPLATE)
+        base = seed_offset + ci * SEED_STRIDE_TEMPLATE
+        for k in range(per_tpl):
+            seed = base + k * SEED_STRIDE_INDEX
             q = None
-            for attempt in range(40):
-                rng = SeededRNG(seed + attempt)
+            used_seed = None
+            for attempt in range(MAX_RETRIES):
                 try:
-                    q = cls().generate(rng)
+                    cand = _make_with_seed(cls, seed + attempt)
+                    if cand["stem"] in seen_stems:
+                        continue  # duplicate stem -> try next seed
+                    q = cand
+                    used_seed = seed + attempt
                     break
                 except AssertionError:
                     continue
             if q is None:
-                raise RuntimeError(f"could not generate distinct question for {unit_id}/{tpl} #{k}")
-            qid = f"{unit_id}-{tpl[:3].upper()}{k + 1:02d}"
+                # parameter pool exhausted for this template; stop adding from it
+                break
+            seen_stems.add(q["stem"])
             seq += 1
+            qid = f"unlim-{unit_id}-q{seq:03d}"
             question = {
                 "id": qid,
                 "qNumber": seq,
@@ -73,7 +104,7 @@ def build_unit(unit_id: str):
                     "status": "active",
                     "correct": q["correct_letters"],
                     "keyTier": "sympy-verified-original",
-                    "sourceRef": f"procedural:{qid}@{tpl}",
+                    "sourceRef": f"Unlimited generator {tpl} (seed={used_seed})",
                 },
                 "difficulty": q["difficulty"],
                 "tags": q["tags"],
@@ -81,7 +112,8 @@ def build_unit(unit_id: str):
             questions.append(question)
             solutions[qid] = q["solution"]
 
-    set_id = f"unlimited-{unit_id.lower()}"
+    max_twelfths = sum(q["fullTwelfths"] for q in questions)
+    set_id = f"unlimited-{unit_id}"
     set_doc = {
         "setId": set_id,
         "sourceType": "unlimited-unit",
@@ -90,7 +122,7 @@ def build_unit(unit_id: str):
         "subjectIds": [subject_id],
         "unitIds": [unit_id],
         "questionCount": len(questions),
-        "maxTwelfths": 12 * len(questions),
+        "maxTwelfths": max_twelfths,
         "recommendedMinutes": len(questions) * 2,
         "authoringNote": f"Procedurally generated, 100% originally authored, SymPy-verified ({len(questions)} questions).",
         "questions": questions,
@@ -98,35 +130,43 @@ def build_unit(unit_id: str):
     return set_doc, solutions
 
 
-UNITS_ORDER = ["E07", "P12", "C07", "M08", "C06", "P09", "P10"]
-
-
 def main():
     os.makedirs(OUT_DIR, exist_ok=True)
-    manifest_add = []
     os.makedirs(SOL_DIR, exist_ok=True)
+    manifest_add = []
     for unit_id in UNITS_ORDER:
         set_doc, solutions = build_unit(unit_id)
-        qid = set_doc["setId"]
+        sid = set_doc["setId"]
         # set JSON (schema §2.5, no embedded solutions)
-        path = os.path.join(OUT_DIR, f"{qid}.json")
+        path = os.path.join(OUT_DIR, f"{sid}.json")
         with open(path, "w", encoding="utf-8") as fh:
             json.dump(set_doc, fh, ensure_ascii=False, indent=2)
         # companion worked solutions (schema §2.3), as data-loader expects
-        sol_path = os.path.join(SOL_DIR, f"practice-{qid}.solutions.json")
+        sol_path = os.path.join(SOL_DIR, f"practice-{sid}.solutions.json")
         with open(sol_path, "w", encoding="utf-8") as fh:
-            json.dump({"solutions": solutions}, fh, ensure_ascii=False, indent=2)
-        print(f"[built] {path}  ({set_doc['questionCount']} questions) + {os.path.basename(sol_path)}")
-        manifest_add.append({"setId": qid, "title": set_doc["title"],
-                             "questionCount": set_doc["questionCount"],
-                             "dataFile": f"./_data/practice-sets/{qid}.json",
-                             "solutionsFile": f"./_data/solutions/practice-{qid}.solutions.json"})
-    # update manifest entries (idempotent: drop any prior entry for these setIds)
+            json.dump({"setId": sid, "solutions": solutions}, fh, ensure_ascii=False, indent=2)
+        print(f"[built] {path}  ({set_doc['questionCount']} questions, maxTwelfths={set_doc['maxTwelfths']}) "
+              f"+ {os.path.basename(sol_path)}")
+        manifest_add.append({
+            "setId": sid,
+            "sourceType": "unlimited-unit",
+            "setKind": "unlimited-unit",
+            "title": set_doc["title"],
+            "subjectIds": set_doc["subjectIds"],
+            "unitIds": set_doc["unitIds"],
+            "questionCount": set_doc["questionCount"],
+            "maxTwelfths": set_doc["maxTwelfths"],
+            "dataFile": f"./_data/practice-sets/{sid}.json",
+            "solutionsFile": f"./_data/solutions/practice-{sid}.solutions.json",
+        })
+
+    # update manifest entries: drop any prior unlimited-unit entry (regenerated fresh),
+    # keep unrelated curated-practice entries, then append the new 7
     manifest_path = os.path.join(ROOT, "_data", "manifest.json")
     with open(manifest_path, encoding="utf-8") as fh:
         manifest = json.load(fh)
-    new_ids = {e["setId"] for e in manifest_add}
-    existing = [e for e in (manifest.get("practiceSets") or []) if e.get("setId") not in new_ids]
+    existing = [e for e in (manifest.get("practiceSets") or [])
+                if e.get("sourceType") != "unlimited-unit"]
     manifest["practiceSets"] = existing + manifest_add
     with open(manifest_path, "w", encoding="utf-8") as fh:
         json.dump(manifest, fh, ensure_ascii=False, indent=2)
