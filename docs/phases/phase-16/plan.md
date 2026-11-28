@@ -1,29 +1,69 @@
-# Phase 16 PLAN — Practice UI Integration ("Unlimited Unit Practice ∞" 5-Card Layout)
+# Phase 16 PLAN — Practice UI Integration ("Unlimited Unit Practice ∞" Card)
 
 > **Previous:** Phase 15 (generators + banks) · **Next:** Phase 17 (QA harness).
+> **Status:** Execution-ready. Slices 16A–16C below are the authoritative build order.
 
 ## Goal
-Wire the Phase 15 `unlimited-<unitId>` banks into `#/practice` without breaking the existing
-5-destination nav (Today · Learn · Practice · Papers · You) or the token/CSS laws.
+Wire the Phase 15 `unlimited-<unitId>` banks (7 units, 280 SymPy-verified questions)
+into `#/practice` as a dedicated **"Unlimited Unit Practice (∞)"** card, without breaking
+the existing 5-destination nav (Today · Learn · Practice · Papers · You) or the
+token/CSS laws (no hardcoded hex, tokens-only styling).
 
-## What ships
-1. **New Practice mode card "Unlimited Unit Practice (∞)"** alongside the existing
-   Mode cards (Cat-I drill, Cat-II mastery, Extra Practice Sets). Selecting a unit (or "All
-   42") opens a batch config: **Batch 10 / 20 / 30 / 50**.
-2. **Mode selector:** `Standard JELET` (verbatim bank) · `WBJEE-JEE Twist` (value/parameter
-   reshuffle of the same verified template) · `Mixed`. Twists are client-side transforms that
-   **never alter the SymPy-verified answer** — they re-pick a seed from the same template.
-3. **Optional BYOK "AI Twist":** rephrases the stem via the existing CodeC BYOK vault
-   (docs/04), injecting the verified question + solution as ground truth (AGENTS §4.3
-   Ground-Truth Lock) so the model cannot contradict the key.
-4. Bank loading uses `data-loader.loadPracticeSet('unlimited-<unitId>')`; the set metadata
-   carries `sourceType:"unlimited-unit"` so it is counted separately from `official-pyq` and
-   `curated-practice` (Official PYQs Practiced counter untouched).
-5. Mistake Queue + Leitner (`questionStats.sourceType`) already key off `sourceType`, so
-   unlimited items flow in automatically (zero-code extensibility, docs/03 §2.5).
+## What ships (slices)
+
+### Slice 16A — Unlimited Unit Practice card (core UI)
+1. New **Practice mode card "Unlimited Unit Practice (∞)"** in `assets/js/views/practice.js`
+   (`renderModeCards()`), placed alongside the existing mode cards.
+2. **Unit selector** — the 7 Phase-15 units (`E07, P12, C07, M08, C06, P09, P10`) plus
+   "All Units". Each entry shows unit id, subject, and available question count.
+3. **Batch selector** — `10 / 20 / 30 / 50`.
+4. Launch → `createSession({ kind: "unlimited", ... })` → `#/practice-run/:sessionId`.
+5. Pool built from `loadAllPracticeSets()` filtered to `sourceType === "unlimited-unit"`
+   (via the manifest `practiceSets[]` entries already carrying `sourceType`).
+
+### Slice 16B — Mode selector + twist engine
+1. **`Standard JELET`** — verbatim bank: the selected unit's own questions.
+2. **`WBJEE-JEE Twist`** — re-picks a different seed/order/subset of the *same* verified
+   unit bank (a client-side reshuffle). **Never alters `key.correct`** — every question
+   is SymPy-verified, so any subset/order is answer-safe (AGENTS §4.3 Ground-Truth Lock).
+3. **`Mixed`** — draws across all 7 units' banks combined (subject/unit mixed).
+4. Twists are pure **pool-selection + ordering transforms** over the verified bank; they
+   re-use `samplePracticeQuestions()` for adaptive/balanced sampling and never mutate a
+   question object or its key.
+
+### Slice 16C — Optional BYOK "AI Twist"
+1. Toggle in the card. **Requires an active BYOK vault** (`vault.apiKey`); when off/absent
+   the card behaves like Standard and shows an explanatory note.
+2. When on, for each served question the AI **rephrases the stem** via the governed AI
+   request (`sendGovernedAiRequest`) with the **verified question + solution injected as
+   immutable ground truth** (`buildGroundTruthSystemPrompt`) — the model cannot contradict
+   the key. The rephrase is a **display-only** transform applied in the runner; the
+   original `stemLatex`, `options`, and `key` are never written back to the bank.
+3. **Graceful fallback**: on any error (no key, rate-limit, abort), fall back to the
+   original stem and surface a toast. AI Twist never changes the answer or scoring.
+
+## Data flow
+- `manifest.practiceSets[]` → `loadAllPracticeSets()` → filter `sourceType:"unlimited-unit"`
+  → unit pools. Each question carries `sourceType:"unlimited-unit"` and `setId`.
+- `data-loader.loadSolutionForQuestion(q)` already routes any non-`official-pyq` `setId`
+  to `loadPracticeSolutions()` (Phase 15 fix) → solutions flow automatically.
+- Mistake Queue + Leitner key off `questionStats.sourceType`, so unlimited items flow in
+  with **zero-code extensibility** (docs/03 §2.5). The "Official PYQs Practiced" counter
+  is untouched (only `official-pyq` counts).
 
 ## Acceptance
-- Phone-first (360–430px) card renders with tokens only; no hardcoded hex.
-- Batch + twist + AI-Twist selectors functional; every served question remains
-  SymPy-verified (twist only reseeds the same template).
-- `node scripts/check_tokens_and_links.mjs` clean; headless 360×800 + 1440×900 + 200% zoom pass.
+- Phone-first (360–430px) card renders with **tokens only**; no hardcoded hex.
+- Unit + Batch + Mode selectors functional; AI-Twist toggle functional with BYOK vault.
+- **Every served question remains SymPy-verified** — twists only reseed/reorder/present;
+  `key.correct` and `sourceType` are never altered.
+- `node scripts/check_tokens_and_links.mjs` clean; `node --test` suite passes.
+- Headless render pass: 360×800 + 1440×900 + 200% zoom (token/CSS laws intact).
+
+## Gates (AGENTS.md §5.4)
+- `verify_bank.py` · `verify_corpus.py` · `verify_solutions_sympy.py` ·
+  `check_tokens_and_links.mjs` · `node --test`.
+
+## Scope guard
+Phase 16 is **UI integration only** — no new generator code, no bank changes. 15C
+(remaining 35 units) is Phase 17+ scope; the card is unit-agnostic and will surface new
+`unlimited-*` packs automatically once their banks exist.

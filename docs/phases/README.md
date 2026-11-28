@@ -28,7 +28,7 @@ Two kinds of documents live here:
 | **13** | **Learn Enrichment from Private Reference Books (AI-assisted, copyright-safe)** | 📋 Researched — awaiting execution · plan **amended 2026-11-25** (vault restructure + unit-model reference; docs-only, not executing) | **`phase-13/plan.md`** |
 | **14** | **AI Tutor Dedicated Phase: Request Governor (rate limits & token budget) + Sheet UI Rebuild + AI Settings** | 📋 Researched — awaiting owner go-ahead · docs-only, zero code · **owner decisions incorporated 2026-11-25** (settings-in-You only · 70 s retry law · NVIDIA provider · `gemini-3.1-flash-lite` default · preview OFF · suggestions hidden during generation · history as 70%-width drawer with search) · research: `docs/09-AI-PHASE-RESEARCH-AUDIT.md` | **`phase-14/plan.md`** |
 | **15** | **SymPy-verified procedural practice generators (7 scarce units: E07, P12, C07, M08, C06, P09, P10)** | ✅ Done · 280 questions, all gates pass · **reviewed & APPROVED (round 4, 0 findings)** | **`phase-15/record.md`** |
-| **16** | **Unlimited Unit Practice UI (∞ card, Batch 10/20/30/50, Standard/WBJEE-JEE Twist/Mixed, BYOK AI Twist)** | 📋 Planned | **`phase-16/plan.md`** |
+| **16** | **Unlimited Unit Practice UI (∞ card, Batch 10/20/30/50, Standard/WBJEE-JEE Twist/Mixed, BYOK AI Twist)** | ✅ Done · 205 tests pass | **`phase-16/record.md`** |
 | **17** | **Procedural generators for remaining units (15C extension)** | 📋 Planned | **`phase-17/plan.md`** |
 | **18** | **Practice-set content expansion & curation tooling** | 📋 Planned | **`phase-18/plan.md`** |
 | **19** | **Generator hardening, coverage & release gates** | 📋 Planned | **`phase-19/plan.md`** |

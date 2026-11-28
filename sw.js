@@ -66,6 +66,7 @@ const SHELL_ASSETS = [
   "./assets/js/core/ai-vault.js",
   "./assets/js/core/ai-governor.js",
   "./assets/js/core/ai-governor-runtime.js",
+  "./assets/js/core/ai-twist.js",
   "./assets/js/core/tutor-context.js",
   "./assets/js/db/indexeddb.js",
   "./assets/js/db/backup.js",

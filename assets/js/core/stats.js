@@ -60,13 +60,14 @@ export function computeStreakDays(submittedTimestamps, nowMs = Date.now()) {
 
 /** Create and persist a new in-progress exam or practice session. */
 export async function createSession({
-  kind = "mock", // "mock" | "drill" | "cat2" | "mistake" | "daily10" | "practice-set"
+  kind = "mock", // "mock" | "drill" | "cat2" | "mistake" | "daily10" | "practice-set" | "unlimited"
   mode = "independent", // "independent" | "assisted"
   paperId = null,
   title = "Practice Session",
   questions = [],
   durationMinutes = null,
   mistakeContext = null,
+  aiTwist = false, // Phase 16: display-only BYOK stem rephrase (key never altered)
 }) {
   const now = new Date().toISOString();
   const sessionId = `sess-${Date.now()}-${Math.random().toString(36).slice(2, 7)}`;
@@ -86,6 +87,7 @@ export async function createSession({
     assistedQuestionIds: [], // qIds where hint/AI was opened
     revealedQuestionIds: [], // qIds already checked in assisted drill
     mistakeContext: mistakeContext || null, // qId -> prior mistake attempt metadata
+    aiTwist: Boolean(aiTwist), // Phase 16: enable BYOK stem rephrase for this session
     durationMs: remainingMs,
     remainingMs,
     lastTickAt: Date.now(),

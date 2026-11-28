@@ -22,6 +22,7 @@ import {
   getQuestionIndex,
   loadSolutionForQuestion,
 } from "../core/data-loader.js";
+import { rephraseStem } from "../core/ai-twist.js";
 import { renderLatex, escapeHtml } from "../core/math.js";
 import {
   scoreQuestion,
@@ -101,11 +102,25 @@ export async function renderPracticeArena(main, query) {
   let drillYear = "ALL";
   let drillCount = 10;
 
+  // Phase 16 — Unlimited Unit Practice (∞) state
+  let unlimitedUnit = "ALL"; // "ALL" or a unitId (E07/P12/C07/M08/C06/P09/P10)
+  let unlimitedBatch = 10; // 10 / 20 / 30 / 50
+  let unlimitedMode = "standard"; // "standard" | "twist" | "mixed"
+  let unlimitedAiTwist = false; // optional BYOK AI rephrase (display-only)
+  let unlimitedPanelOpen = true; // ∞ card expanded by default when packs exist
+
   const allPyqs = papers.flatMap((p) => p.questions);
   const pyqById = new Map(allPyqs.map((q) => [q.id, q]));
   const unitById = new Map(allUnits.map((u) => [u.unitId, u]));
   const allPracticeQs = practiceSets.flatMap((s) => s.questions || []);
   const allQuestionsMap = new Map([...allPyqs, ...allPracticeQs].map((q) => [q.id, q]));
+
+  // Phase 16 — map the Phase-15 unlimited-unit packs by their unit id
+  const unlimitedSets = practiceSets.filter((s) => s.sourceType === "unlimited-unit");
+  const unitToUnlimitedSet = new Map();
+  for (const s of unlimitedSets) {
+    for (const uid of s.unitIds || []) unitToUnlimitedSet.set(uid, s);
+  }
 
   function getEffectiveRouting() {
     if (mode !== "independent") return "balanced";
@@ -259,6 +274,51 @@ export async function renderPracticeArena(main, query) {
     location.hash = `#/practice-run/${sess.sessionId}`;
   }
 
+  async function launchUnlimitedPractice() {
+    // Build the verified pool from the Phase-15 unlimited-unit banks.
+    // Twists only reseed/reorder the SAME SymPy-verified bank — key.correct and
+    // sourceType are never altered (AGENTS §4.3 Ground-Truth Lock).
+    let pool = [];
+    const labelUnit = unlimitedUnit === "ALL" ? "All Units" : unlimitedUnit;
+    if (unlimitedMode === "mixed" || unlimitedUnit === "ALL") {
+      for (const s of unlimitedSets) pool.push(...(s.questions || []));
+    } else {
+      const s = unitToUnlimitedSet.get(unlimitedUnit);
+      if (s) pool.push(...(s.questions || []));
+    }
+    pool = pool.filter((q) => !isVoidedQuestion(q));
+    if (!pool.length) {
+      showToast("No unlimited-unit questions available for this selection.");
+      return;
+    }
+    // WBJEE-JEE Twist: rotate the verified bank for a different subset/order.
+    if (unlimitedMode === "twist") {
+      const offset = 7;
+      pool = [...pool.slice(offset), ...pool.slice(0, offset)];
+    }
+    const sampled = samplePracticeQuestions(pool, unlimitedBatch, {
+      strategy: routingStrategy,
+      mode,
+      questionStats: snapshot.questionStats,
+    });
+    const modeLabel =
+      unlimitedMode === "standard"
+        ? "Standard"
+        : unlimitedMode === "twist"
+        ? "WBJEE-JEE Twist"
+        : "Mixed";
+    const title = `Unlimited ${labelUnit} · ${modeLabel} (${sampled.questions.length} Qs)`;
+    const sess = await createSession({
+      kind: "unlimited",
+      mode,
+      title,
+      questions: sampled.questions,
+      durationMinutes: null,
+      aiTwist: unlimitedAiTwist,
+    });
+    location.hash = `#/practice-run/${sess.sessionId}`;
+  }
+
   function getFilteredDrillPool() {
     // Reuse canonical unit.practiceQuestions / unit.pyqIds mapping for unit-scoped drills
     if (drillUnit !== "ALL" && sourceFilter !== "curated-practice") {
@@ -290,6 +350,113 @@ export async function renderPracticeArena(main, query) {
   function renderModeCards() {
     const slot = $("#practiceCardsSlot", root);
     slot.innerHTML = "";
+
+    // --------------------------------------------------------------------- //
+    // Phase 16 — Unlimited Unit Practice (∞) card
+    // --------------------------------------------------------------------- //
+    if (unlimitedSets.length) {
+      const unitOptions = [...unitToUnlimitedSet.keys()].sort();
+      const totalUnlimitedQs = unlimitedSets.reduce(
+        (n, s) => n + (s.questions || []).length,
+        0
+      );
+      const unitsForUnlimited = unitOptions
+        .map((uid) => {
+          const u = unitById.get(uid);
+          const cnt = (unitToUnlimitedSet.get(uid)?.questions || []).length;
+          return `<option value="${escapeHtml(uid)}" ${unlimitedUnit === uid ? "selected" : ""}>${escapeHtml(uid)} · ${escapeHtml(u?.title || "")} (${cnt})</option>`;
+        })
+        .join("");
+
+      const aiTwistAvailable = true; // shown only as a note; gated at launch by vault
+      const unlimitedCard = el(`
+        <div class="card stack-s">
+          <button type="button" class="mode-card-btn" id="toggleUnlimitedPanel">
+            <span class="mode-card-btn__icon">${icon("icon-flame")}</span>
+            <span class="mode-card-btn__body">
+              <span class="mode-card-btn__title">Unlimited Unit Practice (∞)</span>
+              <span class="mode-card-btn__desc">${unlimitedSets.length} verified unit banks · ${totalUnlimitedQs} SymPy-original Qs · reseedable twists</span>
+            </span>
+            ${icon(unlimitedPanelOpen ? "icon-chevron-down" : "icon-chevron")}
+          </button>
+          <div class="mode-config" ${unlimitedPanelOpen ? "" : "hidden"}>
+            <div class="form-grid-2">
+              <label class="form-field">
+                <span class="form-label">Unit</span>
+                <select class="input-select" id="unlimitedUnitSel">
+                  <option value="ALL" ${unlimitedUnit === "ALL" ? "selected" : ""}>All ${unitOptions.length} Units</option>
+                  ${unitsForUnlimited}
+                </select>
+              </label>
+              <label class="form-field">
+                <span class="form-label">Batch</span>
+                <select class="input-select" id="unlimitedBatchSel">
+                  <option value="10" ${unlimitedBatch === 10 ? "selected" : ""}>10 Questions</option>
+                  <option value="20" ${unlimitedBatch === 20 ? "selected" : ""}>20 Questions</option>
+                  <option value="30" ${unlimitedBatch === 30 ? "selected" : ""}>30 Questions</option>
+                  <option value="50" ${unlimitedBatch === 50 ? "selected" : ""}>50 Questions</option>
+                </select>
+              </label>
+            </div>
+            <div class="cluster-xs" style="margin-top:var(--space-xs);flex-wrap:wrap">
+              <span class="form-label">Mode</span>
+              <div class="segmented segmented--compact" id="unlimitedModeToggle" role="tablist" aria-label="Unlimited practice mode">
+                <button type="button" class="segmented__opt ${unlimitedMode === "standard" ? "is-active" : ""}" data-mode="standard">Standard</button>
+                <button type="button" class="segmented__opt ${unlimitedMode === "twist" ? "is-active" : ""}" data-mode="twist">WBJEE-JEE Twist</button>
+                <button type="button" class="segmented__opt ${unlimitedMode === "mixed" ? "is-active" : ""}" data-mode="mixed">Mixed</button>
+              </div>
+            </div>
+            <label class="form-field" style="margin-top:var(--space-xs)">
+              <span class="form-label" style="display:flex;align-items:center;gap:var(--space-xs)">
+                <input type="checkbox" id="unlimitedAiTwistChk" ${unlimitedAiTwist ? "checked" : ""} style="width:auto" />
+                BYOK AI Twist (rephrase stem, ground-locked)
+              </span>
+            </label>
+            <p class="card__meta" id="unlimitedAiTwistNote"></p>
+            <button type="button" class="btn btn--primary btn--block" id="launchUnlimitedBtn" style="margin-top:var(--space-xs)">
+              ${icon("icon-play")} Start Unlimited Practice (${Math.min(unlimitedBatch, totalUnlimitedQs)} Qs)
+            </button>
+          </div>
+        </div>
+      `);
+
+      // AI-Twist availability note (requires a configured BYOK vault)
+      const aiNote = $(`#unlimitedAiTwistNote`, unlimitedCard);
+      if (unlimitedAiTwist) {
+        aiNote.textContent =
+          "AI Twist is on: stems are rephrased by your BYOK model with the verified answer locked. Fallback to the original stem if the model is unavailable.";
+      } else {
+        aiNote.textContent =
+          "Turn on AI Twist to rephrase stems via your BYOK vault (requires a saved API key); the verified key is never altered.";
+      }
+
+      $(`#toggleUnlimitedPanel`, unlimitedCard).addEventListener("click", () => {
+        unlimitedPanelOpen = !unlimitedPanelOpen;
+        renderModeCards();
+      });
+      $(`#unlimitedUnitSel`, unlimitedCard)?.addEventListener("change", (ev) => {
+        unlimitedUnit = ev.target.value;
+        renderModeCards();
+      });
+      $(`#unlimitedBatchSel`, unlimitedCard)?.addEventListener("change", (ev) => {
+        unlimitedBatch = Number(ev.target.value);
+        renderModeCards();
+      });
+      unlimitedCard.querySelectorAll("#unlimitedModeToggle .segmented__opt").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          unlimitedMode = btn.dataset.mode;
+          renderModeCards();
+        });
+      });
+      $(`#unlimitedAiTwistChk`, unlimitedCard)?.addEventListener("change", (ev) => {
+        unlimitedAiTwist = ev.target.checked;
+        renderModeCards();
+      });
+      $(`#launchUnlimitedBtn`, unlimitedCard)?.addEventListener("click", () => {
+        launchUnlimitedPractice();
+      });
+      slot.appendChild(unlimitedCard);
+    }
 
     const pool = getSourcePool();
     const cat2Pool = pool.filter((q) => q.category === 2 && !isVoidedQuestion(q));
@@ -777,6 +944,49 @@ export async function renderPracticeRunner(main, sessionId, { openAiTutor } = {}
   const isSessionAssisted = session.mode === "assisted";
   let submitting = false; // double-submit guard for Finish & Score
 
+  // Phase 16 — AI Twist: display-only stem rephrase (key/options never altered).
+  const aiTwistEnabled = Boolean(session.aiTwist);
+  const rephraseCache = new Map(); // qId -> { text: string|null, done: boolean }
+
+  async function ensureRephrase(q) {
+    if (!aiTwistEnabled || !q) return;
+    if (rephraseCache.has(q.id)) return; // already requested
+    // Mark loading, then fire the governed rephrase request in the background.
+    rephraseCache.set(q.id, { text: null, done: false });
+    const sol = await loadSolutionForQuestion(q);
+    const rephrased = await rephraseStem(q, sol);
+    rephraseCache.set(q.id, { text: rephrased, done: true });
+    // If the user is still on this question, refresh the stem display.
+    if (questions[currentIndex] && questions[currentIndex].id === q.id) {
+      refreshRephraseDisplay(q);
+    }
+  }
+
+  function refreshRephraseDisplay(q) {
+    const slot = $("#pracRephraseBadge", root);
+    const stemEl = $("#pracStemSlot", root);
+    if (!slot || !stemEl) return;
+    const rep = rephraseCache.get(q.id);
+    const display = rep && rep.done && rep.text ? rep.text : q.stemLatex;
+    stemEl.innerHTML = renderLatex(display, { preserveNewlines: true });
+    if (!aiTwistEnabled) {
+      slot.hidden = true;
+      return;
+    }
+    if (rep && rep.done && rep.text) {
+      // Rephrase loaded — show the locked-key badge.
+      slot.hidden = false;
+      slot.innerHTML = `${icon("icon-spark")} AI Twist · rephrased (key locked)`;
+    } else if (rep && !rep.done) {
+      // Request in flight — subtle loading badge.
+      slot.hidden = false;
+      slot.innerHTML = `${icon("icon-spark")} AI Twist · rephrasing…`;
+    } else {
+      // Done but no rephrase (fallback to original stem) — badge stays hidden.
+      slot.hidden = true;
+    }
+  }
+
   async function persist() {
     session.currentIndex = currentIndex;
     session.responses = responses;
@@ -929,7 +1139,10 @@ export async function renderPracticeRunner(main, sessionId, { openAiTutor } = {}
 
         ${mistakeBannerHtml}
 
-        <div class="question-stem">${renderLatex(q.stemLatex, { preserveNewlines: true })}</div>
+        <div class="cluster-xs" style="margin-bottom:var(--space-2xs)">
+          <span class="badge badge--review" id="pracRephraseBadge" hidden></span>
+        </div>
+        <div class="question-stem" id="pracStemSlot">${renderLatex(q.stemLatex, { preserveNewlines: true })}</div>
         ${q.stemFigure?.src ? `<div class="figure-frame" data-stem-figure="true"></div>` : ""}
 
         <div class="stack-xs">${optionsHtml}</div>
@@ -969,6 +1182,9 @@ export async function renderPracticeRunner(main, sessionId, { openAiTutor } = {}
     slot.innerHTML = "";
     slot.appendChild(card);
     hydrateQuestionFigures(card, q);
+    // Phase 16 — fire the display-only AI-Twist rephrase in the background.
+    ensureRephrase(q);
+    refreshRephraseDisplay(q);
 
     if (isRevealed) {
       const sol = await loadSolutionForQuestion(q);
