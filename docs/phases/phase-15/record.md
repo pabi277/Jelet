@@ -127,6 +127,25 @@ and four MINOR findings resolved:
   `unlimited-{E07,P12,C07,M08,C06,P09,P10}.json` in `record.md`/`reviewer-prompt.md`;
   indexed Phases 15–19 in `docs/phases/README.md`.
 
+## Review round 3 — findings addressed
+A third review confirmed all Round-2 items resolved, then flagged one regression
+introduced by the Round-2 escape fix plus one tightening note. Both resolved:
+- **BLOCKER — `E07.py` line 97 dropped a closing brace.** The `\,` escape edit
+  accidentally removed the `\dfrac` denominator's closing `}}`, so the 8
+  `virtual_ground_vo` solutions emitted an unclosed `\dfrac` and crashed KaTeX
+  (`Unexpected end of input ... expected '}'`). Restored `{{{R1}}}` → the denominator
+  now closes correctly and renders as `-\\dfrac{20\\cdot3}{2}\\,\\text{V} = -30\\,\\text{V}`.
+  Regenerated `practice-unlimited-E07.solutions.json`.
+- **Preventive — `verify_bank.py` brace-balance check.** `_check_latex` now also asserts
+  `{`/`}` balance (and this check now runs over `conceptSummary` in addition to
+  `steps[].bodyLatex`), so broken `\\frac`/`\\dfrac` macros fail the gate automatically.
+  A negative test (dropped brace) confirms the gate catches this class.
+- **MINOR — `_rederive_cat2` silently skipped unrecognized statements.** Added
+  `else: return None` so any option not in `OPAMP_CANON` fails loudly instead of being
+  judged. A negative test (altered statement text) confirms the gate fires.
+- **Post-fix verification:** KaTeX (`throwOnError: true`) compiled all **1008 solution**
+  and **2180 question** TeX expressions with zero errors.
+
 ## Gates run (all 4, per AGENTS.md §5.4)
 - `python3 scripts/generators/verify_bank.py` — ✅ 7 files, 280 Qs, 0 failures.
 - `python3 scripts/verify_solutions_sympy.py` — ✅ PASSED: 400 solutions validated,

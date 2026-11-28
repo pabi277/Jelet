@@ -79,6 +79,11 @@ def _finite(v) -> bool:
 def _check_latex(latex: str, where: str, fails: list):
     if latex.count("$") % 2 != 0:
         fails.append(f"{where}: unbalanced $ delimiters")
+    if latex.count("{") != latex.count("}"):
+        fails.append(
+            f"{where}: unbalanced braces '{{' vs '}}' "
+            f"({latex.count('{')} vs {latex.count('}')}) in {latex!r}"
+        )
     if re.search(r"\\cdot[A-Za-z]", latex):
         fails.append(f"{where}: broken '\\cdot<letter>' macro in {latex!r}")
 
@@ -249,6 +254,9 @@ def _rederive_cat2(stem, options):
         if latex in OPAMP_CANON:
             if truth[OPAMP_CANON.index(latex)]:
                 expected.add(o["id"])
+        else:
+            # unrecognized option statement: fail loudly rather than silently skip
+            return None
     return expected
 
 
@@ -427,6 +435,7 @@ def verify_file(path: str):
                     if f not in st:
                         fails.append(f"{where}: step missing field {f!r}")
                 _check_latex(st.get("bodyLatex", ""), where, fails)
+            _check_latex(sol.get("conceptSummary", ""), where, fails)
 
         # independent answer re-derivation
         _verify_answer(q, fails)

@@ -94,7 +94,7 @@ class E07VirtualGroundVo(BaseGenerator):
                     {"stepNumber": 1, "title": "Input current",
                      "bodyLatex": "$I = \\dfrac{V_{\\text{in}}}{R_1} = \\dfrac{" + str(Vin) + "\\,\\text{V}}{" + str(R1) + "\\,\\text{k}\\Omega} = \\dfrac{" + str(Vin) + "}{" + str(R1) + "}\\,\\text{mA}$."},
                     {"stepNumber": 2, "title": "Output voltage",
-                     "bodyLatex": f"$V_o = -I R_f = -\\dfrac{{{Rf}\\cdot{Vin}}}{{{R1}\\,\\text{{V}} = {latex_expr(Vo)}\\,\\text{{V}}$."},
+                     "bodyLatex": f"$V_o = -I R_f = -\\dfrac{{{Rf}\\cdot{Vin}}}{{{R1}}}\\,\\text{{V}} = {latex_expr(Vo)}\\,\\text{{V}}$."},
                 ],
                 "verification_note": f"sympy: Vo = -Rf*Vin/R1 = {Vo} V.",
             },
