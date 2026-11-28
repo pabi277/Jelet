@@ -25,7 +25,7 @@ units, wiring them into the app's `#/practice` view. Review these artifacts:
   updates the manifest.
 - `scripts/generators/verify_bank.py` — independent SymPy re-derivation gate.
 - `scripts/generators/units/{E07,P12,C07,M08,C06,P09,P10}.py` — the 29 generators.
-- `_data/practice-sets/unlimited-{e07,p12,c07,m08,c06,p09,p10}.json` — the 280 generated
+- `_data/practice-sets/unlimited-{E07,P12,C07,M08,C06,P09,P10}.json` — the 280 generated
   questions (docs/03 §2.5 schema).
 - `_data/solutions/practice-unlimited-<unit>.solutions.json` — companion worked solutions
   (docs/03 §2.3 schema).
@@ -66,7 +66,7 @@ Return your findings as a **numbered list**, most severe first. For each item gi
 
 - **Severity:** `BLOCKER` (wrong/broken, must fix) / `MAJOR` (should fix) / `MINOR`
   (nice-to-have).
-- **Location:** file path + question/template id, e.g. `_data/practice-sets/unlimited-e07.json · q012 (inverting_gain)`.
+- **Location:** file path + question/template id, e.g. `_data/practice-sets/unlimited-E07.json · q012 (inverting_gain)`.
 - **What you found** and **what the correct state should be.**
 
 Then finish with a one-line verdict: `APPROVE` (no blockers/majors),

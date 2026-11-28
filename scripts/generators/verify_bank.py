@@ -1,21 +1,24 @@
-"""Phase 15 bank verifier: independent invariant gate (NOT a re-run of the builder).
+"""Phase 15 bank verifier: independent answer re-derivation + invariant gate.
 
-This gate reads the emitted artifacts and checks them against invariants that are
-independent of the generator code (it deliberately does NOT call ``build_unit``,
-so it cannot reproduce the builder's own bugs). It validates:
+This gate reads the emitted artifacts and (a) independently re-derives each
+question's expected answer from its ``stemLatex`` — keyed by the template name in
+``key.sourceRef`` — without importing ``units/*.py`` or ``build_unit``, and
+(b) checks structural invariants. It validates:
 
-  1. Schema fidelity (docs/03 §2.5 question fields, §2.3 solution fields).
-  2. Every option value is a finite real number (no zoo/oo/nan) and all options
-     within a question are pairwise distinct.
-  3. Category-I: exactly one correct letter; Category-II: 1..4 correct letters,
-     all drawn from the option ids.
-  4. Question IDs are globally unique across every set, and every set's solutions
-     cover its questions exactly 1-to-1 (no overwritten/missing entries).
-  5. maxTwelfths == sum(fullTwelfths); fullTwelfths/negativeTwelfths match category.
-  6. No two questions within a set share the same stem.
-  7. LaTeX sanity: no broken ``\\cdot<letter>`` macros and balanced $ delimiters.
-  8. keyTier == "sympy-verified-original"; sourceType/setKind are "unlimited-unit".
-  9. Manifest practiceSets[] entries are consistent with the files (counts, files).
+  1. Mathematical correctness: for every Cat-I question the keyed option's value
+     equals the independently SymPy-computed answer; for the Cat-II template all
+     four option statements are individually judged against the stem parameters.
+  2. Schema fidelity (docs/03 §2.5 question fields, §2.3 solution fields).
+  3. Every Cat-I option value is a finite real number and all options are distinct;
+     Cat-II option statements are distinct.
+  4. Category-I: exactly one correct letter; Category-II: 1..4 correct letters from
+     the option ids.
+  5. Question IDs globally unique; solutions cover questions exactly 1-to-1.
+  6. maxTwelfths == sum(fullTwelfths); twelfths match category.
+  7. No duplicate stems within a set.
+  8. LaTeX sanity (no broken ``\\cdot<letter>``, balanced ``$``).
+  9. Manifest practiceSets[] consistency (unlimited-unit entries fully checked;
+     curated-practice entries accepted without the unlimited-unit assertions).
 
 Exit code 0 on full pass; 1 on any failure.
 """
@@ -37,31 +40,32 @@ KEY_REQUIRED = ["status", "correct", "keyTier", "sourceRef"]
 SOL_REQUIRED = ["conceptSummary", "steps", "verification"]
 STEP_REQUIRED = ["stepNumber", "title", "bodyLatex"]
 
+import sympy as sp
 
-def _parse_value(latex: str):
-    """Parse a simple option latex fragment back to a sympy expression (best effort)."""
-    import sympy as sp
-    t = latex.strip().strip("$")
-    # \frac{a}{b} and \dfrac{a}{b} -> (a)/(b)
-    t = re.sub(r"\\d?frac\{([^}]*)\}\{([^}]*)\}", r"(\1)/(\2)", t)
-    for pat, repl in [
-        (r"\\cdot", "*"),
-        (r"\\text\{([^}]*)\}", lambda m: m.group(1)),
-        (r"\\left", ""), (r"\\right", ""), (r"\\,", ""),
-        (r"\\text", ""), (r"\{", ""), (r"\}", ""),
-    ]:
-        t = re.sub(pat, repl, t)
-    t = t.replace("{", "").replace("}", "")
-    t = re.sub(r"(?:cm|mol|dB|W|K|g|V)\b.*$", "", t).strip()  # drop any trailing unit
-    t = t.replace(" ", "")  # e.g. "- (2)/(3)" -> "-(2)/(3)"
+
+# --------------------------------------------------------------------------- #
+# LaTeX number / option-value parsing
+# --------------------------------------------------------------------------- #
+def _latex_num(s):
+    """Parse a latex number fragment (int, decimal, or \\frac{a}{b}) to sympy."""
+    s = s.strip()
+    s = re.sub(r"\\d?frac\{([^}]*)\}\{([^}]*)\}", r"(\1)/(\2)", s)
+    s = s.replace("{", "").replace("}", "").replace(" ", "")
     try:
-        return sp.sympify(t)
+        # parse plain integers/decimals as exact Rationals (avoid Float rounding)
+        if re.fullmatch(r"-?\d+(\.\d+)?", s):
+            return sp.Rational(s)
+        return sp.sympify(s)
     except Exception:
         return None
 
 
+def _parse_value(latex: str):
+    """Parse a full option latex string (with $...$) to a sympy expression."""
+    return _latex_num(latex.strip().strip("$"))
+
+
 def _finite(v) -> bool:
-    import sympy as sp
     if v is None:
         return False
     if v in (sp.zoo, sp.oo, -sp.oo, sp.nan):
@@ -79,6 +83,240 @@ def _check_latex(latex: str, where: str, fails: list):
         fails.append(f"{where}: broken '\\cdot<letter>' macro in {latex!r}")
 
 
+def _match_option(options, expected):
+    """Return the option id whose parsed value equals `expected` (sympy)."""
+    for o in options:
+        v = _parse_value(o["latex"])
+        if v is not None and sp.simplify(expected - v) == 0:
+            return o["id"]
+    return None
+
+
+# --------------------------------------------------------------------------- #
+# Template re-derivation engine (independent of units/*.py and build_unit)
+# Each spec: params = {name: regex}, compute = lambda p -> expected sympy value.
+# --------------------------------------------------------------------------- #
+SPECS = {
+    # E07
+    "inverting_gain": {
+        "params": {"R1": r"R_1=(\d+)", "Rf": r"R_f=(\d+)"},
+        "compute": lambda p: -p["Rf"] / p["R1"],
+    },
+    "non_inverting_gain": {
+        "params": {"R1": r"R_1=(\d+)", "Rf": r"R_f=(\d+)"},
+        "compute": lambda p: 1 + p["Rf"] / p["R1"],
+    },
+    "virtual_ground_vo": {
+        "params": {"R1": r"R_1=(\d+)", "Rf": r"R_f=(\d+)", "Vin": r"in\}\}=(\d+)"},
+        "compute": lambda p: -p["Rf"] * p["Vin"] / p["R1"],
+    },
+    "cmrr_db": {
+        "params": {"Ad": r"A_d=(\d+)", "Ac": r"A_c=(\d+)"},
+        "compute": lambda p: 20 * sp.log(p["Ad"] / p["Ac"], 10),
+    },
+    # P12
+    "plane_mirror_distance": {
+        "params": {"d": r"placed \$(\d+)"},
+        "compute": lambda p: 2 * p["d"],
+    },
+    "inclined_mirrors": {
+        "params": {"theta": r"theta = (\d+)"},
+        "compute": lambda p: sp.Integer(360) // p["theta"] - 1,
+    },
+    "spherical_mirror_v": {
+        "params": {"f": r"f=(\d+)", "u": r"u=(\d+)"},
+        "compute": lambda p: p["u"] * p["f"] / (p["u"] - p["f"]),
+    },
+    "spherical_mirror_mag": {
+        "params": {"f": r"f=(\d+)", "u": r"u=(\d+)"},
+        "compute": lambda p: p["f"] / (p["u"] - p["f"]),
+    },
+    # C07
+    "hardness_caco3": {
+        "params": {"ca": r"Ca\}\^\{2\+\}\s*=\s*(\d+)",
+                   "mg": r"Mg\}\^\{2\+\}\s*=\s*([\d.]+)"},
+        "compute": lambda p: p["ca"] * 50 * 2 / 40 + p["mg"] * 50 * 2 / sp.Rational(243, 10),
+    },
+    "temporary_hardness": {
+        "params": {"H": r"total hardness \$(\d+)", "P": r"permanent hardness \$(\d+)"},
+        "compute": lambda p: p["H"] - p["P"],
+    },
+    "chlorination_dose": {
+        "params": {"D": r"demand \$(\d+)", "R": r"residual of \$(\d+)"},
+        "compute": lambda p: p["D"] + p["R"],
+    },
+    "edta_hardness": {
+        "params": {"V": r"required \$(\d+)"},
+        "compute": lambda p: p["V"] * sp.Rational(1, 100) * 100000 / 100,
+    },
+    # M08
+    "euler_homogeneous": {
+        "params": {"a": r"(?:(\d+)\s*\\cdot\s*)?x\s*\\cdot\s*y",
+                   "x0": r"\(x,y\)=\((\d+)", "y0": r"\(x,y\)=\(\d+,(\d+)"},
+        "compute": lambda p: 2 * (p["x0"] ** 2 + p["a"] * p["x0"] * p["y0"] + p["y0"] ** 2),
+    },
+    "first_partial": {
+        "params": {"a": r"(?:(\d+)\s*\\cdot\s*)?x\s*\\cdot\s*y",
+                   "b": r"\\cdot y\s*\+\s*(\d+)",
+                   "x0": r"at \$\((\d+)", "y0": r"at \$\(\d+,(\d+)\)"},
+        "compute": lambda p: 3 * p["x0"] ** 2 * p["y0"] ** 2 + p["a"] * p["y0"],
+    },
+    "implicit_diff": {
+        "params": {"coeff": r"(?:(\d+)\s*\\cdot\s*)?x\s*\\cdot\s*y",
+                   "x0": r"at \$\((\d+)", "y0": r"at \$\(\d+,(\d+)\)"},
+        "compute": lambda p: -(p["x0"] + (p["coeff"] / 2) * p["y0"]) / (p["y0"] + (p["coeff"] / 2) * p["x0"]),
+    },
+    "total_differential": {
+        "params": {"x": r"\$x=(\d+)", "y": r"\$y=(\d+)",
+                   "dx": r"Delta x=([^$]+)", "dy": r"Delta y=([^$]+)"},
+        "compute": lambda p: p["y"] * p["dx"] + p["x"] * p["dy"],
+    },
+    # C06
+    "ellingham_stability": {
+        "params": {"dGA": r"A-oxide is \$(-?\d+)", "dGB": r"B-oxide is \$(-?\d+)"},
+        "compute": lambda p: min(p["dGA"], p["dGB"]),
+    },
+    "calcination_cao": {
+        "params": {"m": r"From \$(\d+)"},
+        "compute": lambda p: p["m"] * 56 / 100,
+    },
+    "blister_copper": {
+        "params": {"x": r"From \$(\d+)"},
+        "compute": lambda p: 2 * p["x"],
+    },
+    "cyanidation": {
+        "params": {"x": r"leach \$(\d+)"},
+        "compute": lambda p: 2 * p["x"],
+    },
+    # P09
+    "linear_expansion": {
+        "params": {"p": r"alpha = (\d+)", "L0": r"L_0=(\d+)", "dT": r"Delta T=(\d+)"},
+        "compute": lambda p: sp.Rational(p["p"], 10**6) * p["L0"] * p["dT"],
+    },
+    "area_expansion": {
+        "params": {"p": r"alpha = (\d+)", "A0": r"A_0=(\d+)", "dT": r"Delta T=(\d+)"},
+        "compute": lambda p: 2 * sp.Rational(p["p"], 10**6) * p["A0"] * p["dT"],
+    },
+    "volume_expansion": {
+        "params": {"p": r"alpha = (\d+)", "V0": r"V_0=(\d+)", "dT": r"Delta T=(\d+)"},
+        "compute": lambda p: 3 * sp.Rational(p["p"], 10**6) * p["V0"] * p["dT"],
+    },
+    "pendulum_error": {
+        "params": {"p": r"alpha = (\d+)", "dT": r"Delta T=(\d+)"},
+        "compute": lambda p: sp.Rational(p["p"], 10**6) * p["dT"] / 2,
+    },
+    # P10
+    "stefan_boltzmann": {
+        "params": {"A": r"A=(\d+)", "T": r"T=(\d+)", "e": r"e=([^$]+)"},
+        "compute": lambda p: p["e"] * sp.Rational(567, 10**10) * p["A"] * p["T"] ** 4,
+    },
+    "newton_cooling": {
+        "params": {"T0": r"initially \$(\d+)", "t": r"t=(\d+)"},
+        "compute": lambda p: p["T0"] * sp.Rational(1, 2) ** (p["t"] // 10),
+    },
+    "conduction_rate": {
+        "params": {"A": r"A=(\d+)", "dT": r"Delta T=(\d+)", "dL": r"L=(\d+)"},
+        "compute": lambda p: 8 * p["A"] * p["dT"] / p["dL"],
+    },
+    "compound_bar": {
+        "params": {"k1": r"k_1=(\d+)", "L1": r"L_1=(\d+)",
+                   "k2": r"k_2=(\d+)", "L2": r"L_2=(\d+)"},
+        "compute": lambda p: (lambda h1, h2: h1 * h2 / (h1 + h2))(
+            p["k1"] * 60 / p["L1"], p["k2"] * 60 / p["L2"]),
+    },
+}
+
+# Category-II opamp_facts: canonical statements and their truth as functions of params.
+OPAMP_CANON = [
+    "$\\text{The magnitude of the gain } |A_v| > 1$",
+    "$\\text{The output is inverted relative to the input}$",
+    "$\\text{There is no phase shift between input and output}$",
+    "$\\text{Input impedance is approximately } R_1$",
+]
+
+
+def _rederive_cat2(stem, options):
+    """Return the expected correct letter set for the opamp_facts Cat-II template."""
+    mRf = re.search(r"R_f=(\d+)", stem)
+    mR1 = re.search(r"R_1=(\d+)", stem)
+    if not (mRf and mR1):
+        return None
+    Rf, R1 = sp.Integer(mRf.group(1)), sp.Integer(mR1.group(1))
+    truth = [Rf > R1, True, False, True]
+    expected = set()
+    for o in options:
+        latex = o["latex"]
+        if latex in OPAMP_CANON:
+            if truth[OPAMP_CANON.index(latex)]:
+                expected.add(o["id"])
+    return expected
+
+
+def _template_of(source_ref: str):
+    m = re.search(r"generator (\w+)", source_ref or "")
+    return m.group(1) if m else None
+
+
+def _extract_params(spec, stem):
+    params = {}
+    for name, pat in spec["params"].items():
+        m = re.search(pat, stem)
+        if not m:
+            return None
+        # 'a'/'coeff' use an optional leading coefficient group; absence means 1
+        if name in ("a", "coeff"):
+            g = m.group(1)
+            params[name] = sp.Integer(g) if g else sp.Integer(1)
+            continue
+        val = m.group(1)
+        num = _latex_num(val)
+        if num is None:
+            return None
+        params[name] = num
+    return params
+
+
+def _verify_answer(q, fails):
+    """Independently re-derive the expected answer and check it against key.correct."""
+    where = f"{q['_sid']} · {q['id']}"
+    tpl = _template_of(q["key"].get("sourceRef", ""))
+    cat = q.get("category")
+    options = q["options"]
+    if cat == 2:
+        if tpl == "opamp_facts":
+            expected = _rederive_cat2(q["stemLatex"], options)
+            if expected is None:
+                fails.append(f"{where}: could not parse opamp_facts parameters")
+                return
+            if set(q["key"]["correct"]) != expected:
+                fails.append(f"{where}: Cat-II key {q['key']['correct']} != re-derived {sorted(expected)}")
+            return
+        fails.append(f"{where}: unhandled Cat-II template {tpl}")
+        return
+    spec = SPECS.get(tpl)
+    if not spec:
+        fails.append(f"{where}: no re-derivation spec for template {tpl!r}")
+        return
+    params = _extract_params(spec, q["stemLatex"])
+    if params is None:
+        fails.append(f"{where}: could not extract parameters for {tpl} from stem")
+        return
+    try:
+        expected = sp.simplify(spec["compute"](params))
+    except Exception as e:
+        fails.append(f"{where}: re-derivation error for {tpl}: {e}")
+        return
+    matched = _match_option(options, expected)
+    if matched is None:
+        fails.append(f"{where}: no option matches re-derived value {expected} (tpl {tpl})")
+        return
+    if matched not in q["key"]["correct"]:
+        fails.append(f"{where}: key {q['key']['correct']} != re-derived correct [{matched}] (tpl {tpl})")
+
+
+# --------------------------------------------------------------------------- #
+# File + manifest verification
+# --------------------------------------------------------------------------- #
 def verify_file(path: str):
     with open(path, encoding="utf-8") as fh:
         set_doc = json.load(fh)
@@ -95,7 +333,6 @@ def verify_file(path: str):
     fails = []
     questions = set_doc.get("questions", [])
 
-    # set-level schema
     for f in ["setId", "sourceType", "setKind", "title", "subjectIds", "unitIds",
               "questionCount", "maxTwelfths", "recommendedMinutes", "authoringNote", "questions"]:
         if f not in set_doc:
@@ -114,9 +351,9 @@ def verify_file(path: str):
     seen_stems = set()
     qids_in_solutions = set()
     for q in questions:
+        q["_sid"] = sid
         qid = q.get("id", "?")
         where = f"{sid} · {qid}"
-        # question schema
         for f in Q_REQUIRED:
             if f not in q:
                 fails.append(f"{where}: question missing field {f!r}")
@@ -124,23 +361,20 @@ def verify_file(path: str):
             fails.append(f"{where}: sourceType != unlimited-unit")
         if q.get("key", {}).get("keyTier") != "sympy-verified-original":
             fails.append(f"{where}: keyTier != sympy-verified-original")
-        # global id uniqueness
         if qid in seen_ids:
             fails.append(f"{where}: DUPLICATE question id")
         seen_ids.add(qid)
-        # stem uniqueness within set
         stem = q.get("stemLatex", "")
         if stem in seen_stems:
             fails.append(f"{where}: DUPLICATE stem within set")
         seen_stems.add(stem)
         _check_latex(stem, where, fails)
-        # twelfths vs category
         cat = q.get("category")
         if cat == 1 and (q.get("fullTwelfths") != 12 or q.get("negativeTwelfths") != 3):
             fails.append(f"{where}: Cat-I twelfths mismatch")
         if cat == 2 and (q.get("fullTwelfths") != 24 or q.get("negativeTwelfths") != 0):
             fails.append(f"{where}: Cat-II twelfths mismatch")
-        # options
+
         opts = q.get("options", [])
         if len(opts) != 4:
             fails.append(f"{where}: expected 4 options, got {len(opts)}")
@@ -151,7 +385,6 @@ def verify_file(path: str):
                     fails.append(f"{where}: option missing field {f!r}")
             _check_latex(o.get("latex", ""), where, fails)
             values.append(o.get("latex", ""))
-        # numeric finiteness + distinctness (Category-I only; Cat-II options are prose)
         if cat == 1:
             num_values = [_parse_value(v) for v in values]
             for i, v in enumerate(num_values):
@@ -166,10 +399,9 @@ def verify_file(path: str):
                         except Exception:
                             pass
         else:
-            # Cat-II: option statement texts must be distinct
             if len(set(values)) != len(values):
                 fails.append(f"{where}: duplicate Category-II option statements")
-        # key validity
+
         correct = q.get("key", {}).get("correct", [])
         opt_ids = [o["id"] for o in opts]
         if cat == 1 and len(correct) != 1:
@@ -179,24 +411,26 @@ def verify_file(path: str):
         for cl in correct:
             if cl not in opt_ids:
                 fails.append(f"{where}: correct letter {cl} not among options")
-        # solution companion
+
         if qid not in solutions:
             fails.append(f"{where}: no companion solution")
-            continue
-        sol = solutions[qid]
-        qids_in_solutions.add(qid)
-        for f in SOL_REQUIRED:
-            if f not in sol:
-                fails.append(f"{where}: solution missing field {f!r}")
-        if sol.get("verification", {}).get("method") != "sympy":
-            fails.append(f"{where}: verification.method != sympy")
-        for st in sol.get("steps", []):
-            for f in STEP_REQUIRED:
-                if f not in st:
-                    fails.append(f"{where}: step missing field {f!r}")
-            _check_latex(st.get("bodyLatex", ""), where, fails)
+        else:
+            qids_in_solutions.add(qid)
+            sol = solutions[qid]
+            for f in SOL_REQUIRED:
+                if f not in sol:
+                    fails.append(f"{where}: solution missing field {f!r}")
+            if sol.get("verification", {}).get("method") != "sympy":
+                fails.append(f"{where}: verification.method != sympy")
+            for st in sol.get("steps", []):
+                for f in STEP_REQUIRED:
+                    if f not in st:
+                        fails.append(f"{where}: step missing field {f!r}")
+                _check_latex(st.get("bodyLatex", ""), where, fails)
 
-    # solution coverage 1-to-1
+        # independent answer re-derivation
+        _verify_answer(q, fails)
+
     for qid in qids_in_solutions:
         if qid not in seen_ids:
             fails.append(f"{sid}: solutions has orphan id {qid}")
@@ -217,11 +451,10 @@ def verify_manifest():
         if sid in seen:
             fails.append(f"manifest: duplicate setId {sid}")
         seen.add(sid)
-        if e.get("sourceType") != "unlimited-unit":
-            fails.append(f"manifest · {sid}: sourceType != unlimited-unit")
-        if e.get("setKind") != "unlimited-unit":
-            fails.append(f"manifest · {sid}: setKind != unlimited-unit")
-        # cross-check count + file existence
+        # unlimited-unit-specific assertions only apply to unlimited-unit packs
+        if e.get("sourceType") == "unlimited-unit":
+            if e.get("setKind") != "unlimited-unit":
+                fails.append(f"manifest · {sid}: setKind != unlimited-unit")
         p = os.path.join(ROOT, "_data", "practice-sets", f"{sid}.json")
         if not os.path.exists(p):
             fails.append(f"manifest · {sid}: set file missing")
@@ -230,7 +463,7 @@ def verify_manifest():
             sdoc = json.load(fh)
         if e.get("questionCount") != sdoc.get("questionCount"):
             fails.append(f"manifest · {sid}: questionCount mismatch")
-        if e.get("maxTwelfths") != sdoc.get("maxTwelfths"):
+        if e.get("maxTwelfths") is not None and e.get("maxTwelfths") != sdoc.get("maxTwelfths"):
             fails.append(f"manifest · {sid}: maxTwelfths mismatch")
     return fails
 

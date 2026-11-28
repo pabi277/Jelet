@@ -106,6 +106,27 @@ REQUIRED). All resolved:
   chemistry wrapped in LaTeX, `{a}xy` rendered via SymPy.
 - **Mutable defaults / registry docstring** — immutable `tags` default; docstring fixed.
 
+## Review round 2 — findings addressed
+A second review confirmed all 9 Round-1 blockers resolved (280/280 exact key matches,
+0 duplicates, runtime/scoring wiring pass, all gates + `node --test` pass). One MAJOR
+and four MINOR findings resolved:
+- **MAJOR — `verify_bank.py` did not re-derive answers.** Rewrote it with a template-keyed
+  re-derivation engine: for every question it parses parameters from `stemLatex` (keyed by
+  the template name in `key.sourceRef`, without importing `units/*.py` or `build_unit`),
+  independently computes the expected SymPy answer, and asserts the keyed option matches
+  (Cat-I) or judges all four statements against the stem parameters (Cat-II). A negative
+  test (mutating a key) is confirmed to fail the gate. `verify_manifest()` now scopes
+  `unlimited-unit` assertions to `unlimited-*` entries and accepts `curated-practice` packs.
+- **MINOR — P10 Stefan stems began lowercase "a black body".** Capitalized to "A black
+  body" / "A grey body"; regenerated.
+- **MINOR — P12 inclined mirrors included θ=180°.** Removed (coplanar, not inclined);
+  14 submultiples still cover the pool; regenerated.
+- **MINOR — DeprecationWarnings (`\,`, `\d`) + unused vars in E07.** Escaped backslashes in
+  `E07.py`/`P12.py`; removed unused `Vin`/`Vo`/`av_str` in `E07OpAmpFacts`; regenerated.
+- **MINOR — doc casing + README index.** Updated filename casing to
+  `unlimited-{E07,P12,C07,M08,C06,P09,P10}.json` in `record.md`/`reviewer-prompt.md`;
+  indexed Phases 15–19 in `docs/phases/README.md`.
+
 ## Gates run (all 4, per AGENTS.md §5.4)
 - `python3 scripts/generators/verify_bank.py` — ✅ 7 files, 280 Qs, 0 failures.
 - `python3 scripts/verify_solutions_sympy.py` — ✅ PASSED: 400 solutions validated,
@@ -114,7 +135,7 @@ REQUIRED). All resolved:
 - `node scripts/check_tokens_and_links.mjs` — ✅ PASSED: 0 raw hex, 0 broken links.
 
 ## Artifacts
-- `_data/practice-sets/unlimited-{e07,p12,c07,m08,c06,p09,p10}.json`
+- `_data/practice-sets/unlimited-{E07,P12,C07,M08,C06,P09,P10}.json`
 - `_data/solutions/practice-unlimited-<unit>.solutions.json`
 - `_data/manifest.json` — `practiceSets[]` (7 entries)
 - `assets/js/core/data-loader.js` — sourceType preservation + solution routing

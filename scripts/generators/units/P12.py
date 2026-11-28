@@ -41,8 +41,9 @@ class P12InclinedMirrors(BaseGenerator):
     difficulty = "medium"; tags = ["inclined-mirrors", "number-of-images"]
 
     def make(self, rng: SeededRNG):
-        # theta divides 360; object specified on the angle bisector so the count is n = m - 1
-        theta = sp.Integer(rng.choice([10, 12, 15, 18, 20, 24, 30, 36, 40, 45, 60, 72, 90, 120, 180]))
+        # theta divides 360 and is < 180 (two mirrors at 180 deg are coplanar, not inclined);
+        # object specified on the angle bisector so the count is n = m - 1
+        theta = sp.Integer(rng.choice([10, 12, 15, 18, 20, 24, 30, 36, 40, 45, 60, 72, 90, 120]))
         m = 360 // theta
         n = m - 1
         values = [n, n + 1, n - 1, n + 2]
@@ -85,7 +86,7 @@ class P12SphericalMirrorV(BaseGenerator):
             "options": options,
             "correct_letters": correct,
             "solution": {
-                "conceptSummary": "Mirror formula $\\dfrac{1}{f}=\\dfrac{1}{u}+\dfrac{1}{v}$ gives $|v| = \\dfrac{uf}{u-f}$.",
+                "conceptSummary": "Mirror formula $\\dfrac{1}{f}=\\dfrac{1}{u}+\\dfrac{1}{v}$ gives $|v| = \\dfrac{uf}{u-f}$.",
                 "steps": [
                     {"stepNumber": 1, "title": "Solve for |v|", "bodyLatex": f"$\\dfrac{{1}}{{v}} = \\dfrac{{1}}{{f}} - \\dfrac{{1}}{{u}} = \\dfrac{{u-f}}{{uf}}$, so $|v| = \\dfrac{{uf}}{{u-f}} = \\dfrac{{{u}\\cdot{f}}}{{{u}-{f}}} = {latex_expr(v)}\\,\\text{{cm}}$."},
                 ],

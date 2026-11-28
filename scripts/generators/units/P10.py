@@ -19,7 +19,7 @@ class P10StefanBoltzmann(BaseGenerator):
         e = sp.Rational(rng.choice([1, 3, 10]), 10)       # 1, 0.3, 0.1
         sigma = sp.Rational(567, 10**10)                  # 5.67e-8 W/m^2/K^4
         power = sp.simplify(e * sigma * A * T**4)
-        body = "a black body" if e == 1 else "a grey body"
+        body = "A black body" if e == 1 else "A grey body"
         values = [power, power / T, 4 * power, power / 4]
         options, correct = build_options(rng, values, [0])
         return {

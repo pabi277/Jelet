@@ -94,7 +94,7 @@ class E07VirtualGroundVo(BaseGenerator):
                     {"stepNumber": 1, "title": "Input current",
                      "bodyLatex": "$I = \\dfrac{V_{\\text{in}}}{R_1} = \\dfrac{" + str(Vin) + "\\,\\text{V}}{" + str(R1) + "\\,\\text{k}\\Omega} = \\dfrac{" + str(Vin) + "}{" + str(R1) + "}\\,\\text{mA}$."},
                     {"stepNumber": 2, "title": "Output voltage",
-                     "bodyLatex": f"$V_o = -I R_f = -\\dfrac{{{Rf}\\cdot{Vin}}}{{{R1}}}\,\\text{{V}} = {latex_expr(Vo)}\\,\\text{{V}}$."},
+                     "bodyLatex": f"$V_o = -I R_f = -\\dfrac{{{Rf}\\cdot{Vin}}}{{{R1}\\,\\text{{V}} = {latex_expr(Vo)}\\,\\text{{V}}$."},
                 ],
                 "verification_note": f"sympy: Vo = -Rf*Vin/R1 = {Vo} V.",
             },
@@ -145,9 +145,7 @@ class E07OpAmpFacts(BaseGenerator):
         # sample R1, Rf freely (Rf may be < R1) so the |Av|>1 claim varies in truth
         R1 = sp.Integer(rng.choice([2, 4, 5, 10]))
         Rf = sp.Integer(rng.choice([1, 2, 4, 6, 8, 12, 20]))
-        Vin = sp.Integer(rng.choice([1, 2]))
         Av = -Rf / R1
-        Vo = -Rf * Vin / R1
         # derive every truth value from sympy relational expressions on the sampled values
         truth_A = bool(Rf > R1)                 # |Av| > 1
         truth_B = bool(Av < 0)                  # output inverted (negative gain)
@@ -160,7 +158,6 @@ class E07OpAmpFacts(BaseGenerator):
             ("$\\text{Input impedance is approximately } R_1$", truth_D),
         ]
         options, correct = build_options_cat2(rng, items)
-        av_str = latex_expr(Av)
         return {
             "stem": (
                 f"For an ideal inverting OP-AMP with $R_f={Rf}\\,\\text{{k}}\\Omega$ and "

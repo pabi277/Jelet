@@ -1569,12 +1569,12 @@
         },
         {
           "id": "B",
-          "latex": "$\\text{The output is inverted relative to the input}$",
+          "latex": "$\\text{Input impedance is approximately } R_1$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$\\text{Input impedance is approximately } R_1$",
+          "latex": "$\\text{The output is inverted relative to the input}$",
           "figure": null
         },
         {
@@ -1613,12 +1613,12 @@
       "options": [
         {
           "id": "A",
-          "latex": "$\\text{There is no phase shift between input and output}$",
+          "latex": "$\\text{Input impedance is approximately } R_1$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$\\text{Input impedance is approximately } R_1$",
+          "latex": "$\\text{There is no phase shift between input and output}$",
           "figure": null
         },
         {
@@ -1635,7 +1635,7 @@
       "key": {
         "status": "active",
         "correct": [
-          "B",
+          "A",
           "C",
           "D"
         ],
@@ -1668,17 +1668,17 @@
         },
         {
           "id": "B",
-          "latex": "$\\text{The output is inverted relative to the input}$",
-          "figure": null
-        },
-        {
-          "id": "C",
           "latex": "$\\text{The magnitude of the gain } |A_v| > 1$",
           "figure": null
         },
         {
-          "id": "D",
+          "id": "C",
           "latex": "$\\text{Input impedance is approximately } R_1$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{The output is inverted relative to the input}$",
           "figure": null
         }
       ],
@@ -1713,30 +1713,30 @@
       "options": [
         {
           "id": "A",
-          "latex": "$\\text{The magnitude of the gain } |A_v| > 1$",
+          "latex": "$\\text{Input impedance is approximately } R_1$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$\\text{The output is inverted relative to the input}$",
-          "figure": null
-        },
-        {
-          "id": "C",
           "latex": "$\\text{There is no phase shift between input and output}$",
           "figure": null
         },
         {
+          "id": "C",
+          "latex": "$\\text{The output is inverted relative to the input}$",
+          "figure": null
+        },
+        {
           "id": "D",
-          "latex": "$\\text{Input impedance is approximately } R_1$",
+          "latex": "$\\text{The magnitude of the gain } |A_v| > 1$",
           "figure": null
         }
       ],
       "key": {
         "status": "active",
         "correct": [
-          "B",
-          "D"
+          "A",
+          "C"
         ],
         "keyTier": "sympy-verified-original",
         "sourceRef": "Unlimited generator opamp_facts (seed=13300)"
@@ -1762,22 +1762,22 @@
       "options": [
         {
           "id": "A",
-          "latex": "$\\text{Input impedance is approximately } R_1$",
+          "latex": "$\\text{The output is inverted relative to the input}$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$\\text{The magnitude of the gain } |A_v| > 1$",
-          "figure": null
-        },
-        {
-          "id": "C",
           "latex": "$\\text{There is no phase shift between input and output}$",
           "figure": null
         },
         {
+          "id": "C",
+          "latex": "$\\text{Input impedance is approximately } R_1$",
+          "figure": null
+        },
+        {
           "id": "D",
-          "latex": "$\\text{The output is inverted relative to the input}$",
+          "latex": "$\\text{The magnitude of the gain } |A_v| > 1$",
           "figure": null
         }
       ],
@@ -1785,7 +1785,7 @@
         "status": "active",
         "correct": [
           "A",
-          "B",
+          "C",
           "D"
         ],
         "keyTier": "sympy-verified-original",
@@ -1812,30 +1812,30 @@
       "options": [
         {
           "id": "A",
-          "latex": "$\\text{Input impedance is approximately } R_1$",
+          "latex": "$\\text{There is no phase shift between input and output}$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$\\text{The output is inverted relative to the input}$",
-          "figure": null
-        },
-        {
-          "id": "C",
           "latex": "$\\text{The magnitude of the gain } |A_v| > 1$",
           "figure": null
         },
         {
+          "id": "C",
+          "latex": "$\\text{Input impedance is approximately } R_1$",
+          "figure": null
+        },
+        {
           "id": "D",
-          "latex": "$\\text{There is no phase shift between input and output}$",
+          "latex": "$\\text{The output is inverted relative to the input}$",
           "figure": null
         }
       ],
       "key": {
         "status": "active",
         "correct": [
-          "A",
-          "B"
+          "C",
+          "D"
         ],
         "keyTier": "sympy-verified-original",
         "sourceRef": "Unlimited generator opamp_facts (seed=13501)"
@@ -1861,7 +1861,7 @@
       "options": [
         {
           "id": "A",
-          "latex": "$\\text{The output is inverted relative to the input}$",
+          "latex": "$\\text{There is no phase shift between input and output}$",
           "figure": null
         },
         {
@@ -1876,16 +1876,16 @@
         },
         {
           "id": "D",
-          "latex": "$\\text{There is no phase shift between input and output}$",
+          "latex": "$\\text{The output is inverted relative to the input}$",
           "figure": null
         }
       ],
       "key": {
         "status": "active",
         "correct": [
-          "A",
           "B",
-          "C"
+          "C",
+          "D"
         ],
         "keyTier": "sympy-verified-original",
         "sourceRef": "Unlimited generator opamp_facts (seed=13600)"
@@ -1916,17 +1916,17 @@
         },
         {
           "id": "B",
-          "latex": "$\\text{The output is inverted relative to the input}$",
+          "latex": "$\\text{Input impedance is approximately } R_1$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$\\text{The magnitude of the gain } |A_v| > 1$",
+          "latex": "$\\text{The output is inverted relative to the input}$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$\\text{Input impedance is approximately } R_1$",
+          "latex": "$\\text{The magnitude of the gain } |A_v| > 1$",
           "figure": null
         }
       ],

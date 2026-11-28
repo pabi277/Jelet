@@ -342,13 +342,13 @@
         {
           "stepNumber": 1,
           "title": "Apply the formula",
-          "bodyLatex": "$m = \\dfrac{360}{180} = 2$, so $n = m - 1 = 1$."
+          "bodyLatex": "$m = \\dfrac{360}{40} = 9$, so $n = m - 1 = 8$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: 360//theta - 1 = 1."
+        "note": "sympy: 360//theta - 1 = 8."
       }
     },
     "unlim-P12-q021": {
