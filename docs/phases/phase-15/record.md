@@ -146,6 +146,14 @@ introduced by the Round-2 escape fix plus one tightening note. Both resolved:
 - **Post-fix verification:** KaTeX (`throwOnError: true`) compiled all **1008 solution**
   and **2180 question** TeX expressions with zero errors.
 
+## Review round 4 — APPROVE (final)
+A fourth review returned **`APPROVE`** with **0 open findings** across all 7 criteria:
+mathematical correctness (280/280 SymPy-exact), schema fidelity, 100% originality,
+self-consistency (manifest/docs), LaTeX validity (0 KaTeX errors, 0 strict warnings),
+twelfths/scoring correctness, and code quality & gates (0 DeprecationWarnings,
+independent re-derivation with all four negative-mutation guards, all gates pass).
+No code changes were required. Phase 15 is **complete and approved**.
+
 ## Gates run (all 4, per AGENTS.md §5.4)
 - `python3 scripts/generators/verify_bank.py` — ✅ 7 files, 280 Qs, 0 failures.
 - `python3 scripts/verify_solutions_sympy.py` — ✅ PASSED: 400 solutions validated,
