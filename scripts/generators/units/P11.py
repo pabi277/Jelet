@@ -8,7 +8,7 @@ from __future__ import annotations
 import sympy as sp
 from ..base import BaseGenerator, SeededRNG, build_options, latex_expr
 
-R = sp.Integer(831)  # approximate gas constant for clean integer results (J/(mol·K))
+R = sp.Rational(8314, 1000)  # universal gas constant R = 8.314 J/(mol·K)
 
 
 class P11Heat(BaseGenerator):
@@ -26,8 +26,8 @@ class P11Heat(BaseGenerator):
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
-                f"A mass $m={m}\\,\\text{{kg}}$ is heated with specific heat $c={c}$ through a "
-                f"temperature rise $\\Delta T={dT}$. The heat $Q$ supplied is"
+                f"A mass $m={m}\\,\\text{{kg}}$ is heated with specific heat $c={c}\\,\\text{{J/(kg\\cdot K)}}$ "
+                f"through a temperature rise $\\Delta T={dT}\\,\\text{{K}}$. The heat $Q$ supplied is"
             ),
             "options": options,
             "correct_letters": correct,
@@ -58,7 +58,8 @@ class P11InternalEnergy(BaseGenerator):
         return {
             "stem": (
                 f"An ideal gas has $n={n}$ moles, molar heat capacity at constant volume "
-                f"$C_v={Cv}$ and is heated through $\\Delta T={dT}$. The change in internal energy "
+                f"$C_v={Cv}\\,\\text{{J/(mol\\cdot K)}}$ and is heated through "
+                f"$\\Delta T={dT}\\,\\text{{K}}$. The change in internal energy "
                 f"$\\Delta U$ is"
             ),
             "options": options,
@@ -109,7 +110,8 @@ class P11MayerRelation(BaseGenerator):
     difficulty = "medium"; tags = ["thermodynamics", "mayer"]
 
     def make(self, rng: SeededRNG):
-        Cv = sp.Integer(rng.choice([3, 5, 7, 9, 11, 13, 15, 17, 19, 21]))
+        # realistic molar heat capacities at constant volume, in J/(mol·K)
+        Cv = sp.Rational(rng.choice([10, 12, 15, 18, 20, 25]), 1)
         Cp = sp.simplify(Cv + R)
         values = [Cp, Cv, Cp - 1, Cv + 1]
         if len({sp.simplify(v) for v in values}) < 4:
@@ -117,8 +119,10 @@ class P11MayerRelation(BaseGenerator):
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
-                f"For an ideal gas the molar heat capacity at constant volume is $C_v={Cv}$ "
-                f"and $R=831$. The molar heat capacity at constant pressure $C_p$ is"
+                f"For an ideal gas the molar heat capacity at constant volume is "
+                f"$C_v={latex_expr(Cv)}\\,\\text{{J/(mol\\cdot K)}}$ and "
+                f"$R=8.314\\,\\text{{J/(mol\\cdot K)}}$. The molar heat capacity at constant "
+                f"pressure $C_p$ is"
             ),
             "options": options,
             "correct_letters": correct,
@@ -126,7 +130,7 @@ class P11MayerRelation(BaseGenerator):
                 "conceptSummary": "$C_p=C_v+R$ (Mayer's relation).",
                 "steps": [
                     {"stepNumber": 1, "title": "Apply Cp = Cv + R",
-                     "bodyLatex": f"$C_p = {Cv} + 831 = {latex_expr(Cp)}$."},
+                     "bodyLatex": f"$C_p = {latex_expr(Cv)} + 8.314 = {latex_expr(Cp)}\\,\\text{{J/(mol\\cdot K)}}$."},
                 ],
                 "verification_note": f"sympy: Cp = Cv + R = {Cp}.",
             },

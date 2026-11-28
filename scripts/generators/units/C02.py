@@ -46,26 +46,27 @@ class C02FormalCharge(BaseGenerator):
     def make(self, rng: SeededRNG):
         val = sp.Integer(rng.choice([4, 5, 6]))
         lone = sp.Integer(rng.choice([0, 2, 4]))
-        bonds = sp.Integer(rng.choice([1, 2, 3]))
-        fc = sp.simplify(val - lone - bonds)
+        # bonding electrons come in pairs (2 per bond); sample an even count
+        bonds = sp.Integer(rng.choice([2, 4, 6, 8]))
+        fc = sp.simplify(val - lone - sp.Rational(bonds, 2))
         values = [fc, val - lone, fc / 2, fc + 1]
         if len({sp.simplify(v) for v in values}) < 4:
             values = [fc, fc + 1, fc - 1, fc + 2]
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
-                f"An atom has valence electrons $={val}$, lone-pair electrons $={lone}$ and "
-                f"$={bonds}$ bonding electrons. Its formal charge is"
+                f"An atom has valence electrons $V={val}$, lone-pair electrons $N={lone}$ and "
+                f"$B={bonds}$ bonding electrons. Its formal charge is"
             ),
             "options": options,
             "correct_letters": correct,
             "solution": {
-                "conceptSummary": "$FC=\\text{{valence}}-\\text{{lone}}-\\text{{bonds}}$.",
+                "conceptSummary": "$FC=\\text{{valence}}-\\text{{lone}}-\\dfrac{{\\text{{bonds}}}}{{2}}$.",
                 "steps": [
-                    {"stepNumber": 1, "title": "Apply FC = valence − lone − bonds",
-                     "bodyLatex": f"$FC = {val} - {lone} - {bonds} = {latex_expr(fc)}$."},
+                    {"stepNumber": 1, "title": "Apply FC = V − lone − bonds/2",
+                     "bodyLatex": f"$FC = {val} - {lone} - \\dfrac{{{bonds}}}{{2}} = {latex_expr(fc)}$."},
                 ],
-                "verification_note": f"sympy: FC = val - lone - bonds = {fc}.",
+                "verification_note": f"sympy: FC = val - lone - bonds/2 = {fc}.",
             },
         }
 
@@ -82,7 +83,7 @@ class C02BondElectrons(BaseGenerator):
             values = [e, e + 1, e - 1, e + 2]
         options, correct = build_options(rng, values, [0])
         return {
-            "stem": f"A molecule has $={bonds}$ covalent bonds. The total electrons in these bonds is",
+            "stem": f"A molecule has $B={bonds}$ covalent bonds. The total electrons in these bonds is",
             "options": options,
             "correct_letters": correct,
             "solution": {
@@ -101,25 +102,26 @@ class C02OctetElectrons(BaseGenerator):
     difficulty = "easy"; tags = ["bonding", "octet"]
 
     def make(self, rng: SeededRNG):
-        shells = sp.Integer(rng.choice([2, 3, 4, 5, 6, 7, 8, 9, 10, 11]))
-        e = sp.simplify(2 * shells)
-        values = [e, shells, e / 2, e + 1]
+        # Valence electrons an atom currently has (1..7); octet needs 8 total.
+        val = sp.Integer(rng.choice([1, 2, 3, 4, 5, 6, 7]))
+        need = sp.simplify(8 - val)
+        values = [need, val, need / 2, need + 1]
         if len({sp.simplify(v) for v in values}) < 4:
-            values = [e, e + 1, e - 1, e + 2]
+            values = [need, need + 1, need - 1, need + 2]
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
-                f"An atom completes its octet across ${shells}$ electron shells (each holding 2 "
-                f"electrons in this model). The total electrons needed is"
+                f"An atom has $V={val}$ valence electrons. According to the octet rule, the number "
+                f"of electrons it needs to gain or share to complete its valence octet is"
             ),
             "options": options,
             "correct_letters": correct,
             "solution": {
-                "conceptSummary": "$\\text{{total}}=2\\times\\text{{shells}}$.",
+                "conceptSummary": "$\\text{{needed}}=8-\\text{{valence electrons}}$.",
                 "steps": [
-                    {"stepNumber": 1, "title": "Apply total = 2 × shells",
-                     "bodyLatex": f"$\\text{{total}} = 2\\cdot{shells} = {latex_expr(e)}$."},
+                    {"stepNumber": 1, "title": "Apply needed = 8 − valence",
+                     "bodyLatex": f"$\\text{{needed}} = 8 - {val} = {latex_expr(need)}$."},
                 ],
-                "verification_note": f"sympy: total = 2*shells = {e}.",
+                "verification_note": f"sympy: needed = 8 - val = {need}.",
             },
         }

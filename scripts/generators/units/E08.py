@@ -4,12 +4,46 @@ Boolean algebra evaluation: De Morgan's theorem (3-input), AND/OR gate
 outputs (3-input), truth-table row count, and minterm count.
 """
 from __future__ import annotations
+import re
 import sympy as sp
 from ..base import BaseGenerator, SeededRNG, build_options, build_options_cat2, latex_expr
 
 
 def _b(v):
     return "1" if v else "0"
+
+
+def _eval_sym(latex, a, b, c):
+    """Evaluate a symbolic Boolean option (or '0'/'1') at the input triple.
+
+    Translates the LaTeX Boolean expression (``\\overline{...}``, ``\\cdot``,
+    ``+``) into Python and evaluates it, so a Category-II option is judged on
+    its actual truth value under the given assignment — not on a hard-coded
+    flag. Returns True/False, or None if the expression cannot be evaluated.
+    """
+    s = latex.strip().strip("$")
+    # \overline{X} -> not(X), innermost first
+    while "\\overline{" in s:
+        i = s.rfind("\\overline{")
+        j = i + len("\\overline{")
+        depth = 1
+        k = j
+        while k < len(s) and depth:
+            if s[k] == "{":
+                depth += 1
+            elif s[k] == "}":
+                depth -= 1
+            k += 1
+        inner = s[j:k - 1]
+        s = s[:i] + "not(" + inner + ")" + s[k:]
+    s = s.replace("\\cdot", " and ").replace("+", " or ")
+    s = re.sub(r"\bA\b", str(bool(a)), s)
+    s = re.sub(r"\bB\b", str(bool(b)), s)
+    s = re.sub(r"\bC\b", str(bool(c)), s)
+    try:
+        return bool(eval(s, {"__builtins__": {}}, {}))
+    except Exception:
+        return None
 
 
 class E08DeMorgan(BaseGenerator):
@@ -26,12 +60,12 @@ class E08DeMorgan(BaseGenerator):
         assert lhs == rhs
         correct_val = _b(lhs)
         wrong_val = _b(not lhs)
-        options, correct = build_options_cat2(rng, [
-            (correct_val, True),
-            (wrong_val, False),
-            ("$A\\cdot B\\cdot C$", False),
-            ("$A+B+C$", False),
-        ])
+        target = (correct_val == "1")
+        items = []
+        for latex in [correct_val, wrong_val, "$A\\cdot B\\cdot C$", "$A+B+C$"]:
+            val = _eval_sym(latex, a, b, c)
+            items.append((latex, val is not None and bool(val) == target))
+        options, correct = build_options_cat2(rng, items)
         return {
             "stem": (
                 f"For inputs $A={_b(a)}$, $B={_b(b)}$ and $C={_b(c)}$, De Morgan's theorem "
@@ -62,12 +96,12 @@ class E08AndGate(BaseGenerator):
         b = rng.choice([True, False])
         c = rng.choice([True, False])
         out = a and b and c
-        options, correct = build_options_cat2(rng, [
-            (_b(out), True),
-            (_b(not out), False),
-            ("$A+B+C$", False),
-            ("$\\overline{A}$", False),
-        ])
+        target = (_b(out) == "1")
+        items = []
+        for latex in [_b(out), _b(not out), "$A+B+C$", "$\\overline{A}$"]:
+            val = _eval_sym(latex, a, b, c)
+            items.append((latex, val is not None and bool(val) == target))
+        options, correct = build_options_cat2(rng, items)
         return {
             "stem": (
                 f"A 3-input AND gate has inputs $A={_b(a)}$, $B={_b(b)}$ and $C={_b(c)}$. "
@@ -96,12 +130,12 @@ class E08OrGate(BaseGenerator):
         b = rng.choice([True, False])
         c = rng.choice([True, False])
         out = a or b or c
-        options, correct = build_options_cat2(rng, [
-            (_b(out), True),
-            (_b(not out), False),
-            ("$A\\cdot B\\cdot C$", False),
-            ("$\\overline{A+B+C}$", False),
-        ])
+        target = (_b(out) == "1")
+        items = []
+        for latex in [_b(out), _b(not out), "$A\\cdot B\\cdot C$", "$\\overline{A+B+C}$"]:
+            val = _eval_sym(latex, a, b, c)
+            items.append((latex, val is not None and bool(val) == target))
+        options, correct = build_options_cat2(rng, items)
         return {
             "stem": (
                 f"A 3-input OR gate has inputs $A={_b(a)}$, $B={_b(b)}$ and $C={_b(c)}$. "
@@ -133,7 +167,7 @@ class E08TruthTableRows(BaseGenerator):
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
-                f"A Boolean function has $={n}$ input variables. The number of rows in its "
+                f"A Boolean function has $n={n}$ input variables. The number of rows in its "
                 f"truth table is"
             ),
             "options": options,
@@ -162,7 +196,7 @@ class E08Minterms(BaseGenerator):
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
-                f"A Boolean function of $={n}$ variables has a sum-of-products form. "
+                f"A Boolean function of $n={n}$ variables has a sum-of-products form. "
                 f"The maximum number of minterms in its truth table is"
             ),
             "options": options,

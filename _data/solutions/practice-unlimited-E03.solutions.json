@@ -457,13 +457,13 @@
         {
           "stepNumber": 1,
           "title": "Apply Ia = (V−Eb)/Ra",
-          "bodyLatex": "$I_a = \\frac{100-80}{5} = 4\\,\\text{A}$."
+          "bodyLatex": "$I_a = \\frac{100-20}{5} = 16\\,\\text{A}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: Ia = (V-Eb)/Ra = 4."
+        "note": "sympy: Ia = (V-Eb)/Ra = 16."
       }
     },
     "unlim-E03-q032": {
@@ -487,13 +487,13 @@
         {
           "stepNumber": 1,
           "title": "Apply Ia = (V−Eb)/Ra",
-          "bodyLatex": "$I_a = \\frac{100-150}{4} = - \\frac{25}{2}\\,\\text{A}$."
+          "bodyLatex": "$I_a = \\frac{100-40}{4} = 15\\,\\text{A}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: Ia = (V-Eb)/Ra = -25/2."
+        "note": "sympy: Ia = (V-Eb)/Ra = 15."
       }
     },
     "unlim-E03-q034": {
@@ -517,13 +517,13 @@
         {
           "stepNumber": 1,
           "title": "Apply Ia = (V−Eb)/Ra",
-          "bodyLatex": "$I_a = \\frac{200-150}{2} = 25\\,\\text{A}$."
+          "bodyLatex": "$I_a = \\frac{200-120}{2} = 40\\,\\text{A}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: Ia = (V-Eb)/Ra = 25."
+        "note": "sympy: Ia = (V-Eb)/Ra = 40."
       }
     },
     "unlim-E03-q036": {
@@ -547,13 +547,13 @@
         {
           "stepNumber": 1,
           "title": "Apply Ia = (V−Eb)/Ra",
-          "bodyLatex": "$I_a = \\frac{100-180}{2} = -40\\,\\text{A}$."
+          "bodyLatex": "$I_a = \\frac{100-60}{2} = 20\\,\\text{A}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: Ia = (V-Eb)/Ra = -40."
+        "note": "sympy: Ia = (V-Eb)/Ra = 20."
       }
     },
     "unlim-E03-q038": {
@@ -577,13 +577,13 @@
         {
           "stepNumber": 1,
           "title": "Apply Ia = (V−Eb)/Ra",
-          "bodyLatex": "$I_a = \\frac{200-200}{4} = 0\\,\\text{A}$."
+          "bodyLatex": "$I_a = \\frac{200-180}{4} = 5\\,\\text{A}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: Ia = (V-Eb)/Ra = 0."
+        "note": "sympy: Ia = (V-Eb)/Ra = 5."
       }
     },
     "unlim-E03-q040": {
@@ -592,13 +592,13 @@
         {
           "stepNumber": 1,
           "title": "Apply Ia = (V−Eb)/Ra",
-          "bodyLatex": "$I_a = \\frac{100-180}{4} = -20\\,\\text{A}$."
+          "bodyLatex": "$I_a = \\frac{100-60}{4} = 10\\,\\text{A}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: Ia = (V-Eb)/Ra = -20."
+        "note": "sympy: Ia = (V-Eb)/Ra = 10."
       }
     }
   }

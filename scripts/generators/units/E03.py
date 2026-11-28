@@ -106,7 +106,11 @@ class E03ArmatureCurrent(BaseGenerator):
 
     def make(self, rng: SeededRNG):
         V = sp.Integer(rng.choice([100, 200, 220]))
-        Eb = sp.Integer(rng.choice([80, 150, 180, 200]))
+        # back-EMF must be strictly less than the supply for a motor to draw
+        # positive armature current; choose Eb from values below V
+        eb_choices = {100: [20, 40, 60, 80], 200: [80, 120, 150, 180],
+                      220: [80, 150, 180, 200]}
+        Eb = sp.Integer(rng.choice(eb_choices[int(V)]))
         Ra = sp.Integer(rng.choice([2, 4, 5, 10]))
         Ia = sp.simplify((V - Eb) / Ra)
         values = [Ia, (V - Eb) * Ra, Ia / 2, Ia + 1]

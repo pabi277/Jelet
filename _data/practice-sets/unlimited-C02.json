@@ -9,10 +9,10 @@
   "unitIds": [
     "C02"
   ],
-  "questionCount": 40,
-  "maxTwelfths": 480,
-  "recommendedMinutes": 80,
-  "authoringNote": "Procedurally generated, 100% originally authored, SymPy-verified (40 questions).",
+  "questionCount": 37,
+  "maxTwelfths": 444,
+  "recommendedMinutes": 74,
+  "authoringNote": "Procedurally generated, 100% originally authored, SymPy-verified (37 questions).",
   "questions": [
     {
       "id": "unlim-C02-q001",
@@ -493,17 +493,17 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "An atom has valence electrons $=6$, lone-pair electrons $=2$ and $=3$ bonding electrons. Its formal charge is",
+      "stemLatex": "An atom has valence electrons $V=6$, lone-pair electrons $N=2$ and $B=4$ bonding electrons. Its formal charge is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$\\frac{1}{2}$",
+          "latex": "$3$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$1$",
+          "latex": "$4$",
           "figure": null
         },
         {
@@ -513,14 +513,14 @@
         },
         {
           "id": "D",
-          "latex": "$4$",
+          "latex": "$1$",
           "figure": null
         }
       ],
       "key": {
         "status": "active",
         "correct": [
-          "B"
+          "C"
         ],
         "keyTier": "sympy-verified-original",
         "sourceRef": "Unlimited generator bond_formal_charge (seed=40000)"
@@ -540,7 +540,7 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "An atom has valence electrons $=5$, lone-pair electrons $=4$ and $=3$ bonding electrons. Its formal charge is",
+      "stemLatex": "An atom has valence electrons $V=5$, lone-pair electrons $N=4$ and $B=2$ bonding electrons. Its formal charge is",
       "stemFigure": null,
       "options": [
         {
@@ -550,17 +550,17 @@
         },
         {
           "id": "B",
-          "latex": "$-3$",
+          "latex": "$1$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$0$",
+          "latex": "$2$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$-2$",
+          "latex": "$0$",
           "figure": null
         }
       ],
@@ -587,17 +587,17 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "An atom has valence electrons $=5$, lone-pair electrons $=4$ and $=1$ bonding electrons. Its formal charge is",
+      "stemLatex": "An atom has valence electrons $V=5$, lone-pair electrons $N=4$ and $B=4$ bonding electrons. Its formal charge is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$0$",
+          "latex": "$-1$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$2$",
+          "latex": "$0$",
           "figure": null
         },
         {
@@ -607,7 +607,7 @@
         },
         {
           "id": "D",
-          "latex": "$-1$",
+          "latex": "$- \\frac{1}{2}$",
           "figure": null
         }
       ],
@@ -634,22 +634,22 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "An atom has valence electrons $=5$, lone-pair electrons $=2$ and $=2$ bonding electrons. Its formal charge is",
+      "stemLatex": "An atom has valence electrons $V=5$, lone-pair electrons $N=2$ and $B=8$ bonding electrons. Its formal charge is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$2$",
+          "latex": "$0$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$\\frac{1}{2}$",
+          "latex": "$- \\frac{1}{2}$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$1$",
+          "latex": "$-1$",
           "figure": null
         },
         {
@@ -681,7 +681,7 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "An atom has valence electrons $=4$, lone-pair electrons $=2$ and $=1$ bonding electrons. Its formal charge is",
+      "stemLatex": "An atom has valence electrons $V=4$, lone-pair electrons $N=2$ and $B=2$ bonding electrons. Its formal charge is",
       "stemFigure": null,
       "options": [
         {
@@ -728,17 +728,17 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "An atom has valence electrons $=5$, lone-pair electrons $=4$ and $=2$ bonding electrons. Its formal charge is",
+      "stemLatex": "An atom has valence electrons $V=5$, lone-pair electrons $N=4$ and $B=8$ bonding electrons. Its formal charge is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$0$",
+          "latex": "$-2$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$-1$",
+          "latex": "$-3$",
           "figure": null
         },
         {
@@ -748,7 +748,7 @@
         },
         {
           "id": "D",
-          "latex": "$- \\frac{1}{2}$",
+          "latex": "$- \\frac{3}{2}$",
           "figure": null
         }
       ],
@@ -775,12 +775,12 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "An atom has valence electrons $=5$, lone-pair electrons $=0$ and $=2$ bonding electrons. Its formal charge is",
+      "stemLatex": "An atom has valence electrons $V=5$, lone-pair electrons $N=0$ and $B=8$ bonding electrons. Its formal charge is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$4$",
+          "latex": "$2$",
           "figure": null
         },
         {
@@ -790,12 +790,12 @@
         },
         {
           "id": "C",
-          "latex": "$3$",
+          "latex": "$1$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$\\frac{3}{2}$",
+          "latex": "$\\frac{1}{2}$",
           "figure": null
         }
       ],
@@ -822,7 +822,7 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "An atom has valence electrons $=6$, lone-pair electrons $=2$ and $=2$ bonding electrons. Its formal charge is",
+      "stemLatex": "An atom has valence electrons $V=6$, lone-pair electrons $N=2$ and $B=6$ bonding electrons. Its formal charge is",
       "stemFigure": null,
       "options": [
         {
@@ -832,17 +832,17 @@
         },
         {
           "id": "B",
-          "latex": "$1$",
+          "latex": "$\\frac{1}{2}$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$3$",
+          "latex": "$2$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$2$",
+          "latex": "$1$",
           "figure": null
         }
       ],
@@ -869,17 +869,17 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "An atom has valence electrons $=5$, lone-pair electrons $=0$ and $=1$ bonding electrons. Its formal charge is",
+      "stemLatex": "An atom has valence electrons $V=5$, lone-pair electrons $N=0$ and $B=4$ bonding electrons. Its formal charge is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$3$",
+          "latex": "$\\frac{3}{2}$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$6$",
+          "latex": "$4$",
           "figure": null
         },
         {
@@ -889,7 +889,7 @@
         },
         {
           "id": "D",
-          "latex": "$4$",
+          "latex": "$3$",
           "figure": null
         }
       ],
@@ -916,7 +916,7 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "An atom has valence electrons $=5$, lone-pair electrons $=2$ and $=1$ bonding electrons. Its formal charge is",
+      "stemLatex": "An atom has valence electrons $V=5$, lone-pair electrons $N=2$ and $B=2$ bonding electrons. Its formal charge is",
       "stemFigure": null,
       "options": [
         {
@@ -963,7 +963,7 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "A molecule has $=7$ covalent bonds. The total electrons in these bonds is",
+      "stemLatex": "A molecule has $B=7$ covalent bonds. The total electrons in these bonds is",
       "stemFigure": null,
       "options": [
         {
@@ -1010,7 +1010,7 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "A molecule has $=6$ covalent bonds. The total electrons in these bonds is",
+      "stemLatex": "A molecule has $B=6$ covalent bonds. The total electrons in these bonds is",
       "stemFigure": null,
       "options": [
         {
@@ -1057,7 +1057,7 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "A molecule has $=8$ covalent bonds. The total electrons in these bonds is",
+      "stemLatex": "A molecule has $B=8$ covalent bonds. The total electrons in these bonds is",
       "stemFigure": null,
       "options": [
         {
@@ -1104,7 +1104,7 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "A molecule has $=4$ covalent bonds. The total electrons in these bonds is",
+      "stemLatex": "A molecule has $B=4$ covalent bonds. The total electrons in these bonds is",
       "stemFigure": null,
       "options": [
         {
@@ -1151,7 +1151,7 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "A molecule has $=11$ covalent bonds. The total electrons in these bonds is",
+      "stemLatex": "A molecule has $B=11$ covalent bonds. The total electrons in these bonds is",
       "stemFigure": null,
       "options": [
         {
@@ -1198,7 +1198,7 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "A molecule has $=2$ covalent bonds. The total electrons in these bonds is",
+      "stemLatex": "A molecule has $B=2$ covalent bonds. The total electrons in these bonds is",
       "stemFigure": null,
       "options": [
         {
@@ -1245,7 +1245,7 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "A molecule has $=3$ covalent bonds. The total electrons in these bonds is",
+      "stemLatex": "A molecule has $B=3$ covalent bonds. The total electrons in these bonds is",
       "stemFigure": null,
       "options": [
         {
@@ -1292,7 +1292,7 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "A molecule has $=5$ covalent bonds. The total electrons in these bonds is",
+      "stemLatex": "A molecule has $B=5$ covalent bonds. The total electrons in these bonds is",
       "stemFigure": null,
       "options": [
         {
@@ -1339,7 +1339,7 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "A molecule has $=9$ covalent bonds. The total electrons in these bonds is",
+      "stemLatex": "A molecule has $B=9$ covalent bonds. The total electrons in these bonds is",
       "stemFigure": null,
       "options": [
         {
@@ -1386,7 +1386,7 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "A molecule has $=10$ covalent bonds. The total electrons in these bonds is",
+      "stemLatex": "A molecule has $B=10$ covalent bonds. The total electrons in these bonds is",
       "stemFigure": null,
       "options": [
         {
@@ -1433,27 +1433,27 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "An atom completes its octet across $8$ electron shells (each holding 2 electrons in this model). The total electrons needed is",
+      "stemLatex": "An atom has $V=4$ valence electrons. According to the octet rule, the number of electrons it needs to gain or share to complete its valence octet is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$16$",
+          "latex": "$4$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$17$",
+          "latex": "$5$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$15$",
+          "latex": "$3$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$18$",
+          "latex": "$6$",
           "figure": null
         }
       ],
@@ -1480,27 +1480,27 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "An atom completes its octet across $10$ electron shells (each holding 2 electrons in this model). The total electrons needed is",
+      "stemLatex": "An atom has $V=6$ valence electrons. According to the octet rule, the number of electrons it needs to gain or share to complete its valence octet is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$20$",
+          "latex": "$2$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$22$",
+          "latex": "$3$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$21$",
+          "latex": "$6$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$19$",
+          "latex": "$1$",
           "figure": null
         }
       ],
@@ -1527,27 +1527,27 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "An atom completes its octet across $4$ electron shells (each holding 2 electrons in this model). The total electrons needed is",
+      "stemLatex": "An atom has $V=2$ valence electrons. According to the octet rule, the number of electrons it needs to gain or share to complete its valence octet is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$7$",
+          "latex": "$3$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$10$",
+          "latex": "$7$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$9$",
+          "latex": "$2$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$8$",
+          "latex": "$6$",
           "figure": null
         }
       ],
@@ -1574,37 +1574,37 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "An atom completes its octet across $5$ electron shells (each holding 2 electrons in this model). The total electrons needed is",
+      "stemLatex": "An atom has $V=1$ valence electrons. According to the octet rule, the number of electrons it needs to gain or share to complete its valence octet is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$12$",
+          "latex": "$7$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$11$",
+          "latex": "$1$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$10$",
+          "latex": "$\\frac{7}{2}$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$9$",
+          "latex": "$8$",
           "figure": null
         }
       ],
       "key": {
         "status": "active",
         "correct": [
-          "C"
+          "A"
         ],
         "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator bond_octet (seed=42300)"
+        "sourceRef": "Unlimited generator bond_octet (seed=42301)"
       },
       "difficulty": "easy",
       "tags": [
@@ -1621,37 +1621,37 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "An atom completes its octet across $7$ electron shells (each holding 2 electrons in this model). The total electrons needed is",
+      "stemLatex": "An atom has $V=5$ valence electrons. According to the octet rule, the number of electrons it needs to gain or share to complete its valence octet is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$15$",
+          "latex": "$4$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$13$",
+          "latex": "$3$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$16$",
+          "latex": "$\\frac{3}{2}$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$14$",
+          "latex": "$5$",
           "figure": null
         }
       ],
       "key": {
         "status": "active",
         "correct": [
-          "D"
+          "B"
         ],
         "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator bond_octet (seed=42400)"
+        "sourceRef": "Unlimited generator bond_octet (seed=42403)"
       },
       "difficulty": "easy",
       "tags": [
@@ -1668,37 +1668,37 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "An atom completes its octet across $3$ electron shells (each holding 2 electrons in this model). The total electrons needed is",
+      "stemLatex": "An atom has $V=3$ valence electrons. According to the octet rule, the number of electrons it needs to gain or share to complete its valence octet is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$7$",
-          "figure": null
-        },
-        {
-          "id": "B",
           "latex": "$5$",
           "figure": null
         },
         {
+          "id": "B",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
           "id": "C",
-          "latex": "$8$",
+          "latex": "$\\frac{5}{2}$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$6$",
+          "latex": "$3$",
           "figure": null
         }
       ],
       "key": {
         "status": "active",
         "correct": [
-          "D"
+          "A"
         ],
         "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator bond_octet (seed=42500)"
+        "sourceRef": "Unlimited generator bond_octet (seed=42502)"
       },
       "difficulty": "easy",
       "tags": [
@@ -1715,27 +1715,27 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "An atom completes its octet across $2$ electron shells (each holding 2 electrons in this model). The total electrons needed is",
+      "stemLatex": "An atom has $V=7$ valence electrons. According to the octet rule, the number of electrons it needs to gain or share to complete its valence octet is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$6$",
+          "latex": "$7$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$5$",
+          "latex": "$2$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$3$",
+          "latex": "$\\frac{1}{2}$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$4$",
+          "latex": "$1$",
           "figure": null
         }
       ],
@@ -1746,147 +1746,6 @@
         ],
         "keyTier": "sympy-verified-original",
         "sourceRef": "Unlimited generator bond_octet (seed=42602)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "bonding",
-        "octet"
-      ]
-    },
-    {
-      "id": "unlim-C02-q038",
-      "qNumber": 38,
-      "sourceType": "unlimited-unit",
-      "subjectId": "CHEM",
-      "unitId": "C02",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "An atom completes its octet across $11$ electron shells (each holding 2 electrons in this model). The total electrons needed is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$22$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$24$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$23$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$21$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "A"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator bond_octet (seed=42700)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "bonding",
-        "octet"
-      ]
-    },
-    {
-      "id": "unlim-C02-q039",
-      "qNumber": 39,
-      "sourceType": "unlimited-unit",
-      "subjectId": "CHEM",
-      "unitId": "C02",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "An atom completes its octet across $9$ electron shells (each holding 2 electrons in this model). The total electrons needed is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$17$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$19$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$18$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$20$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "C"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator bond_octet (seed=42810)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "bonding",
-        "octet"
-      ]
-    },
-    {
-      "id": "unlim-C02-q040",
-      "qNumber": 40,
-      "sourceType": "unlimited-unit",
-      "subjectId": "CHEM",
-      "unitId": "C02",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "An atom completes its octet across $6$ electron shells (each holding 2 electrons in this model). The total electrons needed is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$13$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$12$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$11$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$14$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "B"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator bond_octet (seed=42922)"
       },
       "difficulty": "easy",
       "tags": [

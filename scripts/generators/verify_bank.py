@@ -601,7 +601,7 @@ SPECS = {
     },
     "thermo_mayer": {
         "params": {"Cv": r"\$C_v=(\d+)"},
-        "compute": lambda p: p["Cv"] + 831,
+        "compute": lambda p: p["Cv"] + sp.Rational(8314, 1000),
     },
     # P13
     "refr_snell_index": {
@@ -627,7 +627,7 @@ SPECS = {
     },
     "lens_power": {
         "params": {"f": r"\$f=(\d+)"},
-        "compute": lambda p: sp.Rational(1, p["f"]),
+        "compute": lambda p: sp.Rational(100, p["f"]),
     },
     "lens_maker": {
         "params": {"n": r"\$n=([^$]+)", "R1": r"\$R_1=(\d+)", "R2": r"\$R_2=(-?\d+)"},
@@ -635,7 +635,7 @@ SPECS = {
     },
     "lens_magnification": {
         "params": {"f": r"\$f=(\d+)", "u": r"\$u=(-?\d+)"},
-        "compute": lambda p: -(1 / (sp.Rational(1, p["f"]) + sp.Rational(1, p["u"]))) / p["u"],
+        "compute": lambda p: (1 / (sp.Rational(1, p["f"]) + sp.Rational(1, p["u"]))) / p["u"],
     },
     # P15
     "photo_photon_energy": {
@@ -677,28 +677,28 @@ SPECS = {
         "compute": lambda p: sp.Rational(p["bo"] - p["an"], 2),
     },
     "bond_formal_charge": {
-        "params": {"val": r"valence electrons \$=(\d+)", "lone": r"lone-pair electrons \$=(\d+)", "bonds": r"\$=(\d+)\$ bonding electrons"},
-        "compute": lambda p: p["val"] - p["lone"] - p["bonds"],
+        "params": {"val": r"valence electrons \$V=(\d+)", "lone": r"lone-pair electrons \$N=(\d+)", "bonds": r"\$B=(\d+)\$ bonding electrons"},
+        "compute": lambda p: p["val"] - p["lone"] - sp.Rational(p["bonds"], 2),
     },
     "bond_electrons": {
-        "params": {"bonds": r"\$=(\d+)\$ covalent bonds"},
+        "params": {"bonds": r"\$B=(\d+)\$ covalent bonds"},
         "compute": lambda p: 2 * p["bonds"],
     },
     "bond_octet": {
-        "params": {"shells": r"\$(\d+)\$ electron shells"},
-        "compute": lambda p: 2 * p["shells"],
+        "params": {"val": r"\$V=(\d+)\$ valence electrons"},
+        "compute": lambda p: 8 - p["val"],
     },
     # C03
     "acid_molarity": {
-        "params": {"mol": r"contains \$=(\d+)\$ moles", "V": r"in \$=(\d+)"},
+        "params": {"mol": r"contains \$n=(\d+)\$ moles", "V": r"in \$V=(\d+)"},
         "compute": lambda p: sp.Rational(p["mol"], p["V"]),
     },
     "acid_normality": {
-        "params": {"eq": r"contains \$=(\d+)\$ equivalents", "V": r"in \$=(\d+)"},
+        "params": {"eq": r"contains \$E=(\d+)\$ equivalents", "V": r"in \$V=(\d+)"},
         "compute": lambda p: sp.Rational(p["eq"], p["V"]),
     },
     "acid_moles_mass": {
-        "params": {"mass": r"mass \$=(\d+)", "MM": r"molar mass \$=(\d+)"},
+        "params": {"mass": r"mass \$m=(\d+)", "MM": r"molar mass \$M=(\d+)"},
         "compute": lambda p: sp.Rational(p["mass"], p["MM"]),
     },
     "acid_ph": {
@@ -707,7 +707,7 @@ SPECS = {
     },
     # C04
     "redox_oxnum": {
-        "params": {"total": r"is \$(\S+)\$", "known": r"sum to \$(\S+)\$", "n": r"\$=(\d+)\$ atoms"},
+        "params": {"total": r"is \$(\S+)\$", "known": r"sum to \$(\S+)\$", "n": r"\$n=(\d+)\$ atoms"},
         "compute": lambda p: (p["total"] - p["known"]) / p["n"],
     },
     "redox_faraday": {
@@ -715,7 +715,7 @@ SPECS = {
         "compute": lambda p: p["Z"] * p["I"] * p["t"],
     },
     "redox_eqweight": {
-        "params": {"MM": r"molar mass \$=(\d+)", "nf": r"-factor \$=(\d+)"},
+        "params": {"MM": r"molar mass \$M=(\d+)", "nf": r"-factor \$n=(\d+)"},
         "compute": lambda p: sp.Rational(p["MM"], p["nf"]),
     },
     "redox_charge": {
@@ -725,14 +725,14 @@ SPECS = {
     # C05
     "equil_kc": {
         "params": {"ca": r"\[A\]=([^$]+)", "cb": r"\[B\]=([^$]+)", "a": r"\$a=(\d+)", "b": r"\$b=(\d+)"},
-        "compute": lambda p: p["ca"] ** p["a"] * p["cb"] ** p["b"],
+        "compute": lambda p: p["cb"] ** p["b"] / p["ca"] ** p["a"],
     },
     "equil_alpha": {
         "params": {"C": r"\$C=(\d+)", "Kc": r"\$K_c=([^$]+)"},
-        "compute": lambda p: sp.sqrt(p["Kc"] / (p["C"] + p["Kc"])),
+        "compute": lambda p: (-p["Kc"] + sp.sqrt(p["Kc"] ** 2 + 4 * p["C"] * p["Kc"])) / (2 * p["C"]),
     },
     "equil_quotient": {
-        "params": {"p": r"numerator \$=([^$]+)\$", "q": r"denominator \$=([^$]+)\$"},
+        "params": {"p": r"\$P=([^$]+)\$", "q": r"\$R=([^$]+)\$"},
         "compute": lambda p: p["p"] / p["q"],
     },
     "equil_kp_kc": {
@@ -741,19 +741,19 @@ SPECS = {
     },
     # C08
     "org_dou": {
-        "params": {"C": r"C_(\d+)", "H": r"H_(\d+)"},
+        "params": {"C": r"C_\{?(\d+)\}?", "H": r"H_\{?(\d+)\}?"},
         "compute": lambda p: sp.Rational(2 * p["C"] + 2 - p["H"], 2),
     },
     "org_alkane_h": {
-        "params": {"n": r"\$=(\d+)\$ carbon"},
+        "params": {"n": r"\$n=(\d+)\$ carbon"},
         "compute": lambda p: 2 * p["n"] + 2,
     },
     "org_combustion_co2": {
-        "params": {"n": r"\$=(\d+)\$ carbon", "molecules": r"\$(\d+)\$ molecules"},
+        "params": {"n": r"\$n=(\d+)\$ carbon", "molecules": r"\$m=(\d+)\$ molecules"},
         "compute": lambda p: p["n"] * p["molecules"],
     },
     "org_molar_mass": {
-        "params": {"C": r"C_(\d+)", "H": r"H_(\d+)", "O": r"O_(\d+)"},
+        "params": {"C": r"C_\{?(\d+)\}?", "H": r"H_\{?(\d+)\}?", "O": r"O(?:_\{?(\d+)\}?)?(?=\$)"},
         "compute": lambda p: 12 * p["C"] + p["H"] + 16 * p["O"],
     },
     # E01
@@ -872,11 +872,11 @@ SPECS = {
         "compute": lambda p: sp.Integer(1) if (bool(p["a"]) or bool(p["b"]) or bool(p["c"])) else sp.Integer(0),
     },
     "dig_truth_rows": {
-        "params": {"n": r"\$=(\d+)\$ input"},
+        "params": {"n": r"\$n=(\d+)\$ input"},
         "compute": lambda p: 2 ** p["n"],
     },
     "dig_minterms": {
-        "params": {"n": r"\$=(\d+)\$ variables"},
+        "params": {"n": r"\$n=(\d+)\$ variables"},
         "compute": lambda p: 2 ** p["n"],
     },
 }
@@ -888,6 +888,39 @@ OPAMP_CANON = [
     "$\\text{There is no phase shift between input and output}$",
     "$\\text{Input impedance is approximately } R_1$",
 ]
+
+
+def _eval_bool_latex(latex, a, b, c):
+    """Evaluate a Category-II option (numeric '0'/'1' or symbolic Boolean) at (a,b,c).
+
+    Translates the LaTeX Boolean expression (``\\overline{...}``, ``\\cdot``,
+    ``+``) into Python and evaluates it, so every option is judged on its actual
+    truth value under the stem's assignment — not on a literal string compare.
+    Returns True/False, or None if it cannot be evaluated.
+    """
+    import re as _re
+    s = latex.strip().strip("$")
+    while "\\overline{" in s:
+        i = s.rfind("\\overline{")
+        j = i + len("\\overline{")
+        depth = 1
+        k = j
+        while k < len(s) and depth:
+            if s[k] == "{":
+                depth += 1
+            elif s[k] == "}":
+                depth -= 1
+            k += 1
+        inner = s[j:k - 1]
+        s = s[:i] + "not(" + inner + ")" + s[k:]
+    s = s.replace("\\cdot", " and ").replace("+", " or ")
+    s = _re.sub(r"\bA\b", str(bool(a)), s)
+    s = _re.sub(r"\bB\b", str(bool(b)), s)
+    s = _re.sub(r"\bC\b", str(bool(c)), s)
+    try:
+        return bool(eval(s, {"__builtins__": {}}, {}))
+    except Exception:
+        return None
 
 
 def _rederive_cat2(stem, options):
@@ -921,8 +954,9 @@ def _extract_params(spec, stem):
         m = re.search(pat, stem)
         if not m:
             return None
-        # 'a'/'coeff' use an optional leading coefficient group; absence means 1
-        if name in ("a", "coeff"):
+        # 'a'/'coeff' use an optional leading coefficient group; absence means 1.
+        # 'O' in a Hill formula is a bare 'O' when its subscript is 1.
+        if name in ("a", "coeff", "O"):
             g = m.group(1)
             params[name] = sp.Integer(g) if g else sp.Integer(1)
             continue
@@ -950,7 +984,8 @@ def _verify_answer(q, fails):
                 fails.append(f"{where}: Cat-II key {q['key']['correct']} != re-derived {sorted(expected)}")
             return
         # Generic Cat-II: re-derive the expected boolean value via SPEC, then
-        # match it to the option whose latex (stripped) equals str(expected).
+        # evaluate EVERY option (numeric '0'/'1' or symbolic Boolean expression)
+        # at the stem's input triple and key all options whose value matches.
         spec = SPECS.get(tpl)
         if not spec:
             fails.append(f"{where}: unhandled Cat-II template {tpl}")
@@ -964,8 +999,15 @@ def _verify_answer(q, fails):
         except Exception as e:
             fails.append(f"{where}: re-derivation error for {tpl}: {e}")
             return
-        exp_str = str(int(expected)) if expected in (0, 1) else str(expected)
-        matched = [o["id"] for o in options if o["latex"].strip("$").strip() == exp_str]
+        exp_val = bool(expected)
+        a = bool(params.get("a", 0))
+        b = bool(params.get("b", 0))
+        c = bool(params.get("c", 0))
+        matched = []
+        for o in options:
+            val = _eval_bool_latex(o["latex"], a, b, c)
+            if val is not None and val == exp_val:
+                matched.append(o["id"])
         if not matched:
             fails.append(f"{where}: no Cat-II option matches re-derived value {expected} (tpl {tpl})")
             return

@@ -16,10 +16,10 @@ class C05EquilibriumConstant(BaseGenerator):
     def make(self, rng: SeededRNG):
         a = sp.Integer(rng.choice([1, 2, 3]))
         b = sp.Integer(rng.choice([1, 2, 3]))
-        # Kc = [A]^a * [B]^b  with clean concentrations
+        # For aA ⇌ bB the mass-action expression is Kc = [B]^b / [A]^a
         ca = sp.Rational(rng.choice([1, 2, 3]), rng.choice([1, 2]))
         cb = sp.Rational(rng.choice([1, 2, 3]), rng.choice([1, 2]))
-        Kc = sp.simplify(ca**a * cb**b)
+        Kc = sp.simplify(cb**b / ca**a)
         values = [Kc, ca * cb, Kc / 2, Kc + 1]
         if len({sp.simplify(v) for v in values}) < 4:
             values = [Kc, Kc + 1, Kc - 1, Kc + 2]
@@ -27,18 +27,18 @@ class C05EquilibriumConstant(BaseGenerator):
         return {
             "stem": (
                 f"At equilibrium $[A]={latex_expr(ca)}$ and $[B]={latex_expr(cb)}$. For the reaction "
-                f"$A\\rightleftharpoons B$ with $K_c=[A]^a[B]^b$ where $a={a}$, $b={b}$, "
+                f"$aA\\rightleftharpoons bB$ with $K_c=\\dfrac{{[B]^b}}{{[A]^a}}$ where $a={a}$, $b={b}$, "
                 f"the equilibrium constant $K_c$ is"
             ),
             "options": options,
             "correct_letters": correct,
             "solution": {
-                "conceptSummary": "$K_c=[A]^a[B]^b$.",
+                "conceptSummary": "$K_c=\\dfrac{{[B]^b}}{{[A]^a}}$.",
                 "steps": [
-                    {"stepNumber": 1, "title": "Apply Kc = [A]^a · [B]^b",
-                     "bodyLatex": f"$K_c = {latex_expr(ca)}^{a}\\cdot{latex_expr(cb)}^{b} = {latex_expr(Kc)}$."},
+                    {"stepNumber": 1, "title": "Apply Kc = [B]^b / [A]^a",
+                     "bodyLatex": f"$K_c = \\dfrac{{({latex_expr(cb)})^{b}}}{{({latex_expr(ca)})^{a}}} = {latex_expr(Kc)}$."},
                 ],
-                "verification_note": f"sympy: Kc = ca^a * cb^b = {Kc}.",
+                "verification_note": f"sympy: Kc = cb^b / ca^a = {Kc}.",
             },
         }
 
@@ -49,9 +49,9 @@ class C05DegreeDissociation(BaseGenerator):
 
     def make(self, rng: SeededRNG):
         C = sp.Integer(rng.choice([1, 2, 4]))
-        # Kc = C*alpha^2 / (1-alpha^2) for AB <-> A + B ; choose alpha cleanly
+        # AB ⇌ A + B: [AB]=C(1-α), [A]=[B]=Cα ⇒ Kc = Cα²/(1-α)
         alpha = sp.Rational(rng.choice([1, 2, 3]), rng.choice([4, 5, 10]))
-        Kc = sp.simplify(C * alpha**2 / (1 - alpha**2))
+        Kc = sp.simplify(C * alpha**2 / (1 - alpha))
         values = [alpha, Kc, alpha / 2, alpha + sp.Rational(1, 20)]
         if len({sp.simplify(v) for v in values}) < 4:
             values = [alpha, alpha + sp.Rational(1, 20), alpha - sp.Rational(1, 20), alpha + sp.Rational(1, 10)]
@@ -65,9 +65,9 @@ class C05DegreeDissociation(BaseGenerator):
             "options": options,
             "correct_letters": correct,
             "solution": {
-                "conceptSummary": "$K_c=\\dfrac{C\\alpha^2}{1-\\alpha^2}$.",
+                "conceptSummary": "$K_c=\\dfrac{C\\alpha^2}{1-\\alpha}$.",
                 "steps": [
-                    {"stepNumber": 1, "title": "Solve Kc = Cα²/(1−α²) for α",
+                    {"stepNumber": 1, "title": "Solve Kc = Cα²/(1−α) for α",
                      "bodyLatex": f"$\\alpha = {latex_expr(alpha)}$."},
                 ],
                 "verification_note": f"sympy: alpha = {alpha} (Kc = {Kc}).",
@@ -88,11 +88,11 @@ class C05ReactionQuotient(BaseGenerator):
             values = [Q, Q + 1, Q - 1, Q + 2]
         options, correct = build_options(rng, values, [0])
         return {
-            "stem": (
-                f"For a reaction, the product concentrations give numerator $={latex_expr(p)}$ and "
-                f"the reactant concentrations give denominator $={latex_expr(q)}$. "
-                f"The reaction quotient $Q$ is"
-            ),
+                "stem": (
+                    f"For a reaction, the product concentration term is $P={latex_expr(p)}$ and "
+                    f"the reactant concentration term is $R={latex_expr(q)}$. "
+                    f"The reaction quotient $Q=P/R$ is"
+                ),
             "options": options,
             "correct_letters": correct,
             "solution": {

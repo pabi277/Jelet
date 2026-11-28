@@ -45,8 +45,9 @@ class P14LensPower(BaseGenerator):
 
     def make(self, rng: SeededRNG):
         f = sp.Integer(rng.choice([1, 2, 3, 4, 5, 6, 8, 10, 12, 15]))
-        P = sp.simplify(1 / f)
-        values = [P, f, P / 2, P + 1]
+        # f is in cm; power in dioptres uses f in metres: P = 1/(f_cm/100) = 100/f_cm
+        P = sp.simplify(100 / f)
+        values = [P, P / 2, P + 1, P - 1]
         if len({sp.simplify(v) for v in values}) < 4:
             values = [P, P + 1, P - 1, P + 2]
         options, correct = build_options(rng, values, [0])
@@ -58,12 +59,12 @@ class P14LensPower(BaseGenerator):
             "options": options,
             "correct_letters": correct,
             "solution": {
-                "conceptSummary": "$P=\\dfrac{1}{f}$.",
+                "conceptSummary": "$P=\\dfrac{100}{f_{\\text{{cm}}}}$ (f in cm).",
                 "steps": [
-                    {"stepNumber": 1, "title": "Apply P = 1/f",
-                     "bodyLatex": f"$P = \\frac{{1}}{{{f}}} = {latex_expr(P)}\\,\\text{{D}}$."},
+                    {"stepNumber": 1, "title": "Apply P = 100/f (f in cm)",
+                     "bodyLatex": f"$P = \\frac{{100}}{{{f}}} = {latex_expr(P)}\\,\\text{{D}}$."},
                 ],
-                "verification_note": f"sympy: P = 1/f = {P}.",
+                "verification_note": f"sympy: P = 100/f_cm = {P}.",
             },
         }
 
@@ -108,8 +109,9 @@ class P14Magnification(BaseGenerator):
         f = sp.Integer(rng.choice([10, 20, 30]))
         u = sp.Integer(rng.choice([-20, -30, -40, -50, -60, -80]))
         v = sp.simplify(1 / (sp.Rational(1, f) + sp.Rational(1, u)))
-        m = sp.simplify(-v / u)
-        values = [m, -u / v, m / 2, m + 1]
+        # Cartesian thin-lens relation 1/v = 1/f + 1/u gives linear magnification m = v/u
+        m = sp.simplify(v / u)
+        values = [m, sp.simplify(-u / v), m / 2, m + 1]
         if len({sp.simplify(val) for val in values}) < 4:
             values = [m, m + 1, m - 1, m + 2]
         options, correct = build_options(rng, values, [0])
@@ -121,11 +123,11 @@ class P14Magnification(BaseGenerator):
             "options": options,
             "correct_letters": correct,
             "solution": {
-                "conceptSummary": "$m=-\\dfrac{v}{u}$ with $\\dfrac{1}{v}=\\dfrac{1}{f}+\\dfrac{1}{u}$.",
+                "conceptSummary": "$m=\\dfrac{v}{u}$ with $\\dfrac{1}{v}=\\dfrac{1}{f}+\\dfrac{1}{u}$.",
                 "steps": [
-                    {"stepNumber": 1, "title": "Find v, then m = -v/u",
-                     "bodyLatex": f"$v = {latex_expr(v)}$, so $m = -\\frac{{{latex_expr(v)}}}{{{u}}} = {latex_expr(m)}$."},
+                    {"stepNumber": 1, "title": "Find v, then m = v/u",
+                     "bodyLatex": f"$v = {latex_expr(v)}$, so $m = \\frac{{{latex_expr(v)}}}{{{u}}} = {latex_expr(m)}$."},
                 ],
-                "verification_note": f"sympy: m = -v/u = {m}.",
+                "verification_note": f"sympy: m = v/u = {m}.",
             },
         }

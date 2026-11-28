@@ -126,7 +126,7 @@ class M06LimitValue(BaseGenerator):
             values = [lim, lim + 1, lim - 1, lim + 2]
         options, correct = build_options(rng, values, [0])
         return {
-            "stem": f"The value of $\\lim{{x\\to {a}}}\\dfrac{{x^2-{a}^2}}{{x-{a}}}$ with $a={a}$ is",
+            "stem": f"The value of $\\lim_{{x\\to {a}}}\\dfrac{{x^2-{a}^2}}{{x-{a}}}$ with $a={a}$ is",
             "options": options,
             "correct_letters": correct,
             "solution": {

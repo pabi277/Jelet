@@ -22,7 +22,7 @@ class C03Molarity(BaseGenerator):
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
-                f"A solution contains $={mol}$ moles of solute dissolved in $={V}\\,\\text{{L}}$. "
+                f"A solution contains $n={mol}$ moles of solute dissolved in $V={V}\\,\\text{{L}}$. "
                 f"The molarity $M$ is"
             ),
             "options": options,
@@ -52,7 +52,7 @@ class C03Normality(BaseGenerator):
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
-                f"A solution contains $={eq}$ equivalents of solute in $={V}\\,\\text{{L}}$. "
+                f"A solution contains $E={eq}$ equivalents of solute in $V={V}\\,\\text{{L}}$. "
                 f"The normality $N$ is"
             ),
             "options": options,
@@ -82,7 +82,7 @@ class C03MolesFromMass(BaseGenerator):
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
-                f"A sample has mass $={mass}\\,\\text{{g}}$ and molar mass $={MM}\\,\\text{{g/mol}}$. "
+                f"A sample has mass $m={mass}\\,\\text{{g}}$ and molar mass $M={MM}\\,\\text{{g/mol}}$. "
                 f"The number of moles is"
             ),
             "options": options,
@@ -113,7 +113,7 @@ class C03PhValue(BaseGenerator):
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
-                f"A solution has hydrogen-ion concentration $[H^+]=10^{{-{k}}}$. "
+                f"A solution has hydrogen-ion concentration $[H^+]=10^{{-{k}}}\\,\\text{{M}}$. "
                 f"The pH of the solution is"
             ),
             "options": options,

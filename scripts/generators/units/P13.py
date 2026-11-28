@@ -15,8 +15,12 @@ class P13SnellIndex(BaseGenerator):
     difficulty = "medium"; tags = ["refraction", "snell"]
 
     def make(self, rng: SeededRNG):
-        si = sp.Rational(rng.choice([1, 2, 3]), rng.choice([2, 3, 4]))
-        sr = sp.Rational(rng.choice([1, 2, 3]), rng.choice([2, 3, 4]))
+        # sin i, sin r must both lie in (0, 1) for real angles
+        sines = [sp.Rational(1, 2), sp.Rational(1, 3), sp.Rational(2, 3),
+                 sp.Rational(1, 4), sp.Rational(3, 4), sp.Rational(2, 5),
+                 sp.Rational(3, 5), sp.Rational(4, 5)]
+        si = rng.choice(sines)
+        sr = rng.choice([s for s in sines if s != si])
         n = sp.simplify(si / sr)
         values = [n, si, sr, n + 1]
         if len({sp.simplify(v) for v in values}) < 4:
@@ -24,8 +28,8 @@ class P13SnellIndex(BaseGenerator):
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
-                f"A ray enters a medium with $\\sin i={latex_expr(si)}$ and $\\sin r={latex_expr(sr)}$. "
-                f"The refractive index $n$ of the medium is"
+                f"A ray enters a medium from air with $\\sin i={latex_expr(si)}$ and "
+                f"$\\sin r={latex_expr(sr)}$. The refractive index $n$ of the medium is"
             ),
             "options": options,
             "correct_letters": correct,
@@ -103,7 +107,10 @@ class P13RefractiveIndex(BaseGenerator):
     difficulty = "easy"; tags = ["refraction", "index"]
 
     def make(self, rng: SeededRNG):
-        v = sp.Rational(rng.choice([1, 2, 3, 4, 5]), rng.choice([1, 2, 3]))
+        # v must be < c (=3 in units of 10^8 m/s) so n = c/v > 1
+        speeds = [sp.Rational(1, 2), sp.Integer(1), sp.Rational(3, 2),
+                  sp.Integer(2), sp.Rational(5, 2)]
+        v = rng.choice(speeds)
         n = sp.simplify(C / v)
         values = [n, C * v, n / 2, n + 1]
         if len({sp.simplify(val) for val in values}) < 4:

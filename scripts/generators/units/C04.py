@@ -26,7 +26,7 @@ class C04OxidationNumber(BaseGenerator):
         return {
             "stem": (
                 f"In a compound the sum of oxidation numbers is ${total}$. The other atoms sum to "
-                f"${known}$ and there are $={n}$ atoms of the unknown element. Its oxidation number is"
+                f"${known}$ and there are $n={n}$ atoms of the unknown element. Its oxidation number is"
             ),
             "options": options,
             "correct_letters": correct,
@@ -34,7 +34,7 @@ class C04OxidationNumber(BaseGenerator):
                 "conceptSummary": "$x=\\dfrac{\\text{{total}}-\\text{{known}}}{n}$.",
                 "steps": [
                     {"stepNumber": 1, "title": "Apply x = (total − known)/n",
-                     "bodyLatex": f"$x = \\frac{{{total}-{known}}}{{{n}}} = {latex_expr(x)}$."},
+                     "bodyLatex": f"$x = \\frac{{({total})-({known})}}{{{n}}} = {latex_expr(x)}$."},
                 ],
                 "verification_note": f"sympy: x = (total-known)/n = {x}.",
             },
@@ -56,8 +56,8 @@ class C04FaradaysLaw(BaseGenerator):
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
-                f"In an electrolysis, the electrochemical equivalent is $Z={latex_expr(Z)}$, "
-                f"current $I={I}$ and time $t={t}\\,\\text{{s}}$. The mass $m$ deposited is"
+                f"In an electrolysis, the electrochemical equivalent is $Z={latex_expr(Z)}\\,\\text{{g/C}}$, "
+                f"current $I={I}\\,\\text{{A}}$ and time $t={t}\\,\\text{{s}}$. The mass $m$ deposited is"
             ),
             "options": options,
             "correct_letters": correct,
@@ -86,7 +86,7 @@ class C04EquivalentWeight(BaseGenerator):
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
-                f"A substance has molar mass $={MM}$ and $n$-factor $={nf}$. "
+                f"A substance has molar mass $M={MM}\\,\\text{{g/mol}}$ and $n$-factor $n={nf}$. "
                 f"The equivalent weight $EW$ is"
             ),
             "options": options,

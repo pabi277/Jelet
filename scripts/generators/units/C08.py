@@ -15,15 +15,16 @@ class C08DegreeUnsaturation(BaseGenerator):
 
     def make(self, rng: SeededRNG):
         C = sp.Integer(rng.choice([3, 4, 5, 6]))
-        H = sp.Integer(rng.choice([4, 6, 8, 10]))
-        dou = sp.simplify((2 * C + 2 - H) / 2)
+        # pick a non-negative integer DoU, then derive a valid H = 2C+2-2·DoU
+        dou = sp.Integer(rng.choice([0, 1, 2, 3]))
+        H = sp.simplify(2 * C + 2 - 2 * dou)
         values = [dou, C, dou / 2, dou + 1]
         if len({sp.simplify(v) for v in values}) < 4:
             values = [dou, dou + 1, dou - 1, dou + 2]
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
-                f"A hydrocarbon has the molecular formula $C_{C}H_{H}$. "
+                f"A hydrocarbon has the molecular formula $C_{{{C}}}H_{{{H}}}$. "
                 f"The degree of unsaturation is"
             ),
             "options": options,
@@ -51,7 +52,7 @@ class C08AlkaneHydrogens(BaseGenerator):
             values = [H, H + 1, H - 1, H + 2]
         options, correct = build_options(rng, values, [0])
         return {
-            "stem": f"An alkane has $={n}$ carbon atoms. The number of hydrogen atoms in $C_{n}H_{{2n+2}}$ is",
+            "stem": f"An alkane has $n={n}$ carbon atoms. The number of hydrogen atoms in $C_{{{n}}}H_{{2n+2}}$ is",
             "options": options,
             "correct_letters": correct,
             "solution": {
@@ -79,7 +80,7 @@ class C08CombustionCO2(BaseGenerator):
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
-                f"Complete combustion of ${molecules}$ molecules of a hydrocarbon with $={n}$ "
+                f"Complete combustion of $m={molecules}$ molecules of a hydrocarbon with $n={n}$ "
                 f"carbon atoms per molecule produces how many $CO_2$ molecules?"
             ),
             "options": options,
@@ -101,17 +102,21 @@ class C08MolecularMass(BaseGenerator):
 
     def make(self, rng: SeededRNG):
         C = sp.Integer(rng.choice([2, 3, 4, 5]))
-        H = sp.Integer(rng.choice([2, 4, 6, 8]))
-        O = sp.Integer(rng.choice([0, 1, 2]))
+        # valid hydrocarbon H (even, <= 2C+2) via a non-negative DoU
+        dou = sp.Integer(rng.choice([0, 1, 2, 3]))
+        H = sp.simplify(2 * C + 2 - 2 * dou)
+        O = sp.Integer(rng.choice([1, 2]))
         # approximate atomic masses: C=12, H=1, O=16
         MM = sp.simplify(12 * C + H + 16 * O)
+        # Hill-system formula: C, H, then O — omit the subscript when it is 1
+        formula = f"C_{{{C}}}H_{{{H}}}" + ("O" if O == 1 else f"O_{{{O}}}")
         values = [MM, 12 * C, MM / 2, MM + 1]
         if len({sp.simplify(v) for v in values}) < 4:
             values = [MM, MM + 1, MM - 1, MM + 2]
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
-                f"A compound has the molecular formula $C_{C}H_{H}O_{O}$. Using atomic masses "
+                f"A compound has the molecular formula ${formula}$. Using atomic masses "
                 f"$C=12$, $H=1$, $O=16$, the molecular mass is"
             ),
             "options": options,

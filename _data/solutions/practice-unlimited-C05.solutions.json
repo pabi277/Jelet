@@ -2,303 +2,303 @@
   "setId": "unlimited-C05",
   "solutions": {
     "unlim-C05-q001": {
-      "conceptSummary": "$K_c=[A]^a[B]^b$.",
+      "conceptSummary": "$K_c=\\dfrac{{[B]^b}}{{[A]^a}}$.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Apply Kc = [A]^a · [B]^b",
-          "bodyLatex": "$K_c = \\frac{3}{2}^2\\cdot\\frac{3}{2}^3 = \\frac{243}{32}$."
+          "title": "Apply Kc = [B]^b / [A]^a",
+          "bodyLatex": "$K_c = \\dfrac{(\\frac{3}{2})^3}{(\\frac{3}{2})^2} = \\frac{3}{2}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: Kc = ca^a * cb^b = 243/32."
+        "note": "sympy: Kc = cb^b / ca^a = 3/2."
       }
     },
     "unlim-C05-q002": {
-      "conceptSummary": "$K_c=[A]^a[B]^b$.",
+      "conceptSummary": "$K_c=\\dfrac{{[B]^b}}{{[A]^a}}$.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Apply Kc = [A]^a · [B]^b",
-          "bodyLatex": "$K_c = \\frac{3}{2}^3\\cdot1^3 = \\frac{27}{8}$."
+          "title": "Apply Kc = [B]^b / [A]^a",
+          "bodyLatex": "$K_c = \\dfrac{(1)^3}{(\\frac{3}{2})^3} = \\frac{8}{27}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: Kc = ca^a * cb^b = 27/8."
+        "note": "sympy: Kc = cb^b / ca^a = 8/27."
       }
     },
     "unlim-C05-q003": {
-      "conceptSummary": "$K_c=[A]^a[B]^b$.",
+      "conceptSummary": "$K_c=\\dfrac{{[B]^b}}{{[A]^a}}$.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Apply Kc = [A]^a · [B]^b",
-          "bodyLatex": "$K_c = \\frac{1}{2}^1\\cdot1^3 = \\frac{1}{2}$."
+          "title": "Apply Kc = [B]^b / [A]^a",
+          "bodyLatex": "$K_c = \\dfrac{(1)^3}{(\\frac{1}{2})^1} = 2$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: Kc = ca^a * cb^b = 1/2."
+        "note": "sympy: Kc = cb^b / ca^a = 2."
       }
     },
     "unlim-C05-q004": {
-      "conceptSummary": "$K_c=[A]^a[B]^b$.",
+      "conceptSummary": "$K_c=\\dfrac{{[B]^b}}{{[A]^a}}$.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Apply Kc = [A]^a · [B]^b",
-          "bodyLatex": "$K_c = 2^1\\cdot1^3 = 2$."
+          "title": "Apply Kc = [B]^b / [A]^a",
+          "bodyLatex": "$K_c = \\dfrac{(1)^3}{(2)^1} = \\frac{1}{2}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: Kc = ca^a * cb^b = 2."
+        "note": "sympy: Kc = cb^b / ca^a = 1/2."
       }
     },
     "unlim-C05-q005": {
-      "conceptSummary": "$K_c=[A]^a[B]^b$.",
+      "conceptSummary": "$K_c=\\dfrac{{[B]^b}}{{[A]^a}}$.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Apply Kc = [A]^a · [B]^b",
-          "bodyLatex": "$K_c = 3^3\\cdot1^2 = 27$."
+          "title": "Apply Kc = [B]^b / [A]^a",
+          "bodyLatex": "$K_c = \\dfrac{(1)^2}{(3)^3} = \\frac{1}{27}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: Kc = ca^a * cb^b = 27."
+        "note": "sympy: Kc = cb^b / ca^a = 1/27."
       }
     },
     "unlim-C05-q006": {
-      "conceptSummary": "$K_c=[A]^a[B]^b$.",
+      "conceptSummary": "$K_c=\\dfrac{{[B]^b}}{{[A]^a}}$.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Apply Kc = [A]^a · [B]^b",
-          "bodyLatex": "$K_c = 1^1\\cdot1^3 = 1$."
+          "title": "Apply Kc = [B]^b / [A]^a",
+          "bodyLatex": "$K_c = \\dfrac{(1)^3}{(1)^1} = 1$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: Kc = ca^a * cb^b = 1."
+        "note": "sympy: Kc = cb^b / ca^a = 1."
       }
     },
     "unlim-C05-q007": {
-      "conceptSummary": "$K_c=[A]^a[B]^b$.",
+      "conceptSummary": "$K_c=\\dfrac{{[B]^b}}{{[A]^a}}$.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Apply Kc = [A]^a · [B]^b",
-          "bodyLatex": "$K_c = 1^3\\cdot\\frac{1}{2}^1 = \\frac{1}{2}$."
+          "title": "Apply Kc = [B]^b / [A]^a",
+          "bodyLatex": "$K_c = \\dfrac{(\\frac{1}{2})^1}{(1)^3} = \\frac{1}{2}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: Kc = ca^a * cb^b = 1/2."
+        "note": "sympy: Kc = cb^b / ca^a = 1/2."
       }
     },
     "unlim-C05-q008": {
-      "conceptSummary": "$K_c=[A]^a[B]^b$.",
+      "conceptSummary": "$K_c=\\dfrac{{[B]^b}}{{[A]^a}}$.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Apply Kc = [A]^a · [B]^b",
-          "bodyLatex": "$K_c = 1^3\\cdot3^2 = 9$."
+          "title": "Apply Kc = [B]^b / [A]^a",
+          "bodyLatex": "$K_c = \\dfrac{(3)^2}{(1)^3} = 9$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: Kc = ca^a * cb^b = 9."
+        "note": "sympy: Kc = cb^b / ca^a = 9."
       }
     },
     "unlim-C05-q009": {
-      "conceptSummary": "$K_c=[A]^a[B]^b$.",
+      "conceptSummary": "$K_c=\\dfrac{{[B]^b}}{{[A]^a}}$.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Apply Kc = [A]^a · [B]^b",
-          "bodyLatex": "$K_c = 3^1\\cdot\\frac{3}{2}^3 = \\frac{81}{8}$."
+          "title": "Apply Kc = [B]^b / [A]^a",
+          "bodyLatex": "$K_c = \\dfrac{(\\frac{3}{2})^3}{(3)^1} = \\frac{9}{8}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: Kc = ca^a * cb^b = 81/8."
+        "note": "sympy: Kc = cb^b / ca^a = 9/8."
       }
     },
     "unlim-C05-q010": {
-      "conceptSummary": "$K_c=[A]^a[B]^b$.",
+      "conceptSummary": "$K_c=\\dfrac{{[B]^b}}{{[A]^a}}$.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Apply Kc = [A]^a · [B]^b",
-          "bodyLatex": "$K_c = 1^1\\cdot1^2 = 1$."
+          "title": "Apply Kc = [B]^b / [A]^a",
+          "bodyLatex": "$K_c = \\dfrac{(1)^2}{(1)^1} = 1$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: Kc = ca^a * cb^b = 1."
+        "note": "sympy: Kc = cb^b / ca^a = 1."
       }
     },
     "unlim-C05-q011": {
-      "conceptSummary": "$K_c=\\dfrac{C\\alpha^2}{1-\\alpha^2}$.",
+      "conceptSummary": "$K_c=\\dfrac{C\\alpha^2}{1-\\alpha}$.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Solve Kc = Cα²/(1−α²) for α",
+          "title": "Solve Kc = Cα²/(1−α) for α",
           "bodyLatex": "$\\alpha = \\frac{3}{10}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: alpha = 3/10 (Kc = 9/91)."
+        "note": "sympy: alpha = 3/10 (Kc = 9/70)."
       }
     },
     "unlim-C05-q012": {
-      "conceptSummary": "$K_c=\\dfrac{C\\alpha^2}{1-\\alpha^2}$.",
+      "conceptSummary": "$K_c=\\dfrac{C\\alpha^2}{1-\\alpha}$.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Solve Kc = Cα²/(1−α²) for α",
+          "title": "Solve Kc = Cα²/(1−α) for α",
           "bodyLatex": "$\\alpha = \\frac{1}{5}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: alpha = 1/5 (Kc = 1/6)."
+        "note": "sympy: alpha = 1/5 (Kc = 1/5)."
       }
     },
     "unlim-C05-q013": {
-      "conceptSummary": "$K_c=\\dfrac{C\\alpha^2}{1-\\alpha^2}$.",
+      "conceptSummary": "$K_c=\\dfrac{C\\alpha^2}{1-\\alpha}$.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Solve Kc = Cα²/(1−α²) for α",
+          "title": "Solve Kc = Cα²/(1−α) for α",
           "bodyLatex": "$\\alpha = \\frac{1}{2}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: alpha = 1/2 (Kc = 4/3)."
+        "note": "sympy: alpha = 1/2 (Kc = 2)."
       }
     },
     "unlim-C05-q014": {
-      "conceptSummary": "$K_c=\\dfrac{C\\alpha^2}{1-\\alpha^2}$.",
+      "conceptSummary": "$K_c=\\dfrac{C\\alpha^2}{1-\\alpha}$.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Solve Kc = Cα²/(1−α²) for α",
+          "title": "Solve Kc = Cα²/(1−α) for α",
           "bodyLatex": "$\\alpha = \\frac{3}{10}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: alpha = 3/10 (Kc = 36/91)."
+        "note": "sympy: alpha = 3/10 (Kc = 18/35)."
       }
     },
     "unlim-C05-q015": {
-      "conceptSummary": "$K_c=\\dfrac{C\\alpha^2}{1-\\alpha^2}$.",
+      "conceptSummary": "$K_c=\\dfrac{C\\alpha^2}{1-\\alpha}$.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Solve Kc = Cα²/(1−α²) for α",
+          "title": "Solve Kc = Cα²/(1−α) for α",
           "bodyLatex": "$\\alpha = \\frac{3}{5}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: alpha = 3/5 (Kc = 9/4)."
+        "note": "sympy: alpha = 3/5 (Kc = 18/5)."
       }
     },
     "unlim-C05-q016": {
-      "conceptSummary": "$K_c=\\dfrac{C\\alpha^2}{1-\\alpha^2}$.",
+      "conceptSummary": "$K_c=\\dfrac{C\\alpha^2}{1-\\alpha}$.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Solve Kc = Cα²/(1−α²) for α",
+          "title": "Solve Kc = Cα²/(1−α) for α",
           "bodyLatex": "$\\alpha = \\frac{1}{4}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: alpha = 1/4 (Kc = 2/15)."
+        "note": "sympy: alpha = 1/4 (Kc = 1/6)."
       }
     },
     "unlim-C05-q017": {
-      "conceptSummary": "$K_c=\\dfrac{C\\alpha^2}{1-\\alpha^2}$.",
+      "conceptSummary": "$K_c=\\dfrac{C\\alpha^2}{1-\\alpha}$.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Solve Kc = Cα²/(1−α²) for α",
+          "title": "Solve Kc = Cα²/(1−α) for α",
           "bodyLatex": "$\\alpha = \\frac{1}{5}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: alpha = 1/5 (Kc = 1/24)."
+        "note": "sympy: alpha = 1/5 (Kc = 1/20)."
       }
     },
     "unlim-C05-q018": {
-      "conceptSummary": "$K_c=\\dfrac{C\\alpha^2}{1-\\alpha^2}$.",
+      "conceptSummary": "$K_c=\\dfrac{C\\alpha^2}{1-\\alpha}$.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Solve Kc = Cα²/(1−α²) for α",
+          "title": "Solve Kc = Cα²/(1−α) for α",
           "bodyLatex": "$\\alpha = \\frac{2}{5}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: alpha = 2/5 (Kc = 8/21)."
+        "note": "sympy: alpha = 2/5 (Kc = 8/15)."
       }
     },
     "unlim-C05-q019": {
-      "conceptSummary": "$K_c=\\dfrac{C\\alpha^2}{1-\\alpha^2}$.",
+      "conceptSummary": "$K_c=\\dfrac{C\\alpha^2}{1-\\alpha}$.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Solve Kc = Cα²/(1−α²) for α",
+          "title": "Solve Kc = Cα²/(1−α) for α",
           "bodyLatex": "$\\alpha = \\frac{3}{4}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: alpha = 3/4 (Kc = 18/7)."
+        "note": "sympy: alpha = 3/4 (Kc = 9/2)."
       }
     },
     "unlim-C05-q020": {
-      "conceptSummary": "$K_c=\\dfrac{C\\alpha^2}{1-\\alpha^2}$.",
+      "conceptSummary": "$K_c=\\dfrac{C\\alpha^2}{1-\\alpha}$.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Solve Kc = Cα²/(1−α²) for α",
+          "title": "Solve Kc = Cα²/(1−α) for α",
           "bodyLatex": "$\\alpha = \\frac{3}{10}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: alpha = 3/10 (Kc = 18/91)."
+        "note": "sympy: alpha = 3/10 (Kc = 9/35)."
       }
     },
     "unlim-C05-q021": {
