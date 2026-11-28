@@ -52,3 +52,34 @@ moving on. Final: all four gates + `node --test`.
   Cat-I keys match the recomputed value, Cat-II statements individually judged.
 - `sourceType:"unlimited-unit"` everywhere; nothing in `_data/papers/`; no `*.pdf`.
 - All four repo gates + `node --test` pass before close.
+
+## Record
+
+**Status: COMPLETE.** All 35 remaining units generated, built, and verified green.
+Combined with the 7 scarce units from Phase 15, the full 42-unit unlimited corpus is in place.
+
+### Execution summary
+- **MATH batch** (10 units: M01–M07, M09–M11): 400 Qs — commit `dbc65d2`.
+- **PHYS batch** (12 units: P01–P08, P11, P13–P15): 480 Qs — committed.
+- **CHEM batch** (6 units: C01–C05, C08): 240 Qs — committed.
+- **FEEE batch** (7 units: E01–E06, E08): 284 Qs (E08 = 44) — committed.
+
+### Final corpus
+- **42 practice-set files** (`_data/practice-sets/unlimited-*.json`), **1684 questions** total.
+- Every unit ≥40 Qs (E08 = 44, all others = 40).
+- **verify_bank.py:** 42 files, 1684 Qs, 0 failures.
+- **verify_corpus.py:** PASSED (400 official + 1684 unlimited = all validated, 42 units).
+- **verify_solutions_sympy.py:** PASSED (400 solutions SymPy-verified).
+- **node --test:** 205/205 pass.
+- **check_tokens_and_links.mjs:** PASSED (0 issues).
+
+### Notable fixes during execution
+- Extended `verify_bank._latex_num` to parse `\sqrt`, `\pi`, `\cdot`, `\operatorname`,
+  `\left`/`\right`, `\text`, `\,` and nested `\frac` — needed for irrational/transcendental
+  option values (escape speed, orbital period, critical angle, RLC impedance, RMS).
+- Added a generic Cat-II re-derivation path in `verify_bank.py` (E08 boolean gates) so
+  non-`opamp_facts` Cat-II templates are independently verified.
+- Fixed LaTeX escape-sequence corruption: single-backslash `\frac`/`\right` in source
+  f-strings were parsed as `\f` (form feed) / `\r` (carriage return); corrected to `\\frac`/`\\right`
+  in P02/P04/P13/P14 (commit `29f18b7`).
+- Expanded parameter pools wherever a template's stem-dedup cap fell short of 10 distinct stems.
