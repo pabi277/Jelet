@@ -50,6 +50,42 @@ from .units.M10 import (
 from .units.M11 import (
     M11Complement, M11Combination, M11IndependentAnd, M11InclusionExclusion,
 )
+from .units.P01 import (
+    P01KmToM, P01GToKg, P01SpeedMs, P01Density,
+)
+from .units.P02 import (
+    P02FinalVelocity, P02Displacement, P02Acceleration, P02AverageVelocity,
+)
+from .units.P03 import (
+    P03NetForce, P03Acceleration, P03Weight, P03Friction,
+)
+from .units.P04 import (
+    P04Work, P04KineticEnergy, P04Power, P04PotentialEnergy,
+)
+from .units.P05 import (
+    P05GravForce, P05GravAccel, P05EscapeSpeed, P05OrbitalPeriod,
+)
+from .units.P06 import (
+    P06HookeForce, P06YoungModulus, P06Stress, P06Strain,
+)
+from .units.P07 import (
+    P07BubblePressure, P07DropletPressure, P07CapillaryRise, P07SurfaceEnergy,
+)
+from .units.P08 import (
+    P08Upthrust, P08Pressure, P08Hydraulic, P08BernoulliSpeed,
+)
+from .units.P11 import (
+    P11Heat, P11InternalEnergy, P11WorkIsothermal, P11MayerRelation,
+)
+from .units.P13 import (
+    P13SnellIndex, P13RefractiveSpeed, P13CriticalAngle, P13RefractiveIndex,
+)
+from .units.P14 import (
+    P14ImageDistance, P14LensPower, P14LensMaker, P14Magnification,
+)
+from .units.P15 import (
+    P15PhotonEnergy, P15KineticEnergy, P15StoppingPotential, P15ThresholdFrequency,
+)
 from .units.C06 import (
     C06Ellingham, C06Calcination, C06BlisterCopper, C06Cyanidation,
 )
@@ -133,6 +169,66 @@ REGISTRY = [
     (M11Combination, "prob_combination"),
     (M11IndependentAnd, "prob_and"),
     (M11InclusionExclusion, "prob_or"),
+    # P01 · Units, Dimensions & Measurement
+    (P01KmToM, "unit_km_to_m"),
+    (P01GToKg, "unit_g_to_kg"),
+    (P01SpeedMs, "unit_speed_ms"),
+    (P01Density, "unit_density"),
+    # P02 · Kinematics
+    (P02FinalVelocity, "kinematics_final_velocity"),
+    (P02Displacement, "kinematics_displacement"),
+    (P02Acceleration, "kinematics_acceleration"),
+    (P02AverageVelocity, "kinematics_avg_velocity"),
+    # P03 · Laws of Motion
+    (P03NetForce, "lnm_net_force"),
+    (P03Acceleration, "lnm_acceleration"),
+    (P03Weight, "lnm_weight"),
+    (P03Friction, "lnm_friction"),
+    # P04 · Work, Power & Energy
+    (P04Work, "wpe_work"),
+    (P04KineticEnergy, "wpe_kinetic"),
+    (P04Power, "wpe_power"),
+    (P04PotentialEnergy, "wpe_potential"),
+    # P05 · Gravitation
+    (P05GravForce, "grav_force"),
+    (P05GravAccel, "grav_accel"),
+    (P05EscapeSpeed, "grav_escape"),
+    (P05OrbitalPeriod, "grav_period"),
+    # P06 · Elasticity
+    (P06HookeForce, "elas_hooke_force"),
+    (P06YoungModulus, "elas_young"),
+    (P06Stress, "elas_stress"),
+    (P06Strain, "elas_strain"),
+    # P07 · Surface Tension
+    (P07BubblePressure, "sft_bubble_pressure"),
+    (P07DropletPressure, "sft_droplet_pressure"),
+    (P07CapillaryRise, "sft_capillary_rise"),
+    (P07SurfaceEnergy, "sft_surface_energy"),
+    # P08 · Fluid Mechanics
+    (P08Upthrust, "flu_upthrust"),
+    (P08Pressure, "flu_pressure"),
+    (P08Hydraulic, "flu_hydraulic"),
+    (P08BernoulliSpeed, "flu_bernoulli_speed"),
+    # P11 · Thermodynamics
+    (P11Heat, "thermo_heat"),
+    (P11InternalEnergy, "thermo_internal"),
+    (P11WorkIsothermal, "thermo_work_isobaric"),
+    (P11MayerRelation, "thermo_mayer"),
+    # P13 · Refraction of Light
+    (P13SnellIndex, "refr_snell_index"),
+    (P13RefractiveSpeed, "refr_speed"),
+    (P13CriticalAngle, "refr_critical"),
+    (P13RefractiveIndex, "refr_index_speed"),
+    # P14 · Lens
+    (P14ImageDistance, "lens_image_distance"),
+    (P14LensPower, "lens_power"),
+    (P14LensMaker, "lens_maker"),
+    (P14Magnification, "lens_magnification"),
+    # P15 · Photoelectricity
+    (P15PhotonEnergy, "photo_photon_energy"),
+    (P15KineticEnergy, "photo_kinetic"),
+    (P15StoppingPotential, "photo_stopping"),
+    (P15ThresholdFrequency, "photo_threshold"),
     # C06 · Metallurgy
     (C06Ellingham, "ellingham_stability"),
     (C06Calcination, "calcination_cao"),

@@ -44,9 +44,21 @@ UNITS = {
     "M09": ("MATH", "Integral Calculus"),
     "M10": ("MATH", "Ordinary Differential Equations"),
     "M11": ("MATH", "Probability"),
+    "P01": ("PHYS", "Units, Dimensions & Measurement"),
+    "P02": ("PHYS", "Kinematics"),
+    "P03": ("PHYS", "Laws of Motion"),
+    "P04": ("PHYS", "Work, Power & Energy"),
+    "P05": ("PHYS", "Gravitation"),
+    "P06": ("PHYS", "Elasticity"),
+    "P07": ("PHYS", "Surface Tension"),
+    "P08": ("PHYS", "Fluid Mechanics / Hydrostatics"),
+    "P11": ("PHYS", "Thermodynamics"),
+    "P13": ("PHYS", "Refraction of Light"),
+    "P14": ("PHYS", "Lens"),
+    "P15": ("PHYS", "Photoelectricity"),
 }
 
-UNITS_ORDER = ["E07", "P12", "C07", "M08", "C06", "P09", "P10", "M01", "M02", "M03", "M04", "M05", "M06", "M07", "M09", "M10", "M11"]
+UNITS_ORDER = ["E07", "P12", "C07", "M08", "C06", "P09", "P10", "M01", "M02", "M03", "M04", "M05", "M06", "M07", "M09", "M10", "M11", "P01", "P02", "P03", "P04", "P05", "P06", "P07", "P08", "P11", "P13", "P14", "P15"]
 # questions per template so each unit reaches >= 40 distinct items
 # (E07 has 5 templates -> 8 each = 40; the rest have 4 templates -> 10 each = 40)
 PER_TEMPLATE = {"E07": 8}

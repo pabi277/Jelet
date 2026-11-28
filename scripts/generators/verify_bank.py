@@ -46,10 +46,53 @@ import sympy as sp
 # --------------------------------------------------------------------------- #
 # LaTeX number / option-value parsing
 # --------------------------------------------------------------------------- #
+def _frac_to_ratio(s: str) -> str:
+    """Replace \\frac{X}{Y} (X/Y may contain nested braces) with (X)/(Y)."""
+    out = []
+    i = 0
+    while i < len(s):
+        if s[i:i + 3] in ("\\fr", "\\dfr") and s[i:].startswith("\\frac"):
+            # find the two {...} groups
+            j = i + 5
+            if s[j] != "{":
+                out.append(s[i]); i += 1; continue
+            def read_group(k):
+                assert s[k] == "{"
+                depth = 0; k += 1; start = k
+                while k < len(s):
+                    if s[k] == "{": depth += 1
+                    elif s[k] == "}":
+                        if depth == 0:
+                            return s[start:k], k + 1
+                        depth -= 1
+                    k += 1
+                return s[start:], k
+            x, j2 = read_group(j)
+            if j2 < len(s) and s[j2] == "{":
+                y, j3 = read_group(j2)
+                out.append("(" + x + ")/(" + y + ")")
+                i = j3
+                continue
+            out.append(s[i]); i += 1; continue
+        out.append(s[i]); i += 1
+    return "".join(out)
+
+
 def _latex_num(s):
-    """Parse a latex number fragment (int, decimal, or \\frac{a}{b}) to sympy."""
+    """Parse a latex number fragment (int, decimal, \\frac, \\sqrt, \\pi) to sympy."""
     s = s.strip()
-    s = re.sub(r"\\d?frac\{([^}]*)\}\{([^}]*)\}", r"(\1)/(\2)", s)
+    prev = None
+    while prev != s:
+        prev = s
+        s = _frac_to_ratio(s)
+    s = re.sub(r"\\sqrt\{([^}]*)\}", r"sqrt(\1)", s)
+    s = re.sub(r"\\sqrt([^({ ]*)", r"sqrt(\1)", s)
+    s = s.replace("\\pi", "pi")
+    s = s.replace("\\cdot", "*").replace("\\times", "*")
+    s = re.sub(r"\\operatorname\{(\w+)\}", r"\1", s)
+    s = re.sub(r"\\(?:left|right)", "", s)
+    s = re.sub(r"\\text\{[^}]*\}", "", s)
+    s = s.replace("\\,", "").replace("\\;", "").replace("\\ ", "")
     s = s.replace("{", "").replace("}", "").replace(" ", "")
     try:
         # parse plain integers/decimals as exact Rationals (avoid Float rounding)
@@ -406,6 +449,210 @@ SPECS = {
         "params": {"a": r"\$a=(\d+)", "n": r"\$n=(\d+)", "b": r"\$b=(\d+)", "m": r"\$m=(\d+)"},
         "compute": lambda p: (sp.Rational(p["a"], p["n"]) + sp.Rational(p["b"], p["m"])
                               - sp.Rational(p["a"], p["n"]) * sp.Rational(p["b"], p["m"])),
+    },
+    # P01
+    "unit_km_to_m": {
+        "params": {"n": r"\$n=(\d+)"},
+        "compute": lambda p: p["n"] * 1000,
+    },
+    "unit_g_to_kg": {
+        "params": {"n": r"\$n=(\d+)"},
+        "compute": lambda p: sp.Rational(p["n"], 1000),
+    },
+    "unit_speed_ms": {
+        "params": {"n": r"\$n=(\d+)"},
+        "compute": lambda p: sp.Rational(p["n"] * 5, 18),
+    },
+    "unit_density": {
+        "params": {"m": r"\$m=(\d+)", "V": r"\$V=(\d+)"},
+        "compute": lambda p: sp.Rational(p["m"], p["V"]),
+    },
+    # P02
+    "kinematics_final_velocity": {
+        "params": {"u": r"\$u=(\d+)", "a": r"\$a=(\d+)", "t": r"\$t=(\d+)"},
+        "compute": lambda p: p["u"] + p["a"] * p["t"],
+    },
+    "kinematics_displacement": {
+        "params": {"u": r"\$u=(\d+)", "a": r"\$a=(\d+)", "t": r"\$t=(\d+)"},
+        "compute": lambda p: p["u"] * p["t"] + p["a"] * p["t"] ** 2 / 2,
+    },
+    "kinematics_acceleration": {
+        "params": {"v": r"\$v=(\d+)", "u": r"\$u=(\d+)", "t": r"\$t=(\d+)"},
+        "compute": lambda p: (p["v"] - p["u"]) / p["t"],
+    },
+    "kinematics_avg_velocity": {
+        "params": {"u": r"\$u=(\d+)", "v": r"\$v=(\d+)"},
+        "compute": lambda p: (p["u"] + p["v"]) / 2,
+    },
+    # P03
+    "lnm_net_force": {
+        "params": {"m": r"\$m=(\d+)", "a": r"\$a=(\d+)"},
+        "compute": lambda p: p["m"] * p["a"],
+    },
+    "lnm_acceleration": {
+        "params": {"F": r"\$F=(\d+)", "m": r"\$m=(\d+)"},
+        "compute": lambda p: p["F"] / p["m"],
+    },
+    "lnm_weight": {
+        "params": {"m": r"\$m=(\d+)"},
+        "compute": lambda p: p["m"] * 10,
+    },
+    "lnm_friction": {
+        "params": {"mu": r"\\mu=([\d.]+)", "m": r"\$m=(\d+)"},
+        "compute": lambda p: p["mu"] * p["m"] * 10,
+    },
+    # P04
+    "wpe_work": {
+        "params": {"F": r"\$F=(\d+)", "d": r"\$d=(\d+)"},
+        "compute": lambda p: p["F"] * p["d"],
+    },
+    "wpe_kinetic": {
+        "params": {"m": r"\$m=(\d+)", "v": r"\$v=(\d+)"},
+        "compute": lambda p: p["m"] * p["v"] ** 2 / 2,
+    },
+    "wpe_power": {
+        "params": {"W": r"\$W=(\d+)", "t": r"\$t=(\d+)"},
+        "compute": lambda p: p["W"] / p["t"],
+    },
+    "wpe_potential": {
+        "params": {"m": r"\$m=(\d+)", "h": r"\$h=(\d+)"},
+        "compute": lambda p: p["m"] * 10 * p["h"],
+    },
+    # P05
+    "grav_force": {
+        "params": {"GM": r"\$GM=(\d+)", "m": r"\$m=(\d+)", "r": r"\$r=(\d+)"},
+        "compute": lambda p: sp.Rational(p["GM"] * p["m"], p["r"] ** 2),
+    },
+    "grav_accel": {
+        "params": {"GM": r"\$GM=(\d+)", "r": r"\$r=(\d+)"},
+        "compute": lambda p: sp.Rational(p["GM"], p["r"] ** 2),
+    },
+    "grav_escape": {
+        "params": {"GM": r"\$GM=(\d+)", "r": r"\$r=(\d+)"},
+        "compute": lambda p: sp.sqrt(2 * p["GM"] / p["r"]),
+    },
+    "grav_period": {
+        "params": {"GM": r"\$GM=(\d+)", "r": r"\$r=(\d+)"},
+        "compute": lambda p: 2 * sp.pi * sp.sqrt(p["r"] ** 3 / p["GM"]),
+    },
+    # P06
+    "elas_hooke_force": {
+        "params": {"Y": r"\$Y=(\d+)", "A": r"\$A=(\d+)", "L0": r"\$L_0=(\d+)", "delta": r"\\Delta L=(\d+)"},
+        "compute": lambda p: sp.Rational(p["Y"] * p["A"] * p["delta"], p["L0"]),
+    },
+    "elas_young": {
+        "params": {"F": r"\$F=(\d+)", "L0": r"\$L_0=(\d+)", "A": r"\$A=(\d+)", "delta": r"\\Delta L=(\d+)"},
+        "compute": lambda p: sp.Rational(p["F"] * p["L0"], p["A"] * p["delta"]),
+    },
+    "elas_stress": {
+        "params": {"F": r"\$F=(\d+)", "A": r"\$A=(\d+)"},
+        "compute": lambda p: sp.Rational(p["F"], p["A"]),
+    },
+    "elas_strain": {
+        "params": {"L0": r"\$L_0=(\d+)", "delta": r"\\Delta L=(\d+)"},
+        "compute": lambda p: sp.Rational(p["delta"], p["L0"]),
+    },
+    # P07
+    "sft_bubble_pressure": {
+        "params": {"T": r"\$T=(\d+)", "r": r"\$r=(\d+)"},
+        "compute": lambda p: sp.Rational(4 * p["T"], p["r"]),
+    },
+    "sft_droplet_pressure": {
+        "params": {"T": r"\$T=(\d+)", "r": r"\$r=(\d+)"},
+        "compute": lambda p: sp.Rational(2 * p["T"], p["r"]),
+    },
+    "sft_capillary_rise": {
+        "params": {"T": r"\$T=(\d+)", "r": r"\$r=(\d+)", "rho": r"\\rho=(\d+)"},
+        "compute": lambda p: sp.Rational(2 * p["T"], p["rho"] * 10 * p["r"]),
+    },
+    "sft_surface_energy": {
+        "params": {"T": r"\$T=(\d+)", "A": r"\$A=(\d+)"},
+        "compute": lambda p: p["T"] * p["A"],
+    },
+    # P08
+    "flu_upthrust": {
+        "params": {"rho": r"\\rho=(\d+)", "V": r"\$V=(\d+)"},
+        "compute": lambda p: p["rho"] * p["V"] * 10,
+    },
+    "flu_pressure": {
+        "params": {"F": r"\$F=(\d+)", "A": r"\$A=(\d+)"},
+        "compute": lambda p: sp.Rational(p["F"], p["A"]),
+    },
+    "flu_hydraulic": {
+        "params": {"F1": r"\$F_1=(\d+)", "A1": r"\$A_1=(\d+)", "A2": r"\$A_2=(\d+)"},
+        "compute": lambda p: sp.Rational(p["F1"] * p["A2"], p["A1"]),
+    },
+    "flu_bernoulli_speed": {
+        "params": {"h": r"\$h=(\d+)"},
+        "compute": lambda p: sp.sqrt(2 * 10 * p["h"]),
+    },
+    # P11
+    "thermo_heat": {
+        "params": {"m": r"\$m=(\d+)", "c": r"\$c=(\d+)", "dT": r"\\Delta T=(\d+)"},
+        "compute": lambda p: p["m"] * p["c"] * p["dT"],
+    },
+    "thermo_internal": {
+        "params": {"n": r"\$n=(\d+)", "Cv": r"\$C_v=(\d+)", "dT": r"\\Delta T=(\d+)"},
+        "compute": lambda p: p["n"] * p["Cv"] * p["dT"],
+    },
+    "thermo_work_isobaric": {
+        "params": {"P": r"\$P=(\d+)", "dV": r"\\Delta V=(\d+)"},
+        "compute": lambda p: p["P"] * p["dV"],
+    },
+    "thermo_mayer": {
+        "params": {"Cv": r"\$C_v=(\d+)"},
+        "compute": lambda p: p["Cv"] + 831,
+    },
+    # P13
+    "refr_snell_index": {
+        "params": {"si": r"\\sin i=([^$]+)", "sr": r"\\sin r=([^$]+)"},
+        "compute": lambda p: p["si"] / p["sr"],
+    },
+    "refr_speed": {
+        "params": {"n": r"\$n=(\d+)"},
+        "compute": lambda p: sp.Rational(3, p["n"]),
+    },
+    "refr_critical": {
+        "params": {"n": r"\$n=(\d+)"},
+        "compute": lambda p: sp.asin(sp.Rational(1, p["n"])),
+    },
+    "refr_index_speed": {
+        "params": {"v": r"\$v=([^$]+)"},
+        "compute": lambda p: sp.Rational(3, 1) * 10**8 / p["v"],
+    },
+    # P14
+    "lens_image_distance": {
+        "params": {"u": r"\$u=(-?\d+)", "f": r"\$f=(\d+)"},
+        "compute": lambda p: 1 / (sp.Rational(1, p["f"]) + sp.Rational(1, p["u"])),
+    },
+    "lens_power": {
+        "params": {"f": r"\$f=(\d+)"},
+        "compute": lambda p: sp.Rational(1, p["f"]),
+    },
+    "lens_maker": {
+        "params": {"n": r"\$n=([^$]+)", "R1": r"\$R_1=(\d+)", "R2": r"\$R_2=(-?\d+)"},
+        "compute": lambda p: 1 / ((p["n"] - 1) * (sp.Rational(1, p["R1"]) - sp.Rational(1, p["R2"]))),
+    },
+    "lens_magnification": {
+        "params": {"f": r"\$f=(\d+)", "u": r"\$u=(-?\d+)"},
+        "compute": lambda p: -(1 / (sp.Rational(1, p["f"]) + sp.Rational(1, p["u"]))) / p["u"],
+    },
+    # P15
+    "photo_photon_energy": {
+        "params": {"h": r"\$h=(\d+)", "nu": r"\\nu=(\d+)"},
+        "compute": lambda p: p["h"] * p["nu"],
+    },
+    "photo_kinetic": {
+        "params": {"h": r"\$h=(\d+)", "nu": r"\\nu=(\d+)", "phi": r"\\phi_0=(\d+)"},
+        "compute": lambda p: p["h"] * p["nu"] - p["phi"],
+    },
+    "photo_stopping": {
+        "params": {"h": r"\$h=(\d+)", "nu": r"\\nu=(\d+)", "phi": r"\\phi_0=(\d+)"},
+        "compute": lambda p: p["h"] * p["nu"] - p["phi"],
+    },
+    "photo_threshold": {
+        "params": {"phi": r"\\phi_0=(\d+)", "h": r"\$h=(\d+)"},
+        "compute": lambda p: sp.Rational(p["phi"], p["h"]),
     },
 }
 
