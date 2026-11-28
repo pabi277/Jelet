@@ -654,6 +654,108 @@ SPECS = {
         "params": {"phi": r"\\phi_0=(\d+)", "h": r"\$h=(\d+)"},
         "compute": lambda p: sp.Rational(p["phi"], p["h"]),
     },
+    # C01
+    "atom_debroglie": {
+        "params": {"h": r"\$h=(\d+)", "p": r"\$p=(\d+)"},
+        "compute": lambda p: sp.Rational(p["h"], p["p"]),
+    },
+    "atom_bohr_radius": {
+        "params": {"a0": r"\$a_0=(\d+)", "n": r"\$n=(\d+)"},
+        "compute": lambda p: p["n"] ** 2 * p["a0"],
+    },
+    "atom_orbital_energy": {
+        "params": {"n": r"\$n=(\d+)"},
+        "compute": lambda p: -sp.Rational(136, 10) / p["n"] ** 2,
+    },
+    "atom_shell_electrons": {
+        "params": {"n": r"\$n=(\d+)"},
+        "compute": lambda p: 2 * p["n"] ** 2,
+    },
+    # C02
+    "bond_bond_order": {
+        "params": {"bo": r"\$(\d+)\$ bonding electrons", "an": r"\$(\d+)\$ antibonding electrons"},
+        "compute": lambda p: sp.Rational(p["bo"] - p["an"], 2),
+    },
+    "bond_formal_charge": {
+        "params": {"val": r"valence electrons \$=(\d+)", "lone": r"lone-pair electrons \$=(\d+)", "bonds": r"\$=(\d+)\$ bonding electrons"},
+        "compute": lambda p: p["val"] - p["lone"] - p["bonds"],
+    },
+    "bond_electrons": {
+        "params": {"bonds": r"\$=(\d+)\$ covalent bonds"},
+        "compute": lambda p: 2 * p["bonds"],
+    },
+    "bond_octet": {
+        "params": {"shells": r"\$(\d+)\$ electron shells"},
+        "compute": lambda p: 2 * p["shells"],
+    },
+    # C03
+    "acid_molarity": {
+        "params": {"mol": r"contains \$=(\d+)\$ moles", "V": r"in \$=(\d+)"},
+        "compute": lambda p: sp.Rational(p["mol"], p["V"]),
+    },
+    "acid_normality": {
+        "params": {"eq": r"contains \$=(\d+)\$ equivalents", "V": r"in \$=(\d+)"},
+        "compute": lambda p: sp.Rational(p["eq"], p["V"]),
+    },
+    "acid_moles_mass": {
+        "params": {"mass": r"mass \$=(\d+)", "MM": r"molar mass \$=(\d+)"},
+        "compute": lambda p: sp.Rational(p["mass"], p["MM"]),
+    },
+    "acid_ph": {
+        "params": {"k": r"10\^\{-(\d+)\}"},
+        "compute": lambda p: sp.Integer(p["k"]),
+    },
+    # C04
+    "redox_oxnum": {
+        "params": {"total": r"is \$(\S+)\$", "known": r"sum to \$(\S+)\$", "n": r"\$=(\d+)\$ atoms"},
+        "compute": lambda p: (p["total"] - p["known"]) / p["n"],
+    },
+    "redox_faraday": {
+        "params": {"Z": r"\$Z=([^$]+)", "I": r"\$I=(\d+)", "t": r"\$t=(\d+)"},
+        "compute": lambda p: p["Z"] * p["I"] * p["t"],
+    },
+    "redox_eqweight": {
+        "params": {"MM": r"molar mass \$=(\d+)", "nf": r"-factor \$=(\d+)"},
+        "compute": lambda p: sp.Rational(p["MM"], p["nf"]),
+    },
+    "redox_charge": {
+        "params": {"I": r"\$I=(\d+)", "t": r"\$t=(\d+)"},
+        "compute": lambda p: p["I"] * p["t"],
+    },
+    # C05
+    "equil_kc": {
+        "params": {"ca": r"\[A\]=([^$]+)", "cb": r"\[B\]=([^$]+)", "a": r"\$a=(\d+)", "b": r"\$b=(\d+)"},
+        "compute": lambda p: p["ca"] ** p["a"] * p["cb"] ** p["b"],
+    },
+    "equil_alpha": {
+        "params": {"C": r"\$C=(\d+)", "Kc": r"\$K_c=([^$]+)"},
+        "compute": lambda p: sp.sqrt(p["Kc"] / (p["C"] + p["Kc"])),
+    },
+    "equil_quotient": {
+        "params": {"p": r"numerator \$=([^$]+)\$", "q": r"denominator \$=([^$]+)\$"},
+        "compute": lambda p: p["p"] / p["q"],
+    },
+    "equil_kp_kc": {
+        "params": {"Kc": r"\$K_c=([^$]+)", "RT": r"\$RT=(\d+)", "dn": r"\\Delta n=(\d+)"},
+        "compute": lambda p: p["Kc"] * p["RT"] ** p["dn"],
+    },
+    # C08
+    "org_dou": {
+        "params": {"C": r"C_(\d+)", "H": r"H_(\d+)"},
+        "compute": lambda p: sp.Rational(2 * p["C"] + 2 - p["H"], 2),
+    },
+    "org_alkane_h": {
+        "params": {"n": r"\$=(\d+)\$ carbon"},
+        "compute": lambda p: 2 * p["n"] + 2,
+    },
+    "org_combustion_co2": {
+        "params": {"n": r"\$=(\d+)\$ carbon", "molecules": r"\$(\d+)\$ molecules"},
+        "compute": lambda p: p["n"] * p["molecules"],
+    },
+    "org_molar_mass": {
+        "params": {"C": r"C_(\d+)", "H": r"H_(\d+)", "O": r"O_(\d+)"},
+        "compute": lambda p: 12 * p["C"] + p["H"] + 16 * p["O"],
+    },
 }
 
 # Category-II opamp_facts: canonical statements and their truth as functions of params.

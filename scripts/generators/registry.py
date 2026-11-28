@@ -86,6 +86,24 @@ from .units.P14 import (
 from .units.P15 import (
     P15PhotonEnergy, P15KineticEnergy, P15StoppingPotential, P15ThresholdFrequency,
 )
+from .units.C01 import (
+    C01DeBroglie, C01BohrRadius, C01OrbitalEnergy, C01ShellElectrons,
+)
+from .units.C02 import (
+    C02BondOrder, C02FormalCharge, C02BondElectrons, C02OctetElectrons,
+)
+from .units.C03 import (
+    C03Molarity, C03Normality, C03MolesFromMass, C03PhValue,
+)
+from .units.C04 import (
+    C04OxidationNumber, C04FaradaysLaw, C04EquivalentWeight, C04ChargePassed,
+)
+from .units.C05 import (
+    C05EquilibriumConstant, C05DegreeDissociation, C05ReactionQuotient, C05KpKcRelation,
+)
+from .units.C08 import (
+    C08DegreeUnsaturation, C08AlkaneHydrogens, C08CombustionCO2, C08MolecularMass,
+)
 from .units.C06 import (
     C06Ellingham, C06Calcination, C06BlisterCopper, C06Cyanidation,
 )
@@ -229,6 +247,36 @@ REGISTRY = [
     (P15KineticEnergy, "photo_kinetic"),
     (P15StoppingPotential, "photo_stopping"),
     (P15ThresholdFrequency, "photo_threshold"),
+    # C01 · Atomic Structure
+    (C01DeBroglie, "atom_debroglie"),
+    (C01BohrRadius, "atom_bohr_radius"),
+    (C01OrbitalEnergy, "atom_orbital_energy"),
+    (C01ShellElectrons, "atom_shell_electrons"),
+    # C02 · Chemical Bonding
+    (C02BondOrder, "bond_bond_order"),
+    (C02FormalCharge, "bond_formal_charge"),
+    (C02BondElectrons, "bond_electrons"),
+    (C02OctetElectrons, "bond_octet"),
+    # C03 · Acids, Bases & Salts
+    (C03Molarity, "acid_molarity"),
+    (C03Normality, "acid_normality"),
+    (C03MolesFromMass, "acid_moles_mass"),
+    (C03PhValue, "acid_ph"),
+    # C04 · Oxidation, Reduction & Electrochemistry
+    (C04OxidationNumber, "redox_oxnum"),
+    (C04FaradaysLaw, "redox_faraday"),
+    (C04EquivalentWeight, "redox_eqweight"),
+    (C04ChargePassed, "redox_charge"),
+    # C05 · Chemical Equilibrium
+    (C05EquilibriumConstant, "equil_kc"),
+    (C05DegreeDissociation, "equil_alpha"),
+    (C05ReactionQuotient, "equil_quotient"),
+    (C05KpKcRelation, "equil_kp_kc"),
+    # C08 · Organic Chemistry
+    (C08DegreeUnsaturation, "org_dou"),
+    (C08AlkaneHydrogens, "org_alkane_h"),
+    (C08CombustionCO2, "org_combustion_co2"),
+    (C08MolecularMass, "org_molar_mass"),
     # C06 · Metallurgy
     (C06Ellingham, "ellingham_stability"),
     (C06Calcination, "calcination_cao"),
