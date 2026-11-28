@@ -1,0 +1,1898 @@
+{
+  "setId": "unlimited-M04",
+  "sourceType": "unlimited-unit",
+  "setKind": "unlimited-unit",
+  "title": "Unlimited Unit Practice · Co-ordinate Geometry (2D)",
+  "subjectIds": [
+    "MATH"
+  ],
+  "unitIds": [
+    "M04"
+  ],
+  "questionCount": 40,
+  "maxTwelfths": 480,
+  "recommendedMinutes": 80,
+  "authoringNote": "Procedurally generated, 100% originally authored, SymPy-verified (40 questions).",
+  "questions": [
+    {
+      "id": "unlim-M04-q001",
+      "qNumber": 1,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The distance between the points $(0,0)$ and $(3,4)$ with $x_1=0$, $y_1=0$, $x_2=3$, $y_2=4$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$3$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator coord_distance (seed=19000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "coordinate-geometry",
+        "distance"
+      ]
+    },
+    {
+      "id": "unlim-M04-q002",
+      "qNumber": 2,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The distance between the points $(2,0)$ and $(11,12)$ with $x_1=2$, $y_1=0$, $x_2=11$, $y_2=12$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$16$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$9$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$15$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$12$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator coord_distance (seed=19100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "coordinate-geometry",
+        "distance"
+      ]
+    },
+    {
+      "id": "unlim-M04-q003",
+      "qNumber": 3,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The distance between the points $(1,2)$ and $(4,6)$ with $x_1=1$, $y_1=2$, $x_2=4$, $y_2=6$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$3$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator coord_distance (seed=19200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "coordinate-geometry",
+        "distance"
+      ]
+    },
+    {
+      "id": "unlim-M04-q004",
+      "qNumber": 4,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The distance between the points $(1,1)$ and $(9,16)$ with $x_1=1$, $y_1=1$, $x_2=9$, $y_2=16$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$15$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$18$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$17$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator coord_distance (seed=19300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "coordinate-geometry",
+        "distance"
+      ]
+    },
+    {
+      "id": "unlim-M04-q005",
+      "qNumber": 5,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The distance between the points $(1,2)$ and $(9,17)$ with $x_1=1$, $y_1=2$, $x_2=9$, $y_2=17$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$17$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$18$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$15$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator coord_distance (seed=19400)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "coordinate-geometry",
+        "distance"
+      ]
+    },
+    {
+      "id": "unlim-M04-q006",
+      "qNumber": 6,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The distance between the points $(2,2)$ and $(5,6)$ with $x_1=2$, $y_1=2$, $x_2=5$, $y_2=6$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$6$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator coord_distance (seed=19500)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "coordinate-geometry",
+        "distance"
+      ]
+    },
+    {
+      "id": "unlim-M04-q007",
+      "qNumber": 7,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The distance between the points $(2,2)$ and $(7,14)$ with $x_1=2$, $y_1=2$, $x_2=7$, $y_2=14$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$13$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$12$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$14$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator coord_distance (seed=19600)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "coordinate-geometry",
+        "distance"
+      ]
+    },
+    {
+      "id": "unlim-M04-q008",
+      "qNumber": 8,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The distance between the points $(0,0)$ and $(5,12)$ with $x_1=0$, $y_1=0$, $x_2=5$, $y_2=12$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$14$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$12$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$13$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator coord_distance (seed=19700)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "coordinate-geometry",
+        "distance"
+      ]
+    },
+    {
+      "id": "unlim-M04-q009",
+      "qNumber": 9,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The distance between the points $(2,0)$ and $(7,12)$ with $x_1=2$, $y_1=0$, $x_2=7$, $y_2=12$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$13$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$14$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$12$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator coord_distance (seed=19800)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "coordinate-geometry",
+        "distance"
+      ]
+    },
+    {
+      "id": "unlim-M04-q010",
+      "qNumber": 10,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The distance between the points $(1,2)$ and $(10,14)$ with $x_1=1$, $y_1=2$, $x_2=10$, $y_2=14$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$12$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$9$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$15$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$16$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator coord_distance (seed=19900)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "coordinate-geometry",
+        "distance"
+      ]
+    },
+    {
+      "id": "unlim-M04-q011",
+      "qNumber": 11,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The slope of the line through $(1,1)$ and $(4,5)$ with $x_1=1$, $y_1=1$, $x_2=4$, $y_2=5$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{4}{3}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$- \\frac{4}{3}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{3}{4}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator coord_slope (seed=20000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "coordinate-geometry",
+        "slope"
+      ]
+    },
+    {
+      "id": "unlim-M04-q012",
+      "qNumber": 12,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The slope of the line through $(1,1)$ and $(3,5)$ with $x_1=1$, $y_1=1$, $x_2=3$, $y_2=5$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$2$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator coord_slope (seed=20100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "coordinate-geometry",
+        "slope"
+      ]
+    },
+    {
+      "id": "unlim-M04-q013",
+      "qNumber": 13,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The slope of the line through $(0,0)$ and $(4,2)$ with $x_1=0$, $y_1=0$, $x_2=4$, $y_2=2$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$- \\frac{1}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator coord_slope (seed=20200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "coordinate-geometry",
+        "slope"
+      ]
+    },
+    {
+      "id": "unlim-M04-q014",
+      "qNumber": 14,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The slope of the line through $(0,1)$ and $(4,4)$ with $x_1=0$, $y_1=1$, $x_2=4$, $y_2=4$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-1$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{4}{3}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$- \\frac{3}{4}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{3}{4}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator coord_slope (seed=20300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "coordinate-geometry",
+        "slope"
+      ]
+    },
+    {
+      "id": "unlim-M04-q015",
+      "qNumber": 15,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The slope of the line through $(0,1)$ and $(3,4)$ with $x_1=0$, $y_1=1$, $x_2=3$, $y_2=4$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$0$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$1$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator coord_slope (seed=20401)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "coordinate-geometry",
+        "slope"
+      ]
+    },
+    {
+      "id": "unlim-M04-q016",
+      "qNumber": 16,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The slope of the line through $(1,1)$ and $(3,4)$ with $x_1=1$, $y_1=1$, $x_2=3$, $y_2=4$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{2}{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$- \\frac{3}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{3}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator coord_slope (seed=20500)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "coordinate-geometry",
+        "slope"
+      ]
+    },
+    {
+      "id": "unlim-M04-q017",
+      "qNumber": 17,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The slope of the line through $(0,1)$ and $(3,5)$ with $x_1=0$, $y_1=1$, $x_2=3$, $y_2=5$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{3}{4}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$- \\frac{4}{3}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{4}{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator coord_slope (seed=20600)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "coordinate-geometry",
+        "slope"
+      ]
+    },
+    {
+      "id": "unlim-M04-q018",
+      "qNumber": 18,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The slope of the line through $(1,1)$ and $(5,4)$ with $x_1=1$, $y_1=1$, $x_2=5$, $y_2=4$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{3}{4}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-1$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$- \\frac{3}{4}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{4}{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator coord_slope (seed=20700)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "coordinate-geometry",
+        "slope"
+      ]
+    },
+    {
+      "id": "unlim-M04-q019",
+      "qNumber": 19,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The slope of the line through $(0,1)$ and $(2,7)$ with $x_1=0$, $y_1=1$, $x_2=2$, $y_2=7$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-3$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator coord_slope (seed=20800)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "coordinate-geometry",
+        "slope"
+      ]
+    },
+    {
+      "id": "unlim-M04-q020",
+      "qNumber": 20,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The slope of the line through $(1,0)$ and $(3,2)$ with $x_1=1$, $y_1=0$, $x_2=3$, $y_2=2$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$0$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator coord_slope (seed=20900)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "coordinate-geometry",
+        "slope"
+      ]
+    },
+    {
+      "id": "unlim-M04-q021",
+      "qNumber": 21,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A line has slope $m=2$ and passes through the point $(1,3)$ with $m=2$, $x_0=1$, $y_0=3$. Its y-intercept is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$0$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$3$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator coord_y_intercept (seed=21000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "coordinate-geometry",
+        "line"
+      ]
+    },
+    {
+      "id": "unlim-M04-q022",
+      "qNumber": 22,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A line has slope $m=4$ and passes through the point $(1,3)$ with $m=4$, $x_0=1$, $y_0=3$. Its y-intercept is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-1$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$0$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-2$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator coord_y_intercept (seed=21100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "coordinate-geometry",
+        "line"
+      ]
+    },
+    {
+      "id": "unlim-M04-q023",
+      "qNumber": 23,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A line has slope $m=4$ and passes through the point $(1,4)$ with $m=4$, $x_0=1$, $y_0=4$. Its y-intercept is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-1$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$0$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator coord_y_intercept (seed=21200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "coordinate-geometry",
+        "line"
+      ]
+    },
+    {
+      "id": "unlim-M04-q024",
+      "qNumber": 24,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A line has slope $m=3$ and passes through the point $(2,3)$ with $m=3$, $x_0=2$, $y_0=3$. Its y-intercept is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-3$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$9$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$0$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$3$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator coord_y_intercept (seed=21300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "coordinate-geometry",
+        "line"
+      ]
+    },
+    {
+      "id": "unlim-M04-q025",
+      "qNumber": 25,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A line has slope $m=2$ and passes through the point $(2,3)$ with $m=2$, $x_0=2$, $y_0=3$. Its y-intercept is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-2$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-1$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$0$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator coord_y_intercept (seed=21400)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "coordinate-geometry",
+        "line"
+      ]
+    },
+    {
+      "id": "unlim-M04-q026",
+      "qNumber": 26,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A line has slope $m=4$ and passes through the point $(1,5)$ with $m=4$, $x_0=1$, $y_0=5$. Its y-intercept is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$0$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator coord_y_intercept (seed=21500)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "coordinate-geometry",
+        "line"
+      ]
+    },
+    {
+      "id": "unlim-M04-q027",
+      "qNumber": 27,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A line has slope $m=3$ and passes through the point $(2,5)$ with $m=3$, $x_0=2$, $y_0=5$. Its y-intercept is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$11$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-1$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator coord_y_intercept (seed=21600)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "coordinate-geometry",
+        "line"
+      ]
+    },
+    {
+      "id": "unlim-M04-q028",
+      "qNumber": 28,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A line has slope $m=3$ and passes through the point $(1,5)$ with $m=3$, $x_0=1$, $y_0=5$. Its y-intercept is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$3$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator coord_y_intercept (seed=21701)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "coordinate-geometry",
+        "line"
+      ]
+    },
+    {
+      "id": "unlim-M04-q029",
+      "qNumber": 29,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A line has slope $m=4$ and passes through the point $(2,4)$ with $m=4$, $x_0=2$, $y_0=4$. Its y-intercept is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$0$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-4$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$12$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator coord_y_intercept (seed=21800)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "coordinate-geometry",
+        "line"
+      ]
+    },
+    {
+      "id": "unlim-M04-q030",
+      "qNumber": 30,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A line has slope $m=3$ and passes through the point $(2,4)$ with $m=3$, $x_0=2$, $y_0=4$. Its y-intercept is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-2$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator coord_y_intercept (seed=21900)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "coordinate-geometry",
+        "line"
+      ]
+    },
+    {
+      "id": "unlim-M04-q031",
+      "qNumber": 31,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The line through $(1,2)$ and $(4,5)$ with $x_1=1$, $y_1=2$, $x_2=4$, $y_2=5$, evaluated at $x=x_0$ with $x_0=5$, gives $y$ equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$7$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$6$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator coord_line_at_x (seed=22000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "coordinate-geometry",
+        "line"
+      ]
+    },
+    {
+      "id": "unlim-M04-q032",
+      "qNumber": 32,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The line through $(1,3)$ and $(3,7)$ with $x_1=1$, $y_1=3$, $x_2=3$, $y_2=7$, evaluated at $x=x_0$ with $x_0=5$, gives $y$ equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$13$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$12$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$11$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator coord_line_at_x (seed=22100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "coordinate-geometry",
+        "line"
+      ]
+    },
+    {
+      "id": "unlim-M04-q033",
+      "qNumber": 33,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The line through $(1,2)$ and $(3,7)$ with $x_1=1$, $y_1=2$, $x_2=3$, $y_2=7$, evaluated at $x=x_0$ with $x_0=5$, gives $y$ equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$14$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$13$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$12$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$11$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator coord_line_at_x (seed=22200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "coordinate-geometry",
+        "line"
+      ]
+    },
+    {
+      "id": "unlim-M04-q034",
+      "qNumber": 34,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The line through $(1,2)$ and $(3,6)$ with $x_1=1$, $y_1=2$, $x_2=3$, $y_2=6$, evaluated at $x=x_0$ with $x_0=2$, gives $y$ equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$6$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator coord_line_at_x (seed=22300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "coordinate-geometry",
+        "line"
+      ]
+    },
+    {
+      "id": "unlim-M04-q035",
+      "qNumber": 35,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The line through $(0,3)$ and $(4,6)$ with $x_1=0$, $y_1=3$, $x_2=4$, $y_2=6$, evaluated at $x=x_0$ with $x_0=2$, gives $y$ equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{13}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{11}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{9}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{7}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator coord_line_at_x (seed=22400)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "coordinate-geometry",
+        "line"
+      ]
+    },
+    {
+      "id": "unlim-M04-q036",
+      "qNumber": 36,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The line through $(0,3)$ and $(3,5)$ with $x_1=0$, $y_1=3$, $x_2=3$, $y_2=5$, evaluated at $x=x_0$ with $x_0=5$, gives $y$ equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{16}{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{25}{3}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{19}{3}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{22}{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator coord_line_at_x (seed=22500)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "coordinate-geometry",
+        "line"
+      ]
+    },
+    {
+      "id": "unlim-M04-q037",
+      "qNumber": 37,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The line through $(1,2)$ and $(4,5)$ with $x_1=1$, $y_1=2$, $x_2=4$, $y_2=5$, evaluated at $x=x_0$ with $x_0=2$, gives $y$ equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator coord_line_at_x (seed=22600)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "coordinate-geometry",
+        "line"
+      ]
+    },
+    {
+      "id": "unlim-M04-q038",
+      "qNumber": 38,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The line through $(1,2)$ and $(3,6)$ with $x_1=1$, $y_1=2$, $x_2=3$, $y_2=6$, evaluated at $x=x_0$ with $x_0=5$, gives $y$ equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$11$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$12$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$9$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator coord_line_at_x (seed=22700)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "coordinate-geometry",
+        "line"
+      ]
+    },
+    {
+      "id": "unlim-M04-q039",
+      "qNumber": 39,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The line through $(1,3)$ and $(4,5)$ with $x_1=1$, $y_1=3$, $x_2=4$, $y_2=5$, evaluated at $x=x_0$ with $x_0=5$, gives $y$ equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{20}{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{23}{3}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{14}{3}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{17}{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator coord_line_at_x (seed=22800)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "coordinate-geometry",
+        "line"
+      ]
+    },
+    {
+      "id": "unlim-M04-q040",
+      "qNumber": 40,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The line through $(1,3)$ and $(3,7)$ with $x_1=1$, $y_1=3$, $x_2=3$, $y_2=7$, evaluated at $x=x_0$ with $x_0=2$, gives $y$ equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$7$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$5$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator coord_line_at_x (seed=22900)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "coordinate-geometry",
+        "line"
+      ]
+    }
+  ]
+}

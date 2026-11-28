@@ -20,6 +20,36 @@ from .units.C07 import (
 from .units.M08 import (
     M08Euler, M08FirstPartial, M08Implicit, M08TotalDifferential,
 )
+from .units.M01 import (
+    M01Determinant, M01ProductEntry, M01InverseElement, M01AdjugateElement,
+)
+from .units.M02 import (
+    M02Det3x3, M02CofactorMinor, M02CramersX, M02DetScale,
+)
+from .units.M03 import (
+    M03Modulus, M03MultiplyReal, M03DivideReal, M03SquareReal,
+)
+from .units.M04 import (
+    M04Distance, M04Slope, M04YIntercept, M04LineAtX,
+)
+from .units.M05 import (
+    M05DotProduct, M05CrossMagnitude, M05VectorMagnitude, M05ScalarProjection,
+)
+from .units.M06 import (
+    M06DerivativeValue, M06SecondDerivative, M06TangentSlope, M06LimitValue,
+)
+from .units.M07 import (
+    M07MaxValue, M07RateOfChange, M07MinimizerX, M07NormalSlope,
+)
+from .units.M09 import (
+    M09DefiniteLinear, M09DefiniteConstant, M09DefiniteQuadratic, M09DefiniteBetween,
+)
+from .units.M10 import (
+    M10ConstantSlope, M10LinearForcing, M10CubicForcing, M10DecayPoly,
+)
+from .units.M11 import (
+    M11Complement, M11Combination, M11IndependentAnd, M11InclusionExclusion,
+)
 from .units.C06 import (
     C06Ellingham, C06Calcination, C06BlisterCopper, C06Cyanidation,
 )
@@ -53,6 +83,56 @@ REGISTRY = [
     (M08FirstPartial, "first_partial"),
     (M08Implicit, "implicit_diff"),
     (M08TotalDifferential, "total_differential"),
+    # M01 · Matrices
+    (M01Determinant, "matrix_determinant"),
+    (M01ProductEntry, "matrix_product_entry"),
+    (M01InverseElement, "matrix_inverse_element"),
+    (M01AdjugateElement, "matrix_adjugate_element"),
+    # M02 · Determinants
+    (M02Det3x3, "det_3x3"),
+    (M02CofactorMinor, "cofactor_minor"),
+    (M02CramersX, "cramers_x"),
+    (M02DetScale, "det_scale"),
+    # M03 · Complex Numbers
+    (M03Modulus, "complex_modulus"),
+    (M03MultiplyReal, "complex_multiply_real"),
+    (M03DivideReal, "complex_divide_real"),
+    (M03SquareReal, "complex_square_real"),
+    # M04 · Co-ordinate Geometry
+    (M04Distance, "coord_distance"),
+    (M04Slope, "coord_slope"),
+    (M04YIntercept, "coord_y_intercept"),
+    (M04LineAtX, "coord_line_at_x"),
+    # M05 · Vector Algebra
+    (M05DotProduct, "vector_dot"),
+    (M05CrossMagnitude, "vector_cross_mag"),
+    (M05VectorMagnitude, "vector_magnitude"),
+    (M05ScalarProjection, "vector_projection"),
+    # M06 · Differential Calculus
+    (M06DerivativeValue, "derivative_value"),
+    (M06SecondDerivative, "second_derivative"),
+    (M06TangentSlope, "tangent_slope"),
+    (M06LimitValue, "limit_value"),
+    # M07 · Application of Derivative
+    (M07MaxValue, "max_value"),
+    (M07RateOfChange, "rate_of_change"),
+    (M07MinimizerX, "minimizer_x"),
+    (M07NormalSlope, "normal_slope"),
+    # M09 · Integral Calculus
+    (M09DefiniteLinear, "integral_linear"),
+    (M09DefiniteConstant, "integral_constant"),
+    (M09DefiniteQuadratic, "integral_quadratic"),
+    (M09DefiniteBetween, "integral_between"),
+    # M10 · Ordinary Differential Equations
+    (M10ConstantSlope, "ode_constant_slope"),
+    (M10LinearForcing, "ode_linear_forcing"),
+    (M10CubicForcing, "ode_cubic_forcing"),
+    (M10DecayPoly, "ode_decay_poly"),
+    # M11 · Probability
+    (M11Complement, "prob_complement"),
+    (M11Combination, "prob_combination"),
+    (M11IndependentAnd, "prob_and"),
+    (M11InclusionExclusion, "prob_or"),
     # C06 · Metallurgy
     (C06Ellingham, "ellingham_stability"),
     (C06Calcination, "calcination_cao"),

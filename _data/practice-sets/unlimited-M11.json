@@ -1,0 +1,1898 @@
+{
+  "setId": "unlimited-M11",
+  "sourceType": "unlimited-unit",
+  "setKind": "unlimited-unit",
+  "title": "Unlimited Unit Practice · Probability",
+  "subjectIds": [
+    "MATH"
+  ],
+  "unitIds": [
+    "M11"
+  ],
+  "questionCount": 40,
+  "maxTwelfths": 480,
+  "recommendedMinutes": 80,
+  "authoringNote": "Procedurally generated, 100% originally authored, SymPy-verified (40 questions).",
+  "questions": [
+    {
+      "id": "unlim-M11-q001",
+      "qNumber": 1,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If the probability of an event $A$ is $\\dfrac{a}{n}$ with $a=2$, $n=8$, then $P(A')$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{7}{4}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{4}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{2}{9}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{3}{4}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator prob_complement (seed=25000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "probability",
+        "complement"
+      ]
+    },
+    {
+      "id": "unlim-M11-q002",
+      "qNumber": 2,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If the probability of an event $A$ is $\\dfrac{a}{n}$ with $a=2$, $n=5$, then $P(A')$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{8}{5}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{2}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{3}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{3}{5}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator prob_complement (seed=25101)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "probability",
+        "complement"
+      ]
+    },
+    {
+      "id": "unlim-M11-q003",
+      "qNumber": 3,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If the probability of an event $A$ is $\\dfrac{a}{n}$ with $a=3$, $n=8$, then $P(A')$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{5}{8}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{3}{8}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{13}{8}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator prob_complement (seed=25200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "probability",
+        "complement"
+      ]
+    },
+    {
+      "id": "unlim-M11-q004",
+      "qNumber": 4,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If the probability of an event $A$ is $\\dfrac{a}{n}$ with $a=2$, $n=4$, then $P(A')$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{3}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$- \\frac{1}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{5}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator prob_complement (seed=25300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "probability",
+        "complement"
+      ]
+    },
+    {
+      "id": "unlim-M11-q005",
+      "qNumber": 5,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If the probability of an event $A$ is $\\dfrac{a}{n}$ with $a=1$, $n=5$, then $P(A')$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{6}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{9}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{4}{5}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator prob_complement (seed=25400)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "probability",
+        "complement"
+      ]
+    },
+    {
+      "id": "unlim-M11-q006",
+      "qNumber": 6,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If the probability of an event $A$ is $\\dfrac{a}{n}$ with $a=2$, $n=6$, then $P(A')$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{5}{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{2}{7}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{3}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{2}{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator prob_complement (seed=25500)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "probability",
+        "complement"
+      ]
+    },
+    {
+      "id": "unlim-M11-q007",
+      "qNumber": 7,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If the probability of an event $A$ is $\\dfrac{a}{n}$ with $a=3$, $n=5$, then $P(A')$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{2}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{7}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{3}{5}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator prob_complement (seed=25600)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "probability",
+        "complement"
+      ]
+    },
+    {
+      "id": "unlim-M11-q008",
+      "qNumber": 8,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If the probability of an event $A$ is $\\dfrac{a}{n}$ with $a=3$, $n=4$, then $P(A')$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{4}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{3}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{5}{4}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{3}{4}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator prob_complement (seed=25700)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "probability",
+        "complement"
+      ]
+    },
+    {
+      "id": "unlim-M11-q009",
+      "qNumber": 9,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If the probability of an event $A$ is $\\dfrac{a}{n}$ with $a=1$, $n=6$, then $P(A')$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{5}{6}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{6}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{7}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{11}{6}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator prob_complement (seed=25801)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "probability",
+        "complement"
+      ]
+    },
+    {
+      "id": "unlim-M11-q010",
+      "qNumber": 10,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If the probability of an event $A$ is $\\dfrac{a}{n}$ with $a=3$, $n=6$, then $P(A')$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$- \\frac{1}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{5}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{3}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator prob_complement (seed=25905)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "probability",
+        "complement"
+      ]
+    },
+    {
+      "id": "unlim-M11-q011",
+      "qNumber": 11,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The value of $\\binom{n}{r}$ with $n=6$, $r=1$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$7$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$720$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$15$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$6$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator prob_combination (seed=26000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "probability",
+        "combinations"
+      ]
+    },
+    {
+      "id": "unlim-M11-q012",
+      "qNumber": 12,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The value of $\\binom{n}{r}$ with $n=5$, $r=1$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$120$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator prob_combination (seed=26100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "probability",
+        "combinations"
+      ]
+    },
+    {
+      "id": "unlim-M11-q013",
+      "qNumber": 13,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The value of $\\binom{n}{r}$ with $n=8$, $r=2$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$29$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$28$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$56$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$20160$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator prob_combination (seed=26200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "probability",
+        "combinations"
+      ]
+    },
+    {
+      "id": "unlim-M11-q014",
+      "qNumber": 14,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The value of $\\binom{n}{r}$ with $n=6$, $r=2$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$360$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$15$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$16$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$20$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator prob_combination (seed=26300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "probability",
+        "combinations"
+      ]
+    },
+    {
+      "id": "unlim-M11-q015",
+      "qNumber": 15,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The value of $\\binom{n}{r}$ with $n=7$, $r=1$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$7$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$5040$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$21$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$8$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator prob_combination (seed=26400)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "probability",
+        "combinations"
+      ]
+    },
+    {
+      "id": "unlim-M11-q016",
+      "qNumber": 16,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The value of $\\binom{n}{r}$ with $n=6$, $r=3$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$15$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$120$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$21$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator prob_combination (seed=26500)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "probability",
+        "combinations"
+      ]
+    },
+    {
+      "id": "unlim-M11-q017",
+      "qNumber": 17,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The value of $\\binom{n}{r}$ with $n=5$, $r=2$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$11$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$9$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$12$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator prob_combination (seed=26602)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "probability",
+        "combinations"
+      ]
+    },
+    {
+      "id": "unlim-M11-q018",
+      "qNumber": 18,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The value of $\\binom{n}{r}$ with $n=7$, $r=2$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$2520$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$22$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$21$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$35$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator prob_combination (seed=26702)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "probability",
+        "combinations"
+      ]
+    },
+    {
+      "id": "unlim-M11-q019",
+      "qNumber": 19,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The value of $\\binom{n}{r}$ with $n=8$, $r=3$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$6720$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$56$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$57$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$70$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator prob_combination (seed=26801)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "probability",
+        "combinations"
+      ]
+    },
+    {
+      "id": "unlim-M11-q020",
+      "qNumber": 20,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The value of $\\binom{n}{r}$ with $n=5$, $r=3$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$11$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$5$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator prob_combination (seed=26900)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "probability",
+        "combinations"
+      ]
+    },
+    {
+      "id": "unlim-M11-q021",
+      "qNumber": 21,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $P(A)=\\dfrac{a}{n}$ and $P(B)=\\dfrac{b}{m}$ are independent with $a=1$, $n=5$, $b=2$, $m=6$, then $P(A \\cap B)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{15}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{8}{15}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{5}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator prob_and (seed=27000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "probability",
+        "independent"
+      ]
+    },
+    {
+      "id": "unlim-M11-q022",
+      "qNumber": 22,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $P(A)=\\dfrac{a}{n}$ and $P(B)=\\dfrac{b}{m}$ are independent with $a=1$, $n=6$, $b=2$, $m=4$, then $P(A \\cap B)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{2}{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{6}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{12}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator prob_and (seed=27100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "probability",
+        "independent"
+      ]
+    },
+    {
+      "id": "unlim-M11-q023",
+      "qNumber": 23,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $P(A)=\\dfrac{a}{n}$ and $P(B)=\\dfrac{b}{m}$ are independent with $a=2$, $n=6$, $b=2$, $m=5$, then $P(A \\cap B)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{11}{15}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{2}{15}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{2}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator prob_and (seed=27200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "probability",
+        "independent"
+      ]
+    },
+    {
+      "id": "unlim-M11-q024",
+      "qNumber": 24,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $P(A)=\\dfrac{a}{n}$ and $P(B)=\\dfrac{b}{m}$ are independent with $a=2$, $n=4$, $b=1$, $m=5$, then $P(A \\cap B)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{10}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{7}{10}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator prob_and (seed=27300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "probability",
+        "independent"
+      ]
+    },
+    {
+      "id": "unlim-M11-q025",
+      "qNumber": 25,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $P(A)=\\dfrac{a}{n}$ and $P(B)=\\dfrac{b}{m}$ are independent with $a=2$, $n=5$, $b=2$, $m=5$, then $P(A \\cap B)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{4}{25}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{29}{25}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$- \\frac{21}{25}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{54}{25}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator prob_and (seed=27400)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "probability",
+        "independent"
+      ]
+    },
+    {
+      "id": "unlim-M11-q026",
+      "qNumber": 26,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $P(A)=\\dfrac{a}{n}$ and $P(B)=\\dfrac{b}{m}$ are independent with $a=2$, $n=4$, $b=1$, $m=4$, then $P(A \\cap B)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{3}{4}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{4}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{8}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator prob_and (seed=27500)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "probability",
+        "independent"
+      ]
+    },
+    {
+      "id": "unlim-M11-q027",
+      "qNumber": 27,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $P(A)=\\dfrac{a}{n}$ and $P(B)=\\dfrac{b}{m}$ are independent with $a=2$, $n=5$, $b=1$, $m=6$, then $P(A \\cap B)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{15}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{17}{30}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{6}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{2}{5}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator prob_and (seed=27600)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "probability",
+        "independent"
+      ]
+    },
+    {
+      "id": "unlim-M11-q028",
+      "qNumber": 28,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $P(A)=\\dfrac{a}{n}$ and $P(B)=\\dfrac{b}{m}$ are independent with $a=1$, $n=6$, $b=2$, $m=6$, then $P(A \\cap B)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{3}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{6}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{18}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator prob_and (seed=27700)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "probability",
+        "independent"
+      ]
+    },
+    {
+      "id": "unlim-M11-q029",
+      "qNumber": 29,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $P(A)=\\dfrac{a}{n}$ and $P(B)=\\dfrac{b}{m}$ are independent with $a=2$, $n=5$, $b=1$, $m=4$, then $P(A \\cap B)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{10}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{2}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{4}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{13}{20}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator prob_and (seed=27800)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "probability",
+        "independent"
+      ]
+    },
+    {
+      "id": "unlim-M11-q030",
+      "qNumber": 30,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $P(A)=\\dfrac{a}{n}$ and $P(B)=\\dfrac{b}{m}$ are independent with $a=1$, $n=6$, $b=1$, $m=6$, then $P(A \\cap B)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{73}{36}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{36}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$- \\frac{35}{36}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{37}{36}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator prob_and (seed=27901)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "probability",
+        "independent"
+      ]
+    },
+    {
+      "id": "unlim-M11-q031",
+      "qNumber": 31,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $P(A)=\\dfrac{a}{n}$ and $P(B)=\\dfrac{b}{m}$ are independent with $a=2$, $n=5$, $b=2$, $m=6$, then $P(A \\cup B)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{11}{15}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{3}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{2}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{2}{15}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator prob_or (seed=28000)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "probability",
+        "inclusion-exclusion"
+      ]
+    },
+    {
+      "id": "unlim-M11-q032",
+      "qNumber": 32,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $P(A)=\\dfrac{a}{n}$ and $P(B)=\\dfrac{b}{m}$ are independent with $a=2$, $n=4$, $b=2$, $m=5$, then $P(A \\cup B)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{5}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{7}{10}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{9}{10}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator prob_or (seed=28100)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "probability",
+        "inclusion-exclusion"
+      ]
+    },
+    {
+      "id": "unlim-M11-q033",
+      "qNumber": 33,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $P(A)=\\dfrac{a}{n}$ and $P(B)=\\dfrac{b}{m}$ are independent with $a=2$, $n=5$, $b=1$, $m=4$, then $P(A \\cup B)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{13}{20}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{10}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{11}{20}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{2}{5}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator prob_or (seed=28200)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "probability",
+        "inclusion-exclusion"
+      ]
+    },
+    {
+      "id": "unlim-M11-q034",
+      "qNumber": 34,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $P(A)=\\dfrac{a}{n}$ and $P(B)=\\dfrac{b}{m}$ are independent with $a=2$, $n=5$, $b=2$, $m=5$, then $P(A \\cup B)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{4}{25}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{4}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{2}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{16}{25}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator prob_or (seed=28300)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "probability",
+        "inclusion-exclusion"
+      ]
+    },
+    {
+      "id": "unlim-M11-q035",
+      "qNumber": 35,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $P(A)=\\dfrac{a}{n}$ and $P(B)=\\dfrac{b}{m}$ are independent with $a=2$, $n=5$, $b=1$, $m=6$, then $P(A \\cup B)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{15}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{17}{30}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{2}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator prob_or (seed=28400)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "probability",
+        "inclusion-exclusion"
+      ]
+    },
+    {
+      "id": "unlim-M11-q036",
+      "qNumber": 36,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $P(A)=\\dfrac{a}{n}$ and $P(B)=\\dfrac{b}{m}$ are independent with $a=2$, $n=6$, $b=1$, $m=4$, then $P(A \\cup B)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{7}{12}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{12}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator prob_or (seed=28500)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "probability",
+        "inclusion-exclusion"
+      ]
+    },
+    {
+      "id": "unlim-M11-q037",
+      "qNumber": 37,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $P(A)=\\dfrac{a}{n}$ and $P(B)=\\dfrac{b}{m}$ are independent with $a=2$, $n=4$, $b=2$, $m=4$, then $P(A \\cup B)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{4}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{3}{4}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$1$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator prob_or (seed=28600)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "probability",
+        "inclusion-exclusion"
+      ]
+    },
+    {
+      "id": "unlim-M11-q038",
+      "qNumber": 38,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $P(A)=\\dfrac{a}{n}$ and $P(B)=\\dfrac{b}{m}$ are independent with $a=1$, $n=6$, $b=1$, $m=4$, then $P(A \\cup B)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{24}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{3}{8}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{6}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{5}{12}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator prob_or (seed=28700)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "probability",
+        "inclusion-exclusion"
+      ]
+    },
+    {
+      "id": "unlim-M11-q039",
+      "qNumber": 39,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $P(A)=\\dfrac{a}{n}$ and $P(B)=\\dfrac{b}{m}$ are independent with $a=1$, $n=4$, $b=2$, $m=4$, then $P(A \\cup B)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{5}{8}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{3}{4}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{4}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{8}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator prob_or (seed=28800)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "probability",
+        "inclusion-exclusion"
+      ]
+    },
+    {
+      "id": "unlim-M11-q040",
+      "qNumber": 40,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $P(A)=\\dfrac{a}{n}$ and $P(B)=\\dfrac{b}{m}$ are independent with $a=2$, $n=5$, $b=2$, $m=4$, then $P(A \\cup B)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{5}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{2}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{7}{10}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{9}{10}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator prob_or (seed=28900)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "probability",
+        "inclusion-exclusion"
+      ]
+    }
+  ]
+}

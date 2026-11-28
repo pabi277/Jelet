@@ -1,0 +1,1898 @@
+{
+  "setId": "unlimited-M09",
+  "sourceType": "unlimited-unit",
+  "setKind": "unlimited-unit",
+  "title": "Unlimited Unit Practice · Integral Calculus",
+  "subjectIds": [
+    "MATH"
+  ],
+  "unitIds": [
+    "M09"
+  ],
+  "questionCount": 40,
+  "maxTwelfths": 480,
+  "recommendedMinutes": 80,
+  "authoringNote": "Procedurally generated, 100% originally authored, SymPy-verified (40 questions).",
+  "questions": [
+    {
+      "id": "unlim-M09-q001",
+      "qNumber": 1,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The value of $\\int_0^{x_0} a x\\,dx$ with $a=4$, $x_0=2$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$7$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$9$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator integral_linear (seed=23000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "integral-calculus",
+        "definite-integral"
+      ]
+    },
+    {
+      "id": "unlim-M09-q002",
+      "qNumber": 2,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The value of $\\int_0^{x_0} a x\\,dx$ with $a=2$, $x_0=3$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$9$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$18$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$10$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator integral_linear (seed=23100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "integral-calculus",
+        "definite-integral"
+      ]
+    },
+    {
+      "id": "unlim-M09-q003",
+      "qNumber": 3,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The value of $\\int_0^{x_0} a x\\,dx$ with $a=3$, $x_0=3$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{29}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$9$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{27}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$27$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator integral_linear (seed=23200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "integral-calculus",
+        "definite-integral"
+      ]
+    },
+    {
+      "id": "unlim-M09-q004",
+      "qNumber": 4,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The value of $\\int_0^{x_0} a x\\,dx$ with $a=3$, $x_0=4$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$48$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$25$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$24$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$12$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator integral_linear (seed=23300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "integral-calculus",
+        "definite-integral"
+      ]
+    },
+    {
+      "id": "unlim-M09-q005",
+      "qNumber": 5,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The value of $\\int_0^{x_0} a x\\,dx$ with $a=4$, $x_0=1$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$3$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator integral_linear (seed=23400)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "integral-calculus",
+        "definite-integral"
+      ]
+    },
+    {
+      "id": "unlim-M09-q006",
+      "qNumber": 6,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The value of $\\int_0^{x_0} a x\\,dx$ with $a=3$, $x_0=1$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{3}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{7}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{5}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator integral_linear (seed=23501)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "integral-calculus",
+        "definite-integral"
+      ]
+    },
+    {
+      "id": "unlim-M09-q007",
+      "qNumber": 7,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The value of $\\int_0^{x_0} a x\\,dx$ with $a=2$, $x_0=1$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$0$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$1$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator integral_linear (seed=23602)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "integral-calculus",
+        "definite-integral"
+      ]
+    },
+    {
+      "id": "unlim-M09-q008",
+      "qNumber": 8,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The value of $\\int_0^{x_0} a x\\,dx$ with $a=4$, $x_0=3$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$36$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$19$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$18$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$12$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator integral_linear (seed=23700)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "integral-calculus",
+        "definite-integral"
+      ]
+    },
+    {
+      "id": "unlim-M09-q009",
+      "qNumber": 9,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The value of $\\int_0^{x_0} a x\\,dx$ with $a=2$, $x_0=4$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$17$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$16$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$32$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator integral_linear (seed=23802)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "integral-calculus",
+        "definite-integral"
+      ]
+    },
+    {
+      "id": "unlim-M09-q010",
+      "qNumber": 10,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The value of $\\int_0^{x_0} a x\\,dx$ with $a=2$, $x_0=2$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$5$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator integral_linear (seed=23901)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "integral-calculus",
+        "definite-integral"
+      ]
+    },
+    {
+      "id": "unlim-M09-q011",
+      "qNumber": 11,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The value of $\\int_0^{x_0} a\\,dx$ with $a=5$, $x_0=2$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$11$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$10$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator integral_constant (seed=24000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "integral-calculus",
+        "definite-integral"
+      ]
+    },
+    {
+      "id": "unlim-M09-q012",
+      "qNumber": 12,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The value of $\\int_0^{x_0} a\\,dx$ with $a=4$, $x_0=1$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$3$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator integral_constant (seed=24100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "integral-calculus",
+        "definite-integral"
+      ]
+    },
+    {
+      "id": "unlim-M09-q013",
+      "qNumber": 13,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The value of $\\int_0^{x_0} a\\,dx$ with $a=5$, $x_0=1$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$7$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$6$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator integral_constant (seed=24201)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "integral-calculus",
+        "definite-integral"
+      ]
+    },
+    {
+      "id": "unlim-M09-q014",
+      "qNumber": 14,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The value of $\\int_0^{x_0} a\\,dx$ with $a=2$, $x_0=1$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$2$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator integral_constant (seed=24300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "integral-calculus",
+        "definite-integral"
+      ]
+    },
+    {
+      "id": "unlim-M09-q015",
+      "qNumber": 15,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The value of $\\int_0^{x_0} a\\,dx$ with $a=2$, $x_0=2$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$6$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator integral_constant (seed=24400)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "integral-calculus",
+        "definite-integral"
+      ]
+    },
+    {
+      "id": "unlim-M09-q016",
+      "qNumber": 16,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The value of $\\int_0^{x_0} a\\,dx$ with $a=3$, $x_0=3$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$11$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$9$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$10$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator integral_constant (seed=24501)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "integral-calculus",
+        "definite-integral"
+      ]
+    },
+    {
+      "id": "unlim-M09-q017",
+      "qNumber": 17,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The value of $\\int_0^{x_0} a\\,dx$ with $a=3$, $x_0=1$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$5$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator integral_constant (seed=24602)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "integral-calculus",
+        "definite-integral"
+      ]
+    },
+    {
+      "id": "unlim-M09-q018",
+      "qNumber": 18,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The value of $\\int_0^{x_0} a\\,dx$ with $a=5$, $x_0=3$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$16$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$15$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$5$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator integral_constant (seed=24700)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "integral-calculus",
+        "definite-integral"
+      ]
+    },
+    {
+      "id": "unlim-M09-q019",
+      "qNumber": 19,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The value of $\\int_0^{x_0} a\\,dx$ with $a=4$, $x_0=2$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$9$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator integral_constant (seed=24805)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "integral-calculus",
+        "definite-integral"
+      ]
+    },
+    {
+      "id": "unlim-M09-q020",
+      "qNumber": 20,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The value of $\\int_0^{x_0} a\\,dx$ with $a=2$, $x_0=3$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$7$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$2$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator integral_constant (seed=24901)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "integral-calculus",
+        "definite-integral"
+      ]
+    },
+    {
+      "id": "unlim-M09-q021",
+      "qNumber": 21,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The value of $\\int_0^{x_0} a x^2\\,dx$ with $a=2$, $x_0=4$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$128$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$32$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{131}{3}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{128}{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator integral_quadratic (seed=25000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "integral-calculus",
+        "definite-integral"
+      ]
+    },
+    {
+      "id": "unlim-M09-q022",
+      "qNumber": 22,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The value of $\\int_0^{x_0} a x^2\\,dx$ with $a=2$, $x_0=2$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$16$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{19}{3}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{16}{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator integral_quadratic (seed=25101)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "integral-calculus",
+        "definite-integral"
+      ]
+    },
+    {
+      "id": "unlim-M09-q023",
+      "qNumber": 23,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The value of $\\int_0^{x_0} a x^2\\,dx$ with $a=3$, $x_0=4$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$65$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$64$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$48$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$192$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator integral_quadratic (seed=25200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "integral-calculus",
+        "definite-integral"
+      ]
+    },
+    {
+      "id": "unlim-M09-q024",
+      "qNumber": 24,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The value of $\\int_0^{x_0} a x^2\\,dx$ with $a=2$, $x_0=1$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{5}{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$- \\frac{1}{3}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{2}{3}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{8}{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator integral_quadratic (seed=25300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "integral-calculus",
+        "definite-integral"
+      ]
+    },
+    {
+      "id": "unlim-M09-q025",
+      "qNumber": 25,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The value of $\\int_0^{x_0} a x^2\\,dx$ with $a=1$, $x_0=2$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{11}{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{8}{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator integral_quadratic (seed=25400)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "integral-calculus",
+        "definite-integral"
+      ]
+    },
+    {
+      "id": "unlim-M09-q026",
+      "qNumber": 26,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The value of $\\int_0^{x_0} a x^2\\,dx$ with $a=2$, $x_0=3$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$17$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$19$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$18$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator integral_quadratic (seed=25500)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "integral-calculus",
+        "definite-integral"
+      ]
+    },
+    {
+      "id": "unlim-M09-q027",
+      "qNumber": 27,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The value of $\\int_0^{x_0} a x^2\\,dx$ with $a=3$, $x_0=2$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$9$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$24$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$12$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator integral_quadratic (seed=25600)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "integral-calculus",
+        "definite-integral"
+      ]
+    },
+    {
+      "id": "unlim-M09-q028",
+      "qNumber": 28,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The value of $\\int_0^{x_0} a x^2\\,dx$ with $a=3$, $x_0=1$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$0$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$2$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator integral_quadratic (seed=25700)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "integral-calculus",
+        "definite-integral"
+      ]
+    },
+    {
+      "id": "unlim-M09-q029",
+      "qNumber": 29,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The value of $\\int_0^{x_0} a x^2\\,dx$ with $a=1$, $x_0=3$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$9$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$11$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$8$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator integral_quadratic (seed=25801)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "integral-calculus",
+        "definite-integral"
+      ]
+    },
+    {
+      "id": "unlim-M09-q030",
+      "qNumber": 30,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The value of $\\int_0^{x_0} a x^2\\,dx$ with $a=3$, $x_0=3$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$26$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$29$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$27$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$28$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator integral_quadratic (seed=25905)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "integral-calculus",
+        "definite-integral"
+      ]
+    },
+    {
+      "id": "unlim-M09-q031",
+      "qNumber": 31,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The value of $\\int_{x_1}^{x_2} a x\\,dx$ with $a=2$, $x_1=1$, $x_2=2$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator integral_between (seed=26000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "integral-calculus",
+        "definite-integral"
+      ]
+    },
+    {
+      "id": "unlim-M09-q032",
+      "qNumber": 32,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The value of $\\int_{x_1}^{x_2} a x\\,dx$ with $a=4$, $x_1=1$, $x_2=2$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$7$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$12$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator integral_between (seed=26100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "integral-calculus",
+        "definite-integral"
+      ]
+    },
+    {
+      "id": "unlim-M09-q033",
+      "qNumber": 33,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The value of $\\int_{x_1}^{x_2} a x\\,dx$ with $a=4$, $x_1=2$, $x_2=4$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$25$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$24$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$48$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator integral_between (seed=26200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "integral-calculus",
+        "definite-integral"
+      ]
+    },
+    {
+      "id": "unlim-M09-q034",
+      "qNumber": 34,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The value of $\\int_{x_1}^{x_2} a x\\,dx$ with $a=2$, $x_1=2$, $x_2=3$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$6$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator integral_between (seed=26300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "integral-calculus",
+        "definite-integral"
+      ]
+    },
+    {
+      "id": "unlim-M09-q035",
+      "qNumber": 35,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The value of $\\int_{x_1}^{x_2} a x\\,dx$ with $a=3$, $x_1=1$, $x_2=3$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$12$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$13$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$24$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator integral_between (seed=26400)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "integral-calculus",
+        "definite-integral"
+      ]
+    },
+    {
+      "id": "unlim-M09-q036",
+      "qNumber": 36,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The value of $\\int_{x_1}^{x_2} a x\\,dx$ with $a=2$, $x_1=2$, $x_2=4$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$24$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$12$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$13$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator integral_between (seed=26500)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "integral-calculus",
+        "definite-integral"
+      ]
+    },
+    {
+      "id": "unlim-M09-q037",
+      "qNumber": 37,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The value of $\\int_{x_1}^{x_2} a x\\,dx$ with $a=2$, $x_1=1$, $x_2=3$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$9$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$16$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$8$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator integral_between (seed=26600)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "integral-calculus",
+        "definite-integral"
+      ]
+    },
+    {
+      "id": "unlim-M09-q038",
+      "qNumber": 38,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The value of $\\int_{x_1}^{x_2} a x\\,dx$ with $a=4$, $x_1=1$, $x_2=3$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$17$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$32$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$16$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator integral_between (seed=26701)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "integral-calculus",
+        "definite-integral"
+      ]
+    },
+    {
+      "id": "unlim-M09-q039",
+      "qNumber": 39,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The value of $\\int_{x_1}^{x_2} a x\\,dx$ with $a=4$, $x_1=2$, $x_2=3$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$11$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator integral_between (seed=26801)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "integral-calculus",
+        "definite-integral"
+      ]
+    },
+    {
+      "id": "unlim-M09-q040",
+      "qNumber": 40,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The value of $\\int_{x_1}^{x_2} a x\\,dx$ with $a=3$, $x_1=2$, $x_2=4$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$18$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$19$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$36$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator integral_between (seed=26914)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "integral-calculus",
+        "definite-integral"
+      ]
+    }
+  ]
+}

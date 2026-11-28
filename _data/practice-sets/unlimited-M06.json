@@ -1,0 +1,1898 @@
+{
+  "setId": "unlimited-M06",
+  "sourceType": "unlimited-unit",
+  "setKind": "unlimited-unit",
+  "title": "Unlimited Unit Practice · Differential Calculus",
+  "subjectIds": [
+    "MATH"
+  ],
+  "unitIds": [
+    "M06"
+  ],
+  "questionCount": 40,
+  "maxTwelfths": 480,
+  "recommendedMinutes": 80,
+  "authoringNote": "Procedurally generated, 100% originally authored, SymPy-verified (40 questions).",
+  "questions": [
+    {
+      "id": "unlim-M06-q001",
+      "qNumber": 1,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $f(x)=2x^{2}+3x+1$ with $a=2$, $b=3$, $c=1$, the value of $f'(x)$ at $x=x_0$ with $x_0=1$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-7$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$7$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$5$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator derivative_value (seed=21000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "differential-calculus",
+        "derivative"
+      ]
+    },
+    {
+      "id": "unlim-M06-q002",
+      "qNumber": 2,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $f(x)=4x^{2}+1x+1$ with $a=4$, $b=1$, $c=1$, the value of $f'(x)$ at $x=x_0$ with $x_0=2$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$15$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-17$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$17$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$9$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator derivative_value (seed=21100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "differential-calculus",
+        "derivative"
+      ]
+    },
+    {
+      "id": "unlim-M06-q003",
+      "qNumber": 3,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $f(x)=4x^{2}+1x+2$ with $a=4$, $b=1$, $c=2$, the value of $f'(x)$ at $x=x_0$ with $x_0=1$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$7$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$9$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-9$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator derivative_value (seed=21200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "differential-calculus",
+        "derivative"
+      ]
+    },
+    {
+      "id": "unlim-M06-q004",
+      "qNumber": 4,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $f(x)=3x^{2}+2x+1$ with $a=3$, $b=2$, $c=1$, the value of $f'(x)$ at $x=x_0$ with $x_0=2$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$14$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-14$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator derivative_value (seed=21300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "differential-calculus",
+        "derivative"
+      ]
+    },
+    {
+      "id": "unlim-M06-q005",
+      "qNumber": 5,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $f(x)=2x^{2}+2x+1$ with $a=2$, $b=2$, $c=1$, the value of $f'(x)$ at $x=x_0$ with $x_0=1$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-6$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$2$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator derivative_value (seed=21400)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "differential-calculus",
+        "derivative"
+      ]
+    },
+    {
+      "id": "unlim-M06-q006",
+      "qNumber": 6,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $f(x)=4x^{2}+3x+1$ with $a=4$, $b=3$, $c=1$, the value of $f'(x)$ at $x=x_0$ with $x_0=2$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-19$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$11$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$19$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$13$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator derivative_value (seed=21500)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "differential-calculus",
+        "derivative"
+      ]
+    },
+    {
+      "id": "unlim-M06-q007",
+      "qNumber": 7,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $f(x)=3x^{2}+2x+1$ with $a=3$, $b=2$, $c=1$, the value of $f'(x)$ at $x=x_0$ with $x_0=1$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-8$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator derivative_value (seed=21600)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "differential-calculus",
+        "derivative"
+      ]
+    },
+    {
+      "id": "unlim-M06-q008",
+      "qNumber": 8,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $f(x)=3x^{2}+1x+1$ with $a=3$, $b=1$, $c=1$, the value of $f'(x)$ at $x=x_0$ with $x_0=1$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$7$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-7$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$5$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator derivative_value (seed=21701)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "differential-calculus",
+        "derivative"
+      ]
+    },
+    {
+      "id": "unlim-M06-q009",
+      "qNumber": 9,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $f(x)=4x^{2}+2x+2$ with $a=4$, $b=2$, $c=2$, the value of $f'(x)$ at $x=x_0$ with $x_0=1$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$12$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$11$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$9$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$10$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator derivative_value (seed=21800)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "differential-calculus",
+        "derivative"
+      ]
+    },
+    {
+      "id": "unlim-M06-q010",
+      "qNumber": 10,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $f(x)=3x^{2}+2x+2$ with $a=3$, $b=2$, $c=2$, the value of $f'(x)$ at $x=x_0$ with $x_0=1$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-8$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator derivative_value (seed=21900)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "differential-calculus",
+        "derivative"
+      ]
+    },
+    {
+      "id": "unlim-M06-q011",
+      "qNumber": 11,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $f(x)=2x^{3}+1x^{2}+2x$ with $a=2$, $b=1$, $c=2$, the value of $f''(x)$ at $x=x_0$ with $x_0=1$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-14$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$13$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$14$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$7$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator second_derivative (seed=22000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "differential-calculus",
+        "second-derivative"
+      ]
+    },
+    {
+      "id": "unlim-M06-q012",
+      "qNumber": 12,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $f(x)=3x^{3}+2x^{2}+2x$ with $a=3$, $b=2$, $c=2$, the value of $f''(x)$ at $x=x_0$ with $x_0=1$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$11$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$22$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-22$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator second_derivative (seed=22100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "differential-calculus",
+        "second-derivative"
+      ]
+    },
+    {
+      "id": "unlim-M06-q013",
+      "qNumber": 13,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $f(x)=2x^{3}+1x^{2}+1x$ with $a=2$, $b=1$, $c=1$, the value of $f''(x)$ at $x=x_0$ with $x_0=2$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$28$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$27$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$26$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$25$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator second_derivative (seed=22200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "differential-calculus",
+        "second-derivative"
+      ]
+    },
+    {
+      "id": "unlim-M06-q014",
+      "qNumber": 14,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $f(x)=2x^{3}+2x^{2}+2x$ with $a=2$, $b=2$, $c=2$, the value of $f''(x)$ at $x=x_0$ with $x_0=2$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$28$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$30$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$29$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$27$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator second_derivative (seed=22301)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "differential-calculus",
+        "second-derivative"
+      ]
+    },
+    {
+      "id": "unlim-M06-q015",
+      "qNumber": 15,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $f(x)=3x^{3}+1x^{2}+2x$ with $a=3$, $b=1$, $c=2$, the value of $f''(x)$ at $x=x_0$ with $x_0=2$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$40$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$39$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$38$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$37$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator second_derivative (seed=22400)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "differential-calculus",
+        "second-derivative"
+      ]
+    },
+    {
+      "id": "unlim-M06-q016",
+      "qNumber": 16,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $f(x)=3x^{3}+1x^{2}+2x$ with $a=3$, $b=1$, $c=2$, the value of $f''(x)$ at $x=x_0$ with $x_0=1$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-20$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$19$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator second_derivative (seed=22500)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "differential-calculus",
+        "second-derivative"
+      ]
+    },
+    {
+      "id": "unlim-M06-q017",
+      "qNumber": 17,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $f(x)=1x^{3}+2x^{2}+2x$ with $a=1$, $b=2$, $c=2$, the value of $f''(x)$ at $x=x_0$ with $x_0=1$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-10$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$10$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator second_derivative (seed=22601)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "differential-calculus",
+        "second-derivative"
+      ]
+    },
+    {
+      "id": "unlim-M06-q018",
+      "qNumber": 18,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $f(x)=3x^{3}+2x^{2}+1x$ with $a=3$, $b=2$, $c=1$, the value of $f''(x)$ at $x=x_0$ with $x_0=1$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$22$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$11$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-22$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator second_derivative (seed=22700)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "differential-calculus",
+        "second-derivative"
+      ]
+    },
+    {
+      "id": "unlim-M06-q019",
+      "qNumber": 19,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $f(x)=2x^{3}+2x^{2}+2x$ with $a=2$, $b=2$, $c=2$, the value of $f''(x)$ at $x=x_0$ with $x_0=1$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$14$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$16$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-16$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$8$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator second_derivative (seed=22800)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "differential-calculus",
+        "second-derivative"
+      ]
+    },
+    {
+      "id": "unlim-M06-q020",
+      "qNumber": 20,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $f(x)=2x^{3}+2x^{2}+1x$ with $a=2$, $b=2$, $c=1$, the value of $f''(x)$ at $x=x_0$ with $x_0=1$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$14$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-16$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$16$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator second_derivative (seed=22900)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "differential-calculus",
+        "second-derivative"
+      ]
+    },
+    {
+      "id": "unlim-M06-q021",
+      "qNumber": 21,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The slope of the tangent to $y=4x^{2}+1x$ at $x=x_0$ with $a=4$, $b=1$, $x_0=1$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-9$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$9$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tangent_slope (seed=23000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "differential-calculus",
+        "tangent"
+      ]
+    },
+    {
+      "id": "unlim-M06-q022",
+      "qNumber": 22,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The slope of the tangent to $y=2x^{2}+2x$ at $x=x_0$ with $a=2$, $b=2$, $x_0=2$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$11$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-10$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$10$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tangent_slope (seed=23100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "differential-calculus",
+        "tangent"
+      ]
+    },
+    {
+      "id": "unlim-M06-q023",
+      "qNumber": 23,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The slope of the tangent to $y=3x^{2}+2x$ at $x=x_0$ with $a=3$, $b=2$, $x_0=2$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$14$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$15$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-14$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tangent_slope (seed=23200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "differential-calculus",
+        "tangent"
+      ]
+    },
+    {
+      "id": "unlim-M06-q024",
+      "qNumber": 24,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The slope of the tangent to $y=3x^{2}+2x$ at $x=x_0$ with $a=3$, $b=2$, $x_0=1$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$9$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-8$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tangent_slope (seed=23300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "differential-calculus",
+        "tangent"
+      ]
+    },
+    {
+      "id": "unlim-M06-q025",
+      "qNumber": 25,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The slope of the tangent to $y=4x^{2}+1x$ at $x=x_0$ with $a=4$, $b=1$, $x_0=2$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-17$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$17$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$18$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tangent_slope (seed=23401)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "differential-calculus",
+        "tangent"
+      ]
+    },
+    {
+      "id": "unlim-M06-q026",
+      "qNumber": 26,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The slope of the tangent to $y=3x^{2}+1x$ at $x=x_0$ with $a=3$, $b=1$, $x_0=1$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-7$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$7$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$8$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tangent_slope (seed=23501)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "differential-calculus",
+        "tangent"
+      ]
+    },
+    {
+      "id": "unlim-M06-q027",
+      "qNumber": 27,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The slope of the tangent to $y=2x^{2}+1x$ at $x=x_0$ with $a=2$, $b=1$, $x_0=1$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-5$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$5$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tangent_slope (seed=23602)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "differential-calculus",
+        "tangent"
+      ]
+    },
+    {
+      "id": "unlim-M06-q028",
+      "qNumber": 28,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The slope of the tangent to $y=4x^{2}+2x$ at $x=x_0$ with $a=4$, $b=2$, $x_0=1$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$11$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-10$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tangent_slope (seed=23700)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "differential-calculus",
+        "tangent"
+      ]
+    },
+    {
+      "id": "unlim-M06-q029",
+      "qNumber": 29,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The slope of the tangent to $y=3x^{2}+1x$ at $x=x_0$ with $a=3$, $b=1$, $x_0=2$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$13$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-13$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$14$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$6$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tangent_slope (seed=23800)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "differential-calculus",
+        "tangent"
+      ]
+    },
+    {
+      "id": "unlim-M06-q030",
+      "qNumber": 30,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The slope of the tangent to $y=2x^{2}+2x$ at $x=x_0$ with $a=2$, $b=2$, $x_0=1$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-6$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$7$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$6$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tangent_slope (seed=23908)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "differential-calculus",
+        "tangent"
+      ]
+    },
+    {
+      "id": "unlim-M06-q031",
+      "qNumber": 31,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The value of $\\lim{x\\to 9}\\dfrac{x^2-9^2}{x-9}$ with $a=9$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$19$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$17$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$18$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$20$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator limit_value (seed=24000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "differential-calculus",
+        "limits"
+      ]
+    },
+    {
+      "id": "unlim-M06-q032",
+      "qNumber": 32,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The value of $\\lim{x\\to 10}\\dfrac{x^2-10^2}{x-10}$ with $a=10$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$22$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$21$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$19$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator limit_value (seed=24100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "differential-calculus",
+        "limits"
+      ]
+    },
+    {
+      "id": "unlim-M06-q033",
+      "qNumber": 33,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The value of $\\lim{x\\to 7}\\dfrac{x^2-7^2}{x-7}$ with $a=7$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$14$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$13$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$16$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$15$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator limit_value (seed=24200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "differential-calculus",
+        "limits"
+      ]
+    },
+    {
+      "id": "unlim-M06-q034",
+      "qNumber": 34,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The value of $\\lim{x\\to 11}\\dfrac{x^2-11^2}{x-11}$ with $a=11$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$23$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$21$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$24$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$22$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator limit_value (seed=24300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "differential-calculus",
+        "limits"
+      ]
+    },
+    {
+      "id": "unlim-M06-q035",
+      "qNumber": 35,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The value of $\\lim{x\\to 2}\\dfrac{x^2-2^2}{x-2}$ with $a=2$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$6$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator limit_value (seed=24400)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "differential-calculus",
+        "limits"
+      ]
+    },
+    {
+      "id": "unlim-M06-q036",
+      "qNumber": 36,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The value of $\\lim{x\\to 6}\\dfrac{x^2-6^2}{x-6}$ with $a=6$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$14$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$11$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$12$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$13$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator limit_value (seed=24500)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "differential-calculus",
+        "limits"
+      ]
+    },
+    {
+      "id": "unlim-M06-q037",
+      "qNumber": 37,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The value of $\\lim{x\\to 5}\\dfrac{x^2-5^2}{x-5}$ with $a=5$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$9$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$12$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$11$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator limit_value (seed=24602)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "differential-calculus",
+        "limits"
+      ]
+    },
+    {
+      "id": "unlim-M06-q038",
+      "qNumber": 38,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The value of $\\lim{x\\to 8}\\dfrac{x^2-8^2}{x-8}$ with $a=8$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$18$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$16$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$15$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$17$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator limit_value (seed=24703)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "differential-calculus",
+        "limits"
+      ]
+    },
+    {
+      "id": "unlim-M06-q039",
+      "qNumber": 39,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The value of $\\lim{x\\to 4}\\dfrac{x^2-4^2}{x-4}$ with $a=4$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$9$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$7$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator limit_value (seed=24808)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "differential-calculus",
+        "limits"
+      ]
+    },
+    {
+      "id": "unlim-M06-q040",
+      "qNumber": 40,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The value of $\\lim{x\\to 3}\\dfrac{x^2-3^2}{x-3}$ with $a=3$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$7$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator limit_value (seed=24901)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "differential-calculus",
+        "limits"
+      ]
+    }
+  ]
+}

@@ -229,6 +229,184 @@ SPECS = {
         "compute": lambda p: (lambda h1, h2: h1 * h2 / (h1 + h2))(
             p["k1"] * 60 / p["L1"], p["k2"] * 60 / p["L2"]),
     },
+    # M01
+    "matrix_determinant": {
+        "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)",
+                   "c": r"\$c=(\d+)", "d": r"\$d=(\d+)"},
+        "compute": lambda p: p["a"] * p["d"] - p["b"] * p["c"],
+    },
+    "matrix_product_entry": {
+        "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)", "c": r"\$c=(\d+)", "d": r"\$d=(\d+)",
+                   "e": r"\$e=(\d+)", "f": r"\$f=(\d+)", "g": r"\$g=(\d+)", "h": r"\$h=(\d+)"},
+        "compute": lambda p: p["a"] * p["e"] + p["b"] * p["g"],
+    },
+    "matrix_inverse_element": {
+        "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)", "c": r"\$c=(\d+)", "d": r"\$d=(\d+)"},
+        "compute": lambda p: p["d"] / (p["a"] * p["d"] - p["b"] * p["c"]),
+    },
+    "matrix_adjugate_element": {
+        "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)", "c": r"\$c=(\d+)", "d": r"\$d=(\d+)"},
+        "compute": lambda p: -p["b"],
+    },
+    # M02
+    "det_3x3": {
+        "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)", "c": r"\$c=(\d+)", "d": r"\$d=(\d+)",
+                   "e": r"\$e=(\d+)", "f": r"\$f=(\d+)", "g": r"\$g=(\d+)", "h": r"\$h=(\d+)", "i": r"\$i=(\d+)"},
+        "compute": lambda p: (p["a"] * (p["e"] * p["i"] - p["f"] * p["h"])
+                             - p["b"] * (p["d"] * p["i"] - p["f"] * p["g"])
+                             + p["c"] * (p["d"] * p["h"] - p["e"] * p["g"])),
+    },
+    "cofactor_minor": {
+        "params": {"e": r"\$e=(\d+)", "f": r"\$f=(\d+)", "h": r"\$h=(\d+)", "i": r"\$i=(\d+)"},
+        "compute": lambda p: p["e"] * p["i"] - p["f"] * p["h"],
+    },
+    "cramers_x": {
+        "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)", "c": r"\$c=(\d+)", "d": r"\$d=(\d+)",
+                   "e": r"\$e=(\d+)", "f": r"\$f=(\d+)"},
+        "compute": lambda p: (p["e"] * p["d"] - p["b"] * p["f"]) / (p["a"] * p["d"] - p["b"] * p["c"]),
+    },
+    "det_scale": {
+        "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)", "c": r"\$c=(\d+)", "d": r"\$d=(\d+)", "k": r"\$k=(\d+)"},
+        "compute": lambda p: (p["k"] ** 2) * (p["a"] * p["d"] - p["b"] * p["c"]),
+    },
+    # M03
+    "complex_modulus": {
+        "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)"},
+        "compute": lambda p: sp.sqrt(p["a"] ** 2 + p["b"] ** 2),
+    },
+    "complex_multiply_real": {
+        "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)", "c": r"\$c=(\d+)", "d": r"\$d=(\d+)"},
+        "compute": lambda p: p["a"] * p["c"] - p["b"] * p["d"],
+    },
+    "complex_divide_real": {
+        "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)", "c": r"\$c=(\d+)", "d": r"\$d=(\d+)"},
+        "compute": lambda p: (p["a"] * p["c"] + p["b"] * p["d"]) / (p["c"] ** 2 + p["d"] ** 2),
+    },
+    "complex_square_real": {
+        "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)"},
+        "compute": lambda p: p["a"] ** 2 - p["b"] ** 2,
+    },
+    # M04
+    "coord_distance": {
+        "params": {"x1": r"\$x_1=(\d+)", "y1": r"\$y_1=(\d+)", "x2": r"\$x_2=(\d+)", "y2": r"\$y_2=(\d+)"},
+        "compute": lambda p: sp.sqrt((p["x2"] - p["x1"]) ** 2 + (p["y2"] - p["y1"]) ** 2),
+    },
+    "coord_slope": {
+        "params": {"x1": r"\$x_1=(\d+)", "y1": r"\$y_1=(\d+)", "x2": r"\$x_2=(\d+)", "y2": r"\$y_2=(\d+)"},
+        "compute": lambda p: (p["y2"] - p["y1"]) / (p["x2"] - p["x1"]),
+    },
+    "coord_y_intercept": {
+        "params": {"m": r"\$m=(\d+)", "x0": r"\$x_0=(\d+)", "y0": r"\$y_0=(\d+)"},
+        "compute": lambda p: p["y0"] - p["m"] * p["x0"],
+    },
+    "coord_line_at_x": {
+        "params": {"x1": r"\$x_1=(\d+)", "y1": r"\$y_1=(\d+)", "x2": r"\$x_2=(\d+)",
+                   "y2": r"\$y_2=(\d+)", "x0": r"\$x_0=(\d+)"},
+        "compute": lambda p: p["y1"] + ((p["y2"] - p["y1"]) / (p["x2"] - p["x1"])) * (p["x0"] - p["x1"]),
+    },
+    # M05
+    "vector_dot": {
+        "params": {"a1": r"\$a_1=(\d+)", "a2": r"\$a_2=(\d+)", "b1": r"\$b_1=(\d+)", "b2": r"\$b_2=(\d+)"},
+        "compute": lambda p: p["a1"] * p["b1"] + p["a2"] * p["b2"],
+    },
+    "vector_cross_mag": {
+        "params": {"a1": r"\$a_1=(\d+)", "a2": r"\$a_2=(\d+)", "b1": r"\$b_1=(\d+)", "b2": r"\$b_2=(\d+)"},
+        "compute": lambda p: sp.Abs(p["a1"] * p["b2"] - p["a2"] * p["b1"]),
+    },
+    "vector_magnitude": {
+        "params": {"a1": r"\$a_1=(\d+)", "a2": r"\$a_2=(\d+)"},
+        "compute": lambda p: sp.sqrt(p["a1"] ** 2 + p["a2"] ** 2),
+    },
+    "vector_projection": {
+        "params": {"a1": r"\$a_1=(\d+)", "a2": r"\$a_2=(\d+)", "b1": r"\$b_1=(\d+)", "b2": r"\$b_2=(\d+)"},
+        "compute": lambda p: (p["a1"] * p["b1"] + p["a2"] * p["b2"]) / sp.sqrt(p["b1"] ** 2 + p["b2"] ** 2),
+    },
+    # M06
+    "derivative_value": {
+        "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)", "c": r"\$c=(\d+)", "x0": r"\$x_0=(\d+)"},
+        "compute": lambda p: 2 * p["a"] * p["x0"] + p["b"],
+    },
+    "second_derivative": {
+        "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)", "c": r"\$c=(\d+)", "x0": r"\$x_0=(\d+)"},
+        "compute": lambda p: 6 * p["a"] * p["x0"] + 2 * p["b"],
+    },
+    "tangent_slope": {
+        "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)", "x0": r"\$x_0=(\d+)"},
+        "compute": lambda p: 2 * p["a"] * p["x0"] + p["b"],
+    },
+    "limit_value": {
+        "params": {"a": r"\$a=(\d+)"},
+        "compute": lambda p: 2 * p["a"],
+    },
+    # M07
+    "max_value": {
+        "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)"},
+        "compute": lambda p: p["b"] ** 2 / (4 * p["a"]),
+    },
+    "rate_of_change": {
+        "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)", "x0": r"\$x_0=(\d+)"},
+        "compute": lambda p: 2 * p["a"] * p["x0"] + p["b"],
+    },
+    "minimizer_x": {
+        "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)"},
+        "compute": lambda p: -sp.Rational(p["b"], 2 * p["a"]),
+    },
+    "normal_slope": {
+        "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)", "x0": r"\$x_0=(\d+)"},
+        "compute": lambda p: -1 / (2 * p["a"] * p["x0"] + p["b"]),
+    },
+    # M09
+    "integral_linear": {
+        "params": {"a": r"\$a=(\d+)", "x0": r"\$x_0=(\d+)"},
+        "compute": lambda p: p["a"] * p["x0"] ** 2 / 2,
+    },
+    "integral_constant": {
+        "params": {"a": r"\$a=(\d+)", "x0": r"\$x_0=(\d+)"},
+        "compute": lambda p: p["a"] * p["x0"],
+    },
+    "integral_quadratic": {
+        "params": {"a": r"\$a=(\d+)", "x0": r"\$x_0=(\d+)"},
+        "compute": lambda p: p["a"] * p["x0"] ** 3 / 3,
+    },
+    "integral_between": {
+        "params": {"a": r"\$a=(\d+)", "x1": r"\$x_1=(\d+)", "x2": r"\$x_2=(\d+)"},
+        "compute": lambda p: p["a"] / 2 * (p["x2"] ** 2 - p["x1"] ** 2),
+    },
+    # M10
+    "ode_constant_slope": {
+        "params": {"k": r"\$k=(\d+)", "x0": r"\$x_0=(\d+)", "y0": r"\$y_0=(\d+)"},
+        "compute": lambda p: p["k"] * p["x0"] + p["y0"],
+    },
+    "ode_linear_forcing": {
+        "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)", "x0": r"\$x_0=(\d+)", "y0": r"\$y_0=(\d+)"},
+        "compute": lambda p: p["a"] * p["x0"] ** 2 / 2 + p["b"] * p["x0"] + p["y0"],
+    },
+    "ode_cubic_forcing": {
+        "params": {"a": r"\$a=(\d+)", "x0": r"\$x_0=(\d+)", "y0": r"\$y_0=(\d+)"},
+        "compute": lambda p: p["a"] * p["x0"] ** 3 / 3 + p["y0"],
+    },
+    "ode_decay_poly": {
+        "params": {"a": r"\$a=(\d+)", "x0": r"\$x_0=(\d+)", "y0": r"\$y_0=(\d+)"},
+        "compute": lambda p: p["y0"] - p["a"] * p["x0"] ** 2 / 2,
+    },
+    # M11
+    "prob_complement": {
+        "params": {"a": r"\$a=(\d+)", "n": r"\$n=(\d+)"},
+        "compute": lambda p: sp.Rational(p["n"] - p["a"], p["n"]),
+    },
+    "prob_combination": {
+        "params": {"n": r"\$n=(\d+)", "r": r"\$r=(\d+)"},
+        "compute": lambda p: sp.binomial(p["n"], p["r"]),
+    },
+    "prob_and": {
+        "params": {"a": r"\$a=(\d+)", "n": r"\$n=(\d+)", "b": r"\$b=(\d+)", "m": r"\$m=(\d+)"},
+        "compute": lambda p: sp.Rational(p["a"], p["n"]) * sp.Rational(p["b"], p["m"]),
+    },
+    "prob_or": {
+        "params": {"a": r"\$a=(\d+)", "n": r"\$n=(\d+)", "b": r"\$b=(\d+)", "m": r"\$m=(\d+)"},
+        "compute": lambda p: (sp.Rational(p["a"], p["n"]) + sp.Rational(p["b"], p["m"])
+                              - sp.Rational(p["a"], p["n"]) * sp.Rational(p["b"], p["m"])),
+    },
 }
 
 # Category-II opamp_facts: canonical statements and their truth as functions of params.

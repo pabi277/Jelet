@@ -1,0 +1,1898 @@
+{
+  "setId": "unlimited-M05",
+  "sourceType": "unlimited-unit",
+  "setKind": "unlimited-unit",
+  "title": "Unlimited Unit Practice · Vector Algebra",
+  "subjectIds": [
+    "MATH"
+  ],
+  "unitIds": [
+    "M05"
+  ],
+  "questionCount": 40,
+  "maxTwelfths": 480,
+  "recommendedMinutes": 80,
+  "authoringNote": "Procedurally generated, 100% originally authored, SymPy-verified (40 questions).",
+  "questions": [
+    {
+      "id": "unlim-M05-q001",
+      "qNumber": 1,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For vectors $\\vec{a}=(2,2)$ and $\\vec{b}=(2,3)$ with $a_1=2$, $a_2=2$, $b_1=2$, $b_2=3$, the dot product $\\vec{a}\\cdot\\vec{b}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$11$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$9$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$12$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vector_dot (seed=20000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "vector-algebra",
+        "dot-product"
+      ]
+    },
+    {
+      "id": "unlim-M05-q002",
+      "qNumber": 2,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For vectors $\\vec{a}=(1,3)$ and $\\vec{b}=(2,2)$ with $a_1=1$, $a_2=3$, $b_1=2$, $b_2=2$, the dot product $\\vec{a}\\cdot\\vec{b}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$9$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$7$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vector_dot (seed=20100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "vector-algebra",
+        "dot-product"
+      ]
+    },
+    {
+      "id": "unlim-M05-q003",
+      "qNumber": 3,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For vectors $\\vec{a}=(3,1)$ and $\\vec{b}=(1,1)$ with $a_1=3$, $a_2=1$, $b_1=1$, $b_2=1$, the dot product $\\vec{a}\\cdot\\vec{b}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vector_dot (seed=20200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "vector-algebra",
+        "dot-product"
+      ]
+    },
+    {
+      "id": "unlim-M05-q004",
+      "qNumber": 4,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For vectors $\\vec{a}=(3,1)$ and $\\vec{b}=(1,3)$ with $a_1=3$, $a_2=1$, $b_1=1$, $b_2=3$, the dot product $\\vec{a}\\cdot\\vec{b}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$0$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-6$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vector_dot (seed=20300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "vector-algebra",
+        "dot-product"
+      ]
+    },
+    {
+      "id": "unlim-M05-q005",
+      "qNumber": 5,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For vectors $\\vec{a}=(2,1)$ and $\\vec{b}=(1,2)$ with $a_1=2$, $a_2=1$, $b_1=1$, $b_2=2$, the dot product $\\vec{a}\\cdot\\vec{b}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$0$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vector_dot (seed=20401)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "vector-algebra",
+        "dot-product"
+      ]
+    },
+    {
+      "id": "unlim-M05-q006",
+      "qNumber": 6,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For vectors $\\vec{a}=(1,1)$ and $\\vec{b}=(2,3)$ with $a_1=1$, $a_2=1$, $b_1=2$, $b_2=3$, the dot product $\\vec{a}\\cdot\\vec{b}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$7$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vector_dot (seed=20500)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "vector-algebra",
+        "dot-product"
+      ]
+    },
+    {
+      "id": "unlim-M05-q007",
+      "qNumber": 7,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For vectors $\\vec{a}=(2,3)$ and $\\vec{b}=(2,1)$ with $a_1=2$, $a_2=3$, $b_1=2$, $b_2=1$, the dot product $\\vec{a}\\cdot\\vec{b}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$7$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-7$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vector_dot (seed=20600)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "vector-algebra",
+        "dot-product"
+      ]
+    },
+    {
+      "id": "unlim-M05-q008",
+      "qNumber": 8,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For vectors $\\vec{a}=(3,1)$ and $\\vec{b}=(2,2)$ with $a_1=3$, $a_2=1$, $b_1=2$, $b_2=2$, the dot product $\\vec{a}\\cdot\\vec{b}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$7$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$9$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vector_dot (seed=20700)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "vector-algebra",
+        "dot-product"
+      ]
+    },
+    {
+      "id": "unlim-M05-q009",
+      "qNumber": 9,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For vectors $\\vec{a}=(1,2)$ and $\\vec{b}=(1,3)$ with $a_1=1$, $a_2=2$, $b_1=1$, $b_2=3$, the dot product $\\vec{a}\\cdot\\vec{b}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$7$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-5$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-7$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vector_dot (seed=20800)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "vector-algebra",
+        "dot-product"
+      ]
+    },
+    {
+      "id": "unlim-M05-q010",
+      "qNumber": 10,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For vectors $\\vec{a}=(1,1)$ and $\\vec{b}=(2,1)$ with $a_1=1$, $a_2=1$, $b_1=2$, $b_2=1$, the dot product $\\vec{a}\\cdot\\vec{b}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$2$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vector_dot (seed=20900)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "vector-algebra",
+        "dot-product"
+      ]
+    },
+    {
+      "id": "unlim-M05-q011",
+      "qNumber": 11,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For vectors $\\vec{a}=(1,1)$ and $\\vec{b}=(1,3)$ with $a_1=1$, $a_2=1$, $b_1=1$, $b_2=3$, the magnitude $|\\vec{a}\\times\\vec{b}|$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$3$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vector_cross_mag (seed=21000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "vector-algebra",
+        "cross-product"
+      ]
+    },
+    {
+      "id": "unlim-M05-q012",
+      "qNumber": 12,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For vectors $\\vec{a}=(3,1)$ and $\\vec{b}=(1,3)$ with $a_1=3$, $a_2=1$, $b_1=1$, $b_2=3$, the magnitude $|\\vec{a}\\times\\vec{b}|$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$9$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$7$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$10$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vector_cross_mag (seed=21100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "vector-algebra",
+        "cross-product"
+      ]
+    },
+    {
+      "id": "unlim-M05-q013",
+      "qNumber": 13,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For vectors $\\vec{a}=(3,1)$ and $\\vec{b}=(2,2)$ with $a_1=3$, $a_2=1$, $b_1=2$, $b_2=2$, the magnitude $|\\vec{a}\\times\\vec{b}|$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$3$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vector_cross_mag (seed=21200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "vector-algebra",
+        "cross-product"
+      ]
+    },
+    {
+      "id": "unlim-M05-q014",
+      "qNumber": 14,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For vectors $\\vec{a}=(2,2)$ and $\\vec{b}=(1,4)$ with $a_1=2$, $a_2=2$, $b_1=1$, $b_2=4$, the magnitude $|\\vec{a}\\times\\vec{b}|$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$7$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$5$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vector_cross_mag (seed=21300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "vector-algebra",
+        "cross-product"
+      ]
+    },
+    {
+      "id": "unlim-M05-q015",
+      "qNumber": 15,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For vectors $\\vec{a}=(1,2)$ and $\\vec{b}=(1,2)$ with $a_1=1$, $a_2=2$, $b_1=1$, $b_2=2$, the magnitude $|\\vec{a}\\times\\vec{b}|$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$0$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-1$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$1$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vector_cross_mag (seed=21400)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "vector-algebra",
+        "cross-product"
+      ]
+    },
+    {
+      "id": "unlim-M05-q016",
+      "qNumber": 16,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For vectors $\\vec{a}=(2,2)$ and $\\vec{b}=(2,3)$ with $a_1=2$, $a_2=2$, $b_1=2$, $b_2=3$, the magnitude $|\\vec{a}\\times\\vec{b}|$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$1$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vector_cross_mag (seed=21501)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "vector-algebra",
+        "cross-product"
+      ]
+    },
+    {
+      "id": "unlim-M05-q017",
+      "qNumber": 17,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For vectors $\\vec{a}=(2,1)$ and $\\vec{b}=(1,3)$ with $a_1=2$, $a_2=1$, $b_1=1$, $b_2=3$, the magnitude $|\\vec{a}\\times\\vec{b}|$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$7$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vector_cross_mag (seed=21601)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "vector-algebra",
+        "cross-product"
+      ]
+    },
+    {
+      "id": "unlim-M05-q018",
+      "qNumber": 18,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For vectors $\\vec{a}=(1,1)$ and $\\vec{b}=(1,4)$ with $a_1=1$, $a_2=1$, $b_1=1$, $b_2=4$, the magnitude $|\\vec{a}\\times\\vec{b}|$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$5$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vector_cross_mag (seed=21700)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "vector-algebra",
+        "cross-product"
+      ]
+    },
+    {
+      "id": "unlim-M05-q019",
+      "qNumber": 19,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For vectors $\\vec{a}=(3,2)$ and $\\vec{b}=(2,2)$ with $a_1=3$, $a_2=2$, $b_1=2$, $b_2=2$, the magnitude $|\\vec{a}\\times\\vec{b}|$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$2$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vector_cross_mag (seed=21800)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "vector-algebra",
+        "cross-product"
+      ]
+    },
+    {
+      "id": "unlim-M05-q020",
+      "qNumber": 20,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For vectors $\\vec{a}=(2,2)$ and $\\vec{b}=(2,4)$ with $a_1=2$, $a_2=2$, $b_1=2$, $b_2=4$, the magnitude $|\\vec{a}\\times\\vec{b}|$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vector_cross_mag (seed=21900)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "vector-algebra",
+        "cross-product"
+      ]
+    },
+    {
+      "id": "unlim-M05-q021",
+      "qNumber": 21,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The magnitude of the vector $\\vec{a}=(20,21)$ with $a_1=20$, $a_2=21$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$21$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$30$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$29$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vector_magnitude (seed=22000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "vector-algebra",
+        "magnitude"
+      ]
+    },
+    {
+      "id": "unlim-M05-q022",
+      "qNumber": 22,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The magnitude of the vector $\\vec{a}=(15,20)$ with $a_1=15$, $a_2=20$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$25$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$15$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$26$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vector_magnitude (seed=22100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "vector-algebra",
+        "magnitude"
+      ]
+    },
+    {
+      "id": "unlim-M05-q023",
+      "qNumber": 23,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The magnitude of the vector $\\vec{a}=(9,40)$ with $a_1=9$, $a_2=40$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$42$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$41$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$9$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$40$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vector_magnitude (seed=22202)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "vector-algebra",
+        "magnitude"
+      ]
+    },
+    {
+      "id": "unlim-M05-q024",
+      "qNumber": 24,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The magnitude of the vector $\\vec{a}=(12,16)$ with $a_1=12$, $a_2=16$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$16$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$21$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$12$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vector_magnitude (seed=22300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "vector-algebra",
+        "magnitude"
+      ]
+    },
+    {
+      "id": "unlim-M05-q025",
+      "qNumber": 25,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The magnitude of the vector $\\vec{a}=(6,8)$ with $a_1=6$, $a_2=8$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$11$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vector_magnitude (seed=22401)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "vector-algebra",
+        "magnitude"
+      ]
+    },
+    {
+      "id": "unlim-M05-q026",
+      "qNumber": 26,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The magnitude of the vector $\\vec{a}=(10,24)$ with $a_1=10$, $a_2=24$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$27$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$24$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$26$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vector_magnitude (seed=22500)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "vector-algebra",
+        "magnitude"
+      ]
+    },
+    {
+      "id": "unlim-M05-q027",
+      "qNumber": 27,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The magnitude of the vector $\\vec{a}=(3,4)$ with $a_1=3$, $a_2=4$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$6$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vector_magnitude (seed=22601)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "vector-algebra",
+        "magnitude"
+      ]
+    },
+    {
+      "id": "unlim-M05-q028",
+      "qNumber": 28,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The magnitude of the vector $\\vec{a}=(9,12)$ with $a_1=9$, $a_2=12$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$9$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$12$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$15$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$16$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vector_magnitude (seed=22703)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "vector-algebra",
+        "magnitude"
+      ]
+    },
+    {
+      "id": "unlim-M05-q029",
+      "qNumber": 29,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The magnitude of the vector $\\vec{a}=(8,15)$ with $a_1=8$, $a_2=15$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$17$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$15$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$18$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$8$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vector_magnitude (seed=22805)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "vector-algebra",
+        "magnitude"
+      ]
+    },
+    {
+      "id": "unlim-M05-q030",
+      "qNumber": 30,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The magnitude of the vector $\\vec{a}=(7,24)$ with $a_1=7$, $a_2=24$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$7$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$24$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$25$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$26$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vector_magnitude (seed=22900)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "vector-algebra",
+        "magnitude"
+      ]
+    },
+    {
+      "id": "unlim-M05-q031",
+      "qNumber": 31,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The scalar projection of $\\vec{a}=(1,1)$ on $\\vec{b}=(5,12)$ with $a_1=1$, $a_2=1$, $b_1=5$, $b_2=12$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$17$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{17}{13}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$- \\frac{17}{13}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vector_projection (seed=23000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "vector-algebra",
+        "projection"
+      ]
+    },
+    {
+      "id": "unlim-M05-q032",
+      "qNumber": 32,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The scalar projection of $\\vec{a}=(2,2)$ on $\\vec{b}=(3,4)$ with $a_1=2$, $a_2=2$, $b_1=3$, $b_2=4$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$- \\frac{14}{5}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$14$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{14}{5}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vector_projection (seed=23100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "vector-algebra",
+        "projection"
+      ]
+    },
+    {
+      "id": "unlim-M05-q033",
+      "qNumber": 33,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The scalar projection of $\\vec{a}=(3,2)$ on $\\vec{b}=(6,8)$ with $a_1=3$, $a_2=2$, $b_1=6$, $b_2=8$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$34$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{17}{7}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{17}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$- \\frac{17}{5}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vector_projection (seed=23200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "vector-algebra",
+        "projection"
+      ]
+    },
+    {
+      "id": "unlim-M05-q034",
+      "qNumber": 34,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The scalar projection of $\\vec{a}=(2,1)$ on $\\vec{b}=(6,8)$ with $a_1=2$, $a_2=1$, $b_1=6$, $b_2=8$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-2$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{10}{7}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vector_projection (seed=23300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "vector-algebra",
+        "projection"
+      ]
+    },
+    {
+      "id": "unlim-M05-q035",
+      "qNumber": 35,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The scalar projection of $\\vec{a}=(1,1)$ on $\\vec{b}=(9,12)$ with $a_1=1$, $a_2=1$, $b_1=9$, $b_2=12$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$- \\frac{7}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$21$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{7}{5}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vector_projection (seed=23400)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "vector-algebra",
+        "projection"
+      ]
+    },
+    {
+      "id": "unlim-M05-q036",
+      "qNumber": 36,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The scalar projection of $\\vec{a}=(3,1)$ on $\\vec{b}=(8,15)$ with $a_1=3$, $a_2=1$, $b_1=8$, $b_2=15$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{39}{17}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$39$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$- \\frac{39}{17}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{39}{23}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vector_projection (seed=23501)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "vector-algebra",
+        "projection"
+      ]
+    },
+    {
+      "id": "unlim-M05-q037",
+      "qNumber": 37,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The scalar projection of $\\vec{a}=(3,2)$ on $\\vec{b}=(5,12)$ with $a_1=3$, $a_2=2$, $b_1=5$, $b_2=12$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{39}{17}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-3$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$39$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vector_projection (seed=23600)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "vector-algebra",
+        "projection"
+      ]
+    },
+    {
+      "id": "unlim-M05-q038",
+      "qNumber": 38,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The scalar projection of $\\vec{a}=(2,1)$ on $\\vec{b}=(9,12)$ with $a_1=2$, $a_2=1$, $b_1=9$, $b_2=12$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-2$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$30$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{10}{7}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vector_projection (seed=23700)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "vector-algebra",
+        "projection"
+      ]
+    },
+    {
+      "id": "unlim-M05-q039",
+      "qNumber": 39,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The scalar projection of $\\vec{a}=(1,2)$ on $\\vec{b}=(9,12)$ with $a_1=1$, $a_2=2$, $b_1=9$, $b_2=12$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$- \\frac{11}{5}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{11}{7}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{11}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$33$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vector_projection (seed=23801)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "vector-algebra",
+        "projection"
+      ]
+    },
+    {
+      "id": "unlim-M05-q040",
+      "qNumber": 40,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The scalar projection of $\\vec{a}=(3,1)$ on $\\vec{b}=(9,12)$ with $a_1=3$, $a_2=1$, $b_1=9$, $b_2=12$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$39$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{13}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{13}{7}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$- \\frac{13}{5}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vector_projection (seed=23900)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "vector-algebra",
+        "projection"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1898 @@
+{
+  "setId": "unlimited-M01",
+  "sourceType": "unlimited-unit",
+  "setKind": "unlimited-unit",
+  "title": "Unlimited Unit Practice · Matrices up to Order 3",
+  "subjectIds": [
+    "MATH"
+  ],
+  "unitIds": [
+    "M01"
+  ],
+  "questionCount": 40,
+  "maxTwelfths": 480,
+  "recommendedMinutes": 80,
+  "authoringNote": "Procedurally generated, 100% originally authored, SymPy-verified (40 questions).",
+  "questions": [
+    {
+      "id": "unlim-M01-q001",
+      "qNumber": 1,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For the matrix $\\begin{pmatrix} 3 & 1 \\\\ 1 & 5 \\end{pmatrix}$ with $a=3$, $b=1$, $c=1$, $d=5$, the determinant is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-14$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$16$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$14$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$12$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator matrix_determinant (seed=16000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "matrices",
+        "determinant"
+      ]
+    },
+    {
+      "id": "unlim-M01-q002",
+      "qNumber": 2,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For the matrix $\\begin{pmatrix} 3 & 2 \\\\ 2 & 5 \\end{pmatrix}$ with $a=3$, $b=2$, $c=2$, $d=5$, the determinant is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$9$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$13$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-11$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$11$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator matrix_determinant (seed=16100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "matrices",
+        "determinant"
+      ]
+    },
+    {
+      "id": "unlim-M01-q003",
+      "qNumber": 3,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For the matrix $\\begin{pmatrix} 4 & 1 \\\\ 4 & 2 \\end{pmatrix}$ with $a=4$, $b=1$, $c=4$, $d=2$, the determinant is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator matrix_determinant (seed=16201)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "matrices",
+        "determinant"
+      ]
+    },
+    {
+      "id": "unlim-M01-q004",
+      "qNumber": 4,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For the matrix $\\begin{pmatrix} 3 & 1 \\\\ 4 & 5 \\end{pmatrix}$ with $a=3$, $b=1$, $c=4$, $d=5$, the determinant is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$11$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-11$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$9$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$13$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator matrix_determinant (seed=16300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "matrices",
+        "determinant"
+      ]
+    },
+    {
+      "id": "unlim-M01-q005",
+      "qNumber": 5,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For the matrix $\\begin{pmatrix} 5 & 1 \\\\ 2 & 2 \\end{pmatrix}$ with $a=5$, $b=1$, $c=2$, $d=2$, the determinant is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-8$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$10$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator matrix_determinant (seed=16401)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "matrices",
+        "determinant"
+      ]
+    },
+    {
+      "id": "unlim-M01-q006",
+      "qNumber": 6,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For the matrix $\\begin{pmatrix} 2 & 3 \\\\ 4 & 5 \\end{pmatrix}$ with $a=2$, $b=3$, $c=4$, $d=5$, the determinant is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$0$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator matrix_determinant (seed=16500)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "matrices",
+        "determinant"
+      ]
+    },
+    {
+      "id": "unlim-M01-q007",
+      "qNumber": 7,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For the matrix $\\begin{pmatrix} 4 & 2 \\\\ 4 & 5 \\end{pmatrix}$ with $a=4$, $b=2$, $c=4$, $d=5$, the determinant is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-12$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$14$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$12$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator matrix_determinant (seed=16600)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "matrices",
+        "determinant"
+      ]
+    },
+    {
+      "id": "unlim-M01-q008",
+      "qNumber": 8,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For the matrix $\\begin{pmatrix} 5 & 1 \\\\ 1 & 2 \\end{pmatrix}$ with $a=5$, $b=1$, $c=1$, $d=2$, the determinant is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$11$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$7$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-9$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$9$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator matrix_determinant (seed=16700)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "matrices",
+        "determinant"
+      ]
+    },
+    {
+      "id": "unlim-M01-q009",
+      "qNumber": 9,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For the matrix $\\begin{pmatrix} 5 & 3 \\\\ 4 & 5 \\end{pmatrix}$ with $a=5$, $b=3$, $c=4$, $d=5$, the determinant is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$15$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-13$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$13$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$11$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator matrix_determinant (seed=16800)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "matrices",
+        "determinant"
+      ]
+    },
+    {
+      "id": "unlim-M01-q010",
+      "qNumber": 10,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For the matrix $\\begin{pmatrix} 5 & 1 \\\\ 1 & 5 \\end{pmatrix}$ with $a=5$, $b=1$, $c=1$, $d=5$, the determinant is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$22$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-24$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$26$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$24$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator matrix_determinant (seed=16900)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "matrices",
+        "determinant"
+      ]
+    },
+    {
+      "id": "unlim-M01-q011",
+      "qNumber": 11,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $A=\\begin{pmatrix} 2 & 2 \\\\ 3 & 1 \\end{pmatrix}$ and $B=\\begin{pmatrix} 2 & 3 \\\\ 1 & 3 \\end{pmatrix}$ with $a=2$, $b=2$, $c=3$, $d=1$, $e=2$, $f=3$, $g=1$, $h=3$, the $(1,1)$ entry of $AB$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$7$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$5$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator matrix_product_entry (seed=17000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "matrices",
+        "multiplication"
+      ]
+    },
+    {
+      "id": "unlim-M01-q012",
+      "qNumber": 12,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $A=\\begin{pmatrix} 1 & 2 \\\\ 2 & 1 \\end{pmatrix}$ and $B=\\begin{pmatrix} 2 & 2 \\\\ 2 & 2 \\end{pmatrix}$ with $a=1$, $b=2$, $c=2$, $d=1$, $e=2$, $f=2$, $g=2$, $h=2$, the $(1,1)$ entry of $AB$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$7$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$6$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator matrix_product_entry (seed=17100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "matrices",
+        "multiplication"
+      ]
+    },
+    {
+      "id": "unlim-M01-q013",
+      "qNumber": 13,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $A=\\begin{pmatrix} 2 & 1 \\\\ 1 & 1 \\end{pmatrix}$ and $B=\\begin{pmatrix} 2 & 2 \\\\ 1 & 1 \\end{pmatrix}$ with $a=2$, $b=1$, $c=1$, $d=1$, $e=2$, $f=2$, $g=1$, $h=1$, the $(1,1)$ entry of $AB$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$7$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$5$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator matrix_product_entry (seed=17200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "matrices",
+        "multiplication"
+      ]
+    },
+    {
+      "id": "unlim-M01-q014",
+      "qNumber": 14,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $A=\\begin{pmatrix} 3 & 2 \\\\ 3 & 2 \\end{pmatrix}$ and $B=\\begin{pmatrix} 1 & 1 \\\\ 1 & 3 \\end{pmatrix}$ with $a=3$, $b=2$, $c=3$, $d=2$, $e=1$, $f=1$, $g=1$, $h=3$, the $(1,1)$ entry of $AB$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$7$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$5$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator matrix_product_entry (seed=17300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "matrices",
+        "multiplication"
+      ]
+    },
+    {
+      "id": "unlim-M01-q015",
+      "qNumber": 15,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $A=\\begin{pmatrix} 3 & 2 \\\\ 1 & 2 \\end{pmatrix}$ and $B=\\begin{pmatrix} 1 & 1 \\\\ 2 & 1 \\end{pmatrix}$ with $a=3$, $b=2$, $c=1$, $d=2$, $e=1$, $f=1$, $g=2$, $h=1$, the $(1,1)$ entry of $AB$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$9$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$7$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator matrix_product_entry (seed=17400)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "matrices",
+        "multiplication"
+      ]
+    },
+    {
+      "id": "unlim-M01-q016",
+      "qNumber": 16,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $A=\\begin{pmatrix} 2 & 1 \\\\ 1 & 1 \\end{pmatrix}$ and $B=\\begin{pmatrix} 2 & 1 \\\\ 1 & 3 \\end{pmatrix}$ with $a=2$, $b=1$, $c=1$, $d=1$, $e=2$, $f=1$, $g=1$, $h=3$, the $(1,1)$ entry of $AB$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$7$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator matrix_product_entry (seed=17500)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "matrices",
+        "multiplication"
+      ]
+    },
+    {
+      "id": "unlim-M01-q017",
+      "qNumber": 17,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $A=\\begin{pmatrix} 3 & 2 \\\\ 1 & 2 \\end{pmatrix}$ and $B=\\begin{pmatrix} 1 & 1 \\\\ 1 & 1 \\end{pmatrix}$ with $a=3$, $b=2$, $c=1$, $d=2$, $e=1$, $f=1$, $g=1$, $h=1$, the $(1,1)$ entry of $AB$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$7$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$6$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator matrix_product_entry (seed=17600)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "matrices",
+        "multiplication"
+      ]
+    },
+    {
+      "id": "unlim-M01-q018",
+      "qNumber": 18,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $A=\\begin{pmatrix} 3 & 1 \\\\ 3 & 2 \\end{pmatrix}$ and $B=\\begin{pmatrix} 2 & 3 \\\\ 2 & 1 \\end{pmatrix}$ with $a=3$, $b=1$, $c=3$, $d=2$, $e=2$, $f=3$, $g=2$, $h=1$, the $(1,1)$ entry of $AB$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$9$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$12$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator matrix_product_entry (seed=17700)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "matrices",
+        "multiplication"
+      ]
+    },
+    {
+      "id": "unlim-M01-q019",
+      "qNumber": 19,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $A=\\begin{pmatrix} 2 & 1 \\\\ 2 & 2 \\end{pmatrix}$ and $B=\\begin{pmatrix} 2 & 3 \\\\ 1 & 3 \\end{pmatrix}$ with $a=2$, $b=1$, $c=2$, $d=2$, $e=2$, $f=3$, $g=1$, $h=3$, the $(1,1)$ entry of $AB$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$7$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$6$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator matrix_product_entry (seed=17800)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "matrices",
+        "multiplication"
+      ]
+    },
+    {
+      "id": "unlim-M01-q020",
+      "qNumber": 20,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $A=\\begin{pmatrix} 1 & 1 \\\\ 3 & 2 \\end{pmatrix}$ and $B=\\begin{pmatrix} 2 & 3 \\\\ 2 & 2 \\end{pmatrix}$ with $a=1$, $b=1$, $c=3$, $d=2$, $e=2$, $f=3$, $g=2$, $h=2$, the $(1,1)$ entry of $AB$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$5$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator matrix_product_entry (seed=17900)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "matrices",
+        "multiplication"
+      ]
+    },
+    {
+      "id": "unlim-M01-q021",
+      "qNumber": 21,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $A=\\begin{pmatrix} 3 & 1 \\\\ 1 & 3 \\end{pmatrix}$ with $a=3$, $b=1$, $c=1$, $d=3$, the $(1,1)$ element of $A^-1$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{11}{8}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{3}{8}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{7}{8}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$- \\frac{1}{8}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator matrix_inverse_element (seed=18000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "matrices",
+        "inverse"
+      ]
+    },
+    {
+      "id": "unlim-M01-q022",
+      "qNumber": 22,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $A=\\begin{pmatrix} 4 & 2 \\\\ 2 & 5 \\end{pmatrix}$ with $a=4$, $b=2$, $c=2$, $d=5$, the $(1,1)$ element of $A^-1$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{21}{16}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$- \\frac{3}{16}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{13}{16}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{5}{16}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator matrix_inverse_element (seed=18100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "matrices",
+        "inverse"
+      ]
+    },
+    {
+      "id": "unlim-M01-q023",
+      "qNumber": 23,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $A=\\begin{pmatrix} 3 & 2 \\\\ 2 & 3 \\end{pmatrix}$ with $a=3$, $b=2$, $c=2$, $d=3$, the $(1,1)$ element of $A^-1$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{10}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{3}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{8}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{11}{10}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator matrix_inverse_element (seed=18200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "matrices",
+        "inverse"
+      ]
+    },
+    {
+      "id": "unlim-M01-q024",
+      "qNumber": 24,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $A=\\begin{pmatrix} 2 & 1 \\\\ 2 & 3 \\end{pmatrix}$ with $a=2$, $b=1$, $c=2$, $d=3$, the $(1,1)$ element of $A^-1$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{5}{4}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{4}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{3}{4}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{7}{4}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator matrix_inverse_element (seed=18300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "matrices",
+        "inverse"
+      ]
+    },
+    {
+      "id": "unlim-M01-q025",
+      "qNumber": 25,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $A=\\begin{pmatrix} 3 & 2 \\\\ 2 & 5 \\end{pmatrix}$ with $a=3$, $b=2$, $c=2$, $d=5$, the $(1,1)$ element of $A^-1$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{21}{22}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{16}{11}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{5}{11}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$- \\frac{1}{22}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator matrix_inverse_element (seed=18400)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "matrices",
+        "inverse"
+      ]
+    },
+    {
+      "id": "unlim-M01-q026",
+      "qNumber": 26,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $A=\\begin{pmatrix} 2 & 2 \\\\ 1 & 4 \\end{pmatrix}$ with $a=2$, $b=2$, $c=1$, $d=4$, the $(1,1)$ element of $A^-1$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{2}{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{6}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{7}{6}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{5}{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator matrix_inverse_element (seed=18500)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "matrices",
+        "inverse"
+      ]
+    },
+    {
+      "id": "unlim-M01-q027",
+      "qNumber": 27,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $A=\\begin{pmatrix} 4 & 1 \\\\ 2 & 4 \\end{pmatrix}$ with $a=4$, $b=1$, $c=2$, $d=4$, the $(1,1)$ element of $A^-1$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{9}{7}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$- \\frac{3}{14}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{2}{7}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{11}{14}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator matrix_inverse_element (seed=18600)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "matrices",
+        "inverse"
+      ]
+    },
+    {
+      "id": "unlim-M01-q028",
+      "qNumber": 28,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $A=\\begin{pmatrix} 3 & 1 \\\\ 1 & 4 \\end{pmatrix}$ with $a=3$, $b=1$, $c=1$, $d=4$, the $(1,1)$ element of $A^-1$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{19}{22}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{4}{11}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{15}{11}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$- \\frac{3}{22}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator matrix_inverse_element (seed=18700)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "matrices",
+        "inverse"
+      ]
+    },
+    {
+      "id": "unlim-M01-q029",
+      "qNumber": 29,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $A=\\begin{pmatrix} 3 & 1 \\\\ 2 & 4 \\end{pmatrix}$ with $a=3$, $b=1$, $c=2$, $d=4$, the $(1,1)$ element of $A^-1$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{7}{5}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{2}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$- \\frac{1}{10}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{9}{10}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator matrix_inverse_element (seed=18800)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "matrices",
+        "inverse"
+      ]
+    },
+    {
+      "id": "unlim-M01-q030",
+      "qNumber": 30,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $A=\\begin{pmatrix} 2 & 2 \\\\ 1 & 3 \\end{pmatrix}$ with $a=2$, $b=2$, $c=1$, $d=3$, the $(1,1)$ element of $A^-1$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{3}{4}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{4}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{5}{4}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{7}{4}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator matrix_inverse_element (seed=18902)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "matrices",
+        "inverse"
+      ]
+    },
+    {
+      "id": "unlim-M01-q031",
+      "qNumber": 31,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $A=\\begin{pmatrix} 2 & 1 \\\\ 1 & 3 \\end{pmatrix}$ with $a=2$, $b=1$, $c=1$, $d=3$, the $(1,2)$ element of the adjugate of $A$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$0$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-1$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-2$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator matrix_adjugate_element (seed=19000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "matrices",
+        "adjugate"
+      ]
+    },
+    {
+      "id": "unlim-M01-q032",
+      "qNumber": 32,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $A=\\begin{pmatrix} 4 & 3 \\\\ 1 & 4 \\end{pmatrix}$ with $a=4$, $b=3$, $c=1$, $d=4$, the $(1,2)$ element of the adjugate of $A$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-1$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-3$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator matrix_adjugate_element (seed=19100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "matrices",
+        "adjugate"
+      ]
+    },
+    {
+      "id": "unlim-M01-q033",
+      "qNumber": 33,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $A=\\begin{pmatrix} 2 & 2 \\\\ 1 & 4 \\end{pmatrix}$ with $a=2$, $b=2$, $c=1$, $d=4$, the $(1,2)$ element of the adjugate of $A$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-1$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$0$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-3$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator matrix_adjugate_element (seed=19200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "matrices",
+        "adjugate"
+      ]
+    },
+    {
+      "id": "unlim-M01-q034",
+      "qNumber": 34,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $A=\\begin{pmatrix} 3 & 2 \\\\ 2 & 3 \\end{pmatrix}$ with $a=3$, $b=2$, $c=2$, $d=3$, the $(1,2)$ element of the adjugate of $A$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-3$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-1$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$0$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-2$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator matrix_adjugate_element (seed=19300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "matrices",
+        "adjugate"
+      ]
+    },
+    {
+      "id": "unlim-M01-q035",
+      "qNumber": 35,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $A=\\begin{pmatrix} 3 & 2 \\\\ 2 & 5 \\end{pmatrix}$ with $a=3$, $b=2$, $c=2$, $d=5$, the $(1,2)$ element of the adjugate of $A$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-3$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-1$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$0$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator matrix_adjugate_element (seed=19400)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "matrices",
+        "adjugate"
+      ]
+    },
+    {
+      "id": "unlim-M01-q036",
+      "qNumber": 36,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $A=\\begin{pmatrix} 2 & 3 \\\\ 2 & 5 \\end{pmatrix}$ with $a=2$, $b=3$, $c=2$, $d=5$, the $(1,2)$ element of the adjugate of $A$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-3$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-2$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$3$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator matrix_adjugate_element (seed=19500)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "matrices",
+        "adjugate"
+      ]
+    },
+    {
+      "id": "unlim-M01-q037",
+      "qNumber": 37,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $A=\\begin{pmatrix} 4 & 1 \\\\ 2 & 5 \\end{pmatrix}$ with $a=4$, $b=1$, $c=2$, $d=5$, the $(1,2)$ element of the adjugate of $A$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-2$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-1$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator matrix_adjugate_element (seed=19600)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "matrices",
+        "adjugate"
+      ]
+    },
+    {
+      "id": "unlim-M01-q038",
+      "qNumber": 38,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $A=\\begin{pmatrix} 2 & 1 \\\\ 1 & 5 \\end{pmatrix}$ with $a=2$, $b=1$, $c=1$, $d=5$, the $(1,2)$ element of the adjugate of $A$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$0$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-1$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator matrix_adjugate_element (seed=19700)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "matrices",
+        "adjugate"
+      ]
+    },
+    {
+      "id": "unlim-M01-q039",
+      "qNumber": 39,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $A=\\begin{pmatrix} 2 & 3 \\\\ 1 & 4 \\end{pmatrix}$ with $a=2$, $b=3$, $c=1$, $d=4$, the $(1,2)$ element of the adjugate of $A$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-1$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-3$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator matrix_adjugate_element (seed=19800)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "matrices",
+        "adjugate"
+      ]
+    },
+    {
+      "id": "unlim-M01-q040",
+      "qNumber": 40,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $A=\\begin{pmatrix} 4 & 2 \\\\ 2 & 3 \\end{pmatrix}$ with $a=4$, $b=2$, $c=2$, $d=3$, the $(1,2)$ element of the adjugate of $A$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-1$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-3$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-2$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$0$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator matrix_adjugate_element (seed=19900)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "matrices",
+        "adjugate"
+      ]
+    }
+  ]
+}
