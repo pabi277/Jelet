@@ -247,9 +247,12 @@ produce, not a proven upper or lower bound on its true parameter space.
 
 **Limitations:** the sample covers only seeds 0–49 per generator class. The
 true number of producible distinct items is **at least** this sample and
-**likely larger** — e.g. M01 yields 143 distinct keys at 50 seeds but 352 at
-200 seeds. The sample is a lower-bound-style estimate of generator depth; it
-is **not** an upper bound, and it is not a proof of any capacity claim.
+**likely larger** — the sampled count grows with the seed range. Computed
+in this run: `M01` yields **143** distinct keys at
+50 seeds but **352** at 200 seeds (same unit, same
+counting method). The sample is a lower-bound-style estimate of generator
+depth; it is **not** an upper bound, and it is not a proof of any capacity
+claim.
 
 ### 4c. Theoretical session-draw bounds (upper bounds, not reachable draws)
 
@@ -262,8 +265,13 @@ including draws the client cannot actually reach:
 - **Mixed mode** selects by difficulty strata, so a draw must respect strata
   composition (e.g. M01's mixed 10-Q draw takes from both its easy and medium
   strata — an all-medium subset, counted in C(40,10), is not a reachable draw);
-- **Seeded modes** (Standard, WBJEE-JEE Twist) draw via the seeded PRNG, so the
-  reachable draws are bounded by the finite seed space, not by all C(N,B) subsets;
+- **Randomness differs by mode** (`assets/js/views/practice.js`,
+  `assets/js/core/stats.js`): **Twist and Mixed** draw with the local seeded
+  PRNG (`mulberry32`, wall-clock-derived seed), so their reachable draws are
+  bounded by the finite seed space; **Standard** draws via
+  `samplePracticeQuestions`, which defaults to `Math.random` (non-seeded), so its
+  reachable draws are not bounded by any fixed seed space at all — in every mode
+  the reachable draws remain a subset of the C(N,B)/P(N,B) bounds;
 - **When B > N**, C(N,B) and P(N,B) are **mathematically 0** — no B-subset of an
   N-element set exists. The client **clamps** to the full N-question bank (one
   possible clamped composition), so the *clamped* draw count is 1, not C(N,B).

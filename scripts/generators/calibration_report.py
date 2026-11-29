@@ -185,6 +185,35 @@ def compute_generator_capacity(max_seeds=CAPACITY_SEEDS):
     return capacity
 
 
+def compute_seed_sensitivity(unit_id="M01", seed_ranges=(CAPACITY_SEEDS, 200)):
+    """Sampled item counts for one unit at two seed ranges. Shows how the
+    sampled metric grows with the seed range — evidence that Section 4b is an
+    estimate, not an exhaustive capacity. Returns [count_at_seeds_a,
+    count_at_seeds_b], or None if sympy/generators are unavailable."""
+    try:
+        sys.path.insert(0, os.path.join(ROOT, "scripts"))
+        from generators.registry import REGISTRY
+        from generators.bank_builder import _make_with_seed
+    except Exception:
+        return None
+    classes = [cls for (cls, _tpl) in REGISTRY if cls.unit_id == unit_id]
+    out = []
+    for n_seeds in seed_ranges:
+        seen = set()
+        for cls in classes:
+            for seed in range(n_seeds):
+                try:
+                    cand = _make_with_seed(cls, seed)
+                except Exception:
+                    continue
+                opts = tuple(sorted(o.get("latex", "") for o in cand.get("options", [])))
+                key = (cand.get("stem", ""), opts)
+                if key not in seen:
+                    seen.add(key)
+        out.append(len(seen))
+    return out
+
+
 def comb_or_none(n, k):
     """C(n,k); 0 when k > n (mathematically no k-subset exists)."""
     if k > n:
@@ -203,7 +232,10 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--check", action="store_true",
                     help="verify CALIBRATION_REPORT.md matches regenerated output")
+    ap.add_argument("--report", default=REPORT,
+                    help="override the report path (used by tests for isolated fixtures)")
     args = ap.parse_args()
+    report_path = args.report
 
     repo_counts, repo_mismatches = compute_repo_counts()
     bank_stats = compute_bank_stats()
@@ -390,11 +422,22 @@ def main():
             w(f"| {uid} | {b['size']} | {cap:,} | {'✅' if cap >= b['size'] else '⚠️'} |")
         w(f"| **Total** | **{total_unlimited:,}** | **{cap_total:,}** | |")
         w("")
-        w("**Limitations:** the sample covers only seeds 0–49 per generator class. The")
-        w("true number of producible distinct items is **at least** this sample and")
-        w("**likely larger** — e.g. M01 yields 143 distinct keys at 50 seeds but 352 at")
-        w("200 seeds. The sample is a lower-bound-style estimate of generator depth; it")
-        w("is **not** an upper bound, and it is not a proof of any capacity claim.")
+        sens = compute_seed_sensitivity()
+        if sens:
+            w("**Limitations:** the sample covers only seeds 0–49 per generator class. The")
+            w("true number of producible distinct items is **at least** this sample and")
+            w("**likely larger** — the sampled count grows with the seed range. Computed")
+            w(f"in this run: `M01` yields **{sens[0]:,}** distinct keys at")
+            w(f"{CAPACITY_SEEDS} seeds but **{sens[1]:,}** at 200 seeds (same unit, same")
+            w("counting method). The sample is a lower-bound-style estimate of generator")
+            w("depth; it is **not** an upper bound, and it is not a proof of any capacity")
+            w("claim.")
+        else:
+            w("**Limitations:** the sample covers only seeds 0–49 per generator class. The")
+            w("true number of producible distinct items is **at least** this sample and")
+            w("**likely larger** — the sampled count grows with the seed range. The sample")
+            w("is a lower-bound-style estimate of generator depth; it is **not** an upper")
+            w("bound, and it is not a proof of any capacity claim.")
     else:
         w("_Generator capacity requires a sympy-enabled interpreter to run")
         w("`scripts/generators/calibration_report.py`. Re-run with the venv to populate")
@@ -412,8 +455,13 @@ def main():
     w("- **Mixed mode** selects by difficulty strata, so a draw must respect strata")
     w("  composition (e.g. M01's mixed 10-Q draw takes from both its easy and medium")
     w("  strata — an all-medium subset, counted in C(40,10), is not a reachable draw);")
-    w("- **Seeded modes** (Standard, WBJEE-JEE Twist) draw via the seeded PRNG, so the")
-    w("  reachable draws are bounded by the finite seed space, not by all C(N,B) subsets;")
+    w("- **Randomness differs by mode** (`assets/js/views/practice.js`,")
+    w("  `assets/js/core/stats.js`): **Twist and Mixed** draw with the local seeded")
+    w("  PRNG (`mulberry32`, wall-clock-derived seed), so their reachable draws are")
+    w("  bounded by the finite seed space; **Standard** draws via")
+    w("  `samplePracticeQuestions`, which defaults to `Math.random` (non-seeded), so its")
+    w("  reachable draws are not bounded by any fixed seed space at all — in every mode")
+    w("  the reachable draws remain a subset of the C(N,B)/P(N,B) bounds;")
     w("- **When B > N**, C(N,B) and P(N,B) are **mathematically 0** — no B-subset of an")
     w("  N-element set exists. The client **clamps** to the full N-question bank (one")
     w("  possible clamped composition), so the *clamped* draw count is 1, not C(N,B).")
@@ -493,23 +541,23 @@ def main():
     output = "\n".join(L) + "\n"
 
     if args.check:
-        if os.path.exists(REPORT):
-            with open(REPORT, encoding="utf-8") as fh:
+        if os.path.exists(report_path):
+            with open(report_path, encoding="utf-8") as fh:
                 existing = fh.read()
             if existing == output:
-                print(f"[ok] {REPORT} is in sync with calibration_report.py output")
+                print(f"[ok] {report_path} is in sync with calibration_report.py output")
                 return 0
             else:
-                print(f"[FAIL] {REPORT} is stale — regenerate it")
+                print(f"[FAIL] {report_path} is stale — regenerate it")
                 return 1
         else:
-            print(f"[FAIL] {REPORT} does not exist")
+            print(f"[FAIL] {report_path} does not exist")
             return 1
 
-    with open(REPORT, "w", encoding="utf-8") as fh:
+    with open(report_path, "w", encoding="utf-8") as fh:
         fh.write(output)
 
-    print(f"[ok] wrote {REPORT}")
+    print(f"[ok] wrote {report_path}")
     print(f"     matrix_total={total_matrix:,} repo={total_repo} unlimited={total_unlimited}")
     print(f"     after_full={total_after_matrix:,} after_repo={total_after_repo:,}")
     print(f"     scarce_units={len(SCARCE_UNITS)} all_ge_40={all_meet}")

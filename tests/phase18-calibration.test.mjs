@@ -7,15 +7,20 @@
  *      committed `docs/phases/phase-18/CALIBRATION_REPORT.md` matches the
  *      regenerated output (automated freshness gate, not just a manual command).
  *   2. BEHAVIORAL negative test: a tampered report makes `--check` exit 1.
+ *      The tamper runs against an ISOLATED temp fixture (via `--report PATH`);
+ *      the working report is never written or restored.
  *
- * The Python gate needs `sympy`. The test locates a sympy-capable interpreter
- * (system `python3`, then common venv paths) and skips when none is available.
+ * The Python gate needs `sympy`. Unlike a silent skip, this test FAILS (exit
+ * 1) when no sympy-capable interpreter is found — the freshness gate cannot
+ * silently pass. The interpreter is discovered from system `python3` or
+ * `JELET_PYTHON` / common venv paths.
  */
 
 import test from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
+import os from "node:os";
 import { spawnSync } from "node:child_process";
 
 const ROOT = process.cwd();
@@ -38,12 +43,13 @@ function findSympyPython() {
 }
 
 const PY = findSympyPython();
-const HAS_PY = PY !== null;
 
 /* ------------------------------------------------------------------ *
  * 1. Freshness gate (must pass on the committed report)
  * ------------------------------------------------------------------ */
-test("calibration_report.py --check passes on the committed report", { skip: !HAS_PY }, () => {
+test("calibration_report.py --check passes on the committed report", () => {
+  assert.ok(PY, "sympy-capable interpreter required for the calibration freshness gate; " +
+    "install sympy or set JELET_PYTHON (e.g. /tmp/pyq_work/venv/bin/python)");
   const r = spawnSync(PY, ["scripts/generators/calibration_report.py", "--check"], {
     cwd: ROOT,
     encoding: "utf8",
@@ -53,20 +59,26 @@ test("calibration_report.py --check passes on the committed report", { skip: !HA
 });
 
 /* ------------------------------------------------------------------ *
- * 2. Behavioral negative test: tampered report must fail --check
+ * 2. Behavioral negative test: tampered fixture must fail --check
+ *    Runs against an isolated temp copy — the working report is untouched.
  * ------------------------------------------------------------------ */
-test("calibration_report.py --check catches a tampered report", { skip: !HAS_PY }, () => {
-  const original = fs.readFileSync(REPORT, "utf8");
+test("calibration_report.py --check catches a tampered report (isolated fixture)", () => {
+  assert.ok(PY, "sympy-capable interpreter required for the calibration freshness gate; " +
+    "install sympy or set JELET_PYTHON (e.g. /tmp/pyq_work/venv/bin/python)");
+  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "jelet-cal-"));
+  const fixture = path.join(tmp, "CALIBRATION_REPORT.md");
   try {
-    // Tamper: insert a stray marker line that the generator never produces.
-    fs.writeFileSync(REPORT, original + "\n<!-- tampered by phase18 test -->\n");
-    const r = spawnSync(PY, ["scripts/generators/calibration_report.py", "--check"], {
-      cwd: ROOT,
-      encoding: "utf8",
-    });
-    assert.equal(r.status, 1, `expected --check to fail on tampered report:\n${r.stdout}\n${r.stderr}`);
+    // Start from the committed report so the only difference is the tamper.
+    fs.copyFileSync(REPORT, fixture);
+    // Tamper: append a marker the generator never produces.
+    fs.writeFileSync(fixture, fs.readFileSync(fixture, "utf8") +
+      "\n<!-- tampered by phase18 test -->\n");
+    const r = spawnSync(PY, [
+      "scripts/generators/calibration_report.py", "--check", "--report", fixture,
+    ], { cwd: ROOT, encoding: "utf8" });
+    assert.equal(r.status, 1, `expected --check to fail on tampered fixture:\n${r.stdout}\n${r.stderr}`);
     assert.match(r.stdout, /\[FAIL\] .* is stale — regenerate it/);
   } finally {
-    fs.writeFileSync(REPORT, original); // always restore
+    fs.rmSync(tmp, { recursive: true, force: true }); // isolated fixture only
   }
 });

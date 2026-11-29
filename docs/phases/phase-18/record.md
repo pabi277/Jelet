@@ -16,14 +16,18 @@ source columns) is encoded verbatim from the authoritative Drive source
 - **`scripts/generators/calibration_report.py`** — reads the actual emitted banks
   (`_data/papers/*.json`, `_data/units/*.json`, `_data/practice-sets/unlimited-*.json`),
   the embedded 42-row matrix, the Phase 15 generator registry (for the sampled
-  item metric) and writes the full calibration report. Deterministic: re-running
-  produces byte-identical output. `--check` verifies the committed report matches
-  the regenerated output. **Requires a sympy-enabled interpreter** — the script
-  exits 1 with a clear message without sympy (consistent with `verify_bank.py`).
+  item metric and the seed-sensitivity illustration) and writes the full
+  calibration report. Deterministic: re-running produces byte-identical output.
+  `--check` verifies the committed report matches the regenerated output;
+  `--report PATH` overrides the report path (used by tests for isolated fixtures).
+  **Requires a sympy-enabled interpreter** — the script exits 1 with a clear
+  message without sympy (consistent with `verify_bank.py`).
 - **`tests/phase18-calibration.test.mjs`** — automated freshness gate: asserts
   `calibration_report.py --check` passes on the committed report, and that a
-  tampered report makes it fail (behavioral negative test, report restored in
-  `finally`). Added to the DEPLOY.md CI gate list.
+  tampered report makes it fail. The tamper test operates on an **isolated temp
+  fixture** (`--report`), never writing to the working report. The tests **fail
+  hard** (exit 1) when no sympy-capable interpreter is found — the freshness
+  gate cannot silently pass. Added to the DEPLOY.md CI gate list.
 
 ## Report contents
 1. **Goal** — the 6 units strictly under the ≥40 floor in the 9,356 combined
@@ -46,14 +50,15 @@ source columns) is encoded verbatim from the authoritative Drive source
    - **4b** **sampled** generator item count per unit — distinct
      `(stemLatex, sorted_options)` keys found at seeds 0–49 per generator class.
      Labelled explicitly as a **sample-based estimate, not an exhaustive
-     capacity** — not an upper bound; larger seed ranges yield more items
-     (e.g. M01: 143 at 50 seeds, 352 at 200);
+     capacity** — not an upper bound; the seed-sensitivity illustration (M01 at
+     50 vs 200 seeds) is **computed in-run**, not hard-coded;
    - **4c** **theoretical session-draw upper bounds** — C(N,B)/P(N,B) for B ∈
      {10,20,30,50}, explicitly labelled as unrestricted combinatorial bounds,
-     NOT reachable draw counts (Mixed mode's strata constraints and seeded
-     modes' finite seed space make reachable draws a subset). B>N handled
-     accurately: C(N,B)=0 mathematically; the client clamps to the full N-question
-     bank (one clamped composition).
+     NOT reachable draw counts. Randomness described accurately per mode:
+     **Twist and Mixed** use the local seeded PRNG (`mulberry32`, wall-clock
+     seed); **Standard** uses `samplePracticeQuestions` defaulting to
+     `Math.random` (non-seeded). B>N handled accurately: C(N,B)=0 mathematically;
+     the client clamps to the full N-question bank (one clamped composition).
 5. **Gap-closure table** — target ≥40 verified Qs per unit. **All 42 units
    meet the target.** No unit is under target; no remediation required.
 
@@ -68,8 +73,13 @@ source columns) is encoded verbatim from the authoritative Drive source
 - [x] Twist leverage is honest: sampled generator item count + theoretical
       session-draw bounds, NOT `bank × 2³²`; sampled metric labelled as an
       estimate, bounds labelled as upper bounds (not reachable draws).
-- [x] Candid zero-tier documentation in Section 3 + automated `--check` freshness
-      gate (`tests/phase18-calibration.test.mjs`, DEPLOY.md).
+- [x] Seed-sensitivity figure (M01 50 vs 200 seeds) is computed in-run by
+      `compute_seed_sensitivity()`, not hard-coded.
+- [x] Mode randomness described accurately (Twist/Mixed seeded PRNG; Standard
+      `Math.random`).
+- [x] Candid zero-tier documentation in Section 3 + automated `--check`
+      freshness gate (`tests/phase18-calibration.test.mjs`, DEPLOY.md). The
+      tamper test uses an isolated fixture; tests fail hard without sympy.
 - [x] P09 highlighted per the plan (near-floor watch), distinguished from the
       strictly-below-floor units.
 - [x] Every unit meets the ≥40 verified-Qs target — **42/42 units ✅**. The
@@ -89,9 +99,9 @@ source columns) is encoded verbatim from the authoritative Drive source
 ## Artifacts
 - `docs/phases/phase-18/CALIBRATION_REPORT.md` — the calibration report (deliverable).
 - `scripts/generators/calibration_report.py` — the report generator (reproducible,
-  with `--check` freshness gate; requires sympy).
+  with `--check` / `--report` options; requires sympy).
 - `tests/phase18-calibration.test.mjs` — automated freshness + tamper-detection
-  gate.
+  gate (isolated fixture; fails hard without sympy).
 
 ## Handoff to Phase 19
 The calibration report confirms every unit clears the ≥40 floor, the coverage
