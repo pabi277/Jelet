@@ -243,10 +243,12 @@ def main():
     if not capacity:
         print("[FAIL] sympy is required to compute the generator-capacity metric.",
               file=sys.stderr)
-        print("       Run with a sympy-enabled python3 (e.g. the Phase 15 venv):",
+        print("       Run with a sympy-enabled interpreter (e.g. the Phase 15 venv):",
               file=sys.stderr)
         print("       python3 -m venv /tmp/pyq_work/venv && "
-              "pip install sympy", file=sys.stderr)
+              "/tmp/pyq_work/venv/bin/pip install sympy", file=sys.stderr)
+        print("       then: /tmp/pyq_work/venv/bin/python "
+              "scripts/generators/calibration_report.py", file=sys.stderr)
         return 1
 
     # --- aggregates ---
@@ -378,8 +380,13 @@ def main():
     w("")
     w("A PRNG seed selects a batch **subset/order** from the fixed bank — it never creates")
     w("new questions, alters stems, or changes `key.correct` (AGENTS §4.3 Ground-Truth")
-    w("Lock). The report therefore gives three honest, script-computed metrics instead of")
-    w("multiplying distinct question counts by 2³² seed states.")
+    w("Lock). The shipped client (`assets/js/views/practice.js`) samples from the **fixed")
+    w("emitted banks** (`getUnlimitedPool`) — it does NOT generate new items at runtime.")
+    w("The report therefore gives three honest, script-computed metrics instead of")
+    w("multiplying distinct question counts by 2³² seed states. **4b describes potential")
+    w("OFFLINE regeneration depth (what the generator scripts could produce if re-run) —")
+    w("it is not variety available in the shipped client. 4c gives theoretical UPPER")
+    w("bounds on draws — they are not evidence of achieved or reachable variety.**")
     w("")
 
     w("### 4a. Shipped verified bank size (per unit)")
@@ -459,9 +466,11 @@ def main():
     w("  `assets/js/core/stats.js`): **Twist and Mixed** draw with the local seeded")
     w("  PRNG (`mulberry32`, wall-clock-derived seed), so their reachable draws are")
     w("  bounded by the finite seed space; **Standard** draws via")
-    w("  `samplePracticeQuestions`, which defaults to `Math.random` (non-seeded), so its")
-    w("  reachable draws are not bounded by any fixed seed space at all — in every mode")
-    w("  the reachable draws remain a subset of the C(N,B)/P(N,B) bounds;")
+    w("  `samplePracticeQuestions`, which defaults to `Math.random` — the application")
+    w("  does not supply its own seed, and `Math.random`'s internal state is")
+    w("  implementation-dependent, so no application-level seed-space bound is")
+    w("  established for Standard draws — in every mode the reachable draws remain a")
+    w("  subset of the C(N,B)/P(N,B) bounds;")
     w("- **When B > N**, C(N,B) and P(N,B) are **mathematically 0** — no B-subset of an")
     w("  N-element set exists. The client **clamps** to the full N-question bank (one")
     w("  possible clamped composition), so the *clamped* draw count is 1, not C(N,B).")
@@ -484,13 +493,18 @@ def main():
             cells.append(f"{p:,}" if p > 0 else "0 (B>N)")
         w("| " + " | ".join(cells) + " |")
     w("")
-    w("**Interpretation:** the ∞ feel comes from (1) the sampled generator item count")
-    w("(4b) and (2) the large but finite theoretical session-draw bounds (4c) — not from")
-    w("an unbounded 2³² multiplier. These bounds are not reachable draw counts: Mixed")
-    w("mode's strata constraints and the seeded modes' finite seed space make the actual")
-    w("reachable draws a subset of these combinatorial counts. For B=50 on a 40-Q bank,")
-    w("C(40,50)=0 (no 50-subset of 40 exists); the client clamps to the full 40-question")
-    w("bank, whose single clamped composition is the only reachable draw.")
+    w("**Interpretation — what the shipped client actually offers:** the client samples")
+    w("from the **fixed emitted bank** (Section 4a's N questions); its learner-visible")
+    w("variety is the distinct B-question draws the client can produce from that fixed")
+    w("bank. Section 4b (sampled generator items) describes **potential offline")
+    w("regeneration depth** — what the generator scripts could produce if re-run")
+    w("offline — and is **not** variety available in the shipped client. Section 4c")
+    w("(theoretical bounds) are **upper bounds, not evidence of achieved variety**:")
+    w("Mixed mode's strata constraints and the seeded modes' finite seed space make the")
+    w("reachable draws a subset of these combinatorial counts, and the bounds alone do")
+    w("not establish how many draws are reachable. For B=50 on a 40-Q bank, C(40,50)=0")
+    w("(no 50-subset of 40 exists); the client clamps to the full 40-question bank,")
+    w("whose single clamped composition is the only reachable draw.")
     w("")
 
     w("## 5. Gap-Closure Table (target ≥40 verified Qs / unit)")

@@ -50,14 +50,20 @@ source columns) is encoded verbatim from the authoritative Drive source
    - **4b** **sampled** generator item count per unit — distinct
      `(stemLatex, sorted_options)` keys found at seeds 0–49 per generator class.
      Labelled explicitly as a **sample-based estimate, not an exhaustive
-     capacity** — not an upper bound; the seed-sensitivity illustration (M01 at
+     capacity** — not an upper bound, and described as **potential OFFLINE
+     regeneration depth** (what the generator scripts could produce if re-run),
+     **not** variety available in the shipped client (which samples only the
+     fixed emitted banks); the seed-sensitivity illustration (M01 at
      50 vs 200 seeds) is **computed in-run**, not hard-coded;
    - **4c** **theoretical session-draw upper bounds** — C(N,B)/P(N,B) for B ∈
-     {10,20,30,50}, explicitly labelled as unrestricted combinatorial bounds,
-     NOT reachable draw counts. Randomness described accurately per mode:
-     **Twist and Mixed** use the local seeded PRNG (`mulberry32`, wall-clock
-     seed); **Standard** uses `samplePracticeQuestions` defaulting to
-     `Math.random` (non-seeded). B>N handled accurately: C(N,B)=0 mathematically;
+     {10,20,30,50}, explicitly labelled as unrestricted combinatorial bounds
+     and **not evidence of achieved/reachable variety**. Randomness described
+     accurately per mode: **Twist and Mixed** use the local seeded PRNG
+     (`mulberry32`, wall-clock seed); **Standard** uses
+     `samplePracticeQuestions` defaulting to `Math.random` — the application
+     supplies no seed of its own and `Math.random`'s state is
+     implementation-dependent, so no application-level seed-space bound is
+     claimed. B>N handled accurately: C(N,B)=0 mathematically;
      the client clamps to the full N-question bank (one clamped composition).
 5. **Gap-closure table** — target ≥40 verified Qs per unit. **All 42 units
    meet the target.** No unit is under target; no remediation required.
@@ -72,11 +78,14 @@ source columns) is encoded verbatim from the authoritative Drive source
       11,040` reported consistently in Sections 2 and 5.
 - [x] Twist leverage is honest: sampled generator item count + theoretical
       session-draw bounds, NOT `bank × 2³²`; sampled metric labelled as an
-      estimate, bounds labelled as upper bounds (not reachable draws).
+      estimate and as **potential offline regeneration depth** (not shipped
+      client variety); bounds labelled as upper bounds (not evidence of
+      achieved/reachable variety).
 - [x] Seed-sensitivity figure (M01 50 vs 200 seeds) is computed in-run by
       `compute_seed_sensitivity()`, not hard-coded.
 - [x] Mode randomness described accurately (Twist/Mixed seeded PRNG; Standard
-      `Math.random`).
+      `Math.random` with no application-supplied seed, no implementation-
+      independent seed-space claim).
 - [x] Candid zero-tier documentation in Section 3 + automated `--check`
       freshness gate (`tests/phase18-calibration.test.mjs`, DEPLOY.md). The
       tamper test uses an isolated fixture; tests fail hard without sympy.
@@ -104,8 +113,10 @@ source columns) is encoded verbatim from the authoritative Drive source
   gate (isolated fixture; fails hard without sympy).
 
 ## Handoff to Phase 19
-The calibration report confirms every unit clears the ≥40 floor, the coverage
-gaps are closed, and the ∞ claim is backed by honest, measurable sampled
-generator depth and theoretical session-draw bounds. Phase 19 can publish the
-banks + report to Drive and run the final gate suite before the owner-signed
+The calibration report confirms every unit clears the ≥40 floor and the coverage
+gaps are closed. The report distinguishes **potential offline regeneration depth**
+(Section 4b, sampled generator items) from the **variety available in the shipped
+client** (which samples only the fixed emitted banks) and labels Section 4c as
+theoretical upper bounds — not evidence of achieved variety. Phase 19 can publish
+the banks + report to Drive and run the final gate suite before the owner-signed
 commit.

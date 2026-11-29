@@ -256,7 +256,8 @@ Gates: `tests/deployment-seo.test.mjs` enforces all of the above.
 
 Run all of these from the repository root (all must exit 0). The Python gates
 marked `sympy` need a sympy-enabled interpreter — they fail with exit 1 without
-it (e.g. `python3 -m venv /tmp/pyq_work/venv && pip install sympy`):
+it (e.g. `python3 -m venv /tmp/pyq_work/venv && /tmp/pyq_work/venv/bin/pip install sympy`,
+then invoke the gates with `/tmp/pyq_work/venv/bin/python`):
 
 ```bash
 node tests/db-backup.test.mjs

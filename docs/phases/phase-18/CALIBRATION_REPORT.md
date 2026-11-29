@@ -165,8 +165,13 @@ twist engine's hard tier (w=3) has no candidates there either.
 
 A PRNG seed selects a batch **subset/order** from the fixed bank — it never creates
 new questions, alters stems, or changes `key.correct` (AGENTS §4.3 Ground-Truth
-Lock). The report therefore gives three honest, script-computed metrics instead of
-multiplying distinct question counts by 2³² seed states.
+Lock). The shipped client (`assets/js/views/practice.js`) samples from the **fixed
+emitted banks** (`getUnlimitedPool`) — it does NOT generate new items at runtime.
+The report therefore gives three honest, script-computed metrics instead of
+multiplying distinct question counts by 2³² seed states. **4b describes potential
+OFFLINE regeneration depth (what the generator scripts could produce if re-run) —
+it is not variety available in the shipped client. 4c gives theoretical UPPER
+bounds on draws — they are not evidence of achieved or reachable variety.**
 
 ### 4a. Shipped verified bank size (per unit)
 
@@ -269,9 +274,11 @@ including draws the client cannot actually reach:
   `assets/js/core/stats.js`): **Twist and Mixed** draw with the local seeded
   PRNG (`mulberry32`, wall-clock-derived seed), so their reachable draws are
   bounded by the finite seed space; **Standard** draws via
-  `samplePracticeQuestions`, which defaults to `Math.random` (non-seeded), so its
-  reachable draws are not bounded by any fixed seed space at all — in every mode
-  the reachable draws remain a subset of the C(N,B)/P(N,B) bounds;
+  `samplePracticeQuestions`, which defaults to `Math.random` — the application
+  does not supply its own seed, and `Math.random`'s internal state is
+  implementation-dependent, so no application-level seed-space bound is
+  established for Standard draws — in every mode the reachable draws remain a
+  subset of the C(N,B)/P(N,B) bounds;
 - **When B > N**, C(N,B) and P(N,B) are **mathematically 0** — no B-subset of an
   N-element set exists. The client **clamps** to the full N-question bank (one
   possible clamped composition), so the *clamped* draw count is 1, not C(N,B).
@@ -326,13 +333,18 @@ for reachable draws.
 | E07 | 40 | 847,660,528 | 137,846,528,820 | 847,660,528 | 0 (B>N) | 3,075,990,524,006,400 | 335,367,096,786,357,081,410,764,800,000 | 224,844,379,201,911,853,600,532,206,127,677,440,000,000 |
 | E08 | 44 | 2,481,256,778 | 1,761,039,350,070 | 114,955,808,528 | 0 (B>N) | 9,003,984,596,006,400 | 4,284,436,171,263,387,931,356,364,800,000 | 30,492,356,964,074,661,376,749,098,415,622,717,440,000,000 |
 
-**Interpretation:** the ∞ feel comes from (1) the sampled generator item count
-(4b) and (2) the large but finite theoretical session-draw bounds (4c) — not from
-an unbounded 2³² multiplier. These bounds are not reachable draw counts: Mixed
-mode's strata constraints and the seeded modes' finite seed space make the actual
-reachable draws a subset of these combinatorial counts. For B=50 on a 40-Q bank,
-C(40,50)=0 (no 50-subset of 40 exists); the client clamps to the full 40-question
-bank, whose single clamped composition is the only reachable draw.
+**Interpretation — what the shipped client actually offers:** the client samples
+from the **fixed emitted bank** (Section 4a's N questions); its learner-visible
+variety is the distinct B-question draws the client can produce from that fixed
+bank. Section 4b (sampled generator items) describes **potential offline
+regeneration depth** — what the generator scripts could produce if re-run
+offline — and is **not** variety available in the shipped client. Section 4c
+(theoretical bounds) are **upper bounds, not evidence of achieved variety**:
+Mixed mode's strata constraints and the seeded modes' finite seed space make the
+reachable draws a subset of these combinatorial counts, and the bounds alone do
+not establish how many draws are reachable. For B=50 on a 40-Q bank, C(40,50)=0
+(no 50-subset of 40 exists); the client clamps to the full 40-question bank,
+whose single clamped composition is the only reachable draw.
 
 ## 5. Gap-Closure Table (target ≥40 verified Qs / unit)
 
