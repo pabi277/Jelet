@@ -24,7 +24,7 @@ class P07BubblePressure(BaseGenerator):
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
-                f"A soap bubble of radius $r={r}$ has surface tension $T={T}\\,\\text{{N/m}}$. "
+                f"A soap bubble of radius $r={r}\\,\\text{{m}}$ has surface tension $T={T}\\,\\text{{N/m}}$. "
                 f"The excess pressure $\\Delta P$ inside it is (in pascals)"
             ),
             "options": options,
@@ -54,7 +54,7 @@ class P07DropletPressure(BaseGenerator):
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
-                f"A liquid drop of radius $r={r}$ has surface tension $T={T}\\,\\text{{N/m}}$. "
+                f"A liquid drop of radius $r={r}\\,\\text{{m}}$ has surface tension $T={T}\\,\\text{{N/m}}$. "
                 f"The excess pressure $\\Delta P$ inside it is (in pascals)"
             ),
             "options": options,
@@ -85,8 +85,8 @@ class P07CapillaryRise(BaseGenerator):
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
-                f"A capillary tube of radius $r={r}$ is dipped in a liquid of density "
-                f"$\\rho={rho}$ and surface tension $T={T}$, with $g=10$ and complete wetting (contact angle $\\theta=0^\\circ$). The capillary rise $h$ is (in metres)"
+                f"A capillary tube of radius $r={r}\\,\\text{{m}}$ is dipped in a liquid of density "
+                f"$\\rho={rho}\\,\\text{{kg/m}}^3$ and surface tension $T={T}\\,\\text{{N/m}}$, with $g=10\\,\\text{{m/s}}^2$ and complete wetting (contact angle $\\theta=0^\\circ$). The capillary rise $h$ is (in metres)"
             ),
             "options": options,
             "correct_letters": correct,

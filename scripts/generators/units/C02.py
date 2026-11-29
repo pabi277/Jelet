@@ -102,10 +102,12 @@ class C02OctetElectrons(BaseGenerator):
     difficulty = "easy"; tags = ["bonding", "octet"]
 
     def make(self, rng: SeededRNG):
-        # Valence electrons an atom currently has (1..7); octet needs 8 total.
-        # A varying opening context keeps the template producing >= 10 unique
-        # stems (the answer 8-val is unchanged regardless of phrasing).
-        val = sp.Integer(rng.choice([1, 2, 3, 4, 5, 6, 7]))
+        # Valence electrons a non-metal atom currently has (4..7); such atoms
+        # gain/share to complete the octet. Restricting to 4..7 keeps the
+        # "gain or share to complete the octet" chemistry standard (metals
+        # with 1..3 valence electrons instead lose electrons / form incomplete
+        # octets). A varying opening context keeps >= 10 unique stems.
+        val = sp.Integer(rng.choice([4, 5, 6, 7]))
         context = rng.choice([
             "An atom has",
             "A main-group atom currently has",

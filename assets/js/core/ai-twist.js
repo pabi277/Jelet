@@ -253,6 +253,17 @@ export function cleanRephrase(text, originalStem) {
   }
   if (prose) segments.push({ type: "prose", text: prose });
 
+  // Ground-truth numeric lock: every number in the original stem must survive.
+  // This runs BEFORE any early return so it guards the bare-prose (no-math)
+  // branch too — a math-free rephrase that drops or alters original numbers
+  // must be rejected (AGENTS.md §4.3 Ground-Truth Lock).
+  if (originalStem) {
+    const tokens = _numericTokens(String(originalStem));
+    for (const tok of tokens) {
+      if (!s.includes(tok)) return null;
+    }
+  }
+
   const mathSegs = segments.filter((seg) => seg.type === "math");
   if (mathSegs.length === 0) {
     // Bare prose with no math: keep it only if it is short and stem-like.
@@ -267,14 +278,6 @@ export function cleanRephrase(text, originalStem) {
     .map((seg) => seg.text.replace(/[^A-Za-z]/g, ""))
     .join("");
   if (mathSegs.length === 1 && proseAlpha.length < 3) return null;
-
-  // Ground-truth numeric lock: every number in the original stem must survive.
-  if (originalStem) {
-    const tokens = _numericTokens(String(originalStem));
-    for (const tok of tokens) {
-      if (!s.includes(tok)) return null;
-    }
-  }
 
   // Reconstruct the full mixed text (prose + all validated math spans).
   const out = segments

@@ -20,11 +20,17 @@ single `$...$` math span (feeding prose to KaTeX). Rewritten to:
 - **Preserve the full mixed-prose string** with all inline `$...$` / `$$...$$` spans.
 - **Return `null`** on empty / whitespace / provider sentinels ("No response text returned.",
   "No response.", "(no response)", "error: no response") and on unbalanced delimiters.
-- **Reject a lone single `$...$` wrapper** around the whole output (the model wrapping a
-  bare sentence in math mode) — falls back to the original stem.
-- Bare prose with no math is returned unwrapped (never wrapped in `$...$`).
+- **Reject a lone single `$...$` / `$$...$$` wrapper** around the whole output (the model
+  wrapping a bare sentence in math mode) — falls back to the original stem.
+- **Ground-truth numeric lock**: `cleanRephrase(text, originalStem)` requires every numeric
+  token in the original stem to survive verbatim in the output, enforced on **all** return
+  paths (including the math-free bare-prose branch) so a rephrase cannot drop or alter
+  problem values (AGENTS.md §4.3).
+- Bare prose with no math is returned unwrapped (never wrapped in `$...$`), provided the
+  numeric lock holds.
 `rephraseStem()`'s `userMessage` reworded to instruct mixed English prose + inline
-`$...$`, not a single `$...$` span, with no commentary.
+`$...$`, not a single `$...$` span, with no commentary; it passes `question.stemLatex` as
+the lock reference.
 
 ### #3 MAJOR — BYOK governance for AI Twist (FIXED)
 - `isAiTwistAvailable()` gated on an **unlocked key** (`!vault.keyLocked`) **and**
@@ -44,17 +50,26 @@ single `$...$` math span (feeding prose to KaTeX). Rewritten to:
   3 options stay on **one row** (no broken 2-row pill from the old `1fr 1fr` grid).
 - Container and `.segmented__opt` enforce `min-height: var(--tap-min)` (48px); the compact
   variant no longer drops to 36px.
-- Each option carries `role="tab"` + `aria-selected`.
+- `#unlimitedModeToggle` is a keyboard-compliant **`radiogroup`** of `role="radio"`
+  buttons with `aria-checked` and **roving `tabindex`** (0 on the checked radio, -1 on
+  the rest); arrow keys move focus + selection and re-focus the freshly-rendered radio
+  after `renderModeCards()` rebuilds the card.
 
 ### #5 MAJOR — mode logic (FIXED)
-- **WBJEE-JEE Twist** is now a **genuine distinct variant**: it reseeds a `mulberry32`
-  PRNG (fresh seed per launch) so the sampled subset/order is genuinely different from
-  Standard. The old array-rotation was an order-independent no-op.
+- **WBJEE-JEE Twist** is now a **genuine distinct variant**: a seeded **weighted draw**
+  (`weightedSampleNoReplace` in `assets/js/core/practice-select.js`) biased toward harder /
+  multi-concept items (Category-II weight 6, hard 3, medium 2, easy 1) with a fresh
+  `mulberry32` seed per launch. The old array-rotation was an order-independent no-op.
 - **Mixed** now **honors the selected unit** (via `getUnlimitedPool(unlimitedUnit)`) and
-  uses a uniform balanced shuffle — so the UI state and session title match. It no longer
-  force-combined all packs regardless of the selected unit.
+  uses a **stratified** difficulty round-robin sample (`stratifiedSample` in
+  `practice-select.js`) — so the batch mixes templates/difficulties rather than drawing
+  uniformly. It no longer force-combined all packs regardless of the selected unit.
 - **Launch-button count** now reflects the **active filtered pool** (`activeUnlimitedCount`)
   for the selected unit, not the grand total.
+- The selection helpers are extracted to `assets/js/core/practice-select.js` (pure,
+  testable); `weightedSampleNoReplace` returns **unwrapped question records** (never
+  `{ q, w }` / `{ it, w }` wrappers) so `createSession` sees valid `q.id` / `stemLatex` /
+  `key`.
 
 ### #6 MAJOR — Service worker precache + version (FIXED)
 - `sw.js` `collectCorpusUrls()` now precaches every `manifest.practiceSets[]` entry's
@@ -89,9 +104,9 @@ single `$...$` math span (feeding prose to KaTeX). Rewritten to:
 
 ### Slice 16B — Mode selector + twist engine
 - **Status:** ✅ Done (review #4/#5 applied)
-- `Standard` (default routing-strategy sample) · `WBJEE-JEE Twist` (seeded-PRNG draw) ·
-  `Mixed` (selected unit + uniform balanced shuffle).
-- `launchUnlimitedPractice()` applies `samplePracticeQuestions()` over the verified pool.
+- `Standard` (default routing-strategy sample) · `WBJEE-JEE Twist` (seeded weighted draw) ·
+  `Mixed` (selected unit + stratified difficulty sample).
+- `launchUnlimitedPractice()` applies the selection helpers over the verified pool.
   **Twists never rewrite `key.correct` / `sourceType` / options** — pure pool-selection +
   ordering transforms (Ground-Truth Lock).
 
@@ -141,7 +156,7 @@ here per the review:
   differs across seeds — confirming the twist is a genuine variant, not a no-op.
 
 ## Gates run (all, per AGENTS.md §5.4) — all PASS
-- `node --test` — ✅ **217 pass**, 0 fail (incl. 20 `phase16-unlimited.test.mjs`).
+- `node --test` — ✅ **229 pass**, 0 fail (incl. 32 `phase16-unlimited.test.mjs`).
 - `python3 scripts/generators/verify_bank.py` — ✅ 42 files, 1684 Qs, 0 failures.
 - `python3 scripts/verify_corpus.py` — ✅ 400 official + 1684 unlimited, 42 units.
 - `python3 scripts/verify_solutions_sympy.py` — ✅ 400/400 SymPy-verified.
@@ -149,18 +164,25 @@ here per the review:
 - `node scripts/bump_version.mjs --check` — ✅ build + SW version in sync.
 
 ## Test added
-- `tests/phase16-unlimited.test.mjs` — 20 assertions: ∞ card controls, a11y tabs,
-  token-only styling, seeded-twist Ground-Truth Lock, Mixed unit-honoring, active-pool
-  button count, source-chip separation, `aiTwist` session flag, AI-Twist governance/fallback,
-  runner wiring (abort/toast), SW precache + version sync, offline file existence, segmented
-  CSS tap targets, and behavioral execution of `cleanRephrase` / `isAiTwistAvailable` /
-  `rephraseStem` / seeded twist sampling.
+- `tests/phase16-unlimited.test.mjs` — 32 assertions: ∞ card controls, a11y radiogroup
+  (radiogroup/radio/aria-checked/roving tabindex), token-only styling, weighted-twist
+  Ground-Truth Lock, Mixed unit-honoring + stratified sampling, active-pool button count,
+  source-chip separation, `aiTwist` session flag, AI-Twist governance/fallback, runner
+  wiring (abort/toast/previewPrompt), SW precache + version sync, offline file existence,
+  segmented CSS tap targets, and behavioral execution of `cleanRephrase` (incl. the
+  numeric ground-truth lock on the math-free branch), `isAiTwistAvailable`, `rephraseStem`,
+  `weightedSampleNoReplace` / `twistWeight` / `stratifiedSample` (unwrapped records), and
+  seeded twist sampling.
 
 ## Artifacts
 - `assets/js/views/practice.js` — ∞ card + twist engine + BYOK governance wiring.
-- `assets/js/core/ai-twist.js` — `rephraseStem` / `isAiTwistAvailable` / `cleanRephrase`.
+- `assets/js/core/ai-twist.js` — `rephraseStem` / `isAiTwistAvailable` / `isAiTwistAutoSend`
+  / `cleanRephrase` (numeric ground-truth lock).
+- `assets/js/core/practice-select.js` — `twistWeight` / `weightedSampleNoReplace` /
+  `stratifiedSample` selection helpers.
 - `assets/css/components.css` — `.segmented` auto-fit + 48px tap targets.
-- `sw.js` — practice-set precache; `version.json` + `update-manager.js` — version bump.
+- `sw.js` — practice-set precache (+ `practice-select.js`); `version.json` +
+  `update-manager.js` — version bump.
 
 ## Handoff to Phase 17
 - QA harness for the ∞ card: automated render/sampling checks across unit/batch/mode combos.

@@ -90,7 +90,7 @@ class P15StoppingPotential(BaseGenerator):
         return {
             "stem": (
                 f"Light of frequency $\\nu={nu}$ falls on a metal with work function "
-                f"$\\phi_0={phi}$ and $h={h}$. The stopping potential $V_0$ is (with $e=1$; in volts)"
+                f"$\\phi_0={phi}$ and $h={h}$. The stopping potential $V_0$ is (with $e=1$; in consistent units)"
             ),
             "options": options,
             "correct_letters": correct,
@@ -120,7 +120,7 @@ class P15ThresholdFrequency(BaseGenerator):
         return {
             "stem": (
                 f"A metal has work function $\\phi_0={phi}$ and $h={h}$. "
-                f"The threshold frequency $\\nu_0$ is (energy in joules, consistent SI units)"
+                f"The threshold frequency $\\nu_0$ is (in consistent units)"
             ),
             "options": options,
             "correct_letters": correct,

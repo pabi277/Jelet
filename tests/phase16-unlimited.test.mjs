@@ -431,3 +431,26 @@ test("16D BEHAVIORAL: cleanRephrase rejects whole-stem math wrap with trailing p
   const wrapped = "$$What is x when a is 3?$$.";
   assert.equal(aiTwist.cleanRephrase(wrapped), null, "whole-stem math wrap rejected");
 });
+
+test("16D BEHAVIORAL: cleanRephrase locks numbers on the math-free (no-\$) branch too", () => {
+  const original = "If $n = 4$ moles are in $V = 2$ L, the molarity $M$ is";
+  // Math-free rephrase that drops all numbers -> must be rejected.
+  assert.equal(
+    aiTwist.cleanRephrase("Find the molarity of the solution.", original),
+    null,
+    "math-free rephrase dropping numbers rejected"
+  );
+  // Math-free rephrase that alters numbers -> must be rejected.
+  assert.equal(
+    aiTwist.cleanRephrase("If 99 moles are in 7 L, the molarity is", original),
+    null,
+    "math-free rephrase altering numbers rejected"
+  );
+  // Math-free rephrase that preserves the numbers -> accepted.
+  const kept = "Suppose 4 moles are dissolved in 2 L; find the molarity.";
+  assert.equal(
+    aiTwist.cleanRephrase(kept, original),
+    kept,
+    "math-free rephrase preserving numbers accepted"
+  );
+});

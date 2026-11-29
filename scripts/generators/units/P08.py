@@ -25,7 +25,7 @@ class P08Upthrust(BaseGenerator):
         return {
             "stem": (
                 f"A body displaces a volume $V={V}\\,\\text{{m}}^3$ of a liquid of density "
-                f"$\\rho={rho}$ with $g=10$. The upthrust $F$ is (in newtons)"
+                f"$\\rho={rho}\\,\\text{{kg/m}}^3$ with $g=10\\,\\text{{m/s}}^2$. The upthrust $F$ is (in newtons)"
             ),
             "options": options,
             "correct_letters": correct,
@@ -82,8 +82,8 @@ class P08Hydraulic(BaseGenerator):
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
-                f"In a hydraulic lift, a small force $F_1={F1}$ acts on area $A_1={A1}$. The larger "
-                f"piston has area $A_2={A2}$. The force $F_2$ on it is (in newtons)"
+                f"In a hydraulic lift, a small force $F_1={F1}\\,\\text{{N}}$ acts on area $A_1={A1}\\,\\text{{m}}^2$. The larger "
+                f"piston has area $A_2={A2}\\,\\text{{m}}^2$. The force $F_2$ on it is (in newtons)"
             ),
             "options": options,
             "correct_letters": correct,
