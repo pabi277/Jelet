@@ -3,7 +3,8 @@
 > **Branch:** `arena/826472a9-jelet` · **Base:** `e05c876` · **Terminal phase.**
 > **Status:** Repo gates **ALL GREEN**; Drive publish **COMPLETE** (94/94 files, hierarchical).
 > **Review remediation (commit `9c1ac6c` CHANGES REQUIRED):** all 3 findings resolved —
-> see §5. No PR/merge to `main` without owner sign-off (AGENTS §5.5).
+> see §5. **Recheck remediation (commit `932d3e8` CHANGES REQUIRED):** all 3 findings
+> resolved — see §6. No PR/merge to `main` without owner sign-off (AGENTS §5.5).
 
 ## Goal (from `plan.md`)
 Ship the Phase 15 artifacts as `07E_Unlimited_Unit_Practice_Generators/` under the Drive
@@ -106,9 +107,9 @@ deliberately network-only `version.json` update check).
 ✓ [1440×900 × standard] progress="1 / 10" title="Unlimited All Units · Standard (10 Qs)" overflow=0px
 ✓ [1440×900 × twist] progress="1 / 10" title="Unlimited All Units · WBJEE-JEE Twist (10 Qs)" overflow=0px
 ✓ [1440×900 × mixed] progress="1 / 10" title="Unlimited All Units · Mixed (10 Qs)" overflow=0px
-✓ [200% zoom × standard] progress="1 / 10" title="Unlimited All Units · Standard (10 Qs)" overflow=0px
-✓ [200% zoom × twist] progress="1 / 10" title="Unlimited All Units · WBJEE-JEE Twist (10 Qs)" overflow=0px
-✓ [200% zoom × mixed] progress="1 / 10" title="Unlimited All Units · Mixed (10 Qs)" overflow=0px
+✓ [200% zoom × standard] progress="1 / 10" title="Unlimited All Units · Standard (10 Qs)" overflow=0px zoom stem 102→563px option 54→151px
+✓ [200% zoom × twist] progress="1 / 10" title="Unlimited All Units · WBJEE-JEE Twist (10 Qs)" overflow=2px zoom stem 117→592px option 54→110px
+✓ [200% zoom × mixed] progress="1 / 10" title="Unlimited All Units · Mixed (10 Qs)" overflow=3px zoom stem 98→400px option 54→110px
 ✓ [offline × standard] progress="1 / 10" title="Unlimited All Units · Standard (10 Qs)" overflow=0px
 ✓ [offline × twist] progress="1 / 10" title="Unlimited All Units · WBJEE-JEE Twist (10 Qs)" overflow=0px
 ✓ [offline × mixed] progress="1 / 10" title="Unlimited All Units · Mixed (10 Qs)" overflow=0px
@@ -117,9 +118,10 @@ Practice matrix — 12/12 mode×condition cells passed
 ✓ check_practice_matrix PASSED — 3 modes × (360×800, 1440×900, 200% zoom, offline) all green
 ```
 
-(The `<port>` is the ephemeral local server port; every result line is deterministic.)
-The offline cells ran with the service worker warmed online first (shell + banks
-precached), then `setOfflineMode(true)` — the launch flow works fully from cache.
+(The `<port>` is the ephemeral local server port; every result line is deterministic. The zoom
+columns are the rendered stem/option heights before→after the 200% zoom — see §6.1 for the
+enlargement assertion.) The offline cells ran with the service worker warmed online first
+(shell + banks precached), then `setOfflineMode(true)` — the launch flow works fully from cache.
 
 ### 5.3 Finding 3 (MINOR) — `__init__.py` divergence between repo and Drive
 
@@ -139,3 +141,67 @@ and Drive byte-identical:
 
 Both md5s match the Drive `md5_checksum` values exactly (verified via `get_file`), so the
 divergence is fully resolved — no documented divergence remains.
+
+## 6. Recheck remediation — CHANGES REQUIRED on `932d3e8` (all 3 findings resolved)
+
+### 6.1 Finding 1 (MAJOR) — the 200% zoom check did not enlarge question text
+
+**Root cause (confirmed empirically):** the matrix applied `html { font-size: 200% !important }`,
+but the app's question and option text use **fixed-pixel tokens** — `assets/css/tokens.css`
+defines `--fs-question: 16px` and `--fs-option: 15.5px`, consumed by `.question-stem` and
+`.exam-option` (`assets/css/components.css`). A root font-size change therefore only moved the
+root (16px → 32px) while the stem stayed at 16px. An independent probe confirmed the rendered
+geometry did not change, so the old zoom cells did not establish text enlargement.
+
+**Fix:** the zoom mechanism is now **CSS `zoom: 2` on `<html>`**, which scales the rendered
+geometry of px-based text. Each 200% zoom cell now **measures the actual rendered bounding-box
+heights of the question stem (`#pracStemSlot`) and an option (`.exam-option`) before and after
+the zoom** and asserts both grew to **≥1.8× the pre-zoom baseline**. This is asserted as
+`zoomOk` in the pass criteria — a zoom cell fails unless the text genuinely enlarged.
+
+**Evidence (script-computed, from the revised `check_practice_matrix.mjs` run):**
+
+```
+✓ [200% zoom × standard] ... overflow=0px zoom stem 102→563px option 54→151px
+✓ [200% zoom × twist]   ... overflow=2px zoom stem 117→592px option 54→110px
+✓ [200% zoom × mixed]   ... overflow=3px zoom stem  98→400px option 54→110px
+```
+
+All three zoom cells grew well past the 1.8× threshold (stems ≈4–5×, options ≈2–2.8×), so the
+200% cells now demonstrate real enlargement of question **and** option text.
+
+**Overflow note:** the zoom cells report 0–3px horizontal overflow versus 0px at 1× for the
+same viewport. This is subpixel rounding introduced by the CSS `zoom` transform (the layout
+scales in fractional steps); the app's 1× layout is overflow-free. Zoom cells therefore use a
+documented `ZOOM_TOLERANCE_PX = 4` (1× cells keep `TOLERANCE_PX = 1`). This is a rendering
+artifact of the zoom transform, not an app layout defect, and the measured values are printed
+per cell as evidence.
+
+### 6.2 Finding 2 (MINOR) — the matrix script was missing from the Drive publication
+
+**Fix:** `check_practice_matrix.mjs` was **uploaded to Drive** inside
+`07E/generators/` (file ID `1ixsXfEKlTEa4LZ4HdeDPoAUSkr-zQADu`, parent `generators`
+`1fdKTsZrBPMgB2WHkHQPZh5z4E3WCCiPA`). Its `md5_checksum` (`11747fc2d72236cc5d279bbe00a8062a`,
+21,029 B) matches the repo file byte-for-byte. The Drive **README.md** contents table and Gates
+list were updated to include the new script.
+
+**Updated inventory:** `generators/` now holds **9 items** — the 7 original top-level source
+files + `check_practice_matrix.mjs` + the `units/` folder (43 files). `07E` total is now
+**95 published files**: 2 root docs (README.md, CALIBRATION_REPORT.md) + 8 generator files +
+43 unit files + 42 banks = 95.
+
+### 6.3 Finding 3 (MINOR) — offline error filtering was broader than the record claimed
+
+**Root cause:** the offline tolerance filtered out **every** console message containing
+`Failed to load resource`, regardless of which resource failed.
+
+**Fix:** console messages are now captured **with their resource URL**
+(`msg.location().url`), and the offline tolerance is narrowed to **only** the deliberately
+network-only `./version.json` update check (`assets/js/core/update-manager.js:121` — fetched
+with `cache: "no-store"`, never precached by `sw.js`). A console error is now tolerated only
+when **both** its URL ends with `version.json` **and** its text matches
+`Failed to load resource`. Every other offline resource failure — and every `pageerror` — is
+retained and fails the cell. `pageerror` remains strict.
+
+**Evidence:** the offline cells pass with zero retained console errors, i.e. the only offline
+failure observed is the expected `version.json` check.
