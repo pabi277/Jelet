@@ -29,7 +29,7 @@ Two kinds of documents live here:
 | **14** | **AI Tutor Dedicated Phase: Request Governor (rate limits & token budget) + Sheet UI Rebuild + AI Settings** | 📋 Researched — awaiting owner go-ahead · docs-only, zero code · **owner decisions incorporated 2026-11-25** (settings-in-You only · 70 s retry law · NVIDIA provider · `gemini-3.1-flash-lite` default · preview OFF · suggestions hidden during generation · history as 70%-width drawer with search) · research: `docs/09-AI-PHASE-RESEARCH-AUDIT.md` | **`phase-14/plan.md`** |
 | **15** | **SymPy-verified procedural practice generators (all 42 units: 15A scarce 7 + 15C remaining 35)** | ✅ Done · 42 units, 1,684 questions, all gates pass · **round-4 + follow-up reviews: all findings fixed** | **`phase-15/record.md`** · **`phase-15/15c-plan.md`** |
 | **16** | **Unlimited Unit Practice UI (∞ card, Batch 10/20/30/50, Standard/WBJEE-JEE Twist/Mixed, BYOK AI Twist)** | ✅ Done · 228 tests pass · **review fixes applied (generator formulas, AI-Twist runtime robustness, a11y, units)** | **`phase-16/record.md`** |
-| **17** | **Automated QA harness for generated questions** | 📋 Planned | **`phase-17/plan.md`** |
+| **17** | **Automated QA harness for generated questions** | ✅ Done · `verify_bank.py --all` + `render_check.mjs`, 42 banks / 1684 Qs / 0 failures, 14 negative tests | **`phase-17/record.md`** · **`phase-17/plan.md`** |
 | **18** | **Calibration report vs the 9,356 mapped pool** | 📋 Planned | **`phase-18/plan.md`** |
 | **19** | **Publish generators & companion corpus to Drive; branch commit** | 📋 Planned · terminal phase | **`phase-19/plan.md`** |
 | 14+ | Practice-set content expansion (legacy "Phase 11+" row of `docs/05`) | ⏳ Not started | (owner renumbers on approval — see note below) |

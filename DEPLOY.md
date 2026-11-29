@@ -265,10 +265,13 @@ node tests/pwa.test.mjs
 node tests/ai-compact.test.mjs
 node tests/update-manager.test.mjs
 node tests/deployment-seo.test.mjs
+node tests/phase17-qa-harness.test.mjs
 node scripts/bump_version.mjs --check
 node scripts/check_tokens_and_links.mjs
+node scripts/generators/render_check.mjs
 python3 scripts/verify_corpus.py
 python3 scripts/verify_solutions_sympy.py
+python3 scripts/generators/verify_bank.py --all
 ```
 
 ## Data updates

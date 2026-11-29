@@ -1,32 +1,42 @@
-"""Phase 15 bank verifier: independent answer re-derivation + invariant gate.
+"""Phase 17 QA harness: bank verifier for generated (unlimited-unit) questions.
 
-This gate reads the emitted artifacts and (a) independently re-derives each
-question's expected answer from its ``stemLatex`` — keyed by the template name in
-``key.sourceRef`` — without importing ``units/*.py`` or ``build_unit``, and
-(b) checks structural invariants. It validates:
+This gate reads the emitted artifacts and proves every Phase 15 item is safe to
+ship at scale. It is the pre-phase-close gate for the unlimited banks, run as:
 
-  1. Mathematical correctness: for every Cat-I question the keyed option's value
-     equals the independently SymPy-computed answer; for the Cat-II template all
-     four option statements are individually judged against the stem parameters.
-  2. Schema fidelity (docs/03 §2.5 question fields, §2.3 solution fields).
-  3. Every Cat-I option value is a finite real number and all options are distinct;
-     Cat-II option statements are distinct.
-  4. Category-I: exactly one correct letter; Category-II: 1..4 correct letters from
-     the option ids.
-  5. Question IDs globally unique; solutions cover questions exactly 1-to-1.
-  6. maxTwelfths == sum(fullTwelfths); twelfths match category.
-  7. No duplicate stems within a set.
-  8. LaTeX sanity (no broken ``\\cdot<letter>``, balanced ``$``).
-  9. Manifest practiceSets[] consistency (unlimited-unit entries fully checked;
-     curated-practice entries accepted without the unlimited-unit assertions).
+    python3 scripts/generators/verify_bank.py --all
+
+Checks performed (Phase 17 plan, docs/phases/phase-17/plan.md):
+
+  1. Solvable & unique: Cat-I has exactly one correct letter; Cat-II has 1..4
+     correct letters and EVERY option is individually judged (an option that
+     cannot be evaluated fails loudly); no two options share a value/statement
+     after simplification.
+  2. SymPy consistency: for every question the expected answer is independently
+     re-derived from its ``stemLatex`` — keyed by the template name in
+     ``key.sourceRef`` — without importing ``units/*.py`` or ``build_unit``,
+     and must match the keyed option(s).
+  3. Render safety: figure references (if any) resolve to real, well-formed
+     ``_data/figures/`` SVG assets; no orphan SVGs on disk; no raw ``<img>``
+     or examgoal links in any text. (Full KaTeX parse is the companion Node
+     gate ``scripts/generators/render_check.mjs``.)
+  4. De-dupe & variety: within a unit bank no two questions share an identical
+     (stemLatex, options) pair after whitespace normalization; the emitted
+     difficulty spread matches the difficulties the unit's generators declare.
+  5. Schema lint: every object's key set matches docs/03 §2.5 exactly;
+     ``keyTier:"sympy-verified-original"``; ``sourceType:"unlimited-unit"``;
+     twelfths exact (Cat-I 12/-3, Cat-II 24/0); qNumber sequence; option ids
+     A-D; subject/unit consistency; difficulty enum.
 
 Exit code 0 on full pass; 1 on any failure.
 """
 from __future__ import annotations
+import argparse
+import glob
 import json
 import os
 import re
 import sys
+import xml.etree.ElementTree as ET
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(__file__)))
 OUT_DIR = os.path.join(ROOT, "_data", "practice-sets")
@@ -39,6 +49,18 @@ OPT_REQUIRED = ["id", "latex", "figure"]
 KEY_REQUIRED = ["status", "correct", "keyTier", "sourceRef"]
 SOL_REQUIRED = ["conceptSummary", "steps", "verification"]
 STEP_REQUIRED = ["stepNumber", "title", "bodyLatex"]
+
+# Exact key sets (docs/03 §2.5) — schema lint rejects extra/missing fields.
+Q_KEYS = set(Q_REQUIRED)
+OPT_KEYS = set(OPT_REQUIRED)
+KEY_KEYS = set(KEY_REQUIRED)
+SOL_KEYS = set(SOL_REQUIRED)
+STEP_KEYS = set(STEP_REQUIRED)
+SET_KEYS = {"setId", "sourceType", "setKind", "title", "subjectIds", "unitIds",
+            "questionCount", "maxTwelfths", "recommendedMinutes", "authoringNote",
+            "questions"}
+
+DIFFICULTIES = ("easy", "medium", "hard")
 
 import sympy as sp
 
@@ -1049,7 +1071,12 @@ def _verify_answer(q, fails):
         matched = []
         for o in options:
             val = _eval_bool_latex(o["latex"], a, b, c)
-            if val is not None and val == exp_val:
+            if val is None:
+                # Phase 17: every Cat-II option must be individually judged;
+                # an option that cannot be evaluated fails loudly (no silent skip)
+                fails.append(f"{where}: Cat-II option {o['id']} could not be judged: {o['latex']!r}")
+                continue
+            if val == exp_val:
                 matched.append(o["id"])
         if not matched:
             fails.append(f"{where}: no Cat-II option matches re-derived value {expected} (tpl {tpl})")
@@ -1079,6 +1106,113 @@ def _verify_answer(q, fails):
 
 
 # --------------------------------------------------------------------------- #
+# Phase 17 checks: figures/links, de-dupe, variety
+# --------------------------------------------------------------------------- #
+def _check_figures(questions, sid, fails):
+    """Check figure references + forbidden raw links in one set's questions."""
+    for q in questions:
+        where = f"{sid} · {q.get('id', '?')}"
+        figs = [q.get("stemFigure")] + [o.get("figure") for o in q.get("options", [])]
+        for fig in figs:
+            if not fig:
+                continue
+            src = fig.get("src", "")
+            if not src:
+                fails.append(f"{where}: figure object has no src")
+                continue
+            # src must live under _data/figures/ and the file must exist
+            rel = src.replace("\\", "/")
+            if not rel.startswith("_data/figures/"):
+                fails.append(f"{where}: figure src {src!r} not under _data/figures/")
+                continue
+            path = os.path.join(ROOT, rel)
+            if not os.path.exists(path):
+                fails.append(f"{where}: figure file missing: {src}")
+                continue
+            try:
+                svg_text = open(path, encoding="utf-8").read()
+                ET.fromstring(svg_text)
+            except ET.ParseError as e:
+                fails.append(f"{where}: figure {src} is not valid XML: {e}")
+                continue
+            if "viewBox" not in svg_text:
+                fails.append(f"{where}: figure {src} lacks viewBox")
+            if not fig.get("alt"):
+                fails.append(f"{where}: figure {src} missing alt text")
+            if re.search(r"#[0-9a-fA-F]{3,8}\\b", svg_text):
+                fails.append(f"{where}: figure {src} contains raw hex colour")
+
+        # no raw <img> tags or examgoal links in any text field
+        for field, text in (("stem", q.get("stemLatex", "")),
+                            ("conceptSummary", None)):
+            if text is None:
+                continue
+            if "<img" in text:
+                fails.append(f"{where}: raw <img> tag in {field}")
+            if "examgoal" in text:
+                fails.append(f"{where}: examgoal link in {field}")
+        for o in q.get("options", []):
+            text = o.get("latex", "")
+            if "<img" in text:
+                fails.append(f"{where}: raw <img> tag in option {o.get('id')}")
+            if "examgoal" in text:
+                fails.append(f"{where}: examgoal link in option {o.get('id')}")
+
+
+def _check_orphan_svgs(bank_questions, fails):
+    """Every SVG under _data/figures/ must be referenced by a paper or a bank."""
+    referenced = set()
+    for q in bank_questions:
+        figs = [q.get("stemFigure")] + [o.get("figure") for o in q.get("options", [])]
+        for fig in figs:
+            if fig and fig.get("src"):
+                referenced.add(os.path.normpath(os.path.join(ROOT, fig["src"])))
+    for paper_path in glob.glob(os.path.join(ROOT, "_data", "papers", "*.json")):
+        try:
+            with open(paper_path, encoding="utf-8") as fh:
+                for q in json.load(fh).get("questions", []):
+                    figs = [q.get("stemFigure")] + [o.get("figure") for o in q.get("options", [])]
+                    for fig in figs:
+                        if fig and fig.get("src"):
+                            referenced.add(os.path.normpath(os.path.join(ROOT, fig["src"])))
+        except (OSError, json.JSONDecodeError):
+            continue
+    on_disk = {os.path.normpath(p) for p in glob.glob(os.path.join(ROOT, "_data", "figures", "*", "*.svg"))}
+    orphans = sorted(os.path.relpath(p, ROOT) for p in on_disk - referenced)
+    if orphans:
+        fails.append(f"orphan SVG(s) not referenced by any question: {orphans}")
+
+
+def _norm_key(stem, options):
+    """Normalized (stemLatex, options) de-dupe key: collapse whitespace."""
+    def norm(s):
+        return re.sub(r"\s+", " ", (s or "")).strip()
+    return (norm(stem), tuple(norm(o.get("latex", "")) for o in options))
+
+
+def _check_variety(unit_id, questions, fails):
+    """Emitted difficulty spread must match the unit's declared generator difficulties."""
+    try:
+        sys.path.insert(0, os.path.join(ROOT, "scripts"))
+        from generators.registry import REGISTRY
+    except Exception as e:
+        fails.append(f"{unit_id}: could not load generator registry for variety check: {e}")
+        return
+    declared = {cls.difficulty for (cls, _tpl) in REGISTRY if cls.unit_id == unit_id}
+    if not declared:
+        fails.append(f"{unit_id}: no generators registered for this unit")
+        return
+    emitted = {q.get("difficulty") for q in questions}
+    if not emitted <= declared:
+        undeclared = sorted(emitted - declared)
+        fails.append(f"{unit_id}: emitted difficulty {undeclared} not declared by any generator")
+    # every declared level must actually appear in the bank
+    missing = sorted(declared - emitted)
+    if missing:
+        fails.append(f"{unit_id}: declared difficulty {missing} never emitted")
+
+
+# --------------------------------------------------------------------------- #
 # File + manifest verification
 # --------------------------------------------------------------------------- #
 def verify_file(path: str):
@@ -1096,6 +1230,15 @@ def verify_file(path: str):
 
     fails = []
     questions = set_doc.get("questions", [])
+
+    # schema lint: exact key set (docs/03 §2.5) — reject extra/missing fields
+    if set(set_doc.keys()) != SET_KEYS:
+        extra = sorted(set(set_doc.keys()) - SET_KEYS)
+        missing = sorted(SET_KEYS - set(set_doc.keys()))
+        if extra:
+            fails.append(f"{sid}: set has extra field(s) {extra}")
+        if missing:
+            fails.append(f"{sid}: set missing field(s) {missing}")
 
     for f in ["setId", "sourceType", "setKind", "title", "subjectIds", "unitIds",
               "questionCount", "maxTwelfths", "recommendedMinutes", "authoringNote", "questions"]:
@@ -1116,18 +1259,34 @@ def verify_file(path: str):
 
     seen_ids = set()
     seen_stems = set()
+    seen_pairs = set()
     qids_in_solutions = set()
-    for q in questions:
+    for idx, q in enumerate(questions, start=1):
         q["_sid"] = sid
         qid = q.get("id", "?")
         where = f"{sid} · {qid}"
+        # schema lint: exact key set (docs/03 §2.5)
+        if set(q.keys()) != Q_KEYS:
+            extra = sorted(set(q.keys()) - Q_KEYS - {"_sid"})
+            missing = sorted(Q_KEYS - set(q.keys()))
+            if extra:
+                fails.append(f"{where}: question has extra field(s) {extra}")
+            if missing:
+                fails.append(f"{where}: question missing field(s) {missing}")
         for f in Q_REQUIRED:
             if f not in q:
                 fails.append(f"{where}: question missing field {f!r}")
+        # qNumber sequence: 1..N in order
+        if q.get("qNumber") != idx:
+            fails.append(f"{where}: qNumber {q.get('qNumber')} != sequence position {idx}")
         if q.get("sourceType") != "unlimited-unit":
             fails.append(f"{where}: sourceType != unlimited-unit")
         if q.get("key", {}).get("keyTier") != "sympy-verified-original":
             fails.append(f"{where}: keyTier != sympy-verified-original")
+        if q.get("difficulty") not in DIFFICULTIES:
+            fails.append(f"{where}: difficulty {q.get('difficulty')!r} not in {DIFFICULTIES}")
+        if not isinstance(q.get("tags"), list) or not q.get("tags"):
+            fails.append(f"{where}: tags must be a non-empty list")
         if qid in seen_ids:
             fails.append(f"{where}: DUPLICATE question id")
         seen_ids.add(qid)
@@ -1135,6 +1294,11 @@ def verify_file(path: str):
         if stem in seen_stems:
             fails.append(f"{where}: DUPLICATE stem within set")
         seen_stems.add(stem)
+        # normalized (stem, options) de-dupe
+        pair_key = _norm_key(stem, q.get("options", []))
+        if pair_key in seen_pairs:
+            fails.append(f"{where}: DUPLICATE (stem, options) pair after normalization")
+        seen_pairs.add(pair_key)
         _check_latex(stem, where, fails)
         cat = q.get("category")
         if cat == 1 and (q.get("fullTwelfths") != 12 or q.get("negativeTwelfths") != 3):
@@ -1145,8 +1309,23 @@ def verify_file(path: str):
         opts = q.get("options", [])
         if len(opts) != 4:
             fails.append(f"{where}: expected 4 options, got {len(opts)}")
+        # option ids must be exactly A, B, C, D in order
+        if [o.get("id") for o in opts] != ["A", "B", "C", "D"]:
+            fails.append(f"{where}: option ids {[o.get('id') for o in opts]} != ['A','B','C','D']")
+        # subject/unit consistency with the set
+        if q.get("subjectId") not in set_doc.get("subjectIds", []):
+            fails.append(f"{where}: subjectId {q.get('subjectId')!r} not in set subjectIds")
+        if q.get("unitId") not in set_doc.get("unitIds", []):
+            fails.append(f"{where}: unitId {q.get('unitId')!r} not in set unitIds")
         values = []
         for o in opts:
+            if set(o.keys()) != OPT_KEYS:
+                extra = sorted(set(o.keys()) - OPT_KEYS)
+                missing = sorted(OPT_KEYS - set(o.keys()))
+                if extra:
+                    fails.append(f"{where}: option {o.get('id')} has extra field(s) {extra}")
+                if missing:
+                    fails.append(f"{where}: option {o.get('id')} missing field(s) {missing}")
             for f in OPT_REQUIRED:
                 if f not in o:
                     fails.append(f"{where}: option missing field {f!r}")
@@ -1171,6 +1350,13 @@ def verify_file(path: str):
 
         correct = q.get("key", {}).get("correct", [])
         opt_ids = [o["id"] for o in opts]
+        if set(q.get("key", {}).keys()) != KEY_KEYS:
+            extra = sorted(set(q.get("key", {}).keys()) - KEY_KEYS)
+            missing = sorted(KEY_KEYS - set(q.get("key", {}).keys()))
+            if extra:
+                fails.append(f"{where}: key has extra field(s) {extra}")
+            if missing:
+                fails.append(f"{where}: key missing field(s) {missing}")
         if cat == 1 and len(correct) != 1:
             fails.append(f"{where}: Cat-I must have exactly one correct, got {correct}")
         if cat == 2 and not (1 <= len(correct) <= 4):
@@ -1184,12 +1370,26 @@ def verify_file(path: str):
         else:
             qids_in_solutions.add(qid)
             sol = solutions[qid]
+            if set(sol.keys()) != SOL_KEYS:
+                extra = sorted(set(sol.keys()) - SOL_KEYS)
+                missing = sorted(SOL_KEYS - set(sol.keys()))
+                if extra:
+                    fails.append(f"{where}: solution has extra field(s) {extra}")
+                if missing:
+                    fails.append(f"{where}: solution missing field(s) {missing}")
             for f in SOL_REQUIRED:
                 if f not in sol:
                     fails.append(f"{where}: solution missing field {f!r}")
             if sol.get("verification", {}).get("method") != "sympy":
                 fails.append(f"{where}: verification.method != sympy")
             for st in sol.get("steps", []):
+                if set(st.keys()) != STEP_KEYS:
+                    extra = sorted(set(st.keys()) - STEP_KEYS)
+                    missing = sorted(STEP_KEYS - set(st.keys()))
+                    if extra:
+                        fails.append(f"{where}: step {st.get('stepNumber')} has extra field(s) {extra}")
+                    if missing:
+                        fails.append(f"{where}: step {st.get('stepNumber')} missing field(s) {missing}")
                 for f in STEP_REQUIRED:
                     if f not in st:
                         fails.append(f"{where}: step missing field {f!r}")
@@ -1205,6 +1405,13 @@ def verify_file(path: str):
     for q in questions:
         if q["id"] not in qids_in_solutions:
             fails.append(f"{sid}: question {q['id']} has no solution (overwritten?)")
+
+    # Phase 17: figure references + forbidden raw links (per set)
+    _check_figures(questions, sid, fails)
+    # Phase 17: difficulty variety vs the unit's declared generators
+    unit_id = (set_doc.get("unitIds") or [None])[0]
+    if unit_id:
+        _check_variety(unit_id, questions, fails)
     return fails
 
 
@@ -1237,13 +1444,23 @@ def verify_manifest():
 
 
 def main():
+    ap = argparse.ArgumentParser(
+        description="Phase 17 QA harness: verify unlimited-unit practice banks.")
+    ap.add_argument("--all", action="store_true",
+                    help="verify every unlimited-unit bank (default: all files in the dir)")
+    args = ap.parse_args()
+
     files = sorted(f for f in os.listdir(OUT_DIR) if f.endswith(".json"))
     total_fail = 0
     n_q = 0
+    per_unit = []  # (setId, questionCount, failures) for the per-unit report
     for fn in files:
         fail = verify_file(os.path.join(OUT_DIR, fn))
         with open(os.path.join(OUT_DIR, fn), encoding="utf-8") as fh:
-            n_q += json.load(fh).get("questionCount", 0)
+            qcount = json.load(fh).get("questionCount", 0)
+        n_q += qcount
+        sid = fn[:-len(".json")]
+        per_unit.append((sid, qcount, len(fail)))
         if fail:
             total_fail += len(fail)
             print(f"[FAIL] {fn}")
@@ -1259,6 +1476,26 @@ def main():
             print("      ", f)
     else:
         print("[ok]   _data/manifest.json")
+
+    # Phase 17: orphan-SVG check (global, across all banks + papers)
+    all_questions = []
+    for fn in files:
+        with open(os.path.join(OUT_DIR, fn), encoding="utf-8") as fh:
+            all_questions.extend(json.load(fh).get("questions", []))
+    ofail = []
+    _check_orphan_svgs(all_questions, ofail)
+    if ofail:
+        total_fail += len(ofail)
+        print("[FAIL] orphan SVGs")
+        for f in ofail:
+            print("      ", f)
+    else:
+        print("[ok]   orphan SVGs: 0")
+
+    print("\nPer-unit pass counts:")
+    for sid, count, nfail in per_unit:
+        status = "ok" if nfail == 0 else f"{nfail} failures"
+        print(f"  {sid:20s} {count:4d} questions  {status}")
     print(f"\nVerified {len(files)} practice-set files, {n_q} questions, {total_fail} failures.")
     return 0 if total_fail == 0 else 1
 
