@@ -14,8 +14,10 @@
  *     size. CSS zoom scales the rendered geometry of px-based text (question
  *     stems and options use fixed-pixel tokens, so a root font-size change
  *     alone would NOT enlarge them); each zoom cell asserts (a) the launcher
- *     does not overflow and its controls stay inside the viewport, and (b) the
- *     stem/option bounding-box heights grew >=1.8x the 1x baseline.
+ *     does not overflow and its controls stay inside the viewport, (b) each
+ *     mode label stays readable (at most LABEL_MAX_LINES rendered lines —
+ *     not collapsed to one character per line), and (c) the stem/option
+ *     bounding-box heights grew >=1.8x the 1x baseline.
  *   - offline mode (360×800)   — all three modes (SW-cached shell + banks)
  *
  * Per cell the script performs the REAL user flow:
@@ -31,8 +33,9 @@
  *        update-check failure — matched by its resource URL — and retain every
  *        other offline resource failure; pageerror stays strict).
  *     5. (200% zoom cells only) the launcher is usable at enlarged size — no
- *        horizontal overflow and the segmented toggle + launch button stay
- *        inside the viewport — AND the rendered stem/option bounding-box
+ *        horizontal overflow, the segmented toggle + launch button stay
+ *        inside the viewport, every mode label stays readable (at most
+ *        LABEL_MAX_LINES lines), and the rendered stem/option bounding-box
  *        heights are >=1.8x their 1x baselines (text really enlarged).
  *
  * Deterministic: every cell is script-computed; the printed table is the
@@ -92,6 +95,9 @@ const TOLERANCE_PX = 1; // subpixel rounding headroom (1x cells)
 // 1x cells of the same viewport measure 0px). This is a rendering artifact of
 // the zoom transform, not an app layout defect.
 const ZOOM_TOLERANCE_PX = 4;
+// Max rendered text lines per mode label at 200% zoom before the label is
+// deemed unreadable (one-char-per-line wrapping produces a large count).
+const LABEL_MAX_LINES = 2;
 const FLOW_TIMEOUT_MS = 30000;
 
 const MIME = {
@@ -337,8 +343,9 @@ async function runCell(browser, base, cell, mode) {
     await new Promise((r) => setTimeout(r, SETTLE_MS));
 
     // Zoom cells: the launcher must be usable at 200% — no horizontal clipping,
-    // and the segmented mode toggle + launch button must sit inside the
-    // viewport. Measure the launcher before interacting with it.
+    // the segmented mode toggle + launch button must sit inside the viewport,
+    // AND each mode label must stay readable (not collapse to ~1 char per
+    // line). Measure the launcher before interacting with it.
     if (cell.zoom) {
       result.detail.launcher = await page.evaluate(() => {
         const de = document.documentElement;
@@ -348,14 +355,35 @@ async function runCell(browser, base, cell, mode) {
           const r = el.getBoundingClientRect();
           return { w: Math.round(r.width), right: Math.round(r.right), left: Math.round(r.left) };
         };
+        // Count the rendered text lines of each segmented option. A Range
+        // over the option's text node yields one client rect per line box;
+        // grouping by rounded top separates wrapped lines. This is the
+        // readability signal: a label wrapping to one character per line
+        // produces a large line count and fails the assertion below.
+        const countLines = (el) => {
+          const range = document.createRange();
+          range.selectNodeContents(el);
+          const rects = Array.from(range.getClientRects());
+          const tops = new Set(rects.map((r) => Math.round(r.top)));
+          return { lines: tops.size, width: Math.round(el.getBoundingClientRect().width), height: Math.round(el.getBoundingClientRect().height) };
+        };
         return {
           scrollWidth: de.scrollWidth,
           clientWidth: de.clientWidth,
           overflow: de.scrollWidth - de.clientWidth,
           segmented: rect("#unlimitedModeToggle"),
           launchBtn: rect("#launchUnlimitedBtn"),
+          opts: Array.from(document.querySelectorAll("#unlimitedModeToggle .segmented__opt")).map(
+            (el) => ({ text: el.textContent.trim(), ...countLines(el) })
+          ),
         };
       });
+      const opts = result.detail.launcher.opts || [];
+      // LabelsOk: every mode option renders on at most LABEL_MAX_LINES lines.
+      // (1–2 lines is readable; one-char-per-line wrapping yields many.)
+      result.detail.labelsOk =
+        opts.length > 0 &&
+        opts.every((o) => o.lines <= LABEL_MAX_LINES);
       result.detail.launcherOk =
         result.detail.launcher.overflow <= ZOOM_TOLERANCE_PX &&
         result.detail.launcher.segmented !== null &&
@@ -458,12 +486,14 @@ async function runCell(browser, base, cell, mode) {
     const progressOk = /^1 \/ \d+$/.test(metrics.progress);
     const titleOk = sessionTitle.includes(MODE_LABEL[mode]);
     // Zoom cells must prove the text actually enlarged AND the launcher is
-    // usable at enlarged size: the launcher must not overflow, and the
-    // segmented toggle + launch button must sit inside the viewport.
+    // usable at enlarged size: the launcher must not overflow, the segmented
+    // toggle + launch button must sit inside the viewport, AND every mode
+    // label must stay readable (not collapse to one character per line).
     const zoomOk = cell.zoom
       ? result.detail.zoomStemGrowth &&
         result.detail.zoomOptionGrowth &&
-        result.detail.launcherOk
+        result.detail.launcherOk &&
+        result.detail.labelsOk
       : true;
     // Offline cells: the ONLY expected failure is the deliberately
     // network-only `./version.json` update check (update-manager.js, never
@@ -487,6 +517,7 @@ async function runCell(browser, base, cell, mode) {
       titleOk,
       zoomOk,
       launcher: result.detail.launcher,
+      labelsOk: result.detail.labelsOk,
       zoomBaseline: result.detail.zoomBaseline,
       zoomRendered: result.detail.zoomRendered,
       consoleErrors: realConsoleErrors,
@@ -541,6 +572,7 @@ async function main() {
             ? ` progress="${d.progress}" title="${d.sessionTitle}" overflow=${d.overflow}px` +
               (cell.zoom
                 ? ` launcher ovf=${d.launcher?.overflow}px btn=${d.launcher?.launchBtn?.right}px ` +
+                  `labels=${(d.launcher?.opts || []).map((o) => `${o.text.replace(/\s+/g, "")}/${o.lines}`).join(",")} ` +
                   `zoom stem ${d.zoomBaseline?.stem}→${d.zoomRendered?.stem}px option ${d.zoomBaseline?.option}→${d.zoomRendered?.option}px`
                 : "")
             : ` ${d.error || JSON.stringify(d)}`);

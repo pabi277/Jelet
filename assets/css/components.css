@@ -2565,11 +2565,20 @@
 .segmented--compact {
   /* Phase 19 recheck: a fixed `min-width: 190px` scales with CSS `zoom: 2`
      to 380px and overflows a 360px viewport, clipping the mode toggle. Let the
-     control size to its content and cap it at the available width instead, so
-     it stays usable at 200% zoom (the grid's auto-fit minmax(0,1fr) still
-     distributes the three options evenly). */
+     control size to its content and cap it at the available width instead.
+
+     Phase 19 recheck round 3: the previous `auto-fit minmax(0,1fr)` always fit
+     all three options in ONE row, so at 360px + 200% zoom each option was only
+     ~63px wide and its label wrapped to one character per line (5–14 lines),
+     making the mode buttons unreadable even though they stayed in-bounds. A
+     readable minimum column width lets `auto-fit` collapse to fewer columns and
+     stack the rest onto additional rows when the viewport is too narrow for
+     three readable labels — one row of three on desktop/tablet, a vertical
+     stack on a phone at 200% zoom. `1fr` still stretches each column to fill
+     the available width, so no horizontal overflow and no clipping. */
   min-width: 0;
   max-width: 100%;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
 }
 .segmented--compact .segmented__opt {
   /* keep the full 48px tap target even in the compact variant (Phase 16) */

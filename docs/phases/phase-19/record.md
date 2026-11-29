@@ -53,16 +53,27 @@ Note: SymPy was provided via the venv (`/tmp/pyq_work/venv`, sympy 1.14.0) — s
 `python3` has no sympy.
 
 ## 3. Commit discipline
-- Only allowed paths are touched by this phase's record: `scripts/generators/`
+- The original Phase 19 commit set touches only the allowed paths: `scripts/generators/`
   (the two `__init__.py` docstring fixes + the new matrix gate script) and
   `docs/phases/phase-1[5-9]/*` (this record). No `_data/` schema edits.
+- **Owner-approved scope exception (recheck remediation):** the Phase 19 recheck
+  findings required paths outside the list above, each committed on this branch with
+  owner sign-off and recorded in `plan.md` step 3:
+  - `assets/css/components.css` — product-code fix for the zoomed-launcher findings
+    (the `.segmented--compact` overflow, then the label-wrapping readability fix);
+    without it the launcher is clipped/unreadable at 200% zoom.
+  - `docs/phases/phase-20/*` — Phase 20 planning deliverables (a separate phase's
+    scope), committed on this branch before the recheck remediation.
+  - `version.json` + `sw.js` + `assets/js/core/update-manager.js` — the documented
+    release/versioning treatment (DEPLOY.md) for the CSS change, committed together.
 - **No PR/merge to `main`** — Phase 19 is terminal and awaits owner sign-off (AGENTS §5.5).
 
 ## 4. Acceptance status
 - ✅ Drive folder created and listed — **all 95/95 files present** in a usable hierarchy.
 - ✅ Banks + report match the repo on Drive (42 banks + Phase 18 report).
 - ✅ All repo gates green, including the Phase 19 headless-browser matrix.
-- ✅ `git status` shows only allowed paths.
+- ✅ `git status` clean; all commits on this branch are either the original allowed
+  paths or the owner-approved scope exception recorded in §3 and `plan.md` step 3.
 - ✅ Branch ready for owner review (no merge to `main` without owner sign-off, AGENTS §5.5).
 
 ## 5. Review remediation — CHANGES REQUIRED on `9c1ac6c` (all 3 findings resolved)
@@ -108,9 +119,9 @@ deliberately network-only `version.json` update check).
 ✓ [1440×900 × standard] progress="1 / 10" title="Unlimited All Units · Standard (10 Qs)" overflow=0px
 ✓ [1440×900 × twist] progress="1 / 10" title="Unlimited All Units · WBJEE-JEE Twist (10 Qs)" overflow=0px
 ✓ [1440×900 × mixed] progress="1 / 10" title="Unlimited All Units · Mixed (10 Qs)" overflow=0px
-✓ [200% zoom × standard] progress="1 / 10" title="Unlimited All Units · Standard (10 Qs)" overflow=0px launcher ovf=0px btn=286px zoom stem 77→410px option 54→150px
-✓ [200% zoom × twist] progress="1 / 10" title="Unlimited All Units · WBJEE-JEE Twist (10 Qs)" overflow=2px launcher ovf=0px btn=286px zoom stem 102→512px option 54→110px
-✓ [200% zoom × mixed] progress="1 / 10" title="Unlimited All Units · Mixed (10 Qs)" overflow=3px launcher ovf=0px btn=286px zoom stem 102→614px option 54→110px
+✓ [200% zoom × standard] progress="1 / 10" title="Unlimited All Units · Standard (10 Qs)" overflow=0px launcher ovf=0px btn=286px labels=Standard/1,WBJEE-JEETwist/1,Mixed/1 zoom stem 77→410px option 54→110px
+✓ [200% zoom × twist] progress="1 / 10" title="Unlimited All Units · WBJEE-JEE Twist (10 Qs)" overflow=2px launcher ovf=0px btn=286px labels=Standard/1,WBJEE-JEETwist/1,Mixed/1 zoom stem 69→190px option 54→110px
+✓ [200% zoom × mixed] progress="1 / 10" title="Unlimited All Units · Mixed (10 Qs)" overflow=3px launcher ovf=0px btn=286px labels=Standard/1,WBJEE-JEETwist/1,Mixed/1 zoom stem 77→410px option 54→110px
 ✓ [offline × standard] progress="1 / 10" title="Unlimited All Units · Standard (10 Qs)" overflow=0px
 ✓ [offline × twist] progress="1 / 10" title="Unlimited All Units · WBJEE-JEE Twist (10 Qs)" overflow=0px
 ✓ [offline × mixed] progress="1 / 10" title="Unlimited All Units · Mixed (10 Qs)" overflow=0px
@@ -122,11 +133,13 @@ Practice matrix — 12/12 mode×condition cells passed
 (The `<port>` is the ephemeral local server port. **Determinism note:** the *pass/fail result*
 of every cell is deterministic — re-running reproduces 12/12 — because each cell's verdict is
 computed from fixed assertions (stem rendered, progress pattern, mode label, overflow within
-tolerance, no console/HTTP errors, zoom growth ≥1.8×, launcher within viewport). The *rendered
-pixel measurements* printed on the zoom lines (stem/option heights, overflow, button position)
-are evidence values that vary between runs because each mode samples different seeded
-questions — they are not byte-identical outputs. The launcher `ovf`/`btn` columns confirm the
-launcher is exercised at 200% zoom with no horizontal clipping — see §6.1.) The offline cells
+tolerance, no console/HTTP errors, zoom growth ≥1.8×, launcher within viewport, and each mode
+label ≤ `LABEL_MAX_LINES` rendered lines). The *rendered pixel measurements* printed on the
+zoom lines (stem/option heights, overflow, button position, label line counts) are evidence
+values that vary between runs because each mode samples different seeded questions — they are
+not byte-identical outputs. The `labels=` column shows each mode label's rendered line count
+(readability); the launcher `ovf`/`btn` columns confirm the launcher is exercised at 200% zoom
+with no horizontal clipping — see §6.1 and §8.1.) The offline cells
 ran with the service worker warmed online first (shell + banks precached), then
 `setOfflineMode(true)` — the launch flow works fully from cache.
 
@@ -261,3 +274,72 @@ the **rendered pixel measurements** printed on the zoom lines (stem/option heigh
 button position) are evidence values that **vary between runs** (each mode samples different
 seeded questions) — they are not byte-identical outputs. This distinction is stated explicitly
 in the evidence note.
+
+## 8. Recheck remediation — CHANGES REQUIRED on `57943ab` (all 4 findings resolved)
+
+### 8.1 Finding 1 (MAJOR) — zoomed mode labels were unreadable
+
+**Root cause (confirmed by the revised matrix):** the segmented toggle's grid used
+`auto-fit minmax(0,1fr)`, which always fit all three options in ONE row. At 360px +
+`zoom:2` each option was only ~63px wide, so its label wrapped to roughly one
+character per line — the matrix measured `Standard`/8 lines, `WBJEE-JEE Twist`/14
+lines, `Mixed`/5 lines (each option 63px × 537px). The matrix checked control bounds
+but not label readability, so it still passed.
+
+**Fix — two parts:**
+
+1. **CSS** in `assets/css/components.css`: `.segmented--compact` now uses
+   `grid-template-columns: repeat(auto-fit, minmax(140px, 1fr))`. A readable minimum
+   column width lets `auto-fit` collapse to fewer columns and stack the rest onto
+   additional rows when the viewport is too narrow for three readable labels — one
+   row of three on desktop/tablet, a vertical stack on a phone at 200% zoom. `1fr`
+   still stretches each column to fill the width, so there is no horizontal overflow
+   and no clipping. The earlier `min-width: 0; max-width: 100%` overflow guard is
+   retained.
+
+2. **Matrix evidence** in `check_practice_matrix.mjs`: each zoom cell now counts the
+   rendered text lines of every mode option (via a `Range` over the option's text
+   node, grouping client rects by rounded `top`) and asserts `labelsOk` — every label
+   renders on at most `LABEL_MAX_LINES` (2) lines. `labelsOk` is part of the zoom
+   cell's pass criteria (wired into `zoomOk`), and the printed line now shows
+   `labels=Standard/1,WBJEE-JEETwist/1,Mixed/1`.
+
+**Evidence (script-computed, from the revised matrix run):**
+
+```
+✓ [200% zoom × standard] ... labels=Standard/1,WBJEE-JEETwist/1,Mixed/1 zoom stem 77→410px option 54→110px
+✓ [200% zoom × twist]   ... labels=Standard/1,WBJEE-JEETwist/1,Mixed/1 zoom stem 69→190px option 54→110px
+✓ [200% zoom × mixed]   ... labels=Standard/1,WBJEE-JEETwist/1,Mixed/1 zoom stem 77→410px option 54→110px
+```
+
+Every mode label now renders on **1 line** (was 5–14), the launcher still sits inside
+the viewport (`ovf=0px`, `btn=286px`), and the text-growth assertions still pass. The
+matrix is **12/12**.
+
+### 8.2 Finding 2 (MAJOR) — Phase 19 changes exceeded its stated path scope
+
+**Fix:** the scope is resolved against the plan with an **owner-approved exception**,
+recorded in `plan.md` step 3 and §3 of this record. The recheck remediation required
+`assets/css/components.css` (product-code fix), `docs/phases/phase-20/*` (a separate
+phase's planning deliverables, committed on this branch), and the release stamp files
+(`version.json` + `sw.js` + `update-manager.js`). Each is listed with its rationale; the
+record no longer claims only the original allowed paths were touched.
+
+### 8.3 Finding 3 (MAJOR) — CSS change had no new deploy stamp
+
+**Fix:** the documented release/versioning treatment (DEPLOY.md "Updates, cache & safe
+auto-reload") was applied — `node scripts/bump_version.mjs --bump` stamped a new build
+(`2026-11-29-57943ab`) and bumped `SW_VERSION` to `jelet-v3-sw-35`, rewriting
+`version.json`, `sw.js`, and `assets/js/core/update-manager.js` together. Existing open
+clients will now detect the new `build` in `version.json` (fetched `no-store`), run the
+SW `update()`, and safely reload — they will not serve the stale CSS from the old cache.
+`bump_version.mjs --check` confirms all three stamps are in sync.
+
+### 8.4 Finding 4 (MINOR) — published matrix script was stale on Drive
+
+**Fix:** the reviewed repository `scripts/generators/check_practice_matrix.mjs` was
+re-uploaded to the Drive `07E/generators/` folder and the stale copy was removed.
+**Verified:** the published file now matches the repo byte-for-byte — MD5
+`3fad0dec48370d33ef3b811529f236cf`, 25,718 bytes, `diff` reports identical (the stale
+Drive copy had MD5 `11747fc2d72236cc5d279bbe00a8062a`). The folder lists exactly one
+`check_practice_matrix.mjs` (file id `177CNgobBPfoHEQsJayXI1fcAM7wOWyC7`).
