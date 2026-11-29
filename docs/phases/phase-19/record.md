@@ -74,7 +74,8 @@ Note: SymPy was provided via the venv (`/tmp/pyq_work/venv`, sympy 1.14.0) — s
 - ✅ All repo gates green, including the Phase 19 headless-browser matrix.
 - ✅ `git status` clean; all commits on this branch are either the original allowed
   paths or the owner-approved scope exception recorded in §3 and `plan.md` step 3.
-- ✅ Branch ready for owner review (no merge to `main` without owner sign-off, AGENTS §5.5).
+- ✅ Owner sign-off received for the scope exception (§9.2, verbatim, 2026-11-28) and
+  for merging this branch to `main` (AGENTS §5.5 satisfied). See §10 for the merge.
 
 ## 5. Review remediation — CHANGES REQUIRED on `9c1ac6c` (all 3 findings resolved)
 
@@ -445,3 +446,32 @@ repo. The folder lists exactly one live `check_practice_matrix.mjs` (file id
 `1yrClOufyfNhMmDE3bRLc4POMUU2Ka3Da`); the earlier round-4 copy
 (`1SfhS32xGXLdzj7QgWnB8e9yDBatV-FVX`) and the round-3 copy
 (`177CNgobBPfoHEQsJayXI1fcAM7wOWyC7`) are trashed.
+
+## 10. Merge to `main`
+
+**Decision:** the owner requested completion of all documentation and a merge of
+this branch to `main`. This constitutes the owner sign-off required by AGENTS §5.5
+for merging Phase 19 (and the Phase 20 planning deliverables carried on this
+branch under the scope exception in §3 / §9.2).
+
+**Scope merged:** the Phase 19 remediation (Drive hierarchy, headless-browser
+practice matrix across all recheck rounds, the `.segmented--compact` zoom
+readability/overflow CSS fix, the deploy stamp `2026-11-29-57943ab` / SW
+`jelet-v3-sw-35`, and the matrix-script Drive sync) plus the Phase 20 planning
+deliverables (`docs/phases/phase-20/{plan,record,template-authoring-guide,unit-workflow,units-tracker}.md`).
+
+**Phase 20 status note:** Phase 20 is a **planning** deliverable on this branch —
+the plan, authoring guide, unit workflow, and tracker are complete and committed,
+but no units have been executed yet (`phase-20/record.md` lists "No units executed
+yet"). Execution of Phase 20 units is a separate, future effort that will follow
+`unit-workflow.md` and record evidence per unit; it is not part of this merge.
+
+**Final gate state at merge HEAD:** all required gates green — verify_bank
+(1,684/0), render_check (1,684/0), calibration --check (in sync), verify_corpus,
+verify_solutions_sympy (400/400), check_tokens_and_links (clean), practice matrix
+(15/15: 12 mode×condition flows + 3 launcher-bounds checks), bump_version --check
+(build `2026-11-29-57943ab`, SW `jelet-v3-sw-35` in sync), node tests (271/271).
+
+**Merge method:** squash-merge of the branch PR into `main` (single consolidated
+commit), so `main` carries one Phase 19 + Phase 20-plan commit rather than the
+intermediate recheck-round commits.
