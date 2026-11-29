@@ -9,10 +9,13 @@
  *   - 360×800 (phone)          — all three modes
  *   - 1440×900 (desktop)       — all three modes
  *   - 200% text zoom (360×800) — all three modes (CSS `zoom: 2` on <html>).
- *     CSS zoom scales the rendered geometry of px-based text (question stems and
- *     options use fixed-pixel tokens, so a root font-size change alone would
- *     NOT enlarge them); each zoom cell also asserts the stem/option
- *     bounding-box heights grew >=1.8x the pre-zoom baseline.
+ *     The zoom is applied BEFORE the launch flow, so the launcher (mode cards,
+ *     segmented mode toggle, launch button) is itself exercised at enlarged
+ *     size. CSS zoom scales the rendered geometry of px-based text (question
+ *     stems and options use fixed-pixel tokens, so a root font-size change
+ *     alone would NOT enlarge them); each zoom cell asserts (a) the launcher
+ *     does not overflow and its controls stay inside the viewport, and (b) the
+ *     stem/option bounding-box heights grew >=1.8x the 1x baseline.
  *   - offline mode (360×800)   — all three modes (SW-cached shell + banks)
  *
  * Per cell the script performs the REAL user flow:
@@ -27,9 +30,10 @@
  *       (offline cells tolerate ONLY the deliberately network-only `./version.json`
  *        update-check failure — matched by its resource URL — and retain every
  *        other offline resource failure; pageerror stays strict).
- *     5. (200% zoom cells only) the rendered stem and option bounding-box
- *        heights are >=1.8x their pre-zoom baselines — i.e. the text really
- *        enlarged (CSS `zoom: 2`, not a root font-size change).
+ *     5. (200% zoom cells only) the launcher is usable at enlarged size — no
+ *        horizontal overflow and the segmented toggle + launch button stay
+ *        inside the viewport — AND the rendered stem/option bounding-box
+ *        heights are >=1.8x their 1x baselines (text really enlarged).
  *
  * Deterministic: every cell is script-computed; the printed table is the
  * evidence recorded in docs/phases/phase-19/record.md. Exit 0 on full pass,
@@ -315,8 +319,50 @@ async function runCell(browser, base, cell, mode) {
     // Neutralize the document-level overflow guard while measuring so real
     // overflow is DETECTED rather than silently clipped.
     await page.addStyleTag({ content: "html, body { overflow-x: visible !important; }" });
+
+    // 200% zoom: CSS `zoom` scales rendered geometry of px-based text. The app
+    // uses fixed-pixel tokens (assets/css/tokens.css: --fs-question 16px,
+    // --fs-option 15.5px), so `html { font-size: 200% }` changes only the root
+    // and leaves question/option text at 16px — it does NOT establish text
+    // enlargement. Apply the zoom BEFORE the launch flow so the LAUNCHER
+    // (mode cards, segmented toggle, launch button) is itself exercised at
+    // enlarged size — a zoom applied only after launch would leave the
+    // launcher untested and let it overflow unnoticed.
+    if (cell.zoom) {
+      await page.addStyleTag({ content: "html { zoom: 2 !important; }" });
+      await new Promise((r) => setTimeout(r, SETTLE_MS));
+    }
+
     await page.waitForSelector("#unlimitedModeToggle [data-mode]", { timeout: FLOW_TIMEOUT_MS });
     await new Promise((r) => setTimeout(r, SETTLE_MS));
+
+    // Zoom cells: the launcher must be usable at 200% — no horizontal clipping,
+    // and the segmented mode toggle + launch button must sit inside the
+    // viewport. Measure the launcher before interacting with it.
+    if (cell.zoom) {
+      result.detail.launcher = await page.evaluate(() => {
+        const de = document.documentElement;
+        const rect = (sel) => {
+          const el = document.querySelector(sel);
+          if (!el) return null;
+          const r = el.getBoundingClientRect();
+          return { w: Math.round(r.width), right: Math.round(r.right), left: Math.round(r.left) };
+        };
+        return {
+          scrollWidth: de.scrollWidth,
+          clientWidth: de.clientWidth,
+          overflow: de.scrollWidth - de.clientWidth,
+          segmented: rect("#unlimitedModeToggle"),
+          launchBtn: rect("#launchUnlimitedBtn"),
+        };
+      });
+      result.detail.launcherOk =
+        result.detail.launcher.overflow <= ZOOM_TOLERANCE_PX &&
+        result.detail.launcher.segmented !== null &&
+        result.detail.launcher.segmented.right <= result.detail.launcher.clientWidth + 1 &&
+        result.detail.launcher.launchBtn !== null &&
+        result.detail.launcher.launchBtn.right <= result.detail.launcher.clientWidth + 1;
+    }
 
     // 1. Make sure the ∞ card panel is open (it is open by default; the
     //    toggle is state-driven, so only click when it is collapsed).
@@ -343,12 +389,10 @@ async function runCell(browser, base, cell, mode) {
     await page.waitForSelector("#pracStemSlot", { timeout: FLOW_TIMEOUT_MS });
     await new Promise((r) => setTimeout(r, SETTLE_MS));
 
-    // 200% zoom: CSS `zoom` scales rendered geometry of px-based text. The app
-    // uses fixed-pixel tokens (assets/css/tokens.css: --fs-question 16px,
-    // --fs-option 15.5px), so `html { font-size: 200% }` changes only the root
-    // and leaves question/option text at 16px — it does NOT establish text
-    // enlargement. Measure the rendered bounding-box heights of the actual
-    // question stem and option, then apply the zoom and require ≈2x growth.
+    // 200% zoom: the zoom was applied before launch, so the question renders
+    // at enlarged size. Measure the rendered stem/option heights at zoom, then
+    // temporarily remove the zoom to capture the 1x baseline, and require the
+    // zoomed heights to be >=1.8x the 1x baselines (proves real enlargement).
     if (cell.zoom) {
       const rectH = (sel) =>
         page.evaluate(
@@ -358,10 +402,13 @@ async function runCell(browser, base, cell, mode) {
           },
           sel
         );
+      const zoomed = { stem: await rectH("#pracStemSlot"), option: await rectH(".exam-option") };
+      await page.addStyleTag({ content: "html { zoom: 1 !important; }" });
+      await new Promise((r) => setTimeout(r, SETTLE_MS));
       const baseline = { stem: await rectH("#pracStemSlot"), option: await rectH(".exam-option") };
+      // restore the zoom for the final overflow measurement below
       await page.addStyleTag({ content: "html { zoom: 2 !important; }" });
       await new Promise((r) => setTimeout(r, SETTLE_MS));
-      const zoomed = { stem: await rectH("#pracStemSlot"), option: await rectH(".exam-option") };
       result.detail.zoomBaseline = baseline;
       result.detail.zoomRendered = zoomed;
       result.detail.zoomStemGrowth =
@@ -410,10 +457,13 @@ async function runCell(browser, base, cell, mode) {
     const overflowLimit = cell.zoom ? ZOOM_TOLERANCE_PX : TOLERANCE_PX;
     const progressOk = /^1 \/ \d+$/.test(metrics.progress);
     const titleOk = sessionTitle.includes(MODE_LABEL[mode]);
-    // Zoom cells must prove the text actually enlarged: both the stem and the
-    // options must have grown to >=1.8x their pre-zoom rendered heights.
+    // Zoom cells must prove the text actually enlarged AND the launcher is
+    // usable at enlarged size: the launcher must not overflow, and the
+    // segmented toggle + launch button must sit inside the viewport.
     const zoomOk = cell.zoom
-      ? result.detail.zoomStemGrowth && result.detail.zoomOptionGrowth
+      ? result.detail.zoomStemGrowth &&
+        result.detail.zoomOptionGrowth &&
+        result.detail.launcherOk
       : true;
     // Offline cells: the ONLY expected failure is the deliberately
     // network-only `./version.json` update check (update-manager.js, never
@@ -436,6 +486,7 @@ async function runCell(browser, base, cell, mode) {
       progressOk,
       titleOk,
       zoomOk,
+      launcher: result.detail.launcher,
       zoomBaseline: result.detail.zoomBaseline,
       zoomRendered: result.detail.zoomRendered,
       consoleErrors: realConsoleErrors,
@@ -489,7 +540,8 @@ async function main() {
           (r.ok
             ? ` progress="${d.progress}" title="${d.sessionTitle}" overflow=${d.overflow}px` +
               (cell.zoom
-                ? ` zoom stem ${d.zoomBaseline?.stem}→${d.zoomRendered?.stem}px option ${d.zoomBaseline?.option}→${d.zoomRendered?.option}px`
+                ? ` launcher ovf=${d.launcher?.overflow}px btn=${d.launcher?.launchBtn?.right}px ` +
+                  `zoom stem ${d.zoomBaseline?.stem}→${d.zoomRendered?.stem}px option ${d.zoomBaseline?.option}→${d.zoomRendered?.option}px`
                 : "")
             : ` ${d.error || JSON.stringify(d)}`);
         console.log(line);

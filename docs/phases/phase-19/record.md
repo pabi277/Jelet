@@ -1,7 +1,7 @@
 # Phase 19 RECORD — Publish Generators & Companion Corpus to Drive
 
 > **Branch:** `arena/826472a9-jelet` · **Base:** `e05c876` · **Terminal phase.**
-> **Status:** Repo gates **ALL GREEN**; Drive publish **COMPLETE** (94/94 files, hierarchical).
+> **Status:** Repo gates **ALL GREEN**; Drive publish **COMPLETE** (95/95 files, hierarchical).
 > **Review remediation (commit `9c1ac6c` CHANGES REQUIRED):** all 3 findings resolved —
 > see §5. **Recheck remediation (commit `932d3e8` CHANGES REQUIRED):** all 3 findings
 > resolved — see §6. No PR/merge to `main` without owner sign-off (AGENTS §5.5).
@@ -21,17 +21,18 @@ branch in a clean, committable state. No PR/merge to `main` without owner sign-o
 (ID `1FyahrDs19pDrUPXm4JVFyBnHfkuzamQ1`,
 link `https://drive.google.com/drive/folders/1FyahrDs19pDrUPXm4JVFyBnHfkuzamQ1`).
 
-**Published (94 files, confirmed via `list_files` on every folder level):**
+**Published (95 files, confirmed via `list_files` on every folder level):**
 - `README.md`, `CALIBRATION_REPORT.md` — 2 (at the `07E` root)
 - `generators/` top-level (`__init__.py`, `bank_builder.py`, `base.py`,
-  `calibration_report.py`, `registry.py`, `verify_bank.py`, `render_check.mjs`) — 7
+  `calibration_report.py`, `registry.py`, `verify_bank.py`, `render_check.mjs`,
+  `check_practice_matrix.mjs`) — 8
 - `generators/units/*.py` — 43 (42 unit modules C01–C08, E01–E08, M01–M11, P01–P15,
   plus `units/__init__.py`)
 - `banks/unlimited-*.json` — 42 (C01–C08, E01–E08, M01–M11, P01–P15)
 
-**Publish note:** the upload hit a hard cumulative Drive upload quota mid-way (63/94), which
+**Publish note:** the upload hit a hard cumulative Drive upload quota mid-way (63/95), which
 did not reset on short waits (60 s / 150 s cooldowns were rejected). After the Google Drive
-app was reconnected, the quota reset and the remaining 31 files were uploaded successfully.
+app was reconnected, the quota reset and the remaining 32 files were uploaded successfully.
 The published banks and report match the repo byte-for-byte (sourced from the staging copies).
 
 ## 2. Repo gates (ALL GREEN, re-run at remediation HEAD)
@@ -58,7 +59,7 @@ Note: SymPy was provided via the venv (`/tmp/pyq_work/venv`, sympy 1.14.0) — s
 - **No PR/merge to `main`** — Phase 19 is terminal and awaits owner sign-off (AGENTS §5.5).
 
 ## 4. Acceptance status
-- ✅ Drive folder created and listed — **all 94/94 files present** in a usable hierarchy.
+- ✅ Drive folder created and listed — **all 95/95 files present** in a usable hierarchy.
 - ✅ Banks + report match the repo on Drive (42 banks + Phase 18 report).
 - ✅ All repo gates green, including the Phase 19 headless-browser matrix.
 - ✅ `git status` shows only allowed paths.
@@ -96,7 +97,7 @@ label, zero horizontal overflow (≤1 px tolerance), zero console/pageerror/HTTP
 failures (offline cells tolerate only the browser's own `net::ERR_FAILED` line for the
 deliberately network-only `version.json` update check).
 
-**Evidence (script-computed, reproducible — re-run → identical 12/12):**
+**Evidence (script-computed; pass/fail is deterministic — re-run reproduces 12/12):**
 
 ```
 ✓ Serving repo at http://127.0.0.1:<port>/
@@ -107,9 +108,9 @@ deliberately network-only `version.json` update check).
 ✓ [1440×900 × standard] progress="1 / 10" title="Unlimited All Units · Standard (10 Qs)" overflow=0px
 ✓ [1440×900 × twist] progress="1 / 10" title="Unlimited All Units · WBJEE-JEE Twist (10 Qs)" overflow=0px
 ✓ [1440×900 × mixed] progress="1 / 10" title="Unlimited All Units · Mixed (10 Qs)" overflow=0px
-✓ [200% zoom × standard] progress="1 / 10" title="Unlimited All Units · Standard (10 Qs)" overflow=0px zoom stem 102→563px option 54→151px
-✓ [200% zoom × twist] progress="1 / 10" title="Unlimited All Units · WBJEE-JEE Twist (10 Qs)" overflow=2px zoom stem 117→592px option 54→110px
-✓ [200% zoom × mixed] progress="1 / 10" title="Unlimited All Units · Mixed (10 Qs)" overflow=3px zoom stem 98→400px option 54→110px
+✓ [200% zoom × standard] progress="1 / 10" title="Unlimited All Units · Standard (10 Qs)" overflow=0px launcher ovf=0px btn=286px zoom stem 77→410px option 54→150px
+✓ [200% zoom × twist] progress="1 / 10" title="Unlimited All Units · WBJEE-JEE Twist (10 Qs)" overflow=2px launcher ovf=0px btn=286px zoom stem 102→512px option 54→110px
+✓ [200% zoom × mixed] progress="1 / 10" title="Unlimited All Units · Mixed (10 Qs)" overflow=3px launcher ovf=0px btn=286px zoom stem 102→614px option 54→110px
 ✓ [offline × standard] progress="1 / 10" title="Unlimited All Units · Standard (10 Qs)" overflow=0px
 ✓ [offline × twist] progress="1 / 10" title="Unlimited All Units · WBJEE-JEE Twist (10 Qs)" overflow=0px
 ✓ [offline × mixed] progress="1 / 10" title="Unlimited All Units · Mixed (10 Qs)" overflow=0px
@@ -118,10 +119,16 @@ Practice matrix — 12/12 mode×condition cells passed
 ✓ check_practice_matrix PASSED — 3 modes × (360×800, 1440×900, 200% zoom, offline) all green
 ```
 
-(The `<port>` is the ephemeral local server port; every result line is deterministic. The zoom
-columns are the rendered stem/option heights before→after the 200% zoom — see §6.1 for the
-enlargement assertion.) The offline cells ran with the service worker warmed online first
-(shell + banks precached), then `setOfflineMode(true)` — the launch flow works fully from cache.
+(The `<port>` is the ephemeral local server port. **Determinism note:** the *pass/fail result*
+of every cell is deterministic — re-running reproduces 12/12 — because each cell's verdict is
+computed from fixed assertions (stem rendered, progress pattern, mode label, overflow within
+tolerance, no console/HTTP errors, zoom growth ≥1.8×, launcher within viewport). The *rendered
+pixel measurements* printed on the zoom lines (stem/option heights, overflow, button position)
+are evidence values that vary between runs because each mode samples different seeded
+questions — they are not byte-identical outputs. The launcher `ovf`/`btn` columns confirm the
+launcher is exercised at 200% zoom with no horizontal clipping — see §6.1.) The offline cells
+ran with the service worker warmed online first (shell + banks precached), then
+`setOfflineMode(true)` — the launch flow works fully from cache.
 
 ### 5.3 Finding 3 (MINOR) — `__init__.py` divergence between repo and Drive
 
@@ -205,3 +212,52 @@ retained and fails the cell. `pageerror` remains strict.
 
 **Evidence:** the offline cells pass with zero retained console errors, i.e. the only offline
 failure observed is the expected `version.json` check.
+
+## 7. Recheck remediation — CHANGES REQUIRED on `65718d1` (both findings resolved)
+
+### 7.1 Finding 1 (MAJOR) — the zoomed launcher was not covered and overflowed
+
+**Root cause (confirmed by the revised matrix):** the 200% zoom was applied **after** the
+launch flow, so the practice **launcher** (mode cards, segmented mode toggle, launch button)
+was never exercised at enlarged size — only the post-launch question was. The reviewer's
+independent 360px check found the launcher content extending to **454px** (94px over the
+360px viewport), with the Mixed-mode segmented toggle partly outside the viewport.
+
+**Fix — two parts:**
+
+1. **Matrix now applies the zoom BEFORE the launch flow** and measures the launcher itself.
+   Each 200% zoom cell now captures `launcher = { scrollWidth, clientWidth, overflow,
+   segmented, launchBtn }` and asserts `launcherOk`: the launcher overflow ≤ tolerance **and**
+   the segmented toggle and launch button both sit inside the viewport (`right ≤ clientWidth`).
+   `launcherOk` is part of the zoom cell's pass criteria. The post-launch text-growth
+   assertion is retained (measure at zoom, remove zoom for the 1× baseline, require ≥1.8×).
+
+2. **CSS fix** in `assets/css/components.css`: `.segmented--compact` had a fixed
+   `min-width: 190px`, which scales to 380px under `zoom: 2` and overflows a 360px viewport.
+   Changed to `min-width: 0; max-width: 100%` so the control sizes to its content and caps at
+   the available width; the segmented grid's `auto-fit minmax(0,1fr)` still distributes the
+   three options evenly. This is the element the matrix measured at `right=454px`.
+
+**Evidence (script-computed, from the revised `check_practice_matrix.mjs` run):**
+
+```
+✓ [200% zoom × standard] ... launcher ovf=0px btn=286px zoom stem 77→410px option 54→150px
+✓ [200% zoom × twist]   ... launcher ovf=0px btn=286px zoom stem 102→512px option 54→110px
+✓ [200% zoom × mixed]   ... launcher ovf=0px btn=286px zoom stem 102→614px option 54→110px
+```
+
+The launcher overflow is now **0px** for all three zoom cells, the launch button sits at
+`right=286px` (within the 360px viewport), and the text-growth assertions still pass. The
+matrix is **12/12** with the launcher covered at 200% zoom.
+
+### 7.2 Finding 2 (MINOR) — stale "94 files" claims and a nondeterministic-evidence claim
+
+**Fix:** the record's summary, inventory, publish note, and acceptance lines now say **95/95**
+files (the matrix script was added to the Drive `generators/` folder in §6.2), and the
+generator top-level list now includes `check_practice_matrix.mjs` (8 files). The evidence
+block's determinism claim is corrected: the **pass/fail result of every cell is deterministic**
+(re-running reproduces 12/12, because each verdict is computed from fixed assertions), while
+the **rendered pixel measurements** printed on the zoom lines (stem/option heights, overflow,
+button position) are evidence values that **vary between runs** (each mode samples different
+seeded questions) — they are not byte-identical outputs. This distinction is stated explicitly
+in the evidence note.
