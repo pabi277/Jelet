@@ -5,7 +5,7 @@
 
 ## Goal
 Wire the Phase 15 `unlimited-<unitId>` banks (all 42 units after the Phase 15C
-extension, 1,672 SymPy-verified questions) into `#/practice` as a dedicated
+extension, 1,684 SymPy-verified questions) into `#/practice` as a dedicated
 **"Unlimited Unit Practice (∞)"** card, without breaking
 the existing 5-destination nav (Today · Learn · Practice · Papers · You) or the
 token/CSS laws (no hardcoded hex, tokens-only styling).
@@ -13,7 +13,7 @@ token/CSS laws (no hardcoded hex, tokens-only styling).
 > **Amendment A (2026-11-28):** Slices 16A–16C were originally scoped to the 7 Phase-15A
 > units (`E07, P12, C07, M08, C06, P09, P10`; 280 questions). The Phase 15C generator
 > extension added the remaining 35 units, so the card now offers **all 42 units**
-> (1,672 questions). All "7 units / 280 questions" references below refer to the original
+> (1,684 questions). All "7 units / 280 questions" references below refer to the original
 > 16A baseline; the shipped card iterates every `unlimited-<unitId>` set in the manifest.
 
 ## What ships (slices)

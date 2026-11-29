@@ -119,6 +119,40 @@ def _finite(v) -> bool:
         return False
 
 
+# Math-mode-only control sequences that are invalid inside \text{...}.
+_TEXT_FORBIDDEN_MACROS = ("\\cdot", "\\times", "\\frac", "\\dfrac", "\\sqrt",
+                          "\\sin", "\\cos", "\\tan", "\\log", "\\ln", "\\pi")
+
+
+def _extract_text_spans(latex: str):
+    """Yield the content of every \text{...} span (brace-balanced, nested ok)."""
+    i = 0
+    while True:
+        j = latex.find("\\text", i)
+        if j == -1:
+            return
+        k = j + len("\\text")
+        # skip whitespace between \text and {
+        while k < len(latex) and latex[k] in " \t":
+            k += 1
+        if k < len(latex) and latex[k] == "{":
+            depth = 0
+            k += 1
+            start = k
+            while k < len(latex):
+                if latex[k] == "{":
+                    depth += 1
+                elif latex[k] == "}":
+                    if depth == 0:
+                        yield latex[start:k]
+                        break
+                    depth -= 1
+                k += 1
+            i = k + 1
+        else:
+            i = k
+
+
 def _check_latex(latex: str, where: str, fails: list):
     if latex.count("$") % 2 != 0:
         fails.append(f"{where}: unbalanced $ delimiters")
@@ -129,6 +163,15 @@ def _check_latex(latex: str, where: str, fails: list):
         )
     if re.search(r"\\cdot[A-Za-z]", latex):
         fails.append(f"{where}: broken '\\cdot<letter>' macro in {latex!r}")
+    # Reject math-mode-only macros used inside \text{...} (KaTeX parse error).
+    for span in _extract_text_spans(latex):
+        for macro in _TEXT_FORBIDDEN_MACROS:
+            if macro in span:
+                fails.append(
+                    f"{where}: math-mode macro {macro!r} inside \\text{{...}} "
+                    f"in {latex!r}"
+                )
+                break
 
 
 def _match_option(options, expected):
@@ -1064,6 +1107,9 @@ def verify_file(path: str):
         fails.append(f"{sid}: set setKind != unlimited-unit")
     if set_doc.get("questionCount") != len(questions):
         fails.append(f"{sid}: questionCount {set_doc.get('questionCount')} != actual {len(questions)}")
+    # Phase 15 acceptance: every unlimited-unit bank must carry >= 40 questions.
+    if len(questions) < 40:
+        fails.append(f"{sid}: only {len(questions)} questions (Phase 15 requires >= 40)")
     expected_max = sum(q.get("fullTwelfths", 0) for q in questions)
     if set_doc.get("maxTwelfths") != expected_max:
         fails.append(f"{sid}: maxTwelfths {set_doc.get('maxTwelfths')} != sum(fullTwelfths) {expected_max}")

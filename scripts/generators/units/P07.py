@@ -25,7 +25,7 @@ class P07BubblePressure(BaseGenerator):
         return {
             "stem": (
                 f"A soap bubble of radius $r={r}$ has surface tension $T={T}\\,\\text{{N/m}}$. "
-                f"The excess pressure $\\Delta P$ inside it is (SI units; take g = 10 where the formula uses it)"
+                f"The excess pressure $\\Delta P$ inside it is (in pascals)"
             ),
             "options": options,
             "correct_letters": correct,
@@ -55,7 +55,7 @@ class P07DropletPressure(BaseGenerator):
         return {
             "stem": (
                 f"A liquid drop of radius $r={r}$ has surface tension $T={T}\\,\\text{{N/m}}$. "
-                f"The excess pressure $\\Delta P$ inside it is (SI units; take g = 10 where the formula uses it)"
+                f"The excess pressure $\\Delta P$ inside it is (in pascals)"
             ),
             "options": options,
             "correct_letters": correct,
@@ -86,7 +86,7 @@ class P07CapillaryRise(BaseGenerator):
         return {
             "stem": (
                 f"A capillary tube of radius $r={r}$ is dipped in a liquid of density "
-                f"$\\rho={rho}$ and surface tension $T={T}$, with $g=10$. The capillary rise $h$ is (SI units; take g = 10 where the formula uses it)"
+                f"$\\rho={rho}$ and surface tension $T={T}$, with $g=10$ and complete wetting (contact angle $\\theta=0^\\circ$). The capillary rise $h$ is (in metres)"
             ),
             "options": options,
             "correct_letters": correct,
@@ -116,7 +116,7 @@ class P07SurfaceEnergy(BaseGenerator):
         return {
             "stem": (
                 f"A liquid surface of area $A={A}\\,\\text{{m}}^2$ has surface tension "
-                f"$T={T}\\,\\text{{N/m}}$. The surface energy $E$ is (SI units; take g = 10 where the formula uses it)"
+                f"$T={T}\\,\\text{{N/m}}$. The surface energy $E$ is (in joules)"
             ),
             "options": options,
             "correct_letters": correct,

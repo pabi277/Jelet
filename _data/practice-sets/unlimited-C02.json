@@ -9,10 +9,10 @@
   "unitIds": [
     "C02"
   ],
-  "questionCount": 37,
-  "maxTwelfths": 444,
-  "recommendedMinutes": 74,
-  "authoringNote": "Procedurally generated, 100% originally authored, SymPy-verified (37 questions).",
+  "questionCount": 40,
+  "maxTwelfths": 480,
+  "recommendedMinutes": 80,
+  "authoringNote": "Procedurally generated, 100% originally authored, SymPy-verified (40 questions).",
   "questions": [
     {
       "id": "unlim-C02-q001",
@@ -1433,7 +1433,7 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "An atom has $V=4$ valence electrons. According to the octet rule, the number of electrons it needs to gain or share to complete its valence octet is",
+      "stemLatex": "An atom in this molecule has $V=4$ valence electrons. According to the octet rule, the number of electrons it needs to gain or share to complete its valence octet is",
       "stemFigure": null,
       "options": [
         {
@@ -1480,7 +1480,7 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "An atom has $V=6$ valence electrons. According to the octet rule, the number of electrons it needs to gain or share to complete its valence octet is",
+      "stemLatex": "An atom in this molecule has $V=6$ valence electrons. According to the octet rule, the number of electrons it needs to gain or share to complete its valence octet is",
       "stemFigure": null,
       "options": [
         {
@@ -1527,7 +1527,7 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "An atom has $V=2$ valence electrons. According to the octet rule, the number of electrons it needs to gain or share to complete its valence octet is",
+      "stemLatex": "An atom in this molecule has $V=2$ valence electrons. According to the octet rule, the number of electrons it needs to gain or share to complete its valence octet is",
       "stemFigure": null,
       "options": [
         {
@@ -1574,7 +1574,7 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "An atom has $V=1$ valence electrons. According to the octet rule, the number of electrons it needs to gain or share to complete its valence octet is",
+      "stemLatex": "The central atom has $V=2$ valence electrons. According to the octet rule, the number of electrons it needs to gain or share to complete its valence octet is",
       "stemFigure": null,
       "options": [
         {
@@ -1584,27 +1584,27 @@
         },
         {
           "id": "B",
-          "latex": "$1$",
+          "latex": "$3$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$\\frac{7}{2}$",
+          "latex": "$2$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$8$",
+          "latex": "$6$",
           "figure": null
         }
       ],
       "key": {
         "status": "active",
         "correct": [
-          "A"
+          "D"
         ],
         "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator bond_octet (seed=42301)"
+        "sourceRef": "Unlimited generator bond_octet (seed=42300)"
       },
       "difficulty": "easy",
       "tags": [
@@ -1621,37 +1621,37 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "An atom has $V=5$ valence electrons. According to the octet rule, the number of electrons it needs to gain or share to complete its valence octet is",
+      "stemLatex": "The central atom has $V=6$ valence electrons. According to the octet rule, the number of electrons it needs to gain or share to complete its valence octet is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$4$",
+          "latex": "$6$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$3$",
+          "latex": "$1$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$\\frac{3}{2}$",
+          "latex": "$3$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$5$",
+          "latex": "$2$",
           "figure": null
         }
       ],
       "key": {
         "status": "active",
         "correct": [
-          "B"
+          "D"
         ],
         "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator bond_octet (seed=42403)"
+        "sourceRef": "Unlimited generator bond_octet (seed=42400)"
       },
       "difficulty": "easy",
       "tags": [
@@ -1668,37 +1668,37 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "An atom has $V=3$ valence electrons. According to the octet rule, the number of electrons it needs to gain or share to complete its valence octet is",
+      "stemLatex": "An atom in this molecule has $V=1$ valence electrons. According to the octet rule, the number of electrons it needs to gain or share to complete its valence octet is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$5$",
+          "latex": "$1$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$6$",
+          "latex": "$\\frac{7}{2}$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$\\frac{5}{2}$",
+          "latex": "$8$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$3$",
+          "latex": "$7$",
           "figure": null
         }
       ],
       "key": {
         "status": "active",
         "correct": [
-          "A"
+          "D"
         ],
         "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator bond_octet (seed=42502)"
+        "sourceRef": "Unlimited generator bond_octet (seed=42500)"
       },
       "difficulty": "easy",
       "tags": [
@@ -1715,37 +1715,178 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "An atom has $V=7$ valence electrons. According to the octet rule, the number of electrons it needs to gain or share to complete its valence octet is",
+      "stemLatex": "A main-group atom currently has $V=5$ valence electrons. According to the octet rule, the number of electrons it needs to gain or share to complete its valence octet is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$7$",
+          "latex": "$4$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$2$",
+          "latex": "$3$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$\\frac{1}{2}$",
+          "latex": "$5$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$1$",
+          "latex": "$\\frac{3}{2}$",
           "figure": null
         }
       ],
       "key": {
         "status": "active",
         "correct": [
-          "D"
+          "B"
         ],
         "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator bond_octet (seed=42602)"
+        "sourceRef": "Unlimited generator bond_octet (seed=42600)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "bonding",
+        "octet"
+      ]
+    },
+    {
+      "id": "unlim-C02-q038",
+      "qNumber": 38,
+      "sourceType": "unlimited-unit",
+      "subjectId": "CHEM",
+      "unitId": "C02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The central atom has $V=5$ valence electrons. According to the octet rule, the number of electrons it needs to gain or share to complete its valence octet is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{3}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator bond_octet (seed=42700)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "bonding",
+        "octet"
+      ]
+    },
+    {
+      "id": "unlim-C02-q039",
+      "qNumber": 39,
+      "sourceType": "unlimited-unit",
+      "subjectId": "CHEM",
+      "unitId": "C02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An atom has $V=6$ valence electrons. According to the octet rule, the number of electrons it needs to gain or share to complete its valence octet is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$6$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator bond_octet (seed=42803)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "bonding",
+        "octet"
+      ]
+    },
+    {
+      "id": "unlim-C02-q040",
+      "qNumber": 40,
+      "sourceType": "unlimited-unit",
+      "subjectId": "CHEM",
+      "unitId": "C02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An atom has $V=4$ valence electrons. According to the octet rule, the number of electrons it needs to gain or share to complete its valence octet is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$6$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator bond_octet (seed=42901)"
       },
       "difficulty": "easy",
       "tags": [

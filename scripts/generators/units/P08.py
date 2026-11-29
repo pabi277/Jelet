@@ -25,7 +25,7 @@ class P08Upthrust(BaseGenerator):
         return {
             "stem": (
                 f"A body displaces a volume $V={V}\\,\\text{{m}}^3$ of a liquid of density "
-                f"$\\rho={rho}$ with $g=10$. The upthrust $F$ is (SI units; take g = 10 where the formula uses it)"
+                f"$\\rho={rho}$ with $g=10$. The upthrust $F$ is (in newtons)"
             ),
             "options": options,
             "correct_letters": correct,
@@ -53,7 +53,7 @@ class P08Pressure(BaseGenerator):
             values = [P, P + 1, P - 1, P + 2]
         options, correct = build_options(rng, values, [0])
         return {
-            "stem": f"A force $F={F}\\,\\text{{N}}$ acts on an area $A={A}\\,\\text{{m}}^2$. The pressure $P$ is (SI units; take g = 10 where the formula uses it)",
+            "stem": f"A force $F={F}\\,\\text{{N}}$ acts on an area $A={A}\\,\\text{{m}}^2$. The pressure $P$ is (in pascals)",
             "options": options,
             "correct_letters": correct,
             "solution": {
@@ -83,7 +83,7 @@ class P08Hydraulic(BaseGenerator):
         return {
             "stem": (
                 f"In a hydraulic lift, a small force $F_1={F1}$ acts on area $A_1={A1}$. The larger "
-                f"piston has area $A_2={A2}$. The force $F_2$ on it is (SI units; take g = 10 where the formula uses it)"
+                f"piston has area $A_2={A2}$. The force $F_2$ on it is (in newtons)"
             ),
             "options": options,
             "correct_letters": correct,
@@ -112,7 +112,7 @@ class P08BernoulliSpeed(BaseGenerator):
         return {
             "stem": (
                 f"A liquid falls through a height $h={h}\\,\\text{{m}}$ with $g=10\\,\\text{{m/s}}^2$. "
-                f"The speed $v$ gained is (SI units; take g = 10 where the formula uses it)"
+                f"The speed $v$ gained is (in m/s)"
             ),
             "options": options,
             "correct_letters": correct,

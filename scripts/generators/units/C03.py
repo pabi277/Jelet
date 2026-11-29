@@ -23,7 +23,7 @@ class C03Molarity(BaseGenerator):
         return {
             "stem": (
                 f"A solution contains $n={mol}$ moles of solute dissolved in $V={V}\\,\\text{{L}}$. "
-                f"The molarity $M$ is (concentrations in mol/L, SI-compatible units)"
+                f"The molarity $M$ is (in mol/L)"
             ),
             "options": options,
             "correct_letters": correct,
@@ -53,7 +53,7 @@ class C03Normality(BaseGenerator):
         return {
             "stem": (
                 f"A solution contains $E={eq}$ equivalents of solute in $V={V}\\,\\text{{L}}$. "
-                f"The normality $N$ is (concentrations in mol/L, SI-compatible units)"
+                f"The normality $N$ is (in eq/L)"
             ),
             "options": options,
             "correct_letters": correct,
@@ -83,7 +83,7 @@ class C03MolesFromMass(BaseGenerator):
         return {
             "stem": (
                 f"A sample has mass $m={mass}\\,\\text{{g}}$ and molar mass $M={MM}\\,\\text{{g/mol}}$. "
-                f"The number of moles is (concentrations in mol/L, SI-compatible units)"
+                f"The number of moles is"
             ),
             "options": options,
             "correct_letters": correct,
@@ -114,7 +114,7 @@ class C03PhValue(BaseGenerator):
         return {
             "stem": (
                 f"A solution has hydrogen-ion concentration $[H^+]=10^{{-{k}}}\\,\\text{{M}}$. "
-                f"The pH of the solution is (concentrations in mol/L, SI-compatible units)"
+                f"The pH of the solution is"
             ),
             "options": options,
             "correct_letters": correct,

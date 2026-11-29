@@ -502,6 +502,36 @@
         {
           "stepNumber": 1,
           "title": "Apply needed = 8 − valence",
+          "bodyLatex": "$\\text{needed} = 8 - 2 = 6$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: needed = 8 - val = 6."
+      }
+    },
+    "unlim-C02-q035": {
+      "conceptSummary": "$\\text{{needed}}=8-\\text{{valence electrons}}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply needed = 8 − valence",
+          "bodyLatex": "$\\text{needed} = 8 - 6 = 2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: needed = 8 - val = 2."
+      }
+    },
+    "unlim-C02-q036": {
+      "conceptSummary": "$\\text{{needed}}=8-\\text{{valence electrons}}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply needed = 8 − valence",
           "bodyLatex": "$\\text{needed} = 8 - 1 = 7$."
         }
       ],
@@ -511,7 +541,7 @@
         "note": "sympy: needed = 8 - val = 7."
       }
     },
-    "unlim-C02-q035": {
+    "unlim-C02-q037": {
       "conceptSummary": "$\\text{{needed}}=8-\\text{{valence electrons}}$.",
       "steps": [
         {
@@ -526,34 +556,49 @@
         "note": "sympy: needed = 8 - val = 3."
       }
     },
-    "unlim-C02-q036": {
+    "unlim-C02-q038": {
       "conceptSummary": "$\\text{{needed}}=8-\\text{{valence electrons}}$.",
       "steps": [
         {
           "stepNumber": 1,
           "title": "Apply needed = 8 − valence",
-          "bodyLatex": "$\\text{needed} = 8 - 3 = 5$."
+          "bodyLatex": "$\\text{needed} = 8 - 5 = 3$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: needed = 8 - val = 5."
+        "note": "sympy: needed = 8 - val = 3."
       }
     },
-    "unlim-C02-q037": {
+    "unlim-C02-q039": {
       "conceptSummary": "$\\text{{needed}}=8-\\text{{valence electrons}}$.",
       "steps": [
         {
           "stepNumber": 1,
           "title": "Apply needed = 8 − valence",
-          "bodyLatex": "$\\text{needed} = 8 - 7 = 1$."
+          "bodyLatex": "$\\text{needed} = 8 - 6 = 2$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: needed = 8 - val = 1."
+        "note": "sympy: needed = 8 - val = 2."
+      }
+    },
+    "unlim-C02-q040": {
+      "conceptSummary": "$\\text{{needed}}=8-\\text{{valence electrons}}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply needed = 8 − valence",
+          "bodyLatex": "$\\text{needed} = 8 - 4 = 4$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: needed = 8 - val = 4."
       }
     }
   }

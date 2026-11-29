@@ -457,22 +457,7 @@
         {
           "stepNumber": 1,
           "title": "Apply Cp = Cv + R",
-          "bodyLatex": "$C_p = 18 + 8.314 = \\frac{13157}{500}\\,\\text{J/(mol\\cdot K)}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: Cp = Cv + R = 13157/500."
-      }
-    },
-    "unlim-P11-q032": {
-      "conceptSummary": "$C_p=C_v+R$ (Mayer's relation).",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Apply Cp = Cv + R",
-          "bodyLatex": "$C_p = 25 + 8.314 = \\frac{16657}{500}\\,\\text{J/(mol\\cdot K)}$."
+          "bodyLatex": "$C_p = 25 + 8.314 = \\frac{16657}{500}\\,\\text{J/(mol}\\cdot\\text{K)}$."
         }
       ],
       "verification": {
@@ -481,13 +466,28 @@
         "note": "sympy: Cp = Cv + R = 16657/500."
       }
     },
+    "unlim-P11-q032": {
+      "conceptSummary": "$C_p=C_v+R$ (Mayer's relation).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply Cp = Cv + R",
+          "bodyLatex": "$C_p = 10 + 8.314 = \\frac{9157}{500}\\,\\text{J/(mol}\\cdot\\text{K)}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: Cp = Cv + R = 9157/500."
+      }
+    },
     "unlim-P11-q033": {
       "conceptSummary": "$C_p=C_v+R$ (Mayer's relation).",
       "steps": [
         {
           "stepNumber": 1,
           "title": "Apply Cp = Cv + R",
-          "bodyLatex": "$C_p = 12 + 8.314 = \\frac{10157}{500}\\,\\text{J/(mol\\cdot K)}$."
+          "bodyLatex": "$C_p = 12 + 8.314 = \\frac{10157}{500}\\,\\text{J/(mol}\\cdot\\text{K)}$."
         }
       ],
       "verification": {
@@ -502,13 +502,13 @@
         {
           "stepNumber": 1,
           "title": "Apply Cp = Cv + R",
-          "bodyLatex": "$C_p = 20 + 8.314 = \\frac{14157}{500}\\,\\text{J/(mol\\cdot K)}$."
+          "bodyLatex": "$C_p = 27 + 8.314 = \\frac{17657}{500}\\,\\text{J/(mol}\\cdot\\text{K)}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: Cp = Cv + R = 14157/500."
+        "note": "sympy: Cp = Cv + R = 17657/500."
       }
     },
     "unlim-P11-q035": {
@@ -517,13 +517,13 @@
         {
           "stepNumber": 1,
           "title": "Apply Cp = Cv + R",
-          "bodyLatex": "$C_p = 15 + 8.314 = \\frac{11657}{500}\\,\\text{J/(mol\\cdot K)}$."
+          "bodyLatex": "$C_p = 22 + 8.314 = \\frac{15157}{500}\\,\\text{J/(mol}\\cdot\\text{K)}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: Cp = Cv + R = 11657/500."
+        "note": "sympy: Cp = Cv + R = 15157/500."
       }
     },
     "unlim-P11-q036": {
@@ -532,13 +532,73 @@
         {
           "stepNumber": 1,
           "title": "Apply Cp = Cv + R",
-          "bodyLatex": "$C_p = 10 + 8.314 = \\frac{9157}{500}\\,\\text{J/(mol\\cdot K)}$."
+          "bodyLatex": "$C_p = 30 + 8.314 = \\frac{19157}{500}\\,\\text{J/(mol}\\cdot\\text{K)}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: Cp = Cv + R = 9157/500."
+        "note": "sympy: Cp = Cv + R = 19157/500."
+      }
+    },
+    "unlim-P11-q037": {
+      "conceptSummary": "$C_p=C_v+R$ (Mayer's relation).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply Cp = Cv + R",
+          "bodyLatex": "$C_p = 20 + 8.314 = \\frac{14157}{500}\\,\\text{J/(mol}\\cdot\\text{K)}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: Cp = Cv + R = 14157/500."
+      }
+    },
+    "unlim-P11-q038": {
+      "conceptSummary": "$C_p=C_v+R$ (Mayer's relation).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply Cp = Cv + R",
+          "bodyLatex": "$C_p = 8 + 8.314 = \\frac{8157}{500}\\,\\text{J/(mol}\\cdot\\text{K)}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: Cp = Cv + R = 8157/500."
+      }
+    },
+    "unlim-P11-q039": {
+      "conceptSummary": "$C_p=C_v+R$ (Mayer's relation).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply Cp = Cv + R",
+          "bodyLatex": "$C_p = 28 + 8.314 = \\frac{18157}{500}\\,\\text{J/(mol}\\cdot\\text{K)}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: Cp = Cv + R = 18157/500."
+      }
+    },
+    "unlim-P11-q040": {
+      "conceptSummary": "$C_p=C_v+R$ (Mayer's relation).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply Cp = Cv + R",
+          "bodyLatex": "$C_p = 15 + 8.314 = \\frac{11657}{500}\\,\\text{J/(mol}\\cdot\\text{K)}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: Cp = Cv + R = 11657/500."
       }
     }
   }

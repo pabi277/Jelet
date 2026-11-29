@@ -54,7 +54,7 @@ class P14LensPower(BaseGenerator):
         return {
             "stem": (
                 f"A thin lens in air has focal length $f={f}\\,\\text{{cm}}$. "
-                f"The power $P$ of the lens is (in dioptres, with $f$ in metres) (all distances in the same unit, SI units)"
+                f"The power $P$ of the lens is (in dioptres, with $f$ in metres)"
             ),
             "options": options,
             "correct_letters": correct,

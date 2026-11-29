@@ -15,12 +15,16 @@ class P13SnellIndex(BaseGenerator):
     difficulty = "medium"; tags = ["refraction", "snell"]
 
     def make(self, rng: SeededRNG):
-        # sin i, sin r must both lie in (0, 1) for real angles
+        # sin i, sin r must both lie in (0, 1) for real angles, and for a ray
+        # entering an optical medium from air we need sin i > sin r so n > 1.
         sines = [sp.Rational(1, 2), sp.Rational(1, 3), sp.Rational(2, 3),
                  sp.Rational(1, 4), sp.Rational(3, 4), sp.Rational(2, 5),
                  sp.Rational(3, 5), sp.Rational(4, 5)]
-        si = rng.choice(sines)
-        sr = rng.choice([s for s in sines if s != si])
+        # pick two distinct sines; assign the larger to sin i, smaller to sin r
+        a = rng.choice(sines)
+        b = rng.choice([s for s in sines if s != a])
+        si = max(a, b)
+        sr = min(a, b)
         n = sp.simplify(si / sr)
         values = [n, si, sr, n + 1]
         if len({sp.simplify(v) for v in values}) < 4:
@@ -29,7 +33,7 @@ class P13SnellIndex(BaseGenerator):
         return {
             "stem": (
                 f"A ray enters a medium from air with $\\sin i={latex_expr(si)}$ and "
-                f"$\\sin r={latex_expr(sr)}$. The refractive index $n$ of the medium is (SI units; angles in radians)"
+                f"$\\sin r={latex_expr(sr)}$. The refractive index $n$ of the medium is"
             ),
             "options": options,
             "correct_letters": correct,
@@ -58,7 +62,7 @@ class P13RefractiveSpeed(BaseGenerator):
         return {
             "stem": (
                 f"The speed of light in vacuum is $c=3\\times 10^8\\,\\text{{m/s}}$. In a medium "
-                f"of refractive index $n={n}$, the speed $v$ is (in units of $10^8\\,\\text{{m/s}}$) (SI units; angles in radians)"
+                f"of refractive index $n={n}$, the speed $v$ is (in units of $10^8\\,\\text{{m/s}}$)"
             ),
             "options": options,
             "correct_letters": correct,
@@ -107,9 +111,14 @@ class P13RefractiveIndex(BaseGenerator):
     difficulty = "easy"; tags = ["refraction", "index"]
 
     def make(self, rng: SeededRNG):
-        # v must be < c (=3 in units of 10^8 m/s) so n = c/v > 1
-        speeds = [sp.Rational(1, 2), sp.Integer(1), sp.Rational(3, 2),
-                  sp.Integer(2), sp.Rational(5, 2)]
+        # v must be < c (=3 in units of 10^8 m/s) so n = c/v > 1; a wide pool
+        # of distinct speeds keeps the template producing >= 10 unique stems.
+        speeds = [sp.Rational(1, 2), sp.Rational(2, 3), sp.Rational(3, 4),
+                  sp.Rational(4, 5), sp.Integer(1), sp.Rational(6, 5),
+                  sp.Rational(5, 4), sp.Rational(4, 3), sp.Rational(3, 2),
+                  sp.Rational(8, 5), sp.Rational(5, 3), sp.Integer(2),
+                  sp.Rational(9, 5), sp.Rational(7, 4), sp.Rational(11, 6),
+                  sp.Rational(5, 2)]
         v = rng.choice(speeds)
         n = sp.simplify(C / v)
         values = [n, C * v, n / 2, n + 1]
@@ -119,7 +128,7 @@ class P13RefractiveIndex(BaseGenerator):
         return {
             "stem": (
                 f"Light travels in a medium at speed $v={latex_expr(v)}\\times 10^8\\,\\text{{m/s}}$. "
-                f"With $c=3\\times 10^8\\,\\text{{m/s}}$, the refractive index $n$ is (SI units; angles in radians)"
+                f"With $c=3\\times 10^8\\,\\text{{m/s}}$, the refractive index $n$ is"
             ),
             "options": options,
             "correct_letters": correct,

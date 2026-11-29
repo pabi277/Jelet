@@ -26,7 +26,7 @@ class P11Heat(BaseGenerator):
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
-                f"A mass $m={m}\\,\\text{{kg}}$ is heated with specific heat $c={c}\\,\\text{{J/(kg\\cdot K)}}$ "
+                f"A mass $m={m}\\,\\text{{kg}}$ is heated with specific heat $c={c}\\,\\text{{J/(kg}}\\cdot\\text{{K)}}$ "
                 f"through a temperature rise $\\Delta T={dT}\\,\\text{{K}}$. The heat $Q$ supplied is (SI units throughout)"
             ),
             "options": options,
@@ -58,7 +58,7 @@ class P11InternalEnergy(BaseGenerator):
         return {
             "stem": (
                 f"An ideal gas has $n={n}$ moles, molar heat capacity at constant volume "
-                f"$C_v={Cv}\\,\\text{{J/(mol\\cdot K)}}$ and is heated through "
+                f"$C_v={Cv}\\,\\text{{J/(mol}}\\cdot\\text{{K)}}$ and is heated through "
                 f"$\\Delta T={dT}\\,\\text{{K}}$. The change in internal energy "
                 f"$\\Delta U$ is (SI units throughout)"
             ),
@@ -110,8 +110,9 @@ class P11MayerRelation(BaseGenerator):
     difficulty = "medium"; tags = ["thermodynamics", "mayer"]
 
     def make(self, rng: SeededRNG):
-        # realistic molar heat capacities at constant volume, in J/(mol·K)
-        Cv = sp.Rational(rng.choice([10, 12, 15, 18, 20, 25]), 1)
+        # realistic molar heat capacities at constant volume, in J/(mol·K);
+        # a wide pool keeps the template producing >= 10 unique stems.
+        Cv = sp.Rational(rng.choice([8, 10, 12, 15, 18, 20, 22, 25, 27, 28, 30]), 1)
         Cp = sp.simplify(Cv + R)
         values = [Cp, Cv, Cp - 1, Cv + 1]
         if len({sp.simplify(v) for v in values}) < 4:
@@ -120,8 +121,8 @@ class P11MayerRelation(BaseGenerator):
         return {
             "stem": (
                 f"For an ideal gas the molar heat capacity at constant volume is "
-                f"$C_v={latex_expr(Cv)}\\,\\text{{J/(mol\\cdot K)}}$ and "
-                f"$R=8.314\\,\\text{{J/(mol\\cdot K)}}$. The molar heat capacity at constant "
+                f"$C_v={latex_expr(Cv)}\\,\\text{{J/(mol}}\\cdot\\text{{K)}}$ and "
+                f"$R=8.314\\,\\text{{J/(mol}}\\cdot\\text{{K)}}$. The molar heat capacity at constant "
                 f"pressure $C_p$ is (SI units throughout)"
             ),
             "options": options,
@@ -130,7 +131,7 @@ class P11MayerRelation(BaseGenerator):
                 "conceptSummary": "$C_p=C_v+R$ (Mayer's relation).",
                 "steps": [
                     {"stepNumber": 1, "title": "Apply Cp = Cv + R",
-                     "bodyLatex": f"$C_p = {latex_expr(Cv)} + 8.314 = {latex_expr(Cp)}\\,\\text{{J/(mol\\cdot K)}}$."},
+                     "bodyLatex": f"$C_p = {latex_expr(Cv)} + 8.314 = {latex_expr(Cp)}\\,\\text{{J/(mol}}\\cdot\\text{{K)}}$."},
                 ],
                 "verification_note": f"sympy: Cp = Cv + R = {Cp}.",
             },

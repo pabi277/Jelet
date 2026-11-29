@@ -23,6 +23,11 @@ import {
   loadSolutionForQuestion,
 } from "../core/data-loader.js";
 import { rephraseStem, isAiTwistAvailable, isAiTwistAutoSend } from "../core/ai-twist.js";
+import {
+  twistWeight,
+  weightedSampleNoReplace,
+  stratifiedSample,
+} from "../core/practice-select.js";
 import { renderLatex, escapeHtml } from "../core/math.js";
 import {
   scoreQuestion,
@@ -155,80 +160,6 @@ export async function renderPracticeArena(main, query) {
       if (s) pool.push(...(s.questions || []));
     }
     return pool.filter((q) => !isVoidedQuestion(q));
-  }
-
-  /**
-   * WBJEE-JEE Twist difficulty weight — biases the draw toward harder,
-   * multi-concept items (Category-II, hard difficulty) so the Twist mode is a
-   * genuine "harder multi-concept framing" rather than a plain reseed.
-   */
-  function twistWeight(q) {
-    if (Number(q.category) === 2) return 6;
-    if (q.difficulty === "hard") return 3;
-    if (q.difficulty === "medium") return 2;
-    return 1;
-  }
-
-  /** Weighted sample without replacement using a seeded PRNG. */
-  function weightedSampleNoReplace(items, count, rng) {
-    const remaining = items.map((it) => ({ it, w: Math.max(0, it.w) }));
-    const picked = [];
-    while (picked.length < count && remaining.length) {
-      let total = 0;
-      for (const r of remaining) total += r.w;
-      if (total <= 0) {
-        // all weights exhausted: fall back to uniform for the rest
-        const idx = Math.floor(rng() * remaining.length);
-        picked.push(remaining.splice(idx, 1)[0].it);
-        continue;
-      }
-      let threshold = rng() * total;
-      let chosen = remaining.length - 1;
-      for (let i = 0; i < remaining.length; i++) {
-        threshold -= remaining[i].w;
-        if (threshold <= 0) {
-          chosen = i;
-          break;
-        }
-      }
-      picked.push(remaining.splice(chosen, 1)[0].it);
-    }
-    return picked;
-  }
-
-  /**
-   * Stratified sample: split the pool by difficulty, shuffle each stratum with
-   * the seeded PRNG, then take round-robin so the batch "mixes" across
-   * difficulties/templates rather than drawing uniformly from the whole bank.
-   */
-  function stratifiedSample(pool, count, rng) {
-    const strata = { easy: [], medium: [], hard: [] };
-    for (const q of pool) {
-      const key = strata[q.difficulty] ? q.difficulty : "easy";
-      strata[key].push(q);
-    }
-    for (const k of Object.keys(strata)) {
-      for (let i = strata[k].length - 1; i > 0; i--) {
-        const j = Math.floor(rng() * (i + 1));
-        [strata[k][i], strata[k][j]] = [strata[k][j], strata[k][i]];
-      }
-    }
-    const keys = Object.keys(strata).filter((k) => strata[k].length);
-    const picked = [];
-    let cursor = 0;
-    while (picked.length < count) {
-      let advanced = false;
-      for (let i = 0; i < keys.length && picked.length < count; i++) {
-        const k = keys[(cursor + i) % keys.length];
-        if (strata[k].length) {
-          picked.push(strata[k].shift());
-          advanced = true;
-        }
-      }
-      if (!advanced) break;
-      cursor++;
-    }
-    return picked;
   }
 
   function getEffectiveRouting() {
@@ -406,7 +337,7 @@ export async function renderPracticeArena(main, query) {
     let sampled;
     if (unlimitedMode === "twist") {
       const rng = mulberry32((Date.now() ^ 0x9e3779b9) >>> 0);
-      const weighted = pool.map((q) => ({ q, w: twistWeight(q) }));
+      const weighted = pool.map((q) => ({ it: q, w: twistWeight(q) }));
       sampled = { questions: weightedSampleNoReplace(weighted, unlimitedBatch, rng) };
     } else if (unlimitedMode === "mixed") {
       const rng = mulberry32((Date.now() ^ 0x1234567) >>> 0);
@@ -524,9 +455,9 @@ export async function renderPracticeArena(main, query) {
             <div class="cluster-xs" style="margin-top:var(--space-xs);flex-wrap:wrap">
               <span class="form-label">Mode</span>
               <div class="segmented segmented--compact" id="unlimitedModeToggle" role="radiogroup" aria-label="Unlimited practice mode">
-                <button type="button" class="segmented__opt ${unlimitedMode === "standard" ? "is-active" : ""}" role="radio" aria-checked="${unlimitedMode === "standard" ? "true" : "false"}" data-mode="standard">Standard</button>
-                <button type="button" class="segmented__opt ${unlimitedMode === "twist" ? "is-active" : ""}" role="radio" aria-checked="${unlimitedMode === "twist" ? "true" : "false"}" data-mode="twist">WBJEE-JEE Twist</button>
-                <button type="button" class="segmented__opt ${unlimitedMode === "mixed" ? "is-active" : ""}" role="radio" aria-checked="${unlimitedMode === "mixed" ? "true" : "false"}" data-mode="mixed">Mixed</button>
+                <button type="button" class="segmented__opt ${unlimitedMode === "standard" ? "is-active" : ""}" role="radio" aria-checked="${unlimitedMode === "standard" ? "true" : "false"}" tabindex="${unlimitedMode === "standard" ? "0" : "-1"}" data-mode="standard">Standard</button>
+                <button type="button" class="segmented__opt ${unlimitedMode === "twist" ? "is-active" : ""}" role="radio" aria-checked="${unlimitedMode === "twist" ? "true" : "false"}" tabindex="${unlimitedMode === "twist" ? "0" : "-1"}" data-mode="twist">WBJEE-JEE Twist</button>
+                <button type="button" class="segmented__opt ${unlimitedMode === "mixed" ? "is-active" : ""}" role="radio" aria-checked="${unlimitedMode === "mixed" ? "true" : "false"}" tabindex="${unlimitedMode === "mixed" ? "0" : "-1"}" data-mode="mixed">Mixed</button>
               </div>
             </div>
             <label class="form-field ai-twist-row" style="margin-top:var(--space-xs)">
@@ -586,9 +517,13 @@ export async function renderPracticeArena(main, query) {
         ev.preventDefault();
         const idx = modeRadios.findIndex((b) => b === document.activeElement);
         const next = (idx + (ev.key === "ArrowRight" || ev.key === "ArrowDown" ? 1 : -1) + modeRadios.length) % modeRadios.length;
-        modeRadios[next].focus();
-        unlimitedMode = modeRadios[next].dataset.mode;
+        const chosenMode = modeRadios[next].dataset.mode;
+        unlimitedMode = chosenMode;
+        // renderModeCards() rebuilds the card DOM, so re-query from the
+        // persistent root and re-focus the freshly-rendered radio (roving
+        // tabindex keeps the rest out of tab order).
         renderModeCards();
+        root.querySelector(`#unlimitedModeToggle [data-mode="${chosenMode}"]`)?.focus();
       });
       $(`#unlimitedAiTwistChk`, unlimitedCard)?.addEventListener("change", (ev) => {
         unlimitedAiTwist = ev.target.checked;
@@ -1145,11 +1080,19 @@ export async function renderPracticeRunner(main, sessionId, { openAiTutor } = {}
         solution = null;
       }
     }
-    if (myController.signal.aborted) return; // superseded or route-exited
+    if (myController.signal.aborted) {
+      // Superseded or route-exited: remove the loading marker so returning to
+      // this question retries instead of staying stuck on "rephrasing…".
+      rephraseCache.delete(q.id);
+      return;
+    }
     const rephrased = await rephraseStem(q, solution, { signal: myController.signal });
     // If this request was aborted (navigation / superseded), do NOT cache the
     // null result or emit a failure toast — it was a deliberate cancellation.
-    if (myController.signal.aborted) return;
+    if (myController.signal.aborted) {
+      rephraseCache.delete(q.id);
+      return;
+    }
     rephraseCache.set(q.id, { text: rephrased, done: true });
     if (!rephrased) {
       // Fallback: the model returned nothing usable — keep the original stem.
@@ -1575,10 +1518,13 @@ export async function renderPracticeRunner(main, sessionId, { openAiTutor } = {}
     }
   });
 
-  // Abort any in-flight AI-Twist rephrase when the user leaves this runner
-  // route (self-removing so it does not leak across renders).
+  // Abort any in-flight AI-Twist rephrase when the user leaves THIS runner
+  // session (navigates to a different practice-run or any other route). The
+  // listener is keyed on the exact expected hash so switching sessions (which
+  // still starts with #/practice-run/) is treated as an exit too.
+  const expectedRunnerHash = `#/practice-run/${sessionId}`;
   const onRunnerExit = () => {
-    if (!location.hash.startsWith("#/practice-run/")) {
+    if (location.hash !== expectedRunnerHash) {
       teardownRephrase();
       window.removeEventListener("hashchange", onRunnerExit);
     }

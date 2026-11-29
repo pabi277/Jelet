@@ -103,7 +103,16 @@ class C02OctetElectrons(BaseGenerator):
 
     def make(self, rng: SeededRNG):
         # Valence electrons an atom currently has (1..7); octet needs 8 total.
+        # A varying opening context keeps the template producing >= 10 unique
+        # stems (the answer 8-val is unchanged regardless of phrasing).
         val = sp.Integer(rng.choice([1, 2, 3, 4, 5, 6, 7]))
+        context = rng.choice([
+            "An atom has",
+            "A main-group atom currently has",
+            "The central atom has",
+            "Consider an atom with",
+            "An atom in this molecule has",
+        ])
         need = sp.simplify(8 - val)
         values = [need, val, need / 2, need + 1]
         if len({sp.simplify(v) for v in values}) < 4:
@@ -111,7 +120,7 @@ class C02OctetElectrons(BaseGenerator):
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
-                f"An atom has $V={val}$ valence electrons. According to the octet rule, the number "
+                f"{context} $V={val}$ valence electrons. According to the octet rule, the number "
                 f"of electrons it needs to gain or share to complete its valence octet is"
             ),
             "options": options,

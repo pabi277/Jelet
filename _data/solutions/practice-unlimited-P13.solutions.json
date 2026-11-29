@@ -22,13 +22,13 @@
         {
           "stepNumber": 1,
           "title": "Apply n = sin i/sin r",
-          "bodyLatex": "$n = \\frac{\\frac{1}{3}}{\\frac{3}{4}} = \\frac{4}{9}$."
+          "bodyLatex": "$n = \\frac{\\frac{3}{4}}{\\frac{1}{3}} = \\frac{9}{4}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: n = sin_i/sin_r = 4/9."
+        "note": "sympy: n = sin_i/sin_r = 9/4."
       }
     },
     "unlim-P13-q003": {
@@ -52,13 +52,13 @@
         {
           "stepNumber": 1,
           "title": "Apply n = sin i/sin r",
-          "bodyLatex": "$n = \\frac{\\frac{3}{4}}{\\frac{4}{5}} = \\frac{15}{16}$."
+          "bodyLatex": "$n = \\frac{\\frac{4}{5}}{\\frac{3}{4}} = \\frac{16}{15}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: n = sin_i/sin_r = 15/16."
+        "note": "sympy: n = sin_i/sin_r = 16/15."
       }
     },
     "unlim-P13-q005": {
@@ -112,13 +112,13 @@
         {
           "stepNumber": 1,
           "title": "Apply n = sin i/sin r",
-          "bodyLatex": "$n = \\frac{\\frac{1}{3}}{\\frac{2}{5}} = \\frac{5}{6}$."
+          "bodyLatex": "$n = \\frac{\\frac{3}{5}}{\\frac{1}{2}} = \\frac{6}{5}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: n = sin_i/sin_r = 5/6."
+        "note": "sympy: n = sin_i/sin_r = 6/5."
       }
     },
     "unlim-P13-q009": {
@@ -127,13 +127,13 @@
         {
           "stepNumber": 1,
           "title": "Apply n = sin i/sin r",
-          "bodyLatex": "$n = \\frac{\\frac{1}{4}}{\\frac{1}{2}} = \\frac{1}{2}$."
+          "bodyLatex": "$n = \\frac{\\frac{1}{2}}{\\frac{1}{3}} = \\frac{3}{2}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: n = sin_i/sin_r = 1/2."
+        "note": "sympy: n = sin_i/sin_r = 3/2."
       }
     },
     "unlim-P13-q010": {
@@ -457,13 +457,13 @@
         {
           "stepNumber": 1,
           "title": "Apply n = c/v",
-          "bodyLatex": "$n = \\frac{3}{\\frac{3}{2}} = 2$."
+          "bodyLatex": "$n = \\frac{3}{\\frac{5}{3}} = \\frac{9}{5}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: n = c/v = 2."
+        "note": "sympy: n = c/v = 9/5."
       }
     },
     "unlim-P13-q032": {
@@ -472,16 +472,91 @@
         {
           "stepNumber": 1,
           "title": "Apply n = c/v",
-          "bodyLatex": "$n = \\frac{3}{2} = \\frac{3}{2}$."
+          "bodyLatex": "$n = \\frac{3}{\\frac{9}{5}} = \\frac{5}{3}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: n = c/v = 3/2."
+        "note": "sympy: n = c/v = 5/3."
       }
     },
     "unlim-P13-q033": {
+      "conceptSummary": "$n=\\dfrac{c}{v}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply n = c/v",
+          "bodyLatex": "$n = \\frac{3}{\\frac{8}{5}} = \\frac{15}{8}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: n = c/v = 15/8."
+      }
+    },
+    "unlim-P13-q034": {
+      "conceptSummary": "$n=\\dfrac{c}{v}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply n = c/v",
+          "bodyLatex": "$n = \\frac{3}{\\frac{4}{3}} = \\frac{9}{4}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: n = c/v = 9/4."
+      }
+    },
+    "unlim-P13-q035": {
+      "conceptSummary": "$n=\\dfrac{c}{v}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply n = c/v",
+          "bodyLatex": "$n = \\frac{3}{\\frac{6}{5}} = \\frac{5}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: n = c/v = 5/2."
+      }
+    },
+    "unlim-P13-q036": {
+      "conceptSummary": "$n=\\dfrac{c}{v}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply n = c/v",
+          "bodyLatex": "$n = \\frac{3}{\\frac{11}{6}} = \\frac{18}{11}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: n = c/v = 18/11."
+      }
+    },
+    "unlim-P13-q037": {
+      "conceptSummary": "$n=\\dfrac{c}{v}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply n = c/v",
+          "bodyLatex": "$n = \\frac{3}{\\frac{3}{4}} = 4$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: n = c/v = 4."
+      }
+    },
+    "unlim-P13-q038": {
       "conceptSummary": "$n=\\dfrac{c}{v}$.",
       "steps": [
         {
@@ -496,7 +571,7 @@
         "note": "sympy: n = c/v = 6/5."
       }
     },
-    "unlim-P13-q034": {
+    "unlim-P13-q039": {
       "conceptSummary": "$n=\\dfrac{c}{v}$.",
       "steps": [
         {
@@ -511,19 +586,19 @@
         "note": "sympy: n = c/v = 3."
       }
     },
-    "unlim-P13-q035": {
+    "unlim-P13-q040": {
       "conceptSummary": "$n=\\dfrac{c}{v}$.",
       "steps": [
         {
           "stepNumber": 1,
           "title": "Apply n = c/v",
-          "bodyLatex": "$n = \\frac{3}{\\frac{1}{2}} = 6$."
+          "bodyLatex": "$n = \\frac{3}{2} = \\frac{3}{2}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: n = c/v = 6."
+        "note": "sympy: n = c/v = 3/2."
       }
     }
   }

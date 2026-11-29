@@ -134,7 +134,7 @@ export async function rephraseStem(question, solution, { signal } = {}) {
       },
     });
     const text = (result && result.text) ? String(result.text) : "";
-    const cleaned = cleanRephrase(text);
+    const cleaned = cleanRephrase(text, question.stemLatex);
     return cleaned || null;
   } catch {
     // Any failure → graceful fallback to the original stem.
@@ -179,7 +179,34 @@ function _validMath(inner) {
  *   - rejects a whole-stem `$...$` / `$$...$$` prose wrap,
  *   - returns the full mixed-prose string, or null on empty / sentinel / invalid.
  */
-export function cleanRephrase(text) {
+/**
+ * Extract maximal digit sequences from a stem (e.g. "10", "8", "3" from
+ * "$10^8$" or "1","2" from "\\frac{1}{2}"). Used for the ground-truth
+ * numeric-lock: a rephrase must preserve every original number.
+ */
+function _numericTokens(s) {
+  const tokens = new Set();
+  const re = /\d+/g;
+  let m;
+  while ((m = re.exec(s)) !== null) tokens.add(m[0]);
+  return tokens;
+}
+
+/**
+ * Validate and clean a model-returned rephrased stem.
+ *
+ * The repository stem format is mixed English prose with inline `$...$` math
+ * spans (and occasionally display `$$...$$`). We must NOT extract only the
+ * first `$...$` span, and we must NOT wrap a bare English sentence in math mode.
+ *
+ * When `originalStem` is supplied (AGENTS.md §4.3 ground-truth lock), every
+ * numeric token in the original must survive verbatim in the output, and the
+ * output must retain real alphabetic prose outside the math spans.
+ *
+ * Returns the cleaned stem string, or null on empty / sentinel / invalid /
+ * numeric-lock violation so the caller falls back to the original stem.
+ */
+export function cleanRephrase(text, originalStem) {
   if (!text) return null;
   let s = String(text).trim();
   if (!s) return null;
@@ -232,9 +259,22 @@ export function cleanRephrase(text) {
     if (s.length > 0 && s.length < 4000) return s;
     return null;
   }
-  // A single math span wrapping the whole output is the model wrapping a bare
-  // sentence in math mode — reject rather than feeding prose to KaTeX.
-  if (segments.length === 1 && segments[0].type === "math") return null;
+  // Reject a single math span that wraps essentially the whole output: the
+  // prose outside it must contain real alphabetic text (guards against a
+  // whole-stem $$...$$ wrap with only trailing punctuation, e.g. "$$What is x?$$.").
+  const proseAlpha = segments
+    .filter((seg) => seg.type === "prose")
+    .map((seg) => seg.text.replace(/[^A-Za-z]/g, ""))
+    .join("");
+  if (mathSegs.length === 1 && proseAlpha.length < 3) return null;
+
+  // Ground-truth numeric lock: every number in the original stem must survive.
+  if (originalStem) {
+    const tokens = _numericTokens(String(originalStem));
+    for (const tok of tokens) {
+      if (!s.includes(tok)) return null;
+    }
+  }
 
   // Reconstruct the full mixed text (prose + all validated math spans).
   const out = segments

@@ -23,7 +23,7 @@ class C01DeBroglie(BaseGenerator):
         return {
             "stem": (
                 f"A particle has momentum $p={p}$ and Planck's constant $h={h}$. "
-                f"The de Broglie wavelength $\\lambda$ is (consistent SI units)"
+                f"The de Broglie wavelength $\\lambda$ is (in consistent units)"
             ),
             "options": options,
             "correct_letters": correct,
@@ -53,7 +53,7 @@ class C01BohrRadius(BaseGenerator):
         return {
             "stem": (
                 f"In the Bohr model, the ground-state radius is $a_0={a0}$. For an orbit with "
-                f"principal quantum number $n={n}$, the radius $r$ is (consistent SI units)"
+                f"principal quantum number $n={n}$, the radius $r$ is (in consistent units)"
             ),
             "options": options,
             "correct_letters": correct,
@@ -82,7 +82,7 @@ class C01OrbitalEnergy(BaseGenerator):
         return {
             "stem": (
                 f"The energy of an electron in the $n$-th Bohr orbit is $E=-\dfrac{{13.6}}{{{n}^2}}$ eV. "
-                f"For $n={n}$, the energy $E$ is (consistent SI units)"
+                f"For $n={n}$, the energy $E$ is (in eV)"
             ),
             "options": options,
             "correct_letters": correct,
@@ -111,7 +111,7 @@ class C01ShellElectrons(BaseGenerator):
         return {
             "stem": (
                 f"The maximum number of electrons in the $n$-th shell is $2n^2$. "
-                f"For $n={n}$, this maximum is (consistent SI units)"
+                f"For $n={n}$, this maximum is"
             ),
             "options": options,
             "correct_letters": correct,

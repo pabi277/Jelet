@@ -114,7 +114,7 @@ class P06Strain(BaseGenerator):
         return {
             "stem": (
                 f"A wire of original length $L_0={L0}$ is stretched to a change $\\Delta L={delta}$. "
-                f"The longitudinal strain $\\varepsilon$ is (take all lengths in metres and forces in newtons)"
+                f"The longitudinal strain $\\varepsilon$ is"
             ),
             "options": options,
             "correct_letters": correct,

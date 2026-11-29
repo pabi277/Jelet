@@ -34,6 +34,9 @@ const aiTwist = await import(
 const { samplePracticeQuestions } = await import(
   pathToFileURL(path.join(ROOT, "assets/js/core/stats.js")).href
 );
+const practiceSelect = await import(
+  pathToFileURL(path.join(ROOT, "assets/js/core/practice-select.js")).href
+);
 
 /** mulberry32 — same seeded PRNG practice.js uses for the Twist variant. */
 function mulberry32(seed) {
@@ -114,8 +117,12 @@ test("16B: Mixed honors the selected unit via getUnlimitedPool (UI state matches
   );
   // Mixed draws via a stratified, seeded sample (difficulty round-robin), not a
   // uniform whole-bank mix.
-  assert.ok(src.includes("function stratifiedSample"), "stratified sampling helper exists");
+  assert.ok(src.includes("stratifiedSample"), "stratified sampling helper used");
   assert.ok(src.includes("stratifiedSample(pool, unlimitedBatch, rng)"), "Mixed uses stratified sampling");
+  assert.ok(
+    src.includes('from "../core/practice-select.js"'),
+    "selection helpers imported from practice-select.js"
+  );
 });
 
 test("16B: launch button count reflects the active filtered pool, not the grand total", () => {
@@ -331,4 +338,96 @@ test("16D BEHAVIORAL: cleanRephrase preserves numeric tokens and formula structu
 test("16D BEHAVIORAL: cleanRephrase keeps a valid display span mixed with prose", () => {
   const stem = "The energy is given by $$E = mc^2$$ for a body of mass m.";
   assert.equal(aiTwist.cleanRephrase(stem), stem, "display math + prose preserved");
+});
+
+// --------------------------------------------------------------------------- //
+// BEHAVIORAL TESTS — selection helpers return unwrapped question records (#1)
+// --------------------------------------------------------------------------- //
+
+function mulberry32Local(seed) {
+  let a = seed >>> 0;
+  return function () {
+    a |= 0;
+    a = (a + 0x6d2b79f5) | 0;
+    let t = Math.imul(a ^ (a >>> 15), 1 | a);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+function makeQ(i, category, difficulty) {
+  return {
+    id: `q${i}`,
+    stemLatex: `Stem ${i}`,
+    options: [],
+    key: { correct: 0 },
+    category,
+    difficulty,
+  };
+}
+
+test("16D BEHAVIORAL: weightedSampleNoReplace returns unwrapped question records", () => {
+  const pool = Array.from({ length: 20 }, (_, i) => makeQ(i, i % 4 === 0 ? 2 : 1, "medium"));
+  const weighted = pool.map((q) => ({ it: q, w: practiceSelect.twistWeight(q) }));
+  const rng = mulberry32Local(42);
+  const picked = practiceSelect.weightedSampleNoReplace(weighted, 8, rng);
+  assert.equal(picked.length, 8, "draws the requested count");
+  for (const item of picked) {
+    assert.ok(item && typeof item === "object", "item is an object");
+    assert.equal(typeof item.id, "string", "item has a string id (not a {it,w} wrapper)");
+    assert.ok("stemLatex" in item, "item has stemLatex");
+    assert.ok("key" in item, "item has key");
+    assert.equal(item.w, undefined, "item is NOT a {q,w}/{it,w} wrapper");
+    assert.equal(item.it, undefined, "item is NOT an {it,w} wrapper");
+  }
+  // No duplicates (sampling without replacement).
+  const ids = picked.map((q) => q.id);
+  assert.equal(new Set(ids).size, ids.length, "no duplicate draws");
+});
+
+test("16D BEHAVIORAL: twistWeight biases Category-II / hard items higher", () => {
+  assert.equal(practiceSelect.twistWeight(makeQ(1, 2, "easy")), 6, "Cat-II -> 6");
+  assert.equal(practiceSelect.twistWeight(makeQ(1, 1, "hard")), 3, "hard -> 3");
+  assert.equal(practiceSelect.twistWeight(makeQ(1, 1, "medium")), 2, "medium -> 2");
+  assert.equal(practiceSelect.twistWeight(makeQ(1, 1, "easy")), 1, "easy -> 1");
+});
+
+test("16D BEHAVIORAL: stratifiedSample returns unwrapped records and mixes strata", () => {
+  const pool = [
+    makeQ(1, 1, "easy"), makeQ(2, 1, "easy"), makeQ(3, 1, "easy"),
+    makeQ(4, 1, "medium"), makeQ(5, 1, "medium"), makeQ(6, 1, "medium"),
+    makeQ(7, 1, "hard"), makeQ(8, 1, "hard"), makeQ(9, 1, "hard"),
+  ];
+  const rng = mulberry32Local(7);
+  const picked = practiceSelect.stratifiedSample(pool, 6, rng);
+  assert.equal(picked.length, 6, "draws the requested count");
+  for (const item of picked) {
+    assert.equal(typeof item.id, "string", "item is an unwrapped question record");
+  }
+  const diffs = new Set(picked.map((q) => q.difficulty));
+  assert.equal(diffs.size, 3, "round-robin mixes all three difficulty strata");
+});
+
+// --------------------------------------------------------------------------- //
+// BEHAVIORAL TESTS — cleanRephrase ground-truth numeric lock (#7)
+// --------------------------------------------------------------------------- //
+
+test("16D BEHAVIORAL: cleanRephrase rejects rephrases that drop original numbers", () => {
+  const original = "If $n = 4$ moles are in $V = 2$ L, the molarity $M$ is";
+  const droppedNumber = "If $n$ moles are in $V$ L, the molarity $M$ is";
+  assert.equal(aiTwist.cleanRephrase(droppedNumber, original), null, "dropped number rejected");
+  const changedNumber = "If $n = 5$ moles are in $V = 2$ L, the molarity $M$ is";
+  assert.equal(aiTwist.cleanRephrase(changedNumber, original), null, "changed number rejected");
+});
+
+test("16D BEHAVIORAL: cleanRephrase accepts rephrases that preserve numbers", () => {
+  const original = "If $n = 4$ moles are in $V = 2$ L, the molarity $M$ is";
+  const kept = "Suppose $n = 4$ moles are dissolved in $V = 2$ L; the molarity $M$ is";
+  assert.equal(aiTwist.cleanRephrase(kept, original), kept, "preserved numbers accepted");
+});
+
+test("16D BEHAVIORAL: cleanRephrase rejects whole-stem math wrap with trailing punctuation", () => {
+  // "$$What is x when a is 3?$$." — only trailing punctuation outside math.
+  const wrapped = "$$What is x when a is 3?$$.";
+  assert.equal(aiTwist.cleanRephrase(wrapped), null, "whole-stem math wrap rejected");
 });
