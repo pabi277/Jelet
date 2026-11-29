@@ -442,6 +442,14 @@ def main():
             for fg in figs:
                 if fg and fg.get("src"):
                     referenced.add(os.path.normpath(os.path.join(ROOT, fg["src"])))
+    # Practice-set (unlimited) banks may also own figures; their references
+    # count toward orphan detection so a bank-referenced SVG is not flagged.
+    for bank_path in glob.glob(os.path.join(DATA, "practice-sets", "*.json")):
+        for q in load_json(bank_path).get("questions", []):
+            figs = [q.get("stemFigure")] + [o.get("figure") for o in q.get("options", [])]
+            for fg in figs:
+                if fg and fg.get("src"):
+                    referenced.add(os.path.normpath(os.path.join(ROOT, fg["src"])))
     on_disk = {os.path.normpath(p) for p in glob.glob(os.path.join(DATA, "figures", "*", "*.svg"))}
     orphans = sorted(os.path.relpath(p, ROOT) for p in on_disk - referenced)
     check(not orphans, f"Orphaned figure SVG(s) not referenced by any question: {orphans}")

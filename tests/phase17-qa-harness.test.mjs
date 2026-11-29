@@ -10,7 +10,9 @@
  *      solution LaTeX parses through the vendored KaTeX with throwOnError.
  *   3. BEHAVIORAL negative tests: the harness actually catches mutated banks
  *      (wrong key, duplicate stem/pair, bad schema, undeclared difficulty,
- *      raw <img>/examgoal links, missing solution, bad figure ref).
+ *      raw <img>/examgoal links, missing solution, bad figure ref, orphan
+ *      solution, single-level variety, global duplicate id) and that the
+ *      render gate catches a broken bank when run directly.
  *
  * The Python gates need `sympy`. The test locates a sympy-capable interpreter
  * (system `python3`, then common venv paths) and gracefully skips the Python
@@ -69,6 +71,7 @@ test("verify_bank.py --all exits 0 with per-unit pass counts", { skip: !HAS_PY }
   assert.match(r.stdout, /unlimited-E08\s+44 questions\s+ok/);
   assert.match(r.stdout, /unlimited-M01\s+40 questions\s+ok/);
   assert.match(r.stdout, /\[ok\]   orphan SVGs: 0/);
+  assert.match(r.stdout, /\[ok\]   unit coverage: 42\/42 banks in manifest/);
 });
 
 /* ------------------------------------------------------------------ *
@@ -106,11 +109,20 @@ const MUTATIONS = [
     q1.stemLatex = q0.stemLatex.replace(/ /g, "  ");
     q1.options = q0.options.map((o) => ({ ...o }));
   }],
+  ["option-reordered duplicate pair", (d) => {
+    const q0 = d.questions[0];
+    const q1 = d.questions[1];
+    q1.stemLatex = q0.stemLatex.replace(/ /g, "  ");
+    q1.options = q0.options.map((o) => ({ ...o })).reverse();
+  }],
   ["raw <img> link", (d) => {
     d.questions[0].stemLatex += " see <img src=x>";
   }],
   ["examgoal link", (d) => {
     d.questions[0].stemLatex += " (examgoal.in)";
+  }],
+  ["conceptSummary examgoal link", (d) => {
+    d.questions[0].conceptSummary = "see examgoal.in";
   }],
   ["wrong fullTwelfths", (d) => {
     d.questions[0].fullTwelfths = 10;
@@ -118,8 +130,32 @@ const MUTATIONS = [
   ["missing solution", (d, s) => {
     delete s.solutions[Object.keys(s.solutions)[0]];
   }],
+  ["orphan solution id", (d, s) => {
+    s.solutions["unlim-M01-ORPHAN"] = {
+      conceptSummary: "c",
+      steps: [],
+      verification: { method: "sympy", verifiedAt: "2026-11-28", note: "n" },
+    };
+  }],
   ["wrong keyTier", (d) => {
     d.questions[0].key.keyTier = "human-verified";
+  }],
+  ["bad category value", (d) => {
+    d.questions[0].category = 3;
+  }],
+  ["verification missing key", (d, s) => {
+    const k = Object.keys(s.solutions)[0];
+    s.solutions[k].verification = { method: "sympy" };
+  }],
+  ["figure src outside _data/figures", (d) => {
+    d.questions[0].stemFigure = { src: "assets/img/x.svg", alt: "a" };
+  }],
+  ["figure src in official paper dir", (d) => {
+    d.questions[0].stemFigure = { src: "_data/figures/2022/fig-x.svg", alt: "a" };
+  }],
+  ["single-level difficulty bank", (d) => {
+    // M01 declares easy/medium; force the whole bank to one level.
+    for (const q of d.questions) q.difficulty = "medium";
   }],
 ];
 
@@ -162,17 +198,133 @@ print(json.dumps(fails))
   });
 }
 
-test("render_check catches broken LaTeX", () => {
-  // The vendored KaTeX must throw on malformed math — prove the gate's primitive.
-  const r = spawnSync(
-    "node",
-    ["--input-type=module", "-e", `
-      const katex = (await import('${path.join(ROOT, "assets/vendor/katex/katex.mjs").replace(/\\/g, "/")}')).default;
-      try { katex.renderToString('\\\\frac{1}{', { throwOnError: true, strict: false }); console.log('NO_ERROR'); }
-      catch (e) { console.log('THREW'); }
-    `],
-    { encoding: "utf8" }
+test("render_check.mjs (run directly) catches a broken bank", () => {
+  // Run the actual gate binary against a temp dir holding one bank with a
+  // malformed LaTeX stem. It must exit non-zero and report the failure —
+  // proving the gate catches bad renders end-to-end (not just KaTeX throwing).
+  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "phase17-render-"));
+  const setDir = path.join(tmp, "sets");
+  const solDir = path.join(tmp, "sols");
+  fs.mkdirSync(setDir, { recursive: true });
+  fs.mkdirSync(solDir, { recursive: true });
+
+  const setDoc = JSON.parse(
+    fs.readFileSync(path.join(ROOT, "_data/practice-sets/unlimited-M01.json"), "utf8")
   );
-  assert.equal(r.status, 0, r.stderr);
-  assert.match(r.stdout, /THREW/);
+  const solDoc = JSON.parse(
+    fs.readFileSync(
+      path.join(ROOT, "_data/solutions/practice-unlimited-M01.solutions.json"),
+      "utf8"
+    )
+  );
+  // break the first question's stem with an unbalanced $
+  setDoc.questions[0].stemLatex = "Find $\\frac{1}{2";
+  fs.writeFileSync(path.join(setDir, "unlimited-M01.json"), JSON.stringify(setDoc));
+  fs.writeFileSync(
+    path.join(solDir, "practice-unlimited-M01.solutions.json"),
+    JSON.stringify(solDoc)
+  );
+
+  const r = spawnSync("node", ["scripts/generators/render_check.mjs"], {
+    cwd: ROOT,
+    encoding: "utf8",
+    env: {
+      ...process.env,
+      RENDER_CHECK_SET_DIR: setDir,
+      RENDER_CHECK_SOL_DIR: solDir,
+    },
+  });
+  fs.rmSync(tmp, { recursive: true, force: true });
+
+  assert.equal(r.status, 1, `expected render_check to fail on broken bank:\n${r.stdout}\n${r.stderr}`);
+  assert.match(r.stdout, /1 failures|render failures|FAIL/);
+});
+
+test("render_check.mjs (run directly) passes a clean bank", () => {
+  // Sanity: the same direct-run path must exit 0 on an unbroken bank.
+  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "phase17-render-ok-"));
+  const setDir = path.join(tmp, "sets");
+  const solDir = path.join(tmp, "sols");
+  fs.mkdirSync(setDir, { recursive: true });
+  fs.mkdirSync(solDir, { recursive: true });
+  fs.copyFileSync(
+    path.join(ROOT, "_data/practice-sets/unlimited-M01.json"),
+    path.join(setDir, "unlimited-M01.json")
+  );
+  fs.copyFileSync(
+    path.join(ROOT, "_data/solutions/practice-unlimited-M01.solutions.json"),
+    path.join(solDir, "practice-unlimited-M01.solutions.json")
+  );
+
+  const r = spawnSync("node", ["scripts/generators/render_check.mjs"], {
+    cwd: ROOT,
+    encoding: "utf8",
+    env: {
+      ...process.env,
+      RENDER_CHECK_SET_DIR: setDir,
+      RENDER_CHECK_SOL_DIR: solDir,
+    },
+  });
+  fs.rmSync(tmp, { recursive: true, force: true });
+
+  assert.equal(r.status, 0, `expected render_check to pass clean bank:\n${r.stdout}\n${r.stderr}`);
+  assert.match(r.stdout, /0 failures/);
+});
+
+test("verify_bank catches a global duplicate question id across banks", { skip: !HAS_PY }, () => {
+  // Two banks sharing one question id must be flagged by the global check.
+  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "phase17-global-"));
+  const ps = path.join(tmp, "_data", "practice-sets");
+  const ss = path.join(tmp, "_data", "solutions");
+  fs.mkdirSync(ps, { recursive: true });
+  fs.mkdirSync(ss, { recursive: true });
+
+  const m1 = JSON.parse(
+    fs.readFileSync(path.join(ROOT, "_data/practice-sets/unlimited-M01.json"), "utf8")
+  );
+  const m2 = JSON.parse(
+    fs.readFileSync(path.join(ROOT, "_data/practice-sets/unlimited-M02.json"), "utf8")
+  );
+  const s1 = JSON.parse(
+    fs.readFileSync(
+      path.join(ROOT, "_data/solutions/practice-unlimited-M01.solutions.json"),
+      "utf8"
+    )
+  );
+  const s2 = JSON.parse(
+    fs.readFileSync(
+      path.join(ROOT, "_data/solutions/practice-unlimited-M02.solutions.json"),
+      "utf8"
+    )
+  );
+
+  const dupId = m1.questions[0].id;
+  const oldId = m2.questions[0].id;
+  m2.questions[0].id = dupId;
+  s2.solutions[dupId] = s2.solutions[oldId];
+  delete s2.solutions[oldId];
+
+  fs.writeFileSync(path.join(ps, "unlimited-M01.json"), JSON.stringify(m1));
+  fs.writeFileSync(path.join(ps, "unlimited-M02.json"), JSON.stringify(m2));
+  fs.writeFileSync(path.join(ss, "practice-unlimited-M01.solutions.json"), JSON.stringify(s1));
+  fs.writeFileSync(path.join(ss, "practice-unlimited-M02.solutions.json"), JSON.stringify(s2));
+
+  // minimal manifest with just these two entries
+  const manifest = {
+    practiceSets: [
+      { setId: "unlimited-M01", sourceType: "unlimited-unit", questionCount: m1.questionCount, maxTwelfths: m1.maxTwelfths },
+      { setId: "unlimited-M02", sourceType: "unlimited-unit", questionCount: m2.questionCount, maxTwelfths: m2.maxTwelfths },
+    ],
+  };
+  fs.writeFileSync(path.join(tmp, "_data", "manifest.json"), JSON.stringify(manifest));
+
+  const r = spawnSync(PY, ["scripts/generators/verify_bank.py", "--all"], {
+    cwd: ROOT,
+    encoding: "utf8",
+    env: { ...process.env, JELET_VERIFY_ROOT: tmp },
+  });
+  fs.rmSync(tmp, { recursive: true, force: true });
+
+  assert.equal(r.status, 1, `expected global dup to fail:\n${r.stdout}\n${r.stderr}`);
+  assert.match(r.stdout, /GLOBAL: duplicate question id/);
 });

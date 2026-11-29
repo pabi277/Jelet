@@ -10,7 +10,7 @@ from ..base import BaseGenerator, SeededRNG, build_options, latex_expr
 
 class M06DerivativeValue(BaseGenerator):
     unit_id = "M06"; subject_id = "MATH"; template = "derivative_value"
-    difficulty = "medium"; tags = ["differential-calculus", "derivative"]
+    difficulty = "easy"; tags = ["differential-calculus", "derivative"]
 
     def make(self, rng: SeededRNG):
         a = sp.Integer(rng.choice([2, 3, 4]))
@@ -80,7 +80,7 @@ class M06SecondDerivative(BaseGenerator):
 
 class M06TangentSlope(BaseGenerator):
     unit_id = "M06"; subject_id = "MATH"; template = "tangent_slope"
-    difficulty = "medium"; tags = ["differential-calculus", "tangent"]
+    difficulty = "hard"; tags = ["differential-calculus", "tangent"]
 
     def make(self, rng: SeededRNG):
         a = sp.Integer(rng.choice([2, 3, 4]))

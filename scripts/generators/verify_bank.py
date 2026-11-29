@@ -38,7 +38,7 @@ import re
 import sys
 import xml.etree.ElementTree as ET
 
-ROOT = os.path.dirname(os.path.dirname(os.path.dirname(__file__)))
+ROOT = os.environ.get("JELET_VERIFY_ROOT") or os.path.dirname(os.path.dirname(os.path.dirname(__file__)))
 OUT_DIR = os.path.join(ROOT, "_data", "practice-sets")
 SOL_DIR = os.path.join(ROOT, "_data", "solutions")
 
@@ -49,6 +49,7 @@ OPT_REQUIRED = ["id", "latex", "figure"]
 KEY_REQUIRED = ["status", "correct", "keyTier", "sourceRef"]
 SOL_REQUIRED = ["conceptSummary", "steps", "verification"]
 STEP_REQUIRED = ["stepNumber", "title", "bodyLatex"]
+VERIFY_KEYS = {"method", "verifiedAt", "note"}
 
 # Exact key sets (docs/03 §2.5) — schema lint rejects extra/missing fields.
 Q_KEYS = set(Q_REQUIRED)
@@ -175,9 +176,26 @@ def _extract_text_spans(latex: str):
             i = k
 
 
+def _check_dollar_pairing(latex: str, where: str, fails: list):
+    """Validate $...$ / $$...$$ pairing, ignoring escaped \\$ (mirrors math.js).
+
+    A stray unescaped ``$`` left outside any matched math token, or mismatched
+    ``$$``/``$`` pairing, is a render error. Escaped ``\\$`` is literal text
+    and never counts as a delimiter.
+    """
+    stripped = re.sub(r"\\\$", "", latex)  # drop escaped dollars
+    pat = re.compile(r"\$\$([\s\S]+?)\$\$|\$((?:\\.|[^$\\])+)\$")
+    pos = 0
+    for m in pat.finditer(stripped):
+        if "$" in stripped[pos:m.start()]:
+            fails.append(f"{where}: stray '$' outside math delimiters")
+        pos = m.end()
+    if "$" in stripped[pos:]:
+        fails.append(f"{where}: stray '$' outside math delimiters")
+
+
 def _check_latex(latex: str, where: str, fails: list):
-    if latex.count("$") % 2 != 0:
-        fails.append(f"{where}: unbalanced $ delimiters")
+    _check_dollar_pairing(latex, where, fails)
     if latex.count("{") != latex.count("}"):
         fails.append(
             f"{where}: unbalanced braces '{{' vs '}}' "
@@ -194,15 +212,6 @@ def _check_latex(latex: str, where: str, fails: list):
                     f"in {latex!r}"
                 )
                 break
-
-
-def _match_option(options, expected):
-    """Return the option id whose parsed value equals `expected` (sympy)."""
-    for o in options:
-        v = _parse_value(o["latex"])
-        if v is not None and sp.simplify(expected - v) == 0:
-            return o["id"]
-    return None
 
 
 # --------------------------------------------------------------------------- #
@@ -1097,12 +1106,23 @@ def _verify_answer(q, fails):
     except Exception as e:
         fails.append(f"{where}: re-derivation error for {tpl}: {e}")
         return
-    matched = _match_option(options, expected)
-    if matched is None:
+    # Collect ALL options whose value equals the re-derived answer under
+    # sp.simplify. Cat-I must have exactly one — a second algebraically
+    # equal option is a uniqueness violation (Finding #2).
+    matched = []
+    for o in options:
+        v = _parse_value(o["latex"])
+        if v is not None:
+            try:
+                if sp.simplify(expected - v) == 0:
+                    matched.append(o["id"])
+            except Exception:
+                pass
+    if not matched:
         fails.append(f"{where}: no option matches re-derived value {expected} (tpl {tpl})")
         return
-    if matched not in q["key"]["correct"]:
-        fails.append(f"{where}: key {q['key']['correct']} != re-derived correct [{matched}] (tpl {tpl})")
+    if set(matched) != set(q["key"]["correct"]):
+        fails.append(f"{where}: key {q['key']['correct']} != re-derived correct {matched} (tpl {tpl})")
 
 
 # --------------------------------------------------------------------------- #
@@ -1125,6 +1145,12 @@ def _check_figures(questions, sid, fails):
             if not rel.startswith("_data/figures/"):
                 fails.append(f"{where}: figure src {src!r} not under _data/figures/")
                 continue
+            # Bank figures must not reference the official PYQ paper figure dirs
+            # (2022-2025); those belong to the official corpus, not this bank.
+            parts = rel.split("/")
+            if len(parts) >= 3 and parts[2] in ("2022", "2023", "2024", "2025"):
+                fails.append(f"{where}: figure src {src!r} references official paper figure dir {parts[2]}")
+                continue
             path = os.path.join(ROOT, rel)
             if not os.path.exists(path):
                 fails.append(f"{where}: figure file missing: {src}")
@@ -1139,13 +1165,13 @@ def _check_figures(questions, sid, fails):
                 fails.append(f"{where}: figure {src} lacks viewBox")
             if not fig.get("alt"):
                 fails.append(f"{where}: figure {src} missing alt text")
-            if re.search(r"#[0-9a-fA-F]{3,8}\\b", svg_text):
+            if re.search(r"#[0-9a-fA-F]{3,8}\b", svg_text):
                 fails.append(f"{where}: figure {src} contains raw hex colour")
 
         # no raw <img> tags or examgoal links in any text field
         for field, text in (("stem", q.get("stemLatex", "")),
-                            ("conceptSummary", None)):
-            if text is None:
+                            ("conceptSummary", q.get("conceptSummary", ""))):
+            if not text:
                 continue
             if "<img" in text:
                 fails.append(f"{where}: raw <img> tag in {field}")
@@ -1184,10 +1210,11 @@ def _check_orphan_svgs(bank_questions, fails):
 
 
 def _norm_key(stem, options):
-    """Normalized (stemLatex, options) de-dupe key: collapse whitespace."""
+    """Normalized (stemLatex, options) de-dupe key: collapse whitespace and
+    sort option values so option order does not affect the key (Finding #6)."""
     def norm(s):
         return re.sub(r"\s+", " ", (s or "")).strip()
-    return (norm(stem), tuple(norm(o.get("latex", "")) for o in options))
+    return (norm(stem), tuple(sorted(norm(o.get("latex", "")) for o in options)))
 
 
 def _check_variety(unit_id, questions, fails):
@@ -1210,6 +1237,11 @@ def _check_variety(unit_id, questions, fails):
     missing = sorted(declared - emitted)
     if missing:
         fails.append(f"{unit_id}: declared difficulty {missing} never emitted")
+    # a bank must offer a multi-level mix (>= 2 distinct difficulties); a
+    # single-level bank gives the learner no difficulty variety (Finding #6).
+    if len(emitted) < 2:
+        fails.append(f"{unit_id}: bank is single-level ({sorted(emitted)}); "
+                     f"a multi-level difficulty mix is required")
 
 
 # --------------------------------------------------------------------------- #
@@ -1260,6 +1292,7 @@ def verify_file(path: str):
     seen_ids = set()
     seen_stems = set()
     seen_pairs = set()
+    all_solution_ids = set()
     qids_in_solutions = set()
     for idx, q in enumerate(questions, start=1):
         q["_sid"] = sid
@@ -1285,6 +1318,8 @@ def verify_file(path: str):
             fails.append(f"{where}: keyTier != sympy-verified-original")
         if q.get("difficulty") not in DIFFICULTIES:
             fails.append(f"{where}: difficulty {q.get('difficulty')!r} not in {DIFFICULTIES}")
+        if q.get("category") not in (1, 2):
+            fails.append(f"{where}: category {q.get('category')!r} not in {{1, 2}}")
         if not isinstance(q.get("tags"), list) or not q.get("tags"):
             fails.append(f"{where}: tags must be a non-empty list")
         if qid in seen_ids:
@@ -1340,8 +1375,8 @@ def verify_file(path: str):
                 for j in range(i + 1, len(num_values)):
                     if num_values[i] is not None and num_values[j] is not None:
                         try:
-                            if num_values[i] - num_values[j] == 0:
-                                fails.append(f"{where}: options {opts[i]['id']} & {opts[j]['id']} have equal values")
+                            if sp.simplify(num_values[i] - num_values[j]) == 0:
+                                fails.append(f"{where}: options {opts[i]['id']} & {opts[j]['id']} have equal values after simplification")
                         except Exception:
                             pass
         else:
@@ -1382,6 +1417,14 @@ def verify_file(path: str):
                     fails.append(f"{where}: solution missing field {f!r}")
             if sol.get("verification", {}).get("method") != "sympy":
                 fails.append(f"{where}: verification.method != sympy")
+            vkeys = set(sol.get("verification", {}).keys())
+            if vkeys != VERIFY_KEYS:
+                extra = sorted(vkeys - VERIFY_KEYS)
+                missing = sorted(VERIFY_KEYS - vkeys)
+                if extra:
+                    fails.append(f"{where}: verification has extra field(s) {extra}")
+                if missing:
+                    fails.append(f"{where}: verification missing field(s) {missing}")
             for st in sol.get("steps", []):
                 if set(st.keys()) != STEP_KEYS:
                     extra = sorted(set(st.keys()) - STEP_KEYS)
@@ -1399,9 +1442,10 @@ def verify_file(path: str):
         # independent answer re-derivation
         _verify_answer(q, fails)
 
-    for qid in qids_in_solutions:
-        if qid not in seen_ids:
-            fails.append(f"{sid}: solutions has orphan id {qid}")
+    all_solution_ids = set(solutions.keys())
+    orphan_solution_ids = sorted(all_solution_ids - seen_ids)
+    if orphan_solution_ids:
+        fails.append(f"{sid}: solutions has orphan id(s) {orphan_solution_ids}")
     for q in questions:
         if q["id"] not in qids_in_solutions:
             fails.append(f"{sid}: question {q['id']} has no solution (overwritten?)")
@@ -1450,14 +1494,29 @@ def main():
                     help="verify every unlimited-unit bank (default: all files in the dir)")
     args = ap.parse_args()
 
-    files = sorted(f for f in os.listdir(OUT_DIR) if f.endswith(".json"))
+    # Scope to unlimited-unit banks only (the harness validates this pack type).
+    all_files = sorted(f for f in os.listdir(OUT_DIR) if f.endswith(".json"))
+    files = []
+    for fn in all_files:
+        with open(os.path.join(OUT_DIR, fn), encoding="utf-8") as fh:
+            if json.load(fh).get("sourceType") == "unlimited-unit":
+                files.append(fn)
     total_fail = 0
     n_q = 0
     per_unit = []  # (setId, questionCount, failures) for the per-unit report
+    global_ids = {}  # qid -> setId for cross-bank uniqueness (Finding #5)
     for fn in files:
         fail = verify_file(os.path.join(OUT_DIR, fn))
         with open(os.path.join(OUT_DIR, fn), encoding="utf-8") as fh:
-            qcount = json.load(fh).get("questionCount", 0)
+            sdoc = json.load(fh)
+            qcount = sdoc.get("questionCount", 0)
+            for q in sdoc.get("questions", []):
+                qid = q.get("id")
+                if qid in global_ids:
+                    fail.append(f"GLOBAL: duplicate question id {qid!r} "
+                                f"(also in {global_ids[qid]})")
+                else:
+                    global_ids[qid] = fn[:-len(".json")]
         n_q += qcount
         sid = fn[:-len(".json")]
         per_unit.append((sid, qcount, len(fail)))
@@ -1476,6 +1535,27 @@ def main():
             print("      ", f)
     else:
         print("[ok]   _data/manifest.json")
+
+    # 42-unit coverage: every unlimited-unit bank on disk must be in the
+    # manifest, and every manifest entry must have a bank file (Finding #5).
+    with open(os.path.join(ROOT, "_data", "manifest.json"), encoding="utf-8") as fh:
+        manifest_ids = {e.get("setId") for e in json.load(fh).get("practiceSets", [])
+                        if e.get("sourceType") == "unlimited-unit"}
+    on_disk_ids = {fn[:-len(".json")] for fn in files}
+    missing_manifest = sorted(on_disk_ids - manifest_ids)
+    missing_files = sorted(manifest_ids - on_disk_ids)
+    if missing_manifest:
+        total_fail += len(missing_manifest)
+        print("[FAIL] banks not in manifest:")
+        for sid in missing_manifest:
+            print("      ", sid)
+    if missing_files:
+        total_fail += len(missing_files)
+        print("[FAIL] manifest banks missing on disk:")
+        for sid in missing_files:
+            print("      ", sid)
+    if not missing_manifest and not missing_files:
+        print(f"[ok]   unit coverage: {len(on_disk_ids)}/{len(manifest_ids)} banks in manifest")
 
     # Phase 17: orphan-SVG check (global, across all banks + papers)
     all_questions = []

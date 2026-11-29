@@ -20,32 +20,57 @@
 import { readFile, readdir } from "node:fs/promises";
 import { join, dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
-import { spawnSync } from "node:child_process";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, "..", "..");
 
 const katex = (await import(join(ROOT, "assets/vendor/katex/katex.mjs"))).default;
 
+// Same tokenizer as assets/js/core/math.js renderLatex():
+//   $$...$$ -> display block (displayMode: true)
+//   $...$   -> inline span  (displayMode: false)
 const MATH_RE = /\$\$([\s\S]+?)\$\$|\$((?:\\.|[^$\\])+)\$/g;
 
-/** Extract the math segments of a mixed prose+math string. */
-function mathSegments(str) {
-  const segs = [];
+/**
+ * Tokenize a mixed prose+math string exactly like math.js renderLatex.
+ * Returns { segments: [{expr, display}], strayDollar: bool }.
+ *
+ * Escaped `\$` is masked (length-preserving) so it is never treated as a
+ * delimiter. strayDollar is true when any unescaped `$` remains outside a
+ * matched math token — the visible raw-$ text the browser would render.
+ */
+function tokenizeMath(str) {
+  // Mask escaped dollars (2 code units -> 2 private-use code units) so their
+  // `$` is never matched as a delimiter; length is preserved for index math.
+  const masked = str.replace(/\\\$/g, "");
+  const segments = [];
+  const re = new RegExp(MATH_RE.source, "g");
   let m;
-  MATH_RE.lastIndex = 0;
-  while ((m = MATH_RE.exec(str)) !== null) {
-    segs.push(m[1] !== undefined ? m[1] : m[2]);
+  let prev = 0;
+  let stray = false;
+  while ((m = re.exec(masked)) !== null) {
+    const gap = masked.slice(prev, m.index);
+    if (gap.includes("$")) stray = true;
+    // restore escaped dollars in the matched content for rendering
+    const expr = (m[1] !== undefined ? m[1] : m[2]).replace(//g, "\\$");
+    segments.push({ expr, display: m[1] !== undefined });
+    prev = re.lastIndex;
   }
-  return segs;
+  const tail = masked.slice(prev);
+  if (tail.includes("$")) stray = true;
+  return { segments, strayDollar: stray };
 }
 
 /** Render one latex string; return an error message or null. */
 function renderError(latex) {
-  for (const seg of mathSegments(latex)) {
+  const { segments, strayDollar } = tokenizeMath(latex);
+  if (strayDollar) {
+    return `stray unescaped '$' outside math delimiters in ${JSON.stringify(latex)}`;
+  }
+  for (const seg of segments) {
     try {
-      katex.renderToString(seg, {
-        displayMode: false,
+      katex.renderToString(seg.expr, {
+        displayMode: seg.display,
         throwOnError: true,
         strict: false,
         trust: false,
@@ -57,8 +82,14 @@ function renderError(latex) {
   return null;
 }
 
-const SET_DIR = join(ROOT, "_data", "practice-sets");
-const SOL_DIR = join(ROOT, "_data", "solutions");
+// Allow tests to point the gate at a temp dir (env override); defaults to the
+// real bank directories.
+const SET_DIR = process.env.RENDER_CHECK_SET_DIR
+  ? resolve(process.env.RENDER_CHECK_SET_DIR)
+  : join(ROOT, "_data", "practice-sets");
+const SOL_DIR = process.env.RENDER_CHECK_SOL_DIR
+  ? resolve(process.env.RENDER_CHECK_SOL_DIR)
+  : join(ROOT, "_data", "solutions");
 
 async function main() {
   const files = (await readdir(SET_DIR))

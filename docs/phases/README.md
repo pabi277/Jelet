@@ -62,13 +62,21 @@ Phase 14  (AI governor + sheet UI + settings) ← slices 14A → 14B → 14C; do
 
 ## Gates Every Phase Must Pass Before Its `record.md` Is Written
 
-Run from the repository root (all four are mandatory — `AGENTS.md` §5.4):
+Run from the repository root (all are mandatory — `AGENTS.md` §5.4):
 
 ```bash
 python3 scripts/verify_corpus.py
 python3 scripts/verify_solutions_sympy.py
 node scripts/check_tokens_and_links.mjs
 node --test "tests/*.test.mjs"
+```
+
+Phase 17 added two harness gates that must also run before Phase 15C/16 close
+(and before any Phase that regenerates unlimited-unit banks):
+
+```bash
+python3 scripts/generators/verify_bank.py --all   # 42 banks, 1,684 Qs, 0 failures
+node scripts/generators/render_check.mjs          # KaTeX render gate, 0 failures
 ```
 
 Plus the browser gates when UI changed (need external Puppeteer tooling, see
