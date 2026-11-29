@@ -10,9 +10,12 @@
  *      solution LaTeX parses through the vendored KaTeX with throwOnError.
  *   3. BEHAVIORAL negative tests: the harness actually catches mutated banks
  *      (wrong key, duplicate stem/pair, bad schema, undeclared difficulty,
- *      raw <img>/examgoal links, missing solution, bad figure ref, orphan
- *      solution, single-level variety, global duplicate id) and that the
- *      render gate catches a broken bank when run directly.
+ *      raw <img>/examgoal links incl. case variants and solution text,
+ *      missing solution, orphan solution, bad figure ref incl. path
+ *      traversal, orphan SVG, single-level variety, global duplicate id,
+ *      boolean category, invalid key.status, empty steps/strings,
+ *      out-of-sequence stepNumber) and that the render gate catches a
+ *      broken bank when run directly.
  *
  * The Python gates need `sympy`. The test locates a sympy-capable interpreter
  * (system `python3`, then common venv paths) and gracefully skips the Python
@@ -121,8 +124,51 @@ const MUTATIONS = [
   ["examgoal link", (d) => {
     d.questions[0].stemLatex += " (examgoal.in)";
   }],
-  ["conceptSummary examgoal link", (d) => {
-    d.questions[0].conceptSummary = "see examgoal.in";
+  ["solution conceptSummary examgoal link", (d, s) => {
+    const k = Object.keys(s.solutions)[0];
+    s.solutions[k].conceptSummary = "see examgoal.in";
+  }],
+  ["solution step <img> tag", (d, s) => {
+    const k = Object.keys(s.solutions)[0];
+    s.solutions[k].steps[0].bodyLatex = "Step <img src=x> here";
+  }],
+  ["case-sensitive <IMG>/ExamGoal", (d) => {
+    d.questions[0].stemLatex += " <IMG src=x> ExamGoal.in";
+  }],
+  ["figure src path traversal ..", (d) => {
+    d.questions[0].stemFigure = { src: "_data/figures/../figures/2022/fig-x.svg", alt: "a" };
+  }],
+  ["figure src official year 2026", (d) => {
+    d.questions[0].stemFigure = { src: "_data/figures/2026/fig-x.svg", alt: "a" };
+  }],
+  ["boolean category true", (d) => {
+    d.questions[0].category = true;
+  }],
+  ["invalid key.status voided", (d) => {
+    d.questions[0].key.status = "voided";
+  }],
+  ["empty steps list", (d, s) => {
+    const k = Object.keys(s.solutions)[0];
+    s.solutions[k].steps = [];
+  }],
+  ["out-of-sequence stepNumber", (d, s) => {
+    const k = Object.keys(s.solutions)[0];
+    s.solutions[k].steps[0].stepNumber = 99;
+  }],
+  ["empty stemLatex", (d) => {
+    d.questions[0].stemLatex = "";
+  }],
+  ["empty conceptSummary", (d, s) => {
+    const k = Object.keys(s.solutions)[0];
+    s.solutions[k].conceptSummary = "   ";
+  }],
+  ["empty step title", (d, s) => {
+    const k = Object.keys(s.solutions)[0];
+    s.solutions[k].steps[0].title = "";
+  }],
+  ["empty verification.note", (d, s) => {
+    const k = Object.keys(s.solutions)[0];
+    s.solutions[k].verification.note = "";
   }],
   ["wrong fullTwelfths", (d) => {
     d.questions[0].fullTwelfths = 10;
@@ -321,10 +367,42 @@ test("verify_bank catches a global duplicate question id across banks", { skip: 
   const r = spawnSync(PY, ["scripts/generators/verify_bank.py", "--all"], {
     cwd: ROOT,
     encoding: "utf8",
-    env: { ...process.env, JELET_VERIFY_ROOT: tmp },
+    env: { ...process.env, JELET_VERIFY_ROOT: tmp, JELET_VERIFY_FIXTURE: "1" },
   });
   fs.rmSync(tmp, { recursive: true, force: true });
 
   assert.equal(r.status, 1, `expected global dup to fail:\n${r.stdout}\n${r.stderr}`);
   assert.match(r.stdout, /GLOBAL: duplicate question id/);
+});
+
+test("verify_bank catches orphan SVGs at any depth (os.walk)", { skip: !HAS_PY }, () => {
+  // A stray SVG at depth 0 or >= 2 under _data/figures/ must be flagged.
+  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "phase17-orphan-"));
+  const figsDir = path.join(tmp, "_data", "figures");
+  // depth 0
+  fs.mkdirSync(figsDir, { recursive: true });
+  fs.writeFileSync(path.join(figsDir, "stray_root.svg"), "<svg/>");
+  // depth >= 2
+  const nested = path.join(figsDir, "unlimited", "M01");
+  fs.mkdirSync(nested, { recursive: true });
+  fs.writeFileSync(path.join(nested, "stray_nested.svg"), "<svg/>");
+
+  // run _check_orphan_svgs via a python driver pointing ROOT at the temp dir
+  const driver = `
+import sys, json
+sys.path.insert(0, "scripts")
+import generators.verify_bank as vb
+vb.ROOT = sys.argv[1]
+fails = []
+vb._check_orphan_svgs([], fails)
+print(json.dumps(fails))
+`;
+  const r = spawnSync(PY, ["-c", driver, tmp], { cwd: ROOT, encoding: "utf8" });
+  fs.rmSync(tmp, { recursive: true, force: true });
+  assert.equal(r.status, 0, `driver crashed:\n${r.stdout}\n${r.stderr}`);
+  const fails = JSON.parse(r.stdout.trim());
+  assert.ok(fails.length > 0, "expected orphan SVGs to be caught");
+  const all = fails.join("\n");
+  assert.match(all, /stray_root\.svg/, "depth-0 orphan not caught");
+  assert.match(all, /stray_nested\.svg/, "depth-2 orphan not caught");
 });

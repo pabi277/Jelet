@@ -450,7 +450,13 @@ def main():
             for fg in figs:
                 if fg and fg.get("src"):
                     referenced.add(os.path.normpath(os.path.join(ROOT, fg["src"])))
-    on_disk = {os.path.normpath(p) for p in glob.glob(os.path.join(DATA, "figures", "*", "*.svg"))}
+    # Recursively walk the whole figures tree (depth 0 and >= 2 included) so
+    # orphan SVGs anywhere under _data/figures/ are caught (Finding #1).
+    on_disk = set()
+    for dirpath, _dirnames, filenames in os.walk(os.path.join(DATA, "figures")):
+        for fname in filenames:
+            if fname.endswith(".svg"):
+                on_disk.add(os.path.normpath(os.path.join(dirpath, fname)))
     orphans = sorted(os.path.relpath(p, ROOT) for p in on_disk - referenced)
     check(not orphans, f"Orphaned figure SVG(s) not referenced by any question: {orphans}")
     if not orphans:

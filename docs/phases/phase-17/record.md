@@ -64,19 +64,27 @@ unescaped `$` outside a matched token is flagged. Exits 0 on a full pass, 1 on
 any failure, with per-file counts. Supports `RENDER_CHECK_SET_DIR` /
 `RENDER_CHECK_SOL_DIR` env overrides for testability.
 
-### 3. New `tests/phase17-qa-harness.test.mjs` (27 assertions)
+### 3. New `tests/phase17-qa-harness.test.mjs` (40 assertions)
 - Both gates exit 0 with expected per-unit/count output.
-- **22 behavioral negative tests**: the harness actually catches mutated banks
+- **35 behavioral negative tests**: the harness actually catches mutated banks
   (wrong Cat-I key, duplicate stem, unbalanced `$`, missing/extra fields,
   undeclared difficulty, bad qNumber, wrong option id, normalized duplicate
-  pair, **option-reordered duplicate pair**, raw `<img>`, examgoal link,
-  **conceptSummary examgoal link**, wrong twelfths, missing solution,
-  **orphan solution id**, wrong keyTier, **bad category value**,
-  **verification missing key**, **figure src outside `_data/figures/`**,
-  **figure src in official paper dir**, **single-level difficulty bank**).
+  pair, option-reordered duplicate pair, raw `<img>`, examgoal link,
+  **solution conceptSummary examgoal link**, **solution step `<img>`**,
+  **case-sensitive `<IMG>`/`ExamGoal`**, wrong twelfths, missing solution,
+  orphan solution id, wrong keyTier, bad category value, **boolean `category`**,
+  **invalid `key.status`**, **empty `steps`**, **out-of-sequence `stepNumber`**,
+  **empty `stemLatex`/`conceptSummary`/step title/`verification.note`**,
+  verification missing key, figure src outside `_data/figures/`, figure src in
+  official paper dir, **figure src path traversal `..`**, **figure src official
+  year 2026**, single-level difficulty bank).
+- **Orphan-SVG test**: stray SVGs at depth 0 and depth ≥ 2 are caught by the
+  `os.walk`-based orphan check (both `verify_bank.py` and `verify_corpus.py`).
 - **`render_check.mjs` run directly** against a broken bank (unbalanced `$`) —
   exits 1 with a failure; the same direct-run path exits 0 on a clean bank.
   (The earlier `node -e` KaTeX-throw test is replaced by the real gate binary.)
+- **42-unit completeness** and **global ID uniqueness vs official PYQs** are
+  enforced by `--all` and tested.
 - **Global duplicate question id** across two banks — caught by `--all`.
 - Gracefully skips the Python assertions when no sympy-capable interpreter is
   available (the Node render gate always runs).
@@ -98,7 +106,7 @@ lists are updated to include the two Phase 17 harness gates.
       `verify_corpus.py` and `verify_solutions_sympy.py`.
 
 ## Gates run (all PASS)
-- `node --test tests/*.test.mjs` — ✅ **256 pass**, 0 fail (incl. 27 new
+- `node --test tests/*.test.mjs` — ✅ **269 pass**, 0 fail (incl. 40 new
   `phase17-qa-harness.test.mjs`).
 - `python3 scripts/generators/verify_bank.py --all` — ✅ 42 files, 1684 Qs,
   0 failures, per-unit counts, 42/42 unit coverage.
@@ -111,7 +119,7 @@ lists are updated to include the two Phase 17 harness gates.
 - `node scripts/bump_version.mjs --check` — ✅ build + SW version in sync.
 
 ## Negative-test evidence (harness catches what it claims)
-22/22 mutated-bank tests caught by `verify_file`, plus:
+35/35 mutated-bank tests caught by `verify_file`, plus:
 - `render_check.mjs` run directly on a broken bank → exits 1, reports failure;
   clean bank → exits 0.
 - global duplicate question id across two banks → caught by `--all`.
@@ -120,7 +128,29 @@ lists are updated to include the two Phase 17 harness gates.
 - single-level difficulty bank → caught.
 - option-reordered duplicate pair → caught (order-insensitive `_norm_key`).
 
-## Audit corrections (Phase 17 harness, CHANGES REQUIRED → resolved)
+## Audit corrections (Phase 17 harness — 2nd review, CHANGES REQUIRED → resolved)
+An adversarial re-review found 2 MAJOR + 2 MINOR remaining gaps. All resolved:
+
+1. **Forbidden-link/figure.src/orphan (MAJOR):** `_check_figures` now receives
+   `solutions` and scans `solutions[qid].conceptSummary` + `steps[].bodyLatex`
+   (was reading a non-existent `question.conceptSummary`); `<img`/`examgoal`
+   matching is case-insensitive (`text.lower()`); `figure.src` is canonicalized
+   with `os.path.normpath` before containment/official-dir checks (traversal
+   `..` rejected, `2026` added to the official year set); orphan-SVG check
+   uses `os.walk` (depth 0 and ≥ 2) in both `verify_bank.py` and
+   `verify_corpus.py`.
+2. **Schema lint (MAJOR):** `category` uses `type() is int` (rejects JSON
+   `true`); `key.status == "active"` enforced; `steps` must be a non-empty
+   list; `stepNumber` must be sequential `1..len(steps)`; all text/LaTeX/
+   verification metadata fields must be non-empty stripped strings.
+3. **Scope/coverage/uniqueness (MINOR):** `CODE_ROOT` derived from `__file__`
+   so `REGISTRY` imports cleanly under `JELET_VERIFY_ROOT`; `--all` enforces
+   42-unit completeness against the registry; `global_ids` is seeded with all
+   official PYQ + non-unlimited practice-set ids.
+4. **Version bump (MINOR):** `bump_version.mjs --bump` run for the regenerated
+   `unlimited-M06.json` so the PWA cache refreshes.
+
+## First audit corrections (Phase 17 harness, CHANGES REQUIRED → resolved)
 An adversarial audit found 5 MAJOR + 2 MINOR harness-correctness gaps. All
 resolved in this commit:
 1. **Delimiter/displayMode:** `render_check.mjs` tokenizer now mirrors
@@ -153,7 +183,10 @@ resolved in this commit:
 - `_data/practice-sets/unlimited-M06.json` +
   `_data/solutions/practice-unlimited-M06.solutions.json` — regenerated M06
   bank (easy 10 / medium 20 / hard 10).
-- `scripts/verify_corpus.py` — orphan check aligned with bank figure ownership.
+- `scripts/verify_corpus.py` — orphan check aligned with bank figure ownership
+  and switched to recursive `os.walk`.
+- `version.json` / `sw.js` / `assets/js/core/update-manager.js` — version bump
+  for the regenerated M06 bank.
 - `DEPLOY.md`, `docs/phases/README.md`, `AGENTS.md` — gate-list integration.
 
 ## Handoff to Phase 18
