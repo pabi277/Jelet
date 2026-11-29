@@ -173,3 +173,25 @@ No code changes were required. Phase 15 is **complete and approved**.
   modes Standard / WBJEE-JEE Twist / Mixed (+ optional BYOK AI Twist), drawing from
   these `sourceType:"unlimited-unit"` packs.
 - Extend the remaining 35 units (15C) following the same `BaseGenerator` pattern.
+
+## Phase 19 — Drive publish & final gates (terminal)
+The Phase 15 artifacts were published to Drive as
+`07_PYQ_Problem_Bank_OCR_Vector/07E_Unlimited_Unit_Practice_Generators/`
+(folder `1FyahrDs19pDrUPXm4JVFyBnHfkuzamQ1`), alongside the generator source, the
+Phase 18 `CALIBRATION_REPORT.md`, and a `README.md` manifest.
+
+**Repo gates re-run at HEAD `a2196d5` (all green):**
+- `verify_bank.py --all` — 42 files, 1,684 questions, 0 failures.
+- `render_check.mjs` — 42 files, 1,684 questions, 0 failures.
+- `verify_corpus.py` — 400 questions, 109 figures, 42 units, solutions complete.
+- `verify_solutions_sympy.py` — 400/400 SymPy-verified.
+- `check_tokens_and_links.mjs` — 0 raw hex, 0 broken links, 0 copyrighted files.
+- `node --test tests/*.test.mjs` — 271 pass / 0 fail.
+
+**Drive publish note:** all **94 intended files** were uploaded to the Drive folder
+`07_PYQ_Problem_Bank_OCR_Vector/07E_Unlimited_Unit_Practice_Generators/`
+(folder `1FyahrDs19pDrUPXm4JVFyBnHfkuzamQ1`): 42 banks, 43 `units/*.py` files, 7 top-level
+generator sources, `README.md`, and `CALIBRATION_REPORT.md`. A mid-way upload quota was
+cleared after reconnecting the Drive app; a final `list_files` confirms 94/94 present.
+No PR/merge to `main` — awaits owner sign-off (AGENTS §5.5). See
+`docs/phases/phase-19/record.md` for full details.

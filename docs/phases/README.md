@@ -29,8 +29,8 @@ Two kinds of documents live here:
 | **14** | **AI Tutor Dedicated Phase: Request Governor (rate limits & token budget) + Sheet UI Rebuild + AI Settings** | 📋 Researched — awaiting owner go-ahead · docs-only, zero code · **owner decisions incorporated 2026-11-25** (settings-in-You only · 70 s retry law · NVIDIA provider · `gemini-3.1-flash-lite` default · preview OFF · suggestions hidden during generation · history as 70%-width drawer with search) · research: `docs/09-AI-PHASE-RESEARCH-AUDIT.md` | **`phase-14/plan.md`** |
 | **15** | **SymPy-verified procedural practice generators (all 42 units: 15A scarce 7 + 15C remaining 35)** | ✅ Done · 42 units, 1,684 questions, all gates pass · **round-4 + follow-up reviews: all findings fixed** | **`phase-15/record.md`** · **`phase-15/15c-plan.md`** |
 | **16** | **Unlimited Unit Practice UI (∞ card, Batch 10/20/30/50, Standard/WBJEE-JEE Twist/Mixed, BYOK AI Twist)** | ✅ Done · 228 tests pass · **review fixes applied (generator formulas, AI-Twist runtime robustness, a11y, units)** | **`phase-16/record.md`** |
-| **17** | **Automated QA harness for generated questions** | 📋 Planned | **`phase-17/plan.md`** |
-| **18** | **Calibration report vs the 9,356 mapped pool** | 📋 Planned | **`phase-18/plan.md`** |
+| **17** | **Automated QA harness for generated questions** | ✅ Done · `verify_bank.py --all` + `render_check.mjs`, 42 banks / 1684 Qs / 0 failures, 35 negative mutations / 40 assertions | **`phase-17/record.md`** · **`phase-17/plan.md`** |
+| **18** | **Calibration report vs the 9,356 mapped pool** | ✅ Done | **`phase-18/record.md`** / `phase-18/CALIBRATION_REPORT.md` |
 | **19** | **Publish generators & companion corpus to Drive; branch commit** | 📋 Planned · terminal phase | **`phase-19/plan.md`** |
 | 14+ | Practice-set content expansion (legacy "Phase 11+" row of `docs/05`) | ⏳ Not started | (owner renumbers on approval — see note below) |
 
@@ -62,13 +62,21 @@ Phase 14  (AI governor + sheet UI + settings) ← slices 14A → 14B → 14C; do
 
 ## Gates Every Phase Must Pass Before Its `record.md` Is Written
 
-Run from the repository root (all four are mandatory — `AGENTS.md` §5.4):
+Run from the repository root (all are mandatory — `AGENTS.md` §5.4):
 
 ```bash
 python3 scripts/verify_corpus.py
 python3 scripts/verify_solutions_sympy.py
 node scripts/check_tokens_and_links.mjs
 node --test "tests/*.test.mjs"
+```
+
+Phase 17 added two harness gates that must also run before Phase 15C/16 close
+(and before any Phase that regenerates unlimited-unit banks):
+
+```bash
+python3 scripts/generators/verify_bank.py --all   # 42 banks, 1,684 Qs, 0 failures
+node scripts/generators/render_check.mjs          # KaTeX render gate, 0 failures
 ```
 
 Plus the browser gates when UI changed (need external Puppeteer tooling, see

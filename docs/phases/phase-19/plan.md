@@ -18,6 +18,21 @@ Ship the Phase 15 artifacts as a sub-folder of `JELET_2028_Master_Vault` and lea
    (`scripts/generators/`, `_data/practice-sets/`, `_data/solutions/`, `_data/manifest.json`,
    `docs/phases/phase-1[5-9]/*`). No PR/merge to `main` without owner sign-off (AGENTS §5.5).
 
+   **Owner-approved scope exception (Phase 19 recheck remediation):** the recheck
+   findings required two paths outside the list above, each committed on this branch
+   with owner sign-off:
+   - `assets/css/components.css` — product-code fix required by the MAJOR zoomed-launcher
+     findings (the `.segmented--compact` overflow, then the label-wrapping readability
+     fix). Without it the launcher is clipped/unreadable at 200% zoom and the matrix
+     cannot pass. Committed per owner direction to commit the branch.
+   - `docs/phases/phase-20/*` — Phase 20 planning deliverables (a separate phase's
+     scope), authored and committed on this branch before the Phase 19 recheck
+     remediation. Not a Phase 19 change; listed here for transparency so the branch's
+     full commit set is accurately described.
+   `version.json` + `sw.js` + `assets/js/core/update-manager.js` are also committed
+   together as the documented release/versioning treatment for the CSS change
+   (DEPLOY.md "Updates, cache & safe auto-reload"), not as a Phase 19 scope overreach.
+
 ## Acceptance
 - Drive folder present and listed; banks + report match the repo.
 - All gates green; `git status` shows only the allowed paths; branch ready for owner review.
