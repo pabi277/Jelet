@@ -9,11 +9,14 @@
  *   - 360×800 (phone)          — all three modes
  *   - 1440×900 (desktop)       — all three modes
  *   - 200% text zoom (360×800) — all three modes (CSS `zoom: 2` on <html>).
- *   - 200% text zoom (320×800) — launcher-bounds only, all three modes (round
+ *   - 200% text zoom (320×800) — launcher-bounds check, one per mode (round
  *     4: narrower phone; pins the tightest zoom width so button overflow is
- *     caught at 320px too. launcherOnly: asserts the launcher controls and
- *     stops before launching, since the runner-page overflow at 320px is a
- *     separate pre-existing issue outside this round).
+ *     caught at 320px too. launcherOnly: selects the mode then asserts the
+ *     launcher controls and STOPS before launching, since the runner-page
+ *     overflow at 320px is a separate pre-existing issue outside this round.
+ *     It is a launcher-bounds check, NOT a full mode flow: it still selects the
+ *     mode radio and retains the ZERO console/pageerror/HTTP assertion, so each
+ *     cell is a distinct per-mode launcher check with error coverage).
  *     The zoom is applied BEFORE the launch flow, so the launcher (mode cards,
  *     segmented mode toggle, launch button) is itself exercised at enlarged
  *     size. CSS zoom scales the rendered geometry of px-based text (question
@@ -45,6 +48,9 @@
  *        label stays readable (at most LABEL_MAX_LINES lines), and the rendered
  *        stem/option bounding-box heights are >=1.8x their 1x baselines (text
  *        really enlarged).
+ *     (launcherOnly 320px cells perform steps up to the mode radio selection
+ *     then stop: they assert the launcher bounds (5) AND the ZERO error
+ *     assertion (4), but skip the launch/runner assertions (1-3).)
  *
  * Deterministic: every cell is script-computed; the printed table is the
  * evidence recorded in docs/phases/phase-19/record.md. Exit 0 on full pass,
@@ -428,20 +434,7 @@ async function runCell(browser, base, cell, mode) {
         result.detail.launcher.segmented.right <= result.detail.launcher.clientWidth + 1 &&
         result.detail.launcher.launchBtn !== null &&
         result.detail.launcher.launchBtn.right <= result.detail.launcher.clientWidth + 1;
-
-      // launcherOnly cells (round-4 320px): the finding is about the launcher
-      // controls, so assert the launcher bounds and stop - no session launch.
-      // This keeps the cell focused on the round-4 launcher fix rather than the
-      // unrelated runner-page overflow at 320px.
-      if (cell.launcherOnly) {
-        result.detail.progress = "launcher-bounds";
-        result.detail.sessionTitle = "(launcher check - no launch)";
-        result.ok =
-          result.detail.launcherOk &&
-          result.detail.buttonsOk &&
-          result.detail.labelsOk;
-        return result;
-      }
+      // (launcherOnly cells stop after the mode-selection step below - see there.)
     }
 
     // 1. Make sure the ∞ card panel is open (it is open by default; the
@@ -458,6 +451,29 @@ async function runCell(browser, base, cell, mode) {
     //    rebuilding the card DOM between query and click).
     await page.$eval(`#unlimitedModeToggle [data-mode="${mode}"]`, (el) => el.click());
     await new Promise((r) => setTimeout(r, 200));
+
+    // launcherOnly cells (round-4 320px): the finding is about the launcher
+    // controls, so this is a LAUNCHER-BOUNDS check, not a full mode flow. It
+    // stops before launching a session (the runner-page overflow at 320px is a
+    // separate pre-existing issue outside this round). But it MUST still assert
+    // the captured console / pageerror / HTTP failures from the page load and
+    // the mode-radio interaction above, and it selects the mode first so each
+    // cell is a distinct per-mode launcher check rather than a bare repetition.
+    if (cell.launcherOnly) {
+      // launcherOnly cells are never offline, so every captured error counts.
+      const realConsoleErrors = consoleErrors;
+      result.detail.progress = "launcher-bounds";
+      result.detail.sessionTitle = `(launcher check · ${mode} · no launch)`;
+      result.detail.consoleErrors = consoleErrors;
+      result.detail.httpErrors = httpErrors;
+      result.ok =
+        result.detail.launcherOk &&
+        result.detail.buttonsOk &&
+        result.detail.labelsOk &&
+        realConsoleErrors.length === 0 &&
+        httpErrors.length === 0;
+      return result;
+    }
 
     // 3. Launch — the app navigates to #/practice-run/<sessionId>
     await page.$eval("#launchUnlimitedBtn", (el) => el.click());
@@ -643,12 +659,21 @@ async function main() {
 
   const total = results.length;
   const passed = results.filter((r) => r.ok).length;
-  console.log(`\nPractice matrix — ${passed}/${total} mode×condition cells passed`);
+  // Distinguish the launcher-bounds checks (round-4 320px) from the full
+  // mode×condition flows so the evidence is accurate about what was exercised.
+  const launcherCells = results.filter((r) => r.detail.progress === "launcher-bounds");
+  const launcherPassed = launcherCells.filter((r) => r.ok).length;
+  const modeCells = total - launcherCells.length;
+  const modePassed = passed - launcherPassed;
+  console.log(
+    `\nPractice matrix — ${passed}/${total} checks passed ` +
+      `(${modePassed}/${modeCells} mode×condition flows + ${launcherPassed}/${launcherCells.length} launcher-bounds checks)`
+  );
   if (passed !== total) {
     console.error("✗ check_practice_matrix FAILED — see the ✗ lines above");
     return 1;
   }
-  console.log("✓ check_practice_matrix PASSED — 3 modes × (360×800, 1440×900, 200% zoom, 200% zoom 320 launcher, offline) all green");
+  console.log("✓ check_practice_matrix PASSED — 3 modes × (360×800, 1440×900, 200% zoom, offline) flows + 3 launcher-bounds checks (200% zoom 320) all green");
   return 0;
 }
 

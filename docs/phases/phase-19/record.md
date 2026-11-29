@@ -387,11 +387,11 @@ invisible to the gate.
 ✓ [200% zoom × standard] ... launcher ovf=0px btn=286px btns=Standard[r282],WBJEE-JEETwist[r282],Mixed[r282] labels=Standard/1,WBJEE-JEETwist/2,Mixed/1 ...
 ✓ [200% zoom × twist]   ... launcher ovf=0px btn=286px btns=Standard[r282],WBJEE-JEETwist[r282],Mixed[r282] labels=Standard/1,WBJEE-JEETwist/2,Mixed/1 ...
 ✓ [200% zoom × mixed]   ... launcher ovf=0px btn=286px btns=Standard[r282],WBJEE-JEETwist[r282],Mixed[r282] labels=Standard/1,WBJEE-JEETwist/2,Mixed/1 ...
-✓ [200% zoom 320 × standard] progress="launcher-bounds" launcher ovf=0px btn=246px btns=Standard[r242],WBJEE-JEETwist[r242],Mixed[r242] labels=Standard/2,WBJEE-JEETwist/3,Mixed/1
-✓ [200% zoom 320 × twist]   progress="launcher-bounds" launcher ovf=0px btn=246px btns=Standard[r242],WBJEE-JEETwist[r242],Mixed[r242] labels=Standard/2,WBJEE-JEETwist/3,Mixed/1
-✓ [200% zoom 320 × mixed]   progress="launcher-bounds" launcher ovf=0px btn=246px btns=Standard[r242],WBJEE-JEETwist[r242],Mixed[r242] labels=Standard/2,WBJEE-JEETwist/3,Mixed/1
+✓ [200% zoom 320 × standard] progress="launcher-bounds" title="(launcher check · standard · no launch)" launcher ovf=0px btn=246px btns=Standard[r242],WBJEE-JEETwist[r242],Mixed[r242] labels=Standard/2,WBJEE-JEETwist/3,Mixed/1
+✓ [200% zoom 320 × twist]   progress="launcher-bounds" title="(launcher check · twist · no launch)" launcher ovf=0px btn=246px btns=Standard[r242],WBJEE-JEETwist[r242],Mixed[r242] labels=Standard/2,WBJEE-JEETwist/3,Mixed/1
+✓ [200% zoom 320 × mixed]   progress="launcher-bounds" title="(launcher check · mixed · no launch)" launcher ovf=0px btn=246px btns=Standard[r242],WBJEE-JEETwist[r242],Mixed[r242] labels=Standard/2,WBJEE-JEETwist/3,Mixed/1
 
-Practice matrix — 15/15 mode×condition cells passed
+Practice matrix — 15/15 checks passed (12/12 mode×condition flows + 3/3 launcher-bounds checks)
 ```
 
 At **360px + 200% zoom** every button's right edge is now 282px (inside the 360px
@@ -399,16 +399,33 @@ viewport; was 358px overflowing the 286px container). At **320px + 200% zoom**
 every button's right edge is 242px (inside the 320px viewport; was 38px past it).
 The launcher is in-bounds and every mode label is readable at both widths.
 
+**Amendment (round-4 review, on `932f27b`):** the three `200% zoom 320` cells were
+initially a bare launcher-bounds check that returned before selecting a mode and
+before the error assertions. They now select the mode radio first (so each cell is
+a distinct per-mode launcher check, titled `(launcher check · <mode> · no launch)`)
+and retain the ZERO console / pageerror / HTTP>=400 assertion before stopping. The
+summary now reports them separately: **12/12 mode×condition flows + 3/3
+launcher-bounds checks**, so the evidence accurately distinguishes launcher-bounds
+checks from full mode flows.
+
 ### 9.2 Finding 2 (MAJOR) — owner approval of the out-of-scope paths
 
-**Status:** resolved. The round-3 scope exception (`assets/css/components.css`,
-`docs/phases/phase-20/*`, and the release-stamp trio `version.json` + `sw.js` +
-`assets/js/core/update-manager.js`) was confirmed by the owner as approved for this
-branch. Commit discipline is satisfied: each out-of-scope path was required by the
-recheck remediation (the CSS product-code fix, the Phase 20 planning deliverables,
-and the documented release/versioning treatment), the rationale is recorded in
-`plan.md` step 3 and §3 of this record, and the owner has now confirmed the
-exception. The round-4 commit proceeds under this approval.
+**Status:** resolved, with a verbatim confirmation recorded below. The round-3
+scope exception covers `assets/css/components.css`, `docs/phases/phase-20/*`, and
+the release-stamp trio (`version.json` + `sw.js` +
+`assets/js/core/update-manager.js`). The recheck could not independently verify
+the owner's approval from the review context alone, so the owner was asked to
+confirm explicitly. **Owner confirmation (verbatim, 2026-11-28):**
+
+> "Owner approved the Phase 19 scope exception for assets/css/components.css,
+> docs/phases/phase-20/*, and the release-stamp trio (version.json, sw.js,
+> update-manager.js) on this branch."
+
+Commit discipline is satisfied: each out-of-scope path was required by the recheck
+remediation (the CSS product-code fix, the Phase 20 planning deliverables, and the
+documented release/versioning treatment), the rationale is recorded in `plan.md`
+step 3 and §3 of this record, and the owner's approval is now recorded verbatim
+above. The round-4 commit proceeds under this approval.
 
 ### 9.3 Finding 3 (MINOR) — gate summary carried a stale build stamp
 
@@ -421,8 +438,10 @@ set.
 ### 9.4 Round-4 Drive publication
 
 The revised `scripts/generators/check_practice_matrix.mjs` (round-4: `buttonsOk`
-+ 320px launcher cell) was re-uploaded to the Drive `07E/generators/` folder.
-**Verified:** MD5 `580e7b65c298db494d30b6725e1a7e3d`, 29,075 bytes — matches the
++ 320px launcher cells; round-4 rev: launcher cells now select a mode and retain
+the error assertions) was re-uploaded to the Drive `07E/generators/` folder.
+**Verified:** MD5 `9963fbef3c713fb917a65b037a1fecfc`, 30,743 bytes — matches the
 repo. The folder lists exactly one live `check_practice_matrix.mjs` (file id
-`1SfhS32xGXLdzj7QgWnB8e9yDBatV-FVX`); the round-3 copy
-(`177CNgobBPfoHEQsJayXI1fcAM7wOWyC7`) is trashed.
+`1yrClOufyfNhMmDE3bRLc4POMUU2Ka3Da`); the earlier round-4 copy
+(`1SfhS32xGXLdzj7QgWnB8e9yDBatV-FVX`) and the round-3 copy
+(`177CNgobBPfoHEQsJayXI1fcAM7wOWyC7`) are trashed.
