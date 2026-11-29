@@ -272,6 +272,7 @@ node scripts/generators/render_check.mjs
 python3 scripts/verify_corpus.py
 python3 scripts/verify_solutions_sympy.py
 python3 scripts/generators/verify_bank.py --all
+python3 scripts/generators/calibration_report.py --check
 ```
 
 ## Data updates
