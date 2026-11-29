@@ -280,8 +280,11 @@ including draws the client cannot actually reach:
   established for Standard draws — in every mode the reachable draws remain a
   subset of the C(N,B)/P(N,B) bounds;
 - **When B > N**, C(N,B) and P(N,B) are **mathematically 0** — no B-subset of an
-  N-element set exists. The client **clamps** to the full N-question bank (one
-  possible clamped composition), so the *clamped* draw count is 1, not C(N,B).
+  N-element set exists. The client **clamps** to the full N-question bank: there
+  is exactly **one clamped composition** (the whole bank as a set), but different
+  seeds can return those same N questions in different **orders**, so the clamped
+  *ordered* draw count can exceed 1 (bounded by the mode's seed space) — the
+  composition count is 1, not C(N,B).
 
 Three selection modes (Standard adaptive/balanced, WBJEE-JEE Twist weighted,
 Mixed stratified) each produce a draw; optional BYOK AI Twist rephrases stems
@@ -344,7 +347,9 @@ Mixed mode's strata constraints and the seeded modes' finite seed space make the
 reachable draws a subset of these combinatorial counts, and the bounds alone do
 not establish how many draws are reachable. For B=50 on a 40-Q bank, C(40,50)=0
 (no 50-subset of 40 exists); the client clamps to the full 40-question bank,
-whose single clamped composition is the only reachable draw.
+which has a **single clamped composition** (the whole bank as a set) but
+potentially **different ordered draws** of that composition — different seeds
+can return the same 40 questions in different orders.
 
 ## 5. Gap-Closure Table (target ≥40 verified Qs / unit)
 

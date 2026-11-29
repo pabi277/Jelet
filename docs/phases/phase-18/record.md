@@ -64,7 +64,9 @@ source columns) is encoded verbatim from the authoritative Drive source
      supplies no seed of its own and `Math.random`'s state is
      implementation-dependent, so no application-level seed-space bound is
      claimed. B>N handled accurately: C(N,B)=0 mathematically;
-     the client clamps to the full N-question bank (one clamped composition).
+     the client clamps to the full N-question bank — one clamped **composition**
+     (the whole bank as a set), with potentially different **ordered** draws of
+     it across seeds.
 5. **Gap-closure table** — target ≥40 verified Qs per unit. **All 42 units
    meet the target.** No unit is under target; no remediation required.
 
