@@ -1,0 +1,1918 @@
+{
+  "setId": "unlimited-M08",
+  "sourceType": "unlimited-unit",
+  "setKind": "unlimited-unit",
+  "title": "Unlimited Unit Practice · Partial Differentiation",
+  "subjectIds": [
+    "MATH"
+  ],
+  "unitIds": [
+    "M08"
+  ],
+  "questionCount": 40,
+  "maxTwelfths": 480,
+  "recommendedMinutes": 80,
+  "authoringNote": "Procedurally generated, 100% originally authored, SymPy-verified (40 questions).",
+  "questions": [
+    {
+      "id": "unlim-M08-q001",
+      "qNumber": 1,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Let $f(x,y)=x^{2} + x \\cdot y + y^{2}$. By Euler's theorem for this degree-2 homogeneous function, the value of $x\\dfrac{\\partial f}{\\partial x}+y\\dfrac{\\partial f}{\\partial y}$ at $(x,y)=(1,2)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$0$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$7$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$14$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$21$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator euler_homogeneous (seed=12000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "partial-differentiation",
+        "euler-theorem",
+        "homogeneous"
+      ]
+    },
+    {
+      "id": "unlim-M08-q002",
+      "qNumber": 2,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Let $f(x,y)=x^{2} + 3 \\cdot x \\cdot y + y^{2}$. By Euler's theorem for this degree-2 homogeneous function, the value of $x\\dfrac{\\partial f}{\\partial x}+y\\dfrac{\\partial f}{\\partial y}$ at $(x,y)=(1,1)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$0$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$15$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$10$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator euler_homogeneous (seed=12100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "partial-differentiation",
+        "euler-theorem",
+        "homogeneous"
+      ]
+    },
+    {
+      "id": "unlim-M08-q003",
+      "qNumber": 3,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Let $f(x,y)=x^{2} + x \\cdot y + y^{2}$. By Euler's theorem for this degree-2 homogeneous function, the value of $x\\dfrac{\\partial f}{\\partial x}+y\\dfrac{\\partial f}{\\partial y}$ at $(x,y)=(1,1)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$0$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$9$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$6$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator euler_homogeneous (seed=12200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "partial-differentiation",
+        "euler-theorem",
+        "homogeneous"
+      ]
+    },
+    {
+      "id": "unlim-M08-q004",
+      "qNumber": 4,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Let $f(x,y)=x^{2} + 2 \\cdot x \\cdot y + y^{2}$. By Euler's theorem for this degree-2 homogeneous function, the value of $x\\dfrac{\\partial f}{\\partial x}+y\\dfrac{\\partial f}{\\partial y}$ at $(x,y)=(2,2)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$32$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$48$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$16$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$0$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator euler_homogeneous (seed=12301)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "partial-differentiation",
+        "euler-theorem",
+        "homogeneous"
+      ]
+    },
+    {
+      "id": "unlim-M08-q005",
+      "qNumber": 5,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Let $f(x,y)=x^{2} + 2 \\cdot x \\cdot y + y^{2}$. By Euler's theorem for this degree-2 homogeneous function, the value of $x\\dfrac{\\partial f}{\\partial x}+y\\dfrac{\\partial f}{\\partial y}$ at $(x,y)=(1,2)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$9$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$18$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$0$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$27$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator euler_homogeneous (seed=12400)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "partial-differentiation",
+        "euler-theorem",
+        "homogeneous"
+      ]
+    },
+    {
+      "id": "unlim-M08-q006",
+      "qNumber": 6,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Let $f(x,y)=x^{2} + x \\cdot y + y^{2}$. By Euler's theorem for this degree-2 homogeneous function, the value of $x\\dfrac{\\partial f}{\\partial x}+y\\dfrac{\\partial f}{\\partial y}$ at $(x,y)=(2,1)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$21$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$14$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$0$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$7$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator euler_homogeneous (seed=12500)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "partial-differentiation",
+        "euler-theorem",
+        "homogeneous"
+      ]
+    },
+    {
+      "id": "unlim-M08-q007",
+      "qNumber": 7,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Let $f(x,y)=x^{2} + 2 \\cdot x \\cdot y + y^{2}$. By Euler's theorem for this degree-2 homogeneous function, the value of $x\\dfrac{\\partial f}{\\partial x}+y\\dfrac{\\partial f}{\\partial y}$ at $(x,y)=(1,1)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$12$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$0$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator euler_homogeneous (seed=12600)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "partial-differentiation",
+        "euler-theorem",
+        "homogeneous"
+      ]
+    },
+    {
+      "id": "unlim-M08-q008",
+      "qNumber": 8,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Let $f(x,y)=x^{2} + 3 \\cdot x \\cdot y + y^{2}$. By Euler's theorem for this degree-2 homogeneous function, the value of $x\\dfrac{\\partial f}{\\partial x}+y\\dfrac{\\partial f}{\\partial y}$ at $(x,y)=(2,1)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$0$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$22$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$33$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$11$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator euler_homogeneous (seed=12704)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "partial-differentiation",
+        "euler-theorem",
+        "homogeneous"
+      ]
+    },
+    {
+      "id": "unlim-M08-q009",
+      "qNumber": 9,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Let $f(x,y)=x^{2} + 2 \\cdot x \\cdot y + y^{2}$. By Euler's theorem for this degree-2 homogeneous function, the value of $x\\dfrac{\\partial f}{\\partial x}+y\\dfrac{\\partial f}{\\partial y}$ at $(x,y)=(2,1)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$27$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$9$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$18$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$0$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator euler_homogeneous (seed=12804)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "partial-differentiation",
+        "euler-theorem",
+        "homogeneous"
+      ]
+    },
+    {
+      "id": "unlim-M08-q010",
+      "qNumber": 10,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Let $f(x,y)=x^{2} + 3 \\cdot x \\cdot y + y^{2}$. By Euler's theorem for this degree-2 homogeneous function, the value of $x\\dfrac{\\partial f}{\\partial x}+y\\dfrac{\\partial f}{\\partial y}$ at $(x,y)=(1,2)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$33$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$22$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$11$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$0$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator euler_homogeneous (seed=12901)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "partial-differentiation",
+        "euler-theorem",
+        "homogeneous"
+      ]
+    },
+    {
+      "id": "unlim-M08-q011",
+      "qNumber": 11,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $f(x,y)=x^{3} \\cdot y^{2} + x \\cdot y + 1$, the value of $\\dfrac{\\partial f}{\\partial x}$ at $(2,3)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$79$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$111$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$39$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-111$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator first_partial (seed=13000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "partial-differentiation",
+        "first-partial"
+      ]
+    },
+    {
+      "id": "unlim-M08-q012",
+      "qNumber": 12,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $f(x,y)=x^{3} \\cdot y^{2} + 2 \\cdot x \\cdot y + 3$, the value of $\\dfrac{\\partial f}{\\partial x}$ at $(1,2)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$16$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-16$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$11$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$10$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator first_partial (seed=13100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "partial-differentiation",
+        "first-partial"
+      ]
+    },
+    {
+      "id": "unlim-M08-q013",
+      "qNumber": 13,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $f(x,y)=x^{3} \\cdot y^{2} + 2 \\cdot x \\cdot y + 3$, the value of $\\dfrac{\\partial f}{\\partial x}$ at $(3,4)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-440$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$440$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$459$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$116$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator first_partial (seed=13200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "partial-differentiation",
+        "first-partial"
+      ]
+    },
+    {
+      "id": "unlim-M08-q014",
+      "qNumber": 14,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $f(x,y)=x^{3} \\cdot y^{2} + x \\cdot y + 1$, the value of $\\dfrac{\\partial f}{\\partial x}$ at $(3,2)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$110$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$56$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-110$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$115$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator first_partial (seed=13300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "partial-differentiation",
+        "first-partial"
+      ]
+    },
+    {
+      "id": "unlim-M08-q015",
+      "qNumber": 15,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $f(x,y)=x^{3} \\cdot y^{2} + 4 \\cdot x \\cdot y + 3$, the value of $\\dfrac{\\partial f}{\\partial x}$ at $(3,2)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$135$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$116$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-116$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$62$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator first_partial (seed=13400)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "partial-differentiation",
+        "first-partial"
+      ]
+    },
+    {
+      "id": "unlim-M08-q016",
+      "qNumber": 16,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $f(x,y)=x^{3} \\cdot y^{2} + 4 \\cdot x \\cdot y + 3$, the value of $\\dfrac{\\partial f}{\\partial x}$ at $(1,3)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$39$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$21$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$24$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-39$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator first_partial (seed=13500)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "partial-differentiation",
+        "first-partial"
+      ]
+    },
+    {
+      "id": "unlim-M08-q017",
+      "qNumber": 17,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $f(x,y)=x^{3} \\cdot y^{2} + x \\cdot y + 1$, the value of $\\dfrac{\\partial f}{\\partial x}$ at $(2,4)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-196$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$52$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$137$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$196$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator first_partial (seed=13600)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "partial-differentiation",
+        "first-partial"
+      ]
+    },
+    {
+      "id": "unlim-M08-q018",
+      "qNumber": 18,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $f(x,y)=x^{3} \\cdot y^{2} + 3 \\cdot x \\cdot y + 3$, the value of $\\dfrac{\\partial f}{\\partial x}$ at $(1,3)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-36$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$21$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$18$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$36$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator first_partial (seed=13700)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "partial-differentiation",
+        "first-partial"
+      ]
+    },
+    {
+      "id": "unlim-M08-q019",
+      "qNumber": 19,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $f(x,y)=x^{3} \\cdot y^{2} + 3 \\cdot x \\cdot y + 2$, the value of $\\dfrac{\\partial f}{\\partial x}$ at $(3,4)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$444$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-444$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$120$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$470$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator first_partial (seed=13800)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "partial-differentiation",
+        "first-partial"
+      ]
+    },
+    {
+      "id": "unlim-M08-q020",
+      "qNumber": 20,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $f(x,y)=x^{3} \\cdot y^{2} + 4 \\cdot x \\cdot y + 2$, the value of $\\dfrac{\\partial f}{\\partial x}$ at $(3,2)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-116$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$134$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$116$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$62$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator first_partial (seed=13900)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "partial-differentiation",
+        "first-partial"
+      ]
+    },
+    {
+      "id": "unlim-M08-q021",
+      "qNumber": 21,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Given $F(x,y)=x^{2} + 4 \\cdot x \\cdot y + y^{2} = k$ defines $y$ implicitly as a function of $x$, the value of $\\dfrac{dy}{dx}$ at $(1,1)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$- \\frac{1}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-1$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-2$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator implicit_diff (seed=14000)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "partial-differentiation",
+        "implicit-differentiation"
+      ]
+    },
+    {
+      "id": "unlim-M08-q022",
+      "qNumber": 22,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Given $F(x,y)=x^{2} + 8 \\cdot x \\cdot y + y^{2} = k$ defines $y$ implicitly as a function of $x$, the value of $\\dfrac{dy}{dx}$ at $(1,1)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$- \\frac{1}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-1$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-2$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator implicit_diff (seed=14100)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "partial-differentiation",
+        "implicit-differentiation"
+      ]
+    },
+    {
+      "id": "unlim-M08-q023",
+      "qNumber": 23,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Given $F(x,y)=x^{2} + 6 \\cdot x \\cdot y + y^{2} = k$ defines $y$ implicitly as a function of $x$, the value of $\\dfrac{dy}{dx}$ at $(1,2)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{7}{5}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$- \\frac{14}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$- \\frac{7}{10}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$- \\frac{7}{5}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator implicit_diff (seed=14200)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "partial-differentiation",
+        "implicit-differentiation"
+      ]
+    },
+    {
+      "id": "unlim-M08-q024",
+      "qNumber": 24,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Given $F(x,y)=x^{2} + 6 \\cdot x \\cdot y + y^{2} = k$ defines $y$ implicitly as a function of $x$, the value of $\\dfrac{dy}{dx}$ at $(1,3)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$- \\frac{10}{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{5}{3}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$- \\frac{5}{3}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$- \\frac{5}{6}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator implicit_diff (seed=14300)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "partial-differentiation",
+        "implicit-differentiation"
+      ]
+    },
+    {
+      "id": "unlim-M08-q025",
+      "qNumber": 25,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Given $F(x,y)=x^{2} + 4 \\cdot x \\cdot y + y^{2} = k$ defines $y$ implicitly as a function of $x$, the value of $\\dfrac{dy}{dx}$ at $(2,3)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$- \\frac{16}{7}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{8}{7}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$- \\frac{8}{7}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$- \\frac{4}{7}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator implicit_diff (seed=14400)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "partial-differentiation",
+        "implicit-differentiation"
+      ]
+    },
+    {
+      "id": "unlim-M08-q026",
+      "qNumber": 26,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Given $F(x,y)=x^{2} + 6 \\cdot x \\cdot y + y^{2} = k$ defines $y$ implicitly as a function of $x$, the value of $\\dfrac{dy}{dx}$ at $(1,1)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$- \\frac{1}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-1$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator implicit_diff (seed=14500)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "partial-differentiation",
+        "implicit-differentiation"
+      ]
+    },
+    {
+      "id": "unlim-M08-q027",
+      "qNumber": 27,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Given $F(x,y)=x^{2} + 8 \\cdot x \\cdot y + y^{2} = k$ defines $y$ implicitly as a function of $x$, the value of $\\dfrac{dy}{dx}$ at $(1,3)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{13}{7}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$- \\frac{26}{7}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$- \\frac{13}{7}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$- \\frac{13}{14}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator implicit_diff (seed=14600)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "partial-differentiation",
+        "implicit-differentiation"
+      ]
+    },
+    {
+      "id": "unlim-M08-q028",
+      "qNumber": 28,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Given $F(x,y)=x^{2} + 4 \\cdot x \\cdot y + y^{2} = k$ defines $y$ implicitly as a function of $x$, the value of $\\dfrac{dy}{dx}$ at $(2,2)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$- \\frac{1}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-1$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-2$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator implicit_diff (seed=14702)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "partial-differentiation",
+        "implicit-differentiation"
+      ]
+    },
+    {
+      "id": "unlim-M08-q029",
+      "qNumber": 29,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Given $F(x,y)=x^{2} + 8 \\cdot x \\cdot y + y^{2} = k$ defines $y$ implicitly as a function of $x$, the value of $\\dfrac{dy}{dx}$ at $(2,2)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-1$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$- \\frac{1}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator implicit_diff (seed=14800)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "partial-differentiation",
+        "implicit-differentiation"
+      ]
+    },
+    {
+      "id": "unlim-M08-q030",
+      "qNumber": 30,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Given $F(x,y)=x^{2} + 8 \\cdot x \\cdot y + y^{2} = k$ defines $y$ implicitly as a function of $x$, the value of $\\dfrac{dy}{dx}$ at $(1,2)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$- \\frac{3}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-3$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$- \\frac{3}{4}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{3}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator implicit_diff (seed=14902)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "partial-differentiation",
+        "implicit-differentiation"
+      ]
+    },
+    {
+      "id": "unlim-M08-q031",
+      "qNumber": 31,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $z = xy$, the total differential $\\Delta z \\approx y\\,\\Delta x + x\\,\\Delta y$ with $x=30$, $y=6$, $\\Delta x=\\frac{1}{20}$, $\\Delta y=\\frac{1}{5}$ gives",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{63}{10}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{100}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$9$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{27}{10}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator total_differential (seed=15001)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "partial-differentiation",
+        "total-differential",
+        "error-propagation"
+      ]
+    },
+    {
+      "id": "unlim-M08-q032",
+      "qNumber": 32,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $z = xy$, the total differential $\\Delta z \\approx y\\,\\Delta x + x\\,\\Delta y$ with $x=10$, $y=6$, $\\Delta x=\\frac{1}{20}$, $\\Delta y=\\frac{1}{10}$ gives",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{12}{5}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{200}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{13}{10}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{11}{10}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator total_differential (seed=15100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "partial-differentiation",
+        "total-differential",
+        "error-propagation"
+      ]
+    },
+    {
+      "id": "unlim-M08-q033",
+      "qNumber": 33,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $z = xy$, the total differential $\\Delta z \\approx y\\,\\Delta x + x\\,\\Delta y$ with $x=30$, $y=4$, $\\Delta x=\\frac{1}{10}$, $\\Delta y=\\frac{1}{5}$ gives",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{51}{5}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{32}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{50}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{19}{5}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator total_differential (seed=15201)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "partial-differentiation",
+        "total-differential",
+        "error-propagation"
+      ]
+    },
+    {
+      "id": "unlim-M08-q034",
+      "qNumber": 34,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $z = xy$, the total differential $\\Delta z \\approx y\\,\\Delta x + x\\,\\Delta y$ with $x=10$, $y=4$, $\\Delta x=\\frac{1}{10}$, $\\Delta y=\\frac{1}{5}$ gives",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{9}{5}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{21}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{12}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{50}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator total_differential (seed=15300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "partial-differentiation",
+        "total-differential",
+        "error-propagation"
+      ]
+    },
+    {
+      "id": "unlim-M08-q035",
+      "qNumber": 35,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $z = xy$, the total differential $\\Delta z \\approx y\\,\\Delta x + x\\,\\Delta y$ with $x=30$, $y=5$, $\\Delta x=\\frac{1}{10}$, $\\Delta y=\\frac{1}{5}$ gives",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{21}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{13}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{50}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator total_differential (seed=15400)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "partial-differentiation",
+        "total-differential",
+        "error-propagation"
+      ]
+    },
+    {
+      "id": "unlim-M08-q036",
+      "qNumber": 36,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $z = xy$, the total differential $\\Delta z \\approx y\\,\\Delta x + x\\,\\Delta y$ with $x=20$, $y=5$, $\\Delta x=\\frac{1}{10}$, $\\Delta y=\\frac{1}{5}$ gives",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{9}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{15}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{50}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$3$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator total_differential (seed=15500)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "partial-differentiation",
+        "total-differential",
+        "error-propagation"
+      ]
+    },
+    {
+      "id": "unlim-M08-q037",
+      "qNumber": 37,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $z = xy$, the total differential $\\Delta z \\approx y\\,\\Delta x + x\\,\\Delta y$ with $x=20$, $y=4$, $\\Delta x=\\frac{1}{20}$, $\\Delta y=\\frac{1}{5}$ gives",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{21}{5}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{100}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{9}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$6$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator total_differential (seed=15600)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "partial-differentiation",
+        "total-differential",
+        "error-propagation"
+      ]
+    },
+    {
+      "id": "unlim-M08-q038",
+      "qNumber": 38,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $z = xy$, the total differential $\\Delta z \\approx y\\,\\Delta x + x\\,\\Delta y$ with $x=20$, $y=6$, $\\Delta x=\\frac{1}{10}$, $\\Delta y=\\frac{1}{5}$ gives",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{39}{5}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{50}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{23}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{16}{5}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator total_differential (seed=15702)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "partial-differentiation",
+        "total-differential",
+        "error-propagation"
+      ]
+    },
+    {
+      "id": "unlim-M08-q039",
+      "qNumber": 39,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $z = xy$, the total differential $\\Delta z \\approx y\\,\\Delta x + x\\,\\Delta y$ with $x=30$, $y=4$, $\\Delta x=\\frac{1}{20}$, $\\Delta y=\\frac{1}{5}$ gives",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{31}{5}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{23}{10}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{100}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{17}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator total_differential (seed=15802)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "partial-differentiation",
+        "total-differential",
+        "error-propagation"
+      ]
+    },
+    {
+      "id": "unlim-M08-q040",
+      "qNumber": 40,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $z = xy$, the total differential $\\Delta z \\approx y\\,\\Delta x + x\\,\\Delta y$ with $x=10$, $y=6$, $\\Delta x=\\frac{1}{10}$, $\\Delta y=\\frac{1}{5}$ gives",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{13}{5}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{11}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{24}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{50}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator total_differential (seed=15901)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "partial-differentiation",
+        "total-differential",
+        "error-propagation"
+      ]
+    }
+  ]
+}

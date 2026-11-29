@@ -1,0 +1,655 @@
+{
+  "setId": "unlimited-M01",
+  "solutions": {
+    "unlim-M01-q001": {
+      "conceptSummary": "For a 2×2 matrix, $\\det = ad - bc$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the 2×2 determinant rule",
+          "bodyLatex": "$\\det = a d - b c = 3\\cdot5 - 1\\cdot1 = 14$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: det = a*d - b*c = 14."
+      }
+    },
+    "unlim-M01-q002": {
+      "conceptSummary": "For a 2×2 matrix, $\\det = ad - bc$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the 2×2 determinant rule",
+          "bodyLatex": "$\\det = a d - b c = 3\\cdot5 - 2\\cdot2 = 11$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: det = a*d - b*c = 11."
+      }
+    },
+    "unlim-M01-q003": {
+      "conceptSummary": "For a 2×2 matrix, $\\det = ad - bc$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the 2×2 determinant rule",
+          "bodyLatex": "$\\det = a d - b c = 4\\cdot2 - 1\\cdot4 = 4$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: det = a*d - b*c = 4."
+      }
+    },
+    "unlim-M01-q004": {
+      "conceptSummary": "For a 2×2 matrix, $\\det = ad - bc$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the 2×2 determinant rule",
+          "bodyLatex": "$\\det = a d - b c = 3\\cdot5 - 1\\cdot4 = 11$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: det = a*d - b*c = 11."
+      }
+    },
+    "unlim-M01-q005": {
+      "conceptSummary": "For a 2×2 matrix, $\\det = ad - bc$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the 2×2 determinant rule",
+          "bodyLatex": "$\\det = a d - b c = 5\\cdot2 - 1\\cdot2 = 8$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: det = a*d - b*c = 8."
+      }
+    },
+    "unlim-M01-q006": {
+      "conceptSummary": "For a 2×2 matrix, $\\det = ad - bc$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the 2×2 determinant rule",
+          "bodyLatex": "$\\det = a d - b c = 2\\cdot5 - 3\\cdot4 = -2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: det = a*d - b*c = -2."
+      }
+    },
+    "unlim-M01-q007": {
+      "conceptSummary": "For a 2×2 matrix, $\\det = ad - bc$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the 2×2 determinant rule",
+          "bodyLatex": "$\\det = a d - b c = 4\\cdot5 - 2\\cdot4 = 12$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: det = a*d - b*c = 12."
+      }
+    },
+    "unlim-M01-q008": {
+      "conceptSummary": "For a 2×2 matrix, $\\det = ad - bc$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the 2×2 determinant rule",
+          "bodyLatex": "$\\det = a d - b c = 5\\cdot2 - 1\\cdot1 = 9$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: det = a*d - b*c = 9."
+      }
+    },
+    "unlim-M01-q009": {
+      "conceptSummary": "For a 2×2 matrix, $\\det = ad - bc$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the 2×2 determinant rule",
+          "bodyLatex": "$\\det = a d - b c = 5\\cdot5 - 3\\cdot4 = 13$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: det = a*d - b*c = 13."
+      }
+    },
+    "unlim-M01-q010": {
+      "conceptSummary": "For a 2×2 matrix, $\\det = ad - bc$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the 2×2 determinant rule",
+          "bodyLatex": "$\\det = a d - b c = 5\\cdot5 - 1\\cdot1 = 24$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: det = a*d - b*c = 24."
+      }
+    },
+    "unlim-M01-q011": {
+      "conceptSummary": "The $(1,1)$ entry of $AB$ is the dot product of row 1 of $A$ with column 1 of $B$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Row 1 · Column 1",
+          "bodyLatex": "$(AB)_{11} = a e + b g = 2\\cdot2 + 2\\cdot1 = 6$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (AB)11 = a*e + b*g = 6."
+      }
+    },
+    "unlim-M01-q012": {
+      "conceptSummary": "The $(1,1)$ entry of $AB$ is the dot product of row 1 of $A$ with column 1 of $B$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Row 1 · Column 1",
+          "bodyLatex": "$(AB)_{11} = a e + b g = 1\\cdot2 + 2\\cdot2 = 6$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (AB)11 = a*e + b*g = 6."
+      }
+    },
+    "unlim-M01-q013": {
+      "conceptSummary": "The $(1,1)$ entry of $AB$ is the dot product of row 1 of $A$ with column 1 of $B$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Row 1 · Column 1",
+          "bodyLatex": "$(AB)_{11} = a e + b g = 2\\cdot2 + 1\\cdot1 = 5$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (AB)11 = a*e + b*g = 5."
+      }
+    },
+    "unlim-M01-q014": {
+      "conceptSummary": "The $(1,1)$ entry of $AB$ is the dot product of row 1 of $A$ with column 1 of $B$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Row 1 · Column 1",
+          "bodyLatex": "$(AB)_{11} = a e + b g = 3\\cdot1 + 2\\cdot1 = 5$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (AB)11 = a*e + b*g = 5."
+      }
+    },
+    "unlim-M01-q015": {
+      "conceptSummary": "The $(1,1)$ entry of $AB$ is the dot product of row 1 of $A$ with column 1 of $B$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Row 1 · Column 1",
+          "bodyLatex": "$(AB)_{11} = a e + b g = 3\\cdot1 + 2\\cdot2 = 7$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (AB)11 = a*e + b*g = 7."
+      }
+    },
+    "unlim-M01-q016": {
+      "conceptSummary": "The $(1,1)$ entry of $AB$ is the dot product of row 1 of $A$ with column 1 of $B$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Row 1 · Column 1",
+          "bodyLatex": "$(AB)_{11} = a e + b g = 2\\cdot2 + 1\\cdot1 = 5$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (AB)11 = a*e + b*g = 5."
+      }
+    },
+    "unlim-M01-q017": {
+      "conceptSummary": "The $(1,1)$ entry of $AB$ is the dot product of row 1 of $A$ with column 1 of $B$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Row 1 · Column 1",
+          "bodyLatex": "$(AB)_{11} = a e + b g = 3\\cdot1 + 2\\cdot1 = 5$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (AB)11 = a*e + b*g = 5."
+      }
+    },
+    "unlim-M01-q018": {
+      "conceptSummary": "The $(1,1)$ entry of $AB$ is the dot product of row 1 of $A$ with column 1 of $B$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Row 1 · Column 1",
+          "bodyLatex": "$(AB)_{11} = a e + b g = 3\\cdot2 + 1\\cdot2 = 8$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (AB)11 = a*e + b*g = 8."
+      }
+    },
+    "unlim-M01-q019": {
+      "conceptSummary": "The $(1,1)$ entry of $AB$ is the dot product of row 1 of $A$ with column 1 of $B$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Row 1 · Column 1",
+          "bodyLatex": "$(AB)_{11} = a e + b g = 2\\cdot2 + 1\\cdot1 = 5$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (AB)11 = a*e + b*g = 5."
+      }
+    },
+    "unlim-M01-q020": {
+      "conceptSummary": "The $(1,1)$ entry of $AB$ is the dot product of row 1 of $A$ with column 1 of $B$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Row 1 · Column 1",
+          "bodyLatex": "$(AB)_{11} = a e + b g = 1\\cdot2 + 1\\cdot2 = 4$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (AB)11 = a*e + b*g = 4."
+      }
+    },
+    "unlim-M01-q021": {
+      "conceptSummary": "For a 2×2 matrix, $A^{-1}=\\tfrac{1}{\\det}\\begin{pmatrix}d&-b\\\\-c&a\\end{pmatrix}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Determinant",
+          "bodyLatex": "$\\det A = a d - b c = 8$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Top-left of inverse",
+          "bodyLatex": "$(A^{-1})_{11} = \\frac{3}{\\det A} = \\frac{3}{8} = \\frac{3}{8}$"
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (A^-1)11 = d/det = 3/8."
+      }
+    },
+    "unlim-M01-q022": {
+      "conceptSummary": "For a 2×2 matrix, $A^{-1}=\\tfrac{1}{\\det}\\begin{pmatrix}d&-b\\\\-c&a\\end{pmatrix}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Determinant",
+          "bodyLatex": "$\\det A = a d - b c = 16$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Top-left of inverse",
+          "bodyLatex": "$(A^{-1})_{11} = \\frac{5}{\\det A} = \\frac{5}{16} = \\frac{5}{16}$"
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (A^-1)11 = d/det = 5/16."
+      }
+    },
+    "unlim-M01-q023": {
+      "conceptSummary": "For a 2×2 matrix, $A^{-1}=\\tfrac{1}{\\det}\\begin{pmatrix}d&-b\\\\-c&a\\end{pmatrix}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Determinant",
+          "bodyLatex": "$\\det A = a d - b c = 5$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Top-left of inverse",
+          "bodyLatex": "$(A^{-1})_{11} = \\frac{3}{\\det A} = \\frac{3}{5} = \\frac{3}{5}$"
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (A^-1)11 = d/det = 3/5."
+      }
+    },
+    "unlim-M01-q024": {
+      "conceptSummary": "For a 2×2 matrix, $A^{-1}=\\tfrac{1}{\\det}\\begin{pmatrix}d&-b\\\\-c&a\\end{pmatrix}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Determinant",
+          "bodyLatex": "$\\det A = a d - b c = 4$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Top-left of inverse",
+          "bodyLatex": "$(A^{-1})_{11} = \\frac{3}{\\det A} = \\frac{3}{4} = \\frac{3}{4}$"
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (A^-1)11 = d/det = 3/4."
+      }
+    },
+    "unlim-M01-q025": {
+      "conceptSummary": "For a 2×2 matrix, $A^{-1}=\\tfrac{1}{\\det}\\begin{pmatrix}d&-b\\\\-c&a\\end{pmatrix}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Determinant",
+          "bodyLatex": "$\\det A = a d - b c = 11$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Top-left of inverse",
+          "bodyLatex": "$(A^{-1})_{11} = \\frac{5}{\\det A} = \\frac{5}{11} = \\frac{5}{11}$"
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (A^-1)11 = d/det = 5/11."
+      }
+    },
+    "unlim-M01-q026": {
+      "conceptSummary": "For a 2×2 matrix, $A^{-1}=\\tfrac{1}{\\det}\\begin{pmatrix}d&-b\\\\-c&a\\end{pmatrix}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Determinant",
+          "bodyLatex": "$\\det A = a d - b c = 6$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Top-left of inverse",
+          "bodyLatex": "$(A^{-1})_{11} = \\frac{4}{\\det A} = \\frac{4}{6} = \\frac{2}{3}$"
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (A^-1)11 = d/det = 2/3."
+      }
+    },
+    "unlim-M01-q027": {
+      "conceptSummary": "For a 2×2 matrix, $A^{-1}=\\tfrac{1}{\\det}\\begin{pmatrix}d&-b\\\\-c&a\\end{pmatrix}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Determinant",
+          "bodyLatex": "$\\det A = a d - b c = 14$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Top-left of inverse",
+          "bodyLatex": "$(A^{-1})_{11} = \\frac{4}{\\det A} = \\frac{4}{14} = \\frac{2}{7}$"
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (A^-1)11 = d/det = 2/7."
+      }
+    },
+    "unlim-M01-q028": {
+      "conceptSummary": "For a 2×2 matrix, $A^{-1}=\\tfrac{1}{\\det}\\begin{pmatrix}d&-b\\\\-c&a\\end{pmatrix}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Determinant",
+          "bodyLatex": "$\\det A = a d - b c = 11$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Top-left of inverse",
+          "bodyLatex": "$(A^{-1})_{11} = \\frac{4}{\\det A} = \\frac{4}{11} = \\frac{4}{11}$"
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (A^-1)11 = d/det = 4/11."
+      }
+    },
+    "unlim-M01-q029": {
+      "conceptSummary": "For a 2×2 matrix, $A^{-1}=\\tfrac{1}{\\det}\\begin{pmatrix}d&-b\\\\-c&a\\end{pmatrix}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Determinant",
+          "bodyLatex": "$\\det A = a d - b c = 10$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Top-left of inverse",
+          "bodyLatex": "$(A^{-1})_{11} = \\frac{4}{\\det A} = \\frac{4}{10} = \\frac{2}{5}$"
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (A^-1)11 = d/det = 2/5."
+      }
+    },
+    "unlim-M01-q030": {
+      "conceptSummary": "For a 2×2 matrix, $A^{-1}=\\tfrac{1}{\\det}\\begin{pmatrix}d&-b\\\\-c&a\\end{pmatrix}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Determinant",
+          "bodyLatex": "$\\det A = a d - b c = 4$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Top-left of inverse",
+          "bodyLatex": "$(A^{-1})_{11} = \\frac{3}{\\det A} = \\frac{3}{4} = \\frac{3}{4}$"
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (A^-1)11 = d/det = 3/4."
+      }
+    },
+    "unlim-M01-q031": {
+      "conceptSummary": "The adjugate of a 2×2 matrix swaps the diagonal and negates the off-diagonal: $\\operatorname{adj}(A)=\\begin{pmatrix}d&-b\\\\-c&a\\end{pmatrix}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Adjugate form",
+          "bodyLatex": "$\\operatorname{adj}(A) = \\begin{pmatrix} 3 & -1 \\\\ -1 & 2 \\end{pmatrix}$, so the $(1,2)$ element is $-1$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: adj(A)[1,2] = -1."
+      }
+    },
+    "unlim-M01-q032": {
+      "conceptSummary": "The adjugate of a 2×2 matrix swaps the diagonal and negates the off-diagonal: $\\operatorname{adj}(A)=\\begin{pmatrix}d&-b\\\\-c&a\\end{pmatrix}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Adjugate form",
+          "bodyLatex": "$\\operatorname{adj}(A) = \\begin{pmatrix} 4 & -3 \\\\ -1 & 4 \\end{pmatrix}$, so the $(1,2)$ element is $-3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: adj(A)[1,2] = -3."
+      }
+    },
+    "unlim-M01-q033": {
+      "conceptSummary": "The adjugate of a 2×2 matrix swaps the diagonal and negates the off-diagonal: $\\operatorname{adj}(A)=\\begin{pmatrix}d&-b\\\\-c&a\\end{pmatrix}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Adjugate form",
+          "bodyLatex": "$\\operatorname{adj}(A) = \\begin{pmatrix} 4 & -2 \\\\ -1 & 2 \\end{pmatrix}$, so the $(1,2)$ element is $-2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: adj(A)[1,2] = -2."
+      }
+    },
+    "unlim-M01-q034": {
+      "conceptSummary": "The adjugate of a 2×2 matrix swaps the diagonal and negates the off-diagonal: $\\operatorname{adj}(A)=\\begin{pmatrix}d&-b\\\\-c&a\\end{pmatrix}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Adjugate form",
+          "bodyLatex": "$\\operatorname{adj}(A) = \\begin{pmatrix} 3 & -2 \\\\ -2 & 3 \\end{pmatrix}$, so the $(1,2)$ element is $-2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: adj(A)[1,2] = -2."
+      }
+    },
+    "unlim-M01-q035": {
+      "conceptSummary": "The adjugate of a 2×2 matrix swaps the diagonal and negates the off-diagonal: $\\operatorname{adj}(A)=\\begin{pmatrix}d&-b\\\\-c&a\\end{pmatrix}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Adjugate form",
+          "bodyLatex": "$\\operatorname{adj}(A) = \\begin{pmatrix} 5 & -2 \\\\ -2 & 3 \\end{pmatrix}$, so the $(1,2)$ element is $-2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: adj(A)[1,2] = -2."
+      }
+    },
+    "unlim-M01-q036": {
+      "conceptSummary": "The adjugate of a 2×2 matrix swaps the diagonal and negates the off-diagonal: $\\operatorname{adj}(A)=\\begin{pmatrix}d&-b\\\\-c&a\\end{pmatrix}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Adjugate form",
+          "bodyLatex": "$\\operatorname{adj}(A) = \\begin{pmatrix} 5 & -3 \\\\ -2 & 2 \\end{pmatrix}$, so the $(1,2)$ element is $-3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: adj(A)[1,2] = -3."
+      }
+    },
+    "unlim-M01-q037": {
+      "conceptSummary": "The adjugate of a 2×2 matrix swaps the diagonal and negates the off-diagonal: $\\operatorname{adj}(A)=\\begin{pmatrix}d&-b\\\\-c&a\\end{pmatrix}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Adjugate form",
+          "bodyLatex": "$\\operatorname{adj}(A) = \\begin{pmatrix} 5 & -1 \\\\ -2 & 4 \\end{pmatrix}$, so the $(1,2)$ element is $-1$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: adj(A)[1,2] = -1."
+      }
+    },
+    "unlim-M01-q038": {
+      "conceptSummary": "The adjugate of a 2×2 matrix swaps the diagonal and negates the off-diagonal: $\\operatorname{adj}(A)=\\begin{pmatrix}d&-b\\\\-c&a\\end{pmatrix}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Adjugate form",
+          "bodyLatex": "$\\operatorname{adj}(A) = \\begin{pmatrix} 5 & -1 \\\\ -1 & 2 \\end{pmatrix}$, so the $(1,2)$ element is $-1$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: adj(A)[1,2] = -1."
+      }
+    },
+    "unlim-M01-q039": {
+      "conceptSummary": "The adjugate of a 2×2 matrix swaps the diagonal and negates the off-diagonal: $\\operatorname{adj}(A)=\\begin{pmatrix}d&-b\\\\-c&a\\end{pmatrix}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Adjugate form",
+          "bodyLatex": "$\\operatorname{adj}(A) = \\begin{pmatrix} 4 & -3 \\\\ -1 & 2 \\end{pmatrix}$, so the $(1,2)$ element is $-3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: adj(A)[1,2] = -3."
+      }
+    },
+    "unlim-M01-q040": {
+      "conceptSummary": "The adjugate of a 2×2 matrix swaps the diagonal and negates the off-diagonal: $\\operatorname{adj}(A)=\\begin{pmatrix}d&-b\\\\-c&a\\end{pmatrix}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Adjugate form",
+          "bodyLatex": "$\\operatorname{adj}(A) = \\begin{pmatrix} 3 & -2 \\\\ -2 & 4 \\end{pmatrix}$, so the $(1,2)$ element is $-2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: adj(A)[1,2] = -2."
+      }
+    }
+  }
+}

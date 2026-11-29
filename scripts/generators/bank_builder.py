@@ -1,0 +1,212 @@
+"""Phase 15 bank builder: emits _data/practice-sets/*.json for scarce units.
+
+For each scarce unit (E07, P12, C07, M08, C06, P09, P10) it runs every matching
+generator over seeded RNGs and writes one practice-set JSON file per unit,
+following the docs/03 §2.5 schema with sourceType "unlimited-unit". Companion
+worked solutions are written to _data/solutions/practice-<setId>.solutions.json
+(schema §2.3).
+
+Invariants enforced here:
+- Question IDs are globally unique (sequential ``unlim-<UNIT>-qNNN``) and never collide
+  across templates within a set or across sets.
+- maxTwelfths = sum of per-question fullTwelfths.
+- Disjoint seed windows per (template, index) so retries cannot clone a neighbour.
+- Stem-level deduplication so no two emitted questions share a stem.
+"""
+from __future__ import annotations
+import json
+import os
+import sys
+
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
+from generators.base import SeededRNG
+from generators.registry import REGISTRY
+
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(__file__)))
+OUT_DIR = os.path.join(ROOT, "_data", "practice-sets")
+SOL_DIR = os.path.join(ROOT, "_data", "solutions")
+
+UNITS = {
+    "E07": ("FEEE", "Analog Circuits (OP-AMP)"),
+    "P12": ("PHYS", "Reflection of Light"),
+    "C07": ("CHEM", "Water"),
+    "M08": ("MATH", "Partial Differentiation"),
+    "C06": ("CHEM", "Metallurgy"),
+    "P09": ("PHYS", "Thermal Expansion of Solids"),
+    "P10": ("PHYS", "Transmission of Heat"),
+    "M01": ("MATH", "Matrices up to Order 3"),
+    "M02": ("MATH", "Determinants up to Order 3"),
+    "M03": ("MATH", "Complex Numbers"),
+    "M04": ("MATH", "Co-ordinate Geometry (2D)"),
+    "M05": ("MATH", "Vector Algebra"),
+    "M06": ("MATH", "Differential Calculus"),
+    "M07": ("MATH", "Application of Derivative"),
+    "M09": ("MATH", "Integral Calculus"),
+    "M10": ("MATH", "Ordinary Differential Equations"),
+    "M11": ("MATH", "Probability"),
+    "P01": ("PHYS", "Units, Dimensions & Measurement"),
+    "P02": ("PHYS", "Kinematics"),
+    "P03": ("PHYS", "Laws of Motion"),
+    "P04": ("PHYS", "Work, Power & Energy"),
+    "P05": ("PHYS", "Gravitation"),
+    "P06": ("PHYS", "Elasticity"),
+    "P07": ("PHYS", "Surface Tension"),
+    "P08": ("PHYS", "Fluid Mechanics / Hydrostatics"),
+    "P11": ("PHYS", "Thermodynamics"),
+    "P13": ("PHYS", "Refraction of Light"),
+    "P14": ("PHYS", "Lens"),
+    "P15": ("PHYS", "Photoelectricity"),
+    "C01": ("CHEM", "Atomic Structure"),
+    "C02": ("CHEM", "Chemical Bonding"),
+    "C03": ("CHEM", "Acids, Bases & Salts"),
+    "C04": ("CHEM", "Oxidation, Reduction & Electrochemistry"),
+    "C05": ("CHEM", "Chemical Equilibrium"),
+    "C08": ("CHEM", "Organic Chemistry"),
+    "E01": ("FEEE", "Electrical Components & Measuring Instruments"),
+    "E02": ("FEEE", "Transformers"),
+    "E03": ("FEEE", "Electrical Machines"),
+    "E04": ("FEEE", "DC Sources & Circuits"),
+    "E05": ("FEEE", "AC Sources & Circuits"),
+    "E06": ("FEEE", "Basic Semiconductor Devices"),
+    "E08": ("FEEE", "Digital Electronics"),
+}
+
+UNITS_ORDER = ["E07", "P12", "C07", "M08", "C06", "P09", "P10", "M01", "M02", "M03", "M04", "M05", "M06", "M07", "M09", "M10", "M11", "P01", "P02", "P03", "P04", "P05", "P06", "P07", "P08", "P11", "P13", "P14", "P15", "C01", "C02", "C03", "C04", "C05", "C08", "E01", "E02", "E03", "E04", "E05", "E06", "E08"]
+# questions per template so each unit reaches >= 40 distinct items
+# (E07 has 5 templates -> 8 each = 40; the rest have 4 templates -> 10 each = 40)
+PER_TEMPLATE = {"E07": 8}
+DEFAULT_PER_TEMPLATE = 10
+SEED_BASE = 9000
+SEED_STRIDE_TEMPLATE = 1000   # separate seed windows per template
+SEED_STRIDE_INDEX = 100       # separate seed windows per question index (> max retries)
+MAX_RETRIES = 60
+
+
+def unit_classes(unit_id: str):
+    return [(cls, tpl) for (cls, tpl) in REGISTRY
+            if cls.unit_id == unit_id]
+
+
+def _make_with_seed(cls, seed):
+    """Generate one question from `cls` at `seed`, raising on duplicate/non-finite options."""
+    rng = SeededRNG(seed)
+    return cls().generate(rng)
+
+
+def build_unit(unit_id: str):
+    subject_id, title = UNITS[unit_id]
+    entries = unit_classes(unit_id)
+    questions, solutions = [], {}
+    seen_stems = set()
+    seed_offset = SEED_BASE + UNITS_ORDER.index(unit_id) * 1000
+    seq = 0
+    for ci, (cls, tpl) in enumerate(entries):
+        per_tpl = PER_TEMPLATE.get(unit_id, DEFAULT_PER_TEMPLATE)
+        base = seed_offset + ci * SEED_STRIDE_TEMPLATE
+        for k in range(per_tpl):
+            seed = base + k * SEED_STRIDE_INDEX
+            q = None
+            used_seed = None
+            for attempt in range(MAX_RETRIES):
+                try:
+                    cand = _make_with_seed(cls, seed + attempt)
+                    if cand["stem"] in seen_stems:
+                        continue  # duplicate stem -> try next seed
+                    q = cand
+                    used_seed = seed + attempt
+                    break
+                except AssertionError:
+                    continue
+            if q is None:
+                # parameter pool exhausted for this template; stop adding from it
+                break
+            seen_stems.add(q["stem"])
+            seq += 1
+            qid = f"unlim-{unit_id}-q{seq:03d}"
+            question = {
+                "id": qid,
+                "qNumber": seq,
+                "sourceType": "unlimited-unit",
+                "subjectId": subject_id,
+                "unitId": unit_id,
+                "category": q["category"],
+                "fullTwelfths": 12 if q["category"] == 1 else 24,
+                "negativeTwelfths": 3 if q["category"] == 1 else 0,
+                "stemLatex": q["stem"],
+                "stemFigure": None,
+                "options": q["options"],
+                "key": {
+                    "status": "active",
+                    "correct": q["correct_letters"],
+                    "keyTier": "sympy-verified-original",
+                    "sourceRef": f"Unlimited generator {tpl} (seed={used_seed})",
+                },
+                "difficulty": q["difficulty"],
+                "tags": q["tags"],
+            }
+            questions.append(question)
+            solutions[qid] = q["solution"]
+
+    max_twelfths = sum(q["fullTwelfths"] for q in questions)
+    set_id = f"unlimited-{unit_id}"
+    set_doc = {
+        "setId": set_id,
+        "sourceType": "unlimited-unit",
+        "setKind": "unlimited-unit",
+        "title": f"Unlimited Unit Practice · {title}",
+        "subjectIds": [subject_id],
+        "unitIds": [unit_id],
+        "questionCount": len(questions),
+        "maxTwelfths": max_twelfths,
+        "recommendedMinutes": len(questions) * 2,
+        "authoringNote": f"Procedurally generated, 100% originally authored, SymPy-verified ({len(questions)} questions).",
+        "questions": questions,
+    }
+    return set_doc, solutions
+
+
+def main():
+    os.makedirs(OUT_DIR, exist_ok=True)
+    os.makedirs(SOL_DIR, exist_ok=True)
+    manifest_add = []
+    for unit_id in UNITS_ORDER:
+        set_doc, solutions = build_unit(unit_id)
+        sid = set_doc["setId"]
+        # set JSON (schema §2.5, no embedded solutions)
+        path = os.path.join(OUT_DIR, f"{sid}.json")
+        with open(path, "w", encoding="utf-8") as fh:
+            json.dump(set_doc, fh, ensure_ascii=False, indent=2)
+        # companion worked solutions (schema §2.3), as data-loader expects
+        sol_path = os.path.join(SOL_DIR, f"practice-{sid}.solutions.json")
+        with open(sol_path, "w", encoding="utf-8") as fh:
+            json.dump({"setId": sid, "solutions": solutions}, fh, ensure_ascii=False, indent=2)
+        print(f"[built] {path}  ({set_doc['questionCount']} questions, maxTwelfths={set_doc['maxTwelfths']}) "
+              f"+ {os.path.basename(sol_path)}")
+        manifest_add.append({
+            "setId": sid,
+            "sourceType": "unlimited-unit",
+            "setKind": "unlimited-unit",
+            "title": set_doc["title"],
+            "subjectIds": set_doc["subjectIds"],
+            "unitIds": set_doc["unitIds"],
+            "questionCount": set_doc["questionCount"],
+            "maxTwelfths": set_doc["maxTwelfths"],
+            "dataFile": f"./_data/practice-sets/{sid}.json",
+            "solutionsFile": f"./_data/solutions/practice-{sid}.solutions.json",
+        })
+
+    # update manifest entries: drop any prior unlimited-unit entry (regenerated fresh),
+    # keep unrelated curated-practice entries, then append the new 7
+    manifest_path = os.path.join(ROOT, "_data", "manifest.json")
+    with open(manifest_path, encoding="utf-8") as fh:
+        manifest = json.load(fh)
+    existing = [e for e in (manifest.get("practiceSets") or [])
+                if e.get("sourceType") != "unlimited-unit"]
+    manifest["practiceSets"] = existing + manifest_add
+    with open(manifest_path, "w", encoding="utf-8") as fh:
+        json.dump(manifest, fh, ensure_ascii=False, indent=2)
+    print(f"[manifest] updated _data/manifest.json with {len(manifest_add)} unlimited-unit sets")
+
+
+if __name__ == "__main__":
+    main()

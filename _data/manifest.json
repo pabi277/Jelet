@@ -351,5 +351,678 @@
       "title": "Digital Electronics"
     }
   ],
-  "practiceSets": []
+  "practiceSets": [
+    {
+      "setId": "unlimited-E07",
+      "sourceType": "unlimited-unit",
+      "setKind": "unlimited-unit",
+      "title": "Unlimited Unit Practice · Analog Circuits (OP-AMP)",
+      "subjectIds": [
+        "FEEE"
+      ],
+      "unitIds": [
+        "E07"
+      ],
+      "questionCount": 40,
+      "maxTwelfths": 576,
+      "dataFile": "./_data/practice-sets/unlimited-E07.json",
+      "solutionsFile": "./_data/solutions/practice-unlimited-E07.solutions.json"
+    },
+    {
+      "setId": "unlimited-P12",
+      "sourceType": "unlimited-unit",
+      "setKind": "unlimited-unit",
+      "title": "Unlimited Unit Practice · Reflection of Light",
+      "subjectIds": [
+        "PHYS"
+      ],
+      "unitIds": [
+        "P12"
+      ],
+      "questionCount": 40,
+      "maxTwelfths": 480,
+      "dataFile": "./_data/practice-sets/unlimited-P12.json",
+      "solutionsFile": "./_data/solutions/practice-unlimited-P12.solutions.json"
+    },
+    {
+      "setId": "unlimited-C07",
+      "sourceType": "unlimited-unit",
+      "setKind": "unlimited-unit",
+      "title": "Unlimited Unit Practice · Water",
+      "subjectIds": [
+        "CHEM"
+      ],
+      "unitIds": [
+        "C07"
+      ],
+      "questionCount": 40,
+      "maxTwelfths": 480,
+      "dataFile": "./_data/practice-sets/unlimited-C07.json",
+      "solutionsFile": "./_data/solutions/practice-unlimited-C07.solutions.json"
+    },
+    {
+      "setId": "unlimited-M08",
+      "sourceType": "unlimited-unit",
+      "setKind": "unlimited-unit",
+      "title": "Unlimited Unit Practice · Partial Differentiation",
+      "subjectIds": [
+        "MATH"
+      ],
+      "unitIds": [
+        "M08"
+      ],
+      "questionCount": 40,
+      "maxTwelfths": 480,
+      "dataFile": "./_data/practice-sets/unlimited-M08.json",
+      "solutionsFile": "./_data/solutions/practice-unlimited-M08.solutions.json"
+    },
+    {
+      "setId": "unlimited-C06",
+      "sourceType": "unlimited-unit",
+      "setKind": "unlimited-unit",
+      "title": "Unlimited Unit Practice · Metallurgy",
+      "subjectIds": [
+        "CHEM"
+      ],
+      "unitIds": [
+        "C06"
+      ],
+      "questionCount": 40,
+      "maxTwelfths": 480,
+      "dataFile": "./_data/practice-sets/unlimited-C06.json",
+      "solutionsFile": "./_data/solutions/practice-unlimited-C06.solutions.json"
+    },
+    {
+      "setId": "unlimited-P09",
+      "sourceType": "unlimited-unit",
+      "setKind": "unlimited-unit",
+      "title": "Unlimited Unit Practice · Thermal Expansion of Solids",
+      "subjectIds": [
+        "PHYS"
+      ],
+      "unitIds": [
+        "P09"
+      ],
+      "questionCount": 40,
+      "maxTwelfths": 480,
+      "dataFile": "./_data/practice-sets/unlimited-P09.json",
+      "solutionsFile": "./_data/solutions/practice-unlimited-P09.solutions.json"
+    },
+    {
+      "setId": "unlimited-P10",
+      "sourceType": "unlimited-unit",
+      "setKind": "unlimited-unit",
+      "title": "Unlimited Unit Practice · Transmission of Heat",
+      "subjectIds": [
+        "PHYS"
+      ],
+      "unitIds": [
+        "P10"
+      ],
+      "questionCount": 40,
+      "maxTwelfths": 480,
+      "dataFile": "./_data/practice-sets/unlimited-P10.json",
+      "solutionsFile": "./_data/solutions/practice-unlimited-P10.solutions.json"
+    },
+    {
+      "setId": "unlimited-M01",
+      "sourceType": "unlimited-unit",
+      "setKind": "unlimited-unit",
+      "title": "Unlimited Unit Practice · Matrices up to Order 3",
+      "subjectIds": [
+        "MATH"
+      ],
+      "unitIds": [
+        "M01"
+      ],
+      "questionCount": 40,
+      "maxTwelfths": 480,
+      "dataFile": "./_data/practice-sets/unlimited-M01.json",
+      "solutionsFile": "./_data/solutions/practice-unlimited-M01.solutions.json"
+    },
+    {
+      "setId": "unlimited-M02",
+      "sourceType": "unlimited-unit",
+      "setKind": "unlimited-unit",
+      "title": "Unlimited Unit Practice · Determinants up to Order 3",
+      "subjectIds": [
+        "MATH"
+      ],
+      "unitIds": [
+        "M02"
+      ],
+      "questionCount": 40,
+      "maxTwelfths": 480,
+      "dataFile": "./_data/practice-sets/unlimited-M02.json",
+      "solutionsFile": "./_data/solutions/practice-unlimited-M02.solutions.json"
+    },
+    {
+      "setId": "unlimited-M03",
+      "sourceType": "unlimited-unit",
+      "setKind": "unlimited-unit",
+      "title": "Unlimited Unit Practice · Complex Numbers",
+      "subjectIds": [
+        "MATH"
+      ],
+      "unitIds": [
+        "M03"
+      ],
+      "questionCount": 40,
+      "maxTwelfths": 480,
+      "dataFile": "./_data/practice-sets/unlimited-M03.json",
+      "solutionsFile": "./_data/solutions/practice-unlimited-M03.solutions.json"
+    },
+    {
+      "setId": "unlimited-M04",
+      "sourceType": "unlimited-unit",
+      "setKind": "unlimited-unit",
+      "title": "Unlimited Unit Practice · Co-ordinate Geometry (2D)",
+      "subjectIds": [
+        "MATH"
+      ],
+      "unitIds": [
+        "M04"
+      ],
+      "questionCount": 40,
+      "maxTwelfths": 480,
+      "dataFile": "./_data/practice-sets/unlimited-M04.json",
+      "solutionsFile": "./_data/solutions/practice-unlimited-M04.solutions.json"
+    },
+    {
+      "setId": "unlimited-M05",
+      "sourceType": "unlimited-unit",
+      "setKind": "unlimited-unit",
+      "title": "Unlimited Unit Practice · Vector Algebra",
+      "subjectIds": [
+        "MATH"
+      ],
+      "unitIds": [
+        "M05"
+      ],
+      "questionCount": 40,
+      "maxTwelfths": 480,
+      "dataFile": "./_data/practice-sets/unlimited-M05.json",
+      "solutionsFile": "./_data/solutions/practice-unlimited-M05.solutions.json"
+    },
+    {
+      "setId": "unlimited-M06",
+      "sourceType": "unlimited-unit",
+      "setKind": "unlimited-unit",
+      "title": "Unlimited Unit Practice · Differential Calculus",
+      "subjectIds": [
+        "MATH"
+      ],
+      "unitIds": [
+        "M06"
+      ],
+      "questionCount": 40,
+      "maxTwelfths": 480,
+      "dataFile": "./_data/practice-sets/unlimited-M06.json",
+      "solutionsFile": "./_data/solutions/practice-unlimited-M06.solutions.json"
+    },
+    {
+      "setId": "unlimited-M07",
+      "sourceType": "unlimited-unit",
+      "setKind": "unlimited-unit",
+      "title": "Unlimited Unit Practice · Application of Derivative",
+      "subjectIds": [
+        "MATH"
+      ],
+      "unitIds": [
+        "M07"
+      ],
+      "questionCount": 40,
+      "maxTwelfths": 480,
+      "dataFile": "./_data/practice-sets/unlimited-M07.json",
+      "solutionsFile": "./_data/solutions/practice-unlimited-M07.solutions.json"
+    },
+    {
+      "setId": "unlimited-M09",
+      "sourceType": "unlimited-unit",
+      "setKind": "unlimited-unit",
+      "title": "Unlimited Unit Practice · Integral Calculus",
+      "subjectIds": [
+        "MATH"
+      ],
+      "unitIds": [
+        "M09"
+      ],
+      "questionCount": 40,
+      "maxTwelfths": 480,
+      "dataFile": "./_data/practice-sets/unlimited-M09.json",
+      "solutionsFile": "./_data/solutions/practice-unlimited-M09.solutions.json"
+    },
+    {
+      "setId": "unlimited-M10",
+      "sourceType": "unlimited-unit",
+      "setKind": "unlimited-unit",
+      "title": "Unlimited Unit Practice · Ordinary Differential Equations",
+      "subjectIds": [
+        "MATH"
+      ],
+      "unitIds": [
+        "M10"
+      ],
+      "questionCount": 40,
+      "maxTwelfths": 480,
+      "dataFile": "./_data/practice-sets/unlimited-M10.json",
+      "solutionsFile": "./_data/solutions/practice-unlimited-M10.solutions.json"
+    },
+    {
+      "setId": "unlimited-M11",
+      "sourceType": "unlimited-unit",
+      "setKind": "unlimited-unit",
+      "title": "Unlimited Unit Practice · Probability",
+      "subjectIds": [
+        "MATH"
+      ],
+      "unitIds": [
+        "M11"
+      ],
+      "questionCount": 40,
+      "maxTwelfths": 480,
+      "dataFile": "./_data/practice-sets/unlimited-M11.json",
+      "solutionsFile": "./_data/solutions/practice-unlimited-M11.solutions.json"
+    },
+    {
+      "setId": "unlimited-P01",
+      "sourceType": "unlimited-unit",
+      "setKind": "unlimited-unit",
+      "title": "Unlimited Unit Practice · Units, Dimensions & Measurement",
+      "subjectIds": [
+        "PHYS"
+      ],
+      "unitIds": [
+        "P01"
+      ],
+      "questionCount": 40,
+      "maxTwelfths": 480,
+      "dataFile": "./_data/practice-sets/unlimited-P01.json",
+      "solutionsFile": "./_data/solutions/practice-unlimited-P01.solutions.json"
+    },
+    {
+      "setId": "unlimited-P02",
+      "sourceType": "unlimited-unit",
+      "setKind": "unlimited-unit",
+      "title": "Unlimited Unit Practice · Kinematics",
+      "subjectIds": [
+        "PHYS"
+      ],
+      "unitIds": [
+        "P02"
+      ],
+      "questionCount": 40,
+      "maxTwelfths": 480,
+      "dataFile": "./_data/practice-sets/unlimited-P02.json",
+      "solutionsFile": "./_data/solutions/practice-unlimited-P02.solutions.json"
+    },
+    {
+      "setId": "unlimited-P03",
+      "sourceType": "unlimited-unit",
+      "setKind": "unlimited-unit",
+      "title": "Unlimited Unit Practice · Laws of Motion",
+      "subjectIds": [
+        "PHYS"
+      ],
+      "unitIds": [
+        "P03"
+      ],
+      "questionCount": 40,
+      "maxTwelfths": 480,
+      "dataFile": "./_data/practice-sets/unlimited-P03.json",
+      "solutionsFile": "./_data/solutions/practice-unlimited-P03.solutions.json"
+    },
+    {
+      "setId": "unlimited-P04",
+      "sourceType": "unlimited-unit",
+      "setKind": "unlimited-unit",
+      "title": "Unlimited Unit Practice · Work, Power & Energy",
+      "subjectIds": [
+        "PHYS"
+      ],
+      "unitIds": [
+        "P04"
+      ],
+      "questionCount": 40,
+      "maxTwelfths": 480,
+      "dataFile": "./_data/practice-sets/unlimited-P04.json",
+      "solutionsFile": "./_data/solutions/practice-unlimited-P04.solutions.json"
+    },
+    {
+      "setId": "unlimited-P05",
+      "sourceType": "unlimited-unit",
+      "setKind": "unlimited-unit",
+      "title": "Unlimited Unit Practice · Gravitation",
+      "subjectIds": [
+        "PHYS"
+      ],
+      "unitIds": [
+        "P05"
+      ],
+      "questionCount": 40,
+      "maxTwelfths": 480,
+      "dataFile": "./_data/practice-sets/unlimited-P05.json",
+      "solutionsFile": "./_data/solutions/practice-unlimited-P05.solutions.json"
+    },
+    {
+      "setId": "unlimited-P06",
+      "sourceType": "unlimited-unit",
+      "setKind": "unlimited-unit",
+      "title": "Unlimited Unit Practice · Elasticity",
+      "subjectIds": [
+        "PHYS"
+      ],
+      "unitIds": [
+        "P06"
+      ],
+      "questionCount": 40,
+      "maxTwelfths": 480,
+      "dataFile": "./_data/practice-sets/unlimited-P06.json",
+      "solutionsFile": "./_data/solutions/practice-unlimited-P06.solutions.json"
+    },
+    {
+      "setId": "unlimited-P07",
+      "sourceType": "unlimited-unit",
+      "setKind": "unlimited-unit",
+      "title": "Unlimited Unit Practice · Surface Tension",
+      "subjectIds": [
+        "PHYS"
+      ],
+      "unitIds": [
+        "P07"
+      ],
+      "questionCount": 40,
+      "maxTwelfths": 480,
+      "dataFile": "./_data/practice-sets/unlimited-P07.json",
+      "solutionsFile": "./_data/solutions/practice-unlimited-P07.solutions.json"
+    },
+    {
+      "setId": "unlimited-P08",
+      "sourceType": "unlimited-unit",
+      "setKind": "unlimited-unit",
+      "title": "Unlimited Unit Practice · Fluid Mechanics / Hydrostatics",
+      "subjectIds": [
+        "PHYS"
+      ],
+      "unitIds": [
+        "P08"
+      ],
+      "questionCount": 40,
+      "maxTwelfths": 480,
+      "dataFile": "./_data/practice-sets/unlimited-P08.json",
+      "solutionsFile": "./_data/solutions/practice-unlimited-P08.solutions.json"
+    },
+    {
+      "setId": "unlimited-P11",
+      "sourceType": "unlimited-unit",
+      "setKind": "unlimited-unit",
+      "title": "Unlimited Unit Practice · Thermodynamics",
+      "subjectIds": [
+        "PHYS"
+      ],
+      "unitIds": [
+        "P11"
+      ],
+      "questionCount": 40,
+      "maxTwelfths": 480,
+      "dataFile": "./_data/practice-sets/unlimited-P11.json",
+      "solutionsFile": "./_data/solutions/practice-unlimited-P11.solutions.json"
+    },
+    {
+      "setId": "unlimited-P13",
+      "sourceType": "unlimited-unit",
+      "setKind": "unlimited-unit",
+      "title": "Unlimited Unit Practice · Refraction of Light",
+      "subjectIds": [
+        "PHYS"
+      ],
+      "unitIds": [
+        "P13"
+      ],
+      "questionCount": 40,
+      "maxTwelfths": 480,
+      "dataFile": "./_data/practice-sets/unlimited-P13.json",
+      "solutionsFile": "./_data/solutions/practice-unlimited-P13.solutions.json"
+    },
+    {
+      "setId": "unlimited-P14",
+      "sourceType": "unlimited-unit",
+      "setKind": "unlimited-unit",
+      "title": "Unlimited Unit Practice · Lens",
+      "subjectIds": [
+        "PHYS"
+      ],
+      "unitIds": [
+        "P14"
+      ],
+      "questionCount": 40,
+      "maxTwelfths": 480,
+      "dataFile": "./_data/practice-sets/unlimited-P14.json",
+      "solutionsFile": "./_data/solutions/practice-unlimited-P14.solutions.json"
+    },
+    {
+      "setId": "unlimited-P15",
+      "sourceType": "unlimited-unit",
+      "setKind": "unlimited-unit",
+      "title": "Unlimited Unit Practice · Photoelectricity",
+      "subjectIds": [
+        "PHYS"
+      ],
+      "unitIds": [
+        "P15"
+      ],
+      "questionCount": 40,
+      "maxTwelfths": 480,
+      "dataFile": "./_data/practice-sets/unlimited-P15.json",
+      "solutionsFile": "./_data/solutions/practice-unlimited-P15.solutions.json"
+    },
+    {
+      "setId": "unlimited-C01",
+      "sourceType": "unlimited-unit",
+      "setKind": "unlimited-unit",
+      "title": "Unlimited Unit Practice · Atomic Structure",
+      "subjectIds": [
+        "CHEM"
+      ],
+      "unitIds": [
+        "C01"
+      ],
+      "questionCount": 40,
+      "maxTwelfths": 480,
+      "dataFile": "./_data/practice-sets/unlimited-C01.json",
+      "solutionsFile": "./_data/solutions/practice-unlimited-C01.solutions.json"
+    },
+    {
+      "setId": "unlimited-C02",
+      "sourceType": "unlimited-unit",
+      "setKind": "unlimited-unit",
+      "title": "Unlimited Unit Practice · Chemical Bonding",
+      "subjectIds": [
+        "CHEM"
+      ],
+      "unitIds": [
+        "C02"
+      ],
+      "questionCount": 40,
+      "maxTwelfths": 480,
+      "dataFile": "./_data/practice-sets/unlimited-C02.json",
+      "solutionsFile": "./_data/solutions/practice-unlimited-C02.solutions.json"
+    },
+    {
+      "setId": "unlimited-C03",
+      "sourceType": "unlimited-unit",
+      "setKind": "unlimited-unit",
+      "title": "Unlimited Unit Practice · Acids, Bases & Salts",
+      "subjectIds": [
+        "CHEM"
+      ],
+      "unitIds": [
+        "C03"
+      ],
+      "questionCount": 40,
+      "maxTwelfths": 480,
+      "dataFile": "./_data/practice-sets/unlimited-C03.json",
+      "solutionsFile": "./_data/solutions/practice-unlimited-C03.solutions.json"
+    },
+    {
+      "setId": "unlimited-C04",
+      "sourceType": "unlimited-unit",
+      "setKind": "unlimited-unit",
+      "title": "Unlimited Unit Practice · Oxidation, Reduction & Electrochemistry",
+      "subjectIds": [
+        "CHEM"
+      ],
+      "unitIds": [
+        "C04"
+      ],
+      "questionCount": 40,
+      "maxTwelfths": 480,
+      "dataFile": "./_data/practice-sets/unlimited-C04.json",
+      "solutionsFile": "./_data/solutions/practice-unlimited-C04.solutions.json"
+    },
+    {
+      "setId": "unlimited-C05",
+      "sourceType": "unlimited-unit",
+      "setKind": "unlimited-unit",
+      "title": "Unlimited Unit Practice · Chemical Equilibrium",
+      "subjectIds": [
+        "CHEM"
+      ],
+      "unitIds": [
+        "C05"
+      ],
+      "questionCount": 40,
+      "maxTwelfths": 480,
+      "dataFile": "./_data/practice-sets/unlimited-C05.json",
+      "solutionsFile": "./_data/solutions/practice-unlimited-C05.solutions.json"
+    },
+    {
+      "setId": "unlimited-C08",
+      "sourceType": "unlimited-unit",
+      "setKind": "unlimited-unit",
+      "title": "Unlimited Unit Practice · Organic Chemistry",
+      "subjectIds": [
+        "CHEM"
+      ],
+      "unitIds": [
+        "C08"
+      ],
+      "questionCount": 40,
+      "maxTwelfths": 480,
+      "dataFile": "./_data/practice-sets/unlimited-C08.json",
+      "solutionsFile": "./_data/solutions/practice-unlimited-C08.solutions.json"
+    },
+    {
+      "setId": "unlimited-E01",
+      "sourceType": "unlimited-unit",
+      "setKind": "unlimited-unit",
+      "title": "Unlimited Unit Practice · Electrical Components & Measuring Instruments",
+      "subjectIds": [
+        "FEEE"
+      ],
+      "unitIds": [
+        "E01"
+      ],
+      "questionCount": 40,
+      "maxTwelfths": 480,
+      "dataFile": "./_data/practice-sets/unlimited-E01.json",
+      "solutionsFile": "./_data/solutions/practice-unlimited-E01.solutions.json"
+    },
+    {
+      "setId": "unlimited-E02",
+      "sourceType": "unlimited-unit",
+      "setKind": "unlimited-unit",
+      "title": "Unlimited Unit Practice · Transformers",
+      "subjectIds": [
+        "FEEE"
+      ],
+      "unitIds": [
+        "E02"
+      ],
+      "questionCount": 40,
+      "maxTwelfths": 480,
+      "dataFile": "./_data/practice-sets/unlimited-E02.json",
+      "solutionsFile": "./_data/solutions/practice-unlimited-E02.solutions.json"
+    },
+    {
+      "setId": "unlimited-E03",
+      "sourceType": "unlimited-unit",
+      "setKind": "unlimited-unit",
+      "title": "Unlimited Unit Practice · Electrical Machines",
+      "subjectIds": [
+        "FEEE"
+      ],
+      "unitIds": [
+        "E03"
+      ],
+      "questionCount": 40,
+      "maxTwelfths": 480,
+      "dataFile": "./_data/practice-sets/unlimited-E03.json",
+      "solutionsFile": "./_data/solutions/practice-unlimited-E03.solutions.json"
+    },
+    {
+      "setId": "unlimited-E04",
+      "sourceType": "unlimited-unit",
+      "setKind": "unlimited-unit",
+      "title": "Unlimited Unit Practice · DC Sources & Circuits",
+      "subjectIds": [
+        "FEEE"
+      ],
+      "unitIds": [
+        "E04"
+      ],
+      "questionCount": 40,
+      "maxTwelfths": 480,
+      "dataFile": "./_data/practice-sets/unlimited-E04.json",
+      "solutionsFile": "./_data/solutions/practice-unlimited-E04.solutions.json"
+    },
+    {
+      "setId": "unlimited-E05",
+      "sourceType": "unlimited-unit",
+      "setKind": "unlimited-unit",
+      "title": "Unlimited Unit Practice · AC Sources & Circuits",
+      "subjectIds": [
+        "FEEE"
+      ],
+      "unitIds": [
+        "E05"
+      ],
+      "questionCount": 40,
+      "maxTwelfths": 480,
+      "dataFile": "./_data/practice-sets/unlimited-E05.json",
+      "solutionsFile": "./_data/solutions/practice-unlimited-E05.solutions.json"
+    },
+    {
+      "setId": "unlimited-E06",
+      "sourceType": "unlimited-unit",
+      "setKind": "unlimited-unit",
+      "title": "Unlimited Unit Practice · Basic Semiconductor Devices",
+      "subjectIds": [
+        "FEEE"
+      ],
+      "unitIds": [
+        "E06"
+      ],
+      "questionCount": 40,
+      "maxTwelfths": 480,
+      "dataFile": "./_data/practice-sets/unlimited-E06.json",
+      "solutionsFile": "./_data/solutions/practice-unlimited-E06.solutions.json"
+    },
+    {
+      "setId": "unlimited-E08",
+      "sourceType": "unlimited-unit",
+      "setKind": "unlimited-unit",
+      "title": "Unlimited Unit Practice · Digital Electronics",
+      "subjectIds": [
+        "FEEE"
+      ],
+      "unitIds": [
+        "E08"
+      ],
+      "questionCount": 44,
+      "maxTwelfths": 816,
+      "dataFile": "./_data/practice-sets/unlimited-E08.json",
+      "solutionsFile": "./_data/solutions/practice-unlimited-E08.solutions.json"
+    }
+  ]
 }

@@ -1,0 +1,605 @@
+{
+  "setId": "unlimited-M09",
+  "solutions": {
+    "unlim-M09-q001": {
+      "conceptSummary": "$\\int_0^{x_0} a x\\,dx = a\\dfrac{x_0^2}{2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Integrate and evaluate",
+          "bodyLatex": "$\\int_0^{2} 4 x\\,dx = 4\\cdot\\frac{2^2}{2} = 8$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: integral = a*x0^2/2 = 8."
+      }
+    },
+    "unlim-M09-q002": {
+      "conceptSummary": "$\\int_0^{x_0} a x\\,dx = a\\dfrac{x_0^2}{2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Integrate and evaluate",
+          "bodyLatex": "$\\int_0^{3} 2 x\\,dx = 2\\cdot\\frac{3^2}{2} = 9$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: integral = a*x0^2/2 = 9."
+      }
+    },
+    "unlim-M09-q003": {
+      "conceptSummary": "$\\int_0^{x_0} a x\\,dx = a\\dfrac{x_0^2}{2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Integrate and evaluate",
+          "bodyLatex": "$\\int_0^{3} 3 x\\,dx = 3\\cdot\\frac{3^2}{2} = \\frac{27}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: integral = a*x0^2/2 = 27/2."
+      }
+    },
+    "unlim-M09-q004": {
+      "conceptSummary": "$\\int_0^{x_0} a x\\,dx = a\\dfrac{x_0^2}{2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Integrate and evaluate",
+          "bodyLatex": "$\\int_0^{4} 3 x\\,dx = 3\\cdot\\frac{4^2}{2} = 24$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: integral = a*x0^2/2 = 24."
+      }
+    },
+    "unlim-M09-q005": {
+      "conceptSummary": "$\\int_0^{x_0} a x\\,dx = a\\dfrac{x_0^2}{2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Integrate and evaluate",
+          "bodyLatex": "$\\int_0^{1} 4 x\\,dx = 4\\cdot\\frac{1^2}{2} = 2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: integral = a*x0^2/2 = 2."
+      }
+    },
+    "unlim-M09-q006": {
+      "conceptSummary": "$\\int_0^{x_0} a x\\,dx = a\\dfrac{x_0^2}{2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Integrate and evaluate",
+          "bodyLatex": "$\\int_0^{1} 3 x\\,dx = 3\\cdot\\frac{1^2}{2} = \\frac{3}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: integral = a*x0^2/2 = 3/2."
+      }
+    },
+    "unlim-M09-q007": {
+      "conceptSummary": "$\\int_0^{x_0} a x\\,dx = a\\dfrac{x_0^2}{2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Integrate and evaluate",
+          "bodyLatex": "$\\int_0^{1} 2 x\\,dx = 2\\cdot\\frac{1^2}{2} = 1$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: integral = a*x0^2/2 = 1."
+      }
+    },
+    "unlim-M09-q008": {
+      "conceptSummary": "$\\int_0^{x_0} a x\\,dx = a\\dfrac{x_0^2}{2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Integrate and evaluate",
+          "bodyLatex": "$\\int_0^{3} 4 x\\,dx = 4\\cdot\\frac{3^2}{2} = 18$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: integral = a*x0^2/2 = 18."
+      }
+    },
+    "unlim-M09-q009": {
+      "conceptSummary": "$\\int_0^{x_0} a x\\,dx = a\\dfrac{x_0^2}{2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Integrate and evaluate",
+          "bodyLatex": "$\\int_0^{4} 2 x\\,dx = 2\\cdot\\frac{4^2}{2} = 16$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: integral = a*x0^2/2 = 16."
+      }
+    },
+    "unlim-M09-q010": {
+      "conceptSummary": "$\\int_0^{x_0} a x\\,dx = a\\dfrac{x_0^2}{2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Integrate and evaluate",
+          "bodyLatex": "$\\int_0^{2} 2 x\\,dx = 2\\cdot\\frac{2^2}{2} = 4$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: integral = a*x0^2/2 = 4."
+      }
+    },
+    "unlim-M09-q011": {
+      "conceptSummary": "$\\int_0^{x_0} a\\,dx = a x_0$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Integrate the constant",
+          "bodyLatex": "$\\int_0^{2} 5\\,dx = 5\\cdot2 = 10$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: integral = a*x0 = 10."
+      }
+    },
+    "unlim-M09-q012": {
+      "conceptSummary": "$\\int_0^{x_0} a\\,dx = a x_0$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Integrate the constant",
+          "bodyLatex": "$\\int_0^{1} 4\\,dx = 4\\cdot1 = 4$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: integral = a*x0 = 4."
+      }
+    },
+    "unlim-M09-q013": {
+      "conceptSummary": "$\\int_0^{x_0} a\\,dx = a x_0$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Integrate the constant",
+          "bodyLatex": "$\\int_0^{1} 5\\,dx = 5\\cdot1 = 5$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: integral = a*x0 = 5."
+      }
+    },
+    "unlim-M09-q014": {
+      "conceptSummary": "$\\int_0^{x_0} a\\,dx = a x_0$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Integrate the constant",
+          "bodyLatex": "$\\int_0^{1} 2\\,dx = 2\\cdot1 = 2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: integral = a*x0 = 2."
+      }
+    },
+    "unlim-M09-q015": {
+      "conceptSummary": "$\\int_0^{x_0} a\\,dx = a x_0$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Integrate the constant",
+          "bodyLatex": "$\\int_0^{2} 2\\,dx = 2\\cdot2 = 4$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: integral = a*x0 = 4."
+      }
+    },
+    "unlim-M09-q016": {
+      "conceptSummary": "$\\int_0^{x_0} a\\,dx = a x_0$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Integrate the constant",
+          "bodyLatex": "$\\int_0^{3} 3\\,dx = 3\\cdot3 = 9$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: integral = a*x0 = 9."
+      }
+    },
+    "unlim-M09-q017": {
+      "conceptSummary": "$\\int_0^{x_0} a\\,dx = a x_0$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Integrate the constant",
+          "bodyLatex": "$\\int_0^{1} 3\\,dx = 3\\cdot1 = 3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: integral = a*x0 = 3."
+      }
+    },
+    "unlim-M09-q018": {
+      "conceptSummary": "$\\int_0^{x_0} a\\,dx = a x_0$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Integrate the constant",
+          "bodyLatex": "$\\int_0^{3} 5\\,dx = 5\\cdot3 = 15$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: integral = a*x0 = 15."
+      }
+    },
+    "unlim-M09-q019": {
+      "conceptSummary": "$\\int_0^{x_0} a\\,dx = a x_0$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Integrate the constant",
+          "bodyLatex": "$\\int_0^{2} 4\\,dx = 4\\cdot2 = 8$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: integral = a*x0 = 8."
+      }
+    },
+    "unlim-M09-q020": {
+      "conceptSummary": "$\\int_0^{x_0} a\\,dx = a x_0$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Integrate the constant",
+          "bodyLatex": "$\\int_0^{3} 2\\,dx = 2\\cdot3 = 6$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: integral = a*x0 = 6."
+      }
+    },
+    "unlim-M09-q021": {
+      "conceptSummary": "$\\int_0^{x_0} a x^2\\,dx = a\\dfrac{x_0^3}{3}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Power rule",
+          "bodyLatex": "$\\int_0^{4} 2 x^2\\,dx = 2\\cdot\\frac{4^3}{3} = \\frac{128}{3}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: integral = a*x0^3/3 = 128/3."
+      }
+    },
+    "unlim-M09-q022": {
+      "conceptSummary": "$\\int_0^{x_0} a x^2\\,dx = a\\dfrac{x_0^3}{3}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Power rule",
+          "bodyLatex": "$\\int_0^{2} 2 x^2\\,dx = 2\\cdot\\frac{2^3}{3} = \\frac{16}{3}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: integral = a*x0^3/3 = 16/3."
+      }
+    },
+    "unlim-M09-q023": {
+      "conceptSummary": "$\\int_0^{x_0} a x^2\\,dx = a\\dfrac{x_0^3}{3}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Power rule",
+          "bodyLatex": "$\\int_0^{4} 3 x^2\\,dx = 3\\cdot\\frac{4^3}{3} = 64$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: integral = a*x0^3/3 = 64."
+      }
+    },
+    "unlim-M09-q024": {
+      "conceptSummary": "$\\int_0^{x_0} a x^2\\,dx = a\\dfrac{x_0^3}{3}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Power rule",
+          "bodyLatex": "$\\int_0^{1} 2 x^2\\,dx = 2\\cdot\\frac{1^3}{3} = \\frac{2}{3}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: integral = a*x0^3/3 = 2/3."
+      }
+    },
+    "unlim-M09-q025": {
+      "conceptSummary": "$\\int_0^{x_0} a x^2\\,dx = a\\dfrac{x_0^3}{3}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Power rule",
+          "bodyLatex": "$\\int_0^{2} 1 x^2\\,dx = 1\\cdot\\frac{2^3}{3} = \\frac{8}{3}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: integral = a*x0^3/3 = 8/3."
+      }
+    },
+    "unlim-M09-q026": {
+      "conceptSummary": "$\\int_0^{x_0} a x^2\\,dx = a\\dfrac{x_0^3}{3}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Power rule",
+          "bodyLatex": "$\\int_0^{3} 2 x^2\\,dx = 2\\cdot\\frac{3^3}{3} = 18$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: integral = a*x0^3/3 = 18."
+      }
+    },
+    "unlim-M09-q027": {
+      "conceptSummary": "$\\int_0^{x_0} a x^2\\,dx = a\\dfrac{x_0^3}{3}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Power rule",
+          "bodyLatex": "$\\int_0^{2} 3 x^2\\,dx = 3\\cdot\\frac{2^3}{3} = 8$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: integral = a*x0^3/3 = 8."
+      }
+    },
+    "unlim-M09-q028": {
+      "conceptSummary": "$\\int_0^{x_0} a x^2\\,dx = a\\dfrac{x_0^3}{3}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Power rule",
+          "bodyLatex": "$\\int_0^{1} 3 x^2\\,dx = 3\\cdot\\frac{1^3}{3} = 1$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: integral = a*x0^3/3 = 1."
+      }
+    },
+    "unlim-M09-q029": {
+      "conceptSummary": "$\\int_0^{x_0} a x^2\\,dx = a\\dfrac{x_0^3}{3}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Power rule",
+          "bodyLatex": "$\\int_0^{3} 1 x^2\\,dx = 1\\cdot\\frac{3^3}{3} = 9$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: integral = a*x0^3/3 = 9."
+      }
+    },
+    "unlim-M09-q030": {
+      "conceptSummary": "$\\int_0^{x_0} a x^2\\,dx = a\\dfrac{x_0^3}{3}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Power rule",
+          "bodyLatex": "$\\int_0^{3} 3 x^2\\,dx = 3\\cdot\\frac{3^3}{3} = 27$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: integral = a*x0^3/3 = 27."
+      }
+    },
+    "unlim-M09-q031": {
+      "conceptSummary": "$\\int_{x_1}^{x_2} a x\\,dx = \\dfrac{a}{2}(x_2^2-x_1^2)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Evaluate between limits",
+          "bodyLatex": "$\\int_{1}^{2} 2 x\\,dx = \\frac{a}{2}(2^2-1^2) = 3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: integral = a/2*(x2^2-x1^2) = 3."
+      }
+    },
+    "unlim-M09-q032": {
+      "conceptSummary": "$\\int_{x_1}^{x_2} a x\\,dx = \\dfrac{a}{2}(x_2^2-x_1^2)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Evaluate between limits",
+          "bodyLatex": "$\\int_{1}^{2} 4 x\\,dx = \\frac{a}{2}(2^2-1^2) = 6$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: integral = a/2*(x2^2-x1^2) = 6."
+      }
+    },
+    "unlim-M09-q033": {
+      "conceptSummary": "$\\int_{x_1}^{x_2} a x\\,dx = \\dfrac{a}{2}(x_2^2-x_1^2)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Evaluate between limits",
+          "bodyLatex": "$\\int_{2}^{4} 4 x\\,dx = \\frac{a}{2}(4^2-2^2) = 24$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: integral = a/2*(x2^2-x1^2) = 24."
+      }
+    },
+    "unlim-M09-q034": {
+      "conceptSummary": "$\\int_{x_1}^{x_2} a x\\,dx = \\dfrac{a}{2}(x_2^2-x_1^2)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Evaluate between limits",
+          "bodyLatex": "$\\int_{2}^{3} 2 x\\,dx = \\frac{a}{2}(3^2-2^2) = 5$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: integral = a/2*(x2^2-x1^2) = 5."
+      }
+    },
+    "unlim-M09-q035": {
+      "conceptSummary": "$\\int_{x_1}^{x_2} a x\\,dx = \\dfrac{a}{2}(x_2^2-x_1^2)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Evaluate between limits",
+          "bodyLatex": "$\\int_{1}^{3} 3 x\\,dx = \\frac{a}{2}(3^2-1^2) = 12$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: integral = a/2*(x2^2-x1^2) = 12."
+      }
+    },
+    "unlim-M09-q036": {
+      "conceptSummary": "$\\int_{x_1}^{x_2} a x\\,dx = \\dfrac{a}{2}(x_2^2-x_1^2)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Evaluate between limits",
+          "bodyLatex": "$\\int_{2}^{4} 2 x\\,dx = \\frac{a}{2}(4^2-2^2) = 12$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: integral = a/2*(x2^2-x1^2) = 12."
+      }
+    },
+    "unlim-M09-q037": {
+      "conceptSummary": "$\\int_{x_1}^{x_2} a x\\,dx = \\dfrac{a}{2}(x_2^2-x_1^2)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Evaluate between limits",
+          "bodyLatex": "$\\int_{1}^{3} 2 x\\,dx = \\frac{a}{2}(3^2-1^2) = 8$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: integral = a/2*(x2^2-x1^2) = 8."
+      }
+    },
+    "unlim-M09-q038": {
+      "conceptSummary": "$\\int_{x_1}^{x_2} a x\\,dx = \\dfrac{a}{2}(x_2^2-x_1^2)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Evaluate between limits",
+          "bodyLatex": "$\\int_{1}^{3} 4 x\\,dx = \\frac{a}{2}(3^2-1^2) = 16$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: integral = a/2*(x2^2-x1^2) = 16."
+      }
+    },
+    "unlim-M09-q039": {
+      "conceptSummary": "$\\int_{x_1}^{x_2} a x\\,dx = \\dfrac{a}{2}(x_2^2-x_1^2)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Evaluate between limits",
+          "bodyLatex": "$\\int_{2}^{3} 4 x\\,dx = \\frac{a}{2}(3^2-2^2) = 10$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: integral = a/2*(x2^2-x1^2) = 10."
+      }
+    },
+    "unlim-M09-q040": {
+      "conceptSummary": "$\\int_{x_1}^{x_2} a x\\,dx = \\dfrac{a}{2}(x_2^2-x_1^2)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Evaluate between limits",
+          "bodyLatex": "$\\int_{2}^{4} 3 x\\,dx = \\frac{a}{2}(4^2-2^2) = 18$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: integral = a/2*(x2^2-x1^2) = 18."
+      }
+    }
+  }
+}

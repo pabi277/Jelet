@@ -1,0 +1,1898 @@
+{
+  "setId": "unlimited-E04",
+  "sourceType": "unlimited-unit",
+  "setKind": "unlimited-unit",
+  "title": "Unlimited Unit Practice · DC Sources & Circuits",
+  "subjectIds": [
+    "FEEE"
+  ],
+  "unitIds": [
+    "E04"
+  ],
+  "questionCount": 40,
+  "maxTwelfths": 480,
+  "recommendedMinutes": 80,
+  "authoringNote": "Procedurally generated, 100% originally authored, SymPy-verified (40 questions).",
+  "questions": [
+    {
+      "id": "unlim-E04-q001",
+      "qNumber": 1,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An RC circuit has resistance $R=4\\,\\Omega$ and capacitance $C=1\\,\\text{F}$. The time constant $\\tau=RC$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$5$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dc_rc_tau (seed=47000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "dc-circuits",
+        "rc"
+      ]
+    },
+    {
+      "id": "unlim-E04-q002",
+      "qNumber": 2,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An RC circuit has resistance $R=10\\,\\Omega$ and capacitance $C=4\\,\\text{F}$. The time constant $\\tau=RC$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$41$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$14$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$40$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dc_rc_tau (seed=47101)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "dc-circuits",
+        "rc"
+      ]
+    },
+    {
+      "id": "unlim-E04-q003",
+      "qNumber": 3,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An RC circuit has resistance $R=10\\,\\Omega$ and capacitance $C=2\\,\\text{F}$. The time constant $\\tau=RC$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$21$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$12$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$20$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dc_rc_tau (seed=47200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "dc-circuits",
+        "rc"
+      ]
+    },
+    {
+      "id": "unlim-E04-q004",
+      "qNumber": 4,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An RC circuit has resistance $R=2\\,\\Omega$ and capacitance $C=2\\,\\text{F}$. The time constant $\\tau=RC$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$3$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dc_rc_tau (seed=47301)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "dc-circuits",
+        "rc"
+      ]
+    },
+    {
+      "id": "unlim-E04-q005",
+      "qNumber": 5,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An RC circuit has resistance $R=2\\,\\Omega$ and capacitance $C=1\\,\\text{F}$. The time constant $\\tau=RC$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$1$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dc_rc_tau (seed=47401)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "dc-circuits",
+        "rc"
+      ]
+    },
+    {
+      "id": "unlim-E04-q006",
+      "qNumber": 6,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An RC circuit has resistance $R=5\\,\\Omega$ and capacitance $C=4\\,\\text{F}$. The time constant $\\tau=RC$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$9$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$21$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$20$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dc_rc_tau (seed=47500)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "dc-circuits",
+        "rc"
+      ]
+    },
+    {
+      "id": "unlim-E04-q007",
+      "qNumber": 7,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An RC circuit has resistance $R=10\\,\\Omega$ and capacitance $C=1\\,\\text{F}$. The time constant $\\tau=RC$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$11$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$12$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$9$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dc_rc_tau (seed=47600)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "dc-circuits",
+        "rc"
+      ]
+    },
+    {
+      "id": "unlim-E04-q008",
+      "qNumber": 8,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An RC circuit has resistance $R=5\\,\\Omega$ and capacitance $C=2\\,\\text{F}$. The time constant $\\tau=RC$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$11$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$7$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dc_rc_tau (seed=47700)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "dc-circuits",
+        "rc"
+      ]
+    },
+    {
+      "id": "unlim-E04-q009",
+      "qNumber": 9,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An RC circuit has resistance $R=2\\,\\Omega$ and capacitance $C=4\\,\\text{F}$. The time constant $\\tau=RC$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$9$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$6$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dc_rc_tau (seed=47807)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "dc-circuits",
+        "rc"
+      ]
+    },
+    {
+      "id": "unlim-E04-q010",
+      "qNumber": 10,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An RC circuit has resistance $R=4\\,\\Omega$ and capacitance $C=2\\,\\text{F}$. The time constant $\\tau=RC$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$9$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$8$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dc_rc_tau (seed=47900)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "dc-circuits",
+        "rc"
+      ]
+    },
+    {
+      "id": "unlim-E04-q011",
+      "qNumber": 11,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An RL circuit has inductance $L=4\\,\\text{H}$ and resistance $R=4\\,\\Omega$. The time constant $\\tau=L/R$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$16$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dc_rl_tau (seed=48000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "dc-circuits",
+        "rl"
+      ]
+    },
+    {
+      "id": "unlim-E04-q012",
+      "qNumber": 12,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An RL circuit has inductance $L=4\\,\\text{H}$ and resistance $R=2\\,\\Omega$. The time constant $\\tau=L/R$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$1$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dc_rl_tau (seed=48100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "dc-circuits",
+        "rl"
+      ]
+    },
+    {
+      "id": "unlim-E04-q013",
+      "qNumber": 13,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An RL circuit has inductance $L=8\\,\\text{H}$ and resistance $R=4\\,\\Omega$. The time constant $\\tau=L/R$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$32$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$2$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dc_rl_tau (seed=48200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "dc-circuits",
+        "rl"
+      ]
+    },
+    {
+      "id": "unlim-E04-q014",
+      "qNumber": 14,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An RL circuit has inductance $L=6\\,\\text{H}$ and resistance $R=2\\,\\Omega$. The time constant $\\tau=L/R$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$12$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{3}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dc_rl_tau (seed=48300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "dc-circuits",
+        "rl"
+      ]
+    },
+    {
+      "id": "unlim-E04-q015",
+      "qNumber": 15,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An RL circuit has inductance $L=6\\,\\text{H}$ and resistance $R=5\\,\\Omega$. The time constant $\\tau=L/R$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$30$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{3}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{6}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{11}{5}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dc_rl_tau (seed=48400)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "dc-circuits",
+        "rl"
+      ]
+    },
+    {
+      "id": "unlim-E04-q016",
+      "qNumber": 16,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An RL circuit has inductance $L=8\\,\\text{H}$ and resistance $R=2\\,\\Omega$. The time constant $\\tau=L/R$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$16$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$5$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dc_rl_tau (seed=48500)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "dc-circuits",
+        "rl"
+      ]
+    },
+    {
+      "id": "unlim-E04-q017",
+      "qNumber": 17,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An RL circuit has inductance $L=2\\,\\text{H}$ and resistance $R=4\\,\\Omega$. The time constant $\\tau=L/R$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{3}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{4}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dc_rl_tau (seed=48601)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "dc-circuits",
+        "rl"
+      ]
+    },
+    {
+      "id": "unlim-E04-q018",
+      "qNumber": 18,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An RL circuit has inductance $L=2\\,\\text{H}$ and resistance $R=5\\,\\Omega$. The time constant $\\tau=L/R$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{7}{5}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{2}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$10$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dc_rl_tau (seed=48701)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "dc-circuits",
+        "rl"
+      ]
+    },
+    {
+      "id": "unlim-E04-q019",
+      "qNumber": 19,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An RL circuit has inductance $L=6\\,\\text{H}$ and resistance $R=4\\,\\Omega$. The time constant $\\tau=L/R$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{5}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{3}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{3}{4}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$24$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dc_rl_tau (seed=48801)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "dc-circuits",
+        "rl"
+      ]
+    },
+    {
+      "id": "unlim-E04-q020",
+      "qNumber": 20,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An RL circuit has inductance $L=4\\,\\text{H}$ and resistance $R=5\\,\\Omega$. The time constant $\\tau=L/R$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{9}{5}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{4}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{2}{5}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dc_rl_tau (seed=48909)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "dc-circuits",
+        "rl"
+      ]
+    },
+    {
+      "id": "unlim-E04-q021",
+      "qNumber": 21,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The Thevenin resistance of a network is the parallel combination of $R_1=2\\,\\Omega$ and $R_2=3\\,\\Omega$. The value $R_{th}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{11}{5}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{6}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{3}{5}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dc_thevenin_r (seed=49000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "dc-circuits",
+        "thevenin"
+      ]
+    },
+    {
+      "id": "unlim-E04-q022",
+      "qNumber": 22,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The Thevenin resistance of a network is the parallel combination of $R_1=6\\,\\Omega$ and $R_2=3\\,\\Omega$. The value $R_{th}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$9$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$3$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dc_thevenin_r (seed=49100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "dc-circuits",
+        "thevenin"
+      ]
+    },
+    {
+      "id": "unlim-E04-q023",
+      "qNumber": 23,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The Thevenin resistance of a network is the parallel combination of $R_1=2\\,\\Omega$ and $R_2=6\\,\\Omega$. The value $R_{th}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{5}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{3}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{3}{4}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$8$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dc_thevenin_r (seed=49200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "dc-circuits",
+        "thevenin"
+      ]
+    },
+    {
+      "id": "unlim-E04-q024",
+      "qNumber": 24,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The Thevenin resistance of a network is the parallel combination of $R_1=8\\,\\Omega$ and $R_2=3\\,\\Omega$. The value $R_{th}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{35}{11}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{12}{11}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{24}{11}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$11$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dc_thevenin_r (seed=49300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "dc-circuits",
+        "thevenin"
+      ]
+    },
+    {
+      "id": "unlim-E04-q025",
+      "qNumber": 25,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The Thevenin resistance of a network is the parallel combination of $R_1=6\\,\\Omega$ and $R_2=6\\,\\Omega$. The value $R_{th}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{3}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$12$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$3$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dc_thevenin_r (seed=49400)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "dc-circuits",
+        "thevenin"
+      ]
+    },
+    {
+      "id": "unlim-E04-q026",
+      "qNumber": 26,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The Thevenin resistance of a network is the parallel combination of $R_1=8\\,\\Omega$ and $R_2=12\\,\\Omega$. The value $R_{th}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{12}{5}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{24}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{29}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$20$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dc_thevenin_r (seed=49501)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "dc-circuits",
+        "thevenin"
+      ]
+    },
+    {
+      "id": "unlim-E04-q027",
+      "qNumber": 27,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The Thevenin resistance of a network is the parallel combination of $R_1=2\\,\\Omega$ and $R_2=12\\,\\Omega$. The value $R_{th}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{6}{7}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{19}{7}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$14$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{12}{7}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dc_thevenin_r (seed=49600)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "dc-circuits",
+        "thevenin"
+      ]
+    },
+    {
+      "id": "unlim-E04-q028",
+      "qNumber": 28,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The Thevenin resistance of a network is the parallel combination of $R_1=4\\,\\Omega$ and $R_2=6\\,\\Omega$. The value $R_{th}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{6}{5}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{12}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{17}{5}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dc_thevenin_r (seed=49700)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "dc-circuits",
+        "thevenin"
+      ]
+    },
+    {
+      "id": "unlim-E04-q029",
+      "qNumber": 29,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The Thevenin resistance of a network is the parallel combination of $R_1=8\\,\\Omega$ and $R_2=24\\,\\Omega$. The value $R_{th}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$7$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$32$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dc_thevenin_r (seed=49800)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "dc-circuits",
+        "thevenin"
+      ]
+    },
+    {
+      "id": "unlim-E04-q030",
+      "qNumber": 30,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The Thevenin resistance of a network is the parallel combination of $R_1=4\\,\\Omega$ and $R_2=24\\,\\Omega$. The value $R_{th}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{12}{7}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{31}{7}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$28$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{24}{7}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dc_thevenin_r (seed=49905)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "dc-circuits",
+        "thevenin"
+      ]
+    },
+    {
+      "id": "unlim-E04-q031",
+      "qNumber": 31,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A current $I=10\\,\\text{A}$ splits between two parallel resistors $R_1=2\\,\\Omega$ and $R_2=2\\,\\Omega$. The current $I_2$ through $R_2$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{5}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$6$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dc_current_divider (seed=50000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "dc-circuits",
+        "divider"
+      ]
+    },
+    {
+      "id": "unlim-E04-q032",
+      "qNumber": 32,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A current $I=12\\,\\text{A}$ splits between two parallel resistors $R_1=2\\,\\Omega$ and $R_2=4\\,\\Omega$. The current $I_2$ through $R_2$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$48$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$2$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dc_current_divider (seed=50100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "dc-circuits",
+        "divider"
+      ]
+    },
+    {
+      "id": "unlim-E04-q033",
+      "qNumber": 33,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A current $I=6\\,\\text{A}$ splits between two parallel resistors $R_1=2\\,\\Omega$ and $R_2=4\\,\\Omega$. The current $I_2$ through $R_2$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$24$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dc_current_divider (seed=50200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "dc-circuits",
+        "divider"
+      ]
+    },
+    {
+      "id": "unlim-E04-q034",
+      "qNumber": 34,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A current $I=10\\,\\text{A}$ splits between two parallel resistors $R_1=4\\,\\Omega$ and $R_2=4\\,\\Omega$. The current $I_2$ through $R_2$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{5}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$40$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$6$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dc_current_divider (seed=50300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "dc-circuits",
+        "divider"
+      ]
+    },
+    {
+      "id": "unlim-E04-q035",
+      "qNumber": 35,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A current $I=10\\,\\text{A}$ splits between two parallel resistors $R_1=2\\,\\Omega$ and $R_2=4\\,\\Omega$. The current $I_2$ through $R_2$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{10}{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{13}{3}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$40$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{5}{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dc_current_divider (seed=50401)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "dc-circuits",
+        "divider"
+      ]
+    },
+    {
+      "id": "unlim-E04-q036",
+      "qNumber": 36,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A current $I=12\\,\\text{A}$ splits between two parallel resistors $R_1=2\\,\\Omega$ and $R_2=2\\,\\Omega$. The current $I_2$ through $R_2$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$24$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$7$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dc_current_divider (seed=50501)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "dc-circuits",
+        "divider"
+      ]
+    },
+    {
+      "id": "unlim-E04-q037",
+      "qNumber": 37,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A current $I=12\\,\\text{A}$ splits between two parallel resistors $R_1=4\\,\\Omega$ and $R_2=4\\,\\Omega$. The current $I_2$ through $R_2$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$48$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$7$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$6$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dc_current_divider (seed=50601)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "dc-circuits",
+        "divider"
+      ]
+    },
+    {
+      "id": "unlim-E04-q038",
+      "qNumber": 38,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A current $I=10\\,\\text{A}$ splits between two parallel resistors $R_1=4\\,\\Omega$ and $R_2=2\\,\\Omega$. The current $I_2$ through $R_2$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{20}{3}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{23}{3}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{10}{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dc_current_divider (seed=50701)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "dc-circuits",
+        "divider"
+      ]
+    },
+    {
+      "id": "unlim-E04-q039",
+      "qNumber": 39,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A current $I=6\\,\\text{A}$ splits between two parallel resistors $R_1=4\\,\\Omega$ and $R_2=2\\,\\Omega$. The current $I_2$ through $R_2$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$12$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dc_current_divider (seed=50802)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "dc-circuits",
+        "divider"
+      ]
+    },
+    {
+      "id": "unlim-E04-q040",
+      "qNumber": 40,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A current $I=12\\,\\text{A}$ splits between two parallel resistors $R_1=4\\,\\Omega$ and $R_2=2\\,\\Omega$. The current $I_2$ through $R_2$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$24$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$9$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dc_current_divider (seed=50901)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "dc-circuits",
+        "divider"
+      ]
+    }
+  ]
+}

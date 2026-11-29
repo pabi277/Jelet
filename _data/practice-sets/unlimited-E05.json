@@ -1,0 +1,1898 @@
+{
+  "setId": "unlimited-E05",
+  "sourceType": "unlimited-unit",
+  "setKind": "unlimited-unit",
+  "title": "Unlimited Unit Practice · AC Sources & Circuits",
+  "subjectIds": [
+    "FEEE"
+  ],
+  "unitIds": [
+    "E05"
+  ],
+  "questionCount": 40,
+  "maxTwelfths": 480,
+  "recommendedMinutes": 80,
+  "authoringNote": "Procedurally generated, 100% originally authored, SymPy-verified (40 questions).",
+  "questions": [
+    {
+      "id": "unlim-E05-q001",
+      "qNumber": 1,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An AC voltage has peak value $V_{p}=30\\,\\text{V}$. The RMS value $V_{rms}=V_{p}/\\sqrt{2}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1 + 15 \\cdot \\sqrt{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$30$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$15 \\cdot \\sqrt{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{15 \\cdot \\sqrt{2}}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ac_rms (seed=48000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "ac-circuits",
+        "rms"
+      ]
+    },
+    {
+      "id": "unlim-E05-q002",
+      "qNumber": 2,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An AC voltage has peak value $V_{p}=50\\,\\text{V}$. The RMS value $V_{rms}=V_{p}/\\sqrt{2}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1 + 25 \\cdot \\sqrt{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$25 \\cdot \\sqrt{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{25 \\cdot \\sqrt{2}}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$50$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ac_rms (seed=48101)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "ac-circuits",
+        "rms"
+      ]
+    },
+    {
+      "id": "unlim-E05-q003",
+      "qNumber": 3,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An AC voltage has peak value $V_{p}=80\\,\\text{V}$. The RMS value $V_{rms}=V_{p}/\\sqrt{2}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$80$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$40 \\cdot \\sqrt{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$1 + 40 \\cdot \\sqrt{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$20 \\cdot \\sqrt{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ac_rms (seed=48200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "ac-circuits",
+        "rms"
+      ]
+    },
+    {
+      "id": "unlim-E05-q004",
+      "qNumber": 4,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An AC voltage has peak value $V_{p}=60\\,\\text{V}$. The RMS value $V_{rms}=V_{p}/\\sqrt{2}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1 + 30 \\cdot \\sqrt{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$60$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$15 \\cdot \\sqrt{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$30 \\cdot \\sqrt{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ac_rms (seed=48300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "ac-circuits",
+        "rms"
+      ]
+    },
+    {
+      "id": "unlim-E05-q005",
+      "qNumber": 5,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An AC voltage has peak value $V_{p}=70\\,\\text{V}$. The RMS value $V_{rms}=V_{p}/\\sqrt{2}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1 + 35 \\cdot \\sqrt{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{35 \\cdot \\sqrt{2}}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$35 \\cdot \\sqrt{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$70$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ac_rms (seed=48402)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "ac-circuits",
+        "rms"
+      ]
+    },
+    {
+      "id": "unlim-E05-q006",
+      "qNumber": 6,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An AC voltage has peak value $V_{p}=10\\,\\text{V}$. The RMS value $V_{rms}=V_{p}/\\sqrt{2}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$1 + 5 \\cdot \\sqrt{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{5 \\cdot \\sqrt{2}}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$5 \\cdot \\sqrt{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ac_rms (seed=48501)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "ac-circuits",
+        "rms"
+      ]
+    },
+    {
+      "id": "unlim-E05-q007",
+      "qNumber": 7,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An AC voltage has peak value $V_{p}=40\\,\\text{V}$. The RMS value $V_{rms}=V_{p}/\\sqrt{2}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1 + 20 \\cdot \\sqrt{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$40$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$10 \\cdot \\sqrt{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$20 \\cdot \\sqrt{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ac_rms (seed=48607)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "ac-circuits",
+        "rms"
+      ]
+    },
+    {
+      "id": "unlim-E05-q008",
+      "qNumber": 8,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An AC voltage has peak value $V_{p}=90\\,\\text{V}$. The RMS value $V_{rms}=V_{p}/\\sqrt{2}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1 + 45 \\cdot \\sqrt{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$90$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$45 \\cdot \\sqrt{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{45 \\cdot \\sqrt{2}}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ac_rms (seed=48700)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "ac-circuits",
+        "rms"
+      ]
+    },
+    {
+      "id": "unlim-E05-q009",
+      "qNumber": 9,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An AC voltage has peak value $V_{p}=20\\,\\text{V}$. The RMS value $V_{rms}=V_{p}/\\sqrt{2}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$5 \\cdot \\sqrt{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$1 + 10 \\cdot \\sqrt{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$10 \\cdot \\sqrt{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ac_rms (seed=48809)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "ac-circuits",
+        "rms"
+      ]
+    },
+    {
+      "id": "unlim-E05-q010",
+      "qNumber": 10,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An AC voltage has peak value $V_{p}=100\\,\\text{V}$. The RMS value $V_{rms}=V_{p}/\\sqrt{2}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1 + 50 \\cdot \\sqrt{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$50 \\cdot \\sqrt{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$100$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$25 \\cdot \\sqrt{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ac_rms (seed=48906)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "ac-circuits",
+        "rms"
+      ]
+    },
+    {
+      "id": "unlim-E05-q011",
+      "qNumber": 11,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An inductor $L=1\\,\\text{H}$ is connected to an AC source of frequency $f=50\\,\\text{Hz}$. The inductive reactance $X_L=2\\pi fL$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1 + 100 \\cdot \\pi$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$100 \\cdot \\pi$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$100$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$50 \\cdot \\pi$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ac_xl (seed=49000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "ac-circuits",
+        "reactance"
+      ]
+    },
+    {
+      "id": "unlim-E05-q012",
+      "qNumber": 12,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An inductor $L=1\\,\\text{H}$ is connected to an AC source of frequency $f=200\\,\\text{Hz}$. The inductive reactance $X_L=2\\pi fL$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$400$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$400 \\cdot \\pi$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$200 \\cdot \\pi$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$1 + 400 \\cdot \\pi$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ac_xl (seed=49100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "ac-circuits",
+        "reactance"
+      ]
+    },
+    {
+      "id": "unlim-E05-q013",
+      "qNumber": 13,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An inductor $L=2\\,\\text{H}$ is connected to an AC source of frequency $f=50\\,\\text{Hz}$. The inductive reactance $X_L=2\\pi fL$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1 + 200 \\cdot \\pi$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$200 \\cdot \\pi$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$100 \\cdot \\pi$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$200$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ac_xl (seed=49200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "ac-circuits",
+        "reactance"
+      ]
+    },
+    {
+      "id": "unlim-E05-q014",
+      "qNumber": 14,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An inductor $L=1\\,\\text{H}$ is connected to an AC source of frequency $f=300\\,\\text{Hz}$. The inductive reactance $X_L=2\\pi fL$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1 + 600 \\cdot \\pi$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$300 \\cdot \\pi$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$600 \\cdot \\pi$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$600$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ac_xl (seed=49300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "ac-circuits",
+        "reactance"
+      ]
+    },
+    {
+      "id": "unlim-E05-q015",
+      "qNumber": 15,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An inductor $L=2\\,\\text{H}$ is connected to an AC source of frequency $f=200\\,\\text{Hz}$. The inductive reactance $X_L=2\\pi fL$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1 + 800 \\cdot \\pi$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$400 \\cdot \\pi$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$800$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$800 \\cdot \\pi$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ac_xl (seed=49400)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "ac-circuits",
+        "reactance"
+      ]
+    },
+    {
+      "id": "unlim-E05-q016",
+      "qNumber": 16,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An inductor $L=4\\,\\text{H}$ is connected to an AC source of frequency $f=300\\,\\text{Hz}$. The inductive reactance $X_L=2\\pi fL$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1200 \\cdot \\pi$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2400 \\cdot \\pi$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$1 + 2400 \\cdot \\pi$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$2400$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ac_xl (seed=49501)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "ac-circuits",
+        "reactance"
+      ]
+    },
+    {
+      "id": "unlim-E05-q017",
+      "qNumber": 17,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An inductor $L=4\\,\\text{H}$ is connected to an AC source of frequency $f=50\\,\\text{Hz}$. The inductive reactance $X_L=2\\pi fL$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$200 \\cdot \\pi$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$1 + 400 \\cdot \\pi$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$400$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$400 \\cdot \\pi$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ac_xl (seed=49600)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "ac-circuits",
+        "reactance"
+      ]
+    },
+    {
+      "id": "unlim-E05-q018",
+      "qNumber": 18,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An inductor $L=2\\,\\text{H}$ is connected to an AC source of frequency $f=100\\,\\text{Hz}$. The inductive reactance $X_L=2\\pi fL$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$200 \\cdot \\pi$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$400$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$400 \\cdot \\pi$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$1 + 400 \\cdot \\pi$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ac_xl (seed=49700)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "ac-circuits",
+        "reactance"
+      ]
+    },
+    {
+      "id": "unlim-E05-q019",
+      "qNumber": 19,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An inductor $L=5\\,\\text{H}$ is connected to an AC source of frequency $f=300\\,\\text{Hz}$. The inductive reactance $X_L=2\\pi fL$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1 + 3000 \\cdot \\pi$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$3000 \\cdot \\pi$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$1500 \\cdot \\pi$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$3000$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ac_xl (seed=49800)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "ac-circuits",
+        "reactance"
+      ]
+    },
+    {
+      "id": "unlim-E05-q020",
+      "qNumber": 20,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An inductor $L=5\\,\\text{H}$ is connected to an AC source of frequency $f=100\\,\\text{Hz}$. The inductive reactance $X_L=2\\pi fL$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$500 \\cdot \\pi$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$1 + 1000 \\cdot \\pi$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$1000$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$1000 \\cdot \\pi$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ac_xl (seed=49905)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "ac-circuits",
+        "reactance"
+      ]
+    },
+    {
+      "id": "unlim-E05-q021",
+      "qNumber": 21,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A capacitor $C=\\frac{1}{1000}\\,\\text{F}$ is connected to an AC source of frequency $f=100\\,\\text{Hz}$. The capacitive reactance $X_C=1/(2\\pi fC)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{5}{\\pi}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{\\pi}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{5}{2 \\cdot \\pi}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{\\pi + 5}{\\pi}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ac_xc (seed=50000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "ac-circuits",
+        "reactance"
+      ]
+    },
+    {
+      "id": "unlim-E05-q022",
+      "qNumber": 22,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A capacitor $C=\\frac{1}{250}\\,\\text{F}$ is connected to an AC source of frequency $f=200\\,\\text{Hz}$. The capacitive reactance $X_C=1/(2\\pi fC)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{5}{8 \\cdot \\pi}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{5}{16 \\cdot \\pi}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{8 \\cdot \\pi}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{\\frac{5}{8} + \\pi}{\\pi}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ac_xc (seed=50100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "ac-circuits",
+        "reactance"
+      ]
+    },
+    {
+      "id": "unlim-E05-q023",
+      "qNumber": 23,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A capacitor $C=\\frac{1}{2000}\\,\\text{F}$ is connected to an AC source of frequency $f=50\\,\\text{Hz}$. The capacitive reactance $X_C=1/(2\\pi fC)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{\\pi + 20}{\\pi}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{10}{\\pi}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{20}{\\pi}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{\\pi}{20}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ac_xc (seed=50200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "ac-circuits",
+        "reactance"
+      ]
+    },
+    {
+      "id": "unlim-E05-q024",
+      "qNumber": 24,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A capacitor $C=\\frac{1}{500}\\,\\text{F}$ is connected to an AC source of frequency $f=100\\,\\text{Hz}$. The capacitive reactance $X_C=1/(2\\pi fC)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{5}{4 \\cdot \\pi}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{5}{2 \\cdot \\pi}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{2 \\cdot \\pi}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{\\frac{5}{2} + \\pi}{\\pi}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ac_xc (seed=50300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "ac-circuits",
+        "reactance"
+      ]
+    },
+    {
+      "id": "unlim-E05-q025",
+      "qNumber": 25,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A capacitor $C=\\frac{1}{2000}\\,\\text{F}$ is connected to an AC source of frequency $f=100\\,\\text{Hz}$. The capacitive reactance $X_C=1/(2\\pi fC)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{10}{\\pi}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{\\pi + 10}{\\pi}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{\\pi}{10}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{5}{\\pi}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ac_xc (seed=50401)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "ac-circuits",
+        "reactance"
+      ]
+    },
+    {
+      "id": "unlim-E05-q026",
+      "qNumber": 26,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A capacitor $C=\\frac{1}{1000}\\,\\text{F}$ is connected to an AC source of frequency $f=200\\,\\text{Hz}$. The capacitive reactance $X_C=1/(2\\pi fC)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{2 \\cdot \\pi}{5}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{5}{4 \\cdot \\pi}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{5}{2 \\cdot \\pi}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{\\frac{5}{2} + \\pi}{\\pi}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ac_xc (seed=50501)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "ac-circuits",
+        "reactance"
+      ]
+    },
+    {
+      "id": "unlim-E05-q027",
+      "qNumber": 27,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A capacitor $C=\\frac{1}{250}\\,\\text{F}$ is connected to an AC source of frequency $f=100\\,\\text{Hz}$. The capacitive reactance $X_C=1/(2\\pi fC)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{5}{4 \\cdot \\pi}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{5}{8 \\cdot \\pi}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{4 \\cdot \\pi}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{\\frac{5}{4} + \\pi}{\\pi}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ac_xc (seed=50602)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "ac-circuits",
+        "reactance"
+      ]
+    },
+    {
+      "id": "unlim-E05-q028",
+      "qNumber": 28,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A capacitor $C=\\frac{1}{250}\\,\\text{F}$ is connected to an AC source of frequency $f=50\\,\\text{Hz}$. The capacitive reactance $X_C=1/(2\\pi fC)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{5}{4 \\cdot \\pi}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{2 \\cdot \\pi}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{\\frac{5}{2} + \\pi}{\\pi}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{5}{2 \\cdot \\pi}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ac_xc (seed=50706)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "ac-circuits",
+        "reactance"
+      ]
+    },
+    {
+      "id": "unlim-E05-q029",
+      "qNumber": 29,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A capacitor $C=\\frac{1}{2000}\\,\\text{F}$ is connected to an AC source of frequency $f=200\\,\\text{Hz}$. The capacitive reactance $X_C=1/(2\\pi fC)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{5}{2 \\cdot \\pi}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{5}{\\pi}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{\\pi + 5}{\\pi}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{\\pi}{5}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ac_xc (seed=50800)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "ac-circuits",
+        "reactance"
+      ]
+    },
+    {
+      "id": "unlim-E05-q030",
+      "qNumber": 30,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A capacitor $C=\\frac{1}{500}\\,\\text{F}$ is connected to an AC source of frequency $f=200\\,\\text{Hz}$. The capacitive reactance $X_C=1/(2\\pi fC)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{4 \\cdot \\pi}{5}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{5}{4 \\cdot \\pi}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{\\frac{5}{4} + \\pi}{\\pi}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{5}{8 \\cdot \\pi}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ac_xc (seed=50901)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "ac-circuits",
+        "reactance"
+      ]
+    },
+    {
+      "id": "unlim-E05-q031",
+      "qNumber": 31,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A series RL circuit has resistance $R=3\\,\\Omega$ and inductive reactance $X_L=5\\,\\Omega$. The impedance $Z=\\sqrt{R^2+X_L^2}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1 + \\sqrt{34}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{\\sqrt{34}}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\sqrt{34}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ac_rl_impedance (seed=51000)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "ac-circuits",
+        "impedance"
+      ]
+    },
+    {
+      "id": "unlim-E05-q032",
+      "qNumber": 32,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A series RL circuit has resistance $R=7\\,\\Omega$ and inductive reactance $X_L=8\\,\\Omega$. The impedance $Z=\\sqrt{R^2+X_L^2}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{\\sqrt{113}}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\sqrt{113}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$15$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$1 + \\sqrt{113}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ac_rl_impedance (seed=51100)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "ac-circuits",
+        "impedance"
+      ]
+    },
+    {
+      "id": "unlim-E05-q033",
+      "qNumber": 33,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A series RL circuit has resistance $R=6\\,\\Omega$ and inductive reactance $X_L=8\\,\\Omega$. The impedance $Z=\\sqrt{R^2+X_L^2}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$14$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$11$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ac_rl_impedance (seed=51200)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "ac-circuits",
+        "impedance"
+      ]
+    },
+    {
+      "id": "unlim-E05-q034",
+      "qNumber": 34,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A series RL circuit has resistance $R=4\\,\\Omega$ and inductive reactance $X_L=5\\,\\Omega$. The impedance $Z=\\sqrt{R^2+X_L^2}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1 + \\sqrt{41}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{\\sqrt{41}}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\sqrt{41}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$9$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ac_rl_impedance (seed=51300)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "ac-circuits",
+        "impedance"
+      ]
+    },
+    {
+      "id": "unlim-E05-q035",
+      "qNumber": 35,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A series RL circuit has resistance $R=5\\,\\Omega$ and inductive reactance $X_L=5\\,\\Omega$. The impedance $Z=\\sqrt{R^2+X_L^2}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$5 \\cdot \\sqrt{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{5 \\cdot \\sqrt{2}}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$1 + 5 \\cdot \\sqrt{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ac_rl_impedance (seed=51400)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "ac-circuits",
+        "impedance"
+      ]
+    },
+    {
+      "id": "unlim-E05-q036",
+      "qNumber": 36,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A series RL circuit has resistance $R=4\\,\\Omega$ and inductive reactance $X_L=4\\,\\Omega$. The impedance $Z=\\sqrt{R^2+X_L^2}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2 \\cdot \\sqrt{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$4 \\cdot \\sqrt{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$1 + 4 \\cdot \\sqrt{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ac_rl_impedance (seed=51500)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "ac-circuits",
+        "impedance"
+      ]
+    },
+    {
+      "id": "unlim-E05-q037",
+      "qNumber": 37,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A series RL circuit has resistance $R=3\\,\\Omega$ and inductive reactance $X_L=7\\,\\Omega$. The impedance $Z=\\sqrt{R^2+X_L^2}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1 + \\sqrt{58}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\sqrt{58}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{\\sqrt{58}}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ac_rl_impedance (seed=51600)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "ac-circuits",
+        "impedance"
+      ]
+    },
+    {
+      "id": "unlim-E05-q038",
+      "qNumber": 38,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A series RL circuit has resistance $R=6\\,\\Omega$ and inductive reactance $X_L=7\\,\\Omega$. The impedance $Z=\\sqrt{R^2+X_L^2}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{\\sqrt{85}}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$13$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\sqrt{85}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$1 + \\sqrt{85}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ac_rl_impedance (seed=51702)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "ac-circuits",
+        "impedance"
+      ]
+    },
+    {
+      "id": "unlim-E05-q039",
+      "qNumber": 39,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A series RL circuit has resistance $R=7\\,\\Omega$ and inductive reactance $X_L=7\\,\\Omega$. The impedance $Z=\\sqrt{R^2+X_L^2}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{7 \\cdot \\sqrt{2}}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$1 + 7 \\cdot \\sqrt{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$14$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$7 \\cdot \\sqrt{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ac_rl_impedance (seed=51800)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "ac-circuits",
+        "impedance"
+      ]
+    },
+    {
+      "id": "unlim-E05-q040",
+      "qNumber": 40,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A series RL circuit has resistance $R=4\\,\\Omega$ and inductive reactance $X_L=8\\,\\Omega$. The impedance $Z=\\sqrt{R^2+X_L^2}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$2 \\cdot \\sqrt{5}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$12$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$4 \\cdot \\sqrt{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$1 + 4 \\cdot \\sqrt{5}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ac_rl_impedance (seed=51900)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "ac-circuits",
+        "impedance"
+      ]
+    }
+  ]
+}

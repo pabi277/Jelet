@@ -32,7 +32,7 @@
  * works identically on a subpath deploy (e.g. `/Jelet/`) per AGENTS.md §3.5.
  */
 
-const SW_VERSION = "jelet-v3-sw-31";
+const SW_VERSION = "jelet-v3-sw-33";
 const SHELL_CACHE = `jelet-shell-${SW_VERSION}`;
 const RUNTIME_CACHE = `jelet-runtime-${SW_VERSION}`;
 
@@ -66,6 +66,8 @@ const SHELL_ASSETS = [
   "./assets/js/core/ai-vault.js",
   "./assets/js/core/ai-governor.js",
   "./assets/js/core/ai-governor-runtime.js",
+  "./assets/js/core/ai-twist.js",
+  "./assets/js/core/practice-select.js",
   "./assets/js/core/tutor-context.js",
   "./assets/js/db/indexeddb.js",
   "./assets/js/db/backup.js",
@@ -101,6 +103,13 @@ async function collectCorpusUrls() {
     }
     for (const u of manifest.units || []) {
       urls.add(`./_data/units/${u.unitId}.json`);
+    }
+    // Phase 16 — precache practice-set packs (curated-practice + unlimited-unit),
+    // including their companion solution files so offline AI-Twist / rephrase
+    // and practice runs have the verified banks available (docs/phases/phase-16/plan.md item 5).
+    for (const s of manifest.practiceSets || []) {
+      if (s.dataFile) urls.add(s.dataFile);
+      if (s.solutionsFile) urls.add(s.solutionsFile);
     }
     for (const pid of manifest.papers || []) {
       try {

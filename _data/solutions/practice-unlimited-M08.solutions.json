@@ -1,0 +1,755 @@
+{
+  "setId": "unlimited-M08",
+  "solutions": {
+    "unlim-M08-q001": {
+      "conceptSummary": "For a homogeneous function of degree $n$, $x f_x + y f_y = n f$; here $n=2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Partial derivatives",
+          "bodyLatex": "$f_x = 2 \\cdot x + y$, $f_y = x + 2 \\cdot y$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Euler sum at the point",
+          "bodyLatex": "At $(1,2)$: $x f_x + y f_y = 2 f = 2\\cdot7 = 14$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: euler = 2*f0 = 14."
+      }
+    },
+    "unlim-M08-q002": {
+      "conceptSummary": "For a homogeneous function of degree $n$, $x f_x + y f_y = n f$; here $n=2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Partial derivatives",
+          "bodyLatex": "$f_x = 2 \\cdot x + 3 \\cdot y$, $f_y = 3 \\cdot x + 2 \\cdot y$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Euler sum at the point",
+          "bodyLatex": "At $(1,1)$: $x f_x + y f_y = 2 f = 2\\cdot5 = 10$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: euler = 2*f0 = 10."
+      }
+    },
+    "unlim-M08-q003": {
+      "conceptSummary": "For a homogeneous function of degree $n$, $x f_x + y f_y = n f$; here $n=2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Partial derivatives",
+          "bodyLatex": "$f_x = 2 \\cdot x + y$, $f_y = x + 2 \\cdot y$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Euler sum at the point",
+          "bodyLatex": "At $(1,1)$: $x f_x + y f_y = 2 f = 2\\cdot3 = 6$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: euler = 2*f0 = 6."
+      }
+    },
+    "unlim-M08-q004": {
+      "conceptSummary": "For a homogeneous function of degree $n$, $x f_x + y f_y = n f$; here $n=2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Partial derivatives",
+          "bodyLatex": "$f_x = 2 \\cdot x + 2 \\cdot y$, $f_y = 2 \\cdot x + 2 \\cdot y$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Euler sum at the point",
+          "bodyLatex": "At $(2,2)$: $x f_x + y f_y = 2 f = 2\\cdot16 = 32$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: euler = 2*f0 = 32."
+      }
+    },
+    "unlim-M08-q005": {
+      "conceptSummary": "For a homogeneous function of degree $n$, $x f_x + y f_y = n f$; here $n=2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Partial derivatives",
+          "bodyLatex": "$f_x = 2 \\cdot x + 2 \\cdot y$, $f_y = 2 \\cdot x + 2 \\cdot y$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Euler sum at the point",
+          "bodyLatex": "At $(1,2)$: $x f_x + y f_y = 2 f = 2\\cdot9 = 18$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: euler = 2*f0 = 18."
+      }
+    },
+    "unlim-M08-q006": {
+      "conceptSummary": "For a homogeneous function of degree $n$, $x f_x + y f_y = n f$; here $n=2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Partial derivatives",
+          "bodyLatex": "$f_x = 2 \\cdot x + y$, $f_y = x + 2 \\cdot y$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Euler sum at the point",
+          "bodyLatex": "At $(2,1)$: $x f_x + y f_y = 2 f = 2\\cdot7 = 14$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: euler = 2*f0 = 14."
+      }
+    },
+    "unlim-M08-q007": {
+      "conceptSummary": "For a homogeneous function of degree $n$, $x f_x + y f_y = n f$; here $n=2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Partial derivatives",
+          "bodyLatex": "$f_x = 2 \\cdot x + 2 \\cdot y$, $f_y = 2 \\cdot x + 2 \\cdot y$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Euler sum at the point",
+          "bodyLatex": "At $(1,1)$: $x f_x + y f_y = 2 f = 2\\cdot4 = 8$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: euler = 2*f0 = 8."
+      }
+    },
+    "unlim-M08-q008": {
+      "conceptSummary": "For a homogeneous function of degree $n$, $x f_x + y f_y = n f$; here $n=2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Partial derivatives",
+          "bodyLatex": "$f_x = 2 \\cdot x + 3 \\cdot y$, $f_y = 3 \\cdot x + 2 \\cdot y$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Euler sum at the point",
+          "bodyLatex": "At $(2,1)$: $x f_x + y f_y = 2 f = 2\\cdot11 = 22$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: euler = 2*f0 = 22."
+      }
+    },
+    "unlim-M08-q009": {
+      "conceptSummary": "For a homogeneous function of degree $n$, $x f_x + y f_y = n f$; here $n=2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Partial derivatives",
+          "bodyLatex": "$f_x = 2 \\cdot x + 2 \\cdot y$, $f_y = 2 \\cdot x + 2 \\cdot y$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Euler sum at the point",
+          "bodyLatex": "At $(2,1)$: $x f_x + y f_y = 2 f = 2\\cdot9 = 18$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: euler = 2*f0 = 18."
+      }
+    },
+    "unlim-M08-q010": {
+      "conceptSummary": "For a homogeneous function of degree $n$, $x f_x + y f_y = n f$; here $n=2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Partial derivatives",
+          "bodyLatex": "$f_x = 2 \\cdot x + 3 \\cdot y$, $f_y = 3 \\cdot x + 2 \\cdot y$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Euler sum at the point",
+          "bodyLatex": "At $(1,2)$: $x f_x + y f_y = 2 f = 2\\cdot11 = 22$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: euler = 2*f0 = 22."
+      }
+    },
+    "unlim-M08-q011": {
+      "conceptSummary": "Differentiate w.r.t. $x$ treating $y$ as constant: $\\partial_x(x^3 y^2)=3x^2 y^2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Partial w.r.t. x",
+          "bodyLatex": "$f_x = y \\cdot \\left(3 \\cdot x^{2} \\cdot y + 1\\right)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate",
+          "bodyLatex": "At $(2,3)$: $f_x = 111$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: fx = y \\cdot \\left(3 \\cdot x^{2} \\cdot y + 1\\right); at point = 111."
+      }
+    },
+    "unlim-M08-q012": {
+      "conceptSummary": "Differentiate w.r.t. $x$ treating $y$ as constant: $\\partial_x(x^3 y^2)=3x^2 y^2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Partial w.r.t. x",
+          "bodyLatex": "$f_x = y \\cdot \\left(3 \\cdot x^{2} \\cdot y + 2\\right)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate",
+          "bodyLatex": "At $(1,2)$: $f_x = 16$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: fx = y \\cdot \\left(3 \\cdot x^{2} \\cdot y + 2\\right); at point = 16."
+      }
+    },
+    "unlim-M08-q013": {
+      "conceptSummary": "Differentiate w.r.t. $x$ treating $y$ as constant: $\\partial_x(x^3 y^2)=3x^2 y^2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Partial w.r.t. x",
+          "bodyLatex": "$f_x = y \\cdot \\left(3 \\cdot x^{2} \\cdot y + 2\\right)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate",
+          "bodyLatex": "At $(3,4)$: $f_x = 440$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: fx = y \\cdot \\left(3 \\cdot x^{2} \\cdot y + 2\\right); at point = 440."
+      }
+    },
+    "unlim-M08-q014": {
+      "conceptSummary": "Differentiate w.r.t. $x$ treating $y$ as constant: $\\partial_x(x^3 y^2)=3x^2 y^2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Partial w.r.t. x",
+          "bodyLatex": "$f_x = y \\cdot \\left(3 \\cdot x^{2} \\cdot y + 1\\right)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate",
+          "bodyLatex": "At $(3,2)$: $f_x = 110$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: fx = y \\cdot \\left(3 \\cdot x^{2} \\cdot y + 1\\right); at point = 110."
+      }
+    },
+    "unlim-M08-q015": {
+      "conceptSummary": "Differentiate w.r.t. $x$ treating $y$ as constant: $\\partial_x(x^3 y^2)=3x^2 y^2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Partial w.r.t. x",
+          "bodyLatex": "$f_x = y \\cdot \\left(3 \\cdot x^{2} \\cdot y + 4\\right)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate",
+          "bodyLatex": "At $(3,2)$: $f_x = 116$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: fx = y \\cdot \\left(3 \\cdot x^{2} \\cdot y + 4\\right); at point = 116."
+      }
+    },
+    "unlim-M08-q016": {
+      "conceptSummary": "Differentiate w.r.t. $x$ treating $y$ as constant: $\\partial_x(x^3 y^2)=3x^2 y^2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Partial w.r.t. x",
+          "bodyLatex": "$f_x = y \\cdot \\left(3 \\cdot x^{2} \\cdot y + 4\\right)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate",
+          "bodyLatex": "At $(1,3)$: $f_x = 39$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: fx = y \\cdot \\left(3 \\cdot x^{2} \\cdot y + 4\\right); at point = 39."
+      }
+    },
+    "unlim-M08-q017": {
+      "conceptSummary": "Differentiate w.r.t. $x$ treating $y$ as constant: $\\partial_x(x^3 y^2)=3x^2 y^2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Partial w.r.t. x",
+          "bodyLatex": "$f_x = y \\cdot \\left(3 \\cdot x^{2} \\cdot y + 1\\right)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate",
+          "bodyLatex": "At $(2,4)$: $f_x = 196$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: fx = y \\cdot \\left(3 \\cdot x^{2} \\cdot y + 1\\right); at point = 196."
+      }
+    },
+    "unlim-M08-q018": {
+      "conceptSummary": "Differentiate w.r.t. $x$ treating $y$ as constant: $\\partial_x(x^3 y^2)=3x^2 y^2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Partial w.r.t. x",
+          "bodyLatex": "$f_x = 3 \\cdot y \\cdot \\left(x^{2} \\cdot y + 1\\right)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate",
+          "bodyLatex": "At $(1,3)$: $f_x = 36$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: fx = 3 \\cdot y \\cdot \\left(x^{2} \\cdot y + 1\\right); at point = 36."
+      }
+    },
+    "unlim-M08-q019": {
+      "conceptSummary": "Differentiate w.r.t. $x$ treating $y$ as constant: $\\partial_x(x^3 y^2)=3x^2 y^2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Partial w.r.t. x",
+          "bodyLatex": "$f_x = 3 \\cdot y \\cdot \\left(x^{2} \\cdot y + 1\\right)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate",
+          "bodyLatex": "At $(3,4)$: $f_x = 444$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: fx = 3 \\cdot y \\cdot \\left(x^{2} \\cdot y + 1\\right); at point = 444."
+      }
+    },
+    "unlim-M08-q020": {
+      "conceptSummary": "Differentiate w.r.t. $x$ treating $y$ as constant: $\\partial_x(x^3 y^2)=3x^2 y^2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Partial w.r.t. x",
+          "bodyLatex": "$f_x = y \\cdot \\left(3 \\cdot x^{2} \\cdot y + 4\\right)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate",
+          "bodyLatex": "At $(3,2)$: $f_x = 116$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: fx = y \\cdot \\left(3 \\cdot x^{2} \\cdot y + 4\\right); at point = 116."
+      }
+    },
+    "unlim-M08-q021": {
+      "conceptSummary": "Differentiate implicitly: $F_x + F_y \\cdot y' = 0 \\Rightarrow y' = -F_x/F_y$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Implicit derivative",
+          "bodyLatex": "$F_x = 2 \\cdot x + 4 \\cdot y$, $F_y = 4 \\cdot x + 2 \\cdot y$, so $y' = -F_x/F_y = \\frac{- x - 2 \\cdot y}{2 \\cdot x + y}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate",
+          "bodyLatex": "At $(1,1)$: $y' = -1$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dy/dx = -1 at point."
+      }
+    },
+    "unlim-M08-q022": {
+      "conceptSummary": "Differentiate implicitly: $F_x + F_y \\cdot y' = 0 \\Rightarrow y' = -F_x/F_y$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Implicit derivative",
+          "bodyLatex": "$F_x = 2 \\cdot x + 8 \\cdot y$, $F_y = 8 \\cdot x + 2 \\cdot y$, so $y' = -F_x/F_y = \\frac{- x - 4 \\cdot y}{4 \\cdot x + y}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate",
+          "bodyLatex": "At $(1,1)$: $y' = -1$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dy/dx = -1 at point."
+      }
+    },
+    "unlim-M08-q023": {
+      "conceptSummary": "Differentiate implicitly: $F_x + F_y \\cdot y' = 0 \\Rightarrow y' = -F_x/F_y$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Implicit derivative",
+          "bodyLatex": "$F_x = 2 \\cdot x + 6 \\cdot y$, $F_y = 6 \\cdot x + 2 \\cdot y$, so $y' = -F_x/F_y = \\frac{- x - 3 \\cdot y}{3 \\cdot x + y}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate",
+          "bodyLatex": "At $(1,2)$: $y' = - \\frac{7}{5}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dy/dx = - \\frac{7}{5} at point."
+      }
+    },
+    "unlim-M08-q024": {
+      "conceptSummary": "Differentiate implicitly: $F_x + F_y \\cdot y' = 0 \\Rightarrow y' = -F_x/F_y$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Implicit derivative",
+          "bodyLatex": "$F_x = 2 \\cdot x + 6 \\cdot y$, $F_y = 6 \\cdot x + 2 \\cdot y$, so $y' = -F_x/F_y = \\frac{- x - 3 \\cdot y}{3 \\cdot x + y}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate",
+          "bodyLatex": "At $(1,3)$: $y' = - \\frac{5}{3}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dy/dx = - \\frac{5}{3} at point."
+      }
+    },
+    "unlim-M08-q025": {
+      "conceptSummary": "Differentiate implicitly: $F_x + F_y \\cdot y' = 0 \\Rightarrow y' = -F_x/F_y$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Implicit derivative",
+          "bodyLatex": "$F_x = 2 \\cdot x + 4 \\cdot y$, $F_y = 4 \\cdot x + 2 \\cdot y$, so $y' = -F_x/F_y = \\frac{- x - 2 \\cdot y}{2 \\cdot x + y}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate",
+          "bodyLatex": "At $(2,3)$: $y' = - \\frac{8}{7}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dy/dx = - \\frac{8}{7} at point."
+      }
+    },
+    "unlim-M08-q026": {
+      "conceptSummary": "Differentiate implicitly: $F_x + F_y \\cdot y' = 0 \\Rightarrow y' = -F_x/F_y$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Implicit derivative",
+          "bodyLatex": "$F_x = 2 \\cdot x + 6 \\cdot y$, $F_y = 6 \\cdot x + 2 \\cdot y$, so $y' = -F_x/F_y = \\frac{- x - 3 \\cdot y}{3 \\cdot x + y}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate",
+          "bodyLatex": "At $(1,1)$: $y' = -1$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dy/dx = -1 at point."
+      }
+    },
+    "unlim-M08-q027": {
+      "conceptSummary": "Differentiate implicitly: $F_x + F_y \\cdot y' = 0 \\Rightarrow y' = -F_x/F_y$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Implicit derivative",
+          "bodyLatex": "$F_x = 2 \\cdot x + 8 \\cdot y$, $F_y = 8 \\cdot x + 2 \\cdot y$, so $y' = -F_x/F_y = \\frac{- x - 4 \\cdot y}{4 \\cdot x + y}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate",
+          "bodyLatex": "At $(1,3)$: $y' = - \\frac{13}{7}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dy/dx = - \\frac{13}{7} at point."
+      }
+    },
+    "unlim-M08-q028": {
+      "conceptSummary": "Differentiate implicitly: $F_x + F_y \\cdot y' = 0 \\Rightarrow y' = -F_x/F_y$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Implicit derivative",
+          "bodyLatex": "$F_x = 2 \\cdot x + 4 \\cdot y$, $F_y = 4 \\cdot x + 2 \\cdot y$, so $y' = -F_x/F_y = \\frac{- x - 2 \\cdot y}{2 \\cdot x + y}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate",
+          "bodyLatex": "At $(2,2)$: $y' = -1$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dy/dx = -1 at point."
+      }
+    },
+    "unlim-M08-q029": {
+      "conceptSummary": "Differentiate implicitly: $F_x + F_y \\cdot y' = 0 \\Rightarrow y' = -F_x/F_y$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Implicit derivative",
+          "bodyLatex": "$F_x = 2 \\cdot x + 8 \\cdot y$, $F_y = 8 \\cdot x + 2 \\cdot y$, so $y' = -F_x/F_y = \\frac{- x - 4 \\cdot y}{4 \\cdot x + y}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate",
+          "bodyLatex": "At $(2,2)$: $y' = -1$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dy/dx = -1 at point."
+      }
+    },
+    "unlim-M08-q030": {
+      "conceptSummary": "Differentiate implicitly: $F_x + F_y \\cdot y' = 0 \\Rightarrow y' = -F_x/F_y$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Implicit derivative",
+          "bodyLatex": "$F_x = 2 \\cdot x + 8 \\cdot y$, $F_y = 8 \\cdot x + 2 \\cdot y$, so $y' = -F_x/F_y = \\frac{- x - 4 \\cdot y}{4 \\cdot x + y}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate",
+          "bodyLatex": "At $(1,2)$: $y' = - \\frac{3}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dy/dx = - \\frac{3}{2} at point."
+      }
+    },
+    "unlim-M08-q031": {
+      "conceptSummary": "First-order total differential of $z=xy$ is $dz = y\\,dx + x\\,dy$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the linearisation",
+          "bodyLatex": "$dz = 6\\cdot\\frac{1}{20} + 30\\cdot\\frac{1}{5} = \\frac{63}{10}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dz = y*dx + x*dy = 63/10."
+      }
+    },
+    "unlim-M08-q032": {
+      "conceptSummary": "First-order total differential of $z=xy$ is $dz = y\\,dx + x\\,dy$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the linearisation",
+          "bodyLatex": "$dz = 6\\cdot\\frac{1}{20} + 10\\cdot\\frac{1}{10} = \\frac{13}{10}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dz = y*dx + x*dy = 13/10."
+      }
+    },
+    "unlim-M08-q033": {
+      "conceptSummary": "First-order total differential of $z=xy$ is $dz = y\\,dx + x\\,dy$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the linearisation",
+          "bodyLatex": "$dz = 4\\cdot\\frac{1}{10} + 30\\cdot\\frac{1}{5} = \\frac{32}{5}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dz = y*dx + x*dy = 32/5."
+      }
+    },
+    "unlim-M08-q034": {
+      "conceptSummary": "First-order total differential of $z=xy$ is $dz = y\\,dx + x\\,dy$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the linearisation",
+          "bodyLatex": "$dz = 4\\cdot\\frac{1}{10} + 10\\cdot\\frac{1}{5} = \\frac{12}{5}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dz = y*dx + x*dy = 12/5."
+      }
+    },
+    "unlim-M08-q035": {
+      "conceptSummary": "First-order total differential of $z=xy$ is $dz = y\\,dx + x\\,dy$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the linearisation",
+          "bodyLatex": "$dz = 5\\cdot\\frac{1}{10} + 30\\cdot\\frac{1}{5} = \\frac{13}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dz = y*dx + x*dy = 13/2."
+      }
+    },
+    "unlim-M08-q036": {
+      "conceptSummary": "First-order total differential of $z=xy$ is $dz = y\\,dx + x\\,dy$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the linearisation",
+          "bodyLatex": "$dz = 5\\cdot\\frac{1}{10} + 20\\cdot\\frac{1}{5} = \\frac{9}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dz = y*dx + x*dy = 9/2."
+      }
+    },
+    "unlim-M08-q037": {
+      "conceptSummary": "First-order total differential of $z=xy$ is $dz = y\\,dx + x\\,dy$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the linearisation",
+          "bodyLatex": "$dz = 4\\cdot\\frac{1}{20} + 20\\cdot\\frac{1}{5} = \\frac{21}{5}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dz = y*dx + x*dy = 21/5."
+      }
+    },
+    "unlim-M08-q038": {
+      "conceptSummary": "First-order total differential of $z=xy$ is $dz = y\\,dx + x\\,dy$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the linearisation",
+          "bodyLatex": "$dz = 6\\cdot\\frac{1}{10} + 20\\cdot\\frac{1}{5} = \\frac{23}{5}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dz = y*dx + x*dy = 23/5."
+      }
+    },
+    "unlim-M08-q039": {
+      "conceptSummary": "First-order total differential of $z=xy$ is $dz = y\\,dx + x\\,dy$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the linearisation",
+          "bodyLatex": "$dz = 4\\cdot\\frac{1}{20} + 30\\cdot\\frac{1}{5} = \\frac{31}{5}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dz = y*dx + x*dy = 31/5."
+      }
+    },
+    "unlim-M08-q040": {
+      "conceptSummary": "First-order total differential of $z=xy$ is $dz = y\\,dx + x\\,dy$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the linearisation",
+          "bodyLatex": "$dz = 6\\cdot\\frac{1}{10} + 10\\cdot\\frac{1}{5} = \\frac{13}{5}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dz = y*dx + x*dy = 13/5."
+      }
+    }
+  }
+}

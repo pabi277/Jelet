@@ -1,0 +1,1267 @@
+"""Phase 15 bank verifier: independent answer re-derivation + invariant gate.
+
+This gate reads the emitted artifacts and (a) independently re-derives each
+question's expected answer from its ``stemLatex`` — keyed by the template name in
+``key.sourceRef`` — without importing ``units/*.py`` or ``build_unit``, and
+(b) checks structural invariants. It validates:
+
+  1. Mathematical correctness: for every Cat-I question the keyed option's value
+     equals the independently SymPy-computed answer; for the Cat-II template all
+     four option statements are individually judged against the stem parameters.
+  2. Schema fidelity (docs/03 §2.5 question fields, §2.3 solution fields).
+  3. Every Cat-I option value is a finite real number and all options are distinct;
+     Cat-II option statements are distinct.
+  4. Category-I: exactly one correct letter; Category-II: 1..4 correct letters from
+     the option ids.
+  5. Question IDs globally unique; solutions cover questions exactly 1-to-1.
+  6. maxTwelfths == sum(fullTwelfths); twelfths match category.
+  7. No duplicate stems within a set.
+  8. LaTeX sanity (no broken ``\\cdot<letter>``, balanced ``$``).
+  9. Manifest practiceSets[] consistency (unlimited-unit entries fully checked;
+     curated-practice entries accepted without the unlimited-unit assertions).
+
+Exit code 0 on full pass; 1 on any failure.
+"""
+from __future__ import annotations
+import json
+import os
+import re
+import sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(__file__)))
+OUT_DIR = os.path.join(ROOT, "_data", "practice-sets")
+SOL_DIR = os.path.join(ROOT, "_data", "solutions")
+
+Q_REQUIRED = ["id", "qNumber", "sourceType", "subjectId", "unitId", "category",
+              "fullTwelfths", "negativeTwelfths", "stemLatex", "stemFigure",
+              "options", "key", "difficulty", "tags"]
+OPT_REQUIRED = ["id", "latex", "figure"]
+KEY_REQUIRED = ["status", "correct", "keyTier", "sourceRef"]
+SOL_REQUIRED = ["conceptSummary", "steps", "verification"]
+STEP_REQUIRED = ["stepNumber", "title", "bodyLatex"]
+
+import sympy as sp
+
+
+# --------------------------------------------------------------------------- #
+# LaTeX number / option-value parsing
+# --------------------------------------------------------------------------- #
+def _frac_to_ratio(s: str) -> str:
+    """Replace \\frac{X}{Y} (X/Y may contain nested braces) with (X)/(Y)."""
+    out = []
+    i = 0
+    while i < len(s):
+        if s[i:i + 3] in ("\\fr", "\\dfr") and s[i:].startswith("\\frac"):
+            # find the two {...} groups
+            j = i + 5
+            if s[j] != "{":
+                out.append(s[i]); i += 1; continue
+            def read_group(k):
+                assert s[k] == "{"
+                depth = 0; k += 1; start = k
+                while k < len(s):
+                    if s[k] == "{": depth += 1
+                    elif s[k] == "}":
+                        if depth == 0:
+                            return s[start:k], k + 1
+                        depth -= 1
+                    k += 1
+                return s[start:], k
+            x, j2 = read_group(j)
+            if j2 < len(s) and s[j2] == "{":
+                y, j3 = read_group(j2)
+                out.append("(" + x + ")/(" + y + ")")
+                i = j3
+                continue
+            out.append(s[i]); i += 1; continue
+        out.append(s[i]); i += 1
+    return "".join(out)
+
+
+def _latex_num(s):
+    """Parse a latex number fragment (int, decimal, \\frac, \\sqrt, \\pi) to sympy."""
+    s = s.strip()
+    prev = None
+    while prev != s:
+        prev = s
+        s = _frac_to_ratio(s)
+    s = re.sub(r"\\sqrt\{([^}]*)\}", r"sqrt(\1)", s)
+    s = re.sub(r"\\sqrt([^({ ]*)", r"sqrt(\1)", s)
+    s = s.replace("\\pi", "pi")
+    s = s.replace("\\cdot", "*").replace("\\times", "*")
+    s = re.sub(r"\\operatorname\{(\w+)\}", r"\1", s)
+    s = re.sub(r"\\(?:left|right)", "", s)
+    s = re.sub(r"\\text\{[^}]*\}", "", s)
+    s = s.replace("\\,", "").replace("\\;", "").replace("\\ ", "")
+    s = s.replace("{", "").replace("}", "").replace(" ", "")
+    try:
+        # parse plain integers/decimals as exact Rationals (avoid Float rounding)
+        if re.fullmatch(r"-?\d+(\.\d+)?", s):
+            return sp.Rational(s)
+        return sp.sympify(s)
+    except Exception:
+        return None
+
+
+def _parse_value(latex: str):
+    """Parse a full option latex string (with $...$) to a sympy expression."""
+    return _latex_num(latex.strip().strip("$"))
+
+
+def _finite(v) -> bool:
+    if v is None:
+        return False
+    if v in (sp.zoo, sp.oo, -sp.oo, sp.nan):
+        return False
+    try:
+        return bool(v.is_real and v.is_finite)
+    except (TypeError, AttributeError):
+        return False
+
+
+# Math-mode-only control sequences that are invalid inside \text{...}.
+_TEXT_FORBIDDEN_MACROS = ("\\cdot", "\\times", "\\frac", "\\dfrac", "\\sqrt",
+                          "\\sin", "\\cos", "\\tan", "\\log", "\\ln", "\\pi")
+
+
+def _extract_text_spans(latex: str):
+    """Yield the content of every \text{...} span (brace-balanced, nested ok)."""
+    i = 0
+    while True:
+        j = latex.find("\\text", i)
+        if j == -1:
+            return
+        k = j + len("\\text")
+        # skip whitespace between \text and {
+        while k < len(latex) and latex[k] in " \t":
+            k += 1
+        if k < len(latex) and latex[k] == "{":
+            depth = 0
+            k += 1
+            start = k
+            while k < len(latex):
+                if latex[k] == "{":
+                    depth += 1
+                elif latex[k] == "}":
+                    if depth == 0:
+                        yield latex[start:k]
+                        break
+                    depth -= 1
+                k += 1
+            i = k + 1
+        else:
+            i = k
+
+
+def _check_latex(latex: str, where: str, fails: list):
+    if latex.count("$") % 2 != 0:
+        fails.append(f"{where}: unbalanced $ delimiters")
+    if latex.count("{") != latex.count("}"):
+        fails.append(
+            f"{where}: unbalanced braces '{{' vs '}}' "
+            f"({latex.count('{')} vs {latex.count('}')}) in {latex!r}"
+        )
+    if re.search(r"\\cdot[A-Za-z]", latex):
+        fails.append(f"{where}: broken '\\cdot<letter>' macro in {latex!r}")
+    # Reject math-mode-only macros used inside \text{...} (KaTeX parse error).
+    for span in _extract_text_spans(latex):
+        for macro in _TEXT_FORBIDDEN_MACROS:
+            if macro in span:
+                fails.append(
+                    f"{where}: math-mode macro {macro!r} inside \\text{{...}} "
+                    f"in {latex!r}"
+                )
+                break
+
+
+def _match_option(options, expected):
+    """Return the option id whose parsed value equals `expected` (sympy)."""
+    for o in options:
+        v = _parse_value(o["latex"])
+        if v is not None and sp.simplify(expected - v) == 0:
+            return o["id"]
+    return None
+
+
+# --------------------------------------------------------------------------- #
+# Template re-derivation engine (independent of units/*.py and build_unit)
+# Each spec: params = {name: regex}, compute = lambda p -> expected sympy value.
+# --------------------------------------------------------------------------- #
+SPECS = {
+    # E07
+    "inverting_gain": {
+        "params": {"R1": r"R_1=(\d+)", "Rf": r"R_f=(\d+)"},
+        "compute": lambda p: -p["Rf"] / p["R1"],
+    },
+    "non_inverting_gain": {
+        "params": {"R1": r"R_1=(\d+)", "Rf": r"R_f=(\d+)"},
+        "compute": lambda p: 1 + p["Rf"] / p["R1"],
+    },
+    "virtual_ground_vo": {
+        "params": {"R1": r"R_1=(\d+)", "Rf": r"R_f=(\d+)", "Vin": r"in\}\}=(\d+)"},
+        "compute": lambda p: -p["Rf"] * p["Vin"] / p["R1"],
+    },
+    "cmrr_db": {
+        "params": {"Ad": r"A_d=(\d+)", "Ac": r"A_c=(\d+)"},
+        "compute": lambda p: 20 * sp.log(p["Ad"] / p["Ac"], 10),
+    },
+    # P12
+    "plane_mirror_distance": {
+        "params": {"d": r"placed \$(\d+)"},
+        "compute": lambda p: 2 * p["d"],
+    },
+    "inclined_mirrors": {
+        "params": {"theta": r"theta = (\d+)"},
+        "compute": lambda p: sp.Integer(360) // p["theta"] - 1,
+    },
+    "spherical_mirror_v": {
+        "params": {"f": r"f=(\d+)", "u": r"u=(\d+)"},
+        "compute": lambda p: p["u"] * p["f"] / (p["u"] - p["f"]),
+    },
+    "spherical_mirror_mag": {
+        "params": {"f": r"f=(\d+)", "u": r"u=(\d+)"},
+        "compute": lambda p: p["f"] / (p["u"] - p["f"]),
+    },
+    # C07
+    "hardness_caco3": {
+        "params": {"ca": r"Ca\}\^\{2\+\}\s*=\s*(\d+)",
+                   "mg": r"Mg\}\^\{2\+\}\s*=\s*([\d.]+)"},
+        "compute": lambda p: p["ca"] * 50 * 2 / 40 + p["mg"] * 50 * 2 / sp.Rational(243, 10),
+    },
+    "temporary_hardness": {
+        "params": {"H": r"total hardness \$(\d+)", "P": r"permanent hardness \$(\d+)"},
+        "compute": lambda p: p["H"] - p["P"],
+    },
+    "chlorination_dose": {
+        "params": {"D": r"demand \$(\d+)", "R": r"residual of \$(\d+)"},
+        "compute": lambda p: p["D"] + p["R"],
+    },
+    "edta_hardness": {
+        "params": {"V": r"required \$(\d+)"},
+        "compute": lambda p: p["V"] * sp.Rational(1, 100) * 100000 / 100,
+    },
+    # M08
+    "euler_homogeneous": {
+        "params": {"a": r"(?:(\d+)\s*\\cdot\s*)?x\s*\\cdot\s*y",
+                   "x0": r"\(x,y\)=\((\d+)", "y0": r"\(x,y\)=\(\d+,(\d+)"},
+        "compute": lambda p: 2 * (p["x0"] ** 2 + p["a"] * p["x0"] * p["y0"] + p["y0"] ** 2),
+    },
+    "first_partial": {
+        "params": {"a": r"(?:(\d+)\s*\\cdot\s*)?x\s*\\cdot\s*y",
+                   "b": r"\\cdot y\s*\+\s*(\d+)",
+                   "x0": r"at \$\((\d+)", "y0": r"at \$\(\d+,(\d+)\)"},
+        "compute": lambda p: 3 * p["x0"] ** 2 * p["y0"] ** 2 + p["a"] * p["y0"],
+    },
+    "implicit_diff": {
+        "params": {"coeff": r"(?:(\d+)\s*\\cdot\s*)?x\s*\\cdot\s*y",
+                   "x0": r"at \$\((\d+)", "y0": r"at \$\(\d+,(\d+)\)"},
+        "compute": lambda p: -(p["x0"] + (p["coeff"] / 2) * p["y0"]) / (p["y0"] + (p["coeff"] / 2) * p["x0"]),
+    },
+    "total_differential": {
+        "params": {"x": r"\$x=(\d+)", "y": r"\$y=(\d+)",
+                   "dx": r"Delta x=([^$]+)", "dy": r"Delta y=([^$]+)"},
+        "compute": lambda p: p["y"] * p["dx"] + p["x"] * p["dy"],
+    },
+    # C06
+    "ellingham_stability": {
+        "params": {"dGA": r"A-oxide is \$(-?\d+)", "dGB": r"B-oxide is \$(-?\d+)"},
+        "compute": lambda p: min(p["dGA"], p["dGB"]),
+    },
+    "calcination_cao": {
+        "params": {"m": r"From \$(\d+)"},
+        "compute": lambda p: p["m"] * 56 / 100,
+    },
+    "blister_copper": {
+        "params": {"x": r"From \$(\d+)"},
+        "compute": lambda p: 2 * p["x"],
+    },
+    "cyanidation": {
+        "params": {"x": r"leach \$(\d+)"},
+        "compute": lambda p: 2 * p["x"],
+    },
+    # P09
+    "linear_expansion": {
+        "params": {"p": r"alpha = (\d+)", "L0": r"L_0=(\d+)", "dT": r"Delta T=(\d+)"},
+        "compute": lambda p: sp.Rational(p["p"], 10**6) * p["L0"] * p["dT"],
+    },
+    "area_expansion": {
+        "params": {"p": r"alpha = (\d+)", "A0": r"A_0=(\d+)", "dT": r"Delta T=(\d+)"},
+        "compute": lambda p: 2 * sp.Rational(p["p"], 10**6) * p["A0"] * p["dT"],
+    },
+    "volume_expansion": {
+        "params": {"p": r"alpha = (\d+)", "V0": r"V_0=(\d+)", "dT": r"Delta T=(\d+)"},
+        "compute": lambda p: 3 * sp.Rational(p["p"], 10**6) * p["V0"] * p["dT"],
+    },
+    "pendulum_error": {
+        "params": {"p": r"alpha = (\d+)", "dT": r"Delta T=(\d+)"},
+        "compute": lambda p: sp.Rational(p["p"], 10**6) * p["dT"] / 2,
+    },
+    # P10
+    "stefan_boltzmann": {
+        "params": {"A": r"A=(\d+)", "T": r"T=(\d+)", "e": r"e=([^$]+)"},
+        "compute": lambda p: p["e"] * sp.Rational(567, 10**10) * p["A"] * p["T"] ** 4,
+    },
+    "newton_cooling": {
+        "params": {"T0": r"initially \$(\d+)", "t": r"t=(\d+)"},
+        "compute": lambda p: p["T0"] * sp.Rational(1, 2) ** (p["t"] // 10),
+    },
+    "conduction_rate": {
+        "params": {"A": r"A=(\d+)", "dT": r"Delta T=(\d+)", "dL": r"L=(\d+)"},
+        "compute": lambda p: 8 * p["A"] * p["dT"] / p["dL"],
+    },
+    "compound_bar": {
+        "params": {"k1": r"k_1=(\d+)", "L1": r"L_1=(\d+)",
+                   "k2": r"k_2=(\d+)", "L2": r"L_2=(\d+)"},
+        "compute": lambda p: (lambda h1, h2: h1 * h2 / (h1 + h2))(
+            p["k1"] * 60 / p["L1"], p["k2"] * 60 / p["L2"]),
+    },
+    # M01
+    "matrix_determinant": {
+        "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)",
+                   "c": r"\$c=(\d+)", "d": r"\$d=(\d+)"},
+        "compute": lambda p: p["a"] * p["d"] - p["b"] * p["c"],
+    },
+    "matrix_product_entry": {
+        "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)", "c": r"\$c=(\d+)", "d": r"\$d=(\d+)",
+                   "e": r"\$e=(\d+)", "f": r"\$f=(\d+)", "g": r"\$g=(\d+)", "h": r"\$h=(\d+)"},
+        "compute": lambda p: p["a"] * p["e"] + p["b"] * p["g"],
+    },
+    "matrix_inverse_element": {
+        "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)", "c": r"\$c=(\d+)", "d": r"\$d=(\d+)"},
+        "compute": lambda p: p["d"] / (p["a"] * p["d"] - p["b"] * p["c"]),
+    },
+    "matrix_adjugate_element": {
+        "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)", "c": r"\$c=(\d+)", "d": r"\$d=(\d+)"},
+        "compute": lambda p: -p["b"],
+    },
+    # M02
+    "det_3x3": {
+        "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)", "c": r"\$c=(\d+)", "d": r"\$d=(\d+)",
+                   "e": r"\$e=(\d+)", "f": r"\$f=(\d+)", "g": r"\$g=(\d+)", "h": r"\$h=(\d+)", "i": r"\$i=(\d+)"},
+        "compute": lambda p: (p["a"] * (p["e"] * p["i"] - p["f"] * p["h"])
+                             - p["b"] * (p["d"] * p["i"] - p["f"] * p["g"])
+                             + p["c"] * (p["d"] * p["h"] - p["e"] * p["g"])),
+    },
+    "cofactor_minor": {
+        "params": {"e": r"\$e=(\d+)", "f": r"\$f=(\d+)", "h": r"\$h=(\d+)", "i": r"\$i=(\d+)"},
+        "compute": lambda p: p["e"] * p["i"] - p["f"] * p["h"],
+    },
+    "cramers_x": {
+        "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)", "c": r"\$c=(\d+)", "d": r"\$d=(\d+)",
+                   "e": r"\$e=(\d+)", "f": r"\$f=(\d+)"},
+        "compute": lambda p: (p["e"] * p["d"] - p["b"] * p["f"]) / (p["a"] * p["d"] - p["b"] * p["c"]),
+    },
+    "det_scale": {
+        "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)", "c": r"\$c=(\d+)", "d": r"\$d=(\d+)", "k": r"\$k=(\d+)"},
+        "compute": lambda p: (p["k"] ** 2) * (p["a"] * p["d"] - p["b"] * p["c"]),
+    },
+    # M03
+    "complex_modulus": {
+        "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)"},
+        "compute": lambda p: sp.sqrt(p["a"] ** 2 + p["b"] ** 2),
+    },
+    "complex_multiply_real": {
+        "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)", "c": r"\$c=(\d+)", "d": r"\$d=(\d+)"},
+        "compute": lambda p: p["a"] * p["c"] - p["b"] * p["d"],
+    },
+    "complex_divide_real": {
+        "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)", "c": r"\$c=(\d+)", "d": r"\$d=(\d+)"},
+        "compute": lambda p: (p["a"] * p["c"] + p["b"] * p["d"]) / (p["c"] ** 2 + p["d"] ** 2),
+    },
+    "complex_square_real": {
+        "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)"},
+        "compute": lambda p: p["a"] ** 2 - p["b"] ** 2,
+    },
+    # M04
+    "coord_distance": {
+        "params": {"x1": r"\$x_1=(\d+)", "y1": r"\$y_1=(\d+)", "x2": r"\$x_2=(\d+)", "y2": r"\$y_2=(\d+)"},
+        "compute": lambda p: sp.sqrt((p["x2"] - p["x1"]) ** 2 + (p["y2"] - p["y1"]) ** 2),
+    },
+    "coord_slope": {
+        "params": {"x1": r"\$x_1=(\d+)", "y1": r"\$y_1=(\d+)", "x2": r"\$x_2=(\d+)", "y2": r"\$y_2=(\d+)"},
+        "compute": lambda p: (p["y2"] - p["y1"]) / (p["x2"] - p["x1"]),
+    },
+    "coord_y_intercept": {
+        "params": {"m": r"\$m=(\d+)", "x0": r"\$x_0=(\d+)", "y0": r"\$y_0=(\d+)"},
+        "compute": lambda p: p["y0"] - p["m"] * p["x0"],
+    },
+    "coord_line_at_x": {
+        "params": {"x1": r"\$x_1=(\d+)", "y1": r"\$y_1=(\d+)", "x2": r"\$x_2=(\d+)",
+                   "y2": r"\$y_2=(\d+)", "x0": r"\$x_0=(\d+)"},
+        "compute": lambda p: p["y1"] + ((p["y2"] - p["y1"]) / (p["x2"] - p["x1"])) * (p["x0"] - p["x1"]),
+    },
+    # M05
+    "vector_dot": {
+        "params": {"a1": r"\$a_1=(\d+)", "a2": r"\$a_2=(\d+)", "b1": r"\$b_1=(\d+)", "b2": r"\$b_2=(\d+)"},
+        "compute": lambda p: p["a1"] * p["b1"] + p["a2"] * p["b2"],
+    },
+    "vector_cross_mag": {
+        "params": {"a1": r"\$a_1=(\d+)", "a2": r"\$a_2=(\d+)", "b1": r"\$b_1=(\d+)", "b2": r"\$b_2=(\d+)"},
+        "compute": lambda p: sp.Abs(p["a1"] * p["b2"] - p["a2"] * p["b1"]),
+    },
+    "vector_magnitude": {
+        "params": {"a1": r"\$a_1=(\d+)", "a2": r"\$a_2=(\d+)"},
+        "compute": lambda p: sp.sqrt(p["a1"] ** 2 + p["a2"] ** 2),
+    },
+    "vector_projection": {
+        "params": {"a1": r"\$a_1=(\d+)", "a2": r"\$a_2=(\d+)", "b1": r"\$b_1=(\d+)", "b2": r"\$b_2=(\d+)"},
+        "compute": lambda p: (p["a1"] * p["b1"] + p["a2"] * p["b2"]) / sp.sqrt(p["b1"] ** 2 + p["b2"] ** 2),
+    },
+    # M06
+    "derivative_value": {
+        "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)", "c": r"\$c=(\d+)", "x0": r"\$x_0=(\d+)"},
+        "compute": lambda p: 2 * p["a"] * p["x0"] + p["b"],
+    },
+    "second_derivative": {
+        "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)", "c": r"\$c=(\d+)", "x0": r"\$x_0=(\d+)"},
+        "compute": lambda p: 6 * p["a"] * p["x0"] + 2 * p["b"],
+    },
+    "tangent_slope": {
+        "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)", "x0": r"\$x_0=(\d+)"},
+        "compute": lambda p: 2 * p["a"] * p["x0"] + p["b"],
+    },
+    "limit_value": {
+        "params": {"a": r"\$a=(\d+)"},
+        "compute": lambda p: 2 * p["a"],
+    },
+    # M07
+    "max_value": {
+        "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)"},
+        "compute": lambda p: p["b"] ** 2 / (4 * p["a"]),
+    },
+    "rate_of_change": {
+        "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)", "x0": r"\$x_0=(\d+)"},
+        "compute": lambda p: 2 * p["a"] * p["x0"] + p["b"],
+    },
+    "minimizer_x": {
+        "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)"},
+        "compute": lambda p: -sp.Rational(p["b"], 2 * p["a"]),
+    },
+    "normal_slope": {
+        "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)", "x0": r"\$x_0=(\d+)"},
+        "compute": lambda p: -1 / (2 * p["a"] * p["x0"] + p["b"]),
+    },
+    # M09
+    "integral_linear": {
+        "params": {"a": r"\$a=(\d+)", "x0": r"\$x_0=(\d+)"},
+        "compute": lambda p: p["a"] * p["x0"] ** 2 / 2,
+    },
+    "integral_constant": {
+        "params": {"a": r"\$a=(\d+)", "x0": r"\$x_0=(\d+)"},
+        "compute": lambda p: p["a"] * p["x0"],
+    },
+    "integral_quadratic": {
+        "params": {"a": r"\$a=(\d+)", "x0": r"\$x_0=(\d+)"},
+        "compute": lambda p: p["a"] * p["x0"] ** 3 / 3,
+    },
+    "integral_between": {
+        "params": {"a": r"\$a=(\d+)", "x1": r"\$x_1=(\d+)", "x2": r"\$x_2=(\d+)"},
+        "compute": lambda p: p["a"] / 2 * (p["x2"] ** 2 - p["x1"] ** 2),
+    },
+    # M10
+    "ode_constant_slope": {
+        "params": {"k": r"\$k=(\d+)", "x0": r"\$x_0=(\d+)", "y0": r"\$y_0=(\d+)"},
+        "compute": lambda p: p["k"] * p["x0"] + p["y0"],
+    },
+    "ode_linear_forcing": {
+        "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)", "x0": r"\$x_0=(\d+)", "y0": r"\$y_0=(\d+)"},
+        "compute": lambda p: p["a"] * p["x0"] ** 2 / 2 + p["b"] * p["x0"] + p["y0"],
+    },
+    "ode_cubic_forcing": {
+        "params": {"a": r"\$a=(\d+)", "x0": r"\$x_0=(\d+)", "y0": r"\$y_0=(\d+)"},
+        "compute": lambda p: p["a"] * p["x0"] ** 3 / 3 + p["y0"],
+    },
+    "ode_decay_poly": {
+        "params": {"a": r"\$a=(\d+)", "x0": r"\$x_0=(\d+)", "y0": r"\$y_0=(\d+)"},
+        "compute": lambda p: p["y0"] - p["a"] * p["x0"] ** 2 / 2,
+    },
+    # M11
+    "prob_complement": {
+        "params": {"a": r"\$a=(\d+)", "n": r"\$n=(\d+)"},
+        "compute": lambda p: sp.Rational(p["n"] - p["a"], p["n"]),
+    },
+    "prob_combination": {
+        "params": {"n": r"\$n=(\d+)", "r": r"\$r=(\d+)"},
+        "compute": lambda p: sp.binomial(p["n"], p["r"]),
+    },
+    "prob_and": {
+        "params": {"a": r"\$a=(\d+)", "n": r"\$n=(\d+)", "b": r"\$b=(\d+)", "m": r"\$m=(\d+)"},
+        "compute": lambda p: sp.Rational(p["a"], p["n"]) * sp.Rational(p["b"], p["m"]),
+    },
+    "prob_or": {
+        "params": {"a": r"\$a=(\d+)", "n": r"\$n=(\d+)", "b": r"\$b=(\d+)", "m": r"\$m=(\d+)"},
+        "compute": lambda p: (sp.Rational(p["a"], p["n"]) + sp.Rational(p["b"], p["m"])
+                              - sp.Rational(p["a"], p["n"]) * sp.Rational(p["b"], p["m"])),
+    },
+    # P01
+    "unit_km_to_m": {
+        "params": {"n": r"\$n=(\d+)"},
+        "compute": lambda p: p["n"] * 1000,
+    },
+    "unit_g_to_kg": {
+        "params": {"n": r"\$n=(\d+)"},
+        "compute": lambda p: sp.Rational(p["n"], 1000),
+    },
+    "unit_speed_ms": {
+        "params": {"n": r"\$n=(\d+)"},
+        "compute": lambda p: sp.Rational(p["n"] * 5, 18),
+    },
+    "unit_density": {
+        "params": {"m": r"\$m=(\d+)", "V": r"\$V=(\d+)"},
+        "compute": lambda p: sp.Rational(p["m"], p["V"]),
+    },
+    # P02
+    "kinematics_final_velocity": {
+        "params": {"u": r"\$u=(\d+)", "a": r"\$a=(\d+)", "t": r"\$t=(\d+)"},
+        "compute": lambda p: p["u"] + p["a"] * p["t"],
+    },
+    "kinematics_displacement": {
+        "params": {"u": r"\$u=(\d+)", "a": r"\$a=(\d+)", "t": r"\$t=(\d+)"},
+        "compute": lambda p: p["u"] * p["t"] + p["a"] * p["t"] ** 2 / 2,
+    },
+    "kinematics_acceleration": {
+        "params": {"v": r"\$v=(\d+)", "u": r"\$u=(\d+)", "t": r"\$t=(\d+)"},
+        "compute": lambda p: (p["v"] - p["u"]) / p["t"],
+    },
+    "kinematics_avg_velocity": {
+        "params": {"u": r"\$u=(\d+)", "v": r"\$v=(\d+)"},
+        "compute": lambda p: (p["u"] + p["v"]) / 2,
+    },
+    # P03
+    "lnm_net_force": {
+        "params": {"m": r"\$m=(\d+)", "a": r"\$a=(\d+)"},
+        "compute": lambda p: p["m"] * p["a"],
+    },
+    "lnm_acceleration": {
+        "params": {"F": r"\$F=(\d+)", "m": r"\$m=(\d+)"},
+        "compute": lambda p: p["F"] / p["m"],
+    },
+    "lnm_weight": {
+        "params": {"m": r"\$m=(\d+)"},
+        "compute": lambda p: p["m"] * 10,
+    },
+    "lnm_friction": {
+        "params": {"mu": r"\\mu=([\d.]+)", "m": r"\$m=(\d+)"},
+        "compute": lambda p: p["mu"] * p["m"] * 10,
+    },
+    # P04
+    "wpe_work": {
+        "params": {"F": r"\$F=(\d+)", "d": r"\$d=(\d+)"},
+        "compute": lambda p: p["F"] * p["d"],
+    },
+    "wpe_kinetic": {
+        "params": {"m": r"\$m=(\d+)", "v": r"\$v=(\d+)"},
+        "compute": lambda p: p["m"] * p["v"] ** 2 / 2,
+    },
+    "wpe_power": {
+        "params": {"W": r"\$W=(\d+)", "t": r"\$t=(\d+)"},
+        "compute": lambda p: p["W"] / p["t"],
+    },
+    "wpe_potential": {
+        "params": {"m": r"\$m=(\d+)", "h": r"\$h=(\d+)"},
+        "compute": lambda p: p["m"] * 10 * p["h"],
+    },
+    # P05
+    "grav_force": {
+        "params": {"GM": r"\$GM=(\d+)", "m": r"\$m=(\d+)", "r": r"\$r=(\d+)"},
+        "compute": lambda p: sp.Rational(p["GM"] * p["m"], p["r"] ** 2),
+    },
+    "grav_accel": {
+        "params": {"GM": r"\$GM=(\d+)", "r": r"\$r=(\d+)"},
+        "compute": lambda p: sp.Rational(p["GM"], p["r"] ** 2),
+    },
+    "grav_escape": {
+        "params": {"GM": r"\$GM=(\d+)", "r": r"\$r=(\d+)"},
+        "compute": lambda p: sp.sqrt(2 * p["GM"] / p["r"]),
+    },
+    "grav_period": {
+        "params": {"GM": r"\$GM=(\d+)", "r": r"\$r=(\d+)"},
+        "compute": lambda p: 2 * sp.pi * sp.sqrt(p["r"] ** 3 / p["GM"]),
+    },
+    # P06
+    "elas_hooke_force": {
+        "params": {"Y": r"\$Y=(\d+)", "A": r"\$A=(\d+)", "L0": r"\$L_0=(\d+)", "delta": r"\\Delta L=(\d+)"},
+        "compute": lambda p: sp.Rational(p["Y"] * p["A"] * p["delta"], p["L0"]),
+    },
+    "elas_young": {
+        "params": {"F": r"\$F=(\d+)", "L0": r"\$L_0=(\d+)", "A": r"\$A=(\d+)", "delta": r"\\Delta L=(\d+)"},
+        "compute": lambda p: sp.Rational(p["F"] * p["L0"], p["A"] * p["delta"]),
+    },
+    "elas_stress": {
+        "params": {"F": r"\$F=(\d+)", "A": r"\$A=(\d+)"},
+        "compute": lambda p: sp.Rational(p["F"], p["A"]),
+    },
+    "elas_strain": {
+        "params": {"L0": r"\$L_0=(\d+)", "delta": r"\\Delta L=(\d+)"},
+        "compute": lambda p: sp.Rational(p["delta"], p["L0"]),
+    },
+    # P07
+    "sft_bubble_pressure": {
+        "params": {"T": r"\$T=(\d+)", "r": r"\$r=(\d+)"},
+        "compute": lambda p: sp.Rational(4 * p["T"], p["r"]),
+    },
+    "sft_droplet_pressure": {
+        "params": {"T": r"\$T=(\d+)", "r": r"\$r=(\d+)"},
+        "compute": lambda p: sp.Rational(2 * p["T"], p["r"]),
+    },
+    "sft_capillary_rise": {
+        "params": {"T": r"\$T=(\d+)", "r": r"\$r=(\d+)", "rho": r"\\rho=(\d+)"},
+        "compute": lambda p: sp.Rational(2 * p["T"], p["rho"] * 10 * p["r"]),
+    },
+    "sft_surface_energy": {
+        "params": {"T": r"\$T=(\d+)", "A": r"\$A=(\d+)"},
+        "compute": lambda p: p["T"] * p["A"],
+    },
+    # P08
+    "flu_upthrust": {
+        "params": {"rho": r"\\rho=(\d+)", "V": r"\$V=(\d+)"},
+        "compute": lambda p: p["rho"] * p["V"] * 10,
+    },
+    "flu_pressure": {
+        "params": {"F": r"\$F=(\d+)", "A": r"\$A=(\d+)"},
+        "compute": lambda p: sp.Rational(p["F"], p["A"]),
+    },
+    "flu_hydraulic": {
+        "params": {"F1": r"\$F_1=(\d+)", "A1": r"\$A_1=(\d+)", "A2": r"\$A_2=(\d+)"},
+        "compute": lambda p: sp.Rational(p["F1"] * p["A2"], p["A1"]),
+    },
+    "flu_bernoulli_speed": {
+        "params": {"h": r"\$h=(\d+)"},
+        "compute": lambda p: sp.sqrt(2 * 10 * p["h"]),
+    },
+    # P11
+    "thermo_heat": {
+        "params": {"m": r"\$m=(\d+)", "c": r"\$c=(\d+)", "dT": r"\\Delta T=(\d+)"},
+        "compute": lambda p: p["m"] * p["c"] * p["dT"],
+    },
+    "thermo_internal": {
+        "params": {"n": r"\$n=(\d+)", "Cv": r"\$C_v=(\d+)", "dT": r"\\Delta T=(\d+)"},
+        "compute": lambda p: p["n"] * p["Cv"] * p["dT"],
+    },
+    "thermo_work_isobaric": {
+        "params": {"P": r"\$P=(\d+)", "dV": r"\\Delta V=(\d+)"},
+        "compute": lambda p: p["P"] * p["dV"],
+    },
+    "thermo_mayer": {
+        "params": {"Cv": r"\$C_v=(\d+)"},
+        "compute": lambda p: p["Cv"] + sp.Rational(8314, 1000),
+    },
+    # P13
+    "refr_snell_index": {
+        "params": {"si": r"\\sin i=([^$]+)", "sr": r"\\sin r=([^$]+)"},
+        "compute": lambda p: p["si"] / p["sr"],
+    },
+    "refr_speed": {
+        "params": {"n": r"\$n=(\d+)"},
+        "compute": lambda p: sp.Rational(3, p["n"]),
+    },
+    "refr_critical": {
+        "params": {"n": r"\$n=(\d+)"},
+        "compute": lambda p: sp.asin(sp.Rational(1, p["n"])),
+    },
+    "refr_index_speed": {
+        "params": {"v": r"\$v=([^$]+)"},
+        "compute": lambda p: sp.Rational(3, 1) * 10**8 / p["v"],
+    },
+    # P14
+    "lens_image_distance": {
+        "params": {"u": r"\$u=(-?\d+)", "f": r"\$f=(\d+)"},
+        "compute": lambda p: 1 / (sp.Rational(1, p["f"]) + sp.Rational(1, p["u"])),
+    },
+    "lens_power": {
+        "params": {"f": r"\$f=(\d+)"},
+        "compute": lambda p: sp.Rational(100, p["f"]),
+    },
+    "lens_maker": {
+        "params": {"n": r"\$n=([^$]+)", "R1": r"\$R_1=(\d+)", "R2": r"\$R_2=(-?\d+)"},
+        "compute": lambda p: 1 / ((p["n"] - 1) * (sp.Rational(1, p["R1"]) - sp.Rational(1, p["R2"]))),
+    },
+    "lens_magnification": {
+        "params": {"f": r"\$f=(\d+)", "u": r"\$u=(-?\d+)"},
+        "compute": lambda p: (1 / (sp.Rational(1, p["f"]) + sp.Rational(1, p["u"]))) / p["u"],
+    },
+    # P15
+    "photo_photon_energy": {
+        "params": {"h": r"\$h=(\d+)", "nu": r"\\nu=(\d+)"},
+        "compute": lambda p: p["h"] * p["nu"],
+    },
+    "photo_kinetic": {
+        "params": {"h": r"\$h=(\d+)", "nu": r"\\nu=(\d+)", "phi": r"\\phi_0=(\d+)"},
+        "compute": lambda p: p["h"] * p["nu"] - p["phi"],
+    },
+    "photo_stopping": {
+        "params": {"h": r"\$h=(\d+)", "nu": r"\\nu=(\d+)", "phi": r"\\phi_0=(\d+)"},
+        "compute": lambda p: p["h"] * p["nu"] - p["phi"],
+    },
+    "photo_threshold": {
+        "params": {"phi": r"\\phi_0=(\d+)", "h": r"\$h=(\d+)"},
+        "compute": lambda p: sp.Rational(p["phi"], p["h"]),
+    },
+    # C01
+    "atom_debroglie": {
+        "params": {"h": r"\$h=(\d+)", "p": r"\$p=(\d+)"},
+        "compute": lambda p: sp.Rational(p["h"], p["p"]),
+    },
+    "atom_bohr_radius": {
+        "params": {"a0": r"\$a_0=(\d+)", "n": r"\$n=(\d+)"},
+        "compute": lambda p: p["n"] ** 2 * p["a0"],
+    },
+    "atom_orbital_energy": {
+        "params": {"n": r"\$n=(\d+)"},
+        "compute": lambda p: -sp.Rational(136, 10) / p["n"] ** 2,
+    },
+    "atom_shell_electrons": {
+        "params": {"n": r"\$n=(\d+)"},
+        "compute": lambda p: 2 * p["n"] ** 2,
+    },
+    # C02
+    "bond_bond_order": {
+        "params": {"bo": r"\$(\d+)\$ bonding electrons", "an": r"\$(\d+)\$ antibonding electrons"},
+        "compute": lambda p: sp.Rational(p["bo"] - p["an"], 2),
+    },
+    "bond_formal_charge": {
+        "params": {"val": r"valence electrons \$V=(\d+)", "lone": r"lone-pair electrons \$N=(\d+)", "bonds": r"\$B=(\d+)\$ bonding electrons"},
+        "compute": lambda p: p["val"] - p["lone"] - sp.Rational(p["bonds"], 2),
+    },
+    "bond_electrons": {
+        "params": {"bonds": r"\$B=(\d+)\$ covalent bonds"},
+        "compute": lambda p: 2 * p["bonds"],
+    },
+    "bond_octet": {
+        "params": {"val": r"\$V=(\d+)\$ valence electrons"},
+        "compute": lambda p: 8 - p["val"],
+    },
+    # C03
+    "acid_molarity": {
+        "params": {"mol": r"contains \$n=(\d+)\$ moles", "V": r"in \$V=(\d+)"},
+        "compute": lambda p: sp.Rational(p["mol"], p["V"]),
+    },
+    "acid_normality": {
+        "params": {"eq": r"contains \$E=(\d+)\$ equivalents", "V": r"in \$V=(\d+)"},
+        "compute": lambda p: sp.Rational(p["eq"], p["V"]),
+    },
+    "acid_moles_mass": {
+        "params": {"mass": r"mass \$m=(\d+)", "MM": r"molar mass \$M=(\d+)"},
+        "compute": lambda p: sp.Rational(p["mass"], p["MM"]),
+    },
+    "acid_ph": {
+        "params": {"k": r"10\^\{-(\d+)\}"},
+        "compute": lambda p: sp.Integer(p["k"]),
+    },
+    # C04
+    "redox_oxnum": {
+        "params": {"total": r"is \$(\S+)\$", "known": r"sum to \$(\S+)\$", "n": r"\$n=(\d+)\$ atoms"},
+        "compute": lambda p: (p["total"] - p["known"]) / p["n"],
+    },
+    "redox_faraday": {
+        "params": {"Z": r"\$Z=([^$]+)", "I": r"\$I=(\d+)", "t": r"\$t=(\d+)"},
+        "compute": lambda p: p["Z"] * p["I"] * p["t"],
+    },
+    "redox_eqweight": {
+        "params": {"MM": r"molar mass \$M=(\d+)", "nf": r"-factor \$n=(\d+)"},
+        "compute": lambda p: sp.Rational(p["MM"], p["nf"]),
+    },
+    "redox_charge": {
+        "params": {"I": r"\$I=(\d+)", "t": r"\$t=(\d+)"},
+        "compute": lambda p: p["I"] * p["t"],
+    },
+    # C05
+    "equil_kc": {
+        "params": {"ca": r"\[A\]=([^$]+)", "cb": r"\[B\]=([^$]+)", "a": r"\$a=(\d+)", "b": r"\$b=(\d+)"},
+        "compute": lambda p: p["cb"] ** p["b"] / p["ca"] ** p["a"],
+    },
+    "equil_alpha": {
+        "params": {"C": r"\$C=(\d+)", "Kc": r"\$K_c=([^$]+)"},
+        "compute": lambda p: (-p["Kc"] + sp.sqrt(p["Kc"] ** 2 + 4 * p["C"] * p["Kc"])) / (2 * p["C"]),
+    },
+    "equil_quotient": {
+        "params": {"p": r"\$P=([^$]+)\$", "q": r"\$R=([^$]+)\$"},
+        "compute": lambda p: p["p"] / p["q"],
+    },
+    "equil_kp_kc": {
+        "params": {"Kc": r"\$K_c=([^$]+)", "RT": r"\$RT=(\d+)", "dn": r"\\Delta n=(\d+)"},
+        "compute": lambda p: p["Kc"] * p["RT"] ** p["dn"],
+    },
+    # C08
+    "org_dou": {
+        "params": {"C": r"C_\{?(\d+)\}?", "H": r"H_\{?(\d+)\}?"},
+        "compute": lambda p: sp.Rational(2 * p["C"] + 2 - p["H"], 2),
+    },
+    "org_alkane_h": {
+        "params": {"n": r"\$n=(\d+)\$ carbon"},
+        "compute": lambda p: 2 * p["n"] + 2,
+    },
+    "org_combustion_co2": {
+        "params": {"n": r"\$n=(\d+)\$ carbon", "molecules": r"\$m=(\d+)\$ molecules"},
+        "compute": lambda p: p["n"] * p["molecules"],
+    },
+    "org_molar_mass": {
+        "params": {"C": r"C_\{?(\d+)\}?", "H": r"H_\{?(\d+)\}?", "O": r"O(?:_\{?(\d+)\}?)?(?=\$)"},
+        "compute": lambda p: 12 * p["C"] + p["H"] + 16 * p["O"],
+    },
+    # E01
+    "elec_ohms_law": {
+        "params": {"R": r"\$R=(\d+)", "I": r"\$I=(\d+)"},
+        "compute": lambda p: p["I"] * p["R"],
+    },
+    "elec_series_r": {
+        "params": {"R1": r"\$R_1=(\d+)", "R2": r"\$R_2=(\d+)"},
+        "compute": lambda p: p["R1"] + p["R2"],
+    },
+    "elec_parallel_r": {
+        "params": {"R1": r"\$R_1=(\d+)", "R2": r"\$R_2=(\d+)"},
+        "compute": lambda p: 1 / (sp.Rational(1, p["R1"]) + sp.Rational(1, p["R2"])),
+    },
+    "elec_wheatstone": {
+        "params": {"R1": r"\$R_1=(\d+)", "R2": r"\$R_2=(\d+)", "R3": r"\$R_3=(\d+)"},
+        "compute": lambda p: sp.Rational(p["R2"] * p["R3"], p["R1"]),
+    },
+    # E02
+    "xfmr_ratio": {
+        "params": {"N1": r"\$N_1=(\d+)", "N2": r"\$N_2=(\d+)"},
+        "compute": lambda p: sp.Rational(p["N2"], p["N1"]),
+    },
+    "xfmr_v2": {
+        "params": {"V1": r"\$V_1=(\d+)", "N1": r"\$N_1=(\d+)", "N2": r"\$N_2=(\d+)"},
+        "compute": lambda p: sp.Rational(p["V1"] * p["N2"], p["N1"]),
+    },
+    "xfmr_current_ratio": {
+        "params": {"I1": r"\$I_1=(\d+)", "I2": r"\$I_2=(\d+)"},
+        "compute": lambda p: sp.Rational(p["I2"], p["I1"]),
+    },
+    "xfmr_copper_loss": {
+        "params": {"I": r"\$I=(\d+)", "R": r"\$R=(\d+)"},
+        "compute": lambda p: p["I"] ** 2 * p["R"],
+    },
+    # E03
+    "mach_sync_speed": {
+        "params": {"f": r"\$f=(\d+)", "P": r"\$P=(\d+)"},
+        "compute": lambda p: sp.Rational(120 * p["f"], p["P"]),
+    },
+    "mach_back_emf": {
+        "params": {"V": r"\$V=(\d+)", "Ia": r"\$I_a=(\d+)", "Ra": r"\$R_a=(\d+)"},
+        "compute": lambda p: p["V"] - p["Ia"] * p["Ra"],
+    },
+    "mach_torque": {
+        "params": {"P": r"\$P=(\d+)", "w": r"\$\\omega=(\d+)"},
+        "compute": lambda p: sp.Rational(p["P"], p["w"]),
+    },
+    "mach_armature_current": {
+        "params": {"V": r"\$V=(\d+)", "Eb": r"\$E_b=(\d+)", "Ra": r"\$R_a=(\d+)"},
+        "compute": lambda p: sp.Rational(p["V"] - p["Eb"], p["Ra"]),
+    },
+    # E04
+    "dc_rc_tau": {
+        "params": {"R": r"\$R=(\d+)", "C": r"\$C=(\d+)"},
+        "compute": lambda p: p["R"] * p["C"],
+    },
+    "dc_rl_tau": {
+        "params": {"L": r"\$L=(\d+)", "R": r"\$R=(\d+)"},
+        "compute": lambda p: sp.Rational(p["L"], p["R"]),
+    },
+    "dc_thevenin_r": {
+        "params": {"R1": r"\$R_1=(\d+)", "R2": r"\$R_2=(\d+)"},
+        "compute": lambda p: 1 / (sp.Rational(1, p["R1"]) + sp.Rational(1, p["R2"])),
+    },
+    "dc_current_divider": {
+        "params": {"I": r"\$I=(\d+)", "R1": r"\$R_1=(\d+)", "R2": r"\$R_2=(\d+)"},
+        "compute": lambda p: sp.Rational(p["I"] * p["R1"], p["R1"] + p["R2"]),
+    },
+    # E05
+    "ac_rms": {
+        "params": {"Vp": r"\$V_\{p\}=(\d+)"},
+        "compute": lambda p: sp.Rational(p["Vp"]) / sp.sqrt(2),
+    },
+    "ac_xl": {
+        "params": {"f": r"\$f=(\d+)", "L": r"\$L=(\d+)"},
+        "compute": lambda p: 2 * sp.pi * p["f"] * p["L"],
+    },
+    "ac_xc": {
+        "params": {"f": r"\$f=(\d+)", "C": r"\$C=([^$]+)"},
+        "compute": lambda p: 1 / (2 * sp.pi * p["f"] * p["C"]),
+    },
+    "ac_rl_impedance": {
+        "params": {"R": r"\$R=(\d+)", "XL": r"\$X_L=(\d+)"},
+        "compute": lambda p: sp.sqrt(p["R"] ** 2 + p["XL"] ** 2),
+    },
+    # E06
+    "semi_ic_beta": {
+        "params": {"beta": r"\\beta=(\d+)", "IB": r"\$I_B=([^$]+)"},
+        "compute": lambda p: p["beta"] * p["IB"],
+    },
+    "semi_alpha_beta": {
+        "params": {"alpha": r"\\alpha=([^$]+)"},
+        "compute": lambda p: p["alpha"] / (1 - p["alpha"]),
+    },
+    "semi_ie_ib": {
+        "params": {"IE": r"\$I_E=(\d+)", "IB": r"\$I_B=([^$]+)"},
+        "compute": lambda p: p["IE"] - p["IB"],
+    },
+    "semi_bias_current": {
+        "params": {"V": r"\$V=(\d+)", "R": r"\$R=(\d+)"},
+        "compute": lambda p: sp.Rational(p["V"], p["R"]),
+    },
+    # E08
+    "dig_demorgan": {
+        "params": {"a": r"\$A=(\d)", "b": r"\$B=(\d)", "c": r"\$C=(\d)"},
+        "compute": lambda p: sp.Integer(1) if not (bool(p["a"]) and bool(p["b"]) and bool(p["c"])) else sp.Integer(0),
+    },
+    "dig_and_gate": {
+        "params": {"a": r"\$A=(\d)", "b": r"\$B=(\d)", "c": r"\$C=(\d)"},
+        "compute": lambda p: sp.Integer(1) if (bool(p["a"]) and bool(p["b"]) and bool(p["c"])) else sp.Integer(0),
+    },
+    "dig_or_gate": {
+        "params": {"a": r"\$A=(\d)", "b": r"\$B=(\d)", "c": r"\$C=(\d)"},
+        "compute": lambda p: sp.Integer(1) if (bool(p["a"]) or bool(p["b"]) or bool(p["c"])) else sp.Integer(0),
+    },
+    "dig_truth_rows": {
+        "params": {"n": r"\$n=(\d+)\$ input"},
+        "compute": lambda p: 2 ** p["n"],
+    },
+    "dig_minterms": {
+        "params": {"n": r"\$n=(\d+)\$ variables"},
+        "compute": lambda p: 2 ** p["n"],
+    },
+}
+
+# Category-II opamp_facts: canonical statements and their truth as functions of params.
+OPAMP_CANON = [
+    "$\\text{The magnitude of the gain } |A_v| > 1$",
+    "$\\text{The output is inverted relative to the input}$",
+    "$\\text{There is no phase shift between input and output}$",
+    "$\\text{Input impedance is approximately } R_1$",
+]
+
+
+def _eval_bool_latex(latex, a, b, c):
+    """Evaluate a Category-II option (numeric '0'/'1' or symbolic Boolean) at (a,b,c).
+
+    Translates the LaTeX Boolean expression (``\\overline{...}``, ``\\cdot``,
+    ``+``) into Python and evaluates it, so every option is judged on its actual
+    truth value under the stem's assignment — not on a literal string compare.
+    Returns True/False, or None if it cannot be evaluated.
+    """
+    import re as _re
+    s = latex.strip().strip("$")
+    while "\\overline{" in s:
+        i = s.rfind("\\overline{")
+        j = i + len("\\overline{")
+        depth = 1
+        k = j
+        while k < len(s) and depth:
+            if s[k] == "{":
+                depth += 1
+            elif s[k] == "}":
+                depth -= 1
+            k += 1
+        inner = s[j:k - 1]
+        s = s[:i] + "not(" + inner + ")" + s[k:]
+    s = s.replace("\\cdot", " and ").replace("+", " or ")
+    s = _re.sub(r"\bA\b", str(bool(a)), s)
+    s = _re.sub(r"\bB\b", str(bool(b)), s)
+    s = _re.sub(r"\bC\b", str(bool(c)), s)
+    try:
+        return bool(eval(s, {"__builtins__": {}}, {}))
+    except Exception:
+        return None
+
+
+def _rederive_cat2(stem, options):
+    """Return the expected correct letter set for the opamp_facts Cat-II template."""
+    mRf = re.search(r"R_f=(\d+)", stem)
+    mR1 = re.search(r"R_1=(\d+)", stem)
+    if not (mRf and mR1):
+        return None
+    Rf, R1 = sp.Integer(mRf.group(1)), sp.Integer(mR1.group(1))
+    truth = [Rf > R1, True, False, True]
+    expected = set()
+    for o in options:
+        latex = o["latex"]
+        if latex in OPAMP_CANON:
+            if truth[OPAMP_CANON.index(latex)]:
+                expected.add(o["id"])
+        else:
+            # unrecognized option statement: fail loudly rather than silently skip
+            return None
+    return expected
+
+
+def _template_of(source_ref: str):
+    m = re.search(r"generator (\w+)", source_ref or "")
+    return m.group(1) if m else None
+
+
+def _extract_params(spec, stem):
+    params = {}
+    for name, pat in spec["params"].items():
+        m = re.search(pat, stem)
+        if not m:
+            return None
+        # 'a'/'coeff' use an optional leading coefficient group; absence means 1.
+        # 'O' in a Hill formula is a bare 'O' when its subscript is 1.
+        if name in ("a", "coeff", "O"):
+            g = m.group(1)
+            params[name] = sp.Integer(g) if g else sp.Integer(1)
+            continue
+        val = m.group(1)
+        num = _latex_num(val)
+        if num is None:
+            return None
+        params[name] = num
+    return params
+
+
+def _verify_answer(q, fails):
+    """Independently re-derive the expected answer and check it against key.correct."""
+    where = f"{q['_sid']} · {q['id']}"
+    tpl = _template_of(q["key"].get("sourceRef", ""))
+    cat = q.get("category")
+    options = q["options"]
+    if cat == 2:
+        if tpl == "opamp_facts":
+            expected = _rederive_cat2(q["stemLatex"], options)
+            if expected is None:
+                fails.append(f"{where}: could not parse opamp_facts parameters")
+                return
+            if set(q["key"]["correct"]) != expected:
+                fails.append(f"{where}: Cat-II key {q['key']['correct']} != re-derived {sorted(expected)}")
+            return
+        # Generic Cat-II: re-derive the expected boolean value via SPEC, then
+        # evaluate EVERY option (numeric '0'/'1' or symbolic Boolean expression)
+        # at the stem's input triple and key all options whose value matches.
+        spec = SPECS.get(tpl)
+        if not spec:
+            fails.append(f"{where}: unhandled Cat-II template {tpl}")
+            return
+        params = _extract_params(spec, q["stemLatex"])
+        if params is None:
+            fails.append(f"{where}: could not extract parameters for {tpl} from stem")
+            return
+        try:
+            expected = sp.simplify(spec["compute"](params))
+        except Exception as e:
+            fails.append(f"{where}: re-derivation error for {tpl}: {e}")
+            return
+        exp_val = bool(expected)
+        a = bool(params.get("a", 0))
+        b = bool(params.get("b", 0))
+        c = bool(params.get("c", 0))
+        matched = []
+        for o in options:
+            val = _eval_bool_latex(o["latex"], a, b, c)
+            if val is not None and val == exp_val:
+                matched.append(o["id"])
+        if not matched:
+            fails.append(f"{where}: no Cat-II option matches re-derived value {expected} (tpl {tpl})")
+            return
+        if set(q["key"]["correct"]) != set(matched):
+            fails.append(f"{where}: Cat-II key {q['key']['correct']} != re-derived {matched} (tpl {tpl})")
+        return
+    spec = SPECS.get(tpl)
+    if not spec:
+        fails.append(f"{where}: no re-derivation spec for template {tpl!r}")
+        return
+    params = _extract_params(spec, q["stemLatex"])
+    if params is None:
+        fails.append(f"{where}: could not extract parameters for {tpl} from stem")
+        return
+    try:
+        expected = sp.simplify(spec["compute"](params))
+    except Exception as e:
+        fails.append(f"{where}: re-derivation error for {tpl}: {e}")
+        return
+    matched = _match_option(options, expected)
+    if matched is None:
+        fails.append(f"{where}: no option matches re-derived value {expected} (tpl {tpl})")
+        return
+    if matched not in q["key"]["correct"]:
+        fails.append(f"{where}: key {q['key']['correct']} != re-derived correct [{matched}] (tpl {tpl})")
+
+
+# --------------------------------------------------------------------------- #
+# File + manifest verification
+# --------------------------------------------------------------------------- #
+def verify_file(path: str):
+    with open(path, encoding="utf-8") as fh:
+        set_doc = json.load(fh)
+    sid = set_doc["setId"]
+    sol_path = os.path.join(SOL_DIR, f"practice-{sid}.solutions.json")
+    if not os.path.exists(sol_path):
+        return [f"{sid}: missing companion solutions file"]
+    with open(sol_path, encoding="utf-8") as fh:
+        sol_data = json.load(fh)
+    solutions = sol_data.get("solutions", {})
+    if sol_data.get("setId") != sid:
+        return [f"{sid}: solutions file setId {sol_data.get('setId')!r} != {sid!r}"]
+
+    fails = []
+    questions = set_doc.get("questions", [])
+
+    for f in ["setId", "sourceType", "setKind", "title", "subjectIds", "unitIds",
+              "questionCount", "maxTwelfths", "recommendedMinutes", "authoringNote", "questions"]:
+        if f not in set_doc:
+            fails.append(f"{sid}: set missing field {f!r}")
+    if set_doc.get("sourceType") != "unlimited-unit":
+        fails.append(f"{sid}: set sourceType != unlimited-unit")
+    if set_doc.get("setKind") != "unlimited-unit":
+        fails.append(f"{sid}: set setKind != unlimited-unit")
+    if set_doc.get("questionCount") != len(questions):
+        fails.append(f"{sid}: questionCount {set_doc.get('questionCount')} != actual {len(questions)}")
+    # Phase 15 acceptance: every unlimited-unit bank must carry >= 40 questions.
+    if len(questions) < 40:
+        fails.append(f"{sid}: only {len(questions)} questions (Phase 15 requires >= 40)")
+    expected_max = sum(q.get("fullTwelfths", 0) for q in questions)
+    if set_doc.get("maxTwelfths") != expected_max:
+        fails.append(f"{sid}: maxTwelfths {set_doc.get('maxTwelfths')} != sum(fullTwelfths) {expected_max}")
+
+    seen_ids = set()
+    seen_stems = set()
+    qids_in_solutions = set()
+    for q in questions:
+        q["_sid"] = sid
+        qid = q.get("id", "?")
+        where = f"{sid} · {qid}"
+        for f in Q_REQUIRED:
+            if f not in q:
+                fails.append(f"{where}: question missing field {f!r}")
+        if q.get("sourceType") != "unlimited-unit":
+            fails.append(f"{where}: sourceType != unlimited-unit")
+        if q.get("key", {}).get("keyTier") != "sympy-verified-original":
+            fails.append(f"{where}: keyTier != sympy-verified-original")
+        if qid in seen_ids:
+            fails.append(f"{where}: DUPLICATE question id")
+        seen_ids.add(qid)
+        stem = q.get("stemLatex", "")
+        if stem in seen_stems:
+            fails.append(f"{where}: DUPLICATE stem within set")
+        seen_stems.add(stem)
+        _check_latex(stem, where, fails)
+        cat = q.get("category")
+        if cat == 1 and (q.get("fullTwelfths") != 12 or q.get("negativeTwelfths") != 3):
+            fails.append(f"{where}: Cat-I twelfths mismatch")
+        if cat == 2 and (q.get("fullTwelfths") != 24 or q.get("negativeTwelfths") != 0):
+            fails.append(f"{where}: Cat-II twelfths mismatch")
+
+        opts = q.get("options", [])
+        if len(opts) != 4:
+            fails.append(f"{where}: expected 4 options, got {len(opts)}")
+        values = []
+        for o in opts:
+            for f in OPT_REQUIRED:
+                if f not in o:
+                    fails.append(f"{where}: option missing field {f!r}")
+            _check_latex(o.get("latex", ""), where, fails)
+            values.append(o.get("latex", ""))
+        if cat == 1:
+            num_values = [_parse_value(v) for v in values]
+            for i, v in enumerate(num_values):
+                if not _finite(v):
+                    fails.append(f"{where}: option {opts[i]['id']} value {opts[i]['latex']!r} is not a finite real")
+            for i in range(len(num_values)):
+                for j in range(i + 1, len(num_values)):
+                    if num_values[i] is not None and num_values[j] is not None:
+                        try:
+                            if num_values[i] - num_values[j] == 0:
+                                fails.append(f"{where}: options {opts[i]['id']} & {opts[j]['id']} have equal values")
+                        except Exception:
+                            pass
+        else:
+            if len(set(values)) != len(values):
+                fails.append(f"{where}: duplicate Category-II option statements")
+
+        correct = q.get("key", {}).get("correct", [])
+        opt_ids = [o["id"] for o in opts]
+        if cat == 1 and len(correct) != 1:
+            fails.append(f"{where}: Cat-I must have exactly one correct, got {correct}")
+        if cat == 2 and not (1 <= len(correct) <= 4):
+            fails.append(f"{where}: Cat-II must have 1..4 correct, got {correct}")
+        for cl in correct:
+            if cl not in opt_ids:
+                fails.append(f"{where}: correct letter {cl} not among options")
+
+        if qid not in solutions:
+            fails.append(f"{where}: no companion solution")
+        else:
+            qids_in_solutions.add(qid)
+            sol = solutions[qid]
+            for f in SOL_REQUIRED:
+                if f not in sol:
+                    fails.append(f"{where}: solution missing field {f!r}")
+            if sol.get("verification", {}).get("method") != "sympy":
+                fails.append(f"{where}: verification.method != sympy")
+            for st in sol.get("steps", []):
+                for f in STEP_REQUIRED:
+                    if f not in st:
+                        fails.append(f"{where}: step missing field {f!r}")
+                _check_latex(st.get("bodyLatex", ""), where, fails)
+            _check_latex(sol.get("conceptSummary", ""), where, fails)
+
+        # independent answer re-derivation
+        _verify_answer(q, fails)
+
+    for qid in qids_in_solutions:
+        if qid not in seen_ids:
+            fails.append(f"{sid}: solutions has orphan id {qid}")
+    for q in questions:
+        if q["id"] not in qids_in_solutions:
+            fails.append(f"{sid}: question {q['id']} has no solution (overwritten?)")
+    return fails
+
+
+def verify_manifest():
+    fails = []
+    with open(os.path.join(ROOT, "_data", "manifest.json"), encoding="utf-8") as fh:
+        manifest = json.load(fh)
+    entries = manifest.get("practiceSets", [])
+    seen = set()
+    for e in entries:
+        sid = e.get("setId")
+        if sid in seen:
+            fails.append(f"manifest: duplicate setId {sid}")
+        seen.add(sid)
+        # unlimited-unit-specific assertions only apply to unlimited-unit packs
+        if e.get("sourceType") == "unlimited-unit":
+            if e.get("setKind") != "unlimited-unit":
+                fails.append(f"manifest · {sid}: setKind != unlimited-unit")
+        p = os.path.join(ROOT, "_data", "practice-sets", f"{sid}.json")
+        if not os.path.exists(p):
+            fails.append(f"manifest · {sid}: set file missing")
+            continue
+        with open(p, encoding="utf-8") as fh:
+            sdoc = json.load(fh)
+        if e.get("questionCount") != sdoc.get("questionCount"):
+            fails.append(f"manifest · {sid}: questionCount mismatch")
+        if e.get("maxTwelfths") is not None and e.get("maxTwelfths") != sdoc.get("maxTwelfths"):
+            fails.append(f"manifest · {sid}: maxTwelfths mismatch")
+    return fails
+
+
+def main():
+    files = sorted(f for f in os.listdir(OUT_DIR) if f.endswith(".json"))
+    total_fail = 0
+    n_q = 0
+    for fn in files:
+        fail = verify_file(os.path.join(OUT_DIR, fn))
+        with open(os.path.join(OUT_DIR, fn), encoding="utf-8") as fh:
+            n_q += json.load(fh).get("questionCount", 0)
+        if fail:
+            total_fail += len(fail)
+            print(f"[FAIL] {fn}")
+            for f in fail:
+                print("      ", f)
+        else:
+            print(f"[ok]   {fn}")
+    mfail = verify_manifest()
+    if mfail:
+        total_fail += len(mfail)
+        print("[FAIL] _data/manifest.json")
+        for f in mfail:
+            print("      ", f)
+    else:
+        print("[ok]   _data/manifest.json")
+    print(f"\nVerified {len(files)} practice-set files, {n_q} questions, {total_fail} failures.")
+    return 0 if total_fail == 0 else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())

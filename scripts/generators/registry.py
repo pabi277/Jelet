@@ -1,0 +1,352 @@
+"""Phase 15 generator registry: every generator class tagged with unit/template.
+
+Each entry is a 2-tuple ``(generator_class, template_name)``. The bank_builder
+iterates this registry, generating N questions per generator from a seeded RNG and
+writing the practice-set JSON.
+"""
+from __future__ import annotations
+from .units.E07 import (
+    E07InvertingGain, E07NonInvertingGain, E07VirtualGroundVo,
+    E07CMRRdB, E07OpAmpFacts,
+)
+from .units.P12 import (
+    P12PlaneMirrorDistance, P12InclinedMirrors, P12SphericalMirrorV,
+    P12SphericalMirrorMag,
+)
+from .units.C07 import (
+    C07HardnessCaCO3, C07TemporaryHardness, C07ChlorinationDose,
+    C07EDTAHardness,
+)
+from .units.M08 import (
+    M08Euler, M08FirstPartial, M08Implicit, M08TotalDifferential,
+)
+from .units.M01 import (
+    M01Determinant, M01ProductEntry, M01InverseElement, M01AdjugateElement,
+)
+from .units.M02 import (
+    M02Det3x3, M02CofactorMinor, M02CramersX, M02DetScale,
+)
+from .units.M03 import (
+    M03Modulus, M03MultiplyReal, M03DivideReal, M03SquareReal,
+)
+from .units.M04 import (
+    M04Distance, M04Slope, M04YIntercept, M04LineAtX,
+)
+from .units.M05 import (
+    M05DotProduct, M05CrossMagnitude, M05VectorMagnitude, M05ScalarProjection,
+)
+from .units.M06 import (
+    M06DerivativeValue, M06SecondDerivative, M06TangentSlope, M06LimitValue,
+)
+from .units.M07 import (
+    M07MaxValue, M07RateOfChange, M07MinimizerX, M07NormalSlope,
+)
+from .units.M09 import (
+    M09DefiniteLinear, M09DefiniteConstant, M09DefiniteQuadratic, M09DefiniteBetween,
+)
+from .units.M10 import (
+    M10ConstantSlope, M10LinearForcing, M10CubicForcing, M10DecayPoly,
+)
+from .units.M11 import (
+    M11Complement, M11Combination, M11IndependentAnd, M11InclusionExclusion,
+)
+from .units.P01 import (
+    P01KmToM, P01GToKg, P01SpeedMs, P01Density,
+)
+from .units.P02 import (
+    P02FinalVelocity, P02Displacement, P02Acceleration, P02AverageVelocity,
+)
+from .units.P03 import (
+    P03NetForce, P03Acceleration, P03Weight, P03Friction,
+)
+from .units.P04 import (
+    P04Work, P04KineticEnergy, P04Power, P04PotentialEnergy,
+)
+from .units.P05 import (
+    P05GravForce, P05GravAccel, P05EscapeSpeed, P05OrbitalPeriod,
+)
+from .units.P06 import (
+    P06HookeForce, P06YoungModulus, P06Stress, P06Strain,
+)
+from .units.P07 import (
+    P07BubblePressure, P07DropletPressure, P07CapillaryRise, P07SurfaceEnergy,
+)
+from .units.P08 import (
+    P08Upthrust, P08Pressure, P08Hydraulic, P08BernoulliSpeed,
+)
+from .units.P11 import (
+    P11Heat, P11InternalEnergy, P11WorkIsothermal, P11MayerRelation,
+)
+from .units.P13 import (
+    P13SnellIndex, P13RefractiveSpeed, P13CriticalAngle, P13RefractiveIndex,
+)
+from .units.P14 import (
+    P14ImageDistance, P14LensPower, P14LensMaker, P14Magnification,
+)
+from .units.P15 import (
+    P15PhotonEnergy, P15KineticEnergy, P15StoppingPotential, P15ThresholdFrequency,
+)
+from .units.C01 import (
+    C01DeBroglie, C01BohrRadius, C01OrbitalEnergy, C01ShellElectrons,
+)
+from .units.C02 import (
+    C02BondOrder, C02FormalCharge, C02BondElectrons, C02OctetElectrons,
+)
+from .units.C03 import (
+    C03Molarity, C03Normality, C03MolesFromMass, C03PhValue,
+)
+from .units.C04 import (
+    C04OxidationNumber, C04FaradaysLaw, C04EquivalentWeight, C04ChargePassed,
+)
+from .units.C05 import (
+    C05EquilibriumConstant, C05DegreeDissociation, C05ReactionQuotient, C05KpKcRelation,
+)
+from .units.C08 import (
+    C08DegreeUnsaturation, C08AlkaneHydrogens, C08CombustionCO2, C08MolecularMass,
+)
+from .units.E01 import (
+    E01OhmsLaw, E01SeriesResistance, E01ParallelResistance, E01WheatstoneBalance,
+)
+from .units.E02 import (
+    E02TransformationRatio, E02SecondaryVoltage, E02TurnsFromCurrent, E02CopperLoss,
+)
+from .units.E03 import (
+    E03SyncSpeed, E03BackEMF, E03Torque, E03ArmatureCurrent,
+)
+from .units.E04 import (
+    E04RCTimeConstant, E04RLTimeConstant, E04TheveninResistance, E04CurrentDivider,
+)
+from .units.E05 import (
+    E05RmsValue, E05InductiveReactance, E05CapacitiveReactance, E05RLImpedance,
+)
+from .units.E06 import (
+    E06CollectorCurrent, E06AlphaBeta, E06EmitterCurrent, E06BiasCurrent,
+)
+from .units.E08 import (
+    E08DeMorgan, E08AndGate, E08OrGate, E08TruthTableRows, E08Minterms,
+)
+from .units.C06 import (
+    C06Ellingham, C06Calcination, C06BlisterCopper, C06Cyanidation,
+)
+from .units.P09 import (
+    P09Linear, P09Area, P09Volume, P09PendulumError,
+)
+from .units.P10 import (
+    P10StefanBoltzmann, P10NewtonCooling, P10ConductionRate, P10CompoundBar,
+)
+
+# (generator_class, template_name)
+REGISTRY = [
+    # E07 · Analog Circuits
+    (E07InvertingGain, "inverting_gain"),
+    (E07NonInvertingGain, "non_inverting_gain"),
+    (E07VirtualGroundVo, "virtual_ground_vo"),
+    (E07CMRRdB, "cmrr_db"),
+    (E07OpAmpFacts, "opamp_facts"),
+    # P12 · Reflection of Light
+    (P12PlaneMirrorDistance, "plane_mirror_distance"),
+    (P12InclinedMirrors, "inclined_mirrors"),
+    (P12SphericalMirrorV, "spherical_mirror_v"),
+    (P12SphericalMirrorMag, "spherical_mirror_mag"),
+    # C07 · Water
+    (C07HardnessCaCO3, "hardness_caco3"),
+    (C07TemporaryHardness, "temporary_hardness"),
+    (C07ChlorinationDose, "chlorination_dose"),
+    (C07EDTAHardness, "edta_hardness"),
+    # M08 · Partial Differentiation
+    (M08Euler, "euler_homogeneous"),
+    (M08FirstPartial, "first_partial"),
+    (M08Implicit, "implicit_diff"),
+    (M08TotalDifferential, "total_differential"),
+    # M01 · Matrices
+    (M01Determinant, "matrix_determinant"),
+    (M01ProductEntry, "matrix_product_entry"),
+    (M01InverseElement, "matrix_inverse_element"),
+    (M01AdjugateElement, "matrix_adjugate_element"),
+    # M02 · Determinants
+    (M02Det3x3, "det_3x3"),
+    (M02CofactorMinor, "cofactor_minor"),
+    (M02CramersX, "cramers_x"),
+    (M02DetScale, "det_scale"),
+    # M03 · Complex Numbers
+    (M03Modulus, "complex_modulus"),
+    (M03MultiplyReal, "complex_multiply_real"),
+    (M03DivideReal, "complex_divide_real"),
+    (M03SquareReal, "complex_square_real"),
+    # M04 · Co-ordinate Geometry
+    (M04Distance, "coord_distance"),
+    (M04Slope, "coord_slope"),
+    (M04YIntercept, "coord_y_intercept"),
+    (M04LineAtX, "coord_line_at_x"),
+    # M05 · Vector Algebra
+    (M05DotProduct, "vector_dot"),
+    (M05CrossMagnitude, "vector_cross_mag"),
+    (M05VectorMagnitude, "vector_magnitude"),
+    (M05ScalarProjection, "vector_projection"),
+    # M06 · Differential Calculus
+    (M06DerivativeValue, "derivative_value"),
+    (M06SecondDerivative, "second_derivative"),
+    (M06TangentSlope, "tangent_slope"),
+    (M06LimitValue, "limit_value"),
+    # M07 · Application of Derivative
+    (M07MaxValue, "max_value"),
+    (M07RateOfChange, "rate_of_change"),
+    (M07MinimizerX, "minimizer_x"),
+    (M07NormalSlope, "normal_slope"),
+    # M09 · Integral Calculus
+    (M09DefiniteLinear, "integral_linear"),
+    (M09DefiniteConstant, "integral_constant"),
+    (M09DefiniteQuadratic, "integral_quadratic"),
+    (M09DefiniteBetween, "integral_between"),
+    # M10 · Ordinary Differential Equations
+    (M10ConstantSlope, "ode_constant_slope"),
+    (M10LinearForcing, "ode_linear_forcing"),
+    (M10CubicForcing, "ode_cubic_forcing"),
+    (M10DecayPoly, "ode_decay_poly"),
+    # M11 · Probability
+    (M11Complement, "prob_complement"),
+    (M11Combination, "prob_combination"),
+    (M11IndependentAnd, "prob_and"),
+    (M11InclusionExclusion, "prob_or"),
+    # P01 · Units, Dimensions & Measurement
+    (P01KmToM, "unit_km_to_m"),
+    (P01GToKg, "unit_g_to_kg"),
+    (P01SpeedMs, "unit_speed_ms"),
+    (P01Density, "unit_density"),
+    # P02 · Kinematics
+    (P02FinalVelocity, "kinematics_final_velocity"),
+    (P02Displacement, "kinematics_displacement"),
+    (P02Acceleration, "kinematics_acceleration"),
+    (P02AverageVelocity, "kinematics_avg_velocity"),
+    # P03 · Laws of Motion
+    (P03NetForce, "lnm_net_force"),
+    (P03Acceleration, "lnm_acceleration"),
+    (P03Weight, "lnm_weight"),
+    (P03Friction, "lnm_friction"),
+    # P04 · Work, Power & Energy
+    (P04Work, "wpe_work"),
+    (P04KineticEnergy, "wpe_kinetic"),
+    (P04Power, "wpe_power"),
+    (P04PotentialEnergy, "wpe_potential"),
+    # P05 · Gravitation
+    (P05GravForce, "grav_force"),
+    (P05GravAccel, "grav_accel"),
+    (P05EscapeSpeed, "grav_escape"),
+    (P05OrbitalPeriod, "grav_period"),
+    # P06 · Elasticity
+    (P06HookeForce, "elas_hooke_force"),
+    (P06YoungModulus, "elas_young"),
+    (P06Stress, "elas_stress"),
+    (P06Strain, "elas_strain"),
+    # P07 · Surface Tension
+    (P07BubblePressure, "sft_bubble_pressure"),
+    (P07DropletPressure, "sft_droplet_pressure"),
+    (P07CapillaryRise, "sft_capillary_rise"),
+    (P07SurfaceEnergy, "sft_surface_energy"),
+    # P08 · Fluid Mechanics
+    (P08Upthrust, "flu_upthrust"),
+    (P08Pressure, "flu_pressure"),
+    (P08Hydraulic, "flu_hydraulic"),
+    (P08BernoulliSpeed, "flu_bernoulli_speed"),
+    # P11 · Thermodynamics
+    (P11Heat, "thermo_heat"),
+    (P11InternalEnergy, "thermo_internal"),
+    (P11WorkIsothermal, "thermo_work_isobaric"),
+    (P11MayerRelation, "thermo_mayer"),
+    # P13 · Refraction of Light
+    (P13SnellIndex, "refr_snell_index"),
+    (P13RefractiveSpeed, "refr_speed"),
+    (P13CriticalAngle, "refr_critical"),
+    (P13RefractiveIndex, "refr_index_speed"),
+    # P14 · Lens
+    (P14ImageDistance, "lens_image_distance"),
+    (P14LensPower, "lens_power"),
+    (P14LensMaker, "lens_maker"),
+    (P14Magnification, "lens_magnification"),
+    # P15 · Photoelectricity
+    (P15PhotonEnergy, "photo_photon_energy"),
+    (P15KineticEnergy, "photo_kinetic"),
+    (P15StoppingPotential, "photo_stopping"),
+    (P15ThresholdFrequency, "photo_threshold"),
+    # C01 · Atomic Structure
+    (C01DeBroglie, "atom_debroglie"),
+    (C01BohrRadius, "atom_bohr_radius"),
+    (C01OrbitalEnergy, "atom_orbital_energy"),
+    (C01ShellElectrons, "atom_shell_electrons"),
+    # C02 · Chemical Bonding
+    (C02BondOrder, "bond_bond_order"),
+    (C02FormalCharge, "bond_formal_charge"),
+    (C02BondElectrons, "bond_electrons"),
+    (C02OctetElectrons, "bond_octet"),
+    # C03 · Acids, Bases & Salts
+    (C03Molarity, "acid_molarity"),
+    (C03Normality, "acid_normality"),
+    (C03MolesFromMass, "acid_moles_mass"),
+    (C03PhValue, "acid_ph"),
+    # C04 · Oxidation, Reduction & Electrochemistry
+    (C04OxidationNumber, "redox_oxnum"),
+    (C04FaradaysLaw, "redox_faraday"),
+    (C04EquivalentWeight, "redox_eqweight"),
+    (C04ChargePassed, "redox_charge"),
+    # C05 · Chemical Equilibrium
+    (C05EquilibriumConstant, "equil_kc"),
+    (C05DegreeDissociation, "equil_alpha"),
+    (C05ReactionQuotient, "equil_quotient"),
+    (C05KpKcRelation, "equil_kp_kc"),
+    # C08 · Organic Chemistry
+    (C08DegreeUnsaturation, "org_dou"),
+    (C08AlkaneHydrogens, "org_alkane_h"),
+    (C08CombustionCO2, "org_combustion_co2"),
+    (C08MolecularMass, "org_molar_mass"),
+    # E01 · Electrical Components & Measuring Instruments
+    (E01OhmsLaw, "elec_ohms_law"),
+    (E01SeriesResistance, "elec_series_r"),
+    (E01ParallelResistance, "elec_parallel_r"),
+    (E01WheatstoneBalance, "elec_wheatstone"),
+    # E02 · Transformers
+    (E02TransformationRatio, "xfmr_ratio"),
+    (E02SecondaryVoltage, "xfmr_v2"),
+    (E02TurnsFromCurrent, "xfmr_current_ratio"),
+    (E02CopperLoss, "xfmr_copper_loss"),
+    # E03 · Electrical Machines
+    (E03SyncSpeed, "mach_sync_speed"),
+    (E03BackEMF, "mach_back_emf"),
+    (E03Torque, "mach_torque"),
+    (E03ArmatureCurrent, "mach_armature_current"),
+    # E04 · DC Sources & Circuits
+    (E04RCTimeConstant, "dc_rc_tau"),
+    (E04RLTimeConstant, "dc_rl_tau"),
+    (E04TheveninResistance, "dc_thevenin_r"),
+    (E04CurrentDivider, "dc_current_divider"),
+    # E05 · AC Sources & Circuits
+    (E05RmsValue, "ac_rms"),
+    (E05InductiveReactance, "ac_xl"),
+    (E05CapacitiveReactance, "ac_xc"),
+    (E05RLImpedance, "ac_rl_impedance"),
+    # E06 · Basic Semiconductor Devices
+    (E06CollectorCurrent, "semi_ic_beta"),
+    (E06AlphaBeta, "semi_alpha_beta"),
+    (E06EmitterCurrent, "semi_ie_ib"),
+    (E06BiasCurrent, "semi_bias_current"),
+    # E08 · Digital Electronics
+    (E08DeMorgan, "dig_demorgan"),
+    (E08AndGate, "dig_and_gate"),
+    (E08OrGate, "dig_or_gate"),
+    (E08TruthTableRows, "dig_truth_rows"),
+    (E08Minterms, "dig_minterms"),
+    # C06 · Metallurgy
+    (C06Ellingham, "ellingham_stability"),
+    (C06Calcination, "calcination_cao"),
+    (C06BlisterCopper, "blister_copper"),
+    (C06Cyanidation, "cyanidation"),
+    # P09 · Thermal Expansion
+    (P09Linear, "linear_expansion"),
+    (P09Area, "area_expansion"),
+    (P09Volume, "volume_expansion"),
+    (P09PendulumError, "pendulum_error"),
+    # P10 · Transmission of Heat
+    (P10StefanBoltzmann, "stefan_boltzmann"),
+    (P10NewtonCooling, "newton_cooling"),
+    (P10ConductionRate, "conduction_rate"),
+    (P10CompoundBar, "compound_bar"),
+]

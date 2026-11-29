@@ -111,10 +111,12 @@ export async function loadSolutions(yearOrId) {
   return _cache.solutions.get(entry.paperId);
 }
 
-/** Resolve a single question's solution (official PYQ or curated practice set). */
+/** Resolve a single question's solution (official PYQ or any practice set). */
 export async function loadSolutionForQuestion(question) {
   if (!question) return null;
-  if (question.sourceType === "curated-practice" && question.setId) {
+  // Any practice-set question (curated-practice OR unlimited-unit) carries a setId;
+  // official PYQs carry a paperId/year instead.
+  if (question.setId && question.sourceType !== "official-pyq") {
     const sols = await loadPracticeSolutions(question.setId);
     return sols[question.id] || null;
   }
@@ -129,7 +131,7 @@ export async function loadSolutionsForQuestions(questions) {
   const paperIds = new Set();
   const pracIds = new Set();
   for (const q of questions) {
-    if (q.sourceType === "curated-practice" && q.setId) pracIds.add(q.setId);
+    if (q.setId && q.sourceType !== "official-pyq") pracIds.add(q.setId);
     else if (q.paperId || q.year) paperIds.add(q.paperId || q.year);
   }
   await Promise.all([
@@ -321,13 +323,16 @@ export async function loadPracticeSet(setId) {
   const entry = (manifest.practiceSets || []).find((s) => s.setId === setId);
   const filePath = entry?.dataFile || `./_data/practice-sets/${setId}.json`;
   const raw = await fetchJson(filePath);
+  // Preserve the sourceType declared by the set (e.g. "unlimited-unit"); fall back
+  // to "curated-practice" for legacy curated packs that don't declare one.
+  const declared = raw.sourceType || "curated-practice";
   const enriched = {
     ...raw,
-    sourceType: "curated-practice",
+    sourceType: declared,
     questions: (raw.questions || []).map((q) => ({
       ...q,
       setId: raw.setId || setId,
-      sourceType: "curated-practice",
+      sourceType: q.sourceType || declared,
     })),
   };
   _cache.practiceSets.set(setId, enriched);
