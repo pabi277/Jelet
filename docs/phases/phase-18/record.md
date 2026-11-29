@@ -15,14 +15,22 @@ source columns) is encoded verbatim from the authoritative Drive source
 ## What was built
 - **`scripts/generators/calibration_report.py`** — reads the actual emitted banks
   (`_data/papers/*.json`, `_data/units/*.json`, `_data/practice-sets/unlimited-*.json`),
-  the embedded 42-row matrix, the Phase 15 generator registry (for the capacity
-  metric) and writes the full calibration report. Deterministic: re-running
+  the embedded 42-row matrix, the Phase 15 generator registry (for the sampled
+  item metric) and writes the full calibration report. Deterministic: re-running
   produces byte-identical output. `--check` verifies the committed report matches
-  the regenerated output (a CI freshness gate).
+  the regenerated output. **Requires a sympy-enabled interpreter** — the script
+  exits 1 with a clear message without sympy (consistent with `verify_bank.py`).
+- **`tests/phase18-calibration.test.mjs`** — automated freshness gate: asserts
+  `calibration_report.py --check` passes on the committed report, and that a
+  tampered report makes it fail (behavioral negative test, report restored in
+  `finally`). Added to the DEPLOY.md CI gate list.
 
 ## Report contents
 1. **Goal** — the 6 units strictly under the ≥40 floor in the 9,356 combined
-   pool (M08, P10, P12, C06, E03, E07) with their full source breakdown.
+   pool (M08, P10, P12, C06, E03, E07) with their full source breakdown, plus a
+   **near-floor watch** highlighting `P09` (49) and `E06` (41) — already ≥40
+   before the bank, but the closest units to the floor (per the plan's thin-unit
+   list), distinct from the strictly-below-floor units.
 2. **Before/after combined pool (all 42 units)** — all 42 rows with the 5 source
    columns (Repo 2022–25, 07A JELET 2026, 07A Legacy 17–21, 07B WBJEE 15–26,
    07C/D JEE Main 19–26), the combined before-pool, the unlimited bank and the
@@ -32,15 +40,20 @@ source columns) is encoded verbatim from the authoritative Drive source
    258 hard; 1,652 Cat-I / 32 Cat-II. Candidly documents **40/42 units with
    zero Cat-II** and **19/42 units with zero hard** items and their effect on the
    twist engine's weighted tiers.
-4. **Twist leverage — honest metrics** (audit Finding #2 remediation). The false
-   `bank × 3 × 2³²` multiplier is replaced with three script-computed metrics:
+4. **Twist leverage — honest metrics**. The false `bank × 3 × 2³²` multiplier is
+   not used. Three script-computed metrics:
    - **4a** shipped verified bank size per unit (1,684 total, 40/unit, 44 for E08);
-   - **4b** actual procedural generator capacity per unit (distinct
-     `(stemLatex, sorted_options)` items producible — 3,065 total, all ≥ the
-     40-Q shipped bank);
-   - **4c** client-side session combinatorics — C(N,B)/P(N,B) distinct session
-     draws/orderings for B ∈ {10,20,30,50}, across the three selection modes.
-   A PRNG seed only selects a subset/order; it never creates new items.
+   - **4b** **sampled** generator item count per unit — distinct
+     `(stemLatex, sorted_options)` keys found at seeds 0–49 per generator class.
+     Labelled explicitly as a **sample-based estimate, not an exhaustive
+     capacity** — not an upper bound; larger seed ranges yield more items
+     (e.g. M01: 143 at 50 seeds, 352 at 200);
+   - **4c** **theoretical session-draw upper bounds** — C(N,B)/P(N,B) for B ∈
+     {10,20,30,50}, explicitly labelled as unrestricted combinatorial bounds,
+     NOT reachable draw counts (Mixed mode's strata constraints and seeded
+     modes' finite seed space make reachable draws a subset). B>N handled
+     accurately: C(N,B)=0 mathematically; the client clamps to the full N-question
+     bank (one clamped composition).
 5. **Gap-closure table** — target ≥40 verified Qs per unit. **All 42 units
    meet the target.** No unit is under target; no remediation required.
 
@@ -48,14 +61,17 @@ source columns) is encoded verbatim from the authoritative Drive source
 - [x] Report generated from the actual emitted banks (script-computed, not
       hand-typed) — `calibration_report.py` reads `_data/papers/*.json`,
       `_data/units/*.json`, `_data/practice-sets/unlimited-*.json`.
-- [x] All 42 unit rows encoded with all 5 source columns (Finding #1) — no
-      `—` placeholders; E03 (18→58) included in the scarcity-closure table.
+- [x] All 42 unit rows encoded with all 5 source columns — no `—` placeholders;
+      E03 (18→58) included in the scarcity-closure table.
 - [x] In-Repo Verified Pool `400 → 2,084` AND Full Combined Pool `9,356 →
       11,040` reported consistently in Sections 2 and 5.
-- [x] Twist leverage is honest: generator capacity + session combinatorics,
-      NOT `bank × 2³²` (Finding #2).
-- [x] Candid zero-tier documentation in Section 3 + `--check` freshness gate
-      (Finding #3).
+- [x] Twist leverage is honest: sampled generator item count + theoretical
+      session-draw bounds, NOT `bank × 2³²`; sampled metric labelled as an
+      estimate, bounds labelled as upper bounds (not reachable draws).
+- [x] Candid zero-tier documentation in Section 3 + automated `--check` freshness
+      gate (`tests/phase18-calibration.test.mjs`, DEPLOY.md).
+- [x] P09 highlighted per the plan (near-floor watch), distinguished from the
+      strictly-below-floor units.
 - [x] Every unit meets the ≥40 verified-Qs target — **42/42 units ✅**. The
       previously thin units went from `E07`=4, `P10`=21, `C06`=29, `P12`=30,
       `M08`=32, `E03`=18 to 44–72 after adding the 40-Q unlimited bank.
@@ -67,16 +83,19 @@ source columns) is encoded verbatim from the authoritative Drive source
 - Unlimited bank: **1,684** Qs across **42** units
 - In-Repo Verified Pool: **400 → 2,084**
 - Full Combined Pool: **9,356 → 11,040**
-- Generator capacity: **3,065** distinct items (all units ≥ 40)
+- Sampled generator items: **3,065** distinct keys at seeds 0–49 (all units ≥ 40)
 - All 42 units: **≥40 verified Qs** ✅
 
 ## Artifacts
 - `docs/phases/phase-18/CALIBRATION_REPORT.md` — the calibration report (deliverable).
 - `scripts/generators/calibration_report.py` — the report generator (reproducible,
-  with `--check` freshness gate).
+  with `--check` freshness gate; requires sympy).
+- `tests/phase18-calibration.test.mjs` — automated freshness + tamper-detection
+  gate.
 
 ## Handoff to Phase 19
 The calibration report confirms every unit clears the ≥40 floor, the coverage
-gaps are closed, and the ∞ claim is backed by honest, measurable generator
-capacity and session-draw combinatorics. Phase 19 can publish the banks +
-report to Drive and run the final gate suite before the owner-signed commit.
+gaps are closed, and the ∞ claim is backed by honest, measurable sampled
+generator depth and theoretical session-draw bounds. Phase 19 can publish the
+banks + report to Drive and run the final gate suite before the owner-signed
+commit.

@@ -9,8 +9,9 @@ emitted banks (never hand-typed). It reads:
   - `_data/units/*.json`             — unit → pyqIds mapping (cross-checked
                                        against the matrix Repo column).
   - `_data/practice-sets/unlimited-*.json` — the Phase 15C emitted banks.
-  - `scripts/generators/registry.py` — generator classes (for capacity metric,
-                                       requires sympy; degrades gracefully).
+  - `scripts/generators/registry.py` — generator classes (for the sampled
+                                       capacity metric; requires a sympy-enabled
+                                       interpreter — the script exits 1 without it).
 
 The 42-unit calibration matrix (source columns Repo / 07A JELET 2026 / 07A
 Legacy 17–21 / 07B WBJEE 15–26 / 07C/D JEE Main 19–26 / Combined) is encoded
@@ -20,11 +21,13 @@ cross-checked against `_data/units/*.json` `pyqIds` (all 400 must resolve).
 
 Twist leverage is reported honestly: a PRNG seed selects a batch subset/order,
 it never creates new items. The report gives (a) shipped verified bank size,
-(b) actual procedural generator capacity (distinct items producible), and
-(c) client-side session combinatorics C(N,B) / P(N,B) labelled as distinct
-session draws — NOT a bank_size × 2³² "effective distinct items" multiplier.
+(b) a SAMPLED generator item count (distinct items found in a seed sample — an
+estimate, not an exhaustive capacity), and (c) THEORETICAL upper bounds on
+session combinatorics C(N,B) / P(N,B) — unrestricted subset/ordering counts,
+not necessarily the draws the client can actually reach. It is NOT a
+bank_size × 2³² "effective distinct items" multiplier.
 
-Usage:
+Usage (requires a sympy-enabled interpreter; the script exits 1 without sympy):
   python3 scripts/generators/calibration_report.py            # write report
   python3 scripts/generators/calibration_report.py --check    # verify in sync
 """
@@ -94,8 +97,17 @@ MATRIX = OrderedDict([
 # Batch sizes the client-side twist engine can draw per session (practice.js).
 BATCH_SIZES = [10, 20, 30, 50]
 
+# Seed range used by the sampled generator-item metric (Section 4b). The sample
+# is an estimate, not an exhaustive capacity; larger ranges yield more items.
+CAPACITY_SEEDS = 50
+
 # Units strictly < 40 in the 9,356 combined pool (scarcity list).
 SCARCE_UNITS = [uid for uid, m in MATRIX.items() if m[7] < TARGET_MIN_Q]
+
+# Units already ≥40 but closest to the floor — highlighted per the Phase 18 plan's
+# thin-unit list (P09) and the next-closest unit (E06=41). Distinct from SCARCE_UNITS.
+NEAR_FLOOR_UNITS = [uid for uid, m in MATRIX.items()
+                    if TARGET_MIN_Q <= m[7] < TARGET_MIN_Q + 10]
 
 
 def load_json(path):
@@ -139,11 +151,14 @@ def compute_bank_stats():
     return stats
 
 
-def compute_generator_capacity(max_seeds=50):
-    """Actual procedural generator capacity per unit: distinct (stem, sorted
-    option-latex) items producible across each unit's Generator classes and a
-    seed range. Requires sympy + the generators; returns {} if unavailable
-    (e.g. system python without sympy) so the report degrades gracefully."""
+def compute_generator_capacity(max_seeds=CAPACITY_SEEDS):
+    """Sampled generator item count per unit: distinct (stem, sorted
+    option-latex) keys produced when each unit's Generator classes are
+    sampled at seeds 0..max_seeds-1. This is a SAMPLE of the generator's
+    parameter space, not an exhaustive capacity: it is an estimate that
+    grows with the seed range and may miss items producible outside the
+    sampled seeds. Requires sympy + the generators; returns {} if unavailable
+    (e.g. system python without sympy)."""
     try:
         sys.path.insert(0, os.path.join(ROOT, "scripts"))
         from generators.registry import REGISTRY
@@ -171,16 +186,16 @@ def compute_generator_capacity(max_seeds=50):
 
 
 def comb_or_none(n, k):
-    """C(n,k) or None when k > n (all seeds return the same n items)."""
+    """C(n,k); 0 when k > n (mathematically no k-subset exists)."""
     if k > n:
-        return None
+        return 0
     return math.comb(n, k)
 
 
 def perm_or_none(n, k):
-    """P(n,k) or None when k > n."""
+    """P(n,k); 0 when k > n (mathematically no k-permutation exists)."""
     if k > n:
-        return None
+        return 0
     return math.perm(n, k)
 
 
@@ -242,6 +257,15 @@ def main():
     for uid in SCARCE_UNITS:
         w(f"- `{uid}` = {MATRIX[uid][7]} ({MATRIX[uid][2]} Repo + {MATRIX[uid][3]} 07A 2026 + "
           f"{MATRIX[uid][4]} 07A Legacy + {MATRIX[uid][5]} 07B + {MATRIX[uid][6]} 07C/D)")
+    w("")
+    w("**Near-floor watch (already ≥40, but closest to the floor):** the plan's thin-unit")
+    w("list also includes units that were already above the 40 floor yet closest to it.")
+    w("These are highlighted for transparency and are distinct from the units above that")
+    w("were strictly below the floor:")
+    w("")
+    for uid in NEAR_FLOOR_UNITS:
+        w(f"- `{uid}` = {MATRIX[uid][7]} — already ≥40 before the bank (not below the floor); "
+          f"the unlimited bank lifts it to {MATRIX[uid][7] + bank_stats[uid]['size']}.")
     w("")
     w("## 2. Before / After Combined Pool (all 42 units)")
     w("")
@@ -345,16 +369,19 @@ def main():
       f"(40 per unit, 44 for E08).")
     w("")
 
-    w("### 4b. Actual procedural generator capacity (distinct items producible)")
+    w("### 4b. Sampled generator item count (distinct items found in a seed sample)")
     w("")
     w("Each unit's Python `Generator` classes draw from explicit finite parameter lists.")
-    w("The capacity below is the count of distinct `(stemLatex, sorted_options)` items")
-    w("producible across each unit's generator parameter space — computed by sampling")
-    w("each generator across its seed range.")
+    w(f"The count below is the number of distinct `(stemLatex, sorted_options)` keys")
+    w(f"found when each generator class is sampled at seeds **0–{CAPACITY_SEEDS - 1}**")
+    w(f"(`calibration_report.py` `compute_generator_capacity(max_seeds={CAPACITY_SEEDS})`). This is a")
+    w("**sample-based estimate, not an exhaustive capacity**: the count grows with the")
+    w("seed range and is an ESTIMATE of how many distinct items the generator can")
+    w("produce, not a proven upper or lower bound on its true parameter space.")
     w("")
     if capacity:
-        w("| Unit | Shipped bank | Generator capacity (distinct items) | Capacity ≥ shipped? |")
-        w("|:-----|------------:|------------------------------------:|:------------------:|")
+        w("| Unit | Shipped bank | Sampled distinct items (seeds 0–49) | Sample ≥ shipped? |")
+        w("|:-----|------------:|---------------------------------:|:------------------:|")
         cap_total = 0
         for uid in unit_order:
             b = bank_stats[uid]
@@ -363,23 +390,38 @@ def main():
             w(f"| {uid} | {b['size']} | {cap:,} | {'✅' if cap >= b['size'] else '⚠️'} |")
         w(f"| **Total** | **{total_unlimited:,}** | **{cap_total:,}** | |")
         w("")
-        w("The generator capacity is the honest upper bound on regenerable depth: the bank")
-        w("is a deterministic slice of a finite, measurable parameter space (not infinite).")
+        w("**Limitations:** the sample covers only seeds 0–49 per generator class. The")
+        w("true number of producible distinct items is **at least** this sample and")
+        w("**likely larger** — e.g. M01 yields 143 distinct keys at 50 seeds but 352 at")
+        w("200 seeds. The sample is a lower-bound-style estimate of generator depth; it")
+        w("is **not** an upper bound, and it is not a proof of any capacity claim.")
     else:
         w("_Generator capacity requires a sympy-enabled interpreter to run")
         w("`scripts/generators/calibration_report.py`. Re-run with the venv to populate")
         w("this table; the shipped bank size (4a) is always computed._")
     w("")
 
-    w("### 4c. Client-side session combinatorics (distinct session draws)")
+    w("### 4c. Theoretical session-draw bounds (upper bounds, not reachable draws)")
     w("")
-    w("For a bank of N questions, the client draws B questions per session (B ∈ {10, 20,")
-    w("30, 50}). The number of **distinct B-question subsets** is C(N,B); the number of")
-    w("**distinct ordered draws** is P(N,B) = N!/(N−B)!. When B > N, every seed returns the")
-    w("same N questions (subset count = 1). These are *session draws/orderings*, not new")
-    w("questions. Three selection modes (Standard adaptive/balanced, WBJEE-JEE Twist")
-    w("weighted, Mixed stratified) each produce a draw; optional BYOK AI Twist rephrases")
-    w("stems when a governed vault is configured.")
+    w("For a bank of N questions, C(N,B) counts the **unrestricted** number of distinct")
+    w("B-question subsets and P(N,B) = N!/(N−B)! counts the **unrestricted** number of")
+    w("distinct ordered B-question draws. These are **theoretical upper bounds** on what")
+    w("any session could draw — they count every subset/ordering combinatorially,")
+    w("including draws the client cannot actually reach:")
+    w("")
+    w("- **Mixed mode** selects by difficulty strata, so a draw must respect strata")
+    w("  composition (e.g. M01's mixed 10-Q draw takes from both its easy and medium")
+    w("  strata — an all-medium subset, counted in C(40,10), is not a reachable draw);")
+    w("- **Seeded modes** (Standard, WBJEE-JEE Twist) draw via the seeded PRNG, so the")
+    w("  reachable draws are bounded by the finite seed space, not by all C(N,B) subsets;")
+    w("- **When B > N**, C(N,B) and P(N,B) are **mathematically 0** — no B-subset of an")
+    w("  N-element set exists. The client **clamps** to the full N-question bank (one")
+    w("  possible clamped composition), so the *clamped* draw count is 1, not C(N,B).")
+    w("")
+    w("Three selection modes (Standard adaptive/balanced, WBJEE-JEE Twist weighted,")
+    w("Mixed stratified) each produce a draw; optional BYOK AI Twist rephrases stems")
+    w("when a governed vault is configured. The table below is labelled for bounds, not")
+    w("for reachable draws.")
     w("")
     w("| Unit | N | C(N,10) | C(N,20) | C(N,30) | C(N,50) | P(N,10) | P(N,20) | P(N,30) |")
     w("|:-----|--:|--------:|--------:|--------:|--------:|--------:|--------:|--------:|")
@@ -388,16 +430,19 @@ def main():
         cells = [f"{uid} | {n}"]
         for b in BATCH_SIZES[:4]:
             c = comb_or_none(n, b)
-            cells.append(f"{c:,}" if c is not None else "1 (B>N)")
+            cells.append(f"{c:,}" if c > 0 else "0 (B>N)")
         for b in BATCH_SIZES[:3]:
             p = perm_or_none(n, b)
-            cells.append(f"{p:,}" if p is not None else "1 (B>N)")
+            cells.append(f"{p:,}" if p > 0 else "0 (B>N)")
         w("| " + " | ".join(cells) + " |")
     w("")
-    w("**Interpretation:** the ∞ feel comes from (1) the regenerable generator capacity")
-    w("(4b) and (2) the large but finite number of distinct session draws (4c) — not from")
-    w("an unbounded 2³² multiplier. For B=50 on a 40-Q bank, C(40,50)=1: every seed returns")
-    w("the same 40 questions, confirming the bound is real and measurable.")
+    w("**Interpretation:** the ∞ feel comes from (1) the sampled generator item count")
+    w("(4b) and (2) the large but finite theoretical session-draw bounds (4c) — not from")
+    w("an unbounded 2³² multiplier. These bounds are not reachable draw counts: Mixed")
+    w("mode's strata constraints and the seeded modes' finite seed space make the actual")
+    w("reachable draws a subset of these combinatorial counts. For B=50 on a 40-Q bank,")
+    w("C(40,50)=0 (no 50-subset of 40 exists); the client clamps to the full 40-question")
+    w("bank, whose single clamped composition is the only reachable draw.")
     w("")
 
     w("## 5. Gap-Closure Table (target ≥40 verified Qs / unit)")
@@ -432,11 +477,14 @@ def main():
     w("  Repo column (400/400 resolve).")
     w("- **Unlimited bank stats:** `_data/practice-sets/unlimited-*.json` (42 banks, 1,684")
     w("  Qs); difficulty/category read from each question's fields.")
-    w("- **Generator capacity:** computed by sampling each unit's `Generator` classes")
-    w("  across a seed range and counting distinct `(stemLatex, sorted_options)` keys")
+    w("- **Sampled generator items:** computed by sampling each unit's `Generator` classes")
+    w(f"  at seeds 0–{CAPACITY_SEEDS - 1} and counting distinct `(stemLatex, sorted_options)`")
+    w("  keys — a sample-based estimate, not an exhaustive capacity")
     w("  (requires a sympy-enabled interpreter).")
-    w("- **Session combinatorics:** C(N,B) / P(N,B) via `math.comb` / `math.perm`; the")
-    w("  twist engine draws B∈{10,20,30,50} from the fixed bank.")
+    w("- **Session-draw bounds:** C(N,B) / P(N,B) via `math.comb` / `math.perm` —")
+    w("  theoretical upper bounds on unrestricted subsets/orderings for the batch sizes")
+    w("  B∈{10,20,30,50} the twist engine can request; reachable draws are constrained")
+    w("  by mode (Mixed strata, seeded PRNG seed space) and are a subset of these bounds.")
     w("- **Regenerate:** `python3 scripts/generators/calibration_report.py`")
     w("- **Freshness check:** `python3 scripts/generators/calibration_report.py --check`")
     w("  verifies `CALIBRATION_REPORT.md` matches the regenerated output.")

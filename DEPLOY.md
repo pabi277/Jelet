@@ -254,7 +254,9 @@ Gates: `tests/deployment-seo.test.mjs` enforces all of the above.
 
 ## CI gates before shipping
 
-Run all of these from the repository root (all must exit 0):
+Run all of these from the repository root (all must exit 0). The Python gates
+marked `sympy` need a sympy-enabled interpreter — they fail with exit 1 without
+it (e.g. `python3 -m venv /tmp/pyq_work/venv && pip install sympy`):
 
 ```bash
 node tests/db-backup.test.mjs
@@ -266,13 +268,14 @@ node tests/ai-compact.test.mjs
 node tests/update-manager.test.mjs
 node tests/deployment-seo.test.mjs
 node tests/phase17-qa-harness.test.mjs
+node tests/phase18-calibration.test.mjs          # calibration report --check (sympy)
 node scripts/bump_version.mjs --check
 node scripts/check_tokens_and_links.mjs
 node scripts/generators/render_check.mjs
 python3 scripts/verify_corpus.py
-python3 scripts/verify_solutions_sympy.py
-python3 scripts/generators/verify_bank.py --all
-python3 scripts/generators/calibration_report.py --check
+python3 scripts/verify_solutions_sympy.py        # sympy
+python3 scripts/generators/verify_bank.py --all  # sympy
+python3 scripts/generators/calibration_report.py --check  # sympy
 ```
 
 ## Data updates
