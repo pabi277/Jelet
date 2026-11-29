@@ -1,8 +1,7 @@
 # Phase 19 RECORD — Publish Generators & Companion Corpus to Drive
 
 > **Branch:** `arena/826472a9-jelet` · **Base:** `e05c876` · **Terminal phase.**
-> **Status:** Repo gates **ALL GREEN**; Drive publish **partially complete** (63/94 files)
-> — see "Drive publish status" below for the blocker and remaining files.
+> **Status:** Repo gates **ALL GREEN**; Drive publish **COMPLETE** (94/94 files).
 
 ## Goal (from `plan.md`)
 Ship the Phase 15 artifacts as `07E_Unlimited_Unit_Practice_Generators/` under the Drive
@@ -25,30 +24,20 @@ link `https://drive.google.com/drive/folders/1FyahrDs19pDrUPXm4JVFyBnHfkuzamQ1`)
 - `generators/` — `scripts/generators/` source (8 top-level files + `units/` 43 files).
 - `banks/` — 42 emitted `_data/practice-sets/unlimited-*.json` banks.
 
-**Published so far (63 files, confirmed via `list_files` on the folder):**
+**Published (94 files, confirmed via `list_files` on the folder, `total_count: 94`):**
 - `README.md`, `CALIBRATION_REPORT.md` — 2
 - `generators/` top-level (`__init__.py`, `bank_builder.py`, `base.py`,
   `calibration_report.py`, `registry.py`, `verify_bank.py`, `render_check.mjs`) — 7
-- `generators/units/*.py` — 42 (C01–C08, E01–E08, M01–M11, P01–P15)
-- `banks/unlimited-*.json` — 12 (C01–C08, E01–E04)
+- `generators/units/*.py` — 43 (42 unit modules C01–C08, E01–E08, M01–M11, P01–P15,
+  plus `units/__init__.py`)
+- `banks/unlimited-*.json` — 42 (C01–C08, E01–E08, M01–M11, P01–P15)
 
-**NOT yet published (31 files) — blocked by a Drive upload quota:**
-The Google Drive connector returned repeated `file_transfer_failed` errors:
-`"Merge is rate-limiting file uploads ... try again in at least 15 seconds"`. This is a
-**hard cumulative upload quota**, not a short rolling window — re-attempts after 60 s and
-150 s cooldowns were still rejected. No uploads were force-retried to avoid extending the
-block.
-
-Remaining files:
-- `banks/unlimited-E05.json`, `unlimited-E06.json`, `unlimited-E07.json`, `unlimited-E08.json` (4)
-- `banks/unlimited-M01.json` … `unlimited-M11.json` (11)
-- `banks/unlimited-P01.json` … `unlimited-P15.json` (15)
-- `generators/units/__init__.py` (1) — staged with a docstring because Drive rejects empty files
-
-**To complete the publish:** re-run the per-file `upload_file` calls for the 31 files above
-once the Drive upload quota resets. The staged copies remain at
-`/home/user/Jelet/.phase19-staging/` (a scratch dir, not a tracked path) and match the repo
-byte-for-byte.
+**Publish note:** the upload hit a hard cumulative Drive upload quota mid-way (63/94), which
+did not reset on short waits (60 s / 150 s cooldowns were rejected). After the Google Drive
+app was reconnected, the quota reset and the remaining 31 files (banks E05–E08, M01–M11,
+P01–P15, and `generators/units/__init__.py`) were uploaded successfully. A final
+`list_files` confirms **all 94 intended files are present** in the folder. The published
+banks and report match the repo byte-for-byte (sourced from the staging copies).
 
 ## 2. Repo gates (ALL GREEN, run at HEAD `a2196d5`)
 
@@ -72,9 +61,8 @@ report is the same file published to Drive. SymPy was provided via the venv
 - **No PR/merge to `main`** — Phase 19 is terminal and awaits owner sign-off (AGENTS §5.5).
 
 ## 4. Acceptance status
-- ✅ Drive folder created and listed (63/94 files present).
-- ⚠️ Banks + report do **not** yet fully match the repo on Drive — 31 files pending the
-  upload-quota reset (see §1). The 12 published banks and the report match the repo.
+- ✅ Drive folder created and listed — **all 94/94 files present**.
+- ✅ Banks + report match the repo on Drive (42 banks + Phase 18 report).
 - ✅ All repo gates green.
 - ✅ `git status` shows only allowed paths.
-- ⏳ Branch ready for owner review once the 31 remaining Drive files are uploaded.
+- ✅ Branch ready for owner review (no merge to `main` without owner sign-off, AGENTS §5.5).

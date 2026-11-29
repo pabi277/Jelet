@@ -188,9 +188,10 @@ Phase 18 `CALIBRATION_REPORT.md`, and a `README.md` manifest.
 - `check_tokens_and_links.mjs` — 0 raw hex, 0 broken links, 0 copyrighted files.
 - `node --test tests/*.test.mjs` — 271 pass / 0 fail.
 
-**Drive publish note:** 63 of 94 intended files were uploaded before the Google Drive
-connector hit a hard cumulative upload quota (`file_transfer_failed` — rate-limited, not a
-short window). The 31 remaining files (banks E05–E08, M01–M11, P01–P15, and
-`generators/units/__init__.py`) are staged at `.phase19-staging/` and pending a quota
-reset; see `docs/phases/phase-19/record.md` for the full list and status. No PR/merge to
-`main` — awaits owner sign-off (AGENTS §5.5).
+**Drive publish note:** all **94 intended files** were uploaded to the Drive folder
+`07_PYQ_Problem_Bank_OCR_Vector/07E_Unlimited_Unit_Practice_Generators/`
+(folder `1FyahrDs19pDrUPXm4JVFyBnHfkuzamQ1`): 42 banks, 43 `units/*.py` files, 7 top-level
+generator sources, `README.md`, and `CALIBRATION_REPORT.md`. A mid-way upload quota was
+cleared after reconnecting the Drive app; a final `list_files` confirms 94/94 present.
+No PR/merge to `main` — awaits owner sign-off (AGENTS §5.5). See
+`docs/phases/phase-19/record.md` for full details.
