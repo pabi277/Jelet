@@ -2563,7 +2563,13 @@
   padding: var(--space-s) var(--space-m);
 }
 .segmented--compact {
-  min-width: 190px;
+  /* Phase 19 recheck: a fixed `min-width: 190px` scales with CSS `zoom: 2`
+     to 380px and overflows a 360px viewport, clipping the mode toggle. Let the
+     control size to its content and cap it at the available width instead, so
+     it stays usable at 200% zoom (the grid's auto-fit minmax(0,1fr) still
+     distributes the three options evenly). */
+  min-width: 0;
+  max-width: 100%;
 }
 .segmented--compact .segmented__opt {
   /* keep the full 48px tap target even in the compact variant (Phase 16) */
