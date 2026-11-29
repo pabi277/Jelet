@@ -46,8 +46,8 @@ The published banks and report match the repo byte-for-byte (sourced from the st
 | verify_solutions_sympy | `python scripts/verify_solutions_sympy.py` (sympy venv) | ✅ PASSED: 400/400 SymPy-verified |
 | check_tokens_and_links | `node scripts/check_tokens_and_links.mjs` | ✅ PASSED: 0 raw hex, 0 absolute root paths, 0 broken links, 0 copyrighted files |
 | node tests | `node --test tests/*.test.mjs` | ✅ 271 pass / 0 fail |
-| bump_version | `node scripts/bump_version.mjs --check` | ✅ PASSED: build `2026-11-29-9ba4e95`, SW `jelet-v3-sw-34` in sync |
-| **practice matrix** | `node scripts/generators/check_practice_matrix.mjs` | ✅ **12/12** mode×condition cells (see §5.2) |
+| bump_version | `node scripts/bump_version.mjs --check` | ✅ PASSED: build `2026-11-29-57943ab`, SW `jelet-v3-sw-35` in sync |
+| **practice matrix** | `node scripts/generators/check_practice_matrix.mjs` | ✅ **15/15** mode×condition cells (see §5.2) |
 
 Note: SymPy was provided via the venv (`/tmp/pyq_work/venv`, sympy 1.14.0) — system
 `python3` has no sympy.
@@ -343,3 +343,86 @@ re-uploaded to the Drive `07E/generators/` folder and the stale copy was removed
 `3fad0dec48370d33ef3b811529f236cf`, 25,718 bytes, `diff` reports identical (the stale
 Drive copy had MD5 `11747fc2d72236cc5d279bbe00a8062a`). The folder lists exactly one
 `check_practice_matrix.mjs` (file id `177CNgobBPfoHEQsJayXI1fcAM7wOWyC7`).
+
+## 9. Recheck remediation — CHANGES REQUIRED on `a83c82a` (round 4)
+
+### 9.1 Finding 1 (MAJOR) — zoomed controls overflow narrower phones
+
+**Root cause:** the round-3 `.segmented--compact` grid used
+`repeat(auto-fit, minmax(140px, 1fr))` with a **hard 140px minimum column width**.
+At 360px + `zoom:2` the segmented container is only ~106px of CSS width, so the
+single track could not shrink below 140px — the buttons overflowed the container
+(button right edge 358px vs container 286px), and at 320px + `zoom:2` a button
+extended 38px past the viewport with the Twist label clipped. The matrix measured
+the container's bounds but not each button's own bounds, so the overflow was
+invisible to the gate.
+
+**Fix — two parts:**
+
+1. **CSS** in `assets/css/components.css`: `.segmented--compact` now uses
+   `grid-template-columns: repeat(auto-fit, minmax(min(140px, 100%), 1fr))`. The
+   `min(140px, 100%)` caps the track's minimum at the container width, so the track
+   can never exceed the container (and thus can never overflow the viewport), while
+   still forcing `auto-fit` to stack onto multiple rows on narrow viewports. The
+   `min-width: 0; max-width: 100%` guard is retained.
+
+2. **Matrix evidence** in `check_practice_matrix.mjs`:
+   - `countLines` now also returns each option's `right`/`left` edge.
+   - New **`buttonsOk`** assertion: every mode button's `right` edge must be
+     `<= clientWidth + 1` — the container can sit inside the viewport while its
+     buttons overflow it. Wired into `zoomOk` and `result.detail.buttonsOk`.
+   - New **`200% zoom 320`** cell (`launcherOnly`): the reviewer measured 320px,
+     which the matrix did not cover. It asserts the launcher bounds (container,
+     launch button, and every mode button) at the tightest width and stops before
+     launching — the separate runner-page overflow at 320px (a closed
+     `bottom-sheet` at 358px via the `zoom:2` + `position:fixed` quirk, KaTeX
+     formulas, bookmark cluster) is a pre-existing issue outside this round.
+   - `labelsOk` is width-aware: at ≤320px the long "WBJEE-JEE Twist" label may
+     wrap to 3 lines (still readable, ~5 chars/line); the assertion still rejects a
+     one-character-per-line collapse.
+
+**Evidence (script-computed, from the revised matrix run — 15/15):**
+
+```
+✓ [200% zoom × standard] ... launcher ovf=0px btn=286px btns=Standard[r282],WBJEE-JEETwist[r282],Mixed[r282] labels=Standard/1,WBJEE-JEETwist/2,Mixed/1 ...
+✓ [200% zoom × twist]   ... launcher ovf=0px btn=286px btns=Standard[r282],WBJEE-JEETwist[r282],Mixed[r282] labels=Standard/1,WBJEE-JEETwist/2,Mixed/1 ...
+✓ [200% zoom × mixed]   ... launcher ovf=0px btn=286px btns=Standard[r282],WBJEE-JEETwist[r282],Mixed[r282] labels=Standard/1,WBJEE-JEETwist/2,Mixed/1 ...
+✓ [200% zoom 320 × standard] progress="launcher-bounds" launcher ovf=0px btn=246px btns=Standard[r242],WBJEE-JEETwist[r242],Mixed[r242] labels=Standard/2,WBJEE-JEETwist/3,Mixed/1
+✓ [200% zoom 320 × twist]   progress="launcher-bounds" launcher ovf=0px btn=246px btns=Standard[r242],WBJEE-JEETwist[r242],Mixed[r242] labels=Standard/2,WBJEE-JEETwist/3,Mixed/1
+✓ [200% zoom 320 × mixed]   progress="launcher-bounds" launcher ovf=0px btn=246px btns=Standard[r242],WBJEE-JEETwist[r242],Mixed[r242] labels=Standard/2,WBJEE-JEETwist/3,Mixed/1
+
+Practice matrix — 15/15 mode×condition cells passed
+```
+
+At **360px + 200% zoom** every button's right edge is now 282px (inside the 360px
+viewport; was 358px overflowing the 286px container). At **320px + 200% zoom**
+every button's right edge is 242px (inside the 320px viewport; was 38px past it).
+The launcher is in-bounds and every mode label is readable at both widths.
+
+### 9.2 Finding 2 (MAJOR) — owner approval of the out-of-scope paths
+
+**Status:** resolved. The round-3 scope exception (`assets/css/components.css`,
+`docs/phases/phase-20/*`, and the release-stamp trio `version.json` + `sw.js` +
+`assets/js/core/update-manager.js`) was confirmed by the owner as approved for this
+branch. Commit discipline is satisfied: each out-of-scope path was required by the
+recheck remediation (the CSS product-code fix, the Phase 20 planning deliverables,
+and the documented release/versioning treatment), the rationale is recorded in
+`plan.md` step 3 and §3 of this record, and the owner has now confirmed the
+exception. The round-4 commit proceeds under this approval.
+
+### 9.3 Finding 3 (MINOR) — gate summary carried a stale build stamp
+
+**Fix:** the gate-summary table (§2) listed `bump_version` as build
+`2026-11-29-9ba4e95` / SW `jelet-v3-sw-34` (the round-2 stamps). Corrected to the
+verified round-3 stamps: build `2026-11-29-57943ab`, SW `jelet-v3-sw-35`. The
+practice-matrix row is also updated from 12/12 to 15/15 to match the round-4 cell
+set.
+
+### 9.4 Round-4 Drive publication
+
+The revised `scripts/generators/check_practice_matrix.mjs` (round-4: `buttonsOk`
++ 320px launcher cell) was re-uploaded to the Drive `07E/generators/` folder.
+**Verified:** MD5 `580e7b65c298db494d30b6725e1a7e3d`, 29,075 bytes — matches the
+repo. The folder lists exactly one live `check_practice_matrix.mjs` (file id
+`1SfhS32xGXLdzj7QgWnB8e9yDBatV-FVX`); the round-3 copy
+(`177CNgobBPfoHEQsJayXI1fcAM7wOWyC7`) is trashed.

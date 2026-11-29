@@ -2575,10 +2575,19 @@
      stack the rest onto additional rows when the viewport is too narrow for
      three readable labels — one row of three on desktop/tablet, a vertical
      stack on a phone at 200% zoom. `1fr` still stretches each column to fill
-     the available width, so no horizontal overflow and no clipping. */
+     the available width, so no horizontal clipping.
+
+     Phase 19 recheck round 4: a bare `minmax(140px, 1fr)` has a HARD 140px
+     minimum, so when the container is narrower than 140px (e.g. 360px + 200%
+     zoom leaves ~106px of CSS width for the control) the single track cannot
+     shrink below 140px and overflows the container — the mode buttons extended
+     past the container edge (and past the viewport at 320px). Cap the minimum at
+     the container's own width with `min(140px, 100%)`: the track min never
+     exceeds what fits, so it can never overflow, while a 140px min still forces
+     stacking (1 column) on narrow viewports and three equal columns on wide ones. */
   min-width: 0;
   max-width: 100%;
-  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(140px, 100%), 1fr));
 }
 .segmented--compact .segmented__opt {
   /* keep the full 48px tap target even in the compact variant (Phase 16) */
