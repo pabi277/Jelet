@@ -35,7 +35,7 @@ committed tree must reproduce the same numbers.
 
 ### M01 — Matrices up to Order 3
 
-- **Commit:** `__M01_COMMIT__`
+- **Commit:** `c65e53f615077149727750a871397d5d81d69d93`
 - **Type inventory (Step 0 survey + 2026-11-29 full-corpus audit):** tier 1 (PYQ-backed): **20** · tier 2 (canonical gap-fill): **8** · tier 3 (excluded): **3**
 - **Context — full-corpus audit (2026-11-29):** the initial Step-0 survey used
   `read_file_text`, which **truncates the middle of large Drive files** (start+end only), so
@@ -145,8 +145,8 @@ committed tree must reproduce the same numbers.
   - PYQ text never transcribed — templates are structurally similar, SymPy-computed,
     canonical parameter stems (AGENTS §5.2). Tier tags carry exam + year from the full
     corpus audit (JEE 2019–2026, JELET legacy + 2026, WBJEE 2021 + 2025).
-- **Reviewer gate (Step 8) — first pass: `CHANGES REQUIRED`** (reviewed at `__REVIEW_COMMIT__`,
-  unit commit `__M01_COMMIT__`). Findings and resolution:
+- **Reviewer gate (Step 8) — first pass: `CHANGES REQUIRED`** (reviewed at `ce002f6716238f5340d3756d5cdc9ab1eb03d431`,
+  unit commit `c65e53f615077149727750a871397d5d81d69d93`). Findings and resolution:
   1. **BLOCKER — `matrix_skew_count` under-specified.** The stem constrained entries to
      an unspecified set of `k` elements but keyed `k^{n(n−1)/2}`, which is only valid for
      a set closed under additive inverses and containing 0. **Fixed:** the generator now

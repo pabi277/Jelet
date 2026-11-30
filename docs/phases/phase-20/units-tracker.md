@@ -38,7 +38,7 @@
 | C06 | CHEM | Metallurgy | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
 | P09 | PHYS | Thermal Expansion of Solids | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
 | P10 | PHYS | Transmission of Heat | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
-| M01 | MATH | Matrices up to Order 3 | 4 | 20 | 8 | 28 | 32 | 152 | DONE | `__M01_COMMIT__` |
+| M01 | MATH | Matrices up to Order 3 | 4 | 20 | 8 | 28 | 32 | 152 | DONE | `c65e53f615077149727750a871397d5d81d69d93` |
 | M02 | MATH | Determinants up to Order 3 | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
 | M03 | MATH | Complex Numbers | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
 | M04 | MATH | Co-ordinate Geometry (2D) | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
