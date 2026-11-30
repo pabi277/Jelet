@@ -24,7 +24,42 @@ unit's bank.
   provably wrong.
 
 **Current inventory (verified):** 42 units · 170 templates · 1,684 questions. 40 units have
-4 templates; E07 and E08 have 5. `DEFAULT_PER_TEMPLATE = 10`.
+4 templates; E07 and E08 have 5. Existing templates were built at
+`DEFAULT_PER_TEMPLATE = 10` (E07 = 8).
+
+**Phase 20 rule (locked):** every *new* template contributes **3–4 questions — maximum**,
+via the builder's per-template override (`bank_builder.py`). Existing templates keep
+their 10 (or 8) and are frozen — their output stays byte-identical. Breadth of *types*,
+not depth per type, is what Phase 20 adds.
+
+---
+
+## 1A. Sourcing a template: the tier model (locked)
+
+Phase 20 does not invent templates in a vacuum, and it does not mirror PYQs blindly. Every
+new template is sourced in one of three tiers, decided **before** authoring (full survey
+procedure in `unit-workflow.md` Step 0):
+
+| Tier | What it is | Author it? |
+|:-----|:-----------|:----------:|
+| **Tier 1 — PYQ-backed** | A problem type **actually asked** in the combined JELET + WBJEE + JEE PYQ corpora (Drive) for this unit | **Yes — mandatory.** Every PYQ-backed type of the unit becomes a template. |
+| **Tier 2 — Canonical gap-fill** | A standard type that **belongs to the unit's own scope** (unit reference/syllabus, parameter space) but never appeared in the collected PYQs | **Yes.** The PYQ window is a sample of what was *asked*, not the space of what can be asked. A unit with ~15 PYQ types but 19–20 canonical types gets all 19–20. |
+| **Tier 3 — Excluded** | A type drifting into another unit's territory, or one that cannot be parameterised with a SymPy-computed answer (no verifiable `SPEC` path) | **No.** Force-fitting these breaks the verification discipline and adds noise, not depth. |
+
+**Rules for tier 2 (gap-fill):**
+- It must be **canonical** — justified by the unit's own reference material and syllabus,
+  not invented to hit a count.
+- It must be **fully parameterisable** — the answer computable by SymPy and the `SPEC`
+  regex-extractable, same as tier 1.
+- It must stay **in scope** — if it is really another unit's topic, it is tier 3.
+
+**PYQs are design references, never source text:** the PYQ corpora tell you which types,
+parameterisations and difficulty levels examiners use. Stems, options, solutions and
+figures are **100% originally authored** (AGENTS §5.2). Never transcribe a PYQ into the
+repo; never commit any Drive material.
+
+**Traceability:** tag every new template in `record.md` as `pyq-backed` (with the exam(s)
+and year(s) it traces to) or `canonical-fill` (gap type, with its justification).
 
 ---
 
@@ -131,10 +166,12 @@ value, replace them with `ans±1, ans±2` (or a safe fallback). This prevents
 
 **Parameter pool richness (why it matters):** the builder retries up to `MAX_RETRIES = 60`
 seeds per question and **stops a template early** when it cannot produce a unique stem
-(pool exhaustion — the reason E08 is 44, not 50). A template with a tiny pool
-(`rng.choice([1,2])`) will exhaust quickly and contribute far fewer than `per_tpl`
-questions. **Design pools with ≥6–10 varied values** and parameters that interact
-(multi-parameter formulas give far more distinct stems than single-parameter ones).
+(pool exhaustion — the reason E08 is 44, not 50). Under the Phase 20 rule a new template
+only needs to yield **3–4 unique questions**, so even modest pools are sufficient — but
+design pools with ≥6–10 varied values and parameters that interact (multi-parameter
+formulas give far more distinct stems than single-parameter ones) so the template always
+reaches its full 3–4. A new template that caps out below 3 is a design signal, not a
+silent pass — note it in `record.md`.
 
 ---
 
@@ -236,6 +273,11 @@ existing template's index — and therefore every existing question — **byte-i
 Also **import** the new class at the top of `registry.py` (the existing import block for
 that unit), and add it to the `REGISTRY` list.
 
+**Register the question count:** add the template to the builder's per-template override
+in `bank_builder.py` (`PER_TEMPLATE_TPL["<template_name>"] = 3` or `4`). This is what
+makes the new template emit 3–4 questions while every existing template keeps its
+original count and stays byte-identical.
+
 ---
 
 ## 7. Category-II (multi-correct) questions — when and how
@@ -273,10 +315,12 @@ question genuinely has multiple correct statements (e.g. "which of these are tru
 
 ---
 
-## 9. Worked example — adding a 5th template to C01 (Atomic Structure)
+## 9. Worked example — adding a PYQ-backed template to C01 (Atomic Structure)
 
-**Goal:** add `atom_rydberg` (Rydberg formula: `1/λ = R(1/n1² − 1/n2²)`) to C01, growing
-the bank from 40 → 50 (Option A, default 10/template).
+**Goal:** add `atom_rydberg` (Rydberg formula: `1/λ = R(1/n1² − 1/n2²)`) to C01 — a
+**Tier 1 (PYQ-backed)** type seen in the JEE Main / WBJEE PYQ corpora for this unit.
+The template targets **3–4 questions** (Phase 20 rule); C01's bank grows 40 → 43–44
+from this one template, and further templates take it higher.
 
 ### Step 1 — author the class in `scripts/generators/units/C01.py`
 
@@ -334,11 +378,13 @@ Add `C01Rydberg` to the C01 import, then append:
 > The regexes must match the **exact** stem formatting (`$R=3$`, `$n_1=2$`, `$n_2=5$`).
 > If you change the stem wording, update the regexes to match.
 
-### Step 4 — rebuild + gate (see `unit-workflow.md`)
+### Step 4 — register the per-template count + rebuild + gate (see `unit-workflow.md`)
 
-Run `bank_builder.py`, then the full gate suite. C01's bank should now be 50 questions,
-with the new template contributing 10, and `verify_bank.py --all` re-deriving every
-`atom_rydberg` question from its stem.
+Register the template's 3–4 target in the builder's per-template override
+(`PER_TEMPLATE_TPL["atom_rydberg"] = 4`, once per template — existing templates are
+untouched). Run `bank_builder.py`, then the full gate suite. C01's bank should now be
+43–44 questions, with the new template contributing 3–4, and `verify_bank.py --all`
+re-deriving every `atom_rydberg` question from its stem.
 
 ---
 
@@ -347,8 +393,12 @@ with the new template contributing 10, and `verify_bank.py --all` re-deriving ev
 **DO**
 - Compute every correct answer with SymPy; derive distractors from the same expression.
 - Use `latex_expr` for all computed LaTeX; use `build_options`/`build_options_cat2`.
-- Design rich parameter pools (≥6–10 values, interacting parameters).
+- Design rich parameter pools (≥6–10 values, interacting parameters) so the template
+  reaches its full **3–4** questions.
+- Source every template from the tier model: PYQ-backed (tier 1) or canonical gap-fill
+  (tier 2, justified by the unit's scope); tag it in `record.md`.
 - Append new templates at the **end** of the unit's registry block.
+- Register each new template's **3–4** target in the builder's per-template override.
 - Add a `SPEC` for every new template **before** running `verify_bank.py`.
 - Keep stem parameter formatting predictable so the SPEC regex is unambiguous.
 - Run the full gate suite after each unit (see `unit-workflow.md`).
@@ -358,16 +408,25 @@ with the new template contributing 10, and `verify_bank.py --all` re-deriving ev
 - Don't use `str(expr)` for LaTeX (produces broken `\cdotx`); use `latex_expr`.
 - Don't insert a template mid-block in `registry.py` (shifts seed windows).
 - Don't skip the SPEC (verify_bank will fail with `no re-derivation spec`).
-- Don't use a tiny parameter pool (pool exhaustion → template caps out early).
+- Don't use a tiny parameter pool (pool exhaustion → template caps out below 3).
+- Don't exceed **4 questions per new template** — breadth of types, not depth per type,
+  is the Phase 20 goal.
+- Don't add a tier-3 type (out of scope / unverifiable) to pad the count.
+- Don't transcribe PYQ text into stems, options, solutions, or figures — PYQs are design
+  references only (AGENTS §5.2). Never commit Drive material to the repo.
 - Don't copy textbook prose, exercises, or figures (AGENTS §5.2 — 100% originally authored).
+- Don't touch an existing template's parameters or count — its questions must stay
+  byte-identical.
 - Don't use absolute paths or raw hex in any generated content (check_tokens gate).
-- Don't leave a unit half-done — finish the full workflow (author → register → spec →
-  rebuild → gates → evidence → commit) before moving to the next unit.
+- Don't leave a unit half-done — finish the full workflow (survey → author → register →
+  spec → rebuild → gates → evidence → commit) before moving to the next unit.
 
 ---
 
 ## 11. Quick-reference checklist (per new template)
 
+- [ ] Template sourced and tier-tagged: **tier 1 (PYQ-backed, exam+year noted)** or
+  **tier 2 (canonical gap-fill, justified by unit scope)**; not tier 3
 - [ ] Class authored in `units/<UID>.py`, subclass of `BaseGenerator`, correct `unit_id`/`subject_id`/`template`/`difficulty`/`tags`
 - [ ] `make(rng)` uses only `SeededRNG`; answer computed with SymPy; distractors plausible
 - [ ] Collision guard present (`len({...}) < 4` fallback)
@@ -375,9 +434,11 @@ with the new template contributing 10, and `verify_bank.py --all` re-deriving ev
 - [ ] Solution has `conceptSummary`, `steps[]`, `verification_note`
 - [ ] Template name is unique, snake_case
 - [ ] Class imported + registry entry **appended at end** of unit's block
+- [ ] Template's **3–4** target registered in the builder's per-template override
 - [ ] `SPEC` added to `verify_bank.py` with regexes matching the stem + correct `compute`
 - [ ] `bank_builder.py` rebuild succeeds; unit bank at intended count
+- [ ] Per-template yield = 3–4 (or documented pool-exhaustion note)
 - [ ] `verify_bank.py --all` passes (new template re-derives)
 - [ ] `render_check.mjs` passes
 - [ ] Full gate suite green
-- [ ] Evidence + commit per `unit-workflow.md`
+- [ ] Evidence (inventory + tiers + yield) + commit per `unit-workflow.md`
