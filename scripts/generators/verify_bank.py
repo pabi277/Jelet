@@ -227,7 +227,37 @@ def _check_latex(latex: str, where: str, fails: list):
 # --------------------------------------------------------------------------- #
 # Template re-derivation engine (independent of units/*.py and build_unit)
 # Each spec: params = {name: regex}, compute = lambda p -> expected sympy value.
+# RAW_PARAMS are kept as strings (not run through _latex_num) — used for
+# multi-token blocks like a pmatrix that the compute lambda parses itself.
 # --------------------------------------------------------------------------- #
+RAW_PARAMS = {"matrix"}
+
+
+def _adj_matrix(matrix_str: str):
+    """Parse a 3x3 pmatrix LaTeX string into a sympy Matrix, keeping 'k' symbolic."""
+    cells = re.split(r"[\\&]+", matrix_str.strip())
+    cells = [c.strip() for c in cells if c.strip()]
+    if len(cells) != 9:
+        raise ValueError(f"_adj_matrix: expected 9 cells, got {len(cells)}: {cells}")
+    M = sp.zeros(3, 3)
+    for idx, c in enumerate(cells):
+        if c == "k":
+            M[idx // 3, idx % 3] = sp.Symbol("k")
+        else:
+            M[idx // 3, idx % 3] = sp.Integer(int(c))
+    return M
+
+
+def _count_combos(pool, target):
+    """Count 3x2 matrices from pool whose entries square-sum to target."""
+    from itertools import product
+    count = 0
+    for combo in product(pool, repeat=6):
+        if sum(x * x for x in combo) == target:
+            count += 1
+    return count
+
+
 SPECS = {
     # E07
     "inverting_gain": {
@@ -374,6 +404,184 @@ SPECS = {
     "matrix_adjugate_element": {
         "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)", "c": r"\$c=(\d+)", "d": r"\$d=(\d+)"},
         "compute": lambda p: -p["b"],
+    },
+    # M01 · Phase 20 additions
+    "matrix_adj_det_property": {
+        "params": {"d": r"\$\|A\| = (\d+)", "n": r"order (\d+)"},
+        "compute": lambda p: p["d"] ** (p["n"] - 1),
+    },
+    "matrix_double_adj_det": {
+        "params": {"d": r"\$\|A\| = (\d+)"},
+        "compute": lambda p: p["d"] ** 4,
+    },
+    "matrix_rank": {
+        "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)", "c": r"\$c=(\d+)",
+                   "d": r"\$d=(\d+)", "e": r"\$e=(\d+)", "f": r"\$f=(\d+)",
+                   "g": r"\$g=(\d+)", "h": r"\$h=(\d+)", "i": r"\$i=(\d+)"},
+        "compute": lambda p: sp.Matrix([[p["a"], p["b"], p["c"]],
+                                        [p["d"], p["e"], p["f"]],
+                                        [p["g"], p["h"], p["i"]]]).rank(),
+    },
+    "matrix_equation_solve": {
+        "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)", "c": r"\$c=(\d+)", "d": r"\$d=(\d+)",
+                   "b1": r"\$b_1=(-?\d+)", "b2": r"\$b_2=(-?\d+)"},
+        "compute": lambda p: (p["d"] * p["b1"] - p["b"] * p["b2"]
+                              + p["a"] * p["b2"] - p["c"] * p["b1"])
+                            / (p["a"] * p["d"] - p["b"] * p["c"]),
+    },
+    "matrix_cayley_hamilton_k": {
+        "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)", "c": r"\$c=(\d+)", "d": r"\$d=(\d+)"},
+        "compute": lambda p: p["a"] * p["d"] - p["b"] * p["c"],
+    },
+    "matrix_product_identity_t": {
+        "params": {"x": r"\$x=(-?[\d.]+)", "y": r"\$y=(-?[\d.]+)"},
+        "compute": lambda p: (p["x"] + p["y"]) / (1 + p["x"] * p["y"]),
+    },
+    "matrix_transpose_entry": {
+        "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)", "c": r"\$c=(\d+)", "d": r"\$d=(\d+)",
+                   "r": r"\$r=(\d+)", "c0": r"\$c_0=(\d+)"},
+        "compute": lambda p: sp.Matrix([[p["a"], p["b"]], [p["c"], p["d"]]])[p["c0"] - 1, p["r"] - 1],
+    },
+    "matrix_trace": {
+        "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)", "c": r"\$c=(\d+)", "d": r"\$d=(\d+)"},
+        "compute": lambda p: p["a"] + p["d"],
+    },
+    "matrix_det_3x3": {
+        "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)", "c": r"\$c=(\d+)",
+                   "d": r"\$d=(\d+)", "e": r"\$e=(\d+)", "f": r"\$f=(\d+)",
+                   "g": r"\$g=(\d+)", "h": r"\$h=(\d+)", "i": r"\$i=(\d+)"},
+        "compute": lambda p: sp.Matrix([[p["a"], p["b"], p["c"]],
+                                        [p["d"], p["e"], p["f"]],
+                                        [p["g"], p["h"], p["i"]]]).det(),
+    },
+    "matrix_product_3x3_entry": {
+        "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)", "c": r"\$c=(\d+)",
+                   "d": r"\$d=(\d+)", "e": r"\$e=(\d+)", "f": r"\$f=(\d+)",
+                   "g": r"\$g=(\d+)", "h": r"\$h=(\d+)", "i": r"\$i=(\d+)",
+                   "p": r"\$p=(\d+)", "q": r"\$q=(\d+)", "s": r"\$s=(\d+)",
+                   "t": r"\$t=(\d+)", "u": r"\$u=(\d+)", "v": r"\$v=(\d+)",
+                   "w": r"\$w=(\d+)", "x": r"\$x=(\d+)", "y": r"\$y=(\d+)",
+                   "r": r"\$r=(\d+)", "c0": r"\$c_0=(\d+)"},
+        "compute": lambda p: (sp.Matrix([[p["a"], p["b"], p["c"]], [p["d"], p["e"], p["f"]],
+                                          [p["g"], p["h"], p["i"]]])
+                             * sp.Matrix([[p["p"], p["q"], p["s"]], [p["t"], p["u"], p["v"]],
+                                          [p["w"], p["x"], p["y"]]]))[p["r"] - 1, p["c0"] - 1],
+    },
+    "matrix_adj_3x3_entry": {
+        "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)", "c": r"\$c=(\d+)",
+                   "d": r"\$d=(\d+)", "e": r"\$e=(\d+)", "f": r"\$f=(\d+)",
+                   "g": r"\$g=(\d+)", "h": r"\$h=(\d+)", "i": r"\$i=(\d+)",
+                   "r": r"\$r=(\d+)", "c0": r"\$c_0=(\d+)"},
+        "compute": lambda p: sp.Matrix([[p["a"], p["b"], p["c"]],
+                                        [p["d"], p["e"], p["f"]],
+                                        [p["g"], p["h"], p["i"]]]).adjugate()[p["r"] - 1, p["c0"] - 1],
+    },
+    "matrix_inverse_3x3_entry": {
+        "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)", "c": r"\$c=(\d+)",
+                   "d": r"\$d=(\d+)", "e": r"\$e=(\d+)", "f": r"\$f=(\d+)",
+                   "g": r"\$g=(\d+)", "h": r"\$h=(\d+)", "i": r"\$i=(\d+)",
+                   "r": r"\$r=(\d+)", "c0": r"\$c_0=(\d+)"},
+        "compute": lambda p: sp.Matrix([[p["a"], p["b"], p["c"]],
+                                        [p["d"], p["e"], p["f"]],
+                                        [p["g"], p["h"], p["i"]]]).inv()[p["r"] - 1, p["c0"] - 1],
+    },
+    "matrix_transpose_product_entry": {
+        "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)", "c": r"\$c=(\d+)", "d": r"\$d=(\d+)",
+                   "e": r"\$e=(\d+)", "f": r"\$f=(\d+)", "g": r"\$g=(\d+)", "h": r"\$h=(\d+)",
+                   "r": r"\$r=(\d+)", "c0": r"\$c_0=(\d+)"},
+        "compute": lambda p: (sp.Matrix([[p["a"], p["b"]], [p["c"], p["d"]]])
+                             * sp.Matrix([[p["e"], p["f"]], [p["g"], p["h"]]])).T[p["r"] - 1, p["c0"] - 1],
+    },
+    "matrix_square_entry": {
+        "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)", "c": r"\$c=(\d+)", "d": r"\$d=(\d+)",
+                   "r": r"\$r=(\d+)", "c0": r"\$c_0=(\d+)"},
+        "compute": lambda p: (sp.Matrix([[p["a"], p["b"]], [p["c"], p["d"]]])
+                             ** 2)[p["r"] - 1, p["c0"] - 1],
+    },
+    # M01 · Phase 20 audit-remediation additions (PYQ-backed types, all years)
+    "matrix_sym_skew_entry": {
+        "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)", "c": r"\$c=(\d+)", "d": r"\$d=(\d+)",
+                   "r": r"\$r=(\d+)", "c0": r"\$c_0=(\d+)"},
+        "compute": lambda p: (sp.Matrix([[p["a"], sp.Rational(p["b"] + p["c"], 2)],
+                                        [sp.Rational(p["b"] + p["c"], 2), p["d"]]])
+                             * sp.Matrix([[0, sp.Rational(p["b"] - p["c"], 2)],
+                                          [sp.Rational(p["c"] - p["b"], 2), 0]]))
+                             [p["r"] - 1, p["c0"] - 1],
+    },
+    "matrix_orthogonal_params": {
+        "params": {"aa": r"\$a=(\\frac\{[^}]+\}\{[^}]+\})",
+                   "bb": r"\$b=(\\frac\{[^}]+\}\{[^}]+\})",
+                   "cc": r"\$c=(\\frac\{[^}]+\}\{[^}]+\})"},
+        "compute": lambda p: sp.simplify(-p["aa"] * p["cc"] / p["bb"]),
+    },
+    "matrix_power_polynomial": {
+        "params": {"b": r"\$b=(\d+)", "n": r"\$n=(\d+)", "r": r"\$r=(\d+)", "c0": r"\$c_0=(\d+)"},
+        "compute": lambda p: sp.Integer(p["n"]) * sp.Integer(p["b"])
+                             if (p["r"], p["c0"]) == (1, 2)
+                             else sp.Integer(0) if (p["r"], p["c0"]) == (2, 1)
+                             else sp.Integer(1),
+    },
+    "matrix_inverse_linear": {
+        "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)", "c": r"\$c=(\d+)", "d": r"\$d=(\d+)"},
+        "compute": lambda p: 4 * ((sp.Integer(p["a"]) + sp.Integer(p["d"]) + 1)
+                                 / (sp.Integer(p["a"]) * sp.Integer(p["d"])
+                                    - sp.Integer(p["b"]) * sp.Integer(p["c"]))),
+    },
+    "matrix_eigen_2x2": {
+        "params": {"a": r"\$a=(-?\d+)", "b": r"\$b=(-?\d+)", "c": r"\$c=(-?\d+)", "d": r"\$d=(-?\d+)"},
+        "compute": lambda p: (sp.Integer(p["a"]) + sp.Integer(p["d"])
+                              + sp.sqrt((sp.Integer(p["a"]) + sp.Integer(p["d"])) ** 2
+                                        - 4 * (sp.Integer(p["a"]) * sp.Integer(p["d"])
+                                               - sp.Integer(p["b"]) * sp.Integer(p["c"])))) / 2,
+    },
+    "matrix_tri_det_param": {
+        "params": {"d1": r"\$d_1=(\d+)", "d3": r"\$d_3=(\d+)", "k": r"\^2 = (\d+)"},
+        "compute": lambda p: sp.sqrt(sp.Integer(p["k"]))
+                             / (sp.Integer(p["d1"]) * sp.Integer(p["d3"])),
+    },
+    "matrix_adj_param": {
+        "params": {"det": r"= (-?\d+)\$ and", "r": r"\$r=(\d+)", "c0": r"\$c_0=(\d+)",
+                   "matrix": r"\\begin\{pmatrix\}(.*?)\\end\{pmatrix\}"},
+        "compute": lambda p: sp.solve(
+            _adj_matrix(p["matrix"]).det() - sp.Integer(p["det"]) ** 2,
+            sp.Symbol("k"))[0],
+    },
+    "matrix_mul_ops": {
+        "params": {"m": r"\$m=(\d+)", "n": r"\$n=(\d+)", "p": r"\$p=(\d+)"},
+        "compute": lambda p: sp.Integer(p["m"]) * sp.Integer(p["n"]) * sp.Integer(p["p"]),
+    },
+    "matrix_det_scalar": {
+        "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)", "c": r"\$c=(\d+)",
+                   "d": r"\$d=(\d+)", "e": r"\$e=(\d+)", "f": r"\$f=(\d+)",
+                   "g": r"\$g=(\d+)", "h": r"\$h=(\d+)", "i": r"\$i=(\d+)",
+                   "k": r"\$k=(\d+)"},
+        "compute": lambda p: sp.Integer(p["k"]) ** 3 * sp.Matrix(
+            [[p["a"], p["b"], p["c"]], [p["d"], p["e"], p["f"]],
+             [p["g"], p["h"], p["i"]]]).det(),
+    },
+    "matrix_trace_power": {
+        "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)", "c": r"\$c=(\d+)", "d": r"\$d=(\d+)",
+                   "n": r"\$n=(\d+)"},
+        "compute": lambda p: (sp.Matrix([[p["a"], p["b"]], [p["c"], p["d"]]]) ** int(p["n"])).trace(),
+    },
+    "matrix_sym_count": {
+        "params": {"n": r"order (\d+)", "k": r"set of (\d+) elements"},
+        "compute": lambda p: sp.Integer(p["k"]) ** (sp.Integer(p["n"]) * (sp.Integer(p["n"]) + 1) // 2),
+    },
+    "matrix_skew_count": {
+        "params": {"n": r"order (\d+)", "k": r"set of (\d+) elements"},
+        "compute": lambda p: sp.Integer(p["k"]) ** (sp.Integer(p["n"]) * (sp.Integer(p["n"]) - 1) // 2),
+    },
+    "matrix_simultaneous_solve": {
+        "params": {"a1": r"\$a_1=(\d+)", "b1": r"\$b_1=(\d+)", "c1": r"\$c_1=(\d+)", "d1": r"\$d_1=(\d+)",
+                   "a2": r"\$a_2=(\d+)", "b2": r"\$b_2=(\d+)", "c2": r"\$c_2=(\d+)", "d2": r"\$d_2=(\d+)"},
+        "compute": lambda p: (3 * (sp.Integer(p["a2"]) + sp.Integer(p["d2"]))
+                              - (sp.Integer(p["a1"]) + sp.Integer(p["d1"]))) / 5,
+    },
+    "matrix_count_tr_ata": {
+        "params": {"k": r"set of (\d+) elements", "target": r"is (\d+)"},
+        "compute": lambda p: sp.Integer(_count_combos(
+            [sp.Integer(v) for v in range(int(p["k"]))], int(p["target"]))),
     },
     # M02
     "det_3x3": {
@@ -1043,6 +1251,10 @@ def _extract_params(spec, stem):
         if name in ("a", "coeff", "O"):
             g = m.group(1)
             params[name] = sp.Integer(g) if g else sp.Integer(1)
+            continue
+        # Raw params (e.g. a pmatrix block) are kept as strings, not parsed.
+        if name in RAW_PARAMS:
+            params[name] = m.group(1)
             continue
         val = m.group(1)
         num = _latex_num(val)

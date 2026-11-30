@@ -1,6 +1,11 @@
 """M01 · Matrices up to Order 3 — SymPy-verified procedural generators.
 
-2x2 determinant, a product entry, an inverse element, and an adjugate element.
+Phase 15 templates: 2x2 determinant, a product entry, an inverse element, and an
+adjugate element. Phase 20 adds 14 templates covering the unit's full problem-type
+space: PYQ-backed types (det(adj A) property, double-adjugate determinant, rank,
+matrix-equation solving, Cayley-Hamilton k, the A(x)A(y) product identity) and
+canonical gap-fill types (transpose entry, trace, 3x3 determinant, 3x3 product
+entry, 3x3 adjugate entry, 3x3 inverse entry, (AB)^T entry, A^2 entry).
 All values are rendered through sympy; parameters are listed in the stem in a
 canonical ``$a=3$`` form so verify_bank can re-derive them.
 """
@@ -164,5 +169,1100 @@ class M01AdjugateElement(BaseGenerator):
                      "bodyLatex": f"$\\operatorname{{adj}}(A) = \\begin{{pmatrix}} {d} & -{b} \\\\ -{c} & {a} \\end{{pmatrix}}$, so the $(1,2)$ element is ${latex_expr(entry)}$."},
                 ],
                 "verification_note": f"sympy: adj(A)[1,2] = {entry}.",
+            },
+        }
+
+
+# --------------------------------------------------------------------------- #
+# Phase 20 — tier 1: PYQ-backed types
+# --------------------------------------------------------------------------- #
+def _mat3(a, b, c, d, e, f, g, h, i):
+    return sp.Matrix([[a, b, c], [d, e, f], [g, h, i]])
+
+
+class M01AdjugateDet(BaseGenerator):
+    unit_id = "M01"; subject_id = "MATH"; template = "matrix_adj_det_property"
+    difficulty = "medium"; tags = ["matrices", "adjugate", "determinant-property"]
+
+    def make(self, rng: SeededRNG):
+        d = sp.Integer(rng.choice([2, 3, 4, 5]))       # |A|
+        n = sp.Integer(rng.choice([2, 3]))             # order of A
+        ans = sp.simplify(d ** (n - 1))               # |adj A| = |A|^(n-1)
+        values = [ans, d ** n, d ** (n + 1), 2 * ans]
+        if len({sp.simplify(v) for v in values}) < 4:
+            values = [ans, ans + 1, ans - 1, ans + 2]
+        options, correct = build_options(rng, values, [0])
+        return {
+            "stem": (
+                f"If $|A| = {d}$ and $A$ is a square matrix of order {n}, "
+                f"then the value of $\\left|\\operatorname{{adj}} A\\right|$ is"
+            ),
+            "options": options,
+            "correct_letters": correct,
+            "solution": {
+                "conceptSummary": "For a square matrix of order $n$, $\\left|\\operatorname{adj} A\\right| = |A|^{n-1}$.",
+                "steps": [
+                    {"stepNumber": 1, "title": "Apply the adjugate-determinant property",
+                     "bodyLatex": f"$\\left|\\operatorname{{adj}} A\\right| = |A|^{{{n}-1}} = {d}^{{{n}-1}} = {latex_expr(ans)}$."},
+                ],
+                "verification_note": f"sympy: |adj A| = |A|^(n-1) = {d}^({n}-1) = {ans}.",
+            },
+        }
+
+
+class M01DoubleAdjugateDet(BaseGenerator):
+    unit_id = "M01"; subject_id = "MATH"; template = "matrix_double_adj_det"
+    difficulty = "hard"; tags = ["matrices", "adjugate", "determinant-property"]
+
+    def make(self, rng: SeededRNG):
+        d = sp.Integer(rng.choice([2, 3, 4, 5]))       # |A|, A of order 3
+        ans = sp.simplify(d ** 4)                     # |adj(adj A)| = |A|^((n-1)^2), n=3
+        values = [ans, d ** 3, d ** 2, d ** 5]
+        if len({sp.simplify(v) for v in values}) < 4:
+            values = [ans, ans + 1, ans - 1, ans + 2]
+        options, correct = build_options(rng, values, [0])
+        return {
+            "stem": (
+                f"If $|A| = {d}$ for a square matrix $A$ of order $3$, "
+                f"then $\\left|\\operatorname{{adj}}\\left(\\operatorname{{adj}} A\\right)\\right|$ is"
+            ),
+            "options": options,
+            "correct_letters": correct,
+            "solution": {
+                "conceptSummary": "For order $n$, $\\left|\\operatorname{adj}(\\operatorname{adj} A)\\right| = |A|^{(n-1)^2}$; here $n=3$, so the exponent is $4$.",
+                "steps": [
+                    {"stepNumber": 1, "title": "Double-adjugate determinant property",
+                     "bodyLatex": f"$\\left|\\operatorname{{adj}}\\left(\\operatorname{{adj}} A\\right)\\right| = |A|^{(3-1)^2} = {d}^4 = {latex_expr(ans)}$."},
+                ],
+                "verification_note": f"sympy: |adj(adj A)| = |A|^((3-1)^2) = {d}^4 = {ans}.",
+            },
+        }
+
+
+class M01Rank(BaseGenerator):
+    unit_id = "M01"; subject_id = "MATH"; template = "matrix_rank"
+    difficulty = "medium"; tags = ["matrices", "rank"]
+
+    def make(self, rng: SeededRNG):
+        scenario = rng.choice(["full", "row_combo", "zero_row", "col_combo"])
+        rows = [[sp.Integer(rng.choice([1, 2, 3])) for _ in range(3)] for _ in range(2)]
+        # keep row1, row2 linearly independent
+        while sp.Matrix(rows).rank() < 2:
+            rows = [[sp.Integer(rng.choice([1, 2, 3])) for _ in range(3)] for _ in range(2)]
+        if scenario == "full":
+            row3 = [sp.Integer(rng.choice([1, 2, 3])) for _ in range(3)]
+        elif scenario == "row_combo":
+            row3 = [rows[0][k] + rows[1][k] for k in range(3)]
+        elif scenario == "zero_row":
+            row3 = [sp.Integer(0), sp.Integer(0), sp.Integer(0)]
+        else:  # col_combo: third column repeats the first
+            row3 = [rows[0][0], rows[1][0], rows[0][0] + rows[1][0]]
+        M = sp.Matrix([rows[0], rows[1], row3])
+        r = sp.Integer(M.rank())
+        values = [r, r + 1, max(r - 1, sp.Integer(0)), sp.Integer(3) - r]
+        if len({sp.simplify(v) for v in values}) < 4:
+            values = [r, r + 1, r + 2, r - 1]
+        a, b, c = M[0, 0], M[0, 1], M[0, 2]
+        d, e, f = M[1, 0], M[1, 1], M[1, 2]
+        g, h, i = M[2, 0], M[2, 1], M[2, 2]
+        options, correct = build_options(rng, values, [0])
+        return {
+            "stem": (
+                f"For the matrix $\\begin{{pmatrix}} {a} & {b} & {c} \\\\\\\\ "
+                f"{d} & {e} & {f} \\\\\\\\ {g} & {h} & {i} \\end{{pmatrix}}$ with "
+                f"$a={a}$, $b={b}$, $c={c}$, $d={d}$, $e={e}$, $f={f}$, "
+                f"$g={g}$, $h={h}$, $i={i}$, the rank of the matrix is"
+            ),
+            "options": options,
+            "correct_letters": correct,
+            "solution": {
+                "conceptSummary": "The rank is the number of linearly independent rows (or columns) of the matrix.",
+                "steps": [
+                    {"stepNumber": 1, "title": "Row-reduce and count independent rows",
+                     "bodyLatex": f"$\\operatorname{{rank}} = {r}$ (computed by SymPy row reduction of the given matrix)."},
+                ],
+                "verification_note": f"sympy: rank of the given 3x3 matrix = {r}.",
+            },
+        }
+
+
+class M01EquationSolve(BaseGenerator):
+    unit_id = "M01"; subject_id = "MATH"; template = "matrix_equation_solve"
+    difficulty = "hard"; tags = ["matrices", "equation", "solving"]
+
+    def make(self, rng: SeededRNG):
+        a = sp.Integer(rng.choice([2, 3, 4]))
+        b = sp.Integer(rng.choice([1, 2]))
+        c = sp.Integer(rng.choice([1, 2]))
+        d = sp.Integer(rng.choice([3, 4, 5]))
+        det = sp.simplify(a * d - b * c)
+        if det == 0:
+            raise AssertionError("equation solve: singular A")
+        x1 = sp.Integer(rng.choice([-3, -2, -1, 1, 2, 3]))
+        x2 = sp.Integer(rng.choice([-3, -2, -1, 1, 2, 3]))
+        A = _mat2(a, b, c, d)
+        B = sp.simplify(A * sp.Matrix([x1, x2]))
+        b1, b2 = B[0, 0], B[1, 0]
+        ans = sp.simplify(x1 + x2)
+        values = [ans, x1, x2, sp.simplify(x1 - x2)]
+        if len({sp.simplify(v) for v in values}) < 4:
+            values = [ans, ans + 1, ans - 1, ans + 2]
+        options, correct = build_options(rng, values, [0])
+        return {
+            "stem": (
+                f"If $A=\\begin{{pmatrix}} {a} & {b} \\\\\\\\ {c} & {d} \\end{{pmatrix}}$ and "
+                f"$A\\begin{{pmatrix}} x_1 \\\\\\\\ x_2 \\end{{pmatrix}} = "
+                f"\\begin{{pmatrix}} {b1} \\\\\\\\ {b2} \\end{{pmatrix}}$ with "
+                f"$a={a}$, $b={b}$, $c={c}$, $d={d}$, $b_1={b1}$, $b_2={b2}$, "
+                f"then $x_1 + x_2$ is"
+            ),
+            "options": options,
+            "correct_letters": correct,
+            "solution": {
+                "conceptSummary": "Solve $AX=B$ by inverting $A$: $X = A^{-1}B$.",
+                "steps": [
+                    {"stepNumber": 1, "title": "Invert and multiply",
+                     "bodyLatex": f"$X = A^{{-1}}B$, giving $x_1 = {x1}$, $x_2 = {x2}$, so $x_1 + x_2 = {latex_expr(ans)}$."},
+                ],
+                "verification_note": f"sympy: solve AX=B -> x1+x2 = {ans}.",
+            },
+        }
+
+
+class M01CayleyHamiltonK(BaseGenerator):
+    unit_id = "M01"; subject_id = "MATH"; template = "matrix_cayley_hamilton_k"
+    difficulty = "hard"; tags = ["matrices", "cayley-hamilton"]
+
+    def make(self, rng: SeededRNG):
+        a = sp.Integer(rng.choice([1, 2, 3]))
+        b = sp.Integer(rng.choice([1, 2]))
+        c = sp.Integer(rng.choice([1, 2]))
+        d = sp.Integer(rng.choice([2, 3, 4]))
+        tr = sp.simplify(a + d)
+        k = sp.simplify(a * d - b * c)               # Cayley-Hamilton constant
+        values = [k, tr, -k, sp.simplify(a * d + b * c)]
+        if len({sp.simplify(v) for v in values}) < 4:
+            values = [k, k + 1, k - 1, k + 2]
+        options, correct = build_options(rng, values, [0])
+        return {
+            "stem": (
+                f"If $A^2 - {tr}A + kI = 0$ for "
+                f"$A=\\begin{{pmatrix}} {a} & {b} \\\\\\\\ {c} & {d} \\end{{pmatrix}}$ with "
+                f"$a={a}$, $b={b}$, $c={c}$, $d={d}$, then $k$ is"
+            ),
+            "options": options,
+            "correct_letters": correct,
+            "solution": {
+                "conceptSummary": "Cayley-Hamilton: $A^2 - (\\operatorname{tr} A)A + (\\det A)I = 0$, so $k = \\det A$.",
+                "steps": [
+                    {"stepNumber": 1, "title": "Match with Cayley-Hamilton",
+                     "bodyLatex": f"$\\operatorname{{tr}} A = {tr}$ matches the linear coefficient, so $k = \\det A = {a}\\cdot{d} - {b}\\cdot{c} = {latex_expr(k)}$."},
+                ],
+                "verification_note": f"sympy: CH constant k = det A = {k}.",
+            },
+        }
+
+
+class M01ProductIdentityT(BaseGenerator):
+    unit_id = "M01"; subject_id = "MATH"; template = "matrix_product_identity_t"
+    difficulty = "hard"; tags = ["matrices", "multiplication", "identity"]
+
+    _POOL = [sp.Rational(1, 2), sp.Rational(-1, 2), sp.Rational(1, 4),
+             sp.Rational(3, 4), sp.Rational(-1, 4), sp.Rational(2, 5)]
+
+    @staticmethod
+    def _dec(v):
+        return f"{float(v):g}"
+
+    def make(self, rng: SeededRNG):
+        x = rng.choice(self._POOL)
+        y = rng.choice(self._POOL)
+        t = sp.simplify((x + y) / (1 + x * y))       # A(x)A(y) = sqrt(1+xy) A(t)
+        values = [t, sp.simplify((x - y) / (1 + x * y)),
+                  sp.simplify((x + y) / (1 - x * y)),
+                  sp.simplify((x - y) / (1 - x * y))]
+        if len({sp.simplify(v) for v in values}) < 4:
+            values = [t, t + 1, t - 1, t + 2]
+        options, correct = build_options(rng, values, [0])
+        return {
+            "stem": (
+                "If $A(x)A(y) = \\sqrt{1+xy}\\,A(t)$ where "
+                "$A(u) = \\dfrac{1}{\\sqrt{1-u}}\\begin{pmatrix}1&-u\\\\\\\\-u&1\\end{pmatrix}$, "
+                f"and $x={self._dec(x)}$, $y={self._dec(y)}$, then $t$ is"
+            ),
+            "options": options,
+            "correct_letters": correct,
+            "solution": {
+                "conceptSummary": "For this family, $A(x)A(y) = \\sqrt{1+xy}\\,A(t)$ with $t = \\dfrac{x+y}{1+xy}$.",
+                "steps": [
+                    {"stepNumber": 1, "title": "Apply the product identity",
+                     "bodyLatex": f"$t = \\dfrac{{x+y}}{{1+xy}} = \\dfrac{{{self._dec(x)}+{self._dec(y)}}}{{1+({self._dec(x)}\\cdot{self._dec(y)})}} = {latex_expr(t)}$."},
+                ],
+                "verification_note": f"sympy: t = (x+y)/(1+xy) = {t}.",
+            },
+        }
+
+
+# --------------------------------------------------------------------------- #
+# Phase 20 — tier 2: canonical gap-fill types
+# --------------------------------------------------------------------------- #
+class M01TransposeEntry(BaseGenerator):
+    unit_id = "M01"; subject_id = "MATH"; template = "matrix_transpose_entry"
+    difficulty = "easy"; tags = ["matrices", "transpose"]
+
+    def make(self, rng: SeededRNG):
+        a = sp.Integer(rng.choice([2, 3, 4]))
+        b = sp.Integer(rng.choice([1, 2, 3]))
+        c = sp.Integer(rng.choice([1, 2]))
+        d = sp.Integer(rng.choice([3, 4, 5]))
+        r = sp.Integer(rng.choice([1, 2]))
+        col = sp.Integer(rng.choice([1, 2]))
+        A = _mat2(a, b, c, d)
+        ans = sp.simplify(A.T[r - 1, col - 1])       # (A^T)[r,col] = A[col,r]
+        values = [ans, sp.simplify(A[r - 1, col - 1]),
+                  sp.simplify(ans + 1), sp.simplify(-ans)]
+        if len({sp.simplify(v) for v in values}) < 4:
+            values = [ans, ans + 1, ans - 1, ans + 2]
+        options, correct = build_options(rng, values, [0])
+        return {
+            "stem": (
+                f"For $A=\\begin{{pmatrix}} {a} & {b} \\\\\\\\ {c} & {d} \\end{{pmatrix}}$ with "
+                f"$a={a}$, $b={b}$, $c={c}$, $d={d}$, $r={r}$, $c_0={col}$, "
+                f"the $(r,c_0)$ element of $A^T$ is"
+            ),
+            "options": options,
+            "correct_letters": correct,
+            "solution": {
+                "conceptSummary": "The transpose swaps rows and columns: $(A^T)_{ij} = A_{ji}$.",
+                "steps": [
+                    {"stepNumber": 1, "title": "Swap the indices",
+                     "bodyLatex": f"$(A^T)_{{{r},{col}}} = A_{{{col},{r}}} = {latex_expr(ans)}$."},
+                ],
+                "verification_note": f"sympy: (A^T)[{r},{col}] = {ans}.",
+            },
+        }
+
+
+class M01Trace(BaseGenerator):
+    unit_id = "M01"; subject_id = "MATH"; template = "matrix_trace"
+    difficulty = "easy"; tags = ["matrices", "trace"]
+
+    def make(self, rng: SeededRNG):
+        a = sp.Integer(rng.choice([2, 3, 4]))
+        b = sp.Integer(rng.choice([1, 2, 3]))
+        c = sp.Integer(rng.choice([1, 2]))
+        d = sp.Integer(rng.choice([3, 4, 5]))
+        tr = sp.simplify(a + d)
+        values = [tr, sp.simplify(b + c), sp.simplify(a * d),
+                  sp.simplify(a + b + c + d)]
+        if len({sp.simplify(v) for v in values}) < 4:
+            values = [tr, tr + 1, tr - 1, tr + 2]
+        options, correct = build_options(rng, values, [0])
+        return {
+            "stem": (
+                f"For $A=\\begin{{pmatrix}} {a} & {b} \\\\\\\\ {c} & {d} \\end{{pmatrix}}$ with "
+                f"$a={a}$, $b={b}$, $c={c}$, $d={d}$, the trace of $A$ is"
+            ),
+            "options": options,
+            "correct_letters": correct,
+            "solution": {
+                "conceptSummary": "The trace is the sum of the diagonal elements: $\\operatorname{tr}(A) = a + d$.",
+                "steps": [
+                    {"stepNumber": 1, "title": "Sum the diagonal",
+                     "bodyLatex": f"$\\operatorname{{tr}}(A) = {a} + {d} = {latex_expr(tr)}$."},
+                ],
+                "verification_note": f"sympy: tr(A) = a+d = {tr}.",
+            },
+        }
+
+
+class M01Det3x3(BaseGenerator):
+    unit_id = "M01"; subject_id = "MATH"; template = "matrix_det_3x3"
+    difficulty = "medium"; tags = ["matrices", "determinant"]
+
+    def make(self, rng: SeededRNG):
+        vals = [sp.Integer(rng.choice([1, 2, 3])) for _ in range(9)]
+        a, b, c, d, e, f, g, h, i = vals
+        M = _mat3(a, b, c, d, e, f, g, h, i)
+        det = sp.simplify(M.det())
+        M_neg = _mat3(a, b, c, d, e, f, -g, -h, -i)   # sign-error variant
+        det_neg = sp.simplify(M_neg.det())
+        values = [det, -det, det_neg, sp.simplify(det + 1)]
+        if len({sp.simplify(v) for v in values}) < 4:
+            values = [det, -det, det + 1, det - 1]
+        options, correct = build_options(rng, values, [0])
+        return {
+            "stem": (
+                f"For the matrix $\\begin{{pmatrix}} {a} & {b} & {c} \\\\\\\\ "
+                f"{d} & {e} & {f} \\\\\\\\ {g} & {h} & {i} \\end{{pmatrix}}$ with "
+                f"$a={a}$, $b={b}$, $c={c}$, $d={d}$, $e={e}$, $f={f}$, "
+                f"$g={g}$, $h={h}$, $i={i}$, the determinant is"
+            ),
+            "options": options,
+            "correct_letters": correct,
+            "solution": {
+                "conceptSummary": "Expand the 3×3 determinant along any row or column (cofactor expansion).",
+                "steps": [
+                    {"stepNumber": 1, "title": "Cofactor expansion",
+                     "bodyLatex": f"$\\det A = {latex_expr(det)}$ (computed by SymPy cofactor expansion)."},
+                ],
+                "verification_note": f"sympy: det of the given 3x3 matrix = {det}.",
+            },
+        }
+
+
+class M01Product3x3Entry(BaseGenerator):
+    unit_id = "M01"; subject_id = "MATH"; template = "matrix_product_3x3_entry"
+    difficulty = "medium"; tags = ["matrices", "multiplication"]
+
+    def make(self, rng: SeededRNG):
+        A = sp.Matrix([[sp.Integer(rng.choice([1, 2])) for _ in range(3)] for _ in range(3)])
+        B = sp.Matrix([[sp.Integer(rng.choice([1, 2])) for _ in range(3)] for _ in range(3)])
+        r = sp.Integer(rng.choice([1, 2, 3]))
+        col = sp.Integer(rng.choice([1, 2, 3]))
+        P = sp.simplify(A * B)
+        ans = sp.simplify(P[r - 1, col - 1])
+        wrong_col = sp.Integer((col % 3) + 1)
+        wrong1 = sp.simplify(P[r - 1, wrong_col - 1])
+        wrong2 = sp.simplify(P[col - 1, r - 1])
+        values = [ans, wrong1, wrong2, sp.simplify(ans + 1)]
+        if len({sp.simplify(v) for v in values}) < 4:
+            values = [ans, ans + 1, ans - 1, ans + 2]
+        a, b, c = A[0, 0], A[0, 1], A[0, 2]
+        d, e, f = A[1, 0], A[1, 1], A[1, 2]
+        g, h, i = A[2, 0], A[2, 1], A[2, 2]
+        p, q, s = B[0, 0], B[0, 1], B[0, 2]
+        t, u, v = B[1, 0], B[1, 1], B[1, 2]
+        w, x, y = B[2, 0], B[2, 1], B[2, 2]
+        options, correct = build_options(rng, values, [0])
+        return {
+            "stem": (
+                f"If $A=\\begin{{pmatrix}} {a} & {b} & {c} \\\\\\\\ {d} & {e} & {f} \\\\\\\\ "
+                f"{g} & {h} & {i} \\end{{pmatrix}}$ and $B=\\begin{{pmatrix}} {p} & {q} & {s} \\\\\\\\ "
+                f"{t} & {u} & {v} \\\\\\\\ {w} & {x} & {y} \\end{{pmatrix}}$ with "
+                f"$a={a}$, $b={b}$, $c={c}$, $d={d}$, $e={e}$, $f={f}$, $g={g}$, $h={h}$, $i={i}$, "
+                f"$p={p}$, $q={q}$, $s={s}$, $t={t}$, $u={u}$, $v={v}$, $w={w}$, $x={x}$, $y={y}$, "
+                f"$r={r}$, $c_0={col}$, the $(r,c_0)$ element of $AB$ is"
+            ),
+            "options": options,
+            "correct_letters": correct,
+            "solution": {
+                "conceptSummary": "The $(r,c)$ entry of $AB$ is the dot product of row $r$ of $A$ with column $c$ of $B$.",
+                "steps": [
+                    {"stepNumber": 1, "title": "Row r of A · Column c of B",
+                     "bodyLatex": f"$(AB)_{{{r},{col}}} = {latex_expr(ans)}$ (computed by SymPy matrix multiplication)."},
+                ],
+                "verification_note": f"sympy: (AB)[{r},{col}] = {ans}.",
+            },
+        }
+
+
+class M01Adjugate3x3Entry(BaseGenerator):
+    unit_id = "M01"; subject_id = "MATH"; template = "matrix_adj_3x3_entry"
+    difficulty = "hard"; tags = ["matrices", "adjugate"]
+
+    def make(self, rng: SeededRNG):
+        vals = [sp.Integer(rng.choice([1, 2, 3])) for _ in range(9)]
+        a, b, c, d, e, f, g, h, i = vals
+        M = _mat3(a, b, c, d, e, f, g, h, i)
+        adj = sp.simplify(M.adjugate())
+        r = sp.Integer(rng.choice([1, 2, 3]))
+        col = sp.Integer(rng.choice([1, 2, 3]))
+        ans = sp.simplify(adj[r - 1, col - 1])
+        cof = sp.simplify((-1) ** (r + col) * M.minor_submatrix(r - 1, col - 1).det())
+        minor = sp.simplify(M.minor_submatrix(r - 1, col - 1).det())
+        values = [ans, cof, minor, sp.simplify(-ans)]
+        if len({sp.simplify(v) for v in values}) < 4:
+            values = [ans, ans + 1, ans - 1, ans + 2]
+        options, correct = build_options(rng, values, [0])
+        return {
+            "stem": (
+                f"For the matrix $\\begin{{pmatrix}} {a} & {b} & {c} \\\\\\\\ "
+                f"{d} & {e} & {f} \\\\\\\\ {g} & {h} & {i} \\end{{pmatrix}}$ with "
+                f"$a={a}$, $b={b}$, $c={c}$, $d={d}$, $e={e}$, $f={f}$, "
+                f"$g={g}$, $h={h}$, $i={i}$, $r={r}$, $c_0={col}$, "
+                f"the $(r,c_0)$ element of $\\operatorname{{adj}} A$ is"
+            ),
+            "options": options,
+            "correct_letters": correct,
+            "solution": {
+                "conceptSummary": "The adjugate is the transpose of the cofactor matrix: $\\operatorname{adj}(A)_{ij} = C_{ji}$.",
+                "steps": [
+                    {"stepNumber": 1, "title": "Cofactor transpose",
+                     "bodyLatex": f"$\\operatorname{{adj}}(A)_{{{r},{col}}} = C_{{{col},{r}}} = {latex_expr(ans)}$ (computed by SymPy)."},
+                ],
+                "verification_note": f"sympy: adj(A)[{r},{col}] = {ans}.",
+            },
+        }
+
+
+class M01Inverse3x3Entry(BaseGenerator):
+    unit_id = "M01"; subject_id = "MATH"; template = "matrix_inverse_3x3_entry"
+    difficulty = "hard"; tags = ["matrices", "inverse"]
+
+    def make(self, rng: SeededRNG):
+        vals = [sp.Integer(rng.choice([1, 2, 3])) for _ in range(9)]
+        a, b, c, d, e, f, g, h, i = vals
+        M = _mat3(a, b, c, d, e, f, g, h, i)
+        det = sp.simplify(M.det())
+        if det == 0:
+            raise AssertionError("inverse 3x3: singular matrix")
+        inv = sp.simplify(M.inv())
+        r = sp.Integer(rng.choice([1, 2, 3]))
+        col = sp.Integer(rng.choice([1, 2, 3]))
+        ans = sp.simplify(inv[r - 1, col - 1])
+        adj = sp.simplify(M.adjugate())
+        values = [ans, sp.simplify(adj[r - 1, col - 1]),
+                  sp.simplify(adj[col - 1, r - 1] / det),
+                  sp.simplify(1 / det)]
+        if len({sp.simplify(v) for v in values}) < 4:
+            values = [ans, ans + 1, ans - 1, ans + 2]
+        options, correct = build_options(rng, values, [0])
+        return {
+            "stem": (
+                f"For the matrix $\\begin{{pmatrix}} {a} & {b} & {c} \\\\\\\\ "
+                f"{d} & {e} & {f} \\\\\\\\ {g} & {h} & {i} \\end{{pmatrix}}$ with "
+                f"$a={a}$, $b={b}$, $c={c}$, $d={d}$, $e={e}$, $f={f}$, "
+                f"$g={g}$, $h={h}$, $i={i}$, $r={r}$, $c_0={col}$, "
+                f"the $(r,c_0)$ element of $A^{{-1}}$ is"
+            ),
+            "options": options,
+            "correct_letters": correct,
+            "solution": {
+                "conceptSummary": "$A^{-1} = \\dfrac{1}{\\det A}\\operatorname{adj}(A)$.",
+                "steps": [
+                    {"stepNumber": 1, "title": "Adjugate over determinant",
+                     "bodyLatex": f"$(A^{{-1}})_{{{r},{col}}} = \\dfrac{{\\operatorname{{adj}}(A)_{{{r},{col}}}}}{{\\det A}} = {latex_expr(ans)}$."},
+                ],
+                "verification_note": f"sympy: (A^-1)[{r},{col}] = {ans}.",
+            },
+        }
+
+
+class M01TransposeProductEntry(BaseGenerator):
+    unit_id = "M01"; subject_id = "MATH"; template = "matrix_transpose_product_entry"
+    difficulty = "medium"; tags = ["matrices", "transpose", "multiplication"]
+
+    def make(self, rng: SeededRNG):
+        a = sp.Integer(rng.choice([1, 2, 3]))
+        b = sp.Integer(rng.choice([1, 2]))
+        c = sp.Integer(rng.choice([1, 2]))
+        d = sp.Integer(rng.choice([2, 3, 4]))
+        e = sp.Integer(rng.choice([1, 2, 3]))
+        f = sp.Integer(rng.choice([1, 2]))
+        g = sp.Integer(rng.choice([1, 2]))
+        h = sp.Integer(rng.choice([2, 3, 4]))
+        A = _mat2(a, b, c, d)
+        B = _mat2(e, f, g, h)
+        P = sp.simplify(A * B)
+        r = sp.Integer(rng.choice([1, 2]))
+        col = sp.Integer(rng.choice([1, 2]))
+        ans = sp.simplify(P.T[r - 1, col - 1])       # (AB)^T[r,col] = (AB)[col,r]
+        values = [ans, sp.simplify(P[r - 1, col - 1]),
+                  sp.simplify(P[r - 1, r - 1]), sp.simplify(ans + 1)]
+        if len({sp.simplify(v) for v in values}) < 4:
+            values = [ans, ans + 1, ans - 1, ans + 2]
+        options, correct = build_options(rng, values, [0])
+        return {
+            "stem": (
+                f"If $A=\\begin{{pmatrix}} {a} & {b} \\\\\\\\ {c} & {d} \\end{{pmatrix}}$ and "
+                f"$B=\\begin{{pmatrix}} {e} & {f} \\\\\\\\ {g} & {h} \\end{{pmatrix}}$ with "
+                f"$a={a}$, $b={b}$, $c={c}$, $d={d}$, $e={e}$, $f={f}$, $g={g}$, $h={h}$, "
+                f"$r={r}$, $c_0={col}$, the $(r,c_0)$ element of $(AB)^T$ is"
+            ),
+            "options": options,
+            "correct_letters": correct,
+            "solution": {
+                "conceptSummary": "$(AB)^T = B^T A^T$, so $(AB)^T_{ij} = (AB)_{ji}$.",
+                "steps": [
+                    {"stepNumber": 1, "title": "Transpose the product",
+                     "bodyLatex": f"$(AB)^T_{{{r},{col}}} = (AB)_{{{col},{r}}} = {latex_expr(ans)}$."},
+                ],
+                "verification_note": f"sympy: (AB)^T[{r},{col}] = {ans}.",
+            },
+        }
+
+
+class M01SquareEntry(BaseGenerator):
+    unit_id = "M01"; subject_id = "MATH"; template = "matrix_square_entry"
+    difficulty = "medium"; tags = ["matrices", "square"]
+
+    def make(self, rng: SeededRNG):
+        a = sp.Integer(rng.choice([1, 2, 3]))
+        b = sp.Integer(rng.choice([1, 2]))
+        c = sp.Integer(rng.choice([1, 2]))
+        d = sp.Integer(rng.choice([2, 3, 4]))
+        A = _mat2(a, b, c, d)
+        S = sp.simplify(A * A)
+        r = sp.Integer(rng.choice([1, 2]))
+        col = sp.Integer(rng.choice([1, 2]))
+        ans = sp.simplify(S[r - 1, col - 1])
+        values = [ans, sp.simplify(A[r - 1, col - 1] ** 2),
+                  sp.simplify(S[col - 1, r - 1]), sp.simplify(ans + 1)]
+        if len({sp.simplify(v) for v in values}) < 4:
+            values = [ans, ans + 1, ans - 1, ans + 2]
+        options, correct = build_options(rng, values, [0])
+        return {
+            "stem": (
+                f"For $A=\\begin{{pmatrix}} {a} & {b} \\\\\\\\ {c} & {d} \\end{{pmatrix}}$ with "
+                f"$a={a}$, $b={b}$, $c={c}$, $d={d}$, $r={r}$, $c_0={col}$, "
+                f"the $(r,c_0)$ element of $A^2$ is"
+            ),
+            "options": options,
+            "correct_letters": correct,
+            "solution": {
+                "conceptSummary": "$A^2 = A \\cdot A$; its $(r,c)$ entry is the dot product of row $r$ of $A$ with column $c$ of $A$.",
+                "steps": [
+                    {"stepNumber": 1, "title": "Row r of A · Column c of A",
+                     "bodyLatex": f"$(A^2)_{{{r},{col}}} = {latex_expr(ans)}$ (computed by SymPy matrix multiplication)."},
+                ],
+                "verification_note": f"sympy: (A^2)[{r},{col}] = {ans}.",
+            },
+        }
+
+
+# --------------------------------------------------------------------------- #
+# Phase 20 — audit remediation: PYQ-backed types found in the full corpora
+# (JEE 2019-2026 complete corpus, JELET legacy 2017-2021 + 2026, WBJEE 2021 + 2025)
+# --------------------------------------------------------------------------- #
+class M01SymSkewEntry(BaseGenerator):
+    unit_id = "M01"; subject_id = "MATH"; template = "matrix_sym_skew_entry"
+    difficulty = "medium"; tags = ["matrices", "symmetric", "skew-symmetric"]
+
+    def make(self, rng: SeededRNG):
+        a = sp.Integer(rng.choice([2, 3, 4]))
+        b = sp.Integer(rng.choice([1, 2, 3]))
+        c = sp.Integer(rng.choice([1, 2, 3]))
+        d = sp.Integer(rng.choice([3, 4, 5]))
+        # A = symmetric part, B = skew-symmetric part of M = A + B
+        A = sp.Matrix([[a, (b + c) / 2], [(b + c) / 2, d]])
+        B = sp.Matrix([[0, (b - c) / 2], [(c - b) / 2, 0]])
+        AB = sp.simplify(A * B)
+        r = sp.Integer(rng.choice([1, 2]))
+        col = sp.Integer(rng.choice([1, 2]))
+        ans = sp.simplify(AB[r - 1, col - 1])
+        values = [ans, sp.simplify(-ans), sp.simplify(ans + 1),
+                  sp.simplify(A[r - 1, col - 1] * B[r - 1, col - 1])]
+        if len({sp.simplify(v) for v in values}) < 4:
+            values = [ans, ans + 1, ans - 1, ans + 2]
+        options, correct = build_options(rng, values, [0])
+        return {
+            "stem": (
+                f"For $M=\\begin{{pmatrix}} {a} & {b} \\\\\\\\ {c} & {d} \\end{{pmatrix}}$ with "
+                f"$a={a}$, $b={b}$, $c={c}$, $d={d}$, if $A$ is the symmetric and $B$ the "
+                f"skew-symmetric part of $M$ (so $M = A + B$), $r={r}$, $c_0={col}$, "
+                f"the $(r,c_0)$ element of $AB$ is"
+            ),
+            "options": options,
+            "correct_letters": correct,
+            "solution": {
+                "conceptSummary": "Split $M$ into symmetric $A=(M+M^T)/2$ and skew-symmetric $B=(M-M^T)/2$, then multiply.",
+                "steps": [
+                    {"stepNumber": 1, "title": "Decompose and multiply",
+                     "bodyLatex": f"$A = \\frac{{M+M^T}}{{2}}$, $B = \\frac{{M-M^T}}{{2}}$; $(AB)_{{{r},{col}}} = {latex_expr(ans)}$."},
+                ],
+                "verification_note": f"sympy: (AB)[{r},{col}] = {ans}.",
+            },
+        }
+
+
+class M01OrthogonalParams(BaseGenerator):
+    unit_id = "M01"; subject_id = "MATH"; template = "matrix_orthogonal_params"
+    difficulty = "medium"; tags = ["matrices", "orthogonal"]
+
+    # orthogonal 2x2 completions: (a, b, c) -> d = -ac/b, with a^2+b^2 = 1
+    _POOL = [(sp.Rational(3, 5), sp.Rational(4, 5), sp.Rational(4, 5), sp.Rational(-3, 5)),
+             (sp.Rational(3, 5), sp.Rational(4, 5), sp.Rational(-4, 5), sp.Rational(3, 5)),
+             (sp.Rational(4, 5), sp.Rational(3, 5), sp.Rational(3, 5), sp.Rational(-4, 5)),
+             (sp.Rational(4, 5), sp.Rational(3, 5), sp.Rational(-3, 5), sp.Rational(4, 5)),
+             (sp.Rational(5, 13), sp.Rational(12, 13), sp.Rational(12, 13), sp.Rational(-5, 13)),
+             (sp.Rational(5, 13), sp.Rational(12, 13), sp.Rational(-12, 13), sp.Rational(5, 13))]
+
+    @staticmethod
+    def _frac(v):
+        return f"\\frac{{{v.p}}}{{{v.q}}}" if v.q != 1 else f"{v}"
+
+    def make(self, rng: SeededRNG):
+        a, b, c, d = rng.choice(self._POOL)
+        ans = sp.simplify(d)
+        values = [ans, sp.simplify(-ans), sp.simplify(a * c / b), sp.simplify(a + b)]
+        if len({sp.simplify(v) for v in values}) < 4:
+            values = [ans, ans + 1, ans - 1, ans + 2]
+        options, correct = build_options(rng, values, [0])
+        return {
+            "stem": (
+                f"If $A=\\begin{{pmatrix}} {self._frac(a)} & {self._frac(b)} \\\\\\\\ "
+                f"{self._frac(c)} & d \\end{{pmatrix}}$ is an orthogonal matrix with "
+                f"$a={self._frac(a)}$, $b={self._frac(b)}$, $c={self._frac(c)}$, "
+                f"then $d$ is"
+            ),
+            "options": options,
+            "correct_letters": correct,
+            "solution": {
+                "conceptSummary": "Orthogonality gives $AA^T = I$; the $(1,2)$ entry of $AA^T$ is $ac + bd = 0$, so $d = -ac/b$.",
+                "steps": [
+                    {"stepNumber": 1, "title": "Use the orthogonality condition",
+                     "bodyLatex": f"$ac + bd = 0 \\Rightarrow d = -\\dfrac{{ac}}{{b}} = {latex_expr(ans)}$."},
+                ],
+                "verification_note": f"sympy: d = -a*c/b = {ans}.",
+            },
+        }
+
+
+class M01PowerPolynomial(BaseGenerator):
+    unit_id = "M01"; subject_id = "MATH"; template = "matrix_power_polynomial"
+    difficulty = "medium"; tags = ["matrices", "power"]
+
+    def make(self, rng: SeededRNG):
+        b = sp.Integer(rng.choice([1, 2, 3]))
+        n = sp.Integer(rng.choice([3, 4, 5, 6]))
+        # A = [[1, b], [0, 1]] = I + N with N nilpotent (N^2 = 0); A^n = [[1, n*b], [0, 1]]
+        A = sp.Matrix([[1, b], [0, 1]])
+        P = sp.simplify(A ** n)
+        r = sp.Integer(rng.choice([1, 2]))
+        col = sp.Integer(rng.choice([1, 2]))
+        ans = sp.simplify(P[r - 1, col - 1])
+        values = [ans, sp.simplify(n * b ** 2), sp.simplify(n + b), sp.simplify(b ** n)]
+        if len({sp.simplify(v) for v in values}) < 4:
+            values = [ans, ans + 1, ans - 1, ans + 2]
+        options, correct = build_options(rng, values, [0])
+        return {
+            "stem": (
+                f"For $A=\\begin{{pmatrix}} 1 & {b} \\\\\\\\ 0 & 1 \\end{{pmatrix}}$ with "
+                f"$b={b}$, $n={n}$, $r={r}$, $c_0={col}$, the $(r,c_0)$ element of $A^n$ is"
+            ),
+            "options": options,
+            "correct_letters": correct,
+            "solution": {
+                "conceptSummary": "$A = I + N$ with $N^2 = 0$, so by the binomial theorem $A^n = I + nN = \\begin{pmatrix}1 & nb\\\\0 & 1\\end{pmatrix}$.",
+                "steps": [
+                    {"stepNumber": 1, "title": "Binomial expansion of the nilpotent part",
+                     "bodyLatex": f"$A^n = I + nN$, so $(A^n)_{{{r},{col}}} = {latex_expr(ans)}$."},
+                ],
+                "verification_note": f"sympy: (A^n)[{r},{col}] = {ans}.",
+            },
+        }
+
+
+class M01InverseLinear(BaseGenerator):
+    unit_id = "M01"; subject_id = "MATH"; template = "matrix_inverse_linear"
+    difficulty = "hard"; tags = ["matrices", "inverse", "linear-combination"]
+
+    def make(self, rng: SeededRNG):
+        a = sp.Integer(rng.choice([1, 2, 3]))
+        b = sp.Integer(rng.choice([1, 2]))
+        c = sp.Integer(rng.choice([1, 2]))
+        d = sp.Integer(rng.choice([3, 4, 5]))
+        det = sp.simplify(a * d - b * c)
+        if det == 0:
+            raise AssertionError("inverse linear: singular A")
+        # A^{-1} = alpha I + beta A  ->  alpha = (a+d)/det, beta = -1/det
+        alpha = sp.simplify((a + d) / det)
+        beta = sp.simplify(-1 / det)
+        ans = sp.simplify(4 * (alpha - beta))
+        values = [ans, sp.simplify(4 * (alpha + beta)), sp.simplify(alpha),
+                  sp.simplify(4 * beta)]
+        if len({sp.simplify(v) for v in values}) < 4:
+            values = [ans, ans + 1, ans - 1, ans + 2]
+        options, correct = build_options(rng, values, [0])
+        return {
+            "stem": (
+                f"If $A=\\begin{{pmatrix}} {a} & {b} \\\\\\\\ {c} & {d} \\end{{pmatrix}}$ with "
+                f"$a={a}$, $b={b}$, $c={c}$, $d={d}$, and $A^{{-1}} = \\alpha I + \\beta A$ "
+                f"for real $\\alpha, \\beta$, then $4(\\alpha - \\beta)$ is"
+            ),
+            "options": options,
+            "correct_letters": correct,
+            "solution": {
+                "conceptSummary": "Equating $A^{-1} = \\frac{1}{\\det A}\\operatorname{adj} A$ with $\\alpha I + \\beta A$ gives $\\alpha = \\frac{a+d}{\\det A}$, $\\beta = -\\frac{1}{\\det A}$.",
+                "steps": [
+                    {"stepNumber": 1, "title": "Solve for alpha and beta",
+                     "bodyLatex": f"$\\alpha = \\dfrac{{a+d}}{{\\det A}} = {latex_expr(alpha)}$, $\\beta = -\\dfrac{{1}}{{\\det A}} = {latex_expr(beta)}$, so $4(\\alpha-\\beta) = {latex_expr(ans)}$."},
+                ],
+                "verification_note": f"sympy: 4(alpha-beta) = {ans}.",
+            },
+        }
+
+
+class M01Eigen2x2(BaseGenerator):
+    unit_id = "M01"; subject_id = "MATH"; template = "matrix_eigen_2x2"
+    difficulty = "medium"; tags = ["matrices", "eigenvalues"]
+
+    def make(self, rng: SeededRNG):
+        # build A = P diag(l1, l2) P^{-1} with P = [[1,1],[1,2]], integer eigenvalues
+        l1 = sp.Integer(rng.choice([3, 4, 5]))
+        l2 = sp.Integer(rng.choice([1, 2]))
+        P = sp.Matrix([[1, 1], [1, 2]])
+        A = sp.simplify(P * sp.diag(l1, l2) * P.inv())
+        a, b = A[0, 0], A[0, 1]
+        c, d = A[1, 0], A[1, 1]
+        ans = sp.simplify(l1)                       # larger eigenvalue
+        values = [ans, sp.simplify(l2), sp.simplify(a + d), sp.simplify(a * d - b * c)]
+        if len({sp.simplify(v) for v in values}) < 4:
+            values = [ans, ans + 1, ans - 1, ans + 2]
+        options, correct = build_options(rng, values, [0])
+        return {
+            "stem": (
+                f"For $A=\\begin{{pmatrix}} {a} & {b} \\\\\\\\ {c} & {d} \\end{{pmatrix}}$ with "
+                f"$a={a}$, $b={b}$, $c={c}$, $d={d}$, the larger eigenvalue of $A$ is"
+            ),
+            "options": options,
+            "correct_letters": correct,
+            "solution": {
+                "conceptSummary": "The eigenvalues are the roots of $\\det(A - \\lambda I) = \\lambda^2 - (\\operatorname{tr} A)\\lambda + \\det A = 0$.",
+                "steps": [
+                    {"stepNumber": 1, "title": "Quadratic formula on the characteristic equation",
+                     "bodyLatex": f"$\\lambda = \\dfrac{{\\operatorname{{tr}} A \\pm \\sqrt{{(\\operatorname{{tr}} A)^2 - 4\\det A}}}}{{2}}$; the larger root is {latex_expr(ans)}."},
+                ],
+                "verification_note": f"sympy: larger eigenvalue = {ans}.",
+            },
+        }
+
+
+class M01TriDetParam(BaseGenerator):
+    unit_id = "M01"; subject_id = "MATH"; template = "matrix_tri_det_param"
+    difficulty = "medium"; tags = ["matrices", "determinant", "triangular"]
+
+    def make(self, rng: SeededRNG):
+        d1 = sp.Integer(rng.choice([2, 3, 4]))
+        d3 = sp.Integer(rng.choice([2, 3]))
+        alpha = sp.Integer(rng.choice([1, 2, 3]))
+        x = sp.Integer(rng.choice([1, 2]))
+        y = sp.Integer(rng.choice([1, 2]))
+        z = sp.Integer(rng.choice([1, 2]))
+        det = sp.simplify(d1 * alpha * d3)
+        k = sp.simplify(det ** 2)                   # |A|^2
+        ans = sp.simplify(sp.sqrt(k) / (d1 * d3))   # |alpha|
+        values = [ans, sp.simplify(k), sp.simplify(alpha), sp.simplify(sp.sqrt(k) / alpha)]
+        if len({sp.simplify(v) for v in values}) < 4:
+            values = [ans, ans + 1, ans - 1, ans + 2]
+        options, correct = build_options(rng, values, [0])
+        return {
+            "stem": (
+                f"For the matrix $\\begin{{pmatrix}} {d1} & {x} & {y} \\\\\\\\ 0 & \\alpha & {z} \\\\\\\\ "
+                f"0 & 0 & {d3} \\end{{pmatrix}}$ with $d_1={d1}$, $x={x}$, $y={y}$, $z={z}$, "
+                f"$d_3={d3}$, if $|A|^2 = {k}$, then $|\\alpha|$ is"
+            ),
+            "options": options,
+            "correct_letters": correct,
+            "solution": {
+                "conceptSummary": "The determinant of a triangular matrix is the product of its diagonal entries: $|A| = d_1 \\alpha d_3$.",
+                "steps": [
+                    {"stepNumber": 1, "title": "Product of diagonal entries",
+                     "bodyLatex": f"$|A| = d_1 \\cdot \\alpha \\cdot d_3$, so $|A|^2 = (d_1 \\alpha d_3)^2 = {k}$, giving $|\\alpha| = {latex_expr(ans)}$."},
+                ],
+                "verification_note": f"sympy: |alpha| = sqrt(k)/(d1*d3) = {ans}.",
+            },
+        }
+
+
+class M01AdjParam(BaseGenerator):
+    unit_id = "M01"; subject_id = "MATH"; template = "matrix_adj_param"
+    difficulty = "hard"; tags = ["matrices", "adjugate"]
+
+    def make(self, rng: SeededRNG):
+        vals = [sp.Integer(rng.choice([1, 2, 3])) for _ in range(9)]
+        A = _mat3(*vals)
+        det = sp.simplify(A.det())
+        if det == 0:
+            raise AssertionError("adj param: singular A")
+        adj = sp.simplify(A.adjugate())
+        r = sp.Integer(rng.choice([1, 2, 3]))
+        col = sp.Integer(rng.choice([1, 2, 3]))
+        k_val = sp.simplify(adj[r - 1, col - 1])
+        # build the adjugate matrix cells, placing the symbolic k at (r, col) only
+        cells = [[sp.simplify(adj[i, j]) for j in range(3)] for i in range(3)]
+        cells[r - 1][col - 1] = sp.Symbol("k")
+        def row(i):
+            return " & ".join(latex_expr(cells[i][j]) for j in range(3))
+        ans = sp.simplify(k_val)
+        values = [ans, sp.simplify(-ans), sp.simplify(ans + 1), sp.simplify(ans - 1)]
+        if len({sp.simplify(v) for v in values}) < 4:
+            values = [ans, ans + 1, ans - 1, ans + 2]
+        options, correct = build_options(rng, values, [0])
+        return {
+            "stem": (
+                f"If $|A| = {det}$ and $\\operatorname{{adj}} A = \\begin{{pmatrix}} "
+                f"{row(0)} \\\\\\\\ {row(1)} \\\\\\\\ {row(2)} "
+                f"\\end{{pmatrix}}$ with $|A|={det}$, $r={r}$, $c_0={col}$, "
+                f"then $k$ is"
+            ),
+            "options": options,
+            "correct_letters": correct,
+            "solution": {
+                "conceptSummary": "$\\left|\\operatorname{adj} A\\right| = |A|^{n-1}$; expanding the determinant of the given adjugate (linear in $k$) and solving gives $k$.",
+                "steps": [
+                    {"stepNumber": 1, "title": "Solve from the adjugate determinant",
+                     "bodyLatex": f"$\\left|\\operatorname{{adj}} A\\right| = |A|^2 = {det}^2$; solving the linear equation in $k$ gives $k = {latex_expr(ans)}$."},
+                ],
+                "verification_note": f"sympy: solve det(adj A) = |A|^2 for k -> k = {ans}.",
+            },
+        }
+
+
+class M01MulOps(BaseGenerator):
+    unit_id = "M01"; subject_id = "MATH"; template = "matrix_mul_ops"
+    difficulty = "easy"; tags = ["matrices", "multiplication"]
+
+    def make(self, rng: SeededRNG):
+        m = sp.Integer(rng.choice([2, 3, 4]))
+        n = sp.Integer(rng.choice([2, 3, 4]))
+        p = sp.Integer(rng.choice([2, 3]))
+        ans = sp.simplify(m * n * p)               # multiplications
+        values = [ans, sp.simplify(m * p * (n - 1)), sp.simplify(m * n),
+                  sp.simplify(n * p)]
+        if len({sp.simplify(v) for v in values}) < 4:
+            values = [ans, ans + 1, ans - 1, ans + 2]
+        options, correct = build_options(rng, values, [0])
+        return {
+            "stem": (
+                f"If $A$ is a ${m} \\times {n}$ matrix and $B$ is a ${n} \\times {p}$ matrix, "
+                f"with $m={m}$, $n={n}$, $p={p}$, then the number of multiplication "
+                f"operations needed to compute the matrix $AB$ is"
+            ),
+            "options": options,
+            "correct_letters": correct,
+            "solution": {
+                "conceptSummary": "Each of the $m \\times p$ entries of $AB$ is a dot product of length $n$, requiring $n$ multiplications.",
+                "steps": [
+                    {"stepNumber": 1, "title": "Count the multiplications",
+                     "bodyLatex": f"$m \\times p$ entries $\\times$ $n$ multiplications each $= {latex_expr(ans)}$."},
+                ],
+                "verification_note": f"sympy: m*n*p = {ans}.",
+            },
+        }
+
+
+class M01DetScalar(BaseGenerator):
+    unit_id = "M01"; subject_id = "MATH"; template = "matrix_det_scalar"
+    difficulty = "medium"; tags = ["matrices", "determinant", "scalar"]
+
+    def make(self, rng: SeededRNG):
+        vals = [sp.Integer(rng.choice([1, 2, 3])) for _ in range(9)]
+        a, b, c, d, e, f, g, h, i = vals
+        M = _mat3(a, b, c, d, e, f, g, h, i)
+        k = sp.Integer(rng.choice([2, 3, 4]))
+        detM = sp.simplify(M.det())
+        ans = sp.simplify(k ** 3 * detM)           # det(kA) = k^3 det(A) for 3x3
+        values = [ans, sp.simplify(k * detM), sp.simplify(k ** 2 * detM),
+                  sp.simplify(k ** 3 + detM)]
+        if len({sp.simplify(v) for v in values}) < 4:
+            values = [ans, ans + 1, ans - 1, ans + 2]
+        options, correct = build_options(rng, values, [0])
+        return {
+            "stem": (
+                f"For the matrix $\\begin{{pmatrix}} {a} & {b} & {c} \\\\\\\\ "
+                f"{d} & {e} & {f} \\\\\\\\ {g} & {h} & {i} \\end{{pmatrix}}$ with "
+                f"$a={a}$, $b={b}$, $c={c}$, $d={d}$, $e={e}$, $f={f}$, "
+                f"$g={g}$, $h={h}$, $i={i}$, $k={k}$, the value of $\\det(kA)$ is"
+            ),
+            "options": options,
+            "correct_letters": correct,
+            "solution": {
+                "conceptSummary": "Scaling every entry of an $n \\times n$ matrix by $k$ scales the determinant by $k^n$: $\\det(kA) = k^n \\det A$.",
+                "steps": [
+                    {"stepNumber": 1, "title": "Apply the scalar-multiplication rule",
+                     "bodyLatex": f"$\\det(kA) = k^3 \\det A = {k}^3 \\cdot {latex_expr(detM)} = {latex_expr(ans)}$."},
+                ],
+                "verification_note": f"sympy: det(kA) = k^3 * det(A) = {ans}.",
+            },
+        }
+
+
+class M01TracePower(BaseGenerator):
+    unit_id = "M01"; subject_id = "MATH"; template = "matrix_trace_power"
+    difficulty = "hard"; tags = ["matrices", "trace", "power"]
+
+    def make(self, rng: SeededRNG):
+        a = sp.Integer(rng.choice([1, 2]))
+        b = sp.Integer(rng.choice([1, 2, 3]))
+        c = sp.Integer(rng.choice([1, 2]))
+        d = sp.Integer(rng.choice([2, 3, 4]))
+        n = sp.Integer(rng.choice([2, 3, 4, 5]))
+        A = _mat2(a, b, c, d)
+        P = sp.simplify(A ** n)
+        tr = sp.simplify(P.trace())
+        values = [tr, sp.simplify((a + d) ** n), sp.simplify(tr + 1),
+                  sp.simplify(a ** n + d ** n)]
+        if len({sp.simplify(v) for v in values}) < 4:
+            values = [tr, tr + 1, tr - 1, tr + 2]
+        options, correct = build_options(rng, values, [0])
+        return {
+            "stem": (
+                f"For $A=\\begin{{pmatrix}} {a} & {b} \\\\\\\\ {c} & {d} \\end{{pmatrix}}$ with "
+                f"$a={a}$, $b={b}$, $c={c}$, $d={d}$, $n={n}$, the trace of $A^n$ is"
+            ),
+            "options": options,
+            "correct_letters": correct,
+            "solution": {
+                "conceptSummary": "Compute $A^n$ directly (SymPy) and sum its diagonal entries.",
+                "steps": [
+                    {"stepNumber": 1, "title": "Matrix power then trace",
+                     "bodyLatex": f"$A^n = {latex_expr(P)}$; $\\operatorname{{tr}}(A^n) = {latex_expr(tr)}$."},
+                ],
+                "verification_note": f"sympy: trace(A^n) = {tr}.",
+            },
+        }
+
+
+class M01SymCount(BaseGenerator):
+    unit_id = "M01"; subject_id = "MATH"; template = "matrix_sym_count"
+    difficulty = "medium"; tags = ["matrices", "symmetric", "counting"]
+
+    def make(self, rng: SeededRNG):
+        n = sp.Integer(rng.choice([2, 3]))
+        k = sp.Integer(rng.choice([2, 3, 4, 5]))
+        ans = sp.simplify(k ** (n * (n + 1) // 2))   # symmetric: n(n+1)/2 free entries
+        values = [ans, sp.simplify(k ** (n * n)), sp.simplify(k ** n),
+                  sp.simplify(k ** (n * (n - 1) // 2))]
+        if len({sp.simplify(v) for v in values}) < 4:
+            values = [ans, ans + 1, ans - 1, ans + 2]
+        options, correct = build_options(rng, values, [0])
+        return {
+            "stem": (
+                f"The number of symmetric matrices of order {n}, with each entry chosen "
+                f"from a set of {k} elements, is"
+            ),
+            "options": options,
+            "correct_letters": correct,
+            "solution": {
+                "conceptSummary": "A symmetric $n \\times n$ matrix has $n(n+1)/2$ independent entries (diagonal plus upper triangle); each has $k$ choices.",
+                "steps": [
+                    {"stepNumber": 1, "title": "Count the free entries",
+                     "bodyLatex": f"$\\dfrac{{n(n+1)}}{{2}} = \\dfrac{{{n}({n}+1)}}{{2}}$ free entries, so the count is $k^{{n(n+1)/2}} = {latex_expr(ans)}$."},
+                ],
+                "verification_note": f"sympy: k^(n(n+1)/2) = {ans}.",
+            },
+        }
+
+
+class M01SkewCount(BaseGenerator):
+    unit_id = "M01"; subject_id = "MATH"; template = "matrix_skew_count"
+    difficulty = "medium"; tags = ["matrices", "skew-symmetric", "counting"]
+
+    def make(self, rng: SeededRNG):
+        n = sp.Integer(rng.choice([2, 3]))
+        m = sp.Integer(rng.choice([1, 2, 3]))
+        # symmetric set {0, ±1, ..., ±m}: size 2m+1, contains 0, closed under
+        # additive inverses — the condition that makes the count well-defined.
+        set_size = 2 * m + 1
+        ans = sp.simplify(set_size ** (n * (n - 1) // 2))   # skew-symmetric: n(n-1)/2 free entries
+        values = [ans, sp.simplify(set_size ** (n * n)),
+                  sp.simplify(set_size ** (n * (n + 1) // 2)),
+                  sp.simplify(set_size ** n)]
+        if len({sp.simplify(v) for v in values}) < 4:
+            values = [ans, ans + 1, ans - 1, ans + 2]
+        options, correct = build_options(rng, values, [0])
+        if m == 1:
+            set_str = "$\\{0, \\pm 1\\}$"
+        else:
+            set_str = f"$\\{{0, \\pm 1, \\ldots, \\pm {m}\\}}$"
+        return {
+            "stem": (
+                f"The number of skew-symmetric matrices of order {n}, with each entry "
+                f"chosen from the set {set_str} (a set of "
+                f"{set_size} elements containing 0 and closed under additive inverses), is"
+            ),
+            "options": options,
+            "correct_letters": correct,
+            "solution": {
+                "conceptSummary": "A skew-symmetric $n \\times n$ matrix has zero diagonal (so $0$ must be in the set) and $n(n-1)/2$ independent off-diagonal entries. Because the set is closed under additive inverses, each free entry has $|S|$ choices, giving $|S|^{n(n-1)/2}$.",
+                "steps": [
+                    {"stepNumber": 1, "title": "Count the free off-diagonal entries",
+                     "bodyLatex": f"$\\dfrac{{n(n-1)}}{{2}} = \\dfrac{{{n}({n}-1)}}{{2}}$ free entries, each with {set_size} choices, so the count is {set_size}^{{n(n-1)/2}} = {latex_expr(ans)}."},
+                ],
+                "verification_note": f"sympy: set_size^(n(n-1)/2) = {ans}.",
+            },
+        }
+
+
+class M01SimultaneousSolve(BaseGenerator):
+    unit_id = "M01"; subject_id = "MATH"; template = "matrix_simultaneous_solve"
+    difficulty = "hard"; tags = ["matrices", "equation", "solving"]
+
+    def make(self, rng: SeededRNG):
+        # pick traces that are multiples of 5 for clean answers
+        tr1 = sp.Integer(rng.choice([5, 10, 15]))
+        tr2 = sp.Integer(rng.choice([5, 10, 15]))
+        # build 2x2 M1, M2 with those traces
+        def mat_with_trace(tr):
+            a = sp.Integer(rng.choice([1, 2, 3]))
+            d = sp.simplify(tr - a)
+            b = sp.Integer(rng.choice([1, 2]))
+            c = sp.Integer(rng.choice([1, 2]))
+            return sp.Matrix([[a, b], [c, d]])
+        M1 = mat_with_trace(tr1)
+        M2 = mat_with_trace(tr2)
+        a1, b1 = M1[0, 0], M1[0, 1]
+        c1, d1 = M1[1, 0], M1[1, 1]
+        a2, b2 = M2[0, 0], M2[0, 1]
+        c2, d2 = M2[1, 0], M2[1, 1]
+        # A + 2B = M1, 2A - B = M2  ->  A = (M1 + 2M2)/5, B = (2M1 - M2)/5
+        A = sp.simplify((M1 + 2 * M2) / 5)
+        B = sp.simplify((2 * M1 - M2) / 5)
+        ans = sp.simplify(A.trace() - B.trace())
+        values = [ans, sp.simplify(A.trace() + B.trace()), sp.simplify(-ans),
+                  sp.simplify(A.trace())]
+        if len({sp.simplify(v) for v in values}) < 4:
+            values = [ans, ans + 1, ans - 1, ans + 2]
+        options, correct = build_options(rng, values, [0])
+        return {
+            "stem": (
+                f"If $A + 2B = \\begin{{pmatrix}} {a1} & {b1} \\\\\\\\ {c1} & {d1} \\end{{pmatrix}}$ "
+                f"and $2A - B = \\begin{{pmatrix}} {a2} & {b2} \\\\\\\\ {c2} & {d2} \\end{{pmatrix}}$ "
+                f"with $a_1={a1}$, $b_1={b1}$, $c_1={c1}$, $d_1={d1}$, "
+                f"$a_2={a2}$, $b_2={b2}$, $c_2={c2}$, $d_2={d2}$, "
+                f"then $\\operatorname{{tr}}(A) - \\operatorname{{tr}}(B)$ is"
+            ),
+            "options": options,
+            "correct_letters": correct,
+            "solution": {
+                "conceptSummary": "Solve the simultaneous matrix equations: $A = (M_1 + 2M_2)/5$, $B = (2M_1 - M_2)/5$.",
+                "steps": [
+                    {"stepNumber": 1, "title": "Solve for A and B",
+                     "bodyLatex": f"$A = \\dfrac{{M_1 + 2M_2}}{{5}}$, $B = \\dfrac{{2M_1 - M_2}}{{5}}$; $\\operatorname{{tr}}(A) - \\operatorname{{tr}}(B) = {latex_expr(ans)}$."},
+                ],
+                "verification_note": f"sympy: tr(A) - tr(B) = {ans}.",
+            },
+        }
+
+
+class M01CountTrAta(BaseGenerator):
+    unit_id = "M01"; subject_id = "MATH"; template = "matrix_count_tr_ata"
+    difficulty = "hard"; tags = ["matrices", "transpose", "counting"]
+
+    def make(self, rng: SeededRNG):
+        # tr(A^T A) = sum of squares of all entries; count 3x2 matrices whose
+        # entries come from {0, 1, ..., k-1} (a set of k elements) with a fixed square-sum
+        k = sp.Integer(rng.choice([2, 3]))
+        pool = [sp.Integer(v) for v in range(int(k))]
+        n, m = 3, 2
+        target = sp.Integer(rng.choice([1, 2, 3, 4]))
+        count = 0
+        for combo in __import__("itertools").product(pool, repeat=n * m):
+            if sum(x * x for x in combo) == target:
+                count += 1
+        ans = sp.Integer(count)
+        values = [ans, sp.Integer(count + 1), sp.Integer(max(count - 1, 0)),
+                  sp.Integer(k ** (n * m))]
+        if len({sp.simplify(v) for v in values}) < 4:
+            values = [ans, ans + 1, ans - 1, ans + 2]
+        opts_list = ", ".join(str(v) for v in pool)
+        options, correct = build_options(rng, values, [0])
+        return {
+            "stem": (
+                f"The number of $3 \\times 2$ matrices $A$ with entries chosen from a set "
+                f"of {k} elements, namely $\\{{ {opts_list} \\}}$, for which the sum of "
+                f"the diagonal elements of $A^T A$ is {target}, is"
+            ),
+            "options": options,
+            "correct_letters": correct,
+            "solution": {
+                "conceptSummary": "$A^T A$ is $2 \\times 2$; its trace is the sum of squares of all six entries of $A$. Count the matrices whose entries square-sum to the target.",
+                "steps": [
+                    {"stepNumber": 1, "title": "Sum of squares condition",
+                     "bodyLatex": f"$\\operatorname{{tr}}(A^T A) = \\sum a_{{ij}}^2 = {target}$; enumerating the $3^6$ matrices gives {ans} such matrices."},
+                ],
+                "verification_note": f"sympy: count of matrices with sum of squares = {target} is {ans}.",
             },
         }

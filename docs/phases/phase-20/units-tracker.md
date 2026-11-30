@@ -4,71 +4,84 @@
 > A unit is **DONE** only when the full workflow in `unit-workflow.md` passes and the unit
 > is committed. Update this file at the end of each unit (Step 8). Do not mark DONE on a
 > unit whose gates are not green.
+>
+> **Locked Phase 20 rule:** every *new* template contributes **3–4 questions — maximum**.
+> Templates are sourced from the **tier model**: tier 1 PYQ-backed (JELET + WBJEE + JEE
+> corpora), tier 2 canonical gap-fill, tier 3 excluded. Target per unit: all tier 1 + tier 2
+> types (~15 PYQ types + ~4–5 canonical types ≈ 19–20 templates → 57–80 questions).
 
 ## Status legend
 
 | Status | Meaning |
 |:-------|:--------|
 | **NOT STARTED** | Baseline recorded; no Phase 20 work done yet. |
-| **IN PROGRESS** | Templates authored/registered; gates being run. Not commit-ready. |
+| **IN PROGRESS** | Survey done, templates authored/registered; gates being run. Not commit-ready. |
 | **DONE** | Full workflow passed; committed; tracker updated. |
+| **NO-OP** | Survey found zero new types (scope fully covered by existing templates); recorded and committed. |
 
 ## Baseline (verified at Phase 20 start)
 
 - **42 units** · **170 templates** · **1,684 questions** (41 units × 40 + E08 × 44).
-- Default `per_tpl = 10`. E07 uses `PER_TEMPLATE = 8` (5×8 = 40).
+- Existing templates built at `DEFAULT_PER_TEMPLATE = 10` (E07 = 8) — **frozen** in
+  Phase 20; their output stays byte-identical.
+- **New templates** get 3–4 questions each via the builder's per-template override.
 - Order follows `bank_builder.UNITS_ORDER`.
 
 ## Progress table
 
-| Unit | Subject | Title | Templates (baseline) | Questions (baseline) | Status | Commit |
-|:-----|:--------|:------|:--------------------:|:--------------------:|:-------|:-------|
-| E07 | FEEE | Analog Circuits (OP-AMP) | 5 | 40 | NOT STARTED | — |
-| P12 | PHYS | Reflection of Light | 4 | 40 | NOT STARTED | — |
-| C07 | CHEM | Water | 4 | 40 | NOT STARTED | — |
-| M08 | MATH | Partial Differentiation | 4 | 40 | NOT STARTED | — |
-| C06 | CHEM | Metallurgy | 4 | 40 | NOT STARTED | — |
-| P09 | PHYS | Thermal Expansion of Solids | 4 | 40 | NOT STARTED | — |
-| P10 | PHYS | Transmission of Heat | 4 | 40 | NOT STARTED | — |
-| M01 | MATH | Matrices up to Order 3 | 4 | 40 | NOT STARTED | — |
-| M02 | MATH | Determinants up to Order 3 | 4 | 40 | NOT STARTED | — |
-| M03 | MATH | Complex Numbers | 4 | 40 | NOT STARTED | — |
-| M04 | MATH | Co-ordinate Geometry (2D) | 4 | 40 | NOT STARTED | — |
-| M05 | MATH | Vector Algebra | 4 | 40 | NOT STARTED | — |
-| M06 | MATH | Differential Calculus | 4 | 40 | NOT STARTED | — |
-| M07 | MATH | Application of Derivative | 4 | 40 | NOT STARTED | — |
-| M09 | MATH | Integral Calculus | 4 | 40 | NOT STARTED | — |
-| M10 | MATH | Ordinary Differential Equations | 4 | 40 | NOT STARTED | — |
-| M11 | MATH | Probability | 4 | 40 | NOT STARTED | — |
-| P01 | PHYS | Units, Dimensions & Measurement | 4 | 40 | NOT STARTED | — |
-| P02 | PHYS | Kinematics | 4 | 40 | NOT STARTED | — |
-| P03 | PHYS | Laws of Motion | 4 | 40 | NOT STARTED | — |
-| P04 | PHYS | Work, Power & Energy | 4 | 40 | NOT STARTED | — |
-| P05 | PHYS | Gravitation | 4 | 40 | NOT STARTED | — |
-| P06 | PHYS | Elasticity | 4 | 40 | NOT STARTED | — |
-| P07 | PHYS | Surface Tension | 4 | 40 | NOT STARTED | — |
-| P08 | PHYS | Fluid Mechanics / Hydrostatics | 4 | 40 | NOT STARTED | — |
-| P11 | PHYS | Thermodynamics | 4 | 40 | NOT STARTED | — |
-| P13 | PHYS | Refraction of Light | 4 | 40 | NOT STARTED | — |
-| P14 | PHYS | Lens | 4 | 40 | NOT STARTED | — |
-| P15 | PHYS | Photoelectricity | 4 | 40 | NOT STARTED | — |
-| C01 | CHEM | Atomic Structure | 4 | 40 | NOT STARTED | — |
-| C02 | CHEM | Chemical Bonding | 4 | 40 | NOT STARTED | — |
-| C03 | CHEM | Acids, Bases & Salts | 4 | 40 | NOT STARTED | — |
-| C04 | CHEM | Oxidation, Reduction & Electrochemistry | 4 | 40 | NOT STARTED | — |
-| C05 | CHEM | Chemical Equilibrium | 4 | 40 | NOT STARTED | — |
-| C08 | CHEM | Organic Chemistry | 4 | 40 | NOT STARTED | — |
-| E01 | FEEE | Electrical Components & Measuring Instruments | 4 | 40 | NOT STARTED | — |
-| E02 | FEEE | Transformers | 4 | 40 | NOT STARTED | — |
-| E03 | FEEE | Electrical Machines | 4 | 40 | NOT STARTED | — |
-| E04 | FEEE | DC Sources & Circuits | 4 | 40 | NOT STARTED | — |
-| E05 | FEEE | AC Sources & Circuits | 4 | 40 | NOT STARTED | — |
-| E06 | FEEE | Basic Semiconductor Devices | 4 | 40 | NOT STARTED | — |
-| E08 | FEEE | Digital Electronics | 5 | 44 | NOT STARTED | — |
+| Unit | Subject | Title | Baseline tpl | PYQ types (T1) | Gap types (T2) | New tpls | Total tpls | Bank Qs | Status | Commit |
+|:-----|:--------|:------|:------------:|:--------------:|:--------------:|:--------:|:----------:|:-------:|:-------|:-------|
+| E07 | FEEE | Analog Circuits (OP-AMP) | 5 | — | — | — | 5 | 40 | NOT STARTED | — |
+| P12 | PHYS | Reflection of Light | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
+| C07 | CHEM | Water | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
+| M08 | MATH | Partial Differentiation | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
+| C06 | CHEM | Metallurgy | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
+| P09 | PHYS | Thermal Expansion of Solids | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
+| P10 | PHYS | Transmission of Heat | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
+| M01 | MATH | Matrices up to Order 3 | 4 | 20 | 8 | 28 | 32 | 152 | DONE | `__M01_COMMIT__` |
+| M02 | MATH | Determinants up to Order 3 | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
+| M03 | MATH | Complex Numbers | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
+| M04 | MATH | Co-ordinate Geometry (2D) | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
+| M05 | MATH | Vector Algebra | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
+| M06 | MATH | Differential Calculus | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
+| M07 | MATH | Application of Derivative | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
+| M09 | MATH | Integral Calculus | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
+| M10 | MATH | Ordinary Differential Equations | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
+| M11 | MATH | Probability | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
+| P01 | PHYS | Units, Dimensions & Measurement | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
+| P02 | PHYS | Kinematics | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
+| P03 | PHYS | Laws of Motion | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
+| P04 | PHYS | Work, Power & Energy | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
+| P05 | PHYS | Gravitation | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
+| P06 | PHYS | Elasticity | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
+| P07 | PHYS | Surface Tension | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
+| P08 | PHYS | Fluid Mechanics / Hydrostatics | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
+| P11 | PHYS | Thermodynamics | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
+| P13 | PHYS | Refraction of Light | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
+| P14 | PHYS | Lens | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
+| P15 | PHYS | Photoelectricity | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
+| C01 | CHEM | Atomic Structure | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
+| C02 | CHEM | Chemical Bonding | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
+| C03 | CHEM | Acids, Bases & Salts | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
+| C04 | CHEM | Oxidation, Reduction & Electrochemistry | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
+| C05 | CHEM | Chemical Equilibrium | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
+| C08 | CHEM | Organic Chemistry | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
+| E01 | FEEE | Electrical Components & Measuring Instruments | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
+| E02 | FEEE | Transformers | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
+| E03 | FEEE | Electrical Machines | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
+| E04 | FEEE | DC Sources & Circuits | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
+| E05 | FEEE | AC Sources & Circuits | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
+| E06 | FEEE | Basic Semiconductor Devices | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
+| E08 | FEEE | Digital Electronics | 5 | — | — | — | 5 | 44 | NOT STARTED | — |
 
 ## Summary
 
-- Units: **42** · Templates (baseline): **170** · Questions (baseline): **1,684**
-- Units DONE: **0 / 42**
-- **Execution rule:** pick the next NOT STARTED unit, run `unit-workflow.md` end-to-end,
-  commit, then mark it DONE here. One unit at a time; fully covered before moving on.
+- Units: **42** · Templates (baseline 170 → **198** after M01) · Questions (baseline 1,684 → **1,796** after M01)
+- Units DONE: **1 / 42** (M01 — first executed unit)
+- **M01 audit note (2026-11-29):** the initial survey was truncated by the Drive reader
+  (middle of large files omitted), so tier-1 tags skewed to JEE-2026. A full-corpus audit
+  (JEE 2019–2026 = 122 M01, JELET = 35, WBJEE = 6) found 14 additional value-computable
+  PYQ-backed types; all were authored. M01 now covers the full computational type space.
+- **Execution rule:** pick the next NOT STARTED unit, run the survey (Step 0) and then
+  `unit-workflow.md` end-to-end, commit, then mark it DONE here. One unit at a time;
+  fully covered before moving on. **No unit is skipped.**
