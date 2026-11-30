@@ -1,11 +1,11 @@
 # Phase 20 PLAN — Per-Unit Template Expansion (One Unit at a Time, Fully Covered)
 
 > **Previous:** Phase 19 (Drive publish + gates, `932d3e8`/`65718d1`) · **Status:** planning
-> only — no code changes in this commit.
+> complete — **owner clearance locked** (2026-11-29). No code changes in this commit.
 > **Next:** Phase 21 (or continued Phase 20 batches, one unit per commit).
-> **Driven by:** the owner's request to add **more template questions per unit**, executed
-> **one unit at a time** so every unit is *fully covered* before moving on, with durable
-> documentation because this work is **the future of students**.
+> **Driven by:** the owner's request to add **as many template questions per unit as
+> possible**, executed **one unit at a time** so every unit is *fully covered* before
+> moving on, with durable documentation because this work is **the future of students**.
 
 ---
 
@@ -13,24 +13,34 @@
 
 Phase 15 shipped **4 templates per unit** (10 questions each → 40/unit), with E07/E08 at
 5 templates. That gives every unit a verified 40-question bank, but the parameter space of
-each unit is larger than 4 templates can express. **Phase 20 adds new template questions,
-unit by unit**: for each unit, author additional `Generator` templates, register them,
-rebuild that unit's bank, verify it, and commit — **fully covering one unit before starting
-the next**. Each unit ends the phase with a deeper, still-100%-SymPy-verified practice bank,
-and the process is documented so students (and future contributors) can extend any unit
-themselves.
+each unit is larger than 4 templates can express. **Phase 20 deepens every unit, unit by
+unit**: for each unit, survey all available **JELET + WBJEE + JEE** PYQ material, author a
+template for **every problem type** the unit admits — exam-backed or canonical — register
+it, rebuild that unit's bank, verify it, and commit. **One unit is fully covered before
+the next starts. No unit is skipped, no type is skipped.**
+
+**The locked clearance (owner, 2026-11-29):**
+
+1. **As many templates as possible per unit** — every problem type the unit's scope
+   admits becomes a template, not just the 4–5 the baseline ships.
+2. **3–4 questions max per new template** — the Phase 15 default of 10/template is
+   retired *for new templates* (see §2.1 for how existing templates stay untouched).
+3. **All available PYQs of JELET, WBJEE and JEE feed the design** — the three Drive
+   corpora are the design floor, not the ceiling (see §4).
+4. **Per-unit, nothing skipped** — all 42 units are processed one at a time, each fully
+   verified and committed before the next begins.
 
 **Why one unit at a time:** a single unit change is small, reviewable, independently
 verifiable, and independently committable. If a template has a defect, it is isolated to
 one unit's commit and one unit's bank — never a multi-unit rollback. "Fully covered" means
-a unit is not considered done until **every** step in §4 (authoring → registration →
-SPEC → rebuild → gates → evidence → commit) passes for that unit.
+a unit is not considered done until **every** step in §3 (survey → authoring →
+registration → SPEC → rebuild → gates → evidence → commit) passes for that unit.
 
 **Why separate files:** this phase is a *reusable method*, not a one-off. The plan
 (`plan.md`), the authoring reference (`template-authoring-guide.md`), the execution
-checklist (`unit-workflow.md`), and the live progress tracker (`units-tracker.md`) are
-split so a student can read just the piece they need — the "how to write a template", the
-"how to run one unit", or "what's done so far".
+checklist (`unit-workflow.md`), the live progress tracker (`units-tracker.md`) and the
+evidence log (`record.md`) are split so a student can read just the piece they need — the
+"how to write a template", the "how to run one unit", or "what's done so far".
 
 ---
 
@@ -41,8 +51,8 @@ split so a student can read just the piece they need — the "how to write a tem
 | Units | 42 (`M01–M11`, `P01–P15`, `C01–C08`, `E01–E08`) |
 | Templates registered | **170** (40 units × 4 + E07 × 5 + E08 × 5) |
 | Questions shipped | **1,684** (41 units × 40 + E08 × 44) |
-| Default questions/template | **10** (`DEFAULT_PER_TEMPLATE`) |
-| Per-template override | **E07 = 8** (`PER_TEMPLATE`), giving 5×8 = 40 |
+| Default questions/template (Phase 15) | **10** (`DEFAULT_PER_TEMPLATE`) |
+| Per-template override (Phase 15) | **E07 = 8** (`PER_TEMPLATE`), giving 5×8 = 40 |
 | Re-derivation specs in `verify_bank.py` | **169** `SPECS` + 1 special Cat-II path (`opamp_facts`) |
 | Bank sizes | 40 (41 units), 44 (E08 — 2 templates pool-exhausted) |
 
@@ -53,7 +63,8 @@ split so a student can read just the piece they need — the "how to write a tem
   `stemLatex` — which requires a matching `SPEC` (or Cat-II path) for the new template.
 - Banks are **deterministic**: re-running `bank_builder.py` reproduces byte-identical files.
 - **Zero copied textbook content** (AGENTS §5.2): all stems, options, solutions, figures are
-  originally authored.
+  originally authored. PYQ papers/keys are **design references only** — they inform template
+  design (types, parameterisation, difficulty) and are never transcribed into the repo.
 
 ---
 
@@ -64,11 +75,32 @@ change the app, the client, `sw.js`, the practice-run UI, or the data schema. A 
 template flows through automatically as soon as it is registered and the bank is rebuilt,
 because the client samples the *bank*, never the template.
 
-The five touchpoints for a single-unit template addition (detailed in
-`template-authoring-guide.md` and `unit-workflow.md`):
+### 2.1 The one tooling update: per-template `per_tpl` override
+
+The Phase 15 builder applies a **unit-level** `per_tpl` (`PER_TEMPLATE.get(unit_id,
+DEFAULT_PER_TEMPLATE)`). Changing the global default to 3–4 would shrink *every* existing
+template of *every* unit and regenerate all 42 banks — destroying the byte-identical
+baseline and breaking the one-unit-per-commit discipline. **Phase 20 therefore makes one
+builder change (a build-script tooling update, not a data-schema change):**
+
+- `bank_builder.py` gains a **template-keyed** override, e.g.
+  `PER_TEMPLATE_TPL = {"matrix_word_problem": 4, ...}` (exact key TBD in the first unit's
+  commit), consulted **after** the unit-level value.
+- **Existing templates keep `per_tpl = 10`** — their seed windows, question counts and
+  outputs are untouched, so every existing question stays **byte-identical**.
+- **Every new Phase 20 template is registered with `per_tpl = 3–4`** via the override.
+
+This is the only scripts/generators change beyond adding classes + SPECs. It is
+documented here and in `unit-workflow.md` (Step 0) and is flagged for owner sign-off
+alongside the `_data/` changes, since it affects all unit builds.
+
+### 2.2 The touchpoints for a single-unit template addition
+
+(Detailed in `template-authoring-guide.md` and `unit-workflow.md`.)
 
 | # | File | What changes |
 |:-:|:-----|:-------------|
+| 0 | `scripts/generators/bank_builder.py` | (once, first unit) per-template `per_tpl` override — new templates at 3–4, existing templates untouched |
 | 1 | `scripts/generators/units/<UID>.py` | New `Generator` class(es) — the template logic |
 | 2 | `scripts/generators/registry.py` | One `(Class, template_name)` entry per new template, **appended at the END of the unit's block** |
 | 3 | `scripts/generators/verify_bank.py` | One `SPEC` entry (`params` regexes + `compute` lambda) per new template, so the answer is independently re-derived |
@@ -76,14 +108,16 @@ The five touchpoints for a single-unit template addition (detailed in
 | 5 | `_data/solutions/practice-unlimited-<UID>.solutions.json` | **Regenerated** companion solutions |
 | 6 | `_data/manifest.json` | **Regenerated** entry (`questionCount`, `maxTwelfths`) for this unit |
 | 7 | `docs/phases/phase-18/CALIBRATION_REPORT.md` | **Regenerated** (per-unit table + capacity sample reflect the new templates) |
-| 8 | `docs/phases/phase-20/record.md` | Evidence for this unit's commit |
+| 8 | `docs/phases/phase-20/record.md` | Evidence for this unit's commit (type inventory + tier breakdown + gate output) |
+| 9 | `docs/phases/phase-20/units-tracker.md` | Unit marked DONE with new counts |
 
 > **Seed-stability rule (critical):** the seed window of each template is
 > `SEED_BASE + unit_index*1000 + template_index*1000 + question_index*100`.
-> **New templates MUST be appended at the END of the unit's registry block.** Inserting a
-> template in the middle shifts the `template_index` of every template after it, changing
-> their seed windows and silently regenerating all their questions. Appending keeps every
-> existing template's seeds — and therefore every existing question — **byte-identical**.
+> **New templates MUST be appended at the END of the unit's registry block.**
+> Inserting a template in the middle shifts the `template_index` of every template after
+> it, changing their seed windows and silently regenerating all their questions.
+> Appending keeps every existing template's seeds — and therefore every existing question —
+> **byte-identical**.
 
 ---
 
@@ -94,27 +128,31 @@ self-contained work item:
 
 ```
 For each unit (in UNITS_ORDER or any chosen order):
-   1. Pre-flight      — confirm the unit's current template count + bank size
-   2. Author          — write N new template classes in units/<UID>.py
-   3. Register        — append (Class, template) to registry.py (END of unit block)
-   4. Spec            — add SPEC to verify_bank.py for each new template
-   5. Rebuild         — run bank_builder.py (regenerates this unit's bank + manifest)
-   6. Gates           — verify_bank --all, render_check, calibration --check,
-                        verify_corpus, verify_solutions_sympy, check_tokens_and_links,
-                        bump_version --check, check_practice_matrix, node tests
-   7. Evidence        — record per-template counts + gate output in phase-20/record.md
-   8. Commit          — ONE commit, ONLY this unit's allowed paths
-   9. Next unit       — only after this unit is fully green and committed
+   0. Survey        — inventory the unit's problem types from JELET + WBJEE + JEE PYQs
+                      plus the unit's canonical scope (see §4); record the target
+   1. Pre-flight    — confirm the unit's current template count + bank size
+   2. Author        — write the new template classes in units/<UID>.py (tier-tagged)
+   3. Register      — append (Class, template) to registry.py (END of unit block)
+   4. Spec          — add SPEC to verify_bank.py for each new template
+   5. Rebuild       — run bank_builder.py (regenerates this unit's bank + manifest)
+   6. Gates         — verify_bank --all, render_check, calibration --check,
+                      verify_corpus, verify_solutions_sympy, check_tokens_and_links,
+                      bump_version --check, check_practice_matrix, node tests
+   7. Evidence      — record type inventory + tier breakdown + per-template yield +
+                      gate output in phase-20/record.md
+   8. Commit        — ONE commit, ONLY this unit's allowed paths
+   9. Next unit     — only after this unit is fully green and committed
 ```
 
 **Definition of "fully covered" for a unit (acceptance):**
+- ✅ Type inventory built and documented (PYQ-backed + canonical gap types).
 - ✅ All new template classes authored, registered (appended), and specced.
 - ✅ `bank_builder.py` rebuild succeeds; the unit's bank has the intended question count.
 - ✅ `verify_bank.py --all` passes (every new question re-derives correctly).
 - ✅ `render_check.mjs` passes (every new stem/option/solution LaTeX parses).
 - ✅ `calibration_report.py --check` passes (report regenerated and in sync).
 - ✅ Full gate suite green (see §5).
-- ✅ Evidence recorded in `docs/phases/phase-20/record.md`.
+- ✅ Evidence recorded in `docs/phases/phase-20/record.md` (inventory + tiers + yield).
 - ✅ Committed as a single unit-scoped commit on allowed paths only.
 - ✅ `units-tracker.md` updated: this unit marked DONE with its new counts.
 
@@ -122,28 +160,62 @@ Only then does the phase move to the next unit. **A unit is never left half-done
 
 ---
 
-## 4. Per-unit decision: how many templates, and how many questions each?
+## 4. Per-unit decision: which types, how many templates, how many questions each
 
-When a unit goes from 4 → 5 templates at the default 10/template, it becomes **50**
-questions (not 40). The ≥40 floor is a *floor, not a cap*. The plan offers three
-deliberate options; pick **one per unit** and record the choice in `record.md`:
+### 4.1 The 3–4 per-template rule (locked)
 
-| Option | Templates | Per-template | Total | When to use |
-|:------:|:---------:|:------------:|:-----:|:------------|
-| **A. Default grow** | 4 → 5 | 10 | **50** | Prefer more questions; no override needed. |
-| **B. Keep 40** | 4 → 5 | 8 (`PER_TEMPLATE`) | **40** | Want the new template *without* growing the bank (E07 pattern). Trades 2 Qs/template. |
-| **C. Targeted depth** | 4 → N | mixed | **≥40** | Add several templates at once with an explicit per-template map. |
+**Every new template contributes 3–4 questions — maximum.** No new template may target
+more than 4. The Phase 15 default of 10 (and the E07 override of 8) applies **only to
+existing templates**, which are frozen at their current output (§2.1).
 
-**Recommendation:** default to **Option A** (grow to 50) unless there is a reason to hold
-the count at 40. More verified questions per unit is the point of Phase 20. Record the
-choice and the resulting count per unit in the tracker.
+The 3–4 cap is deliberate:
+- **Depth over volume per type** — breadth of *types* is what "as many as possible"
+  means; stuffing one type with 10 near-identical draws does not.
+- **Pool-exhaustion becomes cheap** — a canonical type only needs 3–4 unique
+  SymPy-verified draws, so modest parameter pools no longer risk silently capping out.
+- **The bank still grows** — breadth of types, not depth per type, drives the count:
+  a unit with 19–20 types at 3–4 each yields **57–80 questions**, far above the
+  Phase 15 baseline of 40.
 
-**Pool-exhaustion reality:** a template only contributes its full `per_tpl` questions if its
+### 4.2 The type inventory: PYQs as floor, canonical types as ceiling fill (locked)
+
+For each unit, the template set is built from a **type inventory** — the unit's full
+problem-type space, reconstructed in two tiers:
+
+| Tier | Definition | Action |
+|:-----|:-----------|:-------|
+| **Tier 1 — PYQ-backed** | Problem types **actually asked** across the combined JELET + WBJEE + JEE PYQ corpora (Drive) for this unit | **Mandatory.** Every PYQ-backed type becomes a template. These are the exam-facing core. |
+| **Tier 2 — Canonical gap-fill** | Problem types that **belong to the unit's own scope** (per the unit reference/syllabus and its parameter space) but never appeared in the collected PYQs | **Include.** The PYQ window is a sample of what was *asked*, not the space of what can be asked; gap-fill is insurance against new variants. |
+| **Tier 3 — Excluded** | Types drifting into another unit's territory, or types that cannot be parameterised with a SymPy-computed answer | **Exclude.** Force-fitting breaks the verification discipline and adds noise, not depth. |
+
+**Decision rule (the "15 vs 19–20" question, answered):** if a unit shows ~15 types in
+the combined PYQs but its scope admits 19–20, **author all 19–20** — the ~15 PYQ-backed
+types are tier 1 (non-negotiable), the remaining ~4–5 canonical types are tier 2 (fill
+the gap). PYQs define what examiners *have asked*; tier 2 is insurance against what they
+*can* ask. Both tiers pass the same gates, so both belong in the bank.
+
+**Worked scale example (M01 · Matrices):** 15 PYQ-backed types + 4–5 canonical types =
+19–20 templates × 3–4 questions = **57–80 questions**, replacing the baseline 40.
+
+### 4.3 How the inventory is built (per unit, in the survey step)
+
+1. **Mine the three PYQ corpora** (Drive): JEE Main 2019–2026 (mapped to the 42 units),
+   WBJEE 2015–2026 (topicwise + official papers), JELET legacy 2017–2021 + 2022–2026
+   (official papers + answer keys). Group every question seen for the unit by
+   *problem type* (the structural pattern, not the numbers).
+2. **Expand from the unit's canonical scope** — the unit's reference material and
+   parameter space (see `docs/references/`). List the standard types the unit admits
+   that the PYQs missed.
+3. **De-duplicate and classify** each type as Tier 1 / Tier 2 / Tier 3.
+4. **Target** = all Tier 1 + Tier 2 types, minus any already registered. Record the
+   inventory and target in `record.md` before authoring.
+
+**Pool-exhaustion reality:** a template still contributes its full 3–4 only if its
 parameter pool is rich enough. The builder retries 60 seeds per question and **stops a
 template early** when it cannot produce a unique stem (this is why E08 is 44, not 50).
-Design each new template with a **large, varied parameter pool** (see the authoring guide)
-so it reaches its full count. Measure the actual per-template yield in the gate output and
-record it — a template that caps out early is a design signal, not a silent pass.
+Design each new template with a **large, varied parameter pool** (see the authoring
+guide). Measure the actual per-template yield in the gate output and record it — a
+template that caps out below 3 is a design signal, not a silent pass.
 
 ---
 
@@ -172,9 +244,10 @@ Run the **full** suite after each unit (not a subset):
 ## 6. Commit discipline (AGENTS §5.5)
 
 - **One unit per commit.** Each commit contains **only** that unit's changes.
-- **Allowed paths only:** `scripts/generators/` (the new template + registry + SPEC),
-  `_data/practice-sets/`, `_data/solutions/`, `_data/manifest.json`, and
-  `docs/phases/phase-20/*` (plus the regenerated `docs/phases/phase-18/CALIBRATION_REPORT.md`).
+- **Allowed paths only:** `scripts/generators/` (the new template + registry + SPEC + the
+  one-time builder override), `_data/practice-sets/`, `_data/solutions/`,
+  `_data/manifest.json`, and `docs/phases/phase-20/*` (plus the regenerated
+  `docs/phases/phase-18/CALIBRATION_REPORT.md`).
 - **No PR/merge to `main` without owner sign-off** (AGENTS §5.5). Phase 20 changes
   `_data/practice-sets/`, `_data/solutions/`, and `_data/manifest.json` — `_data/` truth
   data — so every unit commit (or a batch) requires documented evidence in
@@ -191,11 +264,12 @@ Run the **full** suite after each unit (not a subset):
 
 | File | Purpose |
 |:-----|:--------|
-| `docs/phases/phase-20/plan.md` | This master plan: goal, state, strategy, gates, discipline |
-| `docs/phases/phase-20/template-authoring-guide.md` | **The deep reference** — exactly how to author a new template class, its contract, sympy/distractor/solution rules, the SPEC requirement, seed windows, naming, do's & don'ts, worked example |
-| `docs/phases/phase-20/unit-workflow.md` | **The execution checklist** — the step-by-step per-unit procedure, commands, and the "fully covered" acceptance checklist |
-| `docs/phases/phase-20/units-tracker.md` | **Live progress** — one row per unit: status, templates, questions, commit |
-| `docs/phases/phase-20/record.md` | **Evidence log** — per-unit gate output and decisions (created on first unit execution) |
+| `docs/phases/phase-20/plan.md` | This master plan: goal, state, architecture, strategy, gates, discipline |
+| `docs/phases/phase-20/template-authoring-guide.md` | **The deep reference** — exactly how to author a new template class, its contract, sympy/distractor/solution rules, the SPEC requirement, seed windows, naming, do's & don'ts, worked example, **and the tier model (PYQ-backed vs canonical gap-fill)** |
+| `docs/phases/phase-20/unit-workflow.md` | **The execution checklist** — the step-by-step per-unit procedure (survey → author → register → spec → rebuild → gates → evidence → commit → **reviewer gate** → DONE), commands, and the "fully covered" acceptance checklist |
+| `docs/phases/phase-20/reviewer-prompt.md` | **The reviewer prompt** — handed verbatim to a reviewer after **every** unit finishes; the reviewer reads/judges only and returns an `APPROVE` / `CHANGES REQUIRED` / `NEEDS DISCUSSION` verdict (a unit is not DONE until approved) |
+| `docs/phases/phase-20/units-tracker.md` | **Live progress** — one row per unit: inventory, tiers, templates, questions, commit |
+| `docs/phases/phase-20/record.md` | **Evidence log** — per-unit type inventory, tier breakdown, yield and gate output |
 
 These are intentionally separate so a student can jump to exactly the file they need.
 
@@ -204,9 +278,13 @@ These are intentionally separate so a student can jump to exactly the file they 
 ## 8. Acceptance (phase-level)
 
 - ✅ Plan + authoring guide + unit workflow + tracker are in place and accurate.
-- ✅ At least one unit is executed end-to-end (author → register → spec → rebuild → gates →
-  evidence → commit) and marked DONE in the tracker, proving the method works.
-- ✅ Every executed unit: full gate suite green, evidence in `record.md`, single unit-scoped
-  commit on allowed paths.
+- ✅ The one-time builder override (§2.1) is implemented and documented.
+- ✅ At least one unit is executed end-to-end (survey → author → register → spec →
+  rebuild → gates → evidence → commit) and marked DONE in the tracker, proving the
+  method works.
+- ✅ Every executed unit: full gate suite green, evidence in `record.md`, single
+  unit-scoped commit on allowed paths.
 - ✅ `units-tracker.md` reflects real progress (no unit marked DONE without a green commit).
+- ✅ **No unit is skipped** — every unit in `UNITS_ORDER` reaches DONE before the phase
+  is complete.
 - ✅ No merge to `main` without owner sign-off (AGENTS §5.5); all `_data/` changes gated.
