@@ -9,10 +9,10 @@
   "unitIds": [
     "M02"
   ],
-  "questionCount": 188,
-  "maxTwelfths": 2256,
-  "recommendedMinutes": 376,
-  "authoringNote": "Procedurally generated, 100% originally authored, SymPy-verified (188 questions).",
+  "questionCount": 164,
+  "maxTwelfths": 1968,
+  "recommendedMinutes": 328,
+  "authoringNote": "Procedurally generated, 100% originally authored, SymPy-verified (164 questions).",
   "questions": [
     {
       "id": "unlim-M02-q001",
@@ -203,290 +203,8 @@
       ]
     },
     {
-      "id": "unlim-M02-q005",
-      "qNumber": 5,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M02",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "For the matrix $\\begin{pmatrix} 1 & 2 & 1 \\\\ 3 & 1 & 1 \\\\ 2 & 2 & 3 \\end{pmatrix}$ with $a=1$, $b=2$, $c=1$, $d=3$, $e=1$, $f=1$, $g=2$, $h=2$, $i=3$, the determinant is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$9$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$-9$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$-10$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$-8$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "B"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator det_3x3 (seed=17401)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "determinants",
-        "3x3"
-      ]
-    },
-    {
-      "id": "unlim-M02-q006",
-      "qNumber": 6,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M02",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "For the matrix $\\begin{pmatrix} 2 & 1 & 1 \\\\ 1 & 2 & 1 \\\\ 1 & 2 & 3 \\end{pmatrix}$ with $a=2$, $b=1$, $c=1$, $d=1$, $e=2$, $f=1$, $g=1$, $h=2$, $i=3$, the determinant is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$-6$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$7$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$5$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$6$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "D"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator det_3x3 (seed=17500)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "determinants",
-        "3x3"
-      ]
-    },
-    {
-      "id": "unlim-M02-q007",
-      "qNumber": 7,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M02",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "For the matrix $\\begin{pmatrix} 3 & 2 & 1 \\\\ 2 & 1 & 1 \\\\ 1 & 1 & 1 \\end{pmatrix}$ with $a=3$, $b=2$, $c=1$, $d=2$, $e=1$, $f=1$, $g=1$, $h=1$, $i=1$, the determinant is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$-1$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$1$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$0$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$-2$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "A"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator det_3x3 (seed=17600)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "determinants",
-        "3x3"
-      ]
-    },
-    {
-      "id": "unlim-M02-q008",
-      "qNumber": 8,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M02",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "For the matrix $\\begin{pmatrix} 3 & 1 & 2 \\\\ 2 & 2 & 1 \\\\ 2 & 1 & 3 \\end{pmatrix}$ with $a=3$, $b=1$, $c=2$, $d=2$, $e=2$, $f=1$, $g=2$, $h=1$, $i=3$, the determinant is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$-7$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$6$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$8$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$7$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "D"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator det_3x3 (seed=17700)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "determinants",
-        "3x3"
-      ]
-    },
-    {
-      "id": "unlim-M02-q009",
-      "qNumber": 9,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M02",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "For the matrix $\\begin{pmatrix} 2 & 1 & 2 \\\\ 2 & 2 & 3 \\\\ 1 & 1 & 3 \\end{pmatrix}$ with $a=2$, $b=1$, $c=2$, $d=2$, $e=2$, $f=3$, $g=1$, $h=1$, $i=3$, the determinant is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$-3$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$2$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$4$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$3$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "D"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator det_3x3 (seed=17800)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "determinants",
-        "3x3"
-      ]
-    },
-    {
-      "id": "unlim-M02-q010",
-      "qNumber": 10,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M02",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "For the matrix $\\begin{pmatrix} 1 & 1 & 2 \\\\ 2 & 2 & 2 \\\\ 1 & 2 & 3 \\end{pmatrix}$ with $a=1$, $b=1$, $c=2$, $d=2$, $e=2$, $f=2$, $g=1$, $h=2$, $i=3$, the determinant is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$1$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$3$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$-2$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$2$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "D"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator det_3x3 (seed=17900)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "determinants",
-        "3x3"
-      ]
-    },
-    {
       "id": "unlim-M02-q011",
-      "qNumber": 11,
+      "qNumber": 5,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -533,7 +251,7 @@
     },
     {
       "id": "unlim-M02-q012",
-      "qNumber": 12,
+      "qNumber": 6,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -580,7 +298,7 @@
     },
     {
       "id": "unlim-M02-q013",
-      "qNumber": 13,
+      "qNumber": 7,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -627,7 +345,7 @@
     },
     {
       "id": "unlim-M02-q014",
-      "qNumber": 14,
+      "qNumber": 8,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -673,290 +391,8 @@
       ]
     },
     {
-      "id": "unlim-M02-q015",
-      "qNumber": 15,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M02",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "For $A=\\begin{pmatrix} 2 & 2 & 2 \\\\ 2 & 1 & 1 \\\\ 1 & 2 & 1 \\end{pmatrix}$ with $a=2$, $b=2$, $c=2$, $d=2$, $e=1$, $f=1$, $g=1$, $h=2$, $i=1$, the cofactor $C_{11}$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$-1$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$-2$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$1$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$0$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "A"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator cofactor_minor (seed=18400)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "determinants",
-        "cofactor"
-      ]
-    },
-    {
-      "id": "unlim-M02-q016",
-      "qNumber": 16,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M02",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "For $A=\\begin{pmatrix} 1 & 2 & 1 \\\\ 2 & 2 & 2 \\\\ 2 & 2 & 1 \\end{pmatrix}$ with $a=1$, $b=2$, $c=1$, $d=2$, $e=2$, $f=2$, $g=2$, $h=2$, $i=1$, the cofactor $C_{11}$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$-3$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$0$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$-2$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$-1$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "C"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator cofactor_minor (seed=18500)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "determinants",
-        "cofactor"
-      ]
-    },
-    {
-      "id": "unlim-M02-q017",
-      "qNumber": 17,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M02",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "For $A=\\begin{pmatrix} 3 & 1 & 2 \\\\ 2 & 1 & 1 \\\\ 1 & 3 & 1 \\end{pmatrix}$ with $a=3$, $b=1$, $c=2$, $d=2$, $e=1$, $f=1$, $g=1$, $h=3$, $i=1$, the cofactor $C_{11}$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$0$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$-3$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$-1$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$-2$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "D"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator cofactor_minor (seed=18600)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "determinants",
-        "cofactor"
-      ]
-    },
-    {
-      "id": "unlim-M02-q018",
-      "qNumber": 18,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M02",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "For $A=\\begin{pmatrix} 2 & 1 & 1 \\\\ 2 & 3 & 2 \\\\ 1 & 2 & 1 \\end{pmatrix}$ with $a=2$, $b=1$, $c=1$, $d=2$, $e=3$, $f=2$, $g=1$, $h=2$, $i=1$, the cofactor $C_{11}$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$0$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$4$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$-1$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$1$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "C"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator cofactor_minor (seed=18700)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "determinants",
-        "cofactor"
-      ]
-    },
-    {
-      "id": "unlim-M02-q019",
-      "qNumber": 19,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M02",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "For $A=\\begin{pmatrix} 2 & 1 & 2 \\\\ 2 & 1 & 1 \\\\ 1 & 1 & 2 \\end{pmatrix}$ with $a=2$, $b=1$, $c=2$, $d=2$, $e=1$, $f=1$, $g=1$, $h=1$, $i=2$, the cofactor $C_{11}$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$1$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$0$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$3$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$2$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "A"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator cofactor_minor (seed=18800)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "determinants",
-        "cofactor"
-      ]
-    },
-    {
-      "id": "unlim-M02-q020",
-      "qNumber": 20,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M02",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "For $A=\\begin{pmatrix} 1 & 1 & 2 \\\\ 1 & 2 & 1 \\\\ 2 & 3 & 1 \\end{pmatrix}$ with $a=1$, $b=1$, $c=2$, $d=1$, $e=2$, $f=1$, $g=2$, $h=3$, $i=1$, the cofactor $C_{11}$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$-1$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$0$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$5$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$1$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "A"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator cofactor_minor (seed=18900)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "determinants",
-        "cofactor"
-      ]
-    },
-    {
       "id": "unlim-M02-q021",
-      "qNumber": 21,
+      "qNumber": 9,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -1003,7 +439,7 @@
     },
     {
       "id": "unlim-M02-q022",
-      "qNumber": 22,
+      "qNumber": 10,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -1050,7 +486,7 @@
     },
     {
       "id": "unlim-M02-q023",
-      "qNumber": 23,
+      "qNumber": 11,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -1097,7 +533,7 @@
     },
     {
       "id": "unlim-M02-q024",
-      "qNumber": 24,
+      "qNumber": 12,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -1143,290 +579,8 @@
       ]
     },
     {
-      "id": "unlim-M02-q025",
-      "qNumber": 25,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M02",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "For the system $ax+by=e$, $cx+dy=f$ with $a=4$, $b=2$, $c=3$, $d=2$, $e=3$, $f=2$, the value of $x$ by Cramer's rule is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$5$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$1$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$\\frac{5}{2}$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$-1$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "B"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator cramers_x (seed=19401)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "determinants",
-        "cramers-rule"
-      ]
-    },
-    {
-      "id": "unlim-M02-q026",
-      "qNumber": 26,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M02",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "For the system $ax+by=e$, $cx+dy=f$ with $a=2$, $b=2$, $c=3$, $d=1$, $e=4$, $f=1$, the value of $x$ by Cramer's rule is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$- \\frac{1}{2}$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$\\frac{1}{2}$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$- \\frac{5}{2}$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$- \\frac{3}{2}$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "A"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator cramers_x (seed=19500)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "determinants",
-        "cramers-rule"
-      ]
-    },
-    {
-      "id": "unlim-M02-q027",
-      "qNumber": 27,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M02",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "For the system $ax+by=e$, $cx+dy=f$ with $a=4$, $b=1$, $c=3$, $d=2$, $e=4$, $f=1$, the value of $x$ by Cramer's rule is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$\\frac{7}{5}$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$\\frac{9}{5}$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$\\frac{11}{5}$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$- \\frac{7}{5}$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "A"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator cramers_x (seed=19600)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "determinants",
-        "cramers-rule"
-      ]
-    },
-    {
-      "id": "unlim-M02-q028",
-      "qNumber": 28,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M02",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "For the system $ax+by=e$, $cx+dy=f$ with $a=2$, $b=1$, $c=1$, $d=1$, $e=3$, $f=2$, the value of $x$ by Cramer's rule is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$2$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$3$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$1$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$0$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "C"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator cramers_x (seed=19700)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "determinants",
-        "cramers-rule"
-      ]
-    },
-    {
-      "id": "unlim-M02-q029",
-      "qNumber": 29,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M02",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "For the system $ax+by=e$, $cx+dy=f$ with $a=4$, $b=1$, $c=3$, $d=2$, $e=2$, $f=1$, the value of $x$ by Cramer's rule is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$\\frac{13}{5}$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$\\frac{8}{5}$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$- \\frac{2}{5}$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$\\frac{3}{5}$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "D"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator cramers_x (seed=19801)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "determinants",
-        "cramers-rule"
-      ]
-    },
-    {
-      "id": "unlim-M02-q030",
-      "qNumber": 30,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M02",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "For the system $ax+by=e$, $cx+dy=f$ with $a=4$, $b=2$, $c=3$, $d=2$, $e=2$, $f=2$, the value of $x$ by Cramer's rule is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$2$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$-1$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$0$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$1$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "C"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator cramers_x (seed=19900)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "determinants",
-        "cramers-rule"
-      ]
-    },
-    {
       "id": "unlim-M02-q031",
-      "qNumber": 31,
+      "qNumber": 13,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -1473,7 +627,7 @@
     },
     {
       "id": "unlim-M02-q032",
-      "qNumber": 32,
+      "qNumber": 14,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -1520,7 +674,7 @@
     },
     {
       "id": "unlim-M02-q033",
-      "qNumber": 33,
+      "qNumber": 15,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -1567,7 +721,7 @@
     },
     {
       "id": "unlim-M02-q034",
-      "qNumber": 34,
+      "qNumber": 16,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -1613,290 +767,8 @@
       ]
     },
     {
-      "id": "unlim-M02-q035",
-      "qNumber": 35,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M02",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "If $A=\\begin{pmatrix} 3 & 1 \\\\ 1 & 4 \\end{pmatrix}$ with $a=3$, $b=1$, $c=1$, $d=4$, and $k=2$, then $\\det(kA)$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$22$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$11$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$44$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$45$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "C"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator det_scale (seed=20401)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "determinants",
-        "scalar-multiple"
-      ]
-    },
-    {
-      "id": "unlim-M02-q036",
-      "qNumber": 36,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M02",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "If $A=\\begin{pmatrix} 2 & 1 \\\\ 2 & 4 \\end{pmatrix}$ with $a=2$, $b=1$, $c=2$, $d=4$, and $k=2$, then $\\det(kA)$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$6$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$12$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$25$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$24$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "D"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator det_scale (seed=20500)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "determinants",
-        "scalar-multiple"
-      ]
-    },
-    {
-      "id": "unlim-M02-q037",
-      "qNumber": 37,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M02",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "If $A=\\begin{pmatrix} 3 & 2 \\\\ 1 & 4 \\end{pmatrix}$ with $a=3$, $b=2$, $c=1$, $d=4$, and $k=2$, then $\\det(kA)$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$20$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$10$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$40$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$41$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "C"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator det_scale (seed=20600)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "determinants",
-        "scalar-multiple"
-      ]
-    },
-    {
-      "id": "unlim-M02-q038",
-      "qNumber": 38,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M02",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "If $A=\\begin{pmatrix} 2 & 2 \\\\ 2 & 3 \\end{pmatrix}$ with $a=2$, $b=2$, $c=2$, $d=3$, and $k=3$, then $\\det(kA)$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$6$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$18$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$2$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$19$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "B"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator det_scale (seed=20700)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "determinants",
-        "scalar-multiple"
-      ]
-    },
-    {
-      "id": "unlim-M02-q039",
-      "qNumber": 39,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M02",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "If $A=\\begin{pmatrix} 2 & 2 \\\\ 1 & 4 \\end{pmatrix}$ with $a=2$, $b=2$, $c=1$, $d=4$, and $k=3$, then $\\det(kA)$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$18$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$55$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$6$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$54$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "D"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator det_scale (seed=20800)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "determinants",
-        "scalar-multiple"
-      ]
-    },
-    {
-      "id": "unlim-M02-q040",
-      "qNumber": 40,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M02",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "If $A=\\begin{pmatrix} 2 & 2 \\\\ 1 & 3 \\end{pmatrix}$ with $a=2$, $b=2$, $c=1$, $d=3$, and $k=3$, then $\\det(kA)$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$12$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$37$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$4$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$36$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "D"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator det_scale (seed=20901)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "determinants",
-        "scalar-multiple"
-      ]
-    },
-    {
       "id": "unlim-M02-q041",
-      "qNumber": 41,
+      "qNumber": 17,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -1943,7 +815,7 @@
     },
     {
       "id": "unlim-M02-q042",
-      "qNumber": 42,
+      "qNumber": 18,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -1990,7 +862,7 @@
     },
     {
       "id": "unlim-M02-q043",
-      "qNumber": 43,
+      "qNumber": 19,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -2037,7 +909,7 @@
     },
     {
       "id": "unlim-M02-q044",
-      "qNumber": 44,
+      "qNumber": 20,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -2084,7 +956,7 @@
     },
     {
       "id": "unlim-M02-q045",
-      "qNumber": 45,
+      "qNumber": 21,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -2131,7 +1003,7 @@
     },
     {
       "id": "unlim-M02-q046",
-      "qNumber": 46,
+      "qNumber": 22,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -2178,7 +1050,7 @@
     },
     {
       "id": "unlim-M02-q047",
-      "qNumber": 47,
+      "qNumber": 23,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -2225,7 +1097,7 @@
     },
     {
       "id": "unlim-M02-q048",
-      "qNumber": 48,
+      "qNumber": 24,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -2272,7 +1144,7 @@
     },
     {
       "id": "unlim-M02-q049",
-      "qNumber": 49,
+      "qNumber": 25,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -2319,7 +1191,7 @@
     },
     {
       "id": "unlim-M02-q050",
-      "qNumber": 50,
+      "qNumber": 26,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -2366,7 +1238,7 @@
     },
     {
       "id": "unlim-M02-q051",
-      "qNumber": 51,
+      "qNumber": 27,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -2413,7 +1285,7 @@
     },
     {
       "id": "unlim-M02-q052",
-      "qNumber": 52,
+      "qNumber": 28,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -2460,7 +1332,7 @@
     },
     {
       "id": "unlim-M02-q053",
-      "qNumber": 53,
+      "qNumber": 29,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -2507,7 +1379,7 @@
     },
     {
       "id": "unlim-M02-q054",
-      "qNumber": 54,
+      "qNumber": 30,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -2554,7 +1426,7 @@
     },
     {
       "id": "unlim-M02-q055",
-      "qNumber": 55,
+      "qNumber": 31,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -2601,7 +1473,7 @@
     },
     {
       "id": "unlim-M02-q056",
-      "qNumber": 56,
+      "qNumber": 32,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -2648,7 +1520,7 @@
     },
     {
       "id": "unlim-M02-q057",
-      "qNumber": 57,
+      "qNumber": 33,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -2695,7 +1567,7 @@
     },
     {
       "id": "unlim-M02-q058",
-      "qNumber": 58,
+      "qNumber": 34,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -2742,7 +1614,7 @@
     },
     {
       "id": "unlim-M02-q059",
-      "qNumber": 59,
+      "qNumber": 35,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -2789,7 +1661,7 @@
     },
     {
       "id": "unlim-M02-q060",
-      "qNumber": 60,
+      "qNumber": 36,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -2836,7 +1708,7 @@
     },
     {
       "id": "unlim-M02-q061",
-      "qNumber": 61,
+      "qNumber": 37,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -2883,7 +1755,7 @@
     },
     {
       "id": "unlim-M02-q062",
-      "qNumber": 62,
+      "qNumber": 38,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -2930,7 +1802,7 @@
     },
     {
       "id": "unlim-M02-q063",
-      "qNumber": 63,
+      "qNumber": 39,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -2977,7 +1849,7 @@
     },
     {
       "id": "unlim-M02-q064",
-      "qNumber": 64,
+      "qNumber": 40,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -3024,7 +1896,7 @@
     },
     {
       "id": "unlim-M02-q065",
-      "qNumber": 65,
+      "qNumber": 41,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -3071,7 +1943,7 @@
     },
     {
       "id": "unlim-M02-q066",
-      "qNumber": 66,
+      "qNumber": 42,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -3118,7 +1990,7 @@
     },
     {
       "id": "unlim-M02-q067",
-      "qNumber": 67,
+      "qNumber": 43,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -3165,7 +2037,7 @@
     },
     {
       "id": "unlim-M02-q068",
-      "qNumber": 68,
+      "qNumber": 44,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -3212,7 +2084,7 @@
     },
     {
       "id": "unlim-M02-q069",
-      "qNumber": 69,
+      "qNumber": 45,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -3259,7 +2131,7 @@
     },
     {
       "id": "unlim-M02-q070",
-      "qNumber": 70,
+      "qNumber": 46,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -3306,7 +2178,7 @@
     },
     {
       "id": "unlim-M02-q071",
-      "qNumber": 71,
+      "qNumber": 47,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -3353,7 +2225,7 @@
     },
     {
       "id": "unlim-M02-q072",
-      "qNumber": 72,
+      "qNumber": 48,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -3400,7 +2272,7 @@
     },
     {
       "id": "unlim-M02-q073",
-      "qNumber": 73,
+      "qNumber": 49,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -3447,7 +2319,7 @@
     },
     {
       "id": "unlim-M02-q074",
-      "qNumber": 74,
+      "qNumber": 50,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -3494,7 +2366,7 @@
     },
     {
       "id": "unlim-M02-q075",
-      "qNumber": 75,
+      "qNumber": 51,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -3541,7 +2413,7 @@
     },
     {
       "id": "unlim-M02-q076",
-      "qNumber": 76,
+      "qNumber": 52,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -3588,7 +2460,7 @@
     },
     {
       "id": "unlim-M02-q077",
-      "qNumber": 77,
+      "qNumber": 53,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -3635,7 +2507,7 @@
     },
     {
       "id": "unlim-M02-q078",
-      "qNumber": 78,
+      "qNumber": 54,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -3682,7 +2554,7 @@
     },
     {
       "id": "unlim-M02-q079",
-      "qNumber": 79,
+      "qNumber": 55,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -3729,7 +2601,7 @@
     },
     {
       "id": "unlim-M02-q080",
-      "qNumber": 80,
+      "qNumber": 56,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -3776,7 +2648,7 @@
     },
     {
       "id": "unlim-M02-q081",
-      "qNumber": 81,
+      "qNumber": 57,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -3823,7 +2695,7 @@
     },
     {
       "id": "unlim-M02-q082",
-      "qNumber": 82,
+      "qNumber": 58,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -3870,7 +2742,7 @@
     },
     {
       "id": "unlim-M02-q083",
-      "qNumber": 83,
+      "qNumber": 59,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -3917,7 +2789,7 @@
     },
     {
       "id": "unlim-M02-q084",
-      "qNumber": 84,
+      "qNumber": 60,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -3964,7 +2836,7 @@
     },
     {
       "id": "unlim-M02-q085",
-      "qNumber": 85,
+      "qNumber": 61,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -4011,7 +2883,7 @@
     },
     {
       "id": "unlim-M02-q086",
-      "qNumber": 86,
+      "qNumber": 62,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -4058,7 +2930,7 @@
     },
     {
       "id": "unlim-M02-q087",
-      "qNumber": 87,
+      "qNumber": 63,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -4105,7 +2977,7 @@
     },
     {
       "id": "unlim-M02-q088",
-      "qNumber": 88,
+      "qNumber": 64,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -4152,7 +3024,7 @@
     },
     {
       "id": "unlim-M02-q089",
-      "qNumber": 89,
+      "qNumber": 65,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -4199,7 +3071,7 @@
     },
     {
       "id": "unlim-M02-q090",
-      "qNumber": 90,
+      "qNumber": 66,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -4246,7 +3118,7 @@
     },
     {
       "id": "unlim-M02-q091",
-      "qNumber": 91,
+      "qNumber": 67,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -4293,7 +3165,7 @@
     },
     {
       "id": "unlim-M02-q092",
-      "qNumber": 92,
+      "qNumber": 68,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -4340,7 +3212,7 @@
     },
     {
       "id": "unlim-M02-q093",
-      "qNumber": 93,
+      "qNumber": 69,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -4387,7 +3259,7 @@
     },
     {
       "id": "unlim-M02-q094",
-      "qNumber": 94,
+      "qNumber": 70,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -4434,7 +3306,7 @@
     },
     {
       "id": "unlim-M02-q095",
-      "qNumber": 95,
+      "qNumber": 71,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -4481,7 +3353,7 @@
     },
     {
       "id": "unlim-M02-q096",
-      "qNumber": 96,
+      "qNumber": 72,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -4528,7 +3400,7 @@
     },
     {
       "id": "unlim-M02-q097",
-      "qNumber": 97,
+      "qNumber": 73,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -4575,7 +3447,7 @@
     },
     {
       "id": "unlim-M02-q098",
-      "qNumber": 98,
+      "qNumber": 74,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -4622,7 +3494,7 @@
     },
     {
       "id": "unlim-M02-q099",
-      "qNumber": 99,
+      "qNumber": 75,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -4669,7 +3541,7 @@
     },
     {
       "id": "unlim-M02-q100",
-      "qNumber": 100,
+      "qNumber": 76,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -4716,7 +3588,7 @@
     },
     {
       "id": "unlim-M02-q101",
-      "qNumber": 101,
+      "qNumber": 77,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -4763,7 +3635,7 @@
     },
     {
       "id": "unlim-M02-q102",
-      "qNumber": 102,
+      "qNumber": 78,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -4810,7 +3682,7 @@
     },
     {
       "id": "unlim-M02-q103",
-      "qNumber": 103,
+      "qNumber": 79,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -4857,7 +3729,7 @@
     },
     {
       "id": "unlim-M02-q104",
-      "qNumber": 104,
+      "qNumber": 80,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -4904,7 +3776,7 @@
     },
     {
       "id": "unlim-M02-q105",
-      "qNumber": 105,
+      "qNumber": 81,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -4951,7 +3823,7 @@
     },
     {
       "id": "unlim-M02-q106",
-      "qNumber": 106,
+      "qNumber": 82,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -4998,7 +3870,7 @@
     },
     {
       "id": "unlim-M02-q107",
-      "qNumber": 107,
+      "qNumber": 83,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -5045,7 +3917,7 @@
     },
     {
       "id": "unlim-M02-q108",
-      "qNumber": 108,
+      "qNumber": 84,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -5092,7 +3964,7 @@
     },
     {
       "id": "unlim-M02-q109",
-      "qNumber": 109,
+      "qNumber": 85,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -5140,7 +4012,7 @@
     },
     {
       "id": "unlim-M02-q110",
-      "qNumber": 110,
+      "qNumber": 86,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -5188,7 +4060,7 @@
     },
     {
       "id": "unlim-M02-q111",
-      "qNumber": 111,
+      "qNumber": 87,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -5236,7 +4108,7 @@
     },
     {
       "id": "unlim-M02-q112",
-      "qNumber": 112,
+      "qNumber": 88,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -5284,7 +4156,7 @@
     },
     {
       "id": "unlim-M02-q113",
-      "qNumber": 113,
+      "qNumber": 89,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -5331,7 +4203,7 @@
     },
     {
       "id": "unlim-M02-q114",
-      "qNumber": 114,
+      "qNumber": 90,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -5378,7 +4250,7 @@
     },
     {
       "id": "unlim-M02-q115",
-      "qNumber": 115,
+      "qNumber": 91,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -5425,7 +4297,7 @@
     },
     {
       "id": "unlim-M02-q116",
-      "qNumber": 116,
+      "qNumber": 92,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -5472,7 +4344,7 @@
     },
     {
       "id": "unlim-M02-q117",
-      "qNumber": 117,
+      "qNumber": 93,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -5520,7 +4392,7 @@
     },
     {
       "id": "unlim-M02-q118",
-      "qNumber": 118,
+      "qNumber": 94,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -5568,7 +4440,7 @@
     },
     {
       "id": "unlim-M02-q119",
-      "qNumber": 119,
+      "qNumber": 95,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -5616,7 +4488,7 @@
     },
     {
       "id": "unlim-M02-q120",
-      "qNumber": 120,
+      "qNumber": 96,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -5664,7 +4536,7 @@
     },
     {
       "id": "unlim-M02-q121",
-      "qNumber": 121,
+      "qNumber": 97,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -5711,7 +4583,7 @@
     },
     {
       "id": "unlim-M02-q122",
-      "qNumber": 122,
+      "qNumber": 98,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -5758,7 +4630,7 @@
     },
     {
       "id": "unlim-M02-q123",
-      "qNumber": 123,
+      "qNumber": 99,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -5805,7 +4677,7 @@
     },
     {
       "id": "unlim-M02-q124",
-      "qNumber": 124,
+      "qNumber": 100,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -5852,7 +4724,7 @@
     },
     {
       "id": "unlim-M02-q125",
-      "qNumber": 125,
+      "qNumber": 101,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -5899,7 +4771,7 @@
     },
     {
       "id": "unlim-M02-q126",
-      "qNumber": 126,
+      "qNumber": 102,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -5946,7 +4818,7 @@
     },
     {
       "id": "unlim-M02-q127",
-      "qNumber": 127,
+      "qNumber": 103,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -5993,7 +4865,7 @@
     },
     {
       "id": "unlim-M02-q128",
-      "qNumber": 128,
+      "qNumber": 104,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -6040,7 +4912,7 @@
     },
     {
       "id": "unlim-M02-q129",
-      "qNumber": 129,
+      "qNumber": 105,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -6087,7 +4959,7 @@
     },
     {
       "id": "unlim-M02-q130",
-      "qNumber": 130,
+      "qNumber": 106,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -6134,7 +5006,7 @@
     },
     {
       "id": "unlim-M02-q131",
-      "qNumber": 131,
+      "qNumber": 107,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -6181,7 +5053,7 @@
     },
     {
       "id": "unlim-M02-q132",
-      "qNumber": 132,
+      "qNumber": 108,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -6228,7 +5100,7 @@
     },
     {
       "id": "unlim-M02-q133",
-      "qNumber": 133,
+      "qNumber": 109,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -6275,7 +5147,7 @@
     },
     {
       "id": "unlim-M02-q134",
-      "qNumber": 134,
+      "qNumber": 110,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -6322,7 +5194,7 @@
     },
     {
       "id": "unlim-M02-q135",
-      "qNumber": 135,
+      "qNumber": 111,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -6369,7 +5241,7 @@
     },
     {
       "id": "unlim-M02-q136",
-      "qNumber": 136,
+      "qNumber": 112,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -6416,7 +5288,7 @@
     },
     {
       "id": "unlim-M02-q137",
-      "qNumber": 137,
+      "qNumber": 113,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -6463,7 +5335,7 @@
     },
     {
       "id": "unlim-M02-q138",
-      "qNumber": 138,
+      "qNumber": 114,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -6510,7 +5382,7 @@
     },
     {
       "id": "unlim-M02-q139",
-      "qNumber": 139,
+      "qNumber": 115,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -6557,7 +5429,7 @@
     },
     {
       "id": "unlim-M02-q140",
-      "qNumber": 140,
+      "qNumber": 116,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -6604,7 +5476,7 @@
     },
     {
       "id": "unlim-M02-q141",
-      "qNumber": 141,
+      "qNumber": 117,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -6651,7 +5523,7 @@
     },
     {
       "id": "unlim-M02-q142",
-      "qNumber": 142,
+      "qNumber": 118,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -6698,7 +5570,7 @@
     },
     {
       "id": "unlim-M02-q143",
-      "qNumber": 143,
+      "qNumber": 119,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -6745,7 +5617,7 @@
     },
     {
       "id": "unlim-M02-q144",
-      "qNumber": 144,
+      "qNumber": 120,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -6792,7 +5664,7 @@
     },
     {
       "id": "unlim-M02-q145",
-      "qNumber": 145,
+      "qNumber": 121,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -6839,7 +5711,7 @@
     },
     {
       "id": "unlim-M02-q146",
-      "qNumber": 146,
+      "qNumber": 122,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -6886,7 +5758,7 @@
     },
     {
       "id": "unlim-M02-q147",
-      "qNumber": 147,
+      "qNumber": 123,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -6933,7 +5805,7 @@
     },
     {
       "id": "unlim-M02-q148",
-      "qNumber": 148,
+      "qNumber": 124,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -6980,7 +5852,7 @@
     },
     {
       "id": "unlim-M02-q149",
-      "qNumber": 149,
+      "qNumber": 125,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -7027,7 +5899,7 @@
     },
     {
       "id": "unlim-M02-q150",
-      "qNumber": 150,
+      "qNumber": 126,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -7074,7 +5946,7 @@
     },
     {
       "id": "unlim-M02-q151",
-      "qNumber": 151,
+      "qNumber": 127,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -7121,7 +5993,7 @@
     },
     {
       "id": "unlim-M02-q152",
-      "qNumber": 152,
+      "qNumber": 128,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -7168,7 +6040,7 @@
     },
     {
       "id": "unlim-M02-q153",
-      "qNumber": 153,
+      "qNumber": 129,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -7215,7 +6087,7 @@
     },
     {
       "id": "unlim-M02-q154",
-      "qNumber": 154,
+      "qNumber": 130,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -7262,7 +6134,7 @@
     },
     {
       "id": "unlim-M02-q155",
-      "qNumber": 155,
+      "qNumber": 131,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -7309,7 +6181,7 @@
     },
     {
       "id": "unlim-M02-q156",
-      "qNumber": 156,
+      "qNumber": 132,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -7356,7 +6228,7 @@
     },
     {
       "id": "unlim-M02-q157",
-      "qNumber": 157,
+      "qNumber": 133,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -7403,7 +6275,7 @@
     },
     {
       "id": "unlim-M02-q158",
-      "qNumber": 158,
+      "qNumber": 134,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -7450,7 +6322,7 @@
     },
     {
       "id": "unlim-M02-q159",
-      "qNumber": 159,
+      "qNumber": 135,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -7497,7 +6369,7 @@
     },
     {
       "id": "unlim-M02-q160",
-      "qNumber": 160,
+      "qNumber": 136,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -7544,7 +6416,7 @@
     },
     {
       "id": "unlim-M02-q161",
-      "qNumber": 161,
+      "qNumber": 137,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -7591,7 +6463,7 @@
     },
     {
       "id": "unlim-M02-q162",
-      "qNumber": 162,
+      "qNumber": 138,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -7638,7 +6510,7 @@
     },
     {
       "id": "unlim-M02-q163",
-      "qNumber": 163,
+      "qNumber": 139,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -7685,7 +6557,7 @@
     },
     {
       "id": "unlim-M02-q164",
-      "qNumber": 164,
+      "qNumber": 140,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -7732,7 +6604,7 @@
     },
     {
       "id": "unlim-M02-q165",
-      "qNumber": 165,
+      "qNumber": 141,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -7779,7 +6651,7 @@
     },
     {
       "id": "unlim-M02-q166",
-      "qNumber": 166,
+      "qNumber": 142,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -7826,7 +6698,7 @@
     },
     {
       "id": "unlim-M02-q167",
-      "qNumber": 167,
+      "qNumber": 143,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -7873,7 +6745,7 @@
     },
     {
       "id": "unlim-M02-q168",
-      "qNumber": 168,
+      "qNumber": 144,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -7920,7 +6792,7 @@
     },
     {
       "id": "unlim-M02-q169",
-      "qNumber": 169,
+      "qNumber": 145,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -7968,7 +6840,7 @@
     },
     {
       "id": "unlim-M02-q170",
-      "qNumber": 170,
+      "qNumber": 146,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -8016,7 +6888,7 @@
     },
     {
       "id": "unlim-M02-q171",
-      "qNumber": 171,
+      "qNumber": 147,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -8064,7 +6936,7 @@
     },
     {
       "id": "unlim-M02-q172",
-      "qNumber": 172,
+      "qNumber": 148,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -8112,7 +6984,7 @@
     },
     {
       "id": "unlim-M02-q173",
-      "qNumber": 173,
+      "qNumber": 149,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -8159,7 +7031,7 @@
     },
     {
       "id": "unlim-M02-q174",
-      "qNumber": 174,
+      "qNumber": 150,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -8206,7 +7078,7 @@
     },
     {
       "id": "unlim-M02-q175",
-      "qNumber": 175,
+      "qNumber": 151,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -8253,7 +7125,7 @@
     },
     {
       "id": "unlim-M02-q176",
-      "qNumber": 176,
+      "qNumber": 152,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -8300,7 +7172,7 @@
     },
     {
       "id": "unlim-M02-q177",
-      "qNumber": 177,
+      "qNumber": 153,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -8348,7 +7220,7 @@
     },
     {
       "id": "unlim-M02-q178",
-      "qNumber": 178,
+      "qNumber": 154,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -8396,7 +7268,7 @@
     },
     {
       "id": "unlim-M02-q179",
-      "qNumber": 179,
+      "qNumber": 155,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -8444,7 +7316,7 @@
     },
     {
       "id": "unlim-M02-q180",
-      "qNumber": 180,
+      "qNumber": 156,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -8492,7 +7364,7 @@
     },
     {
       "id": "unlim-M02-q181",
-      "qNumber": 181,
+      "qNumber": 157,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -8540,7 +7412,7 @@
     },
     {
       "id": "unlim-M02-q182",
-      "qNumber": 182,
+      "qNumber": 158,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -8588,7 +7460,7 @@
     },
     {
       "id": "unlim-M02-q183",
-      "qNumber": 183,
+      "qNumber": 159,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -8636,7 +7508,7 @@
     },
     {
       "id": "unlim-M02-q184",
-      "qNumber": 184,
+      "qNumber": 160,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -8684,7 +7556,7 @@
     },
     {
       "id": "unlim-M02-q185",
-      "qNumber": 185,
+      "qNumber": 161,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -8732,7 +7604,7 @@
     },
     {
       "id": "unlim-M02-q186",
-      "qNumber": 186,
+      "qNumber": 162,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -8780,7 +7652,7 @@
     },
     {
       "id": "unlim-M02-q187",
-      "qNumber": 187,
+      "qNumber": 163,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",
@@ -8828,7 +7700,7 @@
     },
     {
       "id": "unlim-M02-q188",
-      "qNumber": 188,
+      "qNumber": 164,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M02",

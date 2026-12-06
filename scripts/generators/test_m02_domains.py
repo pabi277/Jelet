@@ -5,6 +5,7 @@ The checks cover emitted artifacts and fresh seeded draws, not just one bank.
 """
 from pathlib import Path
 import json
+from collections import Counter
 import re
 import sys
 import unittest
@@ -20,6 +21,26 @@ ROOT = Path(__file__).resolve().parents[2]
 
 
 class M02DomainRegression(unittest.TestCase):
+    def test_all_types_have_exactly_four_questions(self):
+        from generators.bank_builder import unit_classes, build_unit
+        bank = json.loads((ROOT / "_data/practice-sets/unlimited-M02.json").read_text())
+        counts = Counter(q["key"]["sourceRef"].split("generator ")[1].split(" (")[0]
+                         for q in bank["questions"])
+        self.assertEqual(counts, Counter({tpl: 4 for _, tpl in unit_classes("M02")}))
+        self.assertEqual(len(counts), 41)
+        self.assertEqual(bank["questionCount"], 164)
+        self.assertEqual(bank["maxTwelfths"], 1968)
+        self.assertEqual([q["qNumber"] for q in bank["questions"]], list(range(1, 165)))
+        # Never recycle removed legacy IDs for other questions.
+        expected_ids = ([f"unlim-M02-q{i:03d}" for start in (1, 11, 21, 31)
+                         for i in range(start, start + 4)] +
+                        [f"unlim-M02-q{i:03d}" for i in range(41, 189)])
+        self.assertEqual([q["id"] for q in bank["questions"]], expected_ids)
+        rebuilt, solutions = build_unit("M02")
+        self.assertEqual(rebuilt, bank)
+        stored = json.loads((ROOT / "_data/solutions/practice-unlimited-M02.solutions.json").read_text())
+        self.assertEqual(solutions, stored["solutions"])
+
     def check_options(self, question, answer, upper=None):
         values = [_latex_num(o["latex"].strip("$")) for o in question["options"]]
         self.assertEqual(len(set(values)), 4)

@@ -1,5 +1,18 @@
 # Phase 20 — Template Authoring Guide
 
+> **Owner amendment (2026-12-06) — EXACTLY FOUR:** every question type/template,
+> **existing and new**, must emit **exactly 4 questions** when its unit is processed
+> or normalized in Phase 20. This supersedes the older 3–4/new-only count rule and
+> the freeze on legacy template counts. Normalize one unit at a time; do not bulk
+> regenerate unrelated units. Retain the first four seeded draws of each legacy
+> type, preserve retained question IDs, stems, options, keys and solutions, and never
+> reuse removed IDs. Only `qNumber` and bank/manifest count metadata may change.
+> Retain append-only registry/seed order. Pool exhaustion below four is a failure,
+> not an exception. M02 is normalized here; M01 and other units are unchanged and
+> need separate normalization work. Historical evidence remains historical; changed
+> banks require fresh gates and reviewer approval before DONE.
+
+
 > **Companion to:** `plan.md` (strategy) · `unit-workflow.md` (execution) ·
 > `units-tracker.md` (progress).
 > **This file is the deep reference for authoring a new template question.** Read it
@@ -23,13 +36,13 @@ unit's bank.
   Distractors are algebraic variants of the same symbolic expression — plausible but
   provably wrong.
 
-**Current inventory (verified):** 42 units · 170 templates · 1,684 questions. 40 units have
+**Historical inventory at Phase 20 start:** 42 units · 170 templates · 1,684 questions. 40 units have
 4 templates; E07 and E08 have 5. Existing templates were built at
 `DEFAULT_PER_TEMPLATE = 10` (E07 = 8).
 
-**Phase 20 rule (locked):** every *new* template contributes **3–4 questions — maximum**,
-via the builder's per-template override (`bank_builder.py`). Existing templates keep
-their 10 (or 8) and are frozen — their output stays byte-identical. Breadth of *types*,
+**Phase 20 rule (locked):** every template contributes **exactly 4 questions**,
+including existing templates when their unit is processed. Retained content and IDs
+stay unchanged; legacy surplus draws are removed as authorized above. Breadth of *types*,
 not depth per type, is what Phase 20 adds.
 
 ---
@@ -183,11 +196,11 @@ value, replace them with `ans±1, ans±2` (or a safe fallback). This prevents
 **Parameter pool richness (why it matters):** the builder retries up to `MAX_RETRIES = 60`
 seeds per question and **stops a template early** when it cannot produce a unique stem
 (pool exhaustion — the reason E08 is 44, not 50). Under the Phase 20 rule a new template
-only needs to yield **3–4 unique questions**, so even modest pools are sufficient — but
+only needs to yield **4 unique questions**, so even modest pools are sufficient — but
 design pools with ≥6–10 varied values and parameters that interact (multi-parameter
 formulas give far more distinct stems than single-parameter ones) so the template always
-reaches its full 3–4. A new template that caps out below 3 is a design signal, not a
-silent pass — note it in `record.md`.
+reaches its full 4. A new template that caps out below 4 is a design signal, not a
+silent pass — record it and fix the pool before approval.
 
 ### 4A. Reject degenerate draws
 
@@ -334,9 +347,8 @@ Also **import** the new class at the top of `registry.py` (the existing import b
 that unit), and add it to the `REGISTRY` list.
 
 **Register the question count:** add the template to the builder's per-template override
-in `bank_builder.py` (`PER_TEMPLATE_TPL["<template_name>"] = 3` or `4`). This is what
-makes the new template emit 3–4 questions while every existing template keeps its
-original count and stays byte-identical.
+in `bank_builder.py` (`PER_TEMPLATE_TPL["<template_name>"] = 4`). Set legacy targets to four
+for the processed unit too, preserving retained content and IDs as described above.
 
 ---
 
@@ -379,8 +391,8 @@ question genuinely has multiple correct statements (e.g. "which of these are tru
 
 **Goal:** add `atom_rydberg` (Rydberg formula: `1/λ = R(1/n1² − 1/n2²)`) to C01 — a
 **Tier 1 (PYQ-backed)** type seen in the JEE Main / WBJEE PYQ corpora for this unit.
-The template targets **3–4 questions** (Phase 20 rule); C01's bank grows 40 → 43–44
-from this one template, and further templates take it higher.
+The template targets **4 questions** (Phase 20 rule); C01's bank changes 40 → 20
+(four existing types normalized plus this new type), then grows by four per added type.
 
 ### Step 1 — author the class in `scripts/generators/units/C01.py`
 
@@ -440,10 +452,9 @@ Add `C01Rydberg` to the C01 import, then append:
 
 ### Step 4 — register the per-template count + rebuild + gate (see `unit-workflow.md`)
 
-Register the template's 3–4 target in the builder's per-template override
-(`PER_TEMPLATE_TPL["atom_rydberg"] = 4`, once per template — existing templates are
-untouched). Run `bank_builder.py`, then the full gate suite. C01's bank should now be
-43–44 questions, with the new template contributing 3–4, and `verify_bank.py --all`
+Register the template's 4 target in the builder's per-template override
+(`PER_TEMPLATE_TPL["atom_rydberg"] = 4`, once per template — normalize existing templates in this unit too). Run `bank_builder.py`, then the full gate suite. C01's bank should now be
+20 questions, with the new template contributing 4, and `verify_bank.py --all`
 re-deriving every `atom_rydberg` question from its stem.
 
 ---
@@ -454,11 +465,11 @@ re-deriving every `atom_rydberg` question from its stem.
 - Compute every correct answer with SymPy; derive distractors from the same expression.
 - Use `latex_expr` for all computed LaTeX; use `build_options`/`build_options_cat2`.
 - Design rich parameter pools (≥6–10 values, interacting parameters) so the template
-  reaches its full **3–4** questions.
+  reaches its full **4** questions.
 - Source every template from the tier model: PYQ-backed (tier 1) or canonical gap-fill
   (tier 2, justified by the unit's scope); tag it in `record.md`.
 - Append new templates at the **end** of the unit's registry block.
-- Register each new template's **3–4** target in the builder's per-template override.
+- Register each new template's **4** target in the builder's per-template override.
 - Add a `SPEC` for every new template **before** running `verify_bank.py`.
 - Keep stem parameter formatting predictable so the SPEC regex is unambiguous.
 - Run the full gate suite after each unit (see `unit-workflow.md`).
@@ -468,15 +479,15 @@ re-deriving every `atom_rydberg` question from its stem.
 - Don't use `str(expr)` for LaTeX (produces broken `\cdotx`); use `latex_expr`.
 - Don't insert a template mid-block in `registry.py` (shifts seed windows).
 - Don't skip the SPEC (verify_bank will fail with `no re-derivation spec`).
-- Don't use a tiny parameter pool (pool exhaustion → template caps out below 3).
-- Don't exceed **4 questions per new template** — breadth of types, not depth per type,
+- Don't use a tiny parameter pool (pool exhaustion → template caps out below 4).
+- Require **exactly 4 questions per existing or new template** — breadth of types, not depth per type,
   is the Phase 20 goal.
 - Don't add a tier-3 type (out of scope / unverifiable) to pad the count.
 - Don't transcribe PYQ text into stems, options, solutions, or figures — PYQs are design
   references only (AGENTS §5.2). Never commit Drive material to the repo.
 - Don't copy textbook prose, exercises, or figures (AGENTS §5.2 — 100% originally authored).
-- Don't touch an existing template's parameters or count — its questions must stay
-  byte-identical.
+- Don't change existing template parameters or retained IDs/content. Normalize its
+  count to exactly four when processing the unit, as authorized above.
 - Don't use absolute paths or raw hex in any generated content (check_tokens gate).
 - Don't write a matrix row separator as eight backslashes in source, or leave single
   braces inside an f-string (§3A).
@@ -497,10 +508,10 @@ re-deriving every `atom_rydberg` question from its stem.
 - [ ] Solution has `conceptSummary`, `steps[]`, `verification_note`
 - [ ] Template name is unique, snake_case
 - [ ] Class imported + registry entry **appended at end** of unit's block
-- [ ] Template's **3–4** target registered in the builder's per-template override
+- [ ] Template's **4** target registered in the builder's per-template override
 - [ ] `SPEC` added to `verify_bank.py` with regexes matching the stem + correct `compute`
 - [ ] `bank_builder.py` rebuild succeeds; unit bank at intended count
-- [ ] Per-template yield = 3–4 (or documented pool-exhaustion note)
+- [ ] Per-template yield = 4 (pool exhaustion is a failure)
 - [ ] `verify_bank.py --all` passes (new template re-derives)
 - [ ] `render_check.mjs` passes
 - [ ] Full gate suite green

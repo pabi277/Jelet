@@ -777,3 +777,66 @@ reference content or OCR is included in this documentation commit.
 
 **Next required action:** independent reviewer completes C9/C10 and issues the
 branch-wide verdict. The branch is **not yet approved for owner sign-off or merge**.
+
+#### Owner amendment — M02 exactly four per type (2026-12-06)
+
+**Request:** the owner asked that all types have four questions and that this be
+set in the rules. This explicitly supersedes the former freeze of the four legacy
+M02 template counts and the Phase 20 new-template-only 3–4 rule. `AGENTS.md` §5.6,
+the plan, workflow, authoring guide and both reviewer prompts now require exactly
+four per existing/new type when a unit is processed. No pool-exhaustion exception
+is permitted. Normalization remains one unit at a time: M01/other banks are not
+changed here and still require their own normalization passes.
+
+**Bank and implementation:**
+
+- **M02: 188 → 164 questions = 41 types × 4**, maxTwelfths **2,256 → 1,968**;
+  repository **1,964 → 1,940 questions**, still **240 templates**.
+- Legacy `det_3x3`, `cofactor_minor`, `cramers_x`, `det_scale`: **10 → 4 each**.
+  All 37 added types remain at four; all 148 added questions remain in the bank.
+- Removed only legacy IDs q005–q010, q015–q020, q025–q030, q035–q040 (all with
+  prefix `unlim-M02-`), with their 24 companion solutions.
+- Retain first four original seeded draws of each legacy type. Keep all retained
+  question IDs, stems/options/keys/seed traces and solution objects unchanged.
+  Compact display `qNumber` to 1–164, **without recycling deleted IDs**; holes in
+  identifiers are intentional to avoid associating existing local study history
+  with different questions. Builder reserves historical legacy ID slots.
+- No registry reordering, template/SPEC/math changes, or new question content.
+  Builder fails if an M02 target is not four or a template exhausts before four.
+  Manifest and generated calibration report were refreshed. Aggregate QA harness
+  expectations are 1,940. Regression now checks exact counts, stable IDs and
+  equality of rebuilt bank/solutions, in addition to domain and variety checks.
+
+**Verification run on this exact-four revision:**
+
+| Check | Result |
+|:--|:--|
+| `verify_bank.py --all` | PASS — 42 files / 1,940 questions / zero failures |
+| `render_check.mjs` | PASS — 42 files / 1,940 questions / zero failures |
+| `calibration_report.py --check` | PASS — generated report in sync |
+| `verify_corpus.py` | PASS — 400 questions / 109 figures / 42 units |
+| `verify_solutions_sympy.py` | PASS — 400/400 |
+| `check_tokens_and_links.mjs` | PASS — zero issues |
+| `bump_version.mjs --check` | PASS — version/SW in sync |
+| `check_practice_matrix.mjs` | PASS — 15/15 browser checks |
+| `node --test tests/*.test.mjs` | PASS — 271 passed / zero failed / zero skipped |
+| `test_m02_domains.py` | PASS — 3 tests, including 41 types × exactly four and rebuild equality |
+| Retention audit against `c8ee12a` | PASS — exactly 24 authorized deletions; 164 retained IDs/content/solutions unchanged except display `qNumber` |
+| Other-unit isolation | PASS — other 41 bank/solution pairs (82 files) byte-identical to `c8ee12a` |
+| Scratch full-builder determinism | PASS — scratch `_data/` byte-identical after rebuilding all units |
+| `git diff --check` | PASS |
+
+The browser gate initially reported missing optional Puppeteer tooling (exit 2),
+not a pass. Installed tooling outside the repository under `/tmp/pwtool`, then
+reran successfully: all 15 checks passed. Python tooling is also outside Git.
+No external PYQ/reference content is added to this change.
+
+**Review disposition:** the supplied independent branch-wide approval of `c8ee12a`
+(C9/C10 PASS) and per-unit approval at `b249b2c` apply to earlier trees and remain
+historical evidence, not approval of this revision. This change only removes
+questions; it does not remove any covered type or add potentially copied content.
+A reviewer must confirm that subset/retention claim and the amended count/ID policy.
+M02 is **GATES GREEN — Step 8 re-review pending**, not DONE. PR #25 must be updated
+and re-reviewed before merge; no merge authorization has been given. M03 stays paused.
+The two nonblocking JELET reference-number corrections mentioned in the supplied
+audit have not been guessed or fabricated; their exact replacements were not supplied.

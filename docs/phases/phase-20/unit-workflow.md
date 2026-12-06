@@ -1,14 +1,26 @@
 # Phase 20 — Unit Workflow (One Unit at a Time, Fully Covered)
 
+> **Owner amendment (2026-12-06) — EXACTLY FOUR:** every question type/template,
+> **existing and new**, must emit **exactly 4 questions** when its unit is processed
+> or normalized in Phase 20. This supersedes the older 3–4/new-only count rule and
+> the freeze on legacy template counts. Normalize one unit at a time; do not bulk
+> regenerate unrelated units. Retain the first four seeded draws of each legacy
+> type, preserve retained question IDs, stems, options, keys and solutions, and never
+> reuse removed IDs. Only `qNumber` and bank/manifest count metadata may change.
+> Retain append-only registry/seed order. Pool exhaustion below four is a failure,
+> not an exception. M02 is normalized here; M01 and other units are unchanged and
+> need separate normalization work. Historical evidence remains historical; changed
+> banks require fresh gates and reviewer approval before DONE.
+
+
 > **Companion to:** `plan.md` (strategy) · `template-authoring-guide.md` (how to author a
 > template) · `units-tracker.md` (progress).
 > **This file is the execution checklist.** It is the procedure you run for **each unit,
 > one at a time**, from start to a committed, fully-verified state. Do not skip steps; a
 > unit is "fully covered" only when every step passes.
 >
-> **Phase 20 locked rule:** every *new* template contributes **3–4 questions — maximum**
-> (via the builder's per-template override); existing templates are frozen at their
-> original counts. Templates are sourced from the **tier model** — tier 1 PYQ-backed
+> **Phase 20 locked rule:** every template, existing and new, contributes **exactly 4 questions**
+> (via the builder's unit/per-template overrides). Templates are sourced from the **tier model** — tier 1 PYQ-backed
 > (mandatory), tier 2 canonical gap-fill (include), tier 3 excluded (see `plan.md` §4.2
 > and the authoring guide §1A). **No unit is skipped.**
 
@@ -63,8 +75,8 @@ into a typed target list (`plan.md` §4.2–4.3):
 4. **Compute the target**: all tier 1 + tier 2 types, minus those already registered.
    Typical scale: ~15 PYQ types + ~4–5 canonical types ≈ **19–20 templates** per unit.
 5. **Record the inventory** in `record.md` before authoring: tier counts, the target
-   template list, and the expected bank size at 3–4 per template (e.g. 19–20 × 3–4 =
-   57–80 questions).
+   template list, and the expected bank size at 4 per template (e.g. 19–20 × 4 =
+   76–80 questions).
 
 If the survey yields **zero** new types for a unit (every canonical type is already
 registered), record that fact explicitly — that unit's phase-20 work is a no-op, and it
@@ -83,12 +95,12 @@ template, from the Step 0 target list:
   must show the actual working with the drawn numbers, never just "computed by SymPy".
 - Check the LaTeX pitfalls in the authoring guide §3A (row separators, f-string braces,
   negative factors) and reject degenerate draws (§4A).
-- **Keep the target at 3–4 questions** — design the parameter pool to reach it
+- **Keep the target at 4 questions** — design the parameter pool to reach it
   (≥6–10 varied values, interacting parameters). Never design for more.
 - **Note the tier** of each template (tier 1 PYQ-backed with exam/year trace, or tier 2
   canonical gap-fill with scope justification) for the evidence log.
 
-### Step 2 — Register (append at end of unit's block) + set the 3–4 count
+### Step 2 — Register (append at end of unit's block) + set the 4 count
 
 In `scripts/generators/registry.py`:
 
@@ -96,9 +108,9 @@ In `scripts/generators/registry.py`:
 - **Append** the `(Class, template_name)` entry at the **END** of the unit's
   `REGISTRY` block (never insert mid-block — see the seed-stability rule in the guide).
 
-In `scripts/generators/bank_builder.py`, register each new template's **3–4** target in
-the per-template override (`PER_TEMPLATE_TPL["<template_name>"] = 3` or `4`). Existing
-templates are not touched — their banks stay byte-identical.
+In `scripts/generators/bank_builder.py`, register each new template's **4** target in
+the per-template override (`PER_TEMPLATE_TPL["<template_name>"] = 4`). Also normalize legacy
+templates to four using the owner amendment above; unrelated units stay byte-identical.
 
 ### Step 3 — Add the SPEC(s)
 
@@ -126,7 +138,7 @@ python scripts/generators/bank_builder.py
   python -c "import json; d=json.load(open('_data/practice-sets/unlimited-<UID>.json')); \
   print(len(d['questions']), 'questions')"
   ```
-- Check the **per-template yield** — every new template must reach its 3–4 target:
+- Check the **per-template yield** — every existing and new template must reach exactly four:
   ```bash
   python - <<'EOF'
   import json
@@ -136,8 +148,8 @@ python scripts/generators/bank_builder.py
   for t, n in c.items(): print(f"  {t}: {n}")
   EOF
   ```
-  A new template that capped out **below 3** is a design signal — fix the parameter pool
-  (if pool exhaustion is genuine, note it in the record; do not silently accept it).
+  A new template that capped out **below 4** is a design signal — fix the parameter pool
+  (record any shortfall, but fix it before approval; no exception below four).
 
 ### Step 5 — Run the full gate suite
 
@@ -167,7 +179,7 @@ Append to `docs/phases/phase-20/record.md`:
 - Unit, baseline → new template count, baseline → new bank size.
 - **Per-template yield** (from Step 4), with tier tags per template; any pool-exhaustion
   note.
-- **The 3–4 rule**: confirm every new template is capped at 4 questions.
+- **The 4 rule**: confirm every existing/new template yields exactly 4 questions.
 - Gate results (one line each, or the key pass lines).
 - Any design decisions, SPEC fixes, or caveats.
 
@@ -203,7 +215,7 @@ committed diff. The reviewer reads and judges only — they do not edit files.
 
 1. **Run the reviewer** on the committed tree for this unit (after Step 7's commit).
    The prompt lists the artifacts to review and the 10 criteria (math correctness, the
-   3–4 rule, tier fidelity, seed-stability, schema, originality, SPEC correctness,
+   4 rule, tier fidelity, seed-stability, schema, originality, SPEC correctness,
    LaTeX, gates green, commit discipline).
 2. **Record the verdict** in `docs/phases/phase-20/record.md` (one line: the reviewer's
    `APPROVE` / `CHANGES REQUIRED` / `NEEDS DISCUSSION` verdict + the commit hash it
@@ -233,14 +245,14 @@ A unit is **fully covered** only when **every** box is checked:
 - [ ] **Type inventory built** (Step 0): PYQ-backed + canonical gap types classified and
   recorded, target template list produced
 - [ ] Baseline captured (template count + bank size)
-- [ ] New template(s) authored per the authoring guide — each at a **3–4** target,
+- [ ] New template(s) authored per the authoring guide — each at a **4** target,
   tier-tagged
-- [ ] Registered — appended at end of unit's registry block; 3–4 targets set in the
+- [ ] Registered — appended at end of unit's registry block; 4 targets set in the
   builder override
 - [ ] SPEC(s) added and matching the stems
-- [ ] `bank_builder.py` rebuild succeeds; bank at intended count; existing questions
-  byte-identical
-- [ ] Per-template yield checked — every new template at 3–4 (or documented)
+- [ ] `bank_builder.py` rebuild succeeds; bank at intended count; retained IDs/content/solutions
+  unchanged except display `qNumber`; only authorized surplus legacy draws removed
+- [ ] Per-template yield checked — every existing/new template at 4 (no shortfall allowed)
 - [ ] `verify_bank.py --all` passes
 - [ ] `render_check.mjs` passes
 - [ ] `calibration_report.py --check` passes (report in sync)

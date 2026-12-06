@@ -1,5 +1,18 @@
 # Phase 20 — Pre-Merge Reviewer Prompt (branch → `main` gate)
 
+> **Owner amendment (2026-12-06) — EXACTLY FOUR:** every question type/template,
+> **existing and new**, must emit **exactly 4 questions** when its unit is processed
+> or normalized in Phase 20. This supersedes the older 3–4/new-only count rule and
+> the freeze on legacy template counts. Normalize one unit at a time; do not bulk
+> regenerate unrelated units. Retain the first four seeded draws of each legacy
+> type, preserve retained question IDs, stems, options, keys and solutions, and never
+> reuse removed IDs. Only `qNumber` and bank/manifest count metadata may change.
+> Retain append-only registry/seed order. Pool exhaustion below four is a failure,
+> not an exception. M02 is normalized here; M01 and other units are unchanged and
+> need separate normalization work. Historical evidence remains historical; changed
+> banks require fresh gates and reviewer approval before DONE.
+
+
 *Give this prompt to the reviewer, unchanged, **before any Phase 20 branch is merged into
 `main`**. The per-unit gate (`reviewer-prompt.md`) looks at one unit commit. This gate looks
 at the **whole branch** as it would land on `main`: every commit, every unit and every file
@@ -110,9 +123,10 @@ Read `git log --reverse "$BASE"..HEAD` with the files for each commit (Appendix 
 Run Appendix A2:
 
 - Every **untouched** unit's bank and solutions must be **byte-identical** to `$BASE`.
-- In every **touched** unit, every baseline question id must still exist with an
-  **identical** question object **and** an identical solution object.
-- Existing templates must keep their original counts (10; E07 = 8).
+- In every **touched** unit, keep the first four seeded draws of each legacy type.
+  Retain their IDs, content and solutions; only display `qNumber` may change.
+  Verify that deleted draws are exactly the authorized surplus legacy draws.
+- Every existing and new template in the processed unit must emit exactly four.
 - In `registry.py`, existing entries are unchanged and new entries are **appended at the
   end** of the unit's block.
 
@@ -170,7 +184,7 @@ each group: a near-duplicate a student would see as "the same question again" is
 
 - stems that leak redundant scaffolding (e.g. `with a=2, b=1, c=2, d=4` repeated after the
   matrix is shown);
-- a template whose 3–4 items barely differ.
+- a template whose 4 items barely differ.
 
 ### C8 — LaTeX and rendering
 
@@ -187,15 +201,15 @@ sample** of every new template in the app (Practice → the unit → Unlimited).
 Severity: defects in new items are **MAJOR**. Defects in frozen items are listed under P4,
 not counted here.
 
-### C9 — Tier fidelity and the 3–4 rule
+### C9 — Tier fidelity and the 4 rule
 
 For every new template, check:
 
 - **Tier tag:** it carries a tier. Tier 1 needs a PYQ trace (exam + year, e.g. "JEE Main
   2026 24 Jan Evening"). Tier 2 needs a scope justification.
 - **No tier 3:** no tier-3 type (out of syllabus or not SymPy-verifiable) is authored.
-- **Count:** it yields exactly 3–4 questions (`PER_TEMPLATE_TPL` override present). Fewer
-  is allowed only if documented as genuine pool exhaustion.
+- **Count:** every existing and new type yields exactly 4 questions (unit/per-template
+  override present). Pool exhaustion is a failure; no shortfall is permitted.
 - **SPEC:** it has a SPEC in `verify_bank.py` that genuinely re-derives the key from the
   stem.
 
