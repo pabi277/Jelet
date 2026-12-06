@@ -211,6 +211,10 @@ def _check_latex(latex: str, where: str, fails: list):
             f"{where}: unbalanced braces '{{' vs '}}' "
             f"({latex.count('{')} vs {latex.count('}')}) in {latex!r}"
         )
+    # A doubled row separator (four backslashes) makes KaTeX insert an empty
+    # matrix row between every real row — it parses, so render_check misses it.
+    if "\\\\\\\\" in latex:
+        fails.append(f"{where}: doubled row separator (four backslashes) in {latex!r}")
     if re.search(r"\\cdot[A-Za-z]", latex):
         fails.append(f"{where}: broken '\\cdot<letter>' macro in {latex!r}")
     # Reject math-mode-only macros used inside \text{...} (KaTeX parse error).
@@ -231,6 +235,9 @@ def _check_latex(latex: str, where: str, fails: list):
 # multi-token blocks like a pmatrix that the compute lambda parses itself.
 # --------------------------------------------------------------------------- #
 RAW_PARAMS = {"matrix"}
+# Entry position stated in the stem as "the $(r,c)$ element of ..." (1-based).
+RC_ROW = r"the \$\((\d+),\d+\)\$ element"
+RC_COL = r"the \$\(\d+,(\d+)\)\$ element"
 
 
 def _adj_matrix(matrix_str: str):
@@ -439,7 +446,7 @@ SPECS = {
     },
     "matrix_transpose_entry": {
         "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)", "c": r"\$c=(\d+)", "d": r"\$d=(\d+)",
-                   "r": r"\$r=(\d+)", "c0": r"\$c_0=(\d+)"},
+                   "r": RC_ROW, "c0": RC_COL},
         "compute": lambda p: sp.Matrix([[p["a"], p["b"]], [p["c"], p["d"]]])[p["c0"] - 1, p["r"] - 1],
     },
     "matrix_trace": {
@@ -461,7 +468,7 @@ SPECS = {
                    "p": r"\$p=(\d+)", "q": r"\$q=(\d+)", "s": r"\$s=(\d+)",
                    "t": r"\$t=(\d+)", "u": r"\$u=(\d+)", "v": r"\$v=(\d+)",
                    "w": r"\$w=(\d+)", "x": r"\$x=(\d+)", "y": r"\$y=(\d+)",
-                   "r": r"\$r=(\d+)", "c0": r"\$c_0=(\d+)"},
+                   "r": RC_ROW, "c0": RC_COL},
         "compute": lambda p: (sp.Matrix([[p["a"], p["b"], p["c"]], [p["d"], p["e"], p["f"]],
                                           [p["g"], p["h"], p["i"]]])
                              * sp.Matrix([[p["p"], p["q"], p["s"]], [p["t"], p["u"], p["v"]],
@@ -471,7 +478,7 @@ SPECS = {
         "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)", "c": r"\$c=(\d+)",
                    "d": r"\$d=(\d+)", "e": r"\$e=(\d+)", "f": r"\$f=(\d+)",
                    "g": r"\$g=(\d+)", "h": r"\$h=(\d+)", "i": r"\$i=(\d+)",
-                   "r": r"\$r=(\d+)", "c0": r"\$c_0=(\d+)"},
+                   "r": RC_ROW, "c0": RC_COL},
         "compute": lambda p: sp.Matrix([[p["a"], p["b"], p["c"]],
                                         [p["d"], p["e"], p["f"]],
                                         [p["g"], p["h"], p["i"]]]).adjugate()[p["r"] - 1, p["c0"] - 1],
@@ -480,7 +487,7 @@ SPECS = {
         "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)", "c": r"\$c=(\d+)",
                    "d": r"\$d=(\d+)", "e": r"\$e=(\d+)", "f": r"\$f=(\d+)",
                    "g": r"\$g=(\d+)", "h": r"\$h=(\d+)", "i": r"\$i=(\d+)",
-                   "r": r"\$r=(\d+)", "c0": r"\$c_0=(\d+)"},
+                   "r": RC_ROW, "c0": RC_COL},
         "compute": lambda p: sp.Matrix([[p["a"], p["b"], p["c"]],
                                         [p["d"], p["e"], p["f"]],
                                         [p["g"], p["h"], p["i"]]]).inv()[p["r"] - 1, p["c0"] - 1],
@@ -488,20 +495,20 @@ SPECS = {
     "matrix_transpose_product_entry": {
         "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)", "c": r"\$c=(\d+)", "d": r"\$d=(\d+)",
                    "e": r"\$e=(\d+)", "f": r"\$f=(\d+)", "g": r"\$g=(\d+)", "h": r"\$h=(\d+)",
-                   "r": r"\$r=(\d+)", "c0": r"\$c_0=(\d+)"},
+                   "r": RC_ROW, "c0": RC_COL},
         "compute": lambda p: (sp.Matrix([[p["a"], p["b"]], [p["c"], p["d"]]])
                              * sp.Matrix([[p["e"], p["f"]], [p["g"], p["h"]]])).T[p["r"] - 1, p["c0"] - 1],
     },
     "matrix_square_entry": {
         "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)", "c": r"\$c=(\d+)", "d": r"\$d=(\d+)",
-                   "r": r"\$r=(\d+)", "c0": r"\$c_0=(\d+)"},
+                   "r": RC_ROW, "c0": RC_COL},
         "compute": lambda p: (sp.Matrix([[p["a"], p["b"]], [p["c"], p["d"]]])
                              ** 2)[p["r"] - 1, p["c0"] - 1],
     },
     # M01 · Phase 20 audit-remediation additions (PYQ-backed types, all years)
     "matrix_sym_skew_entry": {
         "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)", "c": r"\$c=(\d+)", "d": r"\$d=(\d+)",
-                   "r": r"\$r=(\d+)", "c0": r"\$c_0=(\d+)"},
+                   "r": RC_ROW, "c0": RC_COL},
         "compute": lambda p: (sp.Matrix([[p["a"], sp.Rational(p["b"] + p["c"], 2)],
                                         [sp.Rational(p["b"] + p["c"], 2), p["d"]]])
                              * sp.Matrix([[0, sp.Rational(p["b"] - p["c"], 2)],
@@ -515,11 +522,9 @@ SPECS = {
         "compute": lambda p: sp.simplify(-p["aa"] * p["cc"] / p["bb"]),
     },
     "matrix_power_polynomial": {
-        "params": {"b": r"\$b=(\d+)", "n": r"\$n=(\d+)", "r": r"\$r=(\d+)", "c0": r"\$c_0=(\d+)"},
-        "compute": lambda p: sp.Integer(p["n"]) * sp.Integer(p["b"])
-                             if (p["r"], p["c0"]) == (1, 2)
-                             else sp.Integer(0) if (p["r"], p["c0"]) == (2, 1)
-                             else sp.Integer(1),
+        # only the (1,2) entry of A^n = [[1, nb], [0, 1]] is asked (the others are constant)
+        "params": {"b": r"\$b=(\d+)", "n": r"\$n=(\d+)"},
+        "compute": lambda p: sp.Integer(p["n"]) * sp.Integer(p["b"]),
     },
     "matrix_inverse_linear": {
         "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)", "c": r"\$c=(\d+)", "d": r"\$d=(\d+)"},
@@ -540,7 +545,7 @@ SPECS = {
                              / (sp.Integer(p["d1"]) * sp.Integer(p["d3"])),
     },
     "matrix_adj_param": {
-        "params": {"det": r"= (-?\d+)\$ and", "r": r"\$r=(\d+)", "c0": r"\$c_0=(\d+)",
+        "params": {"det": r"= (-?\d+)\$ and",
                    "matrix": r"\\begin\{pmatrix\}(.*?)\\end\{pmatrix\}"},
         "compute": lambda p: sp.solve(
             _adj_matrix(p["matrix"]).det() - sp.Integer(p["det"]) ** 2,

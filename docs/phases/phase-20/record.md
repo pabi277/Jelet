@@ -175,3 +175,77 @@ committed tree must reproduce the same numbers.
   calibration, verify_corpus 400/400, verify_solutions_sympy 400/400,
   check_tokens_and_links 611, check_practice_matrix 15/15, bump_version, node tests
   271/271).
+
+#### M01 — correction pass (2026-12-06, on branch `arena/210c4f6d-jelet`)
+
+Brought in the four Phase 20 commits from `arena/f61a9b08-jelet` (fast-forward,
+`a08903e..71b9fff`), then audited the 112 new questions by **rendering them with the
+vendored KaTeX and reading every template's stem + worked solution**. The keys were all
+correct; the defects below were presentation/pedagogy bugs that parse cleanly, so
+`render_check.mjs` and `verify_bank.py` did not catch them.
+
+- **Commit:** see `units-tracker.md` (M01 row) for the hash.
+- **Findings and fixes** (all in the 28 new templates; the 4 frozen templates untouched):
+  1. **BLOCKER — empty matrix rows (88 questions, 22 templates).** Row separators were
+     written as eight backslashes in Python source → LaTeX `\\\\` → KaTeX draws an empty
+     row between every real row (2×2 shown as 3 rows, 3×3 as 5). **Fixed** to the single
+     `\\` the baseline uses. **New guard:** `verify_bank.py::_check_latex` now fails any
+     stem/option/solution containing four consecutive backslashes (re-run against the old
+     bank: flags exactly the 88 stems).
+  2. **MAJOR — `|A|^0` in `matrix_double_adj_det` solutions.** `{(3-1)^2}` inside an
+     f-string was evaluated as Python (`^` = XOR → `0`). **Fixed** (`{{...}}`).
+  3. **MAJOR — degenerate items.** `matrix_sym_skew_entry` drew symmetric `M` (skew part
+     0 → key always 0): now rejects `b = c`. `matrix_power_polynomial` asked the `(1,1)` /
+     `(2,1)` entry (always 1 / 0): now always asks the `(1,2)` entry `nb`.
+     `matrix_transpose_entry` / `matrix_transpose_product_entry` could ask a diagonal entry
+     (transpose changes nothing): now off-diagonal only. `matrix_adj_param` now rejects a
+     draw where `k` does not enter `det(adj A)`.
+  4. **MAJOR — solutions that did not show working.** Six templates said only "computed by
+     SymPy". Now: `matrix_det_3x3`, `matrix_det_scalar`, `matrix_inverse_3x3_entry` show
+     the row-1 cofactor expansion with numbers; `matrix_product_3x3_entry` /
+     `matrix_square_entry` show the row·column dot product; `matrix_adj_3x3_entry` /
+     `matrix_inverse_3x3_entry` show the cofactor sign and 2×2 minor; `matrix_rank` shows
+     `det A` and a non-zero 2×2 minor. `matrix_sym_skew_entry`,
+     `matrix_transpose_product_entry`, `matrix_trace_power`, `matrix_eigen_2x2`,
+     `matrix_simultaneous_solve` now show the intermediate matrices / traces / factorised
+     characteristic equation.
+  5. **MINOR — wrong or unclear solution text.** `(-4)^2` was printed `-4^2`
+     (`matrix_adj_param`); `4^3 \cdot -2` → `4^3 \cdot (-2)` (`matrix_det_scalar`);
+     `matrix_count_tr_ata` said "enumerating the 3^6 matrices" for a 2-element set (now
+     `k^6`); `matrix_skew_count` had maths outside `$…$`; `matrix_trace_power` showed
+     `[( … )]` doubled brackets; `matrix_sym_count` used an undefined `k`.
+  6. **MINOR — distractors.** `matrix_rank` could offer rank `4` for a 3×3: options are
+     now `{0,1,2,3}`. `matrix_det_3x3`'s "sign-error" distractor always equalled `-det`
+     (forcing the ±1 fallback every time): replaced with the real slip of dropping the minus
+     on the middle cofactor. `matrix_tri_det_param` reused `alpha` (= the key) as a
+     distractor: replaced with forgot-the-root / divided-by-one-diagonal slips.
+  7. **MINOR — stem wording.** Entry questions said "…$r=2$, $c_0=1$, the $(r,c_0)$
+     element…"; now "the $(2,1)$ element…" (the baseline `matrix_inverse_element` style).
+     SPECs read the pair via `RC_ROW` / `RC_COL`. `matrix_adj_param` dropped the
+     meaningless `r`, `c_0` and the repeated `|A|`.
+- **SPEC changes:** `RC_ROW`/`RC_COL` regexes for the 7 entry templates;
+  `matrix_power_polynomial` → `n·b`; `matrix_adj_param` no longer extracts `r`/`c_0`.
+- **Seed-stability:** baseline 40 questions **and** their 40 solutions byte-identical to
+  `a08903e` (script-checked). Only M01's bank/solutions changed; manifest unchanged
+  (152 Qs, 1,824 twelfths); rebuild is deterministic.
+- **Per-template yield (script-computed):** 4 frozen templates × 10, 28 new × 4 = **152**;
+  0 duplicate stems. The 3–4 rule holds.
+- **Gates (this tree):**
+  - verify_bank: ✅ 42 files, 1,796 questions, 0 failures (incl. new four-backslash guard)
+  - render_check: ✅ 1,796 questions, 0 failures; KaTeX row count check on all 216 M01
+    `pmatrix` blocks (stems + solutions): 0 with wrong row count
+  - calibration --check: ✅ in sync after regeneration (M01 sampled capacity 1,040 → 1,002
+    distinct at seeds 0–49, from rejecting degenerate draws; total 3,962 → 3,924)
+  - verify_corpus: ✅ 400/400 · verify_solutions_sympy: ✅ 400/400
+  - check_tokens_and_links: ✅ 0 issues (604 files)
+  - bump_version --check: ✅ in sync
+  - practice matrix: ✅ 15/15 (puppeteer-core + @sparticuz/chromium outside the repo)
+  - node tests: ✅ 271/271
+- **Docs updated:** authoring guide §3A (LaTeX pitfalls), §4A (degenerate draws), §4B
+  (solutions show working); reviewer prompt criteria 1 and 8; unit-workflow Step 1;
+  tracker step number / execution-order note; plan.md gate table (15/15) and tooling note.
+- **Open owner decision (unchanged):** the frozen baseline `matrix_inverse_element` still
+  renders `A^-1` in its 10 stems. Fixing it changes those 10 baseline questions (text only,
+  not seeds/keys), which the frozen-baseline rule forbids without owner sign-off.
+- **Reviewer gate (Step 8) on this correction commit: PENDING** — hand
+  `reviewer-prompt.md` (updated) to a reviewer for this commit and record the verdict here.

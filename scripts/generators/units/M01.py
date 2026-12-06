@@ -1,13 +1,12 @@
 """M01 · Matrices up to Order 3 — SymPy-verified procedural generators.
 
-Phase 15 templates: 2x2 determinant, a product entry, an inverse element, and an
-adjugate element. Phase 20 adds 14 templates covering the unit's full problem-type
-space: PYQ-backed types (det(adj A) property, double-adjugate determinant, rank,
-matrix-equation solving, Cayley-Hamilton k, the A(x)A(y) product identity) and
-canonical gap-fill types (transpose entry, trace, 3x3 determinant, 3x3 product
-entry, 3x3 adjugate entry, 3x3 inverse entry, (AB)^T entry, A^2 entry).
+Phase 15 templates (frozen, 10 questions each): 2x2 determinant, a product entry, an
+inverse element, and an adjugate element. Phase 20 appends 28 templates (4 questions
+each): 20 PYQ-backed types (JEE 2019-2026, JELET, WBJEE) and 8 canonical gap-fill
+types — see docs/phases/phase-20/record.md for the tier-tagged inventory.
 All values are rendered through sympy; parameters are listed in the stem in a
-canonical ``$a=3$`` form so verify_bank can re-derive them.
+canonical ``$a=3$`` form (entry positions as ``the $(r,c)$ element``) so verify_bank
+can re-derive them. Matrix rows are separated by a single LaTeX ``\\``.
 """
 from __future__ import annotations
 import sympy as sp
@@ -180,6 +179,49 @@ def _mat3(a, b, c, d, e, f, g, h, i):
     return sp.Matrix([[a, b, c], [d, e, f], [g, h, i]])
 
 
+def _pm(M):
+    """Render a sympy Matrix as a single-backslash-row ``pmatrix`` (no \\left[ \\right])."""
+    rows = [" & ".join(latex_expr(M[i, j]) for j in range(M.cols)) for i in range(M.rows)]
+    return "\\begin{pmatrix} " + " \\\\ ".join(rows) + " \\end{pmatrix}"
+
+
+def _p(v):
+    """LaTeX for a value, wrapped in parentheses when negative (e.g. ``4^3 \\cdot (-2)``)."""
+    s = latex_expr(v)
+    return f"\\left({s}\\right)" if sp.sympify(v).is_negative else s
+
+
+def _row1_minors(M):
+    """The three row-1 minors of a 3x3 matrix: (ei-fh, di-fg, dh-eg)."""
+    return tuple(sp.simplify(M.minor_submatrix(0, j).det()) for j in range(3))
+
+
+def _dot(A, B, r, c):
+    """Worked (r, c) entry of AB as a row-by-column dot product (1-based r, c)."""
+    terms = " + ".join(f"{_p(A[r - 1, k])} \\cdot {_p(B[k, c - 1])}" for k in range(A.cols))
+    return f"{terms} = {latex_expr(sp.simplify((A * B)[r - 1, c - 1]))}"
+
+
+def _cofactor_tex(M, i, j):
+    """Worked cofactor C_ij = (-1)^(i+j) * minor_ij of a 3x3 matrix (1-based i, j)."""
+    sub = M.minor_submatrix(i - 1, j - 1)
+    minor = sp.simplify(sub.det())
+    cof = sp.simplify((-1) ** (i + j) * minor)
+    return (f"C_{{{i}{j}}} = (-1)^{{{i}+{j}}}\\left({_p(sub[0, 0])} \\cdot {_p(sub[1, 1])} - "
+            f"{_p(sub[0, 1])} \\cdot {_p(sub[1, 0])}\\right) = {latex_expr(cof)}")
+
+
+def _expand3(M):
+    """Worked row-1 cofactor expansion of a 3x3 determinant, as LaTeX (no $ delimiters)."""
+    (a, b, c), (d, e, f), (g, h, i) = [[M[r, k] for k in range(3)] for r in range(3)]
+    m1, m2, m3 = _row1_minors(M)
+    return (f"{_p(a)}({_p(e)} \\cdot {_p(i)} - {_p(f)} \\cdot {_p(h)}) "
+            f"- {_p(b)}({_p(d)} \\cdot {_p(i)} - {_p(f)} \\cdot {_p(g)}) "
+            f"+ {_p(c)}({_p(d)} \\cdot {_p(h)} - {_p(e)} \\cdot {_p(g)}) "
+            f"= {_p(a)} \\cdot {_p(m1)} - {_p(b)} \\cdot {_p(m2)} + {_p(c)} \\cdot {_p(m3)} "
+            f"= {latex_expr(sp.simplify(M.det()))}")
+
+
 class M01AdjugateDet(BaseGenerator):
     unit_id = "M01"; subject_id = "MATH"; template = "matrix_adj_det_property"
     difficulty = "medium"; tags = ["matrices", "adjugate", "determinant-property"]
@@ -232,7 +274,7 @@ class M01DoubleAdjugateDet(BaseGenerator):
                 "conceptSummary": "For order $n$, $\\left|\\operatorname{adj}(\\operatorname{adj} A)\\right| = |A|^{(n-1)^2}$; here $n=3$, so the exponent is $4$.",
                 "steps": [
                     {"stepNumber": 1, "title": "Double-adjugate determinant property",
-                     "bodyLatex": f"$\\left|\\operatorname{{adj}}\\left(\\operatorname{{adj}} A\\right)\\right| = |A|^{(3-1)^2} = {d}^4 = {latex_expr(ans)}$."},
+                     "bodyLatex": f"$\\left|\\operatorname{{adj}}\\left(\\operatorname{{adj}} A\\right)\\right| = |A|^{{(3-1)^2}} = {d}^4 = {latex_expr(ans)}$."},
                 ],
                 "verification_note": f"sympy: |adj(adj A)| = |A|^((3-1)^2) = {d}^4 = {ans}.",
             },
@@ -255,21 +297,34 @@ class M01Rank(BaseGenerator):
             row3 = [rows[0][k] + rows[1][k] for k in range(3)]
         elif scenario == "zero_row":
             row3 = [sp.Integer(0), sp.Integer(0), sp.Integer(0)]
-        else:  # col_combo: third column repeats the first
+        else:  # col_combo: third row built from first-column entries (rank found by SymPy)
             row3 = [rows[0][0], rows[1][0], rows[0][0] + rows[1][0]]
         M = sp.Matrix([rows[0], rows[1], row3])
         r = sp.Integer(M.rank())
-        values = [r, r + 1, max(r - 1, sp.Integer(0)), sp.Integer(3) - r]
-        if len({sp.simplify(v) for v in values}) < 4:
-            values = [r, r + 1, r + 2, r - 1]
+        # a 3x3 matrix has rank 0..3, so those four values are the natural options
+        values = [r] + [sp.Integer(v) for v in range(4) if v != int(r)]
+        detM = sp.simplify(M.det())
+        if r == 3:
+            why = f"$\\det A = {latex_expr(detM)} \\neq 0$, so all three rows are independent"
+        else:
+            # rows 1-2 are independent by construction: find a non-zero 2x2 minor
+            minor = None
+            for (c1, c2) in [(0, 1), (0, 2), (1, 2)]:
+                mval = sp.simplify(M[0, c1] * M[1, c2] - M[0, c2] * M[1, c1])
+                if mval != 0:
+                    minor = (c1 + 1, c2 + 1, mval)
+                    break
+            why = (f"$\\det A = 0$, so the rank is below 3; the $2 \\times 2$ minor from rows "
+                   f"$1,2$ and columns ${minor[0]},{minor[1]}$ equals ${latex_expr(minor[2])} \\neq 0$, "
+                   f"so the rank is $2$")
         a, b, c = M[0, 0], M[0, 1], M[0, 2]
         d, e, f = M[1, 0], M[1, 1], M[1, 2]
         g, h, i = M[2, 0], M[2, 1], M[2, 2]
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
-                f"For the matrix $\\begin{{pmatrix}} {a} & {b} & {c} \\\\\\\\ "
-                f"{d} & {e} & {f} \\\\\\\\ {g} & {h} & {i} \\end{{pmatrix}}$ with "
+                f"For the matrix $\\begin{{pmatrix}} {a} & {b} & {c} \\\\ "
+                f"{d} & {e} & {f} \\\\ {g} & {h} & {i} \\end{{pmatrix}}$ with "
                 f"$a={a}$, $b={b}$, $c={c}$, $d={d}$, $e={e}$, $f={f}$, "
                 f"$g={g}$, $h={h}$, $i={i}$, the rank of the matrix is"
             ),
@@ -278,8 +333,8 @@ class M01Rank(BaseGenerator):
             "solution": {
                 "conceptSummary": "The rank is the number of linearly independent rows (or columns) of the matrix.",
                 "steps": [
-                    {"stepNumber": 1, "title": "Row-reduce and count independent rows",
-                     "bodyLatex": f"$\\operatorname{{rank}} = {r}$ (computed by SymPy row reduction of the given matrix)."},
+                    {"stepNumber": 1, "title": "Test the determinant, then a 2x2 minor",
+                     "bodyLatex": f"{why}. Hence $\\operatorname{{rank}} = {r}$."},
                 ],
                 "verification_note": f"sympy: rank of the given 3x3 matrix = {r}.",
             },
@@ -310,9 +365,9 @@ class M01EquationSolve(BaseGenerator):
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
-                f"If $A=\\begin{{pmatrix}} {a} & {b} \\\\\\\\ {c} & {d} \\end{{pmatrix}}$ and "
-                f"$A\\begin{{pmatrix}} x_1 \\\\\\\\ x_2 \\end{{pmatrix}} = "
-                f"\\begin{{pmatrix}} {b1} \\\\\\\\ {b2} \\end{{pmatrix}}$ with "
+                f"If $A=\\begin{{pmatrix}} {a} & {b} \\\\ {c} & {d} \\end{{pmatrix}}$ and "
+                f"$A\\begin{{pmatrix}} x_1 \\\\ x_2 \\end{{pmatrix}} = "
+                f"\\begin{{pmatrix}} {b1} \\\\ {b2} \\end{{pmatrix}}$ with "
                 f"$a={a}$, $b={b}$, $c={c}$, $d={d}$, $b_1={b1}$, $b_2={b2}$, "
                 f"then $x_1 + x_2$ is"
             ),
@@ -347,7 +402,7 @@ class M01CayleyHamiltonK(BaseGenerator):
         return {
             "stem": (
                 f"If $A^2 - {tr}A + kI = 0$ for "
-                f"$A=\\begin{{pmatrix}} {a} & {b} \\\\\\\\ {c} & {d} \\end{{pmatrix}}$ with "
+                f"$A=\\begin{{pmatrix}} {a} & {b} \\\\ {c} & {d} \\end{{pmatrix}}$ with "
                 f"$a={a}$, $b={b}$, $c={c}$, $d={d}$, then $k$ is"
             ),
             "options": options,
@@ -387,7 +442,7 @@ class M01ProductIdentityT(BaseGenerator):
         return {
             "stem": (
                 "If $A(x)A(y) = \\sqrt{1+xy}\\,A(t)$ where "
-                "$A(u) = \\dfrac{1}{\\sqrt{1-u}}\\begin{pmatrix}1&-u\\\\\\\\-u&1\\end{pmatrix}$, "
+                "$A(u) = \\dfrac{1}{\\sqrt{1-u}}\\begin{pmatrix}1&-u\\\\-u&1\\end{pmatrix}$, "
                 f"and $x={self._dec(x)}$, $y={self._dec(y)}$, then $t$ is"
             ),
             "options": options,
@@ -416,7 +471,7 @@ class M01TransposeEntry(BaseGenerator):
         c = sp.Integer(rng.choice([1, 2]))
         d = sp.Integer(rng.choice([3, 4, 5]))
         r = sp.Integer(rng.choice([1, 2]))
-        col = sp.Integer(rng.choice([1, 2]))
+        col = sp.Integer(3 - r)          # off-diagonal: a diagonal entry is unchanged by T
         A = _mat2(a, b, c, d)
         ans = sp.simplify(A.T[r - 1, col - 1])       # (A^T)[r,col] = A[col,r]
         values = [ans, sp.simplify(A[r - 1, col - 1]),
@@ -426,9 +481,9 @@ class M01TransposeEntry(BaseGenerator):
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
-                f"For $A=\\begin{{pmatrix}} {a} & {b} \\\\\\\\ {c} & {d} \\end{{pmatrix}}$ with "
-                f"$a={a}$, $b={b}$, $c={c}$, $d={d}$, $r={r}$, $c_0={col}$, "
-                f"the $(r,c_0)$ element of $A^T$ is"
+                f"For $A=\\begin{{pmatrix}} {a} & {b} \\\\ {c} & {d} \\end{{pmatrix}}$ with "
+                f"$a={a}$, $b={b}$, $c={c}$, $d={d}$, "
+                f"the $({r},{col})$ element of $A^T$ is"
             ),
             "options": options,
             "correct_letters": correct,
@@ -460,7 +515,7 @@ class M01Trace(BaseGenerator):
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
-                f"For $A=\\begin{{pmatrix}} {a} & {b} \\\\\\\\ {c} & {d} \\end{{pmatrix}}$ with "
+                f"For $A=\\begin{{pmatrix}} {a} & {b} \\\\ {c} & {d} \\end{{pmatrix}}$ with "
                 f"$a={a}$, $b={b}$, $c={c}$, $d={d}$, the trace of $A$ is"
             ),
             "options": options,
@@ -485,26 +540,26 @@ class M01Det3x3(BaseGenerator):
         a, b, c, d, e, f, g, h, i = vals
         M = _mat3(a, b, c, d, e, f, g, h, i)
         det = sp.simplify(M.det())
-        M_neg = _mat3(a, b, c, d, e, f, -g, -h, -i)   # sign-error variant
-        det_neg = sp.simplify(M_neg.det())
-        values = [det, -det, det_neg, sp.simplify(det + 1)]
+        m1, m2, m3 = _row1_minors(M)
+        det_slip = sp.simplify(a * m1 + b * m2 + c * m3)   # forgot the (-) on the middle cofactor
+        values = [det, -det, det_slip, sp.simplify(det + 1)]
         if len({sp.simplify(v) for v in values}) < 4:
             values = [det, -det, det + 1, det - 1]
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
-                f"For the matrix $\\begin{{pmatrix}} {a} & {b} & {c} \\\\\\\\ "
-                f"{d} & {e} & {f} \\\\\\\\ {g} & {h} & {i} \\end{{pmatrix}}$ with "
+                f"For the matrix $\\begin{{pmatrix}} {a} & {b} & {c} \\\\ "
+                f"{d} & {e} & {f} \\\\ {g} & {h} & {i} \\end{{pmatrix}}$ with "
                 f"$a={a}$, $b={b}$, $c={c}$, $d={d}$, $e={e}$, $f={f}$, "
                 f"$g={g}$, $h={h}$, $i={i}$, the determinant is"
             ),
             "options": options,
             "correct_letters": correct,
             "solution": {
-                "conceptSummary": "Expand the 3×3 determinant along any row or column (cofactor expansion).",
+                "conceptSummary": "Expand along row 1 with alternating signs: $\\det A = a(ei-fh) - b(di-fg) + c(dh-eg)$.",
                 "steps": [
-                    {"stepNumber": 1, "title": "Cofactor expansion",
-                     "bodyLatex": f"$\\det A = {latex_expr(det)}$ (computed by SymPy cofactor expansion)."},
+                    {"stepNumber": 1, "title": "Cofactor expansion along row 1",
+                     "bodyLatex": f"$\\det A = {_expand3(M)}$."},
                 ],
                 "verification_note": f"sympy: det of the given 3x3 matrix = {det}.",
             },
@@ -537,12 +592,12 @@ class M01Product3x3Entry(BaseGenerator):
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
-                f"If $A=\\begin{{pmatrix}} {a} & {b} & {c} \\\\\\\\ {d} & {e} & {f} \\\\\\\\ "
-                f"{g} & {h} & {i} \\end{{pmatrix}}$ and $B=\\begin{{pmatrix}} {p} & {q} & {s} \\\\\\\\ "
-                f"{t} & {u} & {v} \\\\\\\\ {w} & {x} & {y} \\end{{pmatrix}}$ with "
+                f"If $A=\\begin{{pmatrix}} {a} & {b} & {c} \\\\ {d} & {e} & {f} \\\\ "
+                f"{g} & {h} & {i} \\end{{pmatrix}}$ and $B=\\begin{{pmatrix}} {p} & {q} & {s} \\\\ "
+                f"{t} & {u} & {v} \\\\ {w} & {x} & {y} \\end{{pmatrix}}$ with "
                 f"$a={a}$, $b={b}$, $c={c}$, $d={d}$, $e={e}$, $f={f}$, $g={g}$, $h={h}$, $i={i}$, "
                 f"$p={p}$, $q={q}$, $s={s}$, $t={t}$, $u={u}$, $v={v}$, $w={w}$, $x={x}$, $y={y}$, "
-                f"$r={r}$, $c_0={col}$, the $(r,c_0)$ element of $AB$ is"
+                f"the $({r},{col})$ element of $AB$ is"
             ),
             "options": options,
             "correct_letters": correct,
@@ -550,7 +605,7 @@ class M01Product3x3Entry(BaseGenerator):
                 "conceptSummary": "The $(r,c)$ entry of $AB$ is the dot product of row $r$ of $A$ with column $c$ of $B$.",
                 "steps": [
                     {"stepNumber": 1, "title": "Row r of A · Column c of B",
-                     "bodyLatex": f"$(AB)_{{{r},{col}}} = {latex_expr(ans)}$ (computed by SymPy matrix multiplication)."},
+                     "bodyLatex": f"$(AB)_{{{r},{col}}} = {_dot(A, B, int(r), int(col))}$."},
                 ],
                 "verification_note": f"sympy: (AB)[{r},{col}] = {ans}.",
             },
@@ -577,11 +632,11 @@ class M01Adjugate3x3Entry(BaseGenerator):
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
-                f"For the matrix $\\begin{{pmatrix}} {a} & {b} & {c} \\\\\\\\ "
-                f"{d} & {e} & {f} \\\\\\\\ {g} & {h} & {i} \\end{{pmatrix}}$ with "
+                f"For the matrix $\\begin{{pmatrix}} {a} & {b} & {c} \\\\ "
+                f"{d} & {e} & {f} \\\\ {g} & {h} & {i} \\end{{pmatrix}}$ with "
                 f"$a={a}$, $b={b}$, $c={c}$, $d={d}$, $e={e}$, $f={f}$, "
-                f"$g={g}$, $h={h}$, $i={i}$, $r={r}$, $c_0={col}$, "
-                f"the $(r,c_0)$ element of $\\operatorname{{adj}} A$ is"
+                f"$g={g}$, $h={h}$, $i={i}$, "
+                f"the $({r},{col})$ element of $\\operatorname{{adj}} A$ is"
             ),
             "options": options,
             "correct_letters": correct,
@@ -589,7 +644,7 @@ class M01Adjugate3x3Entry(BaseGenerator):
                 "conceptSummary": "The adjugate is the transpose of the cofactor matrix: $\\operatorname{adj}(A)_{ij} = C_{ji}$.",
                 "steps": [
                     {"stepNumber": 1, "title": "Cofactor transpose",
-                     "bodyLatex": f"$\\operatorname{{adj}}(A)_{{{r},{col}}} = C_{{{col},{r}}} = {latex_expr(ans)}$ (computed by SymPy)."},
+                     "bodyLatex": f"$\\operatorname{{adj}}(A)_{{{r},{col}}} = C_{{{col}{r}}}$, and ${_cofactor_tex(M, int(col), int(r))}$."},
                 ],
                 "verification_note": f"sympy: adj(A)[{r},{col}] = {ans}.",
             },
@@ -620,19 +675,23 @@ class M01Inverse3x3Entry(BaseGenerator):
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
-                f"For the matrix $\\begin{{pmatrix}} {a} & {b} & {c} \\\\\\\\ "
-                f"{d} & {e} & {f} \\\\\\\\ {g} & {h} & {i} \\end{{pmatrix}}$ with "
+                f"For the matrix $\\begin{{pmatrix}} {a} & {b} & {c} \\\\ "
+                f"{d} & {e} & {f} \\\\ {g} & {h} & {i} \\end{{pmatrix}}$ with "
                 f"$a={a}$, $b={b}$, $c={c}$, $d={d}$, $e={e}$, $f={f}$, "
-                f"$g={g}$, $h={h}$, $i={i}$, $r={r}$, $c_0={col}$, "
-                f"the $(r,c_0)$ element of $A^{{-1}}$ is"
+                f"$g={g}$, $h={h}$, $i={i}$, "
+                f"the $({r},{col})$ element of $A^{{-1}}$ is"
             ),
             "options": options,
             "correct_letters": correct,
             "solution": {
                 "conceptSummary": "$A^{-1} = \\dfrac{1}{\\det A}\\operatorname{adj}(A)$.",
                 "steps": [
-                    {"stepNumber": 1, "title": "Adjugate over determinant",
-                     "bodyLatex": f"$(A^{{-1}})_{{{r},{col}}} = \\dfrac{{\\operatorname{{adj}}(A)_{{{r},{col}}}}}{{\\det A}} = {latex_expr(ans)}$."},
+                    {"stepNumber": 1, "title": "Determinant (row-1 expansion)",
+                     "bodyLatex": f"$\\det A = {_expand3(M)}$."},
+                    {"stepNumber": 2, "title": "The needed adjugate entry",
+                     "bodyLatex": f"$\\operatorname{{adj}}(A)_{{{r},{col}}} = C_{{{col}{r}}}$, and ${_cofactor_tex(M, int(col), int(r))}$."},
+                    {"stepNumber": 3, "title": "Adjugate over determinant",
+                     "bodyLatex": f"$(A^{{-1}})_{{{r},{col}}} = \\dfrac{{\\operatorname{{adj}}(A)_{{{r},{col}}}}}{{\\det A}} = \\dfrac{{{latex_expr(adj[r - 1, col - 1])}}}{{{latex_expr(det)}}} = {latex_expr(ans)}$."},
                 ],
                 "verification_note": f"sympy: (A^-1)[{r},{col}] = {ans}.",
             },
@@ -656,7 +715,7 @@ class M01TransposeProductEntry(BaseGenerator):
         B = _mat2(e, f, g, h)
         P = sp.simplify(A * B)
         r = sp.Integer(rng.choice([1, 2]))
-        col = sp.Integer(rng.choice([1, 2]))
+        col = sp.Integer(3 - r)          # off-diagonal: (AB)^T and AB share their diagonal
         ans = sp.simplify(P.T[r - 1, col - 1])       # (AB)^T[r,col] = (AB)[col,r]
         values = [ans, sp.simplify(P[r - 1, col - 1]),
                   sp.simplify(P[r - 1, r - 1]), sp.simplify(ans + 1)]
@@ -665,10 +724,10 @@ class M01TransposeProductEntry(BaseGenerator):
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
-                f"If $A=\\begin{{pmatrix}} {a} & {b} \\\\\\\\ {c} & {d} \\end{{pmatrix}}$ and "
-                f"$B=\\begin{{pmatrix}} {e} & {f} \\\\\\\\ {g} & {h} \\end{{pmatrix}}$ with "
+                f"If $A=\\begin{{pmatrix}} {a} & {b} \\\\ {c} & {d} \\end{{pmatrix}}$ and "
+                f"$B=\\begin{{pmatrix}} {e} & {f} \\\\ {g} & {h} \\end{{pmatrix}}$ with "
                 f"$a={a}$, $b={b}$, $c={c}$, $d={d}$, $e={e}$, $f={f}$, $g={g}$, $h={h}$, "
-                f"$r={r}$, $c_0={col}$, the $(r,c_0)$ element of $(AB)^T$ is"
+                f"the $({r},{col})$ element of $(AB)^T$ is"
             ),
             "options": options,
             "correct_letters": correct,
@@ -676,7 +735,7 @@ class M01TransposeProductEntry(BaseGenerator):
                 "conceptSummary": "$(AB)^T = B^T A^T$, so $(AB)^T_{ij} = (AB)_{ji}$.",
                 "steps": [
                     {"stepNumber": 1, "title": "Transpose the product",
-                     "bodyLatex": f"$(AB)^T_{{{r},{col}}} = (AB)_{{{col},{r}}} = {latex_expr(ans)}$."},
+                     "bodyLatex": f"$AB = {_pm(P)}$, and $(AB)^T_{{{r},{col}}} = (AB)_{{{col},{r}}} = {latex_expr(ans)}$."},
                 ],
                 "verification_note": f"sympy: (AB)^T[{r},{col}] = {ans}.",
             },
@@ -704,9 +763,9 @@ class M01SquareEntry(BaseGenerator):
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
-                f"For $A=\\begin{{pmatrix}} {a} & {b} \\\\\\\\ {c} & {d} \\end{{pmatrix}}$ with "
-                f"$a={a}$, $b={b}$, $c={c}$, $d={d}$, $r={r}$, $c_0={col}$, "
-                f"the $(r,c_0)$ element of $A^2$ is"
+                f"For $A=\\begin{{pmatrix}} {a} & {b} \\\\ {c} & {d} \\end{{pmatrix}}$ with "
+                f"$a={a}$, $b={b}$, $c={c}$, $d={d}$, "
+                f"the $({r},{col})$ element of $A^2$ is"
             ),
             "options": options,
             "correct_letters": correct,
@@ -714,7 +773,7 @@ class M01SquareEntry(BaseGenerator):
                 "conceptSummary": "$A^2 = A \\cdot A$; its $(r,c)$ entry is the dot product of row $r$ of $A$ with column $c$ of $A$.",
                 "steps": [
                     {"stepNumber": 1, "title": "Row r of A · Column c of A",
-                     "bodyLatex": f"$(A^2)_{{{r},{col}}} = {latex_expr(ans)}$ (computed by SymPy matrix multiplication)."},
+                     "bodyLatex": f"$(A^2)_{{{r},{col}}} = {_dot(A, A, int(r), int(col))}$."},
                 ],
                 "verification_note": f"sympy: (A^2)[{r},{col}] = {ans}.",
             },
@@ -734,6 +793,9 @@ class M01SymSkewEntry(BaseGenerator):
         b = sp.Integer(rng.choice([1, 2, 3]))
         c = sp.Integer(rng.choice([1, 2, 3]))
         d = sp.Integer(rng.choice([3, 4, 5]))
+        if b == c:
+            # M already symmetric -> B = 0 and every entry of AB is 0 (degenerate item)
+            raise AssertionError("sym/skew: M is symmetric, skew part vanishes")
         # A = symmetric part, B = skew-symmetric part of M = A + B
         A = sp.Matrix([[a, (b + c) / 2], [(b + c) / 2, d]])
         B = sp.Matrix([[0, (b - c) / 2], [(c - b) / 2, 0]])
@@ -748,10 +810,10 @@ class M01SymSkewEntry(BaseGenerator):
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
-                f"For $M=\\begin{{pmatrix}} {a} & {b} \\\\\\\\ {c} & {d} \\end{{pmatrix}}$ with "
+                f"For $M=\\begin{{pmatrix}} {a} & {b} \\\\ {c} & {d} \\end{{pmatrix}}$ with "
                 f"$a={a}$, $b={b}$, $c={c}$, $d={d}$, if $A$ is the symmetric and $B$ the "
-                f"skew-symmetric part of $M$ (so $M = A + B$), $r={r}$, $c_0={col}$, "
-                f"the $(r,c_0)$ element of $AB$ is"
+                f"skew-symmetric part of $M$ (so $M = A + B$), "
+                f"the $({r},{col})$ element of $AB$ is"
             ),
             "options": options,
             "correct_letters": correct,
@@ -759,7 +821,7 @@ class M01SymSkewEntry(BaseGenerator):
                 "conceptSummary": "Split $M$ into symmetric $A=(M+M^T)/2$ and skew-symmetric $B=(M-M^T)/2$, then multiply.",
                 "steps": [
                     {"stepNumber": 1, "title": "Decompose and multiply",
-                     "bodyLatex": f"$A = \\frac{{M+M^T}}{{2}}$, $B = \\frac{{M-M^T}}{{2}}$; $(AB)_{{{r},{col}}} = {latex_expr(ans)}$."},
+                     "bodyLatex": f"$A = \\frac{{M+M^T}}{{2}} = {_pm(A)}$, $B = \\frac{{M-M^T}}{{2}} = {_pm(B)}$, $AB = {_pm(AB)}$, so $(AB)_{{{r},{col}}} = {latex_expr(ans)}$."},
                 ],
                 "verification_note": f"sympy: (AB)[{r},{col}] = {ans}.",
             },
@@ -791,7 +853,7 @@ class M01OrthogonalParams(BaseGenerator):
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
-                f"If $A=\\begin{{pmatrix}} {self._frac(a)} & {self._frac(b)} \\\\\\\\ "
+                f"If $A=\\begin{{pmatrix}} {self._frac(a)} & {self._frac(b)} \\\\ "
                 f"{self._frac(c)} & d \\end{{pmatrix}}$ is an orthogonal matrix with "
                 f"$a={self._frac(a)}$, $b={self._frac(b)}$, $c={self._frac(c)}$, "
                 f"then $d$ is"
@@ -816,20 +878,20 @@ class M01PowerPolynomial(BaseGenerator):
     def make(self, rng: SeededRNG):
         b = sp.Integer(rng.choice([1, 2, 3]))
         n = sp.Integer(rng.choice([3, 4, 5, 6]))
-        # A = [[1, b], [0, 1]] = I + N with N nilpotent (N^2 = 0); A^n = [[1, n*b], [0, 1]]
+        # A = [[1, b], [0, 1]] = I + N with N nilpotent (N^2 = 0); A^n = [[1, n*b], [0, 1]].
+        # Only the (1,2) entry depends on n and b — the other three are always 1, 0, 1 —
+        # so that is the entry asked (asking (1,1) or (2,1) would be a trivial question).
         A = sp.Matrix([[1, b], [0, 1]])
         P = sp.simplify(A ** n)
-        r = sp.Integer(rng.choice([1, 2]))
-        col = sp.Integer(rng.choice([1, 2]))
-        ans = sp.simplify(P[r - 1, col - 1])
-        values = [ans, sp.simplify(n * b ** 2), sp.simplify(n + b), sp.simplify(b ** n)]
+        ans = sp.simplify(P[0, 1])
+        values = [ans, sp.simplify((n - 1) * b), sp.simplify(b ** n), sp.simplify(n + b)]
         if len({sp.simplify(v) for v in values}) < 4:
             values = [ans, ans + 1, ans - 1, ans + 2]
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
-                f"For $A=\\begin{{pmatrix}} 1 & {b} \\\\\\\\ 0 & 1 \\end{{pmatrix}}$ with "
-                f"$b={b}$, $n={n}$, $r={r}$, $c_0={col}$, the $(r,c_0)$ element of $A^n$ is"
+                f"For $A=\\begin{{pmatrix}} 1 & {b} \\\\ 0 & 1 \\end{{pmatrix}}$ with "
+                f"$b={b}$, $n={n}$, the $(1,2)$ element of $A^n$ is"
             ),
             "options": options,
             "correct_letters": correct,
@@ -837,9 +899,9 @@ class M01PowerPolynomial(BaseGenerator):
                 "conceptSummary": "$A = I + N$ with $N^2 = 0$, so by the binomial theorem $A^n = I + nN = \\begin{pmatrix}1 & nb\\\\0 & 1\\end{pmatrix}$.",
                 "steps": [
                     {"stepNumber": 1, "title": "Binomial expansion of the nilpotent part",
-                     "bodyLatex": f"$A^n = I + nN$, so $(A^n)_{{{r},{col}}} = {latex_expr(ans)}$."},
+                     "bodyLatex": f"$N = \\begin{{pmatrix}} 0 & {b} \\\\ 0 & 0 \\end{{pmatrix}}$, $N^2 = 0$, so $A^n = I + nN$ and $(A^n)_{{1,2}} = nb = {n} \\cdot {b} = {latex_expr(ans)}$."},
                 ],
-                "verification_note": f"sympy: (A^n)[{r},{col}] = {ans}.",
+                "verification_note": f"sympy: (A^n)[1,2] = n*b = {ans}.",
             },
         }
 
@@ -867,7 +929,7 @@ class M01InverseLinear(BaseGenerator):
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
-                f"If $A=\\begin{{pmatrix}} {a} & {b} \\\\\\\\ {c} & {d} \\end{{pmatrix}}$ with "
+                f"If $A=\\begin{{pmatrix}} {a} & {b} \\\\ {c} & {d} \\end{{pmatrix}}$ with "
                 f"$a={a}$, $b={b}$, $c={c}$, $d={d}$, and $A^{{-1}} = \\alpha I + \\beta A$ "
                 f"for real $\\alpha, \\beta$, then $4(\\alpha - \\beta)$ is"
             ),
@@ -903,7 +965,7 @@ class M01Eigen2x2(BaseGenerator):
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
-                f"For $A=\\begin{{pmatrix}} {a} & {b} \\\\\\\\ {c} & {d} \\end{{pmatrix}}$ with "
+                f"For $A=\\begin{{pmatrix}} {a} & {b} \\\\ {c} & {d} \\end{{pmatrix}}$ with "
                 f"$a={a}$, $b={b}$, $c={c}$, $d={d}$, the larger eigenvalue of $A$ is"
             ),
             "options": options,
@@ -912,7 +974,7 @@ class M01Eigen2x2(BaseGenerator):
                 "conceptSummary": "The eigenvalues are the roots of $\\det(A - \\lambda I) = \\lambda^2 - (\\operatorname{tr} A)\\lambda + \\det A = 0$.",
                 "steps": [
                     {"stepNumber": 1, "title": "Quadratic formula on the characteristic equation",
-                     "bodyLatex": f"$\\lambda = \\dfrac{{\\operatorname{{tr}} A \\pm \\sqrt{{(\\operatorname{{tr}} A)^2 - 4\\det A}}}}{{2}}$; the larger root is {latex_expr(ans)}."},
+                     "bodyLatex": f"$\\operatorname{{tr}} A = {latex_expr(a + d)}$, $\\det A = {latex_expr(a * d - b * c)}$, so $\\lambda^2 - {_p(a + d)}\\lambda + {_p(a * d - b * c)} = 0 \\Rightarrow (\\lambda - {l1})(\\lambda - {l2}) = 0$; the larger root is ${latex_expr(ans)}$."},
                 ],
                 "verification_note": f"sympy: larger eigenvalue = {ans}.",
             },
@@ -933,13 +995,15 @@ class M01TriDetParam(BaseGenerator):
         det = sp.simplify(d1 * alpha * d3)
         k = sp.simplify(det ** 2)                   # |A|^2
         ans = sp.simplify(sp.sqrt(k) / (d1 * d3))   # |alpha|
-        values = [ans, sp.simplify(k), sp.simplify(alpha), sp.simplify(sp.sqrt(k) / alpha)]
+        # slips: forgetting the square root, or dividing by only one diagonal entry
+        values = [ans, sp.simplify(k / (d1 * d3)), sp.simplify(sp.sqrt(k) / d1),
+                  sp.simplify(sp.sqrt(k) / d3)]
         if len({sp.simplify(v) for v in values}) < 4:
             values = [ans, ans + 1, ans - 1, ans + 2]
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
-                f"For the matrix $\\begin{{pmatrix}} {d1} & {x} & {y} \\\\\\\\ 0 & \\alpha & {z} \\\\\\\\ "
+                f"For the matrix $\\begin{{pmatrix}} {d1} & {x} & {y} \\\\ 0 & \\alpha & {z} \\\\ "
                 f"0 & 0 & {d3} \\end{{pmatrix}}$ with $d_1={d1}$, $x={x}$, $y={y}$, $z={z}$, "
                 f"$d_3={d3}$, if $|A|^2 = {k}$, then $|\\alpha|$ is"
             ),
@@ -949,7 +1013,7 @@ class M01TriDetParam(BaseGenerator):
                 "conceptSummary": "The determinant of a triangular matrix is the product of its diagonal entries: $|A| = d_1 \\alpha d_3$.",
                 "steps": [
                     {"stepNumber": 1, "title": "Product of diagonal entries",
-                     "bodyLatex": f"$|A| = d_1 \\cdot \\alpha \\cdot d_3$, so $|A|^2 = (d_1 \\alpha d_3)^2 = {k}$, giving $|\\alpha| = {latex_expr(ans)}$."},
+                     "bodyLatex": f"$|A| = d_1 \\cdot \\alpha \\cdot d_3$, so $|A| = \\pm\\sqrt{{{k}}} = \\pm {latex_expr(sp.sqrt(k))}$ and $|\\alpha| = \\dfrac{{{latex_expr(sp.sqrt(k))}}}{{{d1} \\cdot {d3}}} = {latex_expr(ans)}$."},
                 ],
                 "verification_note": f"sympy: |alpha| = sqrt(k)/(d1*d3) = {ans}.",
             },
@@ -973,6 +1037,10 @@ class M01AdjParam(BaseGenerator):
         # build the adjugate matrix cells, placing the symbolic k at (r, col) only
         cells = [[sp.simplify(adj[i, j]) for j in range(3)] for i in range(3)]
         cells[r - 1][col - 1] = sp.Symbol("k")
+        # det(adj A) must actually depend on k, else k is undetermined
+        coeff = sp.Poly(sp.Matrix(cells).det(), sp.Symbol("k")).coeff_monomial(sp.Symbol("k"))
+        if coeff == 0:
+            raise AssertionError("adj param: k does not enter det(adj A)")
         def row(i):
             return " & ".join(latex_expr(cells[i][j]) for j in range(3))
         ans = sp.simplify(k_val)
@@ -983,8 +1051,8 @@ class M01AdjParam(BaseGenerator):
         return {
             "stem": (
                 f"If $|A| = {det}$ and $\\operatorname{{adj}} A = \\begin{{pmatrix}} "
-                f"{row(0)} \\\\\\\\ {row(1)} \\\\\\\\ {row(2)} "
-                f"\\end{{pmatrix}}$ with $|A|={det}$, $r={r}$, $c_0={col}$, "
+                f"{row(0)} \\\\ {row(1)} \\\\ {row(2)} "
+                f"\\end{{pmatrix}}$, "
                 f"then $k$ is"
             ),
             "options": options,
@@ -993,7 +1061,7 @@ class M01AdjParam(BaseGenerator):
                 "conceptSummary": "$\\left|\\operatorname{adj} A\\right| = |A|^{n-1}$; expanding the determinant of the given adjugate (linear in $k$) and solving gives $k$.",
                 "steps": [
                     {"stepNumber": 1, "title": "Solve from the adjugate determinant",
-                     "bodyLatex": f"$\\left|\\operatorname{{adj}} A\\right| = |A|^2 = {det}^2$; solving the linear equation in $k$ gives $k = {latex_expr(ans)}$."},
+                     "bodyLatex": f"$\\left|\\operatorname{{adj}} A\\right| = |A|^{{3-1}} = {_p(det)}^2 = {latex_expr(det ** 2)}$. Expanding the given determinant gives an expression linear in $k$; setting it equal to ${latex_expr(det ** 2)}$ gives $k = {latex_expr(ans)}$."},
                 ],
                 "verification_note": f"sympy: solve det(adj A) = |A|^2 for k -> k = {ans}.",
             },
@@ -1051,8 +1119,8 @@ class M01DetScalar(BaseGenerator):
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
-                f"For the matrix $\\begin{{pmatrix}} {a} & {b} & {c} \\\\\\\\ "
-                f"{d} & {e} & {f} \\\\\\\\ {g} & {h} & {i} \\end{{pmatrix}}$ with "
+                f"For the matrix $\\begin{{pmatrix}} {a} & {b} & {c} \\\\ "
+                f"{d} & {e} & {f} \\\\ {g} & {h} & {i} \\end{{pmatrix}}$ with "
                 f"$a={a}$, $b={b}$, $c={c}$, $d={d}$, $e={e}$, $f={f}$, "
                 f"$g={g}$, $h={h}$, $i={i}$, $k={k}$, the value of $\\det(kA)$ is"
             ),
@@ -1062,7 +1130,7 @@ class M01DetScalar(BaseGenerator):
                 "conceptSummary": "Scaling every entry of an $n \\times n$ matrix by $k$ scales the determinant by $k^n$: $\\det(kA) = k^n \\det A$.",
                 "steps": [
                     {"stepNumber": 1, "title": "Apply the scalar-multiplication rule",
-                     "bodyLatex": f"$\\det(kA) = k^3 \\det A = {k}^3 \\cdot {latex_expr(detM)} = {latex_expr(ans)}$."},
+                     "bodyLatex": f"$\\det A = {_expand3(M)}$, so $\\det(kA) = k^3 \\det A = {k}^3 \\cdot {_p(detM)} = {latex_expr(ans)}$."},
                 ],
                 "verification_note": f"sympy: det(kA) = k^3 * det(A) = {ans}.",
             },
@@ -1089,16 +1157,16 @@ class M01TracePower(BaseGenerator):
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
-                f"For $A=\\begin{{pmatrix}} {a} & {b} \\\\\\\\ {c} & {d} \\end{{pmatrix}}$ with "
+                f"For $A=\\begin{{pmatrix}} {a} & {b} \\\\ {c} & {d} \\end{{pmatrix}}$ with "
                 f"$a={a}$, $b={b}$, $c={c}$, $d={d}$, $n={n}$, the trace of $A^n$ is"
             ),
             "options": options,
             "correct_letters": correct,
             "solution": {
-                "conceptSummary": "Compute $A^n$ directly (SymPy) and sum its diagonal entries.",
+                "conceptSummary": "Multiply out $A^n$ (repeated squaring or step by step) and add its diagonal entries.",
                 "steps": [
                     {"stepNumber": 1, "title": "Matrix power then trace",
-                     "bodyLatex": f"$A^n = {latex_expr(P)}$; $\\operatorname{{tr}}(A^n) = {latex_expr(tr)}$."},
+                     "bodyLatex": f"$A^{{{n}}} = {_pm(P)}$, so $\\operatorname{{tr}}(A^{{{n}}}) = {latex_expr(P[0, 0])} + {latex_expr(P[1, 1])} = {latex_expr(tr)}$."},
                 ],
                 "verification_note": f"sympy: trace(A^n) = {tr}.",
             },
@@ -1126,10 +1194,10 @@ class M01SymCount(BaseGenerator):
             "options": options,
             "correct_letters": correct,
             "solution": {
-                "conceptSummary": "A symmetric $n \\times n$ matrix has $n(n+1)/2$ independent entries (diagonal plus upper triangle); each has $k$ choices.",
+                "conceptSummary": "A symmetric $n \\times n$ matrix has $n(n+1)/2$ independent entries (diagonal plus upper triangle); each can be chosen independently from the given set.",
                 "steps": [
                     {"stepNumber": 1, "title": "Count the free entries",
-                     "bodyLatex": f"$\\dfrac{{n(n+1)}}{{2}} = \\dfrac{{{n}({n}+1)}}{{2}}$ free entries, so the count is $k^{{n(n+1)/2}} = {latex_expr(ans)}$."},
+                     "bodyLatex": f"$\\dfrac{{n(n+1)}}{{2}} = \\dfrac{{{n}({n}+1)}}{{2}} = {n * (n + 1) // 2}$ free entries, each with ${k}$ choices, so the count is ${k}^{{{n * (n + 1) // 2}}} = {latex_expr(ans)}$."},
                 ],
                 "verification_note": f"sympy: k^(n(n+1)/2) = {ans}.",
             },
@@ -1169,7 +1237,7 @@ class M01SkewCount(BaseGenerator):
                 "conceptSummary": "A skew-symmetric $n \\times n$ matrix has zero diagonal (so $0$ must be in the set) and $n(n-1)/2$ independent off-diagonal entries. Because the set is closed under additive inverses, each free entry has $|S|$ choices, giving $|S|^{n(n-1)/2}$.",
                 "steps": [
                     {"stepNumber": 1, "title": "Count the free off-diagonal entries",
-                     "bodyLatex": f"$\\dfrac{{n(n-1)}}{{2}} = \\dfrac{{{n}({n}-1)}}{{2}}$ free entries, each with {set_size} choices, so the count is {set_size}^{{n(n-1)/2}} = {latex_expr(ans)}."},
+                     "bodyLatex": f"$\\dfrac{{n(n-1)}}{{2}} = \\dfrac{{{n}({n}-1)}}{{2}} = {n * (n - 1) // 2}$ free entries, each with ${set_size}$ choices, so the count is ${set_size}^{{{n * (n - 1) // 2}}} = {latex_expr(ans)}$."},
                 ],
                 "verification_note": f"sympy: set_size^(n(n-1)/2) = {ans}.",
             },
@@ -1208,8 +1276,8 @@ class M01SimultaneousSolve(BaseGenerator):
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
-                f"If $A + 2B = \\begin{{pmatrix}} {a1} & {b1} \\\\\\\\ {c1} & {d1} \\end{{pmatrix}}$ "
-                f"and $2A - B = \\begin{{pmatrix}} {a2} & {b2} \\\\\\\\ {c2} & {d2} \\end{{pmatrix}}$ "
+                f"If $A + 2B = \\begin{{pmatrix}} {a1} & {b1} \\\\ {c1} & {d1} \\end{{pmatrix}}$ "
+                f"and $2A - B = \\begin{{pmatrix}} {a2} & {b2} \\\\ {c2} & {d2} \\end{{pmatrix}}$ "
                 f"with $a_1={a1}$, $b_1={b1}$, $c_1={c1}$, $d_1={d1}$, "
                 f"$a_2={a2}$, $b_2={b2}$, $c_2={c2}$, $d_2={d2}$, "
                 f"then $\\operatorname{{tr}}(A) - \\operatorname{{tr}}(B)$ is"
@@ -1217,10 +1285,10 @@ class M01SimultaneousSolve(BaseGenerator):
             "options": options,
             "correct_letters": correct,
             "solution": {
-                "conceptSummary": "Solve the simultaneous matrix equations: $A = (M_1 + 2M_2)/5$, $B = (2M_1 - M_2)/5$.",
+                "conceptSummary": "Treat the two equations like ordinary simultaneous equations. With $M_1 = A + 2B$ and $M_2 = 2A - B$: $A = (M_1 + 2M_2)/5$, $B = (2M_1 - M_2)/5$. Trace is linear, so only the traces are needed.",
                 "steps": [
                     {"stepNumber": 1, "title": "Solve for A and B",
-                     "bodyLatex": f"$A = \\dfrac{{M_1 + 2M_2}}{{5}}$, $B = \\dfrac{{2M_1 - M_2}}{{5}}$; $\\operatorname{{tr}}(A) - \\operatorname{{tr}}(B) = {latex_expr(ans)}$."},
+                     "bodyLatex": f"$A = \\dfrac{{M_1 + 2M_2}}{{5}}$, $B = \\dfrac{{2M_1 - M_2}}{{5}}$; with $\\operatorname{{tr}} M_1 = {tr1}$, $\\operatorname{{tr}} M_2 = {tr2}$: $\\operatorname{{tr}}(A) - \\operatorname{{tr}}(B) = \\dfrac{{3\\operatorname{{tr}} M_2 - \\operatorname{{tr}} M_1}}{{5}} = {latex_expr(ans)}$."},
                 ],
                 "verification_note": f"sympy: tr(A) - tr(B) = {ans}.",
             },
@@ -1261,7 +1329,7 @@ class M01CountTrAta(BaseGenerator):
                 "conceptSummary": "$A^T A$ is $2 \\times 2$; its trace is the sum of squares of all six entries of $A$. Count the matrices whose entries square-sum to the target.",
                 "steps": [
                     {"stepNumber": 1, "title": "Sum of squares condition",
-                     "bodyLatex": f"$\\operatorname{{tr}}(A^T A) = \\sum a_{{ij}}^2 = {target}$; enumerating the $3^6$ matrices gives {ans} such matrices."},
+                     "bodyLatex": f"$\\operatorname{{tr}}(A^T A) = \\sum a_{{ij}}^2 = {target}$; enumerating all ${k}^6 = {k ** 6}$ matrices gives ${ans}$ such matrices."},
                 ],
                 "verification_note": f"sympy: count of matrices with sum of squares = {target} is {ans}.",
             },
