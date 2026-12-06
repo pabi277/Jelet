@@ -211,6 +211,18 @@ types are tier 1 (non-negotiable), the remaining ~4–5 canonical types are tier
 the gap). PYQs define what examiners *have asked*; tier 2 is insurance against what they
 *can* ask. Both tiers pass the same gates, so both belong in the bank.
 
+**100% coverage rule (owner amendment 2026-12-06 — MUST, AGENTS §5.7):** there is **no
+template count cap**. The unit is DONE only when **every tier-1 family and every
+tier-2 canonical gap in the enumerated inventory is authored** — 100% coverage of the
+in-scope type space. A type stays out only with a recorded, valid reason in
+`record.md` (verification grammar such as interval/multi-correct answers that cannot be
+independently re-derived, unverifiable source integrity such as damaged OCR, or
+genuinely out of scope); if such a constraint is later lifted (e.g. Cat-II
+re-derivation support), the excluded families are rescued in a follow-up wave.
+Coverage is completeness of the inventory, not a number: no skipping families, no
+redundant duplicates of an already-covered family, no padding to hit a count. The
+reviewer verifies this list.
+
 **Worked scale example (M01 · Matrices):** 15 PYQ-backed types + 4–5 canonical types =
 19–20 total templates × 4 questions = **76–80 questions**, including normalized
 legacy templates (not an extra baseline of 40).
@@ -306,6 +318,11 @@ These are intentionally separate so a student can jump to exactly the file they 
   method works.
 - ✅ Every executed unit: full gate suite green, evidence in `record.md`, single
   unit-scoped commit on allowed paths.
+- ✅ **100% coverage per executed unit** (AGENTS §5.7): the unit's type inventory fully
+  covered — every tier-1/tier-2 family authored or excluded with a recorded valid
+  reason verified by review.
+- ✅ Every executed unit's review prompt written in the chat with the working branch
+  (AGENTS §5.8) and the reviewer verdict recorded.
 - ✅ `units-tracker.md` reflects real progress (no unit marked DONE without a green commit).
 - ✅ **No unit is skipped** — every unit in `UNITS_ORDER` reaches DONE before the phase
   is complete.

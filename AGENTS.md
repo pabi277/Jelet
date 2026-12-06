@@ -74,3 +74,24 @@ Every human contributor and AI coding agent working in this repository MUST obey
    Pool exhaustion below four fails the gate. M02 is normalized in this change;
    earlier completed units such as M01 require a separate normalization pass.
    Rerun gates and obtain review after count changes; previous approval is historical.
+
+7. **Phase 20 100% Coverage Owner Rule (2026-12-06) — MUST:** There is **no template
+   count cap**. Every unit MUST reach **100% coverage of its in-scope type space**
+   before it can be marked DONE: **every tier-1 (PYQ-backed) family** found by the
+   survey **and every tier-2 canonical in-scope gap** MUST be authored as a template.
+   A type may remain uncovered only with a **recorded, valid reason** in `record.md`
+   (a verification-grammar limit such as interval/multi-correct answers that cannot be
+   independently re-derived, unverifiable source integrity such as damaged OCR, or
+   genuinely out of the unit's scope) and the reviewer must check that list. Coverage
+   is **completeness of the enumerated type inventory, not a numeric target** — one
+   template per family, no redundant duplicates of an already-covered family, no
+   padding to hit a count.
+
+8. **Review Prompt Delivered in Chat (2026-12-06) — MUST:** After a unit's gates are
+   green (per-unit review), and again for any combined or pre-merge branch review, the
+   author MUST **write the full review prompt in the chat**, stating the **working
+   branch name** (e.g. `arena/9a47d7cb-jelet`), the base commit, the review range
+   (commits) and the expected end state, so the owner can paste it verbatim into a
+   fresh independent reviewer session. A repo copy of the prompt is allowed but does
+   not replace the chat delivery. The verdict must return through the owner; no
+   self-approval (AGENTS §5.5).

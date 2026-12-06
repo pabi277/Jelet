@@ -54,9 +54,9 @@
 | C06 | CHEM | Metallurgy | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
 | P09 | PHYS | Thermal Expansion of Solids | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
 | P10 | PHYS | Transmission of Heat | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
-| M01 | MATH | Matrices up to Order 3 | 4 | 25 | 8 | 33 | 37 | 172 | DONE | `c65e53f` + correction `18cef89` + remediation `ca9d5b5` + round 2 `059d1dd` |
+| M01 | MATH | Matrices up to Order 3 | 4 | 25 | 8 | 33 | 37 | 148 | DONE (exact-four) | Combined single-reply independent review APPROVE (2026-12-06); supersedes prior DONE at `059d1dd` |
 | M02 | MATH | Determinants up to Order 3 | 4 | 32 | 5 | 37 | 41 | 164 | GATES GREEN — Step 8 re-review pending | Owner exact-four normalization supersedes prior approval at `b249b2c`; review required |
-| M03 | MATH | Complex Numbers | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
+| M03 | MATH | Complex Numbers | 4 | 33 | 5 | 42 | 42 | 168 | DONE (exact-four) | Combined single-reply independent review APPROVE (2026-12-06); owner no-cap directive: 2 waves, 38 new templates (33 tier-1, 5 tier-2) |
 | M04 | MATH | Co-ordinate Geometry (2D) | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
 | M05 | MATH | Vector Algebra | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
 | M06 | MATH | Differential Calculus | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
@@ -92,14 +92,43 @@
 
 ## Summary
 
-- Units: **42** · Current authored totals: **240 templates / 1,940 questions**.
-  M02 normalization removes 24 legacy draws: 1,964 → 1,940; no types removed.
-- Units DONE: **1 / 42** (M01 historically approved at `059d1dd`, 37 templates /
-  172 questions). M01's legacy counts are not yet normalized to the new rule.
+- Units: **42** · Current authored totals: **278 templates / 2,044 questions**.
+  Owner amendment (2026-12-06): every type/template — existing and new — emits
+  exactly 4 questions when its unit is processed or normalized; the legacy-count
+  freeze is superseded.
+- **Owner 100% coverage rule (2026-12-06, AGENTS §5.7 — MUST):** no template count
+  cap; every unit reaches 100% coverage of its in-scope type inventory before DONE —
+  every tier-1 and tier-2 family authored, any remaining exclusion carrying a recorded
+  valid reason in `record.md` (checked by review). Completeness of the inventory, not
+  a number.
+- **Owner review-prompt delivery rule (2026-12-06, AGENTS §5.8 — MUST):** the full
+  review prompt (with the working branch name, base commit, review range and expected
+  end state) is written out in the chat after the unit's gates are green, for the
+  owner to paste into a fresh independent reviewer session; repo copies alone do not
+  satisfy the rule.
+- M02 normalization removes 24 legacy draws: 1,964 → 1,940; no types removed.
+- M01 normalization (2026-12-06) removes its 24 surplus legacy draws:
+  1,940 → **1,916** questions; no types removed; 37 templates × 4 = 148.
+- M03 normalization + expansion (2026-12-06) removes its 24 surplus legacy
+  draws and adds 16 templates × 4: 1,916 → **1,956** questions;
+  20 templates × 4 = 80 (15 tier-1 PYQ-backed, 1 tier-2 canonical gap).
+- M03 second wave (2026-12-06, owner no-cap directive) adds 22 templates × 4:
+  1,956 → **2,044** questions; 42 templates × 4 = 168 (17 further tier-1,
+  4 tier-2, plus the 4 legacy types); several earlier tier-3 exclusions were
+  redesigned into Cat-I value/count questions and included.
+- Units DONE: **2 / 42** under the exact-four rule. M01 (37 templates × 4 = 148)
+  and M03 (42 templates × 4 = 168) are **DONE** — the owner-authorized combined
+  single-reply independent review (`639ce9a..9bf37ea`) returned **APPROVE** for
+  both units on 2026-12-06 (findings 1–4 MINOR, author actions in `record.md`).
+  M02 (41 templates) remains **GATES GREEN — Step 8 re-review pending**.
+- M01: **37 templates × 4 = 148 questions**; prior approvals (`059d1dd`, and the
+  branch audits before it) are historical. Exact-four revision needs fresh review.
 - M02: **41 templates × 4 = 164 questions**; prior approval at `b249b2c` and supplied
   branch audit of `c8ee12a` are historical. Exact-four revision needs fresh review.
-- **Branch merge hold:** PR #25 exists, but this changed bank is not yet approved.
-  No merge authorization has been supplied. M03 remains paused.
+- **Merged to `main` (2026-12-06) with explicit owner authorization** — PR merge
+  commit on `main` ships the review-approved M01 + M03 DONE state. M02 gates green,
+  its Step-8 re-review prompt delivered in chat (AGENTS §5.8). Next: record the M02
+  verdict, then M04 (next NOT STARTED unit; one chat per unit).
 - **M01 audit note (2026-11-29):** the initial survey was truncated by the Drive reader
   (middle of large files omitted), so tier-1 tags skewed to JEE-2026. A full-corpus audit
   (JEE 2019–2026 = 122 M01, JELET = 35, WBJEE = 6) found 14 additional value-computable
@@ -112,6 +141,8 @@
   power, 3×3 unipotent power, \|k·adj(mA)\|, involutory/idempotent); canonical forms to
   stop duplicate draws; worked solutions; and the owner-approved `A^{-1}` text fix.
   M01 now has 37 templates and 172 questions. Step 8 `APPROVE` on `059d1dd` (2026-12-06), so M01 is now DONE.
+  (Superseded 2026-12-06 by the owner exact-four normalization — M01 reopens at 148
+  questions pending fresh review; see the M01 row and `record.md`.)
 - **Execution rule:** pick the next NOT STARTED unit, run the survey (Step 0) and then
   `unit-workflow.md` end-to-end, commit, then mark it DONE here. One unit at a time;
   fully covered before moving on. **No unit is skipped.**
