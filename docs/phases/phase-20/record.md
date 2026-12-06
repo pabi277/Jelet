@@ -1289,3 +1289,16 @@ the APPROVE covers the reviewed code/bank content at `9bf37ea`.
 **Disposition:** M01 and M03 are **DONE** under the exact-four rule
 (2 / 42 units). Merge to `main` still requires explicit owner authorization
 (AGENTS §5.5). M04 not started.
+
+#### Owner merge authorization (2026-12-06)
+
+Following the combined independent review **APPROVE** (M01 + M03) and the
+codified owner rules (AGENTS §5.7 100% coverage, §5.8 review-prompt-in-chat),
+the owner authorized the merge with: **"Ok merge and write here the next chat
+prompt."** Branch `arena/9a47d7cb-jelet` merges to `main` via PR at the tip
+below (M01 + M03 DONE, 2/42; M02 gates green with its Step-8 re-review prompt
+delivered in chat per §5.8; 39 units NOT STARTED). The branch-wide pre-merge
+reviewer pass stays scheduled for when the phase's units are DONE (its trigger
+— the last unit on the branch — has not occurred yet); this merge ships the
+two review-approved units ahead of it on the owner's explicit authorization
+(AGENTS §5.5).

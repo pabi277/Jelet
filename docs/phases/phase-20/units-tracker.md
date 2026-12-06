@@ -125,10 +125,10 @@
   branch audits before it) are historical. Exact-four revision needs fresh review.
 - M02: **41 templates × 4 = 164 questions**; prior approval at `b249b2c` and supplied
   branch audit of `c8ee12a` are historical. Exact-four revision needs fresh review.
-- **Branch merge hold:** the changed banks are review-approved (M01 + M03,
-  combined APPROVE 2026-12-06), but **no merge authorization has been supplied**
-  — merge to `main` requires explicit owner sign-off (AGENTS §5.5). M04 remains
-  paused (next NOT STARTED unit; owner runs one chat per unit).
+- **Merged to `main` (2026-12-06) with explicit owner authorization** — PR merge
+  commit on `main` ships the review-approved M01 + M03 DONE state. M02 gates green,
+  its Step-8 re-review prompt delivered in chat (AGENTS §5.8). Next: record the M02
+  verdict, then M04 (next NOT STARTED unit; one chat per unit).
 - **M01 audit note (2026-11-29):** the initial survey was truncated by the Drive reader
   (middle of large files omitted), so tier-1 tags skewed to JEE-2026. A full-corpus audit
   (JEE 2019–2026 = 122 M01, JELET = 35, WBJEE = 6) found 14 additional value-computable
