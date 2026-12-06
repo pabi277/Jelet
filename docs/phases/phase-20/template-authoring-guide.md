@@ -208,6 +208,24 @@ A draw that makes the question trivial must be rejected (`raise AssertionError(.
 Also check the distractor list actually produces distinct values: a "sign-error"
 variant that always equals `-ans` silently forces the `ans±1` fallback every time.
 
+Lessons from the M01 pre-merge reviews:
+
+- **An operation that does nothing (whole matrix).** A symmetric `A` (or symmetric `AB`)
+  makes `A^T = A`, so "forgot to transpose" gives the key. Reject `b = c` /
+  `(AB)_{12} = (AB)_{21}`.
+- **Duplicate problems that the exact-stem dedup misses.** `bank_builder` removes
+  exact-duplicate stems only. Two draws that differ only in an *inactive* number (the
+  off-diagonal of a triangular determinant, the off-diagonal of a trace question), or
+  that are mirror images (x↔y, transposes, `d₁↔d₃`), are the same problem. Either
+  canonicalise the draw (e.g. `x ≤ y`) or return an optional `"dedup_key"` from `make()`
+  that holds the active parameters: `bank_builder` then rejects a second draw with the
+  same `(template, dedup_key)`. Templates without the field behave exactly as before.
+- **No blind `ans±1` fallback.** Build options with
+  `[ans] + _distinct_wrong(ans, [slip₁, slip₂, …])` (see `units/M01.py`). It keeps the
+  modelled slips in order and fills the gap with near-miss values only when slips
+  coincide. Pass `positive=True` when the answer can only be positive (counts, `|α|`,
+  powers of `|A|`), so an impossible `0` or a negative value is never offered.
+
 ### 4B. Solutions must show the working
 
 Students read the solution to learn the method. Every `steps[].bodyLatex` must show the

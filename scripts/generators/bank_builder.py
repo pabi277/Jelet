@@ -120,6 +120,7 @@ def build_unit(unit_id: str):
     entries = unit_classes(unit_id)
     questions, solutions = [], {}
     seen_stems = set()
+    seen_keys = set()
     seed_offset = SEED_BASE + UNITS_ORDER.index(unit_id) * 1000
     seq = 0
     for ci, (cls, tpl) in enumerate(entries):
@@ -134,6 +135,12 @@ def build_unit(unit_id: str):
                     cand = _make_with_seed(cls, seed + attempt)
                     if cand["stem"] in seen_stems:
                         continue  # duplicate stem -> try next seed
+                    # optional semantic key: a generator may declare two draws that differ
+                    # only in inactive numbers to be the same problem (Phase 20, opt-in;
+                    # templates without it dedup on the exact stem as before)
+                    dkey = cand.get("dedup_key")
+                    if dkey is not None and (tpl, dkey) in seen_keys:
+                        continue
                     q = cand
                     used_seed = seed + attempt
                     break
@@ -143,6 +150,8 @@ def build_unit(unit_id: str):
                 # parameter pool exhausted for this template; stop adding from it
                 break
             seen_stems.add(q["stem"])
+            if q.get("dedup_key") is not None:
+                seen_keys.add((tpl, q["dedup_key"]))
             seq += 1
             qid = f"unlim-{unit_id}-q{seq:03d}"
             question = {

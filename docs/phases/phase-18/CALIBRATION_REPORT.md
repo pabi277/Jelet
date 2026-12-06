@@ -206,7 +206,7 @@ produce, not a proven upper or lower bound on its true parameter space.
 
 | Unit | Shipped bank | Sampled distinct items (seeds 0–49) | Sample ≥ shipped? |
 |:-----|------------:|---------------------------------:|:------------------:|
-| M01 | 172 | 1,108 | ✅ |
+| M01 | 172 | 1,084 | ✅ |
 | M02 | 40 | 157 | ✅ |
 | M03 | 40 | 78 | ✅ |
 | M04 | 40 | 111 | ✅ |
@@ -248,13 +248,13 @@ produce, not a proven upper or lower bound on its true parameter space.
 | E06 | 40 | 50 | ✅ |
 | E07 | 40 | 127 | ✅ |
 | E08 | 44 | 44 | ✅ |
-| **Total** | **1,816** | **4,030** | |
+| **Total** | **1,816** | **4,006** | |
 
 **Limitations:** the sample covers only seeds 0–49 per generator class. The
 true number of producible distinct items is **at least** this sample and
 **likely larger** — the sampled count grows with the seed range. Computed
-in this run: `M01` yields **1,108** distinct keys at
-50 seeds but **3,177** at 200 seeds (same unit, same
+in this run: `M01` yields **1,084** distinct keys at
+50 seeds but **3,162** at 200 seeds (same unit, same
 counting method). The sample is a lower-bound-style estimate of generator
 depth; it is **not** an upper bound, and it is not a proof of any capacity
 claim.

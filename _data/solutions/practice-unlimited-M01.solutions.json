@@ -1037,13 +1037,13 @@
         {
           "stepNumber": 1,
           "title": "Swap the indices",
-          "bodyLatex": "$(A^T)_{2,1} = A_{1,2} = 1$."
+          "bodyLatex": "$A^T = \\begin{pmatrix} 4 & 1 \\\\ 3 & 5 \\end{pmatrix}$, so $(A^T)_{1,2} = A_{2,1} = 1$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: (A^T)[2,1] = 1."
+        "note": "sympy: (A^T)[1,2] = 1."
       }
     },
     "unlim-M01-q066": {
@@ -1052,7 +1052,7 @@
         {
           "stepNumber": 1,
           "title": "Swap the indices",
-          "bodyLatex": "$(A^T)_{2,1} = A_{1,2} = 3$."
+          "bodyLatex": "$A^T = \\begin{pmatrix} 4 & 1 \\\\ 3 & 3 \\end{pmatrix}$, so $(A^T)_{2,1} = A_{1,2} = 3$."
         }
       ],
       "verification": {
@@ -1067,7 +1067,7 @@
         {
           "stepNumber": 1,
           "title": "Swap the indices",
-          "bodyLatex": "$(A^T)_{2,1} = A_{1,2} = 2$."
+          "bodyLatex": "$A^T = \\begin{pmatrix} 3 & 1 \\\\ 2 & 3 \\end{pmatrix}$, so $(A^T)_{2,1} = A_{1,2} = 2$."
         }
       ],
       "verification": {
@@ -1082,7 +1082,7 @@
         {
           "stepNumber": 1,
           "title": "Swap the indices",
-          "bodyLatex": "$(A^T)_{1,2} = A_{2,1} = 1$."
+          "bodyLatex": "$A^T = \\begin{pmatrix} 2 & 1 \\\\ 2 & 4 \\end{pmatrix}$, so $(A^T)_{1,2} = A_{2,1} = 1$."
         }
       ],
       "verification": {
@@ -1142,13 +1142,13 @@
         {
           "stepNumber": 1,
           "title": "Sum the diagonal",
-          "bodyLatex": "$\\operatorname{tr}(A) = 2 + 3 = 5$."
+          "bodyLatex": "$\\operatorname{tr}(A) = 4 + 4 = 8$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: tr(A) = a+d = 5."
+        "note": "sympy: tr(A) = a+d = 8."
       }
     },
     "unlim-M01-q073": {
@@ -1172,13 +1172,13 @@
         {
           "stepNumber": 1,
           "title": "Cofactor expansion along row 1",
-          "bodyLatex": "$\\det A = 2(3 \\cdot 1 - 2 \\cdot 3) - 2(2 \\cdot 1 - 2 \\cdot 2) + 1(2 \\cdot 3 - 3 \\cdot 2) = 2 \\cdot \\left(-3\\right) - 2 \\cdot \\left(-2\\right) + 1 \\cdot 0 = -2$."
+          "bodyLatex": "$\\det A = 2(1 \\cdot 3 - 2 \\cdot 1) - 1(2 \\cdot 3 - 2 \\cdot 1) + 2(2 \\cdot 1 - 1 \\cdot 1) = 2 \\cdot 1 - 1 \\cdot 4 + 2 \\cdot 1 = 0$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: det of the given 3x3 matrix = -2."
+        "note": "sympy: det of the given 3x3 matrix = 0."
       }
     },
     "unlim-M01-q075": {
@@ -1437,13 +1437,13 @@
         {
           "stepNumber": 1,
           "title": "Transpose the product",
-          "bodyLatex": "$AB = \\begin{pmatrix} 3 & 6 \\\\ 6 & 12 \\end{pmatrix}$, and $(AB)^T_{1,2} = (AB)_{2,1} = 6$."
+          "bodyLatex": "$AB = \\begin{pmatrix} 8 & 7 \\\\ 10 & 14 \\end{pmatrix}$, and $(AB)^T_{2,1} = (AB)_{1,2} = 7$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: (AB)^T[1,2] = 6."
+        "note": "sympy: (AB)^T[2,1] = 7."
       }
     },
     "unlim-M01-q090": {
@@ -1857,13 +1857,13 @@
         {
           "stepNumber": 1,
           "title": "Product of diagonal entries",
-          "bodyLatex": "$|A| = d_1 \\cdot \\alpha \\cdot d_3$, so $|A| = \\pm\\sqrt{16} = \\pm 4$ and $|\\alpha| = \\dfrac{4}{2 \\cdot 2} = 1$."
+          "bodyLatex": "$|A| = d_1 \\cdot \\alpha \\cdot d_3$, so $|A| = \\pm\\sqrt{144} = \\pm 12$ and $|\\alpha| = \\dfrac{12}{3 \\cdot 2} = 2$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: |alpha| = sqrt(k)/(d1*d3) = 1."
+        "note": "sympy: |alpha| = sqrt(k)/(d1*d3) = 2."
       }
     },
     "unlim-M01-q118": {
@@ -1872,13 +1872,13 @@
         {
           "stepNumber": 1,
           "title": "Product of diagonal entries",
-          "bodyLatex": "$|A| = d_1 \\cdot \\alpha \\cdot d_3$, so $|A| = \\pm\\sqrt{16} = \\pm 4$ and $|\\alpha| = \\dfrac{4}{2 \\cdot 2} = 1$."
+          "bodyLatex": "$|A| = d_1 \\cdot \\alpha \\cdot d_3$, so $|A| = \\pm\\sqrt{324} = \\pm 18$ and $|\\alpha| = \\dfrac{18}{2 \\cdot 3} = 3$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: |alpha| = sqrt(k)/(d1*d3) = 1."
+        "note": "sympy: |alpha| = sqrt(k)/(d1*d3) = 3."
       }
     },
     "unlim-M01-q119": {
@@ -1887,7 +1887,7 @@
         {
           "stepNumber": 1,
           "title": "Product of diagonal entries",
-          "bodyLatex": "$|A| = d_1 \\cdot \\alpha \\cdot d_3$, so $|A| = \\pm\\sqrt{324} = \\pm 18$ and $|\\alpha| = \\dfrac{18}{3 \\cdot 3} = 2$."
+          "bodyLatex": "$|A| = d_1 \\cdot \\alpha \\cdot d_3$, so $|A| = \\pm\\sqrt{256} = \\pm 16$ and $|\\alpha| = \\dfrac{16}{4 \\cdot 2} = 2$."
         }
       ],
       "verification": {
@@ -1902,13 +1902,13 @@
         {
           "stepNumber": 1,
           "title": "Product of diagonal entries",
-          "bodyLatex": "$|A| = d_1 \\cdot \\alpha \\cdot d_3$, so $|A| = \\pm\\sqrt{324} = \\pm 18$ and $|\\alpha| = \\dfrac{18}{3 \\cdot 2} = 3$."
+          "bodyLatex": "$|A| = d_1 \\cdot \\alpha \\cdot d_3$, so $|A| = \\pm\\sqrt{576} = \\pm 24$ and $|\\alpha| = \\dfrac{24}{4 \\cdot 3} = 2$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: |alpha| = sqrt(k)/(d1*d3) = 3."
+        "note": "sympy: |alpha| = sqrt(k)/(d1*d3) = 2."
       }
     },
     "unlim-M01-q121": {
@@ -2017,7 +2017,7 @@
         {
           "stepNumber": 1,
           "title": "Count the multiplications",
-          "bodyLatex": "$m \\times p$ entries $\\times$ $n$ multiplications each $= 27$."
+          "bodyLatex": "$AB$ is $3 \\times 3$, so it has $3 \\cdot 3 = 9$ entries; each entry is a row-column dot product of length $3$, needing $3$ multiplications. Total $= 9 \\cdot 3 = 27$."
         }
       ],
       "verification": {
@@ -2032,7 +2032,7 @@
         {
           "stepNumber": 1,
           "title": "Count the multiplications",
-          "bodyLatex": "$m \\times p$ entries $\\times$ $n$ multiplications each $= 18$."
+          "bodyLatex": "$AB$ is $3 \\times 2$, so it has $3 \\cdot 2 = 6$ entries; each entry is a row-column dot product of length $3$, needing $3$ multiplications. Total $= 6 \\cdot 3 = 18$."
         }
       ],
       "verification": {
@@ -2047,7 +2047,7 @@
         {
           "stepNumber": 1,
           "title": "Count the multiplications",
-          "bodyLatex": "$m \\times p$ entries $\\times$ $n$ multiplications each $= 18$."
+          "bodyLatex": "$AB$ is $3 \\times 3$, so it has $3 \\cdot 3 = 9$ entries; each entry is a row-column dot product of length $2$, needing $2$ multiplications. Total $= 9 \\cdot 2 = 18$."
         }
       ],
       "verification": {
@@ -2062,7 +2062,7 @@
         {
           "stepNumber": 1,
           "title": "Count the multiplications",
-          "bodyLatex": "$m \\times p$ entries $\\times$ $n$ multiplications each $= 24$."
+          "bodyLatex": "$AB$ is $2 \\times 3$, so it has $2 \\cdot 3 = 6$ entries; each entry is a row-column dot product of length $4$, needing $4$ multiplications. Total $= 6 \\cdot 4 = 24$."
         }
       ],
       "verification": {
@@ -2757,23 +2757,23 @@
         {
           "stepNumber": 1,
           "title": "Scale inside the adjugate",
-          "bodyLatex": "$|mA| = m^n|A| = 3^{3} \\cdot 3 = 81$."
+          "bodyLatex": "$|mA| = m^n|A| = 2^{2} \\cdot 3 = 12$."
         },
         {
           "stepNumber": 2,
           "title": "Determinant of the adjugate",
-          "bodyLatex": "$\\left|\\operatorname{adj}(mA)\\right| = |mA|^{n-1} = 81^{2} = 6561$."
+          "bodyLatex": "$\\left|\\operatorname{adj}(mA)\\right| = |mA|^{n-1} = 12^{1} = 12$."
         },
         {
           "stepNumber": 3,
           "title": "Scale outside",
-          "bodyLatex": "$\\left|k\\,\\operatorname{adj}(mA)\\right| = k^n\\left|\\operatorname{adj}(mA)\\right| = 3^{3} \\cdot 6561 = 177147$."
+          "bodyLatex": "$\\left|k\\,\\operatorname{adj}(mA)\\right| = k^n\\left|\\operatorname{adj}(mA)\\right| = 2^{2} \\cdot 12 = 48$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: k^n * (m^n |A|)^(n-1) = 177147."
+        "note": "sympy: k^n * (m^n |A|)^(n-1) = 48."
       }
     },
     "unlim-M01-q166": {
@@ -2832,23 +2832,23 @@
         {
           "stepNumber": 1,
           "title": "Scale inside the adjugate",
-          "bodyLatex": "$|mA| = m^n|A| = 3^{2} \\cdot 2 = 18$."
+          "bodyLatex": "$|mA| = m^n|A| = 2^{2} \\cdot 1 = 4$."
         },
         {
           "stepNumber": 2,
           "title": "Determinant of the adjugate",
-          "bodyLatex": "$\\left|\\operatorname{adj}(mA)\\right| = |mA|^{n-1} = 18^{1} = 18$."
+          "bodyLatex": "$\\left|\\operatorname{adj}(mA)\\right| = |mA|^{n-1} = 4^{1} = 4$."
         },
         {
           "stepNumber": 3,
           "title": "Scale outside",
-          "bodyLatex": "$\\left|k\\,\\operatorname{adj}(mA)\\right| = k^n\\left|\\operatorname{adj}(mA)\\right| = 2^{2} \\cdot 18 = 72$."
+          "bodyLatex": "$\\left|k\\,\\operatorname{adj}(mA)\\right| = k^n\\left|\\operatorname{adj}(mA)\\right| = 2^{2} \\cdot 4 = 16$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: k^n * (m^n |A|)^(n-1) = 72."
+        "note": "sympy: k^n * (m^n |A|)^(n-1) = 16."
       }
     },
     "unlim-M01-q169": {

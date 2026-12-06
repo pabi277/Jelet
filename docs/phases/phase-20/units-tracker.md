@@ -17,7 +17,8 @@
 |:-------|:--------|
 | **NOT STARTED** | Baseline recorded; no Phase 20 work done yet. |
 | **IN PROGRESS** | Survey done, templates authored/registered; gates being run. Not commit-ready. |
-| **DONE** | Full workflow passed; committed; tracker updated. |
+| **GATES GREEN — Step 8 re-review pending** | Committed; all gates green; waiting for the per-unit reviewer `APPROVE` (Step 8). Not counted as DONE. |
+| **DONE** | Full workflow passed; committed; Step 8 reviewer `APPROVE` recorded; tracker updated. |
 | **NO-OP** | Survey found zero new types (scope fully covered by existing templates); recorded and committed. |
 
 ## Baseline (verified at Phase 20 start)

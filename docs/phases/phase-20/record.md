@@ -330,6 +330,80 @@ PYQ overlap ≤ 26.7 %, and a clean merge-tree. Each finding and how it was reso
   - practice matrix: ✅ 15/15
   - node tests: ✅ 271/271, 0 skipped. Harness counts updated: 1,796 → 1,816; M01 152 → 172
   - A5 near-duplicates (new vs base): none · A7 LaTeX lint: clean · A8 originality against the in-repo JELET 2022–25 papers: no high-overlap items
-- **Reviewer gate (Step 8) on this remediation commit: PENDING.** Run `reviewer-prompt.md`
-  and then `pre-merge-reviewer-prompt.md`, and record both verdicts here. Owner sign-off
-  is still needed before any PR.
+- **Reviewer gate (Step 8) on this remediation commit:** superseded. The second pre-merge
+  review of `0f46168` (below) returned `CHANGES REQUIRED`.
+
+#### M01 — pre-merge round 2 (2026-12-06, on branch `arena/210c4f6d-jelet`)
+
+The second pre-merge review, of HEAD `0f46168`, returned **`CHANGES REQUIRED`**. It passed
+P3, C1–C5, and C8–C13: 9/9 gates; an independent SymPy check found 132/132 new keys correct
+with no second correct option; A8 against all 12 Drive PYQ files gave max 27.8 % overlap;
+the merge-tree is clean.
+
+- **MAJOR 1 (P1/P2) — Step 8 still PENDING; M01 not DONE.** **Open by design.** A
+  per-unit `APPROVE` cannot be self-issued. The tracker keeps M01 at `GATES GREEN — Step 8
+  re-review pending` until a reviewer approves this commit; the status is now defined in
+  the tracker legend.
+- **MAJOR 2 (C6) — transpose no-ops (q065, q067, q089).** **Fixed:**
+  `matrix_transpose_entry` rejects `b = c`, and `matrix_transpose_product_entry` rejects
+  symmetric `AB`. The solution now prints `A^T`. Distractors are: forgot to transpose,
+  sign error, a diagonal entry read by mistake, and `BA` used instead of `AB`.
+- **MAJOR 3 (C7/C6) — q117/q118 near-duplicate and an impossible `0` option in
+  `matrix_tri_det_param`.** **Fixed:**
+  - the template rejects `d₁ = d₃`, which made two slips coincide;
+  - it returns `dedup_key = (min(d₁,d₃), max(d₁,d₃), α)`, so draws differing only in the
+    inactive off-diagonal entries, or by `d₁↔d₃`, count as one problem;
+  - distractors use `positive=True`.
+- **Systemic follow-up to MAJOR 2/3 (found by my own sweep of all 132 new items):**
+  - **Fallback options:** 37 items in 17 templates used the blind `[ans, ans+1, ans-1,
+    ans+2]` fallback. Every new template except `matrix_rank` (whose option set is the full answer space {0,1,2,3}) now builds options with
+    `[ans] + _distinct_wrong(ans, slips)`, which pads only when the modelled slips
+    coincide. Templates whose answers can only be positive pass `positive=True`. Extra
+    modelled slips were added:
+    - `BA` and `AB^T` for `matrix_product_3x3_entry`;
+    - `|adj A| = |A|` for `matrix_adj_param`;
+    - `tr(Aⁿ⁻¹)` and `n·tr A` for `matrix_trace_power`;
+    - `ad` for `matrix_cayley_hamilton_k`;
+    - `a+b` and `det A` for `matrix_trace`;
+    - `x+y` and `xy` for `matrix_product_identity_t`;
+    - a minus put on the last cofactor for `matrix_det_3x3`.
+
+    After the rebuild, 1 item (q123) has an option set equal to {ans−1, ans, ans+1, ans+2}. There the
+    modelled slips (−k, k±1) produce it by coincidence; no padding is used.
+  - **Identical solutions:** three groups had byte-identical solution text: q065/q067/q068
+    (transpose), q070/q072 (`matrix_trace` with the same `a, d`), and q126/q127. After the
+    fixes there are none:
+    - `matrix_trace` returns `dedup_key = (a, d)`;
+    - `matrix_transpose_entry` returns (position, key, option set);
+    - `matrix_mul_ops` now shows `m·p` entries × `n` multiplications with the numbers.
+- **Tooling:** `bank_builder.py` honours an optional `dedup_key` in a generator's output.
+  It is opt-in: only the 3 M01 templates above set it, and every other unit's bank is
+  byte-identical after the rebuild. `template-authoring-guide.md` §4A documents both the
+  `dedup_key` field and `_distinct_wrong`.
+- **MINOR 4 — scaffolding parameters in stems.** Still deferred (see round 1, MINOR 7).
+- **MINOR 5 — undefined `A`.** **Fixed:** `matrix_rank` and `matrix_det_3x3` stems now
+  read `For the matrix $A = …$`.
+- **MINOR 6 — commit subject style.** This round's commits use `Phase 20 · M01 — …`.
+- **MINOR 7 — stale docstring and legend.** **Fixed:** the `M01.py` docstring now says
+  33 templates (25 PYQ-backed + 8 canonical). The `units-tracker.md` legend defines
+  `GATES GREEN — Step 8 re-review pending`.
+- **OWNER 1 — `A^{-1}` exception.** The owner chose "fix" directly in this working session
+  (agent `ask_user` prompt, 2026-12-06). The reviewer asks for written confirmation
+  because the commit is agent-co-authored, so the owner should restate it in the PR
+  description or a comment. The A2 diff is still exactly `A^-1 → A^{-1}` in the
+  `stemLatex` of q021–030 (script-checked against `a08903e`).
+- **Counts unchanged:** 37 templates, 172 M01 questions, 203 / 1,816 repo-wide, M01
+  maxTwelfths 2,064.
+- **Gates (this tree):**
+  - verify_bank `--all`: ✅ 42 files, 1,816 questions, 0 failures
+  - render_check: ✅ 1,816 questions, 0 failures
+  - calibration `--check`: ✅ in sync after regeneration (M01 sampled capacity 1,108 → 1,084 after the new rejections; total 4,030 → 4,006)
+  - verify_corpus: ✅ 400/400 · verify_solutions_sympy: ✅ 400/400
+  - check_tokens_and_links: ✅ 0 issues (605 files) · bump_version `--check`: ✅
+  - practice matrix: ✅ 15/15 on two consecutive runs. The first run after a fresh Chromium install in a new sandbox reported a failure; it did not reproduce. The app code (`assets/`) is unchanged in this round.
+  - node tests: ✅ 271/271, 0 skipped
+  - A2: only the 10 owner-approved `A^{-1}` stems differ · A5 near-duplicates: none · A7 LaTeX lint: clean · A8 (in-repo JELET papers): no high-overlap items
+  - Own sweep across the 132 new items: 0 identical-solution groups, 0 non-positive options in positive-answer templates, 0 symmetric transpose draws
+- **Reviewer gate (Step 8) on this commit: PENDING.** Run `reviewer-prompt.md`, then
+  `pre-merge-reviewer-prompt.md`, and record both verdicts here. The owner's written
+  confirmation of OWNER 1 and final sign-off are still required before any PR.

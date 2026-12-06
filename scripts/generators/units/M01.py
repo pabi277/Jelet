@@ -1,8 +1,8 @@
 """M01 · Matrices up to Order 3 — SymPy-verified procedural generators.
 
 Phase 15 templates (frozen, 10 questions each): 2x2 determinant, a product entry, an
-inverse element, and an adjugate element. Phase 20 appends 28 templates (4 questions
-each): 20 PYQ-backed types (JEE 2019-2026, JELET, WBJEE) and 8 canonical gap-fill
+inverse element, and an adjugate element. Phase 20 appends 33 templates (4 questions
+each): 25 PYQ-backed types (JEE 2019-2026, JELET, WBJEE) and 8 canonical gap-fill
 types — see docs/phases/phase-20/record.md for the tier-tagged inventory.
 All values are rendered through sympy; parameters are listed in the stem in a
 canonical ``$a=3$`` form (entry positions as ``the $(r,c)$ element``) so verify_bank
@@ -230,9 +230,7 @@ class M01AdjugateDet(BaseGenerator):
         d = sp.Integer(rng.choice([2, 3, 4, 5]))       # |A|
         n = sp.Integer(rng.choice([2, 3]))             # order of A
         ans = sp.simplify(d ** (n - 1))               # |adj A| = |A|^(n-1)
-        values = [ans, d ** n, d ** (n + 1), 2 * ans]
-        if len({sp.simplify(v) for v in values}) < 4:
-            values = [ans, ans + 1, ans - 1, ans + 2]
+        values = [ans] + _distinct_wrong(ans, [d ** n, d ** (n + 1), 2 * ans], positive=True)
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
@@ -259,9 +257,7 @@ class M01DoubleAdjugateDet(BaseGenerator):
     def make(self, rng: SeededRNG):
         d = sp.Integer(rng.choice([2, 3, 4, 5]))       # |A|, A of order 3
         ans = sp.simplify(d ** 4)                     # |adj(adj A)| = |A|^((n-1)^2), n=3
-        values = [ans, d ** 3, d ** 2, d ** 5]
-        if len({sp.simplify(v) for v in values}) < 4:
-            values = [ans, ans + 1, ans - 1, ans + 2]
+        values = [ans] + _distinct_wrong(ans, [d ** 3, d ** 2, d ** 5], positive=True)
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
@@ -323,7 +319,7 @@ class M01Rank(BaseGenerator):
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
-                f"For the matrix $\\begin{{pmatrix}} {a} & {b} & {c} \\\\ "
+                f"For the matrix $A = \\begin{{pmatrix}} {a} & {b} & {c} \\\\ "
                 f"{d} & {e} & {f} \\\\ {g} & {h} & {i} \\end{{pmatrix}}$ with "
                 f"$a={a}$, $b={b}$, $c={c}$, $d={d}$, $e={e}$, $f={f}$, "
                 f"$g={g}$, $h={h}$, $i={i}$, the rank of the matrix is"
@@ -362,9 +358,7 @@ class M01EquationSolve(BaseGenerator):
         B = sp.simplify(A * sp.Matrix([x1, x2]))
         b1, b2 = B[0, 0], B[1, 0]
         ans = sp.simplify(x1 + x2)
-        values = [ans, x1, x2, sp.simplify(x1 - x2)]
-        if len({sp.simplify(v) for v in values}) < 4:
-            values = [ans, ans + 1, ans - 1, ans + 2]
+        values = [ans] + _distinct_wrong(ans, [x1, x2, sp.simplify(x1 - x2)])
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
@@ -404,9 +398,7 @@ class M01CayleyHamiltonK(BaseGenerator):
             b, c = c, b
         tr = sp.simplify(a + d)
         k = sp.simplify(a * d - b * c)               # Cayley-Hamilton constant
-        values = [k, tr, -k, sp.simplify(a * d + b * c)]
-        if len({sp.simplify(v) for v in values}) < 4:
-            values = [k, k + 1, k - 1, k + 2]
+        values = [k] + _distinct_wrong(k, [tr, -k, a * d + b * c, a * d])
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
@@ -455,8 +447,7 @@ class M01ProductIdentityT(BaseGenerator):
         values = [t, sp.simplify((x - y) / (1 + x * y)),
                   sp.simplify((x + y) / (1 - x * y)),
                   sp.simplify((x - y) / (1 - x * y))]
-        if len({sp.simplify(v) for v in values}) < 4:
-            values = [t, t + 1, t - 1, t + 2]
+        values = [t] + _distinct_wrong(t, values[1:] + [x + y, x * y])
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
@@ -491,14 +482,16 @@ class M01TransposeEntry(BaseGenerator):
         d = sp.Integer(rng.choice([3, 4, 5]))
         r = sp.Integer(rng.choice([1, 2]))
         col = sp.Integer(3 - r)          # off-diagonal: a diagonal entry is unchanged by T
+        if b == c:
+            raise AssertionError("transpose entry: symmetric A (transpose is a no-op)")
         A = _mat2(a, b, c, d)
         ans = sp.simplify(A.T[r - 1, col - 1])       # (A^T)[r,col] = A[col,r]
-        values = [ans, sp.simplify(A[r - 1, col - 1]),
-                  sp.simplify(ans + 1), sp.simplify(-ans)]
-        if len({sp.simplify(v) for v in values}) < 4:
-            values = [ans, ans + 1, ans - 1, ans + 2]
+        # slips: forgot to transpose, sign error, read a diagonal entry, off by one
+        values = [ans] + _distinct_wrong(ans, [A[r - 1, col - 1], -ans, A[r - 1, r - 1],
+                                               A[col - 1, col - 1], ans + 1])
         options, correct = build_options(rng, values, [0])
         return {
+            "dedup_key": f"{r},{col}|{ans}|{sorted(str(v) for v in values)}",
             "stem": (
                 f"For $A=\\begin{{pmatrix}} {a} & {b} \\\\ {c} & {d} \\end{{pmatrix}}$ with "
                 f"$a={a}$, $b={b}$, $c={c}$, $d={d}$, "
@@ -510,7 +503,7 @@ class M01TransposeEntry(BaseGenerator):
                 "conceptSummary": "The transpose swaps rows and columns: $(A^T)_{ij} = A_{ji}$.",
                 "steps": [
                     {"stepNumber": 1, "title": "Swap the indices",
-                     "bodyLatex": f"$(A^T)_{{{r},{col}}} = A_{{{col},{r}}} = {latex_expr(ans)}$."},
+                     "bodyLatex": f"$A^T = {_pm(A.T)}$, so $(A^T)_{{{r},{col}}} = A_{{{col},{r}}} = {latex_expr(ans)}$."},
                 ],
                 "verification_note": f"sympy: (A^T)[{r},{col}] = {ans}.",
             },
@@ -531,10 +524,10 @@ class M01Trace(BaseGenerator):
         tr = sp.simplify(a + d)
         values = [tr, sp.simplify(b + c), sp.simplify(a * d),
                   sp.simplify(a + b + c + d)]
-        if len({sp.simplify(v) for v in values}) < 4:
-            values = [tr, tr + 1, tr - 1, tr + 2]
+        values = [tr] + _distinct_wrong(tr, values[1:] + [a + b, a * d - b * c])
         options, correct = build_options(rng, values, [0])
         return {
+            "dedup_key": f"{min(a, d)},{max(a, d)}",
             "stem": (
                 f"For $A=\\begin{{pmatrix}} {a} & {b} \\\\ {c} & {d} \\end{{pmatrix}}$ with "
                 f"$a={a}$, $b={b}$, $c={c}$, $d={d}$, the trace of $A$ is"
@@ -563,13 +556,13 @@ class M01Det3x3(BaseGenerator):
         det = sp.simplify(M.det())
         m1, m2, m3 = _row1_minors(M)
         det_slip = sp.simplify(a * m1 + b * m2 + c * m3)   # forgot the (-) on the middle cofactor
-        values = [det, -det, det_slip, sp.simplify(det + 1)]
-        if len({sp.simplify(v) for v in values}) < 4:
-            values = [det, -det, det + 1, det - 1]
+        # slips: overall sign, minus dropped on the middle cofactor, minus put on the last one
+        values = [det] + _distinct_wrong(det, [-det, det_slip, a * m1 - b * m2 - c * m3,
+                                               det + 1])
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
-                f"For the matrix $\\begin{{pmatrix}} {a} & {b} & {c} \\\\ "
+                f"For the matrix $A = \\begin{{pmatrix}} {a} & {b} & {c} \\\\ "
                 f"{d} & {e} & {f} \\\\ {g} & {h} & {i} \\end{{pmatrix}}$ with "
                 f"$a={a}$, $b={b}$, $c={c}$, $d={d}$, $e={e}$, $f={f}$, "
                 f"$g={g}$, $h={h}$, $i={i}$, the determinant is"
@@ -601,9 +594,11 @@ class M01Product3x3Entry(BaseGenerator):
         wrong_col = sp.Integer((col % 3) + 1)
         wrong1 = sp.simplify(P[r - 1, wrong_col - 1])
         wrong2 = sp.simplify(P[col - 1, r - 1])
-        values = [ans, wrong1, wrong2, sp.simplify(ans + 1)]
-        if len({sp.simplify(v) for v in values}) < 4:
-            values = [ans, ans + 1, ans - 1, ans + 2]
+        BA = sp.simplify(B * A)
+        ABt = sp.simplify(A * B.T)
+        # slips: wrong column, transposed position, multiplied in the order BA, row·row
+        values = [ans] + _distinct_wrong(ans, [wrong1, wrong2, BA[r - 1, col - 1],
+                                               ABt[r - 1, col - 1], ans + 1])
         a, b, c = A[0, 0], A[0, 1], A[0, 2]
         d, e, f = A[1, 0], A[1, 1], A[1, 2]
         g, h, i = A[2, 0], A[2, 1], A[2, 2]
@@ -647,9 +642,7 @@ class M01Adjugate3x3Entry(BaseGenerator):
         ans = sp.simplify(adj[r - 1, col - 1])
         cof = sp.simplify((-1) ** (r + col) * M.minor_submatrix(r - 1, col - 1).det())
         minor = sp.simplify(M.minor_submatrix(r - 1, col - 1).det())
-        values = [ans, cof, minor, sp.simplify(-ans)]
-        if len({sp.simplify(v) for v in values}) < 4:
-            values = [ans, ans + 1, ans - 1, ans + 2]
+        values = [ans] + _distinct_wrong(ans, [cof, minor, sp.simplify(-ans)])
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
@@ -688,11 +681,9 @@ class M01Inverse3x3Entry(BaseGenerator):
         col = sp.Integer(rng.choice([1, 2, 3]))
         ans = sp.simplify(inv[r - 1, col - 1])
         adj = sp.simplify(M.adjugate())
-        values = [ans, sp.simplify(adj[r - 1, col - 1]),
+        values = [ans] + _distinct_wrong(ans, [sp.simplify(adj[r - 1, col - 1]),
                   sp.simplify(adj[col - 1, r - 1] / det),
-                  sp.simplify(1 / det)]
-        if len({sp.simplify(v) for v in values}) < 4:
-            values = [ans, ans + 1, ans - 1, ans + 2]
+                  sp.simplify(1 / det)])
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
@@ -737,11 +728,14 @@ class M01TransposeProductEntry(BaseGenerator):
         P = sp.simplify(A * B)
         r = sp.Integer(rng.choice([1, 2]))
         col = sp.Integer(3 - r)          # off-diagonal: (AB)^T and AB share their diagonal
+        if P[0, 1] == P[1, 0]:
+            raise AssertionError("transpose product: symmetric AB (transpose is a no-op)")
         ans = sp.simplify(P.T[r - 1, col - 1])       # (AB)^T[r,col] = (AB)[col,r]
-        values = [ans, sp.simplify(P[r - 1, col - 1]),
-                  sp.simplify(P[r - 1, r - 1]), sp.simplify(ans + 1)]
-        if len({sp.simplify(v) for v in values}) < 4:
-            values = [ans, ans + 1, ans - 1, ans + 2]
+        BA = sp.simplify(B * A)
+        # slips: forgot to transpose, read a diagonal entry, used B^T A^T in the wrong order
+        values = [ans] + _distinct_wrong(ans, [P[r - 1, col - 1], P[r - 1, r - 1],
+                                               BA[r - 1, col - 1], P[col - 1, col - 1],
+                                               ans + 1])
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
@@ -777,10 +771,8 @@ class M01SquareEntry(BaseGenerator):
         r = sp.Integer(rng.choice([1, 2]))
         col = sp.Integer(rng.choice([1, 2]))
         ans = sp.simplify(S[r - 1, col - 1])
-        values = [ans, sp.simplify(A[r - 1, col - 1] ** 2),
-                  sp.simplify(S[col - 1, r - 1]), sp.simplify(ans + 1)]
-        if len({sp.simplify(v) for v in values}) < 4:
-            values = [ans, ans + 1, ans - 1, ans + 2]
+        values = [ans] + _distinct_wrong(ans, [sp.simplify(A[r - 1, col - 1] ** 2),
+                  sp.simplify(S[col - 1, r - 1]), sp.simplify(ans + 1)])
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
@@ -824,10 +816,8 @@ class M01SymSkewEntry(BaseGenerator):
         r = sp.Integer(rng.choice([1, 2]))
         col = sp.Integer(rng.choice([1, 2]))
         ans = sp.simplify(AB[r - 1, col - 1])
-        values = [ans, sp.simplify(-ans), sp.simplify(ans + 1),
-                  sp.simplify(A[r - 1, col - 1] * B[r - 1, col - 1])]
-        if len({sp.simplify(v) for v in values}) < 4:
-            values = [ans, ans + 1, ans - 1, ans + 2]
+        values = [ans] + _distinct_wrong(ans, [sp.simplify(-ans), sp.simplify(ans + 1),
+                  sp.simplify(A[r - 1, col - 1] * B[r - 1, col - 1])])
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
@@ -871,9 +861,7 @@ class M01OrthogonalParams(BaseGenerator):
     def make(self, rng: SeededRNG):
         a, b, c, d = rng.choice(self._POOL)
         ans = sp.simplify(d)
-        values = [ans, sp.simplify(-ans), sp.simplify(a * c / b), sp.simplify(a + b)]
-        if len({sp.simplify(v) for v in values}) < 4:
-            values = [ans, ans + 1, ans - 1, ans + 2]
+        values = [ans] + _distinct_wrong(ans, [sp.simplify(-ans), sp.simplify(a * c / b), sp.simplify(a + b)])
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
@@ -908,9 +896,7 @@ class M01PowerPolynomial(BaseGenerator):
         A = sp.Matrix([[1, b], [0, 1]])
         P = sp.simplify(A ** n)
         ans = sp.simplify(P[0, 1])
-        values = [ans, sp.simplify((n - 1) * b), sp.simplify(b ** n), sp.simplify(n + b)]
-        if len({sp.simplify(v) for v in values}) < 4:
-            values = [ans, ans + 1, ans - 1, ans + 2]
+        values = [ans] + _distinct_wrong(ans, [sp.simplify((n - 1) * b), sp.simplify(b ** n), sp.simplify(n + b)], positive=True)
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
@@ -946,10 +932,8 @@ class M01InverseLinear(BaseGenerator):
         alpha = sp.simplify((a + d) / det)
         beta = sp.simplify(-1 / det)
         ans = sp.simplify(4 * (alpha - beta))
-        values = [ans, sp.simplify(4 * (alpha + beta)), sp.simplify(alpha),
-                  sp.simplify(4 * beta)]
-        if len({sp.simplify(v) for v in values}) < 4:
-            values = [ans, ans + 1, ans - 1, ans + 2]
+        values = [ans] + _distinct_wrong(ans, [sp.simplify(4 * (alpha + beta)), sp.simplify(alpha),
+                  sp.simplify(4 * beta)])
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
@@ -983,9 +967,7 @@ class M01Eigen2x2(BaseGenerator):
         a, b = A[0, 0], A[0, 1]
         c, d = A[1, 0], A[1, 1]
         ans = sp.simplify(l1)                       # larger eigenvalue
-        values = [ans, sp.simplify(l2), sp.simplify(a + d), sp.simplify(a * d - b * c)]
-        if len({sp.simplify(v) for v in values}) < 4:
-            values = [ans, ans + 1, ans - 1, ans + 2]
+        values = [ans] + _distinct_wrong(ans, [sp.simplify(l2), sp.simplify(a + d), sp.simplify(a * d - b * c)])
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
@@ -1013,19 +995,20 @@ class M01TriDetParam(BaseGenerator):
         d1 = sp.Integer(rng.choice([2, 3, 4]))
         d3 = sp.Integer(rng.choice([2, 3]))
         alpha = sp.Integer(rng.choice([1, 2, 3]))
-        x = sp.Integer(rng.choice([1, 2]))
-        y = sp.Integer(rng.choice([1, 2]))
-        z = sp.Integer(rng.choice([1, 2]))
+        if d1 == d3:
+            raise AssertionError("tri det: d1 == d3 makes two slips coincide")
+        x = sp.Integer(rng.choice([1, 2, 3]))
+        y = sp.Integer(rng.choice([1, 2, 3]))
+        z = sp.Integer(rng.choice([1, 2, 3]))
         det = sp.simplify(d1 * alpha * d3)
         k = sp.simplify(det ** 2)                   # |A|^2
         ans = sp.simplify(sp.sqrt(k) / (d1 * d3))   # |alpha|
         # slips: forgetting the square root, or dividing by only one diagonal entry
-        values = [ans, sp.simplify(k / (d1 * d3)), sp.simplify(sp.sqrt(k) / d1),
-                  sp.simplify(sp.sqrt(k) / d3)]
-        if len({sp.simplify(v) for v in values}) < 4:
-            values = [ans, ans + 1, ans - 1, ans + 2]
+        values = [ans] + _distinct_wrong(ans, [k / (d1 * d3), sp.sqrt(k) / d1,
+                                               sp.sqrt(k) / d3, sp.sqrt(k)], positive=True)
         options, correct = build_options(rng, values, [0])
         return {
+            "dedup_key": f"{min(d1, d3)},{max(d1, d3)},{alpha}",
             "stem": (
                 f"For the matrix $A = \\begin{{pmatrix}} {d1} & {x} & {y} \\\\ 0 & \\alpha & {z} \\\\ "
                 f"0 & 0 & {d3} \\end{{pmatrix}}$ with $d_1={d1}$, $x={x}$, $y={y}$, $z={z}$, "
@@ -1076,9 +1059,10 @@ class M01AdjParam(BaseGenerator):
                    + " \\\\ ".join(" & ".join(latex_expr(cells[i][j]) for j in range(3) if j != col - 1)
                                     for i in range(3) if i != r - 1)
                    + " \\end{vmatrix}")
-        values = [ans, sp.simplify(-ans), sp.simplify(ans + 1), sp.simplify(ans - 1)]
-        if len({sp.simplify(v) for v in values}) < 4:
-            values = [ans, ans + 1, ans - 1, ans + 2]
+        # slips: used |adj A| = |A| (forgot the square), sign error, off by one
+        slip = (det - const) / coeff
+        cands = [slip] if slip.is_integer else []
+        values = [ans] + _distinct_wrong(ans, cands + [-ans, ans + 1, ans - 1])
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
@@ -1113,10 +1097,8 @@ class M01MulOps(BaseGenerator):
         n = sp.Integer(rng.choice([2, 3, 4]))
         p = sp.Integer(rng.choice([2, 3]))
         ans = sp.simplify(m * n * p)               # multiplications
-        values = [ans, sp.simplify(m * p * (n - 1)), sp.simplify(m * n),
-                  sp.simplify(n * p)]
-        if len({sp.simplify(v) for v in values}) < 4:
-            values = [ans, ans + 1, ans - 1, ans + 2]
+        values = [ans] + _distinct_wrong(ans, [sp.simplify(m * p * (n - 1)), sp.simplify(m * n),
+                  sp.simplify(n * p)], positive=True)
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
@@ -1130,7 +1112,7 @@ class M01MulOps(BaseGenerator):
                 "conceptSummary": "Each of the $m \\times p$ entries of $AB$ is a dot product of length $n$, requiring $n$ multiplications.",
                 "steps": [
                     {"stepNumber": 1, "title": "Count the multiplications",
-                     "bodyLatex": f"$m \\times p$ entries $\\times$ $n$ multiplications each $= {latex_expr(ans)}$."},
+                     "bodyLatex": f"$AB$ is ${m} \\times {p}$, so it has ${m} \\cdot {p} = {latex_expr(m * p)}$ entries; each entry is a row-column dot product of length ${n}$, needing ${n}$ multiplications. Total $= {latex_expr(m * p)} \\cdot {n} = {latex_expr(ans)}$."},
                 ],
                 "verification_note": f"sympy: m*n*p = {ans}.",
             },
@@ -1148,10 +1130,8 @@ class M01DetScalar(BaseGenerator):
         k = sp.Integer(rng.choice([2, 3, 4]))
         detM = sp.simplify(M.det())
         ans = sp.simplify(k ** 3 * detM)           # det(kA) = k^3 det(A) for 3x3
-        values = [ans, sp.simplify(k * detM), sp.simplify(k ** 2 * detM),
-                  sp.simplify(k ** 3 + detM)]
-        if len({sp.simplify(v) for v in values}) < 4:
-            values = [ans, ans + 1, ans - 1, ans + 2]
+        values = [ans] + _distinct_wrong(ans, [sp.simplify(k * detM), sp.simplify(k ** 2 * detM),
+                  sp.simplify(k ** 3 + detM)])
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
@@ -1196,8 +1176,7 @@ class M01TracePower(BaseGenerator):
             for m in range(2, int(n) + 1))
         values = [tr, sp.simplify((a + d) ** n), sp.simplify(tr + 1),
                   sp.simplify(a ** n + d ** n)]
-        if len({sp.simplify(v) for v in values}) < 4:
-            values = [tr, tr + 1, tr - 1, tr + 2]
+        values = [tr] + _distinct_wrong(tr, values[1:] + [traces[int(n) - 1], (a + d) * n])
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
@@ -1229,10 +1208,8 @@ class M01SymCount(BaseGenerator):
         n = sp.Integer(rng.choice([2, 3]))
         k = sp.Integer(rng.choice([2, 3, 4, 5]))
         ans = sp.simplify(k ** (n * (n + 1) // 2))   # symmetric: n(n+1)/2 free entries
-        values = [ans, sp.simplify(k ** (n * n)), sp.simplify(k ** n),
-                  sp.simplify(k ** (n * (n - 1) // 2))]
-        if len({sp.simplify(v) for v in values}) < 4:
-            values = [ans, ans + 1, ans - 1, ans + 2]
+        values = [ans] + _distinct_wrong(ans, [sp.simplify(k ** (n * n)), sp.simplify(k ** n),
+                  sp.simplify(k ** (n * (n - 1) // 2))], positive=True)
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
@@ -1263,11 +1240,9 @@ class M01SkewCount(BaseGenerator):
         # additive inverses — the condition that makes the count well-defined.
         set_size = 2 * m + 1
         ans = sp.simplify(set_size ** (n * (n - 1) // 2))   # skew-symmetric: n(n-1)/2 free entries
-        values = [ans, sp.simplify(set_size ** (n * n)),
+        values = [ans] + _distinct_wrong(ans, [sp.simplify(set_size ** (n * n)),
                   sp.simplify(set_size ** (n * (n + 1) // 2)),
-                  sp.simplify(set_size ** n)]
-        if len({sp.simplify(v) for v in values}) < 4:
-            values = [ans, ans + 1, ans - 1, ans + 2]
+                  sp.simplify(set_size ** n)], positive=True)
         options, correct = build_options(rng, values, [0])
         if m == 1:
             set_str = "$\\{0, \\pm 1\\}$"
@@ -1320,10 +1295,8 @@ class M01SimultaneousSolve(BaseGenerator):
         A = sp.simplify((M1 + 2 * M2) / 5)
         B = sp.simplify((2 * M1 - M2) / 5)
         ans = sp.simplify(A.trace() - B.trace())
-        values = [ans, sp.simplify(A.trace() + B.trace()), sp.simplify(-ans),
-                  sp.simplify(A.trace())]
-        if len({sp.simplify(v) for v in values}) < 4:
-            values = [ans, ans + 1, ans - 1, ans + 2]
+        values = [ans] + _distinct_wrong(ans, [sp.simplify(A.trace() + B.trace()), sp.simplify(-ans),
+                  sp.simplify(A.trace())])
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
@@ -1378,10 +1351,8 @@ class M01CountTrAta(BaseGenerator):
             else:
                 cases.append(f"{n1} entr{'y' if n1 == 1 else 'ies'} $1$, rest $0$: $\\binom{{6}}{{{n1}}} = {ways}$")
         assert total == count
-        values = [ans, sp.Integer(count + 1), sp.Integer(max(count - 1, 0)),
-                  sp.Integer(k ** (n * m))]
-        if len({sp.simplify(v) for v in values}) < 4:
-            values = [ans, ans + 1, ans - 1, ans + 2]
+        values = [ans] + _distinct_wrong(ans, [sp.Integer(count + 1), sp.Integer(count - 1),
+                  sp.Integer(k ** (n * m))], positive=True)
         opts_list = ", ".join(str(v) for v in pool)
         options, correct = build_options(rng, values, [0])
         return {
@@ -1410,12 +1381,25 @@ class M01CountTrAta(BaseGenerator):
 # that had neither a template nor an exclusion (JELET 2022-2025 official papers,
 # WBJEE 2017-2024, JEE Main 2019-2026). See record.md for the traces.
 # --------------------------------------------------------------------------- #
-def _distinct_wrong(ans, cands, k=3):
-    """First ``k`` candidates that differ from ``ans`` and from each other (after simplify)."""
+def _distinct_wrong(ans, cands, k=3, positive=False):
+    """First ``k`` slip values that differ from ``ans`` and from each other (after simplify).
+
+    ``cands`` are the template's modelled slips, in priority order. If slips coincide
+    (so fewer than ``k`` distinct values remain), near-miss values ans±1, ans±2, ... fill
+    the gap. ``positive=True`` drops non-positive values for answers that can only be
+    positive (counts, |A|-powers), so an impossible option such as 0 is never offered.
+    """
     out = []
-    for v in cands:
+    def ok(v):
+        if not v.is_finite or sp.simplify(v - ans) == 0:
+            return False
+        if positive and not (v > 0):
+            return False
+        return all(sp.simplify(v - w) != 0 for w in out)
+    pads = [ans + t for s_ in range(1, 12) for t in (s_, -s_)]
+    for v in list(cands) + pads:
         v = sp.nsimplify(sp.simplify(v))
-        if sp.simplify(v - ans) != 0 and all(sp.simplify(v - w) != 0 for w in out):
+        if ok(v):
             out.append(v)
         if len(out) == k:
             return out
@@ -1440,11 +1424,8 @@ class M01SingularParam(BaseGenerator):
         if not ans.is_integer or ans == 0:
             raise AssertionError("singular param: want a non-zero integer lambda")
         slip = sp.simplify(-(a * m1 + b * m2) / m3)    # dropped the minus on the middle cofactor
-        values = [ans, sp.simplify(-ans), slip, sp.simplify(ans + 1)]
-        if len({sp.simplify(v) for v in values}) < 4:
-            values = [ans, -ans, ans + 1, ans - 1]
-        if len({sp.simplify(v) for v in values}) < 4:
-            values = [ans, ans + 1, ans - 1, ans + 2]
+        # slips: sign error; dropped the minus on the middle cofactor (and its sign-flipped form)
+        values = [ans] + _distinct_wrong(ans, [-ans, slip, -slip])
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
@@ -1527,10 +1508,8 @@ class M01UnipotentPower3(BaseGenerator):
         ans = sp.simplify((A ** n)[0, 2])
         c2 = sp.simplify(n * (n - 1) / 2)
         assert ans == n * b + c2 * a * c
-        values = [ans, sp.simplify(n * b), sp.simplify(n * b + n * (n - 1) * a * c),
-                  sp.simplify(n * b + n * a * c)]
-        if len({sp.simplify(v) for v in values}) < 4:
-            values = [ans, ans + 1, ans - 1, ans + 2]
+        values = [ans] + _distinct_wrong(ans, [sp.simplify(n * b), sp.simplify(n * b + n * (n - 1) * a * c),
+                  sp.simplify(n * b + n * a * c)], positive=True)
         options, correct = build_options(rng, values, [0])
         N = sp.Matrix([[0, a, b], [0, 0, c], [0, 0, 0]])
         return {
