@@ -840,3 +840,95 @@ M02 is **GATES GREEN — Step 8 re-review pending**, not DONE. PR #25 must be up
 and re-reviewed before merge; no merge authorization has been given. M03 stays paused.
 The two nonblocking JELET reference-number corrections mentioned in the supplied
 audit have not been guessed or fabricated; their exact replacements were not supplied.
+
+---
+
+### M01 — exact-four normalization (2026-12-06, owner amendment)
+
+**Request:** apply the owner amendment (2026-12-06, AGENTS §5.6) to M01: every
+type/template — existing and new — must emit **exactly 4 questions**. This supersedes
+the legacy-count freeze that kept M01's four legacy templates at 10 draws each.
+Normalization is one unit at a time; no other unit's bank is touched.
+
+**Checkout verified at `639ce9adcdb2911a70f93be4c47409f21430381b`** (merge of PR #25):
+M01 shipped **37 templates / 172 questions** (4 legacy × 10 + 33 added × 4); M02 shipped
+41 × 4 = 164; repository total **1,940** questions, 240 templates — all script-computed
+from the registry and banks, matching the handoff.
+
+**The four legacy M01 templates** (identified from `registry.py`'s M01 block head and
+the shipped bank's ID layout):
+
+| Legacy template | Shipped draws | Retained (first four) seed traces | Removed surplus IDs (never reused) |
+|:----------------|--------------:|:----------------------------------|:-----------------------------------|
+| `matrix_determinant` | 10 | 16000, 16100, 16201, 16300 → `unlim-M01-q001`–`q004` | `q005`–`q010` |
+| `matrix_product_entry` | 10 | 17000, 17100, 17200, 17300 → `q011`–`q014` | `q015`–`q020` |
+| `matrix_inverse_element` | 10 | 18000, 18100, 18200, 18300 → `q021`–`q024` | `q025`–`q030` |
+| `matrix_adjugate_element` | 10 | 19000, 19100, 19200, 19300 → `q031`–`q034` | `q035`–`q040` |
+
+**No new types, no content changes.** This is a count-normalization pass only:
+M01's Step-0 type inventory (32 tier-1 + 5 tier-2 tags documented in the sections
+above) is unchanged, no template class, SPEC, stem, option, key, seed trace or
+solution was edited, and the registry block is untouched (no reordering, no inserts).
+
+**Builder change (`scripts/generators/bank_builder.py`, tooling only):** the M02-only
+exact-four enforcement and legacy ID-slot preservation are generalized —
+`PER_TEMPLATE["M01"] = 4`, `EXACT_FOUR_UNITS = {"M01", "M02"}` (per-type target ≠ 4 or
+pool exhaustion below four raises), and `LEGACY_ID_SLOTS` holds each normalized unit's
+legacy template set with a 10-slot ID width so retained questions keep their shipped
+IDs and the removed surplus slots become permanent holes. Removed IDs are never
+reassigned to different questions. M02's rebuild output is byte-identical to the
+shipped bank (asserted in-memory before rebuilding: `M02 rebuilt == shipped: True`).
+
+**Bank:** **172 → 148 questions = 37 types × 4**; maxTwelfths **2,064 → 1,776**
+(24 removed Cat-I draws × 12 twelfths); repository **1,940 → 1,916 questions**, still
+**240 templates**. Display `qNumber` compacted to 1–148; identifiers intentionally
+sparse.
+
+**Per-template yield (script-computed Counter over the rebuilt bank):** all **37**
+M01 templates yield exactly **4** — the four legacy types above and the 33 added
+types (`matrix_adj_det_property` … `matrix_involutory_idempotent`). No pool
+exhaustion; the builder would have raised if any type had capped out below four.
+
+**Regression coverage added** — `scripts/generators/test_m01_exactfour.py` (3 tests,
+mirroring `test_m02_domains.py`):
+1. exact per-type counts (Counter equals `{template: 4}` for all 37 registry entries),
+   bank `questionCount` 148, `maxTwelfths` 1776, compacted `qNumber` 1–148, and the
+   exact retained-ID list including the holes;
+2. retained legacy draws keep their shipped seed traces (the 16 seeds above);
+3. deterministic rebuild: `build_unit("M01")` equals the stored bank and the stored
+   companion solutions exactly, with one solution per emitted ID and no orphans.
+
+**Audit results (script-computed, on the rebuilt tree):**
+
+| Check | Result |
+|:--|:--|
+| A2 retention vs `639ce9a` | PASS — exactly 24 removed IDs, all with prefix `unlim-M01-`, all inside the four authorized surplus slots (`q005–q010`, `q015–q020`, `q025–q030`, `q035–q040`); **148 retained IDs byte-identical except display `qNumber`**; solutions unchanged for every retained ID |
+| A2 other-unit isolation | PASS — the other 41 bank/solution pairs (82 files) are byte-identical to `639ce9a` |
+| A3 deterministic scratch rebuild | PASS — working-tree copy rebuilt in `/tmp/review`; scratch `_data/` byte-identical (`diff -rq` clean) |
+| A5 near-duplicates | PASS — none (changed unit checked vs baseline) |
+| A7 LaTeX lint | PASS — clean across all banks (no doubled row separators, brace leaks, negative-base or "computed by SymPy" hits) |
+
+**Gate suite (all nine, run on the rebuilt tree with sympy venv `1.14.0`):**
+
+| Gate | Result |
+|:--|:--|
+| `verify_bank.py --all` | PASS — 42 files / **1,916 questions** / 0 failures |
+| `render_check.mjs` | PASS — 42 files / 1,916 questions / 0 failures |
+| `calibration_report.py --check` | PASS — report regenerated and in sync |
+| `verify_corpus.py` | PASS — 400 questions / 109 figures / 42 units |
+| `verify_solutions_sympy.py` | PASS — 400/400 |
+| `check_tokens_and_links.mjs` | PASS — zero issues (608 files) |
+| `check_practice_matrix.mjs` | PASS — 15/15 browser checks (12 flows + 3 launcher-bounds) |
+| `bump_version.mjs --check` | PASS — version/SW in sync |
+| `node --test tests/*.test.mjs` | PASS — 271 passed / 0 failed / 0 skipped |
+| `test_m01_exactfour.py` | PASS — 3 tests |
+| `test_m02_domains.py` | PASS — 3 tests |
+
+`tests/phase17-qa-harness.test.mjs` changed **only** the two 1,940→1,916 total
+assertions and the two M01 172→148 count assertions (permitted count/total scope).
+
+**Review disposition:** M01's earlier Step 8 `APPROVE` (`059d1dd`) approved the
+37-template/172-question tree and is **historical**; it does not approve this
+normalized revision. Per the owner amendment, fresh review of this normalization is
+required. M01 is **GATES GREEN — Step 8 re-review pending**, not DONE. M03 remains
+paused until this unit's review returns `APPROVE`.

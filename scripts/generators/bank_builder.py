@@ -74,11 +74,14 @@ UNITS = {
 UNITS_ORDER = ["E07", "P12", "C07", "M08", "C06", "P09", "P10", "M01", "M02", "M03", "M04", "M05", "M06", "M07", "M09", "M10", "M11", "P01", "P02", "P03", "P04", "P05", "P06", "P07", "P08", "P11", "P13", "P14", "P15", "C01", "C02", "C03", "C04", "C05", "C08", "E01", "E02", "E03", "E04", "E05", "E06", "E08"]
 # questions per template so each unit reaches >= 40 distinct items
 # (E07 has 5 templates -> 8 each = 40; the rest have 4 templates -> 10 each = 40)
-PER_TEMPLATE = {"E07": 8, "M02": 4}
+PER_TEMPLATE = {"E07": 8, "M01": 4, "M02": 4}
 DEFAULT_PER_TEMPLATE = 10
-# Phase 20 owner amendment: exactly four per type, including legacy types,
-# when a unit is normalized. M02 is normalized here; other units are unchanged.
-# Template-keyed overrides are consulted after the unit-level value.
+# Phase 20 owner amendment (2026-12-06): every type/template — existing and new —
+# emits exactly 4 questions when its unit is processed or normalized. The old
+# new-only 3–4 rule and the legacy-count freeze are superseded. M02 and M01 are
+# normalized here; other units are unchanged and still carry their Phase 15
+# counts until their own normalization pass. Template-keyed overrides are
+# consulted after the unit-level value.
 PER_TEMPLATE_TPL = {
     "matrix_adj_det_property": 4, "matrix_double_adj_det": 4,
     "matrix_rank": 4, "matrix_equation_solve": 4,
@@ -141,6 +144,20 @@ SEED_STRIDE_TEMPLATE = 1000   # separate seed windows per template
 SEED_STRIDE_INDEX = 100       # separate seed windows per question index (> max retries)
 MAX_RETRIES = 60
 
+# Units normalized to the owner's exact-four amendment: every type in these units
+# must emit exactly 4 questions and pool exhaustion below four is a hard failure.
+EXACT_FOUR_UNITS = {"M01", "M02"}
+# Legacy types whose original 10-draw ID blocks are preserved when their unit is
+# normalized: only the first four draws keep their shipped IDs; the six surplus
+# slots per block become holes that are NEVER reassigned to different questions
+# (local study history must never point at a different question).
+LEGACY_ID_SLOTS = {
+    "M01": {"matrix_determinant", "matrix_product_entry",
+            "matrix_inverse_element", "matrix_adjugate_element"},
+    "M02": {"det_3x3", "cofactor_minor", "cramers_x", "det_scale"},
+}
+LEGACY_SLOT_WIDTH = 10
+
 
 def unit_classes(unit_id: str):
     return [(cls, tpl) for (cls, tpl) in REGISTRY
@@ -161,14 +178,16 @@ def build_unit(unit_id: str):
     seen_keys = set()
     seed_offset = SEED_BASE + UNITS_ORDER.index(unit_id) * 1000
     seq = 0
-    # Preserve shipped M02 question IDs despite removing six draws per legacy
-    # type. IDs must never be reassigned to different questions in local history.
-    legacy_m02 = {"det_3x3", "cofactor_minor", "cramers_x", "det_scale"}
+    # Preserve shipped question IDs of normalized units despite removing the six
+    # surplus draws of each legacy type. IDs must never be reassigned to different
+    # questions in local study history.
+    legacy_slots = LEGACY_ID_SLOTS.get(unit_id, set())
+    preserve_ids = unit_id in LEGACY_ID_SLOTS
     id_offset = 0
     for ci, (cls, tpl) in enumerate(entries):
         per_tpl = PER_TEMPLATE_TPL.get(tpl, PER_TEMPLATE.get(unit_id, DEFAULT_PER_TEMPLATE))
-        if unit_id == "M02" and per_tpl != 4:
-            raise ValueError(f"M02 {tpl}: exactly four questions required")
+        if unit_id in EXACT_FOUR_UNITS and per_tpl != 4:
+            raise ValueError(f"{unit_id} {tpl}: exactly four questions required")
         base = seed_offset + ci * SEED_STRIDE_TEMPLATE
         for k in range(per_tpl):
             seed = base + k * SEED_STRIDE_INDEX
@@ -191,15 +210,15 @@ def build_unit(unit_id: str):
                 except AssertionError:
                     continue
             if q is None:
-                if unit_id == "M02":
-                    raise ValueError(f"M02 {tpl}: exhausted pool before four questions")
+                if unit_id in EXACT_FOUR_UNITS:
+                    raise ValueError(f"{unit_id} {tpl}: exhausted pool before four questions")
                 # Legacy unprocessed units retain their original behavior.
                 break
             seen_stems.add(q["stem"])
             if q.get("dedup_key") is not None:
                 seen_keys.add((tpl, q["dedup_key"]))
             seq += 1
-            id_number = id_offset + k + 1 if unit_id == "M02" else seq
+            id_number = id_offset + k + 1 if preserve_ids else seq
             qid = f"unlim-{unit_id}-q{id_number:03d}"
             question = {
                 "id": qid,
@@ -224,8 +243,8 @@ def build_unit(unit_id: str):
             }
             questions.append(question)
             solutions[qid] = q["solution"]
-        if unit_id == "M02":
-            id_offset += 10 if tpl in legacy_m02 else per_tpl
+        if preserve_ids:
+            id_offset += LEGACY_SLOT_WIDTH if tpl in legacy_slots else per_tpl
 
     max_twelfths = sum(q["fullTwelfths"] for q in questions)
     set_id = f"unlimited-{unit_id}"
