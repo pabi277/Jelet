@@ -249,6 +249,11 @@ A unit is **fully covered** only when **every** box is checked:
       `record.md`; any `CHANGES REQUIRED` fixed and re-committed before DONE
 - [ ] `units-tracker.md` updated → DONE (with reviewer verdict noted)
 
+> **Before merging the branch to `main`:** after the last unit on the branch is DONE, hand
+> `pre-merge-reviewer-prompt.md` to a reviewer for the whole branch, record its verdict in
+> `record.md`, then ask the owner for sign-off (AGENTS §5.5). Never merge on an
+> `APPROVE` alone.
+
 **Do not start the next unit until this list is complete for the current one. No unit is
 skipped — if the survey shows zero new types, that fact is recorded and the unit is still
 marked DONE.**
