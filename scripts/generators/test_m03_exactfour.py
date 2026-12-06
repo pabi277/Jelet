@@ -46,14 +46,14 @@ class M03ExactFourRegression(unittest.TestCase):
         counts = Counter(q["key"]["sourceRef"].split("generator ")[1].split(" (")[0]
                          for q in bank["questions"])
         self.assertEqual(counts, Counter({tpl: 4 for _, tpl in unit_classes("M03")}))
-        self.assertEqual(len(counts), 20)
-        self.assertEqual(bank["questionCount"], 80)
-        self.assertEqual(bank["maxTwelfths"], 960)
-        self.assertEqual([q["qNumber"] for q in bank["questions"]], list(range(1, 81)))
+        self.assertEqual(len(counts), 42)
+        self.assertEqual(bank["questionCount"], 168)
+        self.assertEqual(bank["maxTwelfths"], 2016)
+        self.assertEqual([q["qNumber"] for q in bank["questions"]], list(range(1, 169)))
         # Never recycle removed legacy IDs for other questions.
         expected_ids = ([f"unlim-M03-q{i:03d}" for start in (1, 11, 21, 31)
                          for i in range(start, start + 4)] +
-                        [f"unlim-M03-q{i:03d}" for i in range(41, 105)])
+                        [f"unlim-M03-q{i:03d}" for i in range(41, 193)])
         self.assertEqual([q["id"] for q in bank["questions"]], expected_ids)
 
     def test_retained_legacy_draws_keep_their_seed_traces(self):
