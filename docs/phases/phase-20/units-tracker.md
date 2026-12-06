@@ -2,7 +2,8 @@
 
 > **Live progress for the one-unit-at-a-time template expansion.**
 > A unit is **DONE** only when the full workflow in `unit-workflow.md` passes and the unit
-> is committed. Update this file at the end of each unit (Step 8). Do not mark DONE on a
+> is committed. Update this file at the end of each unit (Step 9, after the Step 8 reviewer
+> gate approves). Do not mark DONE on a
 > unit whose gates are not green.
 >
 > **Locked Phase 20 rule:** every *new* template contributes **3–4 questions — maximum**.
@@ -25,7 +26,8 @@
 - Existing templates built at `DEFAULT_PER_TEMPLATE = 10` (E07 = 8) — **frozen** in
   Phase 20; their output stays byte-identical.
 - **New templates** get 3–4 questions each via the builder's per-template override.
-- Order follows `bank_builder.UNITS_ORDER`.
+- Table rows follow `bank_builder.UNITS_ORDER`; units may be *executed* in any order
+  (`unit-workflow.md` pre-flight step 2). M01 was executed first.
 
 ## Progress table
 
@@ -38,7 +40,7 @@
 | C06 | CHEM | Metallurgy | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
 | P09 | PHYS | Thermal Expansion of Solids | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
 | P10 | PHYS | Transmission of Heat | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
-| M01 | MATH | Matrices up to Order 3 | 4 | 20 | 8 | 28 | 32 | 152 | DONE | `c65e53f615077149727750a871397d5d81d69d93` |
+| M01 | MATH | Matrices up to Order 3 | 4 | 20 | 8 | 28 | 32 | 152 | DONE (correction re-review pending) | `c65e53f615077149727750a871397d5d81d69d93` + correction `18cef89afaab0acf2be9eb99f9260284802db5db` |
 | M02 | MATH | Determinants up to Order 3 | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
 | M03 | MATH | Complex Numbers | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
 | M04 | MATH | Co-ordinate Geometry (2D) | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
@@ -82,6 +84,9 @@
   (middle of large files omitted), so tier-1 tags skewed to JEE-2026. A full-corpus audit
   (JEE 2019–2026 = 122 M01, JELET = 35, WBJEE = 6) found 14 additional value-computable
   PYQ-backed types; all were authored. M01 now covers the full computational type space.
+- **M01 correction pass (2026-12-06, `18cef89`):** fixed empty matrix rows (88 Qs),
+  degenerate items, and solution text; counts unchanged (32 templates, 152 Qs). The Step 8
+  reviewer re-run on the correction commit is pending — see `record.md`.
 - **Execution rule:** pick the next NOT STARTED unit, run the survey (Step 0) and then
   `unit-workflow.md` end-to-end, commit, then mark it DONE here. One unit at a time;
   fully covered before moving on. **No unit is skipped.**

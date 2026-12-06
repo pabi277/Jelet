@@ -184,7 +184,7 @@ vendored KaTeX and reading every template's stem + worked solution**. The keys w
 correct; the defects below were presentation/pedagogy bugs that parse cleanly, so
 `render_check.mjs` and `verify_bank.py` did not catch them.
 
-- **Commit:** see `units-tracker.md` (M01 row) for the hash.
+- **Commit:** `18cef89afaab0acf2be9eb99f9260284802db5db` (docs-only follow-up: `ae4a2b9`)
 - **Findings and fixes** (all in the 28 new templates; the 4 frozen templates untouched):
   1. **BLOCKER — empty matrix rows (88 questions, 22 templates).** Row separators were
      written as eight backslashes in Python source → LaTeX `\\\\` → KaTeX draws an empty
