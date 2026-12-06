@@ -43,7 +43,10 @@ The diff for a single unit `<UID>`. Typical touched artifacts:
    **each new template**, independently check the keyed answer. Does the stated
    formula/law in the stem actually produce the keyed option? Are distractors genuinely
    wrong (not accidentally also correct)? Flag any wrong key, ambiguous stem, or a
-   distractor that algebraically equals the key.
+   distractor that algebraically equals the key. Also flag **degenerate items** (the answer
+   does not depend on the drawn parameters, a part that always vanishes, an impossible
+   option such as rank 4 for a 3×3) and solution steps that do not show the working
+   (e.g. only "computed by SymPy").
 2. **The 3–4 rule (Phase 20 locked).** Every **new** template must contribute **exactly
    3–4 questions** — never more. Existing templates are frozen at their original counts
    (usually 10, E07 = 8). Flag any new template that overshoots 4, or any existing
@@ -73,6 +76,10 @@ The diff for a single unit `<UID>`. Typical touched artifacts:
    emitted stem, or whose `compute` does not reproduce the key.
 8. **LaTeX validity.** Stems/options/solutions render cleanly (no stray braces, broken
    `\frac`, undefined symbols, stray control characters). Flag malformed LaTeX.
+   **Read a rendered sample** of every new template — KaTeX accepts several defects
+   silently: matrices with an empty row between real rows (doubled `\\\\` separator),
+   f-string brace leaks (`|A|^0`, `A^-1`), unparenthesised negative factors (`-4^2`,
+   `4^3 \cdot -2`), maths left outside `$...$`, doubled brackets around a matrix.
 9. **Gate suite green.** The full gate suite was run on the committed tree:
    `verify_bank`, `render_check`, `calibration --check`, `verify_corpus`,
    `verify_solutions_sympy`, `check_tokens_and_links`, `check_practice_matrix`,

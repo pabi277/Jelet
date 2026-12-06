@@ -150,6 +150,22 @@ class <UID><Name>(BaseGenerator):
 
 ---
 
+## 3A. LaTeX pitfalls in Python source (found in the M01 correction pass)
+
+Each of these **parses** through KaTeX, so `render_check.mjs` alone does not catch it —
+read a rendered sample of every new template.
+
+| Pitfall | Wrong (Python source) | Right | What the student sees if wrong |
+|:--------|:----------------------|:------|:-------------------------------|
+| Matrix row separator | `"... {a} & {b} \\\\\\\\ {c} & {d} ..."` | `"... {a} & {b} \\\\ {c} & {d} ..."` | An **empty row** between every real row (`\\\\\\\\` in source = LaTeX `\\\\` = two line breaks). `verify_bank.py` now fails any stem/option/solution containing four consecutive backslashes. |
+| Braces in an f-string | `f"{d}^{(3-1)^2}"` | `f"{d}^{{(3-1)^2}}"` | `{...}` is evaluated as **Python**: `(3-1)^2` is XOR (`0`), so the exponent prints as `0` (the M01 double-adjugate bug). Likewise `A^{-1}` renders `A^-1`. Every literal LaTeX brace in an f-string must be doubled. |
+| Negative factor | `f"{k}^3 \\cdot {det}"` → `4^3 · -2` | wrap negatives: `4^3 · (-2)` (M01 helper `_p`) | `-4^2` reads as −16, not 16. |
+| Matrix values via `latex_expr` | `latex_expr(sp.Matrix(...))` | build a `pmatrix` yourself (M01 helper `_pm`) | Doubled brackets `[( ... )]`. |
+| Math outside `$...$` | `f"... count is {k}^{{n}} = {ans}."` | `f"... count is ${k}^{{{n}}} = {ans}$."` | Raw `3^{n(n-1)/2}` printed as text. |
+| Stated index variables | `"$r=2$, $c_0=1$, the $(r,c_0)$ element"` | `"the $(2,1)$ element"` (SPEC regex reads the pair) | A confusing extra variable that is not part of the maths. |
+
+---
+
 ## 4. Distractor design (the heart of a good template)
 
 The correct answer is computed by SymPy. Distractors must be **algebraically plausible but
@@ -172,6 +188,32 @@ design pools with ≥6–10 varied values and parameters that interact (multi-pa
 formulas give far more distinct stems than single-parameter ones) so the template always
 reaches its full 3–4. A new template that caps out below 3 is a design signal, not a
 silent pass — note it in `record.md`.
+
+### 4A. Reject degenerate draws
+
+A draw that makes the question trivial must be rejected (`raise AssertionError(...)`
+— the builder retries the next seed) or designed out of the pool:
+
+- **Answer independent of the parameters** — e.g. the `(1,1)` entry of
+  `[[1,b],[0,1]]^n` is always `1`; ask the `(1,2)` entry (`nb`) instead.
+- **A part that vanishes** — e.g. a symmetric `M` has a zero skew-symmetric part, so
+  every entry of `AB` is `0`; require `b ≠ c`.
+- **An operation that does nothing** — the diagonal of `A^T` equals the diagonal of
+  `A`; ask an off-diagonal entry.
+- **An undetermined unknown** — if `k` does not enter the equation (zero coefficient),
+  reject the draw.
+- **Impossible options** — e.g. rank `4` for a `3×3` matrix. When the answer space is
+  tiny (rank `0–3`), use it as the option set.
+
+Also check the distractor list actually produces distinct values: a "sign-error"
+variant that always equals `-ans` silently forces the `ans±1` fallback every time.
+
+### 4B. Solutions must show the working
+
+Students read the solution to learn the method. Every `steps[].bodyLatex` must show the
+working with the drawn numbers (the cofactor expansion, the row·column dot product, the
+cofactor sign and minor, the traces …). "Computed by SymPy" is a verification note, not a
+solution — it belongs in `verification_note` only.
 
 ---
 
@@ -418,6 +460,9 @@ re-deriving every `atom_rydberg` question from its stem.
 - Don't touch an existing template's parameters or count — its questions must stay
   byte-identical.
 - Don't use absolute paths or raw hex in any generated content (check_tokens gate).
+- Don't write a matrix row separator as eight backslashes in source, or leave single
+  braces inside an f-string (§3A).
+- Don't ship degenerate draws or "computed by SymPy" solution steps (§4A, §4B).
 - Don't leave a unit half-done — finish the full workflow (survey → author → register →
   spec → rebuild → gates → evidence → commit) before moving to the next unit.
 

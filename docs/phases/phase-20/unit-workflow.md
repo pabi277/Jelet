@@ -18,7 +18,7 @@
 
 1. **Confirm the environment** — sympy is available via the venv:
    ```bash
-   export PATH="/tmp/pyq_work/venv/bin:$PATH"
+   export PATH="/tmp/pyq_work/venv/bin:$PATH"            # or any venv with sympy installed
    python -c "import sympy; print(sympy.__version__)"   # must print a version, not an error
    ```
    If sympy is missing, the freshness gate (`calibration_report.py --check`) will **fail
@@ -79,7 +79,10 @@ template, from the Step 0 target list:
 - Compute the answer with SymPy; derive plausible distractors; add the collision guard.
 - Use `latex_expr` for computed LaTeX; `build_options` (Cat-I) or `build_options_cat2`
   (Cat-II).
-- Build the full `solution` (`conceptSummary`, `steps[]`, `verification_note`).
+- Build the full `solution` (`conceptSummary`, `steps[]`, `verification_note`) — the steps
+  must show the actual working with the drawn numbers, never just "computed by SymPy".
+- Check the LaTeX pitfalls in the authoring guide §3A (row separators, f-string braces,
+  negative factors) and reject degenerate draws (§4A).
 - **Keep the target at 3–4 questions** — design the parameter pool to reach it
   (≥6–10 varied values, interacting parameters). Never design for more.
 - **Note the tier** of each template (tier 1 PYQ-backed with exam/year trace, or tier 2

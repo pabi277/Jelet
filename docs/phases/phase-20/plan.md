@@ -44,7 +44,7 @@ evidence log (`record.md`) are split so a student can read just the piece they n
 
 ---
 
-## 1. Current state (verified, script-computed)
+## 1. Baseline at Phase 20 start (verified, script-computed)
 
 | Metric | Value |
 |:-------|:------|
@@ -231,11 +231,13 @@ Run the **full** suite after each unit (not a subset):
 | verify_corpus | `python scripts/verify_corpus.py` | 400-question corpus integrity unchanged |
 | verify_solutions_sympy | `python scripts/verify_solutions_sympy.py` | 400/400 SymPy-verified |
 | check_tokens_and_links | `node scripts/check_tokens_and_links.mjs` | Zero raw hex, zero absolute paths, zero broken links, zero copyrighted files |
-| practice matrix | `node scripts/generators/check_practice_matrix.mjs` | 12/12 mode×condition cells (360×800, 1440×900, 200% zoom, offline × 3 modes) |
+| practice matrix | `node scripts/generators/check_practice_matrix.mjs` | 15/15 checks: 12 mode×condition flows (360×800, 1440×900, 200% zoom, offline × 3 modes) + 3 launcher-bounds checks |
 | bump_version | `node scripts/bump_version.mjs --check` | Build stamp + SW version in sync |
 | node tests | `node --test tests/*.test.mjs` | 271/271 |
 
-> SymPy is provided via the venv (`/tmp/pyq_work/venv`); system `python3` has no sympy.
+> SymPy is provided via a venv (e.g. `/tmp/pyq_work/venv` — any venv with `sympy` works);
+> system `python3` may have no sympy. The practice-matrix gate needs `puppeteer-core` +
+> `@sparticuz/chromium` (installed outside the repo, e.g. `JELET_PW_ROOT=/tmp/pptr`).
 > The freshness gate (`calibration_report.py --check`) **must not silently pass** when
 > sympy is missing — it fails loudly, which is correct.
 
