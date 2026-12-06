@@ -1,5 +1,18 @@
 # Phase 20 — Reviewer Prompt (per-unit gate)
 
+> **Owner amendment (2026-12-06) — EXACTLY FOUR:** every question type/template,
+> **existing and new**, must emit **exactly 4 questions** when its unit is processed
+> or normalized in Phase 20. This supersedes the older 3–4/new-only count rule and
+> the freeze on legacy template counts. Normalize one unit at a time; do not bulk
+> regenerate unrelated units. Retain the first four seeded draws of each legacy
+> type, preserve retained question IDs, stems, options, keys and solutions, and never
+> reuse removed IDs. Only `qNumber` and bank/manifest count metadata may change.
+> Retain append-only registry/seed order. Pool exhaustion below four is a failure,
+> not an exception. M02 is normalized here; M01 and other units are unchanged and
+> need separate normalization work. Historical evidence remains historical; changed
+> banks require fresh gates and reviewer approval before DONE.
+
+
 *Hand this to the reviewer verbatim after **every** Phase 20 unit finishes. The reviewer
 READS and JUDGES only — they do not edit files. They return findings as feedback, which
 the author acts on. A unit is **not** marked DONE until the reviewer returns an
@@ -27,7 +40,7 @@ The diff for a single unit `<UID>`. Typical touched artifacts:
 - `scripts/generators/units/<UID>.py` — the new `Generator` subclasses for this unit.
 - `scripts/generators/registry.py` — the new imports + the appended
   `(Class, template_name)` entries at the **end** of the unit's `REGISTRY` block.
-- `scripts/generators/bank_builder.py` — the `PER_TEMPLATE_TPL["<template_name>"] = 3|4`
+- `scripts/generators/bank_builder.py` — the `PER_TEMPLATE_TPL["<template_name>"] = 4`
   overrides for the new templates only.
 - `scripts/generators/verify_bank.py` — one `SPEC` per new template (`params` regexes +
   `compute` lambda).
@@ -47,17 +60,18 @@ The diff for a single unit `<UID>`. Typical touched artifacts:
    does not depend on the drawn parameters, a part that always vanishes, an impossible
    option such as rank 4 for a 3×3) and solution steps that do not show the working
    (e.g. only "computed by SymPy").
-2. **The 3–4 rule (Phase 20 locked).** Every **new** template must contribute **exactly
-   3–4 questions** — never more. Existing templates are frozen at their original counts
-   (usually 10, E07 = 8). Flag any new template that overshoots 4, or any existing
-   template whose count changed.
+2. **The exactly-four rule (owner amendment).** Every existing and new template in
+   the processed unit contributes **exactly 4 questions**. Confirm surplus legacy
+   draws alone are removed; retained IDs/content/solutions are unchanged (display
+   `qNumber` may be compacted). Untouched units remain byte-identical. Fail any
+   count other than four, including pool-exhaustion shortfalls.
 3. **Tier fidelity.** Every new template is tier-tagged: **tier 1** PYQ-backed (with an
    exam + year trace from the JEE/JELET/WBJEE corpora) or **tier 2** canonical gap-fill
    (with a scope justification). **Tier 3** types (out of scope, or not SymPy-verifiable)
    must be **excluded**, not authored. Flag any untagged template, a tier-1 template with
    no year trace, or a tier-3 type that was wrongly included.
-4. **Seed-stability.** Existing questions in the unit's bank must be **byte-identical** to
-   the baseline (registry entries appended at the end of the unit block; only the unit's
+4. **Seed-stability.** Retained questions preserve IDs and content (except display `qNumber`);
+   owner-authorized surplus legacy removals are allowed relative to the baseline (registry entries appended at the end of the unit block; only the unit's
    own bank changes). Flag any pre-existing question whose stem/options/key changed, or
    any other unit's bank appearing in the diff.
 5. **Schema fidelity.** Every question has exactly the §2.5 fields

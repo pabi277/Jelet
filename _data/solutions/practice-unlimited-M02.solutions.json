@@ -61,96 +61,6 @@
         "note": "sympy: det(3x3) = 1."
       }
     },
-    "unlim-M02-q005": {
-      "conceptSummary": "Expand a 3×3 determinant along the first row: $a(ei-fh)-b(di-fg)+c(dh-eg)$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Cofactor expansion",
-          "bodyLatex": "$\\det = a(ei-fh)-b(di-fg)+c(dh-eg) = -9$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: det(3x3) = -9."
-      }
-    },
-    "unlim-M02-q006": {
-      "conceptSummary": "Expand a 3×3 determinant along the first row: $a(ei-fh)-b(di-fg)+c(dh-eg)$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Cofactor expansion",
-          "bodyLatex": "$\\det = a(ei-fh)-b(di-fg)+c(dh-eg) = 6$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: det(3x3) = 6."
-      }
-    },
-    "unlim-M02-q007": {
-      "conceptSummary": "Expand a 3×3 determinant along the first row: $a(ei-fh)-b(di-fg)+c(dh-eg)$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Cofactor expansion",
-          "bodyLatex": "$\\det = a(ei-fh)-b(di-fg)+c(dh-eg) = -1$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: det(3x3) = -1."
-      }
-    },
-    "unlim-M02-q008": {
-      "conceptSummary": "Expand a 3×3 determinant along the first row: $a(ei-fh)-b(di-fg)+c(dh-eg)$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Cofactor expansion",
-          "bodyLatex": "$\\det = a(ei-fh)-b(di-fg)+c(dh-eg) = 7$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: det(3x3) = 7."
-      }
-    },
-    "unlim-M02-q009": {
-      "conceptSummary": "Expand a 3×3 determinant along the first row: $a(ei-fh)-b(di-fg)+c(dh-eg)$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Cofactor expansion",
-          "bodyLatex": "$\\det = a(ei-fh)-b(di-fg)+c(dh-eg) = 3$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: det(3x3) = 3."
-      }
-    },
-    "unlim-M02-q010": {
-      "conceptSummary": "Expand a 3×3 determinant along the first row: $a(ei-fh)-b(di-fg)+c(dh-eg)$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Cofactor expansion",
-          "bodyLatex": "$\\det = a(ei-fh)-b(di-fg)+c(dh-eg) = 2$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: det(3x3) = 2."
-      }
-    },
     "unlim-M02-q011": {
       "conceptSummary": "$C_{11}=(-1)^{1+1}\\det\\begin{pmatrix}e&f\\\\h&i\\end{pmatrix}=ei-fh$.",
       "steps": [
@@ -209,96 +119,6 @@
         "method": "sympy",
         "verifiedAt": "2026-11-28",
         "note": "sympy: C11 = e*i - f*h = 0."
-      }
-    },
-    "unlim-M02-q015": {
-      "conceptSummary": "$C_{11}=(-1)^{1+1}\\det\\begin{pmatrix}e&f\\\\h&i\\end{pmatrix}=ei-fh$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Minor M_11",
-          "bodyLatex": "$M_{11} = \\det\\begin{pmatrix} 1 & 1 \\\\ 2 & 1 \\end{pmatrix} = 1\\cdot1 - 1\\cdot2 = -1$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: C11 = e*i - f*h = -1."
-      }
-    },
-    "unlim-M02-q016": {
-      "conceptSummary": "$C_{11}=(-1)^{1+1}\\det\\begin{pmatrix}e&f\\\\h&i\\end{pmatrix}=ei-fh$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Minor M_11",
-          "bodyLatex": "$M_{11} = \\det\\begin{pmatrix} 2 & 2 \\\\ 2 & 1 \\end{pmatrix} = 2\\cdot1 - 2\\cdot2 = -2$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: C11 = e*i - f*h = -2."
-      }
-    },
-    "unlim-M02-q017": {
-      "conceptSummary": "$C_{11}=(-1)^{1+1}\\det\\begin{pmatrix}e&f\\\\h&i\\end{pmatrix}=ei-fh$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Minor M_11",
-          "bodyLatex": "$M_{11} = \\det\\begin{pmatrix} 1 & 1 \\\\ 3 & 1 \\end{pmatrix} = 1\\cdot1 - 1\\cdot3 = -2$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: C11 = e*i - f*h = -2."
-      }
-    },
-    "unlim-M02-q018": {
-      "conceptSummary": "$C_{11}=(-1)^{1+1}\\det\\begin{pmatrix}e&f\\\\h&i\\end{pmatrix}=ei-fh$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Minor M_11",
-          "bodyLatex": "$M_{11} = \\det\\begin{pmatrix} 3 & 2 \\\\ 2 & 1 \\end{pmatrix} = 3\\cdot1 - 2\\cdot2 = -1$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: C11 = e*i - f*h = -1."
-      }
-    },
-    "unlim-M02-q019": {
-      "conceptSummary": "$C_{11}=(-1)^{1+1}\\det\\begin{pmatrix}e&f\\\\h&i\\end{pmatrix}=ei-fh$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Minor M_11",
-          "bodyLatex": "$M_{11} = \\det\\begin{pmatrix} 1 & 1 \\\\ 1 & 2 \\end{pmatrix} = 1\\cdot2 - 1\\cdot1 = 1$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: C11 = e*i - f*h = 1."
-      }
-    },
-    "unlim-M02-q020": {
-      "conceptSummary": "$C_{11}=(-1)^{1+1}\\det\\begin{pmatrix}e&f\\\\h&i\\end{pmatrix}=ei-fh$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Minor M_11",
-          "bodyLatex": "$M_{11} = \\det\\begin{pmatrix} 2 & 1 \\\\ 3 & 1 \\end{pmatrix} = 2\\cdot1 - 1\\cdot3 = -1$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: C11 = e*i - f*h = -1."
       }
     },
     "unlim-M02-q021": {
@@ -381,126 +201,6 @@
         "note": "sympy: x = (e*d - b*f)/det = 0."
       }
     },
-    "unlim-M02-q025": {
-      "conceptSummary": "Cramer's rule: $x=\\dfrac{\\det\\begin{pmatrix}e&b\\\\f&d\\end{pmatrix}}{\\det\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}}$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Denominator determinant",
-          "bodyLatex": "$\\det = a d - b c = 4\\cdot2 - 2\\cdot3 = 2$."
-        },
-        {
-          "stepNumber": 2,
-          "title": "Numerator determinant",
-          "bodyLatex": "$x = \\frac{e d - b f}{\\det} = \\frac{3\\cdot2 - 2\\cdot2}{2} = 1$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: x = (e*d - b*f)/det = 1."
-      }
-    },
-    "unlim-M02-q026": {
-      "conceptSummary": "Cramer's rule: $x=\\dfrac{\\det\\begin{pmatrix}e&b\\\\f&d\\end{pmatrix}}{\\det\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}}$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Denominator determinant",
-          "bodyLatex": "$\\det = a d - b c = 2\\cdot1 - 2\\cdot3 = -4$."
-        },
-        {
-          "stepNumber": 2,
-          "title": "Numerator determinant",
-          "bodyLatex": "$x = \\frac{e d - b f}{\\det} = \\frac{4\\cdot1 - 2\\cdot1}{-4} = - \\frac{1}{2}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: x = (e*d - b*f)/det = -1/2."
-      }
-    },
-    "unlim-M02-q027": {
-      "conceptSummary": "Cramer's rule: $x=\\dfrac{\\det\\begin{pmatrix}e&b\\\\f&d\\end{pmatrix}}{\\det\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}}$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Denominator determinant",
-          "bodyLatex": "$\\det = a d - b c = 4\\cdot2 - 1\\cdot3 = 5$."
-        },
-        {
-          "stepNumber": 2,
-          "title": "Numerator determinant",
-          "bodyLatex": "$x = \\frac{e d - b f}{\\det} = \\frac{4\\cdot2 - 1\\cdot1}{5} = \\frac{7}{5}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: x = (e*d - b*f)/det = 7/5."
-      }
-    },
-    "unlim-M02-q028": {
-      "conceptSummary": "Cramer's rule: $x=\\dfrac{\\det\\begin{pmatrix}e&b\\\\f&d\\end{pmatrix}}{\\det\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}}$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Denominator determinant",
-          "bodyLatex": "$\\det = a d - b c = 2\\cdot1 - 1\\cdot1 = 1$."
-        },
-        {
-          "stepNumber": 2,
-          "title": "Numerator determinant",
-          "bodyLatex": "$x = \\frac{e d - b f}{\\det} = \\frac{3\\cdot1 - 1\\cdot2}{1} = 1$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: x = (e*d - b*f)/det = 1."
-      }
-    },
-    "unlim-M02-q029": {
-      "conceptSummary": "Cramer's rule: $x=\\dfrac{\\det\\begin{pmatrix}e&b\\\\f&d\\end{pmatrix}}{\\det\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}}$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Denominator determinant",
-          "bodyLatex": "$\\det = a d - b c = 4\\cdot2 - 1\\cdot3 = 5$."
-        },
-        {
-          "stepNumber": 2,
-          "title": "Numerator determinant",
-          "bodyLatex": "$x = \\frac{e d - b f}{\\det} = \\frac{2\\cdot2 - 1\\cdot1}{5} = \\frac{3}{5}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: x = (e*d - b*f)/det = 3/5."
-      }
-    },
-    "unlim-M02-q030": {
-      "conceptSummary": "Cramer's rule: $x=\\dfrac{\\det\\begin{pmatrix}e&b\\\\f&d\\end{pmatrix}}{\\det\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}}$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Denominator determinant",
-          "bodyLatex": "$\\det = a d - b c = 4\\cdot2 - 2\\cdot3 = 2$."
-        },
-        {
-          "stepNumber": 2,
-          "title": "Numerator determinant",
-          "bodyLatex": "$x = \\frac{e d - b f}{\\det} = \\frac{2\\cdot2 - 2\\cdot2}{2} = 0$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: x = (e*d - b*f)/det = 0."
-      }
-    },
     "unlim-M02-q031": {
       "conceptSummary": "For an $n\\times n$ matrix, $\\det(kA)=k^n\\det A$; here $n=2$.",
       "steps": [
@@ -561,94 +261,2944 @@
         "note": "sympy: det(kA) = k^2*detA = 36."
       }
     },
-    "unlim-M02-q035": {
-      "conceptSummary": "For an $n\\times n$ matrix, $\\det(kA)=k^n\\det A$; here $n=2$.",
+    "unlim-M02-q041": {
+      "conceptSummary": "A rank-two coefficient matrix gives infinitely many solutions exactly when the augmented row obeys the same dependence.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Apply the scalar rule",
-          "bodyLatex": "$\\det(kA) = k^2 \\det A = 2^2 \\cdot (3\\cdot4 - 1\\cdot1) = 44$."
+          "title": "Find the row dependence",
+          "bodyLatex": "$R_3-R_1-R_2=(0,0,\\lambda-\\left(-5\\right))$. The first two rows are independent since $c-a=3\\ne0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Match both sides",
+          "bodyLatex": "$\\lambda=-5,\\quad \\mu=5+\\left(-2\\right)=3$. Thus $\\lambda+2\\mu=1$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: det(kA) = k^2*detA = 44."
+        "note": "sympy: independently computed value = 1."
       }
     },
-    "unlim-M02-q036": {
-      "conceptSummary": "For an $n\\times n$ matrix, $\\det(kA)=k^n\\det A$; here $n=2$.",
+    "unlim-M02-q042": {
+      "conceptSummary": "A rank-two coefficient matrix gives infinitely many solutions exactly when the augmented row obeys the same dependence.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Apply the scalar rule",
-          "bodyLatex": "$\\det(kA) = k^2 \\det A = 2^2 \\cdot (2\\cdot4 - 1\\cdot2) = 24$."
+          "title": "Find the row dependence",
+          "bodyLatex": "$R_3-R_1-R_2=(0,0,\\lambda-\\left(1\\right))$. The first two rows are independent since $c-a=2\\ne0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Match both sides",
+          "bodyLatex": "$\\lambda=1,\\quad \\mu=-4+\\left(-3\\right)=-7$. Thus $\\lambda+2\\mu=-13$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: det(kA) = k^2*detA = 24."
+        "note": "sympy: independently computed value = -13."
       }
     },
-    "unlim-M02-q037": {
-      "conceptSummary": "For an $n\\times n$ matrix, $\\det(kA)=k^n\\det A$; here $n=2$.",
+    "unlim-M02-q043": {
+      "conceptSummary": "A rank-two coefficient matrix gives infinitely many solutions exactly when the augmented row obeys the same dependence.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Apply the scalar rule",
-          "bodyLatex": "$\\det(kA) = k^2 \\det A = 2^2 \\cdot (3\\cdot4 - 2\\cdot1) = 40$."
+          "title": "Find the row dependence",
+          "bodyLatex": "$R_3-R_1-R_2=(0,0,\\lambda-\\left(-7\\right))$. The first two rows are independent since $c-a=-3\\ne0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Match both sides",
+          "bodyLatex": "$\\lambda=-7,\\quad \\mu=-1+\\left(4\\right)=3$. Thus $\\lambda+2\\mu=-1$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: det(kA) = k^2*detA = 40."
+        "note": "sympy: independently computed value = -1."
       }
     },
-    "unlim-M02-q038": {
-      "conceptSummary": "For an $n\\times n$ matrix, $\\det(kA)=k^n\\det A$; here $n=2$.",
+    "unlim-M02-q044": {
+      "conceptSummary": "A rank-two coefficient matrix gives infinitely many solutions exactly when the augmented row obeys the same dependence.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Apply the scalar rule",
-          "bodyLatex": "$\\det(kA) = k^2 \\det A = 3^2 \\cdot (2\\cdot3 - 2\\cdot2) = 18$."
+          "title": "Find the row dependence",
+          "bodyLatex": "$R_3-R_1-R_2=(0,0,\\lambda-\\left(6\\right))$. The first two rows are independent since $c-a=-5\\ne0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Match both sides",
+          "bodyLatex": "$\\lambda=6,\\quad \\mu=5+\\left(1\\right)=6$. Thus $\\lambda+2\\mu=18$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: det(kA) = k^2*detA = 18."
+        "note": "sympy: independently computed value = 18."
       }
     },
-    "unlim-M02-q039": {
-      "conceptSummary": "For an $n\\times n$ matrix, $\\det(kA)=k^n\\det A$; here $n=2$.",
+    "unlim-M02-q045": {
+      "conceptSummary": "Inconsistency requires $\\det A=0$ and a contradiction in the augmented equations.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Apply the scalar rule",
-          "bodyLatex": "$\\det(kA) = k^2 \\det A = 3^2 \\cdot (2\\cdot4 - 2\\cdot1) = 54$."
+          "title": "Locate the singular case",
+          "bodyLatex": "$\\det A=(c-a)(t-b-d)=\\left(-6\\right)(t-\\left(3\\right))$. Hence only $t=3$ can fail to have a unique solution."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Check inconsistency",
+          "bodyLatex": "At that value, $R_3-R_1-R_2$ gives $0=w-u-v=-2$, a contradiction."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: det(kA) = k^2*detA = 54."
+        "note": "sympy: independently computed value = 3."
       }
     },
-    "unlim-M02-q040": {
-      "conceptSummary": "For an $n\\times n$ matrix, $\\det(kA)=k^n\\det A$; here $n=2$.",
+    "unlim-M02-q046": {
+      "conceptSummary": "Inconsistency requires $\\det A=0$ and a contradiction in the augmented equations.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Apply the scalar rule",
-          "bodyLatex": "$\\det(kA) = k^2 \\det A = 3^2 \\cdot (2\\cdot3 - 2\\cdot1) = 36$."
+          "title": "Locate the singular case",
+          "bodyLatex": "$\\det A=(c-a)(t-b-d)=\\left(-3\\right)(t-\\left(1\\right))$. Hence only $t=1$ can fail to have a unique solution."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Check inconsistency",
+          "bodyLatex": "At that value, $R_3-R_1-R_2$ gives $0=w-u-v=-9$, a contradiction."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: det(kA) = k^2*detA = 36."
+        "note": "sympy: independently computed value = 1."
+      }
+    },
+    "unlim-M02-q047": {
+      "conceptSummary": "Inconsistency requires $\\det A=0$ and a contradiction in the augmented equations.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Locate the singular case",
+          "bodyLatex": "$\\det A=(c-a)(t-b-d)=\\left(-3\\right)(t-\\left(2\\right))$. Hence only $t=2$ can fail to have a unique solution."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Check inconsistency",
+          "bodyLatex": "At that value, $R_3-R_1-R_2$ gives $0=w-u-v=-12$, a contradiction."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 2."
+      }
+    },
+    "unlim-M02-q048": {
+      "conceptSummary": "Inconsistency requires $\\det A=0$ and a contradiction in the augmented equations.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Locate the singular case",
+          "bodyLatex": "$\\det A=(c-a)(t-b-d)=\\left(-7\\right)(t-\\left(-2\\right))$. Hence only $t=-2$ can fail to have a unique solution."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Check inconsistency",
+          "bodyLatex": "At that value, $R_3-R_1-R_2$ gives $0=w-u-v=8$, a contradiction."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = -2."
+      }
+    },
+    "unlim-M02-q049": {
+      "conceptSummary": "A square linear system has a unique solution iff its coefficient determinant is nonzero.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Use triangularity",
+          "bodyLatex": "$\\det A(t)=3(t-4)(t-1)$. The singular parameters are $4,1$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Count only parameters in the set",
+          "bodyLatex": "Of the $7$ allowed integers, $2$ are singular, leaving $7-2=5$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 5."
+      }
+    },
+    "unlim-M02-q050": {
+      "conceptSummary": "A square linear system has a unique solution iff its coefficient determinant is nonzero.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Use triangularity",
+          "bodyLatex": "$\\det A(t)=3(t-6)(t-5)$. The singular parameters are $6,5$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Count only parameters in the set",
+          "bodyLatex": "Of the $5$ allowed integers, $1$ are singular, leaving $5-1=4$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 4."
+      }
+    },
+    "unlim-M02-q051": {
+      "conceptSummary": "A square linear system has a unique solution iff its coefficient determinant is nonzero.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Use triangularity",
+          "bodyLatex": "$\\det A(t)=3(t-9)(t-6)$. The singular parameters are $9,6$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Count only parameters in the set",
+          "bodyLatex": "Of the $8$ allowed integers, $1$ are singular, leaving $8-1=7$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 7."
+      }
+    },
+    "unlim-M02-q052": {
+      "conceptSummary": "A square linear system has a unique solution iff its coefficient determinant is nonzero.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Use triangularity",
+          "bodyLatex": "$\\det A(t)=3(t-8)(t-11)$. The singular parameters are $8,11$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Count only parameters in the set",
+          "bodyLatex": "Of the $9$ allowed integers, $1$ are singular, leaving $9-1=8$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 8."
+      }
+    },
+    "unlim-M02-q053": {
+      "conceptSummary": "A homogeneous square system has nontrivial solutions exactly when its determinant vanishes.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Reduce without changing determinant",
+          "bodyLatex": "Apply $R_2\\gets R_2-R_1$, $R_3\\gets R_3-2R_1$, then $R_3\\gets R_3-R_2$. The diagonal becomes $t-\\left(1\\right),t-\\left(0\\right),t-\\left(-5\\right)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve the factored determinant",
+          "bodyLatex": "$\\det A=(t-\\left(1\\right))(t-\\left(0\\right))(t-\\left(-5\\right))=0$. The largest root is $1$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 1."
+      }
+    },
+    "unlim-M02-q054": {
+      "conceptSummary": "A homogeneous square system has nontrivial solutions exactly when its determinant vanishes.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Reduce without changing determinant",
+          "bodyLatex": "Apply $R_2\\gets R_2-R_1$, $R_3\\gets R_3-2R_1$, then $R_3\\gets R_3-R_2$. The diagonal becomes $t-\\left(2\\right),t-\\left(-2\\right),t-\\left(-3\\right)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve the factored determinant",
+          "bodyLatex": "$\\det A=(t-\\left(2\\right))(t-\\left(-2\\right))(t-\\left(-3\\right))=0$. The largest root is $2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 2."
+      }
+    },
+    "unlim-M02-q055": {
+      "conceptSummary": "A homogeneous square system has nontrivial solutions exactly when its determinant vanishes.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Reduce without changing determinant",
+          "bodyLatex": "Apply $R_2\\gets R_2-R_1$, $R_3\\gets R_3-2R_1$, then $R_3\\gets R_3-R_2$. The diagonal becomes $t-\\left(-1\\right),t-\\left(-3\\right),t-\\left(1\\right)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve the factored determinant",
+          "bodyLatex": "$\\det A=(t-\\left(-1\\right))(t-\\left(-3\\right))(t-\\left(1\\right))=0$. The largest root is $1$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 1."
+      }
+    },
+    "unlim-M02-q056": {
+      "conceptSummary": "A homogeneous square system has nontrivial solutions exactly when its determinant vanishes.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Reduce without changing determinant",
+          "bodyLatex": "Apply $R_2\\gets R_2-R_1$, $R_3\\gets R_3-2R_1$, then $R_3\\gets R_3-R_2$. The diagonal becomes $t-\\left(3\\right),t-\\left(-5\\right),t-\\left(-3\\right)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve the factored determinant",
+          "bodyLatex": "$\\det A=(t-\\left(3\\right))(t-\\left(-5\\right))(t-\\left(-3\\right))=0$. The largest root is $3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 3."
+      }
+    },
+    "unlim-M02-q057": {
+      "conceptSummary": "Use two independent equations; the third is their sum.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Express the null vector",
+          "bodyLatex": "$y=-2z$, so $x=-ay-bz=(4-\\left(6\\right))z=-2z$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Justify division",
+          "bodyLatex": "If $z=0$, then $y=x=0$, contrary to the hypothesis. Hence $x/z=-2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = -2."
+      }
+    },
+    "unlim-M02-q058": {
+      "conceptSummary": "Use two independent equations; the third is their sum.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Express the null vector",
+          "bodyLatex": "$y=-5z$, so $x=-ay-bz=(15-\\left(2\\right))z=13z$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Justify division",
+          "bodyLatex": "If $z=0$, then $y=x=0$, contrary to the hypothesis. Hence $x/z=13$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 13."
+      }
+    },
+    "unlim-M02-q059": {
+      "conceptSummary": "Use two independent equations; the third is their sum.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Express the null vector",
+          "bodyLatex": "$y=-5z$, so $x=-ay-bz=(15-\\left(6\\right))z=9z$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Justify division",
+          "bodyLatex": "If $z=0$, then $y=x=0$, contrary to the hypothesis. Hence $x/z=9$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 9."
+      }
+    },
+    "unlim-M02-q060": {
+      "conceptSummary": "Use two independent equations; the third is their sum.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Express the null vector",
+          "bodyLatex": "$y=4z$, so $x=-ay-bz=(-4-\\left(5\\right))z=-9z$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Justify division",
+          "bodyLatex": "If $z=0$, then $y=x=0$, contrary to the hypothesis. Hence $x/z=-9$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = -9."
+      }
+    },
+    "unlim-M02-q061": {
+      "conceptSummary": "A rank-two homogeneous system has one free parameter; impose the integer norm bound on it.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Parameterize all solutions",
+          "bodyLatex": "$(x,y,z)=(-3k,-5k,k)$ for $k\\in\\mathbb Z$. Then $x^2+y^2+z^2=35k^2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Count both signs and zero",
+          "bodyLatex": "$|k|\\le\\left\\lfloor\\sqrt{\\frac{166}{35}}\\right\\rfloor=2$. There are $2\\cdot2+1=5$ triples."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 5."
+      }
+    },
+    "unlim-M02-q062": {
+      "conceptSummary": "A rank-two homogeneous system has one free parameter; impose the integer norm bound on it.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Parameterize all solutions",
+          "bodyLatex": "$(x,y,z)=(6k,4k,k)$ for $k\\in\\mathbb Z$. Then $x^2+y^2+z^2=53k^2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Count both signs and zero",
+          "bodyLatex": "$|k|\\le\\left\\lfloor\\sqrt{\\frac{214}{53}}\\right\\rfloor=2$. There are $2\\cdot2+1=5$ triples."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 5."
+      }
+    },
+    "unlim-M02-q063": {
+      "conceptSummary": "A rank-two homogeneous system has one free parameter; impose the integer norm bound on it.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Parameterize all solutions",
+          "bodyLatex": "$(x,y,z)=(5k,2k,k)$ for $k\\in\\mathbb Z$. Then $x^2+y^2+z^2=30k^2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Count both signs and zero",
+          "bodyLatex": "$|k|\\le\\left\\lfloor\\sqrt{\\frac{244}{15}}\\right\\rfloor=4$. There are $2\\cdot4+1=9$ triples."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 9."
+      }
+    },
+    "unlim-M02-q064": {
+      "conceptSummary": "A rank-two homogeneous system has one free parameter; impose the integer norm bound on it.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Parameterize all solutions",
+          "bodyLatex": "$(x,y,z)=(-3k,2k,k)$ for $k\\in\\mathbb Z$. Then $x^2+y^2+z^2=14k^2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Count both signs and zero",
+          "bodyLatex": "$|k|\\le\\left\\lfloor\\sqrt{\\frac{19}{2}}\\right\\rfloor=3$. There are $2\\cdot3+1=7$ triples."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 7."
+      }
+    },
+    "unlim-M02-q065": {
+      "conceptSummary": "The three-row Vandermonde determinant is $(b-a)(c-a)(c-b)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Subtract the first row",
+          "bodyLatex": "Factor $b-a=2$ from row 2 and $c-a=6$ from row 3."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Finish the remaining minor",
+          "bodyLatex": "$D=\\left(2\\right)\\left(6\\right)\\left(4\\right)=48$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 48."
+      }
+    },
+    "unlim-M02-q066": {
+      "conceptSummary": "The three-row Vandermonde determinant is $(b-a)(c-a)(c-b)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Subtract the first row",
+          "bodyLatex": "Factor $b-a=8$ from row 2 and $c-a=5$ from row 3."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Finish the remaining minor",
+          "bodyLatex": "$D=\\left(8\\right)\\left(5\\right)\\left(-3\\right)=-120$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = -120."
+      }
+    },
+    "unlim-M02-q067": {
+      "conceptSummary": "The three-row Vandermonde determinant is $(b-a)(c-a)(c-b)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Subtract the first row",
+          "bodyLatex": "Factor $b-a=-8$ from row 2 and $c-a=-2$ from row 3."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Finish the remaining minor",
+          "bodyLatex": "$D=\\left(-8\\right)\\left(-2\\right)\\left(6\\right)=96$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 96."
+      }
+    },
+    "unlim-M02-q068": {
+      "conceptSummary": "The three-row Vandermonde determinant is $(b-a)(c-a)(c-b)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Subtract the first row",
+          "bodyLatex": "Factor $b-a=3$ from row 2 and $c-a=-1$ from row 3."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Finish the remaining minor",
+          "bodyLatex": "$D=\\left(3\\right)\\left(-1\\right)\\left(-4\\right)=12$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 12."
+      }
+    },
+    "unlim-M02-q069": {
+      "conceptSummary": "For $sI+uv^T$ in order three, the determinant is $s^2(s+v^Tu)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Combine the rank-one contribution",
+          "bodyLatex": "$a+b+c=7$, so $s+a+b+c=13$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate the determinant",
+          "bodyLatex": "$D=s^2(s+a+b+c)=\\left(6\\right)^2\\left(13\\right)=468$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 468."
+      }
+    },
+    "unlim-M02-q070": {
+      "conceptSummary": "For $sI+uv^T$ in order three, the determinant is $s^2(s+v^Tu)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Combine the rank-one contribution",
+          "bodyLatex": "$a+b+c=4$, so $s+a+b+c=5$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate the determinant",
+          "bodyLatex": "$D=s^2(s+a+b+c)=\\left(1\\right)^2\\left(5\\right)=5$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 5."
+      }
+    },
+    "unlim-M02-q071": {
+      "conceptSummary": "For $sI+uv^T$ in order three, the determinant is $s^2(s+v^Tu)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Combine the rank-one contribution",
+          "bodyLatex": "$a+b+c=10$, so $s+a+b+c=11$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate the determinant",
+          "bodyLatex": "$D=s^2(s+a+b+c)=\\left(1\\right)^2\\left(11\\right)=11$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 11."
+      }
+    },
+    "unlim-M02-q072": {
+      "conceptSummary": "For $sI+uv^T$ in order three, the determinant is $s^2(s+v^Tu)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Combine the rank-one contribution",
+          "bodyLatex": "$a+b+c=4$, so $s+a+b+c=3$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate the determinant",
+          "bodyLatex": "$D=s^2(s+a+b+c)=\\left(-1\\right)^2\\left(3\\right)=3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 3."
+      }
+    },
+    "unlim-M02-q073": {
+      "conceptSummary": "A cyclic determinant factors as $(a+b+c)(a^2+b^2+c^2-ab-bc-ca)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Expand with signed minors",
+          "bodyLatex": "$D=\\left(5\\right)\\left(7\\right)-\\left(3\\right)\\left(21\\right)+\\left(6\\right)\\left(21\\right)=98$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Factor check",
+          "bodyLatex": "$a+b+c=14$, and the second factor is $7$, giving $98$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 98."
+      }
+    },
+    "unlim-M02-q074": {
+      "conceptSummary": "A cyclic determinant factors as $(a+b+c)(a^2+b^2+c^2-ab-bc-ca)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Expand with signed minors",
+          "bodyLatex": "$D=\\left(4\\right)\\left(8\\right)-\\left(4\\right)\\left(-8\\right)+\\left(2\\right)\\left(-12\\right)=40$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Factor check",
+          "bodyLatex": "$a+b+c=10$, and the second factor is $4$, giving $40$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 40."
+      }
+    },
+    "unlim-M02-q075": {
+      "conceptSummary": "A cyclic determinant factors as $(a+b+c)(a^2+b^2+c^2-ab-bc-ca)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Expand with signed minors",
+          "bodyLatex": "$D=\\left(3\\right)\\left(13\\right)-\\left(-2\\right)\\left(2\\right)+\\left(2\\right)\\left(10\\right)=63$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Factor check",
+          "bodyLatex": "$a+b+c=3$, and the second factor is $21$, giving $63$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 63."
+      }
+    },
+    "unlim-M02-q076": {
+      "conceptSummary": "A cyclic determinant factors as $(a+b+c)(a^2+b^2+c^2-ab-bc-ca)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Expand with signed minors",
+          "bodyLatex": "$D=\\left(-1\\right)\\left(-3\\right)-\\left(-1\\right)\\left(3\\right)+\\left(-4\\right)\\left(15\\right)=-54$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Factor check",
+          "bodyLatex": "$a+b+c=-6$, and the second factor is $9$, giving $-54$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = -54."
+      }
+    },
+    "unlim-M02-q077": {
+      "conceptSummary": "Expand the determinant as a polynomial before collecting the requested coefficient.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Expand along the first row",
+          "bodyLatex": "$D(x)=(x+a)((x+c)(x^2+1)-d)-b(x^2+1)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Collect powers",
+          "bodyLatex": "$D(x)=x^{4} + 11 \\cdot x^{3} + 26 \\cdot x^{2} + 12 \\cdot x + 30$. The coefficient of $x^2$ is $26$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 26."
+      }
+    },
+    "unlim-M02-q078": {
+      "conceptSummary": "Expand the determinant as a polynomial before collecting the requested coefficient.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Expand along the first row",
+          "bodyLatex": "$D(x)=(x+a)((x+c)(x^2+1)-d)-b(x^2+1)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Collect powers",
+          "bodyLatex": "$D(x)=x^{4} + 5 \\cdot x^{3} - 11 \\cdot x^{2} - x - 6$. The coefficient of $x^2$ is $-11$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = -11."
+      }
+    },
+    "unlim-M02-q079": {
+      "conceptSummary": "Expand the determinant as a polynomial before collecting the requested coefficient.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Expand along the first row",
+          "bodyLatex": "$D(x)=(x+a)((x+c)(x^2+1)-d)-b(x^2+1)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Collect powers",
+          "bodyLatex": "$D(x)=x^{4} + x^{3} - 2 \\cdot x^{2} - 5 \\cdot x - 15$. The coefficient of $x^2$ is $-2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = -2."
+      }
+    },
+    "unlim-M02-q080": {
+      "conceptSummary": "Expand the determinant as a polynomial before collecting the requested coefficient.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Expand along the first row",
+          "bodyLatex": "$D(x)=(x+a)((x+c)(x^2+1)-d)-b(x^2+1)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Collect powers",
+          "bodyLatex": "$D(x)=x^{4} - x^{3} - 3 \\cdot x^{2} - 2 \\cdot x - 1$. The coefficient of $x^2$ is $-3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = -3."
+      }
+    },
+    "unlim-M02-q081": {
+      "conceptSummary": "Linearity allows a finite sum of determinant polynomials to be evaluated termwise.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Expand once",
+          "bodyLatex": "$D_r=r^{2} + 6 \\cdot r - 23$; $\\sum r=28$ and $\\sum r^2=140$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Sum all three terms",
+          "bodyLatex": "$S=\\left(1\\right)\\left(140\\right)+\\left(6\\right)\\left(28\\right)+\\left(7\\right)\\left(-23\\right)=147$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 147."
+      }
+    },
+    "unlim-M02-q082": {
+      "conceptSummary": "Linearity allows a finite sum of determinant polynomials to be evaluated termwise.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Expand once",
+          "bodyLatex": "$D_r=- r^{2} - 3 \\cdot r - 11$; $\\sum r=6$ and $\\sum r^2=14$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Sum all three terms",
+          "bodyLatex": "$S=\\left(-1\\right)\\left(14\\right)+\\left(-3\\right)\\left(6\\right)+\\left(3\\right)\\left(-11\\right)=-65$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = -65."
+      }
+    },
+    "unlim-M02-q083": {
+      "conceptSummary": "Linearity allows a finite sum of determinant polynomials to be evaluated termwise.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Expand once",
+          "bodyLatex": "$D_r=r^{2} + 2 \\cdot r - 9$; $\\sum r=45$ and $\\sum r^2=285$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Sum all three terms",
+          "bodyLatex": "$S=\\left(1\\right)\\left(285\\right)+\\left(2\\right)\\left(45\\right)+\\left(9\\right)\\left(-9\\right)=294$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 294."
+      }
+    },
+    "unlim-M02-q084": {
+      "conceptSummary": "Linearity allows a finite sum of determinant polynomials to be evaluated termwise.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Expand once",
+          "bodyLatex": "$D_r=- 5 \\cdot r^{2} - 4 \\cdot r + 13$; $\\sum r=10$ and $\\sum r^2=30$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Sum all three terms",
+          "bodyLatex": "$S=\\left(-5\\right)\\left(30\\right)+\\left(-4\\right)\\left(10\\right)+\\left(4\\right)\\left(13\\right)=-138$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = -138."
+      }
+    },
+    "unlim-M02-q085": {
+      "conceptSummary": "One row swap negates the determinant; scaling a single row multiplies it; adding a multiple of another row preserves it.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Track each operation",
+          "bodyLatex": "$d=1\\longmapsto -1\\longmapsto \\left(-5\\right)\\left(-1\\right)=5\\longmapsto 5$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 5."
+      }
+    },
+    "unlim-M02-q086": {
+      "conceptSummary": "One row swap negates the determinant; scaling a single row multiplies it; adding a multiple of another row preserves it.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Track each operation",
+          "bodyLatex": "$d=5\\longmapsto -5\\longmapsto \\left(-4\\right)\\left(-5\\right)=20\\longmapsto 20$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 20."
+      }
+    },
+    "unlim-M02-q087": {
+      "conceptSummary": "One row swap negates the determinant; scaling a single row multiplies it; adding a multiple of another row preserves it.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Track each operation",
+          "bodyLatex": "$d=6\\longmapsto -6\\longmapsto \\left(5\\right)\\left(-6\\right)=-30\\longmapsto -30$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = -30."
+      }
+    },
+    "unlim-M02-q088": {
+      "conceptSummary": "One row swap negates the determinant; scaling a single row multiplies it; adding a multiple of another row preserves it.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Track each operation",
+          "bodyLatex": "$d=-4\\longmapsto 4\\longmapsto \\left(6\\right)\\left(4\\right)=24\\longmapsto 24$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 24."
+      }
+    },
+    "unlim-M02-q089": {
+      "conceptSummary": "A weighted row-cofactor sum is the determinant after replacing that row by the weights.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute the signed cofactors",
+          "bodyLatex": "$(C_{11},C_{12},C_{13})=(-1,5,-3)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Apply the weights",
+          "bodyLatex": "$S=\\left(-4\\right)\\left(-1\\right)+\\left(4\\right)\\left(5\\right)+\\left(4\\right)\\left(-3\\right)=12$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 12."
+      }
+    },
+    "unlim-M02-q090": {
+      "conceptSummary": "A weighted row-cofactor sum is the determinant after replacing that row by the weights.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute the signed cofactors",
+          "bodyLatex": "$(C_{11},C_{12},C_{13})=(-1,5,-3)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Apply the weights",
+          "bodyLatex": "$S=\\left(2\\right)\\left(-1\\right)+\\left(1\\right)\\left(5\\right)+\\left(-5\\right)\\left(-3\\right)=18$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 18."
+      }
+    },
+    "unlim-M02-q091": {
+      "conceptSummary": "A weighted row-cofactor sum is the determinant after replacing that row by the weights.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute the signed cofactors",
+          "bodyLatex": "$(C_{11},C_{12},C_{13})=(-1,5,-3)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Apply the weights",
+          "bodyLatex": "$S=\\left(3\\right)\\left(-1\\right)+\\left(6\\right)\\left(5\\right)+\\left(-2\\right)\\left(-3\\right)=33$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 33."
+      }
+    },
+    "unlim-M02-q092": {
+      "conceptSummary": "A weighted row-cofactor sum is the determinant after replacing that row by the weights.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute the signed cofactors",
+          "bodyLatex": "$(C_{11},C_{12},C_{13})=(-1,5,-3)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Apply the weights",
+          "bodyLatex": "$S=\\left(6\\right)\\left(-1\\right)+\\left(2\\right)\\left(5\\right)+\\left(-1\\right)\\left(-3\\right)=7$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 7."
+      }
+    },
+    "unlim-M02-q093": {
+      "conceptSummary": "In order three, $\\det(\\operatorname{adj}A)=(\\det A)^2$; determinants multiply and $\\det B^{-1}=1/\\det B$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Evaluate each determinant factor",
+          "bodyLatex": "$\\det(kI)=\\left(5\\right)^3=125$, $\\det(\\operatorname{adj}A)=\\left(2\\right)^2=4$, $\\det B^{-1}=\\frac{1}{6}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Multiply",
+          "bodyLatex": "$D=\\left(125\\right)\\left(4\\right)\\left(\\frac{1}{6}\\right)=\\frac{250}{3}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 250/3."
+      }
+    },
+    "unlim-M02-q094": {
+      "conceptSummary": "In order three, $\\det(\\operatorname{adj}A)=(\\det A)^2$; determinants multiply and $\\det B^{-1}=1/\\det B$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Evaluate each determinant factor",
+          "bodyLatex": "$\\det(kI)=\\left(-2\\right)^3=-8$, $\\det(\\operatorname{adj}A)=\\left(5\\right)^2=25$, $\\det B^{-1}=- \\frac{1}{5}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Multiply",
+          "bodyLatex": "$D=\\left(-8\\right)\\left(25\\right)\\left(- \\frac{1}{5}\\right)=40$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 40."
+      }
+    },
+    "unlim-M02-q095": {
+      "conceptSummary": "In order three, $\\det(\\operatorname{adj}A)=(\\det A)^2$; determinants multiply and $\\det B^{-1}=1/\\det B$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Evaluate each determinant factor",
+          "bodyLatex": "$\\det(kI)=\\left(-5\\right)^3=-125$, $\\det(\\operatorname{adj}A)=\\left(3\\right)^2=9$, $\\det B^{-1}=\\frac{1}{4}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Multiply",
+          "bodyLatex": "$D=\\left(-125\\right)\\left(9\\right)\\left(\\frac{1}{4}\\right)=- \\frac{1125}{4}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = -1125/4."
+      }
+    },
+    "unlim-M02-q096": {
+      "conceptSummary": "In order three, $\\det(\\operatorname{adj}A)=(\\det A)^2$; determinants multiply and $\\det B^{-1}=1/\\det B$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Evaluate each determinant factor",
+          "bodyLatex": "$\\det(kI)=\\left(5\\right)^3=125$, $\\det(\\operatorname{adj}A)=\\left(6\\right)^2=36$, $\\det B^{-1}=- \\frac{1}{4}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Multiply",
+          "bodyLatex": "$D=\\left(125\\right)\\left(36\\right)\\left(- \\frac{1}{4}\\right)=-1125$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = -1125."
+      }
+    },
+    "unlim-M02-q097": {
+      "conceptSummary": "Factor $A^{n-1}(A-cI)$ before taking determinants.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute the two small determinants",
+          "bodyLatex": "$\\det A=-4$, $\\det(A-cI)=\\left(-5\\right)\\left(-1\\right)=5$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Use multiplicativity",
+          "bodyLatex": "$D=\\left(-4\\right)^{1}\\left(5\\right)=-20$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = -20."
+      }
+    },
+    "unlim-M02-q098": {
+      "conceptSummary": "Factor $A^{n-1}(A-cI)$ before taking determinants.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute the two small determinants",
+          "bodyLatex": "$\\det A=9$, $\\det(A-cI)=\\left(-2\\right)\\left(-2\\right)=4$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Use multiplicativity",
+          "bodyLatex": "$D=\\left(9\\right)^{3}\\left(4\\right)=2916$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 2916."
+      }
+    },
+    "unlim-M02-q099": {
+      "conceptSummary": "Factor $A^{n-1}(A-cI)$ before taking determinants.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute the two small determinants",
+          "bodyLatex": "$\\det A=6$, $\\det(A-cI)=\\left(5\\right)\\left(4\\right)=20$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Use multiplicativity",
+          "bodyLatex": "$D=\\left(6\\right)^{1}\\left(20\\right)=120$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 120."
+      }
+    },
+    "unlim-M02-q100": {
+      "conceptSummary": "Factor $A^{n-1}(A-cI)$ before taking determinants.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute the two small determinants",
+          "bodyLatex": "$\\det A=4$, $\\det(A-cI)=\\left(4\\right)\\left(4\\right)=16$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Use multiplicativity",
+          "bodyLatex": "$D=\\left(4\\right)^{2}\\left(16\\right)=256$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 256."
+      }
+    },
+    "unlim-M02-q101": {
+      "conceptSummary": "For row vectors assembled into $V$, $G=VV^T$, hence $\\det G=(\\det V)^2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Evaluate the vector determinant",
+          "bodyLatex": "$\\det V=1+abc=1+\\left(3\\right)=4$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Square",
+          "bodyLatex": "$\\det G=\\left(4\\right)^2=16$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 16."
+      }
+    },
+    "unlim-M02-q102": {
+      "conceptSummary": "For row vectors assembled into $V$, $G=VV^T$, hence $\\det G=(\\det V)^2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Evaluate the vector determinant",
+          "bodyLatex": "$\\det V=1+abc=1+\\left(-3\\right)=-2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Square",
+          "bodyLatex": "$\\det G=\\left(-2\\right)^2=4$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 4."
+      }
+    },
+    "unlim-M02-q103": {
+      "conceptSummary": "For row vectors assembled into $V$, $G=VV^T$, hence $\\det G=(\\det V)^2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Evaluate the vector determinant",
+          "bodyLatex": "$\\det V=1+abc=1+\\left(-36\\right)=-35$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Square",
+          "bodyLatex": "$\\det G=\\left(-35\\right)^2=1225$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 1225."
+      }
+    },
+    "unlim-M02-q104": {
+      "conceptSummary": "For row vectors assembled into $V$, $G=VV^T$, hence $\\det G=(\\det V)^2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Evaluate the vector determinant",
+          "bodyLatex": "$\\det V=1+abc=1+\\left(40\\right)=41$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Square",
+          "bodyLatex": "$\\det G=\\left(41\\right)^2=1681$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 1681."
+      }
+    },
+    "unlim-M02-q105": {
+      "conceptSummary": "Reduce the rank-one update to a linear function of $\\sin\\theta$, whose range is $[-1,1]$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Simplify determinant",
+          "bodyLatex": "$D(\\theta)=176+\\left(64\\right)\\sin\\theta$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Maximize the sine contribution",
+          "bodyLatex": "$D_{\\max}=\\left(176\\right)+\\left(64\\right)=240$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 240."
+      }
+    },
+    "unlim-M02-q106": {
+      "conceptSummary": "Reduce the rank-one update to a linear function of $\\sin\\theta$, whose range is $[-1,1]$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Simplify determinant",
+          "bodyLatex": "$D(\\theta)=45+\\left(18\\right)\\sin\\theta$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Maximize the sine contribution",
+          "bodyLatex": "$D_{\\max}=\\left(45\\right)+\\left(18\\right)=63$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 63."
+      }
+    },
+    "unlim-M02-q107": {
+      "conceptSummary": "Reduce the rank-one update to a linear function of $\\sin\\theta$, whose range is $[-1,1]$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Simplify determinant",
+          "bodyLatex": "$D(\\theta)=64+\\left(-80\\right)\\sin\\theta$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Maximize the sine contribution",
+          "bodyLatex": "$D_{\\max}=\\left(64\\right)+\\left(80\\right)=144$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 144."
+      }
+    },
+    "unlim-M02-q108": {
+      "conceptSummary": "Reduce the rank-one update to a linear function of $\\sin\\theta$, whose range is $[-1,1]$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Simplify determinant",
+          "bodyLatex": "$D(\\theta)=350+\\left(125\\right)\\sin\\theta$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Maximize the sine contribution",
+          "bodyLatex": "$D_{\\max}=\\left(350\\right)+\\left(125\\right)=475$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 475."
+      }
+    },
+    "unlim-M02-q109": {
+      "conceptSummary": "Singularity gives a sine equation, with two solutions per full period.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Set the determinant to zero",
+          "bodyLatex": "$\\det A=35(2\\sin(3\\theta)-1)=0$, so $\\sin(3\\theta)=1/2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Count complete periods",
+          "bodyLatex": "For $0\\le 3\\theta< 6\\pi$ there are $3$ full periods, each with two roots. Total: $2\\cdot3=6$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 6."
+      }
+    },
+    "unlim-M02-q110": {
+      "conceptSummary": "Singularity gives a sine equation, with two solutions per full period.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Set the determinant to zero",
+          "bodyLatex": "$\\det A=4(2\\sin(4\\theta)-1)=0$, so $\\sin(4\\theta)=1/2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Count complete periods",
+          "bodyLatex": "For $0\\le 4\\theta< 8\\pi$ there are $4$ full periods, each with two roots. Total: $2\\cdot4=8$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 8."
+      }
+    },
+    "unlim-M02-q111": {
+      "conceptSummary": "Singularity gives a sine equation, with two solutions per full period.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Set the determinant to zero",
+          "bodyLatex": "$\\det A=8(2\\sin(5\\theta)-1)=0$, so $\\sin(5\\theta)=1/2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Count complete periods",
+          "bodyLatex": "For $0\\le 5\\theta< 10\\pi$ there are $5$ full periods, each with two roots. Total: $2\\cdot5=10$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 10."
+      }
+    },
+    "unlim-M02-q112": {
+      "conceptSummary": "Singularity gives a sine equation, with two solutions per full period.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Set the determinant to zero",
+          "bodyLatex": "$\\det A=21(2\\sin(2\\theta)-1)=0$, so $\\sin(2\\theta)=1/2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Count complete periods",
+          "bodyLatex": "For $0\\le 2\\theta< 4\\pi$ there are $2$ full periods, each with two roots. Total: $2\\cdot2=4$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 4."
+      }
+    },
+    "unlim-M02-q113": {
+      "conceptSummary": "Use $\\log_b(b^t)=t$ for $b>0$, $b\\ne1$, then subtract the first row.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Reduce logarithms and rows",
+          "bodyLatex": "$R_2-R_1=(0,3,10)$, $R_3-R_1=(0,1,2)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate the remaining minor",
+          "bodyLatex": "$D=2\\left(3\\right)-\\left(10\\right)=-4$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = -4."
+      }
+    },
+    "unlim-M02-q114": {
+      "conceptSummary": "Use $\\log_b(b^t)=t$ for $b>0$, $b\\ne1$, then subtract the first row.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Reduce logarithms and rows",
+          "bodyLatex": "$R_2-R_1=(0,1,6)$, $R_3-R_1=(0,1,2)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate the remaining minor",
+          "bodyLatex": "$D=2\\left(1\\right)-\\left(6\\right)=-4$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = -4."
+      }
+    },
+    "unlim-M02-q115": {
+      "conceptSummary": "Use $\\log_b(b^t)=t$ for $b>0$, $b\\ne1$, then subtract the first row.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Reduce logarithms and rows",
+          "bodyLatex": "$R_2-R_1=(0,-5,-2)$, $R_3-R_1=(0,1,2)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate the remaining minor",
+          "bodyLatex": "$D=2\\left(-5\\right)-\\left(-2\\right)=-8$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = -8."
+      }
+    },
+    "unlim-M02-q116": {
+      "conceptSummary": "Use $\\log_b(b^t)=t$ for $b>0$, $b\\ne1$, then subtract the first row.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Reduce logarithms and rows",
+          "bodyLatex": "$R_2-R_1=(0,5,-6)$, $R_3-R_1=(0,1,2)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate the remaining minor",
+          "bodyLatex": "$D=2\\left(5\\right)-\\left(-6\\right)=16$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 16."
+      }
+    },
+    "unlim-M02-q117": {
+      "conceptSummary": "Use row reduction to identify nonzero pivots; all options are possible ranks for a 3×3 matrix.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Clear the first column",
+          "bodyLatex": "$R_2\\gets R_2-cR_1$, $R_3\\gets R_3-dR_1$ give $\\begin{pmatrix}1 & 2 & 6 \\\\ 0 & -4 & 0 \\\\ 0 & 0 & -4\\end{pmatrix}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Count pivots",
+          "bodyLatex": "The diagonal entries are $1,-4,-4$, of which $3$ are nonzero. Rank $=3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 3."
+      }
+    },
+    "unlim-M02-q118": {
+      "conceptSummary": "Use row reduction to identify nonzero pivots; all options are possible ranks for a 3×3 matrix.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Clear the first column",
+          "bodyLatex": "$R_2\\gets R_2-cR_1$, $R_3\\gets R_3-dR_1$ give $\\begin{pmatrix}1 & 4 & 5 \\\\ 0 & -4 & 0 \\\\ 0 & 0 & 0\\end{pmatrix}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Count pivots",
+          "bodyLatex": "The diagonal entries are $1,-4,0$, of which $2$ are nonzero. Rank $=2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 2."
+      }
+    },
+    "unlim-M02-q119": {
+      "conceptSummary": "Use row reduction to identify nonzero pivots; all options are possible ranks for a 3×3 matrix.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Clear the first column",
+          "bodyLatex": "$R_2\\gets R_2-cR_1$, $R_3\\gets R_3-dR_1$ give $\\begin{pmatrix}1 & -5 & 6 \\\\ 0 & -2 & 0 \\\\ 0 & 0 & 0\\end{pmatrix}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Count pivots",
+          "bodyLatex": "The diagonal entries are $1,-2,0$, of which $2$ are nonzero. Rank $=2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 2."
+      }
+    },
+    "unlim-M02-q120": {
+      "conceptSummary": "Use row reduction to identify nonzero pivots; all options are possible ranks for a 3×3 matrix.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Clear the first column",
+          "bodyLatex": "$R_2\\gets R_2-cR_1$, $R_3\\gets R_3-dR_1$ give $\\begin{pmatrix}1 & -1 & 2 \\\\ 0 & -5 & 0 \\\\ 0 & 0 & 0\\end{pmatrix}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Count pivots",
+          "bodyLatex": "The diagonal entries are $1,-5,0$, of which $2$ are nonzero. Rank $=2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 2."
+      }
+    },
+    "unlim-M02-q121": {
+      "conceptSummary": "The complementary-minor identity gives $BC-F^2=a\\Delta$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Calculate the three cofactors",
+          "bodyLatex": "$B=ac-g^2=1$, $C=ab-h^2=-5$, $F=gh-af=5$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate the ratio",
+          "bodyLatex": "$\\Delta=-30$, so $\\frac{\\left(1\\right)\\left(-5\\right)-\\left(5\\right)^2}{-30}=1$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 1."
+      }
+    },
+    "unlim-M02-q122": {
+      "conceptSummary": "The complementary-minor identity gives $BC-F^2=a\\Delta$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Calculate the three cofactors",
+          "bodyLatex": "$B=ac-g^2=-33$, $C=ab-h^2=-7$, $F=gh-af=17$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate the ratio",
+          "bodyLatex": "$\\Delta=58$, so $\\frac{\\left(-33\\right)\\left(-7\\right)-\\left(17\\right)^2}{58}=-1$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = -1."
+      }
+    },
+    "unlim-M02-q123": {
+      "conceptSummary": "The complementary-minor identity gives $BC-F^2=a\\Delta$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Calculate the three cofactors",
+          "bodyLatex": "$B=ac-g^2=-23$, $C=ab-h^2=-8$, $F=gh-af=-20$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate the ratio",
+          "bodyLatex": "$\\Delta=-108$, so $\\frac{\\left(-23\\right)\\left(-8\\right)-\\left(-20\\right)^2}{-108}=2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 2."
+      }
+    },
+    "unlim-M02-q124": {
+      "conceptSummary": "The complementary-minor identity gives $BC-F^2=a\\Delta$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Calculate the three cofactors",
+          "bodyLatex": "$B=ac-g^2=-33$, $C=ab-h^2=-54$, $F=gh-af=33$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate the ratio",
+          "bodyLatex": "$\\Delta=-231$, so $\\frac{\\left(-33\\right)\\left(-54\\right)-\\left(33\\right)^2}{-231}=-3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = -3."
+      }
+    },
+    "unlim-M02-q125": {
+      "conceptSummary": "Subtracting $tR_1+R_2$ from row 3 factors the bordered determinant.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Factor the determinant",
+          "bodyLatex": "$D(t)=-(ac-b^2)(at^2+2bt+c)$, so here $D(t)=1152 \\cdot \\left(t - 5\\right) \\cdot \\left(t - 2\\right)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve the remaining quadratic",
+          "bodyLatex": "The two roots are $2$ and $5$. The larger is $5$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 5."
+      }
+    },
+    "unlim-M02-q126": {
+      "conceptSummary": "Subtracting $tR_1+R_2$ from row 3 factors the bordered determinant.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Factor the determinant",
+          "bodyLatex": "$D(t)=-(ac-b^2)(at^2+2bt+c)$, so here $D(t)=864 \\cdot t^{2} - 3456$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve the remaining quadratic",
+          "bodyLatex": "The two roots are $-2$ and $2$. The larger is $2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 2."
+      }
+    },
+    "unlim-M02-q127": {
+      "conceptSummary": "Subtracting $tR_1+R_2$ from row 3 factors the bordered determinant.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Factor the determinant",
+          "bodyLatex": "$D(t)=-(ac-b^2)(at^2+2bt+c)$, so here $D(t)=1024 \\cdot \\left(t - 3\\right) \\cdot \\left(t + 5\\right)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve the remaining quadratic",
+          "bodyLatex": "The two roots are $-5$ and $3$. The larger is $3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 3."
+      }
+    },
+    "unlim-M02-q128": {
+      "conceptSummary": "Subtracting $tR_1+R_2$ from row 3 factors the bordered determinant.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Factor the determinant",
+          "bodyLatex": "$D(t)=-(ac-b^2)(at^2+2bt+c)$, so here $D(t)=576 \\cdot \\left(t - 5\\right) \\cdot \\left(t + 1\\right)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve the remaining quadratic",
+          "bodyLatex": "The two roots are $-1$ and $5$. The larger is $5$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 5."
+      }
+    },
+    "unlim-M02-q129": {
+      "conceptSummary": "Solve for the integer $\\lfloor x\\rfloor$ first, then use $\\lfloor x\\rfloor=k\\iff k\\le x<k+1$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Evaluate the block determinant",
+          "bodyLatex": "$D(x)=\\left(-4\\right)(\\lfloor x\\rfloor-\\left(8\\right))=4$, so $\\lfloor x\\rfloor=7$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Read the endpoint",
+          "bodyLatex": "$x\\in[7,8)$, hence $U=8$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 8."
+      }
+    },
+    "unlim-M02-q130": {
+      "conceptSummary": "Solve for the integer $\\lfloor x\\rfloor$ first, then use $\\lfloor x\\rfloor=k\\iff k\\le x<k+1$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Evaluate the block determinant",
+          "bodyLatex": "$D(x)=\\left(-1\\right)(\\lfloor x\\rfloor-\\left(-15\\right))=-12$, so $\\lfloor x\\rfloor=-3$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Read the endpoint",
+          "bodyLatex": "$x\\in[-3,-2)$, hence $U=-2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = -2."
+      }
+    },
+    "unlim-M02-q131": {
+      "conceptSummary": "Solve for the integer $\\lfloor x\\rfloor$ first, then use $\\lfloor x\\rfloor=k\\iff k\\le x<k+1$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Evaluate the block determinant",
+          "bodyLatex": "$D(x)=\\left(-5\\right)(\\lfloor x\\rfloor-\\left(-15\\right))=-75$, so $\\lfloor x\\rfloor=0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Read the endpoint",
+          "bodyLatex": "$x\\in[0,1)$, hence $U=1$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 1."
+      }
+    },
+    "unlim-M02-q132": {
+      "conceptSummary": "Solve for the integer $\\lfloor x\\rfloor$ first, then use $\\lfloor x\\rfloor=k\\iff k\\le x<k+1$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Evaluate the block determinant",
+          "bodyLatex": "$D(x)=\\left(-3\\right)(\\lfloor x\\rfloor-\\left(16\\right))=54$, so $\\lfloor x\\rfloor=-2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Read the endpoint",
+          "bodyLatex": "$x\\in[-2,-1)$, hence $U=-1$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = -1."
+      }
+    },
+    "unlim-M02-q133": {
+      "conceptSummary": "Subtract the first row from the other two, then factor the resulting diagonal entries.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Separate the vanishing factors",
+          "bodyLatex": "$D(x)=(x-\\left(6\\right))\\,\\left(-5\\right)(x-\\left(6\\right))^{4}=\\left(-5\\right)(x-\\left(6\\right))^{5}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Check exactness",
+          "bodyLatex": "Since $e=-5\\ne0$, the exact multiplicity is $5$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 5."
+      }
+    },
+    "unlim-M02-q134": {
+      "conceptSummary": "Subtract the first row from the other two, then factor the resulting diagonal entries.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Separate the vanishing factors",
+          "bodyLatex": "$D(x)=(x-\\left(-4\\right))\\,\\left(6\\right)(x-\\left(-4\\right))^{3}=\\left(6\\right)(x-\\left(-4\\right))^{4}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Check exactness",
+          "bodyLatex": "Since $e=6\\ne0$, the exact multiplicity is $4$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 4."
+      }
+    },
+    "unlim-M02-q135": {
+      "conceptSummary": "Subtract the first row from the other two, then factor the resulting diagonal entries.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Separate the vanishing factors",
+          "bodyLatex": "$D(x)=(x-\\left(5\\right))\\,\\left(-4\\right)(x-\\left(5\\right))^{1}=\\left(-4\\right)(x-\\left(5\\right))^{2}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Check exactness",
+          "bodyLatex": "Since $e=-4\\ne0$, the exact multiplicity is $2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 2."
+      }
+    },
+    "unlim-M02-q136": {
+      "conceptSummary": "Subtract the first row from the other two, then factor the resulting diagonal entries.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Separate the vanishing factors",
+          "bodyLatex": "$D(x)=(x-\\left(-1\\right))\\,\\left(1\\right)(x-\\left(-1\\right))^{5}=\\left(1\\right)(x-\\left(-1\\right))^{6}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Check exactness",
+          "bodyLatex": "Since $e=1\\ne0$, the exact multiplicity is $6$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 6."
+      }
+    },
+    "unlim-M02-q137": {
+      "conceptSummary": "An odd-order skew-symmetric determinant is zero, but a nonzero diagonal shift gives $t(t^2+a^2+b^2+c^2)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Expand the shifted determinant",
+          "bodyLatex": "$D=\\left(5\\right)\\left(50\\right)-\\left(2\\right)\\left(15\\right)+\\left(-5\\right)\\left(-35\\right)=395$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Group paired terms",
+          "bodyLatex": "$D=\\left(5\\right)\\left(\\left(5\\right)^2+\\left(2\\right)^2+\\left(-5\\right)^2+\\left(-5\\right)^2\\right)=395$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 395."
+      }
+    },
+    "unlim-M02-q138": {
+      "conceptSummary": "An odd-order skew-symmetric determinant is zero, but a nonzero diagonal shift gives $t(t^2+a^2+b^2+c^2)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Expand the shifted determinant",
+          "bodyLatex": "$D=\\left(-2\\right)\\left(40\\right)-\\left(1\\right)\\left(-16\\right)+\\left(-3\\right)\\left(12\\right)=-100$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Group paired terms",
+          "bodyLatex": "$D=\\left(-2\\right)\\left(\\left(-2\\right)^2+\\left(1\\right)^2+\\left(-3\\right)^2+\\left(6\\right)^2\\right)=-100$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = -100."
+      }
+    },
+    "unlim-M02-q139": {
+      "conceptSummary": "An odd-order skew-symmetric determinant is zero, but a nonzero diagonal shift gives $t(t^2+a^2+b^2+c^2)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Expand the shifted determinant",
+          "bodyLatex": "$D=\\left(1\\right)\\left(17\\right)-\\left(-3\\right)\\left(11\\right)+\\left(-2\\right)\\left(10\\right)=30$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Group paired terms",
+          "bodyLatex": "$D=\\left(1\\right)\\left(\\left(1\\right)^2+\\left(-3\\right)^2+\\left(-2\\right)^2+\\left(-4\\right)^2\\right)=30$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 30."
+      }
+    },
+    "unlim-M02-q140": {
+      "conceptSummary": "An odd-order skew-symmetric determinant is zero, but a nonzero diagonal shift gives $t(t^2+a^2+b^2+c^2)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Expand the shifted determinant",
+          "bodyLatex": "$D=\\left(-2\\right)\\left(29\\right)-\\left(-1\\right)\\left(18\\right)+\\left(4\\right)\\left(-13\\right)=-92$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Group paired terms",
+          "bodyLatex": "$D=\\left(-2\\right)\\left(\\left(-2\\right)^2+\\left(-1\\right)^2+\\left(4\\right)^2+\\left(5\\right)^2\\right)=-92$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = -92."
+      }
+    },
+    "unlim-M02-q141": {
+      "conceptSummary": "Place input and output vectors in columns: $AP=Q$, so $\\det A=\\det Q/\\det P$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Evaluate both basis determinants",
+          "bodyLatex": "$\\det P=abc=9$; $\\det Q=f(de-1)=15$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Divide",
+          "bodyLatex": "$\\det A=\\frac{15}{9}=\\frac{5}{3}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 5/3."
+      }
+    },
+    "unlim-M02-q142": {
+      "conceptSummary": "Place input and output vectors in columns: $AP=Q$, so $\\det A=\\det Q/\\det P$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Evaluate both basis determinants",
+          "bodyLatex": "$\\det P=abc=-30$; $\\det Q=f(de-1)=-10$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Divide",
+          "bodyLatex": "$\\det A=\\frac{-10}{-30}=\\frac{1}{3}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 1/3."
+      }
+    },
+    "unlim-M02-q143": {
+      "conceptSummary": "Place input and output vectors in columns: $AP=Q$, so $\\det A=\\det Q/\\det P$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Evaluate both basis determinants",
+          "bodyLatex": "$\\det P=abc=12$; $\\det Q=f(de-1)=39$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Divide",
+          "bodyLatex": "$\\det A=\\frac{39}{12}=\\frac{13}{4}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 13/4."
+      }
+    },
+    "unlim-M02-q144": {
+      "conceptSummary": "Place input and output vectors in columns: $AP=Q$, so $\\det A=\\det Q/\\det P$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Evaluate both basis determinants",
+          "bodyLatex": "$\\det P=abc=-25$; $\\det Q=f(de-1)=-78$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Divide",
+          "bodyLatex": "$\\det A=\\frac{-78}{-25}=\\frac{78}{25}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 78/25."
+      }
+    },
+    "unlim-M02-q145": {
+      "conceptSummary": "Conjugate factors multiply to $(b+ic)(b-ic)=b^2+c^2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Expand and combine conjugates",
+          "bodyLatex": "$D=a(ad-1)-a(b^2+c^2)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Substitute",
+          "bodyLatex": "$D=\\left(-2\\right)\\left(-5\\right)-\\left(-2\\right)\\left(34\\right)=78$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 78."
+      }
+    },
+    "unlim-M02-q146": {
+      "conceptSummary": "Conjugate factors multiply to $(b+ic)(b-ic)=b^2+c^2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Expand and combine conjugates",
+          "bodyLatex": "$D=a(ad-1)-a(b^2+c^2)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Substitute",
+          "bodyLatex": "$D=\\left(5\\right)\\left(9\\right)-\\left(5\\right)\\left(18\\right)=-45$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = -45."
+      }
+    },
+    "unlim-M02-q147": {
+      "conceptSummary": "Conjugate factors multiply to $(b+ic)(b-ic)=b^2+c^2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Expand and combine conjugates",
+          "bodyLatex": "$D=a(ad-1)-a(b^2+c^2)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Substitute",
+          "bodyLatex": "$D=\\left(6\\right)\\left(17\\right)-\\left(6\\right)\\left(61\\right)=-264$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = -264."
+      }
+    },
+    "unlim-M02-q148": {
+      "conceptSummary": "Conjugate factors multiply to $(b+ic)(b-ic)=b^2+c^2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Expand and combine conjugates",
+          "bodyLatex": "$D=a(ad-1)-a(b^2+c^2)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Substitute",
+          "bodyLatex": "$D=\\left(3\\right)\\left(-13\\right)-\\left(3\\right)\\left(10\\right)=-69$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = -69."
+      }
+    },
+    "unlim-M02-q149": {
+      "conceptSummary": "An elementary row operation exposes the only factor that can vanish.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Remove the dependent part",
+          "bodyLatex": "Apply $R_3\\gets R_3-R_1-R_2$. Then $D=\\left(6\\right)(t-\\left(1\\right))$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Use the nonzero minor",
+          "bodyLatex": "Since $c-a=6\\ne0$, $t=1$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 1."
+      }
+    },
+    "unlim-M02-q150": {
+      "conceptSummary": "An elementary row operation exposes the only factor that can vanish.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Remove the dependent part",
+          "bodyLatex": "Apply $R_3\\gets R_3-R_1-R_2$. Then $D=\\left(4\\right)(t-\\left(-5\\right))$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Use the nonzero minor",
+          "bodyLatex": "Since $c-a=4\\ne0$, $t=-5$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = -5."
+      }
+    },
+    "unlim-M02-q151": {
+      "conceptSummary": "An elementary row operation exposes the only factor that can vanish.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Remove the dependent part",
+          "bodyLatex": "Apply $R_3\\gets R_3-R_1-R_2$. Then $D=\\left(2\\right)(t-\\left(-4\\right))$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Use the nonzero minor",
+          "bodyLatex": "Since $c-a=2\\ne0$, $t=-4$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = -4."
+      }
+    },
+    "unlim-M02-q152": {
+      "conceptSummary": "An elementary row operation exposes the only factor that can vanish.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Remove the dependent part",
+          "bodyLatex": "Apply $R_3\\gets R_3-R_1-R_2$. Then $D=\\left(3\\right)(t-\\left(-2\\right))$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Use the nonzero minor",
+          "bodyLatex": "Since $c-a=3\\ne0$, $t=-2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = -2."
+      }
+    },
+    "unlim-M02-q153": {
+      "conceptSummary": "Form the square product first; the determinant product law does not apply separately to rectangular factors.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Multiply the two factors",
+          "bodyLatex": "$AB=\\begin{pmatrix}1 & 4 \\\\ 1 & -6\\end{pmatrix}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Take its order-two determinant",
+          "bodyLatex": "$D=\\left(1\\right)\\left(-6\\right)-\\left(4\\right)=-10$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = -10."
+      }
+    },
+    "unlim-M02-q154": {
+      "conceptSummary": "Form the square product first; the determinant product law does not apply separately to rectangular factors.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Multiply the two factors",
+          "bodyLatex": "$AB=\\begin{pmatrix}-1 & 8 \\\\ 1 & 1\\end{pmatrix}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Take its order-two determinant",
+          "bodyLatex": "$D=\\left(-1\\right)\\left(1\\right)-\\left(8\\right)=-9$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = -9."
+      }
+    },
+    "unlim-M02-q155": {
+      "conceptSummary": "Form the square product first; the determinant product law does not apply separately to rectangular factors.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Multiply the two factors",
+          "bodyLatex": "$AB=\\begin{pmatrix}0 & 15 \\\\ 1 & 2\\end{pmatrix}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Take its order-two determinant",
+          "bodyLatex": "$D=\\left(0\\right)\\left(2\\right)-\\left(15\\right)=-15$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = -15."
+      }
+    },
+    "unlim-M02-q156": {
+      "conceptSummary": "Form the square product first; the determinant product law does not apply separately to rectangular factors.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Multiply the two factors",
+          "bodyLatex": "$AB=\\begin{pmatrix}9 & 12 \\\\ 1 & 9\\end{pmatrix}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Take its order-two determinant",
+          "bodyLatex": "$D=\\left(9\\right)\\left(9\\right)-\\left(12\\right)=69$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 69."
+      }
+    },
+    "unlim-M02-q157": {
+      "conceptSummary": "Scale out $k$: $ad-bc=0$ is unchanged for the integer coefficient entries $0,\\ldots,m$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Count singular cases exactly",
+          "bodyLatex": "For each $(a,b)\\in\\{0,\\ldots,4\\}^2$, count $(c,d)$ with $ad=bc$. The counts grouped by $a$ are $45, 17, 18, 16, 17$, totaling $113$ singular matrices."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Take the complement",
+          "bodyLatex": "There are $(4+1)^4=625$ equally likely matrices. $P=\\frac{625-113}{625}=\\frac{512}{625}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 512/625."
+      }
+    },
+    "unlim-M02-q158": {
+      "conceptSummary": "Scale out $k$: $ad-bc=0$ is unchanged for the integer coefficient entries $0,\\ldots,m$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Count singular cases exactly",
+          "bodyLatex": "For each $(a,b)\\in\\{0,\\ldots,1\\}^2$, count $(c,d)$ with $ad=bc$. The counts grouped by $a$ are $6, 4$, totaling $10$ singular matrices."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Take the complement",
+          "bodyLatex": "There are $(1+1)^4=16$ equally likely matrices. $P=\\frac{16-10}{16}=\\frac{3}{8}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 3/8."
+      }
+    },
+    "unlim-M02-q159": {
+      "conceptSummary": "Scale out $k$: $ad-bc=0$ is unchanged for the integer coefficient entries $0,\\ldots,m$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Count singular cases exactly",
+          "bodyLatex": "For each $(a,b)\\in\\{0,\\ldots,2\\}^2$, count $(c,d)$ with $ad=bc$. The counts grouped by $a$ are $15, 8, 8$, totaling $31$ singular matrices."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Take the complement",
+          "bodyLatex": "There are $(2+1)^4=81$ equally likely matrices. $P=\\frac{81-31}{81}=\\frac{50}{81}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 50/81."
+      }
+    },
+    "unlim-M02-q160": {
+      "conceptSummary": "Scale out $k$: $ad-bc=0$ is unchanged for the integer coefficient entries $0,\\ldots,m$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Count singular cases exactly",
+          "bodyLatex": "For each $(a,b)\\in\\{0,\\ldots,3\\}^2$, count $(c,d)$ with $ad=bc$. The counts grouped by $a$ are $28, 12, 12, 12$, totaling $64$ singular matrices."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Take the complement",
+          "bodyLatex": "There are $(3+1)^4=256$ equally likely matrices. $P=\\frac{256-64}{256}=\\frac{3}{4}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 3/4."
+      }
+    },
+    "unlim-M02-q161": {
+      "conceptSummary": "The order-two determinant is $ad-bc$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Subtract diagonal products",
+          "bodyLatex": "$D=\\left(-5\\right)\\left(-5\\right)-\\left(6\\right)\\left(-3\\right)=43$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 43."
+      }
+    },
+    "unlim-M02-q162": {
+      "conceptSummary": "The order-two determinant is $ad-bc$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Subtract diagonal products",
+          "bodyLatex": "$D=\\left(4\\right)\\left(2\\right)-\\left(5\\right)\\left(3\\right)=-7$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = -7."
+      }
+    },
+    "unlim-M02-q163": {
+      "conceptSummary": "The order-two determinant is $ad-bc$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Subtract diagonal products",
+          "bodyLatex": "$D=\\left(3\\right)\\left(-3\\right)-\\left(4\\right)\\left(3\\right)=-21$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = -21."
+      }
+    },
+    "unlim-M02-q164": {
+      "conceptSummary": "The order-two determinant is $ad-bc$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Subtract diagonal products",
+          "bodyLatex": "$D=\\left(-3\\right)\\left(-2\\right)-\\left(-3\\right)\\left(6\\right)=24$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 24."
+      }
+    },
+    "unlim-M02-q165": {
+      "conceptSummary": "$C_{12}=(-1)^{1+2}M_{12}=-M_{12}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Delete row 1 and column 2",
+          "bodyLatex": "$M_{12}=\\left(-3\\right)\\left(6\\right)-\\left(1\\right)\\left(-2\\right)=-16$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Apply the checkerboard sign",
+          "bodyLatex": "$C_{12}=-\\left(-16\\right)=16$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 16."
+      }
+    },
+    "unlim-M02-q166": {
+      "conceptSummary": "$C_{12}=(-1)^{1+2}M_{12}=-M_{12}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Delete row 1 and column 2",
+          "bodyLatex": "$M_{12}=\\left(-5\\right)\\left(3\\right)-\\left(2\\right)\\left(-1\\right)=-13$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Apply the checkerboard sign",
+          "bodyLatex": "$C_{12}=-\\left(-13\\right)=13$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 13."
+      }
+    },
+    "unlim-M02-q167": {
+      "conceptSummary": "$C_{12}=(-1)^{1+2}M_{12}=-M_{12}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Delete row 1 and column 2",
+          "bodyLatex": "$M_{12}=\\left(2\\right)\\left(4\\right)-\\left(-4\\right)\\left(-3\\right)=-4$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Apply the checkerboard sign",
+          "bodyLatex": "$C_{12}=-\\left(-4\\right)=4$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 4."
+      }
+    },
+    "unlim-M02-q168": {
+      "conceptSummary": "$C_{12}=(-1)^{1+2}M_{12}=-M_{12}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Delete row 1 and column 2",
+          "bodyLatex": "$M_{12}=\\left(-2\\right)\\left(6\\right)-\\left(3\\right)\\left(5\\right)=-27$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Apply the checkerboard sign",
+          "bodyLatex": "$C_{12}=-\\left(-27\\right)=27$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 27."
+      }
+    },
+    "unlim-M02-q169": {
+      "conceptSummary": "For three unknowns, $z=D_z/D$ with the constants replacing column 3.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Coefficient determinant",
+          "bodyLatex": "$D=\\left(2\\right)\\left(-4\\right)-\\left(1\\right)\\left(-1\\right)+\\left(2\\right)\\left(7\\right)=7$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Replace the third column",
+          "bodyLatex": "$D_z=\\det\\begin{pmatrix}2 & 1 & -5 \\\\ 1 & -3 & -4 \\\\ 2 & 1 & 2\\end{pmatrix}=\\left(2\\right)\\left(-2\\right)-\\left(1\\right)\\left(10\\right)+\\left(-5\\right)\\left(7\\right)=-49$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Divide",
+          "bodyLatex": "$z=\\frac{-49}{7}=-7$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = -7."
+      }
+    },
+    "unlim-M02-q170": {
+      "conceptSummary": "For three unknowns, $z=D_z/D$ with the constants replacing column 3.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Coefficient determinant",
+          "bodyLatex": "$D=\\left(6\\right)\\left(9\\right)-\\left(1\\right)\\left(-4\\right)+\\left(2\\right)\\left(11\\right)=80$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Replace the third column",
+          "bodyLatex": "$D_z=\\det\\begin{pmatrix}6 & 1 & -3 \\\\ 1 & -5 & 3 \\\\ 2 & 1 & 6\\end{pmatrix}=\\left(6\\right)\\left(-33\\right)-\\left(1\\right)\\left(0\\right)+\\left(-3\\right)\\left(11\\right)=-231$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Divide",
+          "bodyLatex": "$z=\\frac{-231}{80}=- \\frac{231}{80}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = -231/80."
+      }
+    },
+    "unlim-M02-q171": {
+      "conceptSummary": "For three unknowns, $z=D_z/D$ with the constants replacing column 3.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Coefficient determinant",
+          "bodyLatex": "$D=\\left(2\\right)\\left(19\\right)-\\left(1\\right)\\left(3\\right)+\\left(2\\right)\\left(-7\\right)=21$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Replace the third column",
+          "bodyLatex": "$D_z=\\det\\begin{pmatrix}2 & 1 & 6 \\\\ 1 & 4 & -5 \\\\ 2 & 1 & 5\\end{pmatrix}=\\left(2\\right)\\left(25\\right)-\\left(1\\right)\\left(15\\right)+\\left(6\\right)\\left(-7\\right)=-7$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Divide",
+          "bodyLatex": "$z=\\frac{-7}{21}=- \\frac{1}{3}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = -1/3."
+      }
+    },
+    "unlim-M02-q172": {
+      "conceptSummary": "For three unknowns, $z=D_z/D$ with the constants replacing column 3.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Coefficient determinant",
+          "bodyLatex": "$D=\\left(-1\\right)\\left(5\\right)-\\left(1\\right)\\left(-1\\right)+\\left(2\\right)\\left(-11\\right)=-26$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Replace the third column",
+          "bodyLatex": "$D_z=\\det\\begin{pmatrix}-1 & 1 & 6 \\\\ 1 & 6 & 2 \\\\ 2 & 1 & 4\\end{pmatrix}=\\left(-1\\right)\\left(22\\right)-\\left(1\\right)\\left(0\\right)+\\left(6\\right)\\left(-11\\right)=-88$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Divide",
+          "bodyLatex": "$z=\\frac{-88}{-26}=\\frac{44}{13}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 44/13."
+      }
+    },
+    "unlim-M02-q173": {
+      "conceptSummary": "Triangle area is half the absolute value of the coordinate determinant.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute signed double area",
+          "bodyLatex": "$D=ad-bc=\\left(4\\right)\\left(2\\right)-\\left(-1\\right)\\left(4\\right)=12$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Take absolute value and halve",
+          "bodyLatex": "$\\text{Area}=\\frac{|12|}{2}=6$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 6."
+      }
+    },
+    "unlim-M02-q174": {
+      "conceptSummary": "Triangle area is half the absolute value of the coordinate determinant.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute signed double area",
+          "bodyLatex": "$D=ad-bc=\\left(2\\right)\\left(6\\right)-\\left(-3\\right)\\left(-5\\right)=-3$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Take absolute value and halve",
+          "bodyLatex": "$\\text{Area}=\\frac{|-3|}{2}=\\frac{3}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 3/2."
+      }
+    },
+    "unlim-M02-q175": {
+      "conceptSummary": "Triangle area is half the absolute value of the coordinate determinant.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute signed double area",
+          "bodyLatex": "$D=ad-bc=\\left(2\\right)\\left(-4\\right)-\\left(5\\right)\\left(-3\\right)=7$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Take absolute value and halve",
+          "bodyLatex": "$\\text{Area}=\\frac{|7|}{2}=\\frac{7}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 7/2."
+      }
+    },
+    "unlim-M02-q176": {
+      "conceptSummary": "Triangle area is half the absolute value of the coordinate determinant.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute signed double area",
+          "bodyLatex": "$D=ad-bc=\\left(3\\right)\\left(1\\right)-\\left(1\\right)\\left(-1\\right)=4$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Take absolute value and halve",
+          "bodyLatex": "$\\text{Area}=\\frac{|4|}{2}=2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 2."
+      }
+    },
+    "unlim-M02-q177": {
+      "conceptSummary": "A consistent system in three unknowns has solution-set dimension $3-\\operatorname{rank}A$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Verify consistency and rank",
+          "bodyLatex": "$(x,y,z)=(3,1,1)$ is a solution. The row pivots are $1,0,0$; rank $=1$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Count free unknowns",
+          "bodyLatex": "$\\dim=3-1=2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 2."
+      }
+    },
+    "unlim-M02-q178": {
+      "conceptSummary": "A consistent system in three unknowns has solution-set dimension $3-\\operatorname{rank}A$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Verify consistency and rank",
+          "bodyLatex": "$(x,y,z)=(3,1,1)$ is a solution. The row pivots are $1,0,1$; rank $=2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Count free unknowns",
+          "bodyLatex": "$\\dim=3-2=1$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 1."
+      }
+    },
+    "unlim-M02-q179": {
+      "conceptSummary": "A consistent system in three unknowns has solution-set dimension $3-\\operatorname{rank}A$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Verify consistency and rank",
+          "bodyLatex": "$(x,y,z)=(12,1,1)$ is a solution. The row pivots are $1,1,1$; rank $=3$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Count free unknowns",
+          "bodyLatex": "$\\dim=3-3=0$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 0."
+      }
+    },
+    "unlim-M02-q180": {
+      "conceptSummary": "A consistent system in three unknowns has solution-set dimension $3-\\operatorname{rank}A$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Verify consistency and rank",
+          "bodyLatex": "$(x,y,z)=(0,1,1)$ is a solution. The row pivots are $1,0,3$; rank $=2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Count free unknowns",
+          "bodyLatex": "$\\dim=3-2=1$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 1."
+      }
+    },
+    "unlim-M02-q181": {
+      "conceptSummary": "The determinant is linear in each row. With the other rows fixed, a maximum over a row simplex occurs at a vertex.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Reduce to the row vertices",
+          "bodyLatex": "Each row is a convex combination of $(4,0,0),(0,4,0),(0,0,4)$. Repeated linearity makes the determinant a convex combination of the 27 vertex determinants. Those determinants are $0$ or $\\pm 64$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Exhibit equality",
+          "bodyLatex": "$A=4I_3$ is allowed and $\\det A=4^3=64$, so this bound is attained."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 64."
+      }
+    },
+    "unlim-M02-q182": {
+      "conceptSummary": "The determinant is linear in each row. With the other rows fixed, a maximum over a row simplex occurs at a vertex.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Reduce to the row vertices",
+          "bodyLatex": "Each row is a convex combination of $(6,0,0),(0,6,0),(0,0,6)$. Repeated linearity makes the determinant a convex combination of the 27 vertex determinants. Those determinants are $0$ or $\\pm 216$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Exhibit equality",
+          "bodyLatex": "$A=6I_3$ is allowed and $\\det A=6^3=216$, so this bound is attained."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 216."
+      }
+    },
+    "unlim-M02-q183": {
+      "conceptSummary": "The determinant is linear in each row. With the other rows fixed, a maximum over a row simplex occurs at a vertex.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Reduce to the row vertices",
+          "bodyLatex": "Each row is a convex combination of $(12,0,0),(0,12,0),(0,0,12)$. Repeated linearity makes the determinant a convex combination of the 27 vertex determinants. Those determinants are $0$ or $\\pm 1728$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Exhibit equality",
+          "bodyLatex": "$A=12I_3$ is allowed and $\\det A=12^3=1728$, so this bound is attained."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 1728."
+      }
+    },
+    "unlim-M02-q184": {
+      "conceptSummary": "The determinant is linear in each row. With the other rows fixed, a maximum over a row simplex occurs at a vertex.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Reduce to the row vertices",
+          "bodyLatex": "Each row is a convex combination of $(9,0,0),(0,9,0),(0,0,9)$. Repeated linearity makes the determinant a convex combination of the 27 vertex determinants. Those determinants are $0$ or $\\pm 729$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Exhibit equality",
+          "bodyLatex": "$A=9I_3$ is allowed and $\\det A=9^3=729$, so this bound is attained."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 729."
+      }
+    },
+    "unlim-M02-q185": {
+      "conceptSummary": "After expansion apply $\\alpha x+\\beta/x\\ge2\\sqrt{\\alpha\\beta}$ for positive $x,\\alpha,\\beta$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Expand and divide",
+          "bodyLatex": "$\\frac{\\det A(x)}{x}=6x+\\frac{8}{x}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Use AM–GM and check equality",
+          "bodyLatex": "The minimum is $2\\sqrt{48}=8 \\cdot \\sqrt{3}$. It is attained at $x=\\frac{2 \\cdot \\sqrt{3}}{3}>0$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 8*sqrt(3)."
+      }
+    },
+    "unlim-M02-q186": {
+      "conceptSummary": "After expansion apply $\\alpha x+\\beta/x\\ge2\\sqrt{\\alpha\\beta}$ for positive $x,\\alpha,\\beta$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Expand and divide",
+          "bodyLatex": "$\\frac{\\det A(x)}{x}=1x+\\frac{12}{x}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Use AM–GM and check equality",
+          "bodyLatex": "The minimum is $2\\sqrt{12}=4 \\cdot \\sqrt{3}$. It is attained at $x=2 \\cdot \\sqrt{3}>0$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 4*sqrt(3)."
+      }
+    },
+    "unlim-M02-q187": {
+      "conceptSummary": "After expansion apply $\\alpha x+\\beta/x\\ge2\\sqrt{\\alpha\\beta}$ for positive $x,\\alpha,\\beta$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Expand and divide",
+          "bodyLatex": "$\\frac{\\det A(x)}{x}=20x+\\frac{144}{x}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Use AM–GM and check equality",
+          "bodyLatex": "The minimum is $2\\sqrt{2880}=48 \\cdot \\sqrt{5}$. It is attained at $x=\\frac{6 \\cdot \\sqrt{5}}{5}>0$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 48*sqrt(5)."
+      }
+    },
+    "unlim-M02-q188": {
+      "conceptSummary": "After expansion apply $\\alpha x+\\beta/x\\ge2\\sqrt{\\alpha\\beta}$ for positive $x,\\alpha,\\beta$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Expand and divide",
+          "bodyLatex": "$\\frac{\\det A(x)}{x}=4x+\\frac{24}{x}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Use AM–GM and check equality",
+          "bodyLatex": "The minimum is $2\\sqrt{96}=8 \\cdot \\sqrt{6}$. It is attained at $x=\\sqrt{6}>0$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: independently computed value = 8*sqrt(6)."
       }
     }
   }

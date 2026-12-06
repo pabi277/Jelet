@@ -1,15 +1,28 @@
 # Phase 20 — Units Tracker
 
+> **Owner amendment (2026-12-06) — EXACTLY FOUR:** every question type/template,
+> **existing and new**, must emit **exactly 4 questions** when its unit is processed
+> or normalized in Phase 20. This supersedes the older 3–4/new-only count rule and
+> the freeze on legacy template counts. Normalize one unit at a time; do not bulk
+> regenerate unrelated units. Retain the first four seeded draws of each legacy
+> type, preserve retained question IDs, stems, options, keys and solutions, and never
+> reuse removed IDs. Only `qNumber` and bank/manifest count metadata may change.
+> Retain append-only registry/seed order. Pool exhaustion below four is a failure,
+> not an exception. M02 is normalized here; M01 and other units are unchanged and
+> need separate normalization work. Historical evidence remains historical; changed
+> banks require fresh gates and reviewer approval before DONE.
+
+
 > **Live progress for the one-unit-at-a-time template expansion.**
 > A unit is **DONE** only when the full workflow in `unit-workflow.md` passes and the unit
 > is committed. Update this file at the end of each unit (Step 9, after the Step 8 reviewer
 > gate approves). Do not mark DONE on a
 > unit whose gates are not green.
 >
-> **Locked Phase 20 rule:** every *new* template contributes **3–4 questions — maximum**.
+> **Locked Phase 20 rule:** every template in a processed unit contributes **exactly 4 questions**.
 > Templates are sourced from the **tier model**: tier 1 PYQ-backed (JELET + WBJEE + JEE
 > corpora), tier 2 canonical gap-fill, tier 3 excluded. Target per unit: all tier 1 + tier 2
-> types (~15 PYQ types + ~4–5 canonical types ≈ 19–20 templates → 57–80 questions).
+> types (~15 PYQ types + ~4–5 canonical types ≈ 19–20 templates → 76–80 questions).
 
 ## Status legend
 
@@ -24,9 +37,9 @@
 ## Baseline (verified at Phase 20 start)
 
 - **42 units** · **170 templates** · **1,684 questions** (41 units × 40 + E08 × 44).
-- Existing templates built at `DEFAULT_PER_TEMPLATE = 10` (E07 = 8) — **frozen** in
-  Phase 20; their output stays byte-identical.
-- **New templates** get 3–4 questions each via the builder's per-template override.
+- Historical baseline targets were `DEFAULT_PER_TEMPLATE = 10` (E07 = 8).
+  The owner amendment above replaces that count policy unit by unit.
+- **All templates in a processed unit** get exactly 4 questions each.
 - Table rows follow `bank_builder.UNITS_ORDER`; units may be *executed* in any order
   (`unit-workflow.md` pre-flight step 2). M01 was executed first.
 
@@ -42,7 +55,7 @@
 | P09 | PHYS | Thermal Expansion of Solids | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
 | P10 | PHYS | Transmission of Heat | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
 | M01 | MATH | Matrices up to Order 3 | 4 | 25 | 8 | 33 | 37 | 172 | DONE | `c65e53f` + correction `18cef89` + remediation `ca9d5b5` + round 2 `059d1dd` |
-| M02 | MATH | Determinants up to Order 3 | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
+| M02 | MATH | Determinants up to Order 3 | 4 | 32 | 5 | 37 | 41 | 164 | GATES GREEN — Step 8 re-review pending | Owner exact-four normalization supersedes prior approval at `b249b2c`; review required |
 | M03 | MATH | Complex Numbers | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
 | M04 | MATH | Co-ordinate Geometry (2D) | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
 | M05 | MATH | Vector Algebra | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
@@ -79,8 +92,14 @@
 
 ## Summary
 
-- Units: **42** · Templates (baseline 170 → **203** after M01) · Questions (baseline 1,684 → **1,816** after M01)
-- Units DONE: **1 / 42** (M01, Step 8 `APPROVE` on `059d1dd`, recorded in `record.md`).
+- Units: **42** · Current authored totals: **240 templates / 1,940 questions**.
+  M02 normalization removes 24 legacy draws: 1,964 → 1,940; no types removed.
+- Units DONE: **1 / 42** (M01 historically approved at `059d1dd`, 37 templates /
+  172 questions). M01's legacy counts are not yet normalized to the new rule.
+- M02: **41 templates × 4 = 164 questions**; prior approval at `b249b2c` and supplied
+  branch audit of `c8ee12a` are historical. Exact-four revision needs fresh review.
+- **Branch merge hold:** PR #25 exists, but this changed bank is not yet approved.
+  No merge authorization has been supplied. M03 remains paused.
 - **M01 audit note (2026-11-29):** the initial survey was truncated by the Drive reader
   (middle of large files omitted), so tier-1 tags skewed to JEE-2026. A full-corpus audit
   (JEE 2019–2026 = 122 M01, JELET = 35, WBJEE = 6) found 14 additional value-computable

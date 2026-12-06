@@ -1,5 +1,18 @@
 # Phase 20 PLAN — Per-Unit Template Expansion (One Unit at a Time, Fully Covered)
 
+> **Owner amendment (2026-12-06) — EXACTLY FOUR:** every question type/template,
+> **existing and new**, must emit **exactly 4 questions** when its unit is processed
+> or normalized in Phase 20. This supersedes the older 3–4/new-only count rule and
+> the freeze on legacy template counts. Normalize one unit at a time; do not bulk
+> regenerate unrelated units. Retain the first four seeded draws of each legacy
+> type, preserve retained question IDs, stems, options, keys and solutions, and never
+> reuse removed IDs. Only `qNumber` and bank/manifest count metadata may change.
+> Retain append-only registry/seed order. Pool exhaustion below four is a failure,
+> not an exception. M02 is normalized here; M01 and other units are unchanged and
+> need separate normalization work. Historical evidence remains historical; changed
+> banks require fresh gates and reviewer approval before DONE.
+
+
 > **Previous:** Phase 19 (Drive publish + gates, `932d3e8`/`65718d1`) · **Status:** planning
 > complete — **owner clearance locked** (2026-11-29). No code changes in this commit.
 > **Next:** Phase 21 (or continued Phase 20 batches, one unit per commit).
@@ -19,12 +32,12 @@ template for **every problem type** the unit admits — exam-backed or canonical
 it, rebuild that unit's bank, verify it, and commit. **One unit is fully covered before
 the next starts. No unit is skipped, no type is skipped.**
 
-**The locked clearance (owner, 2026-11-29):**
+**Original clearance (2026-11-29; count/freeze policy superseded above):**
 
 1. **As many templates as possible per unit** — every problem type the unit's scope
    admits becomes a template, not just the 4–5 the baseline ships.
-2. **3–4 questions max per new template** — the Phase 15 default of 10/template is
-   retired *for new templates* (see §2.1 for how existing templates stay untouched).
+2. **Exactly 4 questions per type, existing and new** — superseding the original
+   new-only 3–4 clearance under the owner amendment above.
 3. **All available PYQs of JELET, WBJEE and JEE feed the design** — the three Drive
    corpora are the design floor, not the ceiling (see §4).
 4. **Per-unit, nothing skipped** — all 42 units are processed one at a time, each fully
@@ -78,7 +91,7 @@ because the client samples the *bank*, never the template.
 ### 2.1 The one tooling update: per-template `per_tpl` override
 
 The Phase 15 builder applies a **unit-level** `per_tpl` (`PER_TEMPLATE.get(unit_id,
-DEFAULT_PER_TEMPLATE)`). Changing the global default to 3–4 would shrink *every* existing
+DEFAULT_PER_TEMPLATE)`). Changing the global default to 4 would shrink *every* existing
 template of *every* unit and regenerate all 42 banks — destroying the byte-identical
 baseline and breaking the one-unit-per-commit discipline. **Phase 20 therefore makes one
 builder change (a build-script tooling update, not a data-schema change):**
@@ -86,9 +99,9 @@ builder change (a build-script tooling update, not a data-schema change):**
 - `bank_builder.py` gains a **template-keyed** override, e.g.
   `PER_TEMPLATE_TPL = {"matrix_word_problem": 4, ...}` (exact key TBD in the first unit's
   commit), consulted **after** the unit-level value.
-- **Existing templates keep `per_tpl = 10`** — their seed windows, question counts and
-  outputs are untouched, so every existing question stays **byte-identical**.
-- **Every new Phase 20 template is registered with `per_tpl = 3–4`** via the override.
+- **Existing templates in the processed unit use `per_tpl = 4`** — retain their
+  first four seeded draws and IDs; unrelated units keep their current outputs.
+- **Every new Phase 20 template is registered with `per_tpl = 4`** via the override.
 
 This is the only scripts/generators change beyond adding classes + SPECs. It is
 documented here and in `unit-workflow.md` (Step 0) and is flagged for owner sign-off
@@ -100,7 +113,7 @@ alongside the `_data/` changes, since it affects all unit builds.
 
 | # | File | What changes |
 |:-:|:-----|:-------------|
-| 0 | `scripts/generators/bank_builder.py` | (once, first unit) per-template `per_tpl` override — new templates at 3–4, existing templates untouched |
+| 0 | `scripts/generators/bank_builder.py` | (once, first unit) per-template `per_tpl` override — new templates at 4, normalize existing templates in the processed unit too |
 | 1 | `scripts/generators/units/<UID>.py` | New `Generator` class(es) — the template logic |
 | 2 | `scripts/generators/registry.py` | One `(Class, template_name)` entry per new template, **appended at the END of the unit's block** |
 | 3 | `scripts/generators/verify_bank.py` | One `SPEC` entry (`params` regexes + `compute` lambda) per new template, so the answer is independently re-derived |
@@ -166,19 +179,19 @@ Only then does the phase move to the next unit. **A unit is never left half-done
 
 ## 4. Per-unit decision: which types, how many templates, how many questions each
 
-### 4.1 The 3–4 per-template rule (locked)
+### 4.1 The 4 per-template rule (locked)
 
-**Every new template contributes 3–4 questions — maximum.** No new template may target
-more than 4. The Phase 15 default of 10 (and the E07 override of 8) applies **only to
-existing templates**, which are frozen at their current output (§2.1).
+**Every template contributes exactly 4 questions**, including legacy types when
+their unit is processed. The Phase 15 defaults remain only for units awaiting
+normalization (§2.1); do not change their banks as a side effect.
 
-The 3–4 cap is deliberate:
+The 4 cap is deliberate:
 - **Depth over volume per type** — breadth of *types* is what "as many as possible"
   means; stuffing one type with 10 near-identical draws does not.
-- **Pool-exhaustion becomes cheap** — a canonical type only needs 3–4 unique
+- **Pool-exhaustion becomes cheap** — a canonical type only needs 4 unique
   SymPy-verified draws, so modest parameter pools no longer risk silently capping out.
 - **The bank still grows** — breadth of types, not depth per type, drives the count:
-  a unit with 19–20 types at 3–4 each yields **57–80 questions**, far above the
+  a unit with 19–20 types at 4 each yields **76–80 questions**, far above the
   Phase 15 baseline of 40.
 
 ### 4.2 The type inventory: PYQs as floor, canonical types as ceiling fill (locked)
@@ -199,8 +212,8 @@ the gap). PYQs define what examiners *have asked*; tier 2 is insurance against w
 *can* ask. Both tiers pass the same gates, so both belong in the bank.
 
 **Worked scale example (M01 · Matrices):** 15 PYQ-backed types + 4–5 canonical types =
-19–20 templates × 3–4 questions = **57–80 questions**, added to the baseline 40 (the
-frozen baseline templates are kept).
+19–20 total templates × 4 questions = **76–80 questions**, including normalized
+legacy templates (not an extra baseline of 40).
 
 ### 4.3 How the inventory is built (per unit, in the survey step)
 
@@ -215,12 +228,12 @@ frozen baseline templates are kept).
 4. **Target** = all Tier 1 + Tier 2 types, minus any already registered. Record the
    inventory and target in `record.md` before authoring.
 
-**Pool-exhaustion reality:** a template still contributes its full 3–4 only if its
+**Pool-exhaustion reality:** a template still contributes its full 4 only if its
 parameter pool is rich enough. The builder retries 60 seeds per question and **stops a
 template early** when it cannot produce a unique stem (this is why E08 is 44, not 50).
 Design each new template with a **large, varied parameter pool** (see the authoring
 guide). Measure the actual per-template yield in the gate output and record it — a
-template that caps out below 3 is a design signal, not a silent pass.
+template that caps out below 4 is a failure: fix its parameter pool before approval.
 
 ---
 

@@ -64,3 +64,13 @@ Every human contributor and AI coding agent working in this repository MUST obey
 3. **Zero Build Required for Everyday Dev:** Keep the app runnable via `python3 -m http.server 8000` (for Termux and CodeC Android Web Preview) with zero mandatory bundler step.
 4. **Automated Gates Before Every Phase Close:** Run `python3 scripts/verify_corpus.py`, `python3 scripts/verify_solutions_sympy.py`, `node scripts/check_tokens_and_links.mjs`, and headless browser tests (`360×800` mobile + `1440×900` desktop + `200%` text zoom + offline mode) before declaring any phase complete. When Phase 15C unlimited-unit banks are generated or regenerated, also run `python3 scripts/generators/verify_bank.py --all` and `node scripts/generators/render_check.mjs` (Phase 17 QA harness).
 5. **Owner Merge Authority:** Never open a PR, merge to `main`, or alter `_data/` truth schemas without recording verification evidence in `docs/phases/` and receiving owner sign-off.
+
+6. **Phase 20 Exact-Four Owner Amendment (2026-12-06):** When processing or normalizing
+   a unit, every template/type — existing and new — MUST emit **exactly 4 questions**.
+   This replaces the earlier new-only 3–4 rule and legacy count freeze. Normalize one
+   unit at a time; leave other unit banks unchanged. Keep the first four seeded draws
+   of each legacy type, preserve retained IDs and question/solution content (display
+   `qNumber` may be compacted), and never assign removed IDs to different questions.
+   Pool exhaustion below four fails the gate. M02 is normalized in this change;
+   earlier completed units such as M01 require a separate normalization pass.
+   Rerun gates and obtain review after count changes; previous approval is historical.
