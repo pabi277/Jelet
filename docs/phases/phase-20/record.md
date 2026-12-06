@@ -253,6 +253,8 @@ correct; the defects below were presentation/pedagogy bugs that parse cleanly, s
 
 #### M01 — pre-merge remediation (2026-12-06, on branch `arena/210c4f6d-jelet`)
 
+- **Commit:** `ca9d5b5` (unit commit; this hash line was added in a docs-only follow-up)
+
 The pre-merge reviewer (`pre-merge-reviewer-prompt.md`) reviewed HEAD `59e44ce` and
 returned **`CHANGES REQUIRED`**. It passed: 9/9 gates, 271/271 tests, all 112 new keys,
 PYQ overlap ≤ 26.7 %, and a clean merge-tree. Each finding and how it was resolved:
