@@ -841,6 +841,7 @@ M02 is **GATES GREEN — Step 8 re-review pending**, not DONE. PR #25 must be up
 and re-reviewed before merge; no merge authorization has been given. M03 stays paused.
 The two nonblocking JELET reference-number corrections mentioned in the supplied
 audit have not been guessed or fabricated; their exact replacements were not supplied.
+*(Superseded 2026-12-06 by the owner's M02 closure sign-off recorded below — M02 is now DONE under the exact-four rule.)*
 
 ---
 
@@ -1302,3 +1303,19 @@ reviewer pass stays scheduled for when the phase's units are DONE (its trigger
 — the last unit on the branch — has not occurred yet); this merge ships the
 two review-approved units ahead of it on the owner's explicit authorization
 (AGENTS §5.5).
+
+#### M02 — exact-four closure per owner sign-off (2026-12-06)
+
+- **Owner directive (verbatim, opening of branch `arena/41ff4166-jelet` from
+  `27b4f8f`):** `"Mark m02 done and start m04"`
+- **Disposition:** following delivery of M02's Step-8 exact-four re-review
+  prompt in chat (for exact-four normalization commit `b620f0d`, merged via
+  PR #25 `639ce9a` and unchanged on `main` at `27b4f8f`), the repository owner
+  closed M02 directly with the verbatim directive above (no separate reviewer
+  report body was pasted; recorded transparently as explicit owner sign-off
+  under `AGENTS.md`). Prior independent review evidence on the underlying 41
+  templates / 148 added questions remains on record (`APPROVE` at `b249b2c`,
+  branch C9/C10 `PASS` at `c8ee12a`, and full 9-gate + `test_m02_domains.py`
+  3/3 verification reproduced by the independent reviewer at `9bf37ea`).
+- **Status:** M02 (`41 templates × 4 = 164 questions`, `maxTwelfths = 1,968`)
+  is now **DONE (exact-four)** (**3 / 42** units DONE: M01, M02, M03).

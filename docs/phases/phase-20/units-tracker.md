@@ -55,8 +55,8 @@
 | P09 | PHYS | Thermal Expansion of Solids | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
 | P10 | PHYS | Transmission of Heat | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
 | M01 | MATH | Matrices up to Order 3 | 4 | 25 | 8 | 33 | 37 | 148 | DONE (exact-four) | Combined single-reply independent review APPROVE (2026-12-06); supersedes prior DONE at `059d1dd` |
-| M02 | MATH | Determinants up to Order 3 | 4 | 32 | 5 | 37 | 41 | 164 | GATES GREEN — Step 8 re-review pending | Owner exact-four normalization supersedes prior approval at `b249b2c`; review required |
-| M03 | MATH | Complex Numbers | 4 | 33 | 5 | 42 | 42 | 168 | DONE (exact-four) | Combined single-reply independent review APPROVE (2026-12-06); owner no-cap directive: 2 waves, 38 new templates (33 tier-1, 5 tier-2) |
+| M02 | MATH | Determinants up to Order 3 | 4 | 32 | 5 | 37 | 41 | 164 | DONE (exact-four) | Exact-four normalization at `b620f0d` (merged `639ce9a`); prior independent `APPROVE` at `b249b2c` + C9/C10 `PASS` at `c8ee12a`; closed DONE per explicit owner sign-off (2026-12-06) |
+| M03 | MATH | Complex Numbers | 4 | 33 | 5 | 38 | 42 | 168 | DONE (exact-four) | Combined single-reply independent review APPROVE (2026-12-06); owner no-cap directive: 2 waves, 38 new templates (33 tier-1, 5 tier-2) |
 | M04 | MATH | Co-ordinate Geometry (2D) | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
 | M05 | MATH | Vector Algebra | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
 | M06 | MATH | Differential Calculus | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
@@ -116,19 +116,17 @@
   1,956 → **2,044** questions; 42 templates × 4 = 168 (17 further tier-1,
   4 tier-2, plus the 4 legacy types); several earlier tier-3 exclusions were
   redesigned into Cat-I value/count questions and included.
-- Units DONE: **2 / 42** under the exact-four rule. M01 (37 templates × 4 = 148)
-  and M03 (42 templates × 4 = 168) are **DONE** — the owner-authorized combined
-  single-reply independent review (`639ce9a..9bf37ea`) returned **APPROVE** for
-  both units on 2026-12-06 (findings 1–4 MINOR, author actions in `record.md`).
-  M02 (41 templates) remains **GATES GREEN — Step 8 re-review pending**.
-- M01: **37 templates × 4 = 148 questions**; prior approvals (`059d1dd`, and the
-  branch audits before it) are historical. Exact-four revision needs fresh review.
-- M02: **41 templates × 4 = 164 questions**; prior approval at `b249b2c` and supplied
-  branch audit of `c8ee12a` are historical. Exact-four revision needs fresh review.
-- **Merged to `main` (2026-12-06) with explicit owner authorization** — PR merge
-  commit on `main` ships the review-approved M01 + M03 DONE state. M02 gates green,
-  its Step-8 re-review prompt delivered in chat (AGENTS §5.8). Next: record the M02
-  verdict, then M04 (next NOT STARTED unit; one chat per unit).
+- Units DONE: **3 / 42** under the exact-four rule:
+  - **M01** (`37 templates × 4 = 148`) and **M03** (`42 templates × 4 = 168`):
+    combined single-reply independent review (`639ce9a..9bf37ea`) returned
+    **APPROVE** on 2026-12-06 (findings 1–4 MINOR, author actions in `record.md`).
+  - **M02** (`41 templates × 4 = 164`): exact-four normalization at `b620f0d`
+    (merged `639ce9a`, prior per-unit `APPROVE` at `b249b2c` and branch C9/C10
+    `PASS` at `c8ee12a`), closed **DONE** on 2026-12-06 per explicit owner
+    sign-off (`"Mark m02 done and start m04"`, recorded verbatim in `record.md`).
+- **Merged to `main` (2026-12-06, `27b4f8f`) with explicit owner authorization** —
+  PR #26 shipped M01 + M03 DONE alongside M02's exact-four bank; M02 is now
+  closed DONE on `arena/41ff4166-jelet` and M04 is next in execution.
 - **M01 audit note (2026-11-29):** the initial survey was truncated by the Drive reader
   (middle of large files omitted), so tier-1 tags skewed to JEE-2026. A full-corpus audit
   (JEE 2019–2026 = 122 M01, JELET = 35, WBJEE = 6) found 14 additional value-computable
