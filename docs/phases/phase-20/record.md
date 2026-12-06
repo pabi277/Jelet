@@ -406,6 +406,34 @@ the merge-tree is clean.
   - node tests: ✅ 271/271, 0 skipped
   - A2: only the 10 owner-approved `A^{-1}` stems differ · A5 near-duplicates: none · A7 LaTeX lint: clean · A8 (in-repo JELET papers): no high-overlap items
   - Own sweep across the 132 new items: 0 identical-solution groups, 0 non-positive options in positive-answer templates, 0 symmetric transpose draws
-- **Reviewer gate (Step 8) on this commit: PENDING.** Run `reviewer-prompt.md`, then
-  `pre-merge-reviewer-prompt.md`, and record both verdicts here. The owner's written
-  confirmation of OWNER 1 and final sign-off are still required before any PR.
+- **Reviewer gate (Step 8) on unit commit `059d1dd`: `APPROVE`.** The reviewer ran
+  `reviewer-prompt.md` read-only against `0ad7b4b`, using a scratch rebuild and the
+  external PYQ corpora:
+  - **Keys:** solved all 172/172 M01 items independently in SymPy. Every key matches;
+    there are 0 second-correct, duplicate, or non-positive options.
+  - **Degenerate items and duplicates:** 0 transpose no-op draws, 0 near-duplicates
+    between items that differ only in inactive parameters, and 0 identical-solution
+    groups.
+  - **Gates:** all 9/9 gates pass (0 skipped), and the rebuild is byte-identical.
+  - **Originality (A8):** max overlap 0.278 against all 12 Drive PYQ files plus the
+    in-repo papers.
+  - **Rendering:** 0 KaTeX errors or overflow in headless Chromium at 360×800.
+
+  The reviewer raised two minor findings, both accepted and not blocking:
+  1. **Scaffolding values in stems.** The `with $a=…$` values in the stems are the known
+     deferral (round 1 MINOR 7 / round 2 MINOR 4).
+  2. **Sign display in `matrix_singular_param`, plus one old commit subject.** The
+     solutions (q153–156) print a negative λ coefficient as `+ \left(-c\right)\lambda`
+     instead of `- c\lambda`. This is mathematically correct and renders cleanly; it is
+     queued as a cosmetic change for the next M01 touch, so this approved commit is
+     not reopened. Separately, the historical commit `ca9d5b5` has the subject prefix
+     `Phase 20 M01:`. History is not rewritten.
+- **Pre-merge review (`pre-merge-reviewer-prompt.md`) of `0ad7b4b`:** C1–C13, P3, and P4
+  all pass, and no owner decisions are open. The only item was MAJOR P1/P2: record this
+  Step 8 `APPROVE` and mark M01 DONE. This docs-only commit resolves it. Per the
+  reviewer's instructions, no generator or `_data/` changes were made.
+- **OWNER 1 — confirmed in writing:** the owner confirmed "I confirmed of the A^{-1}
+  change." for the `stemLatex`-only `A^-1 → A^{-1}` fix on `unlim-M01-q021..q030`.
+  P4 and C3 pass.
+- **Merge status:** M01 is DONE. Opening and merging a PR to `main` still needs the
+  owner's final sign-off (AGENTS §5.5).
