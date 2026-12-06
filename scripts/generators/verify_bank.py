@@ -234,7 +234,7 @@ def _check_latex(latex: str, where: str, fails: list):
 # RAW_PARAMS are kept as strings (not run through _latex_num) — used for
 # multi-token blocks like a pmatrix that the compute lambda parses itself.
 # --------------------------------------------------------------------------- #
-RAW_PARAMS = {"matrix"}
+RAW_PARAMS = {"matrix", "kind"}
 # Entry position stated in the stem as "the $(r,c)$ element of ..." (1-based).
 RC_ROW = r"the \$\((\d+),\d+\)\$ element"
 RC_COL = r"the \$\(\d+,(\d+)\)\$ element"
@@ -516,9 +516,9 @@ SPECS = {
                              [p["r"] - 1, p["c0"] - 1],
     },
     "matrix_orthogonal_params": {
-        "params": {"aa": r"\$a=(\\frac\{[^}]+\}\{[^}]+\})",
-                   "bb": r"\$b=(\\frac\{[^}]+\}\{[^}]+\})",
-                   "cc": r"\$c=(\\frac\{[^}]+\}\{[^}]+\})"},
+        "params": {"aa": r"\$a=(-?\\frac\{[^}]+\}\{[^}]+\})",
+                   "bb": r"\$b=(-?\\frac\{[^}]+\}\{[^}]+\})",
+                   "cc": r"\$c=(-?\\frac\{[^}]+\}\{[^}]+\})"},
         "compute": lambda p: sp.simplify(-p["aa"] * p["cc"] / p["bb"]),
     },
     "matrix_power_polynomial": {
@@ -587,6 +587,36 @@ SPECS = {
         "params": {"k": r"set of (\d+) elements", "target": r"is (\d+)"},
         "compute": lambda p: sp.Integer(_count_combos(
             [sp.Integer(v) for v in range(int(p["k"]))], int(p["target"]))),
+    },
+    # M01 · Phase 20 pre-merge review remediation (2026-12-06)
+    "matrix_singular_param": {
+        "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)", "d": r"\$d=(\d+)", "e": r"\$e=(\d+)",
+                   "f": r"\$f=(\d+)", "g": r"\$g=(\d+)", "h": r"\$h=(\d+)", "i": r"\$i=(\d+)"},
+        "compute": lambda p: sp.solve(sp.Matrix([[p["a"], p["b"], sp.Symbol("lam")],
+                                                 [p["d"], p["e"], p["f"]],
+                                                 [p["g"], p["h"], p["i"]]]).det(),
+                                      sp.Symbol("lam"))[0],
+    },
+    "matrix_rotation_power": {
+        "params": {"k": r"\\theta = \\dfrac\{\\pi\}\{(\d+)\}", "n": r"\$n=(\d+)",
+                   "r": RC_ROW, "c0": RC_COL},
+        "compute": lambda p: sp.simplify((sp.Matrix([[sp.cos(sp.pi / p["k"]), -sp.sin(sp.pi / p["k"])],
+                                                     [sp.sin(sp.pi / p["k"]), sp.cos(sp.pi / p["k"])]])
+                                          ** int(p["n"]))[p["r"] - 1, p["c0"] - 1]),
+    },
+    "matrix_unipotent_power_3x3": {
+        "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)", "c": r"\$c=(\d+)", "n": r"\$n=(\d+)"},
+        "compute": lambda p: (sp.Matrix([[1, p["a"], p["b"]], [0, 1, p["c"]], [0, 0, 1]])
+                              ** int(p["n"]))[0, 2],
+    },
+    "matrix_adj_scalar_det": {
+        "params": {"n": r"order \$(\d+)\$", "d": r"\|A\| = (\d+)", "k": r"\$k=(\d+)", "m": r"\$m=(\d+)"},
+        "compute": lambda p: p["k"] ** p["n"] * (p["m"] ** p["n"] * p["d"]) ** (p["n"] - 1),
+    },
+    "matrix_involutory_idempotent": {
+        # A = [[p, q], [r, s]] with A^2 = I (target 1) or A^2 = A (target p): p^2 + q r = target
+        "params": {"p": r"\$p=(\d+)", "q": r"\$q=(\d+)", "kind": r"satisfies \$A\^2 = ([IA])\$"},
+        "compute": lambda p: ((1 if p["kind"] == "I" else p["p"]) - p["p"] ** 2) / p["q"],
     },
     # M02
     "det_3x3": {

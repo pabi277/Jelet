@@ -141,7 +141,9 @@ For each unit (in UNITS_ORDER or any chosen order):
    7. Evidence      — record type inventory + tier breakdown + per-template yield +
                       gate output in phase-20/record.md
    8. Commit        — ONE commit, ONLY this unit's allowed paths
-   9. Next unit     — only after this unit is fully green and committed
+   9. Reviewer gate — hand reviewer-prompt.md to an independent reviewer; record the
+                      verdict in record.md; fix + re-review until APPROVE
+  10. Next unit     — only after this unit is green, committed, and APPROVED
 ```
 
 **Definition of "fully covered" for a unit (acceptance):**
@@ -154,7 +156,9 @@ For each unit (in UNITS_ORDER or any chosen order):
 - ✅ Full gate suite green (see §5).
 - ✅ Evidence recorded in `docs/phases/phase-20/record.md` (inventory + tiers + yield).
 - ✅ Committed as a single unit-scoped commit on allowed paths only.
-- ✅ `units-tracker.md` updated: this unit marked DONE with its new counts.
+- ✅ Reviewer gate (`reviewer-prompt.md`) verdict `APPROVE` recorded in `record.md`.
+- ✅ `units-tracker.md` updated: this unit marked DONE with its new counts (only after
+  `APPROVE`; before that the row reads `GATES GREEN — Step 8 re-review pending`).
 
 Only then does the phase move to the next unit. **A unit is never left half-done.**
 
@@ -195,7 +199,8 @@ the gap). PYQs define what examiners *have asked*; tier 2 is insurance against w
 *can* ask. Both tiers pass the same gates, so both belong in the bank.
 
 **Worked scale example (M01 · Matrices):** 15 PYQ-backed types + 4–5 canonical types =
-19–20 templates × 3–4 questions = **57–80 questions**, replacing the baseline 40.
+19–20 templates × 3–4 questions = **57–80 questions**, added to the baseline 40 (the
+frozen baseline templates are kept).
 
 ### 4.3 How the inventory is built (per unit, in the survey step)
 
@@ -249,7 +254,8 @@ Run the **full** suite after each unit (not a subset):
 - **Allowed paths only:** `scripts/generators/` (the new template + registry + SPEC + the
   one-time builder override), `_data/practice-sets/`, `_data/solutions/`,
   `_data/manifest.json`, and `docs/phases/phase-20/*` (plus the regenerated
-  `docs/phases/phase-18/CALIBRATION_REPORT.md`).
+  `docs/phases/phase-18/CALIBRATION_REPORT.md`). `tests/phase17-qa-harness.test.mjs` may
+  change **only** for count/total and mutation assertions that the rebuild invalidates.
 - **No PR/merge to `main` without owner sign-off** (AGENTS §5.5). Phase 20 changes
   `_data/practice-sets/`, `_data/solutions/`, and `_data/manifest.json` — `_data/` truth
   data — so every unit commit (or a batch) requires documented evidence in

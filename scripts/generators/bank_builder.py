@@ -94,6 +94,9 @@ PER_TEMPLATE_TPL = {
     "matrix_mul_ops": 4, "matrix_det_scalar": 4, "matrix_trace_power": 4,
     "matrix_sym_count": 4, "matrix_skew_count": 4,
     "matrix_simultaneous_solve": 4, "matrix_count_tr_ata": 4,
+    "matrix_singular_param": 4, "matrix_rotation_power": 4,
+    "matrix_unipotent_power_3x3": 4, "matrix_adj_scalar_det": 4,
+    "matrix_involutory_idempotent": 4,
 }
 SEED_BASE = 9000
 SEED_STRIDE_TEMPLATE = 1000   # separate seed windows per template

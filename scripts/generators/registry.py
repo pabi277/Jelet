@@ -30,6 +30,8 @@ from .units.M01 import (
     M01Eigen2x2, M01TriDetParam, M01AdjParam, M01MulOps, M01DetScalar,
     M01TracePower, M01SymCount, M01SkewCount, M01SimultaneousSolve,
     M01CountTrAta,
+    M01SingularParam, M01RotationPower, M01UnipotentPower3, M01AdjScalarDet,
+    M01InvolutoryIdempotent,
 )
 from .units.M02 import (
     M02Det3x3, M02CofactorMinor, M02CramersX, M02DetScale,
@@ -199,6 +201,11 @@ REGISTRY = [
     (M01SkewCount, "matrix_skew_count"),
     (M01SimultaneousSolve, "matrix_simultaneous_solve"),
     (M01CountTrAta, "matrix_count_tr_ata"),
+    (M01SingularParam, "matrix_singular_param"),
+    (M01RotationPower, "matrix_rotation_power"),
+    (M01UnipotentPower3, "matrix_unipotent_power_3x3"),
+    (M01AdjScalarDet, "matrix_adj_scalar_det"),
+    (M01InvolutoryIdempotent, "matrix_involutory_idempotent"),
     # M02 · Determinants
     (M02Det3x3, "det_3x3"),
     (M02CofactorMinor, "cofactor_minor"),

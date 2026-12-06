@@ -59,7 +59,7 @@ test("render_check.mjs parses every bank LaTeX through KaTeX (0 failures)", () =
     encoding: "utf8",
   });
   assert.equal(r.status, 0, `render_check failed:\n${r.stdout}\n${r.stderr}`);
-  assert.match(r.stdout, /Render-checked 42 practice-set files, 1796 questions, 0 failures/);
+  assert.match(r.stdout, /Render-checked 42 practice-set files, 1816 questions, 0 failures/);
   assert.match(r.stdout, /\[ok\]   unlimited-M01\.json/);
 });
 
@@ -69,10 +69,10 @@ test("verify_bank.py --all exits 0 with per-unit pass counts", { skip: !HAS_PY }
     encoding: "utf8",
   });
   assert.equal(r.status, 0, `verify_bank failed:\n${r.stdout}\n${r.stderr}`);
-  assert.match(r.stdout, /Verified 42 practice-set files, 1796 questions, 0 failures/);
+  assert.match(r.stdout, /Verified 42 practice-set files, 1816 questions, 0 failures/);
   assert.match(r.stdout, /Per-unit pass counts:/);
   assert.match(r.stdout, /unlimited-E08\s+44 questions\s+ok/);
-  assert.match(r.stdout, /unlimited-M01\s+152 questions\s+ok/);
+  assert.match(r.stdout, /unlimited-M01\s+172 questions\s+ok/);
   assert.match(r.stdout, /\[ok\]   orphan SVGs: 0/);
   assert.match(r.stdout, /\[ok\]   unit coverage: 42\/42 banks in manifest/);
 });

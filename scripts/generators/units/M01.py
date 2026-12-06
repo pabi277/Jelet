@@ -119,7 +119,7 @@ class M01InverseElement(BaseGenerator):
         return {
             "stem": (
                 f"For $A=\\begin{{pmatrix}} {a} & {b} \\\\ {c} & {d} \\end{{pmatrix}}$ with "
-                f"$a={a}$, $b={b}$, $c={c}$, $d={d}$, the $(1,1)$ element of $A^{-1}$ is"
+                f"$a={a}$, $b={b}$, $c={c}$, $d={d}$, the $(1,1)$ element of $A^{{-1}}$ is"
             ),
             "options": options,
             "correct_letters": correct,
@@ -355,6 +355,9 @@ class M01EquationSolve(BaseGenerator):
             raise AssertionError("equation solve: singular A")
         x1 = sp.Integer(rng.choice([-3, -2, -1, 1, 2, 3]))
         x2 = sp.Integer(rng.choice([-3, -2, -1, 1, 2, 3]))
+        if x1 + x2 == 0:
+            # x2 = -x1 makes every draw answer 0 (degenerate across the template)
+            raise AssertionError("equation solve: x1 + x2 = 0")
         A = _mat2(a, b, c, d)
         B = sp.simplify(A * sp.Matrix([x1, x2]))
         b1, b2 = B[0, 0], B[1, 0]
@@ -376,8 +379,10 @@ class M01EquationSolve(BaseGenerator):
             "solution": {
                 "conceptSummary": "Solve $AX=B$ by inverting $A$: $X = A^{-1}B$.",
                 "steps": [
-                    {"stepNumber": 1, "title": "Invert and multiply",
-                     "bodyLatex": f"$X = A^{{-1}}B$, giving $x_1 = {x1}$, $x_2 = {x2}$, so $x_1 + x_2 = {latex_expr(ans)}$."},
+                    {"stepNumber": 1, "title": "Invert A",
+                     "bodyLatex": f"$\\det A = {a} \\cdot {d} - {b} \\cdot {c} = {latex_expr(det)}$, so $A^{{-1}} = \\dfrac{{1}}{{{latex_expr(det)}}}\\begin{{pmatrix}} {d} & {latex_expr(-b)} \\\\ {latex_expr(-c)} & {a} \\end{{pmatrix}}$."},
+                    {"stepNumber": 2, "title": "Multiply by the inverse",
+                     "bodyLatex": f"$X = A^{{-1}}B = \\dfrac{{1}}{{{latex_expr(det)}}}\\begin{{pmatrix}} {d} \\cdot {_p(b1)} - {b} \\cdot {_p(b2)} \\\\ -{c} \\cdot {_p(b1)} + {a} \\cdot {_p(b2)} \\end{{pmatrix}} = \\dfrac{{1}}{{{latex_expr(det)}}}\\begin{{pmatrix}} {latex_expr(d * b1 - b * b2)} \\\\ {latex_expr(-c * b1 + a * b2)} \\end{{pmatrix}}$, so $x_1 = {latex_expr(x1)}$, $x_2 = {latex_expr(x2)}$ and $x_1 + x_2 = {latex_expr(ans)}$."},
                 ],
                 "verification_note": f"sympy: solve AX=B -> x1+x2 = {ans}.",
             },
@@ -393,6 +398,10 @@ class M01CayleyHamiltonK(BaseGenerator):
         b = sp.Integer(rng.choice([1, 2]))
         c = sp.Integer(rng.choice([1, 2]))
         d = sp.Integer(rng.choice([2, 3, 4]))
+        if b < c:
+            # A and A^T have the same trace and determinant (same question, same key):
+            # canonicalise so a transpose pair renders the same stem and is de-duplicated
+            b, c = c, b
         tr = sp.simplify(a + d)
         k = sp.simplify(a * d - b * c)               # Cayley-Hamilton constant
         values = [k, tr, -k, sp.simplify(a * d + b * c)]
@@ -429,9 +438,19 @@ class M01ProductIdentityT(BaseGenerator):
     def _dec(v):
         return f"{float(v):g}"
 
+    @classmethod
+    def _decp(cls, v):
+        """Decimal, wrapped in parentheses when negative (e.g. ``0.25 + (-0.5)``)."""
+        return f"({cls._dec(v)})" if v < 0 else cls._dec(v)
+
     def make(self, rng: SeededRNG):
         x = rng.choice(self._POOL)
         y = rng.choice(self._POOL)
+        if x + y == 0:
+            raise AssertionError("product identity: x + y = 0 collapses t to 0")
+        if x > y:
+            # t is symmetric in x and y: canonical order so a swapped pair is de-duplicated
+            x, y = y, x
         t = sp.simplify((x + y) / (1 + x * y))       # A(x)A(y) = sqrt(1+xy) A(t)
         values = [t, sp.simplify((x - y) / (1 + x * y)),
                   sp.simplify((x + y) / (1 - x * y)),
@@ -451,7 +470,7 @@ class M01ProductIdentityT(BaseGenerator):
                 "conceptSummary": "For this family, $A(x)A(y) = \\sqrt{1+xy}\\,A(t)$ with $t = \\dfrac{x+y}{1+xy}$.",
                 "steps": [
                     {"stepNumber": 1, "title": "Apply the product identity",
-                     "bodyLatex": f"$t = \\dfrac{{x+y}}{{1+xy}} = \\dfrac{{{self._dec(x)}+{self._dec(y)}}}{{1+({self._dec(x)}\\cdot{self._dec(y)})}} = {latex_expr(t)}$."},
+                     "bodyLatex": f"$t = \\dfrac{{x+y}}{{1+xy}} = \\dfrac{{{self._dec(x)} + {self._decp(y)}}}{{1 + {self._decp(x)} \\cdot {self._decp(y)}}} = {latex_expr(t)}$."},
                 ],
                 "verification_note": f"sympy: t = (x+y)/(1+xy) = {t}.",
             },
@@ -507,6 +526,8 @@ class M01Trace(BaseGenerator):
         b = sp.Integer(rng.choice([1, 2, 3]))
         c = sp.Integer(rng.choice([1, 2]))
         d = sp.Integer(rng.choice([3, 4, 5]))
+        if a > d:
+            a, d = d, a
         tr = sp.simplify(a + d)
         values = [tr, sp.simplify(b + c), sp.simplify(a * d),
                   sp.simplify(a + b + c + d)]
@@ -604,7 +625,7 @@ class M01Product3x3Entry(BaseGenerator):
             "solution": {
                 "conceptSummary": "The $(r,c)$ entry of $AB$ is the dot product of row $r$ of $A$ with column $c$ of $B$.",
                 "steps": [
-                    {"stepNumber": 1, "title": "Row r of A · Column c of B",
+                    {"stepNumber": 1, "title": f"Row {r} of A · Column {col} of B",
                      "bodyLatex": f"$(AB)_{{{r},{col}}} = {_dot(A, B, int(r), int(col))}$."},
                 ],
                 "verification_note": f"sympy: (AB)[{r},{col}] = {ans}.",
@@ -632,7 +653,7 @@ class M01Adjugate3x3Entry(BaseGenerator):
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
-                f"For the matrix $\\begin{{pmatrix}} {a} & {b} & {c} \\\\ "
+                f"For the matrix $A = \\begin{{pmatrix}} {a} & {b} & {c} \\\\ "
                 f"{d} & {e} & {f} \\\\ {g} & {h} & {i} \\end{{pmatrix}}$ with "
                 f"$a={a}$, $b={b}$, $c={c}$, $d={d}$, $e={e}$, $f={f}$, "
                 f"$g={g}$, $h={h}$, $i={i}$, "
@@ -675,7 +696,7 @@ class M01Inverse3x3Entry(BaseGenerator):
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
-                f"For the matrix $\\begin{{pmatrix}} {a} & {b} & {c} \\\\ "
+                f"For the matrix $A = \\begin{{pmatrix}} {a} & {b} & {c} \\\\ "
                 f"{d} & {e} & {f} \\\\ {g} & {h} & {i} \\end{{pmatrix}}$ with "
                 f"$a={a}$, $b={b}$, $c={c}$, $d={d}$, $e={e}$, $f={f}$, "
                 f"$g={g}$, $h={h}$, $i={i}$, "
@@ -772,7 +793,7 @@ class M01SquareEntry(BaseGenerator):
             "solution": {
                 "conceptSummary": "$A^2 = A \\cdot A$; its $(r,c)$ entry is the dot product of row $r$ of $A$ with column $c$ of $A$.",
                 "steps": [
-                    {"stepNumber": 1, "title": "Row r of A · Column c of A",
+                    {"stepNumber": 1, "title": f"Row {r} of A · Column {col} of A",
                      "bodyLatex": f"$(A^2)_{{{r},{col}}} = {_dot(A, A, int(r), int(col))}$."},
                 ],
                 "verification_note": f"sympy: (A^2)[{r},{col}] = {ans}.",
@@ -842,7 +863,10 @@ class M01OrthogonalParams(BaseGenerator):
 
     @staticmethod
     def _frac(v):
-        return f"\\frac{{{v.p}}}{{{v.q}}}" if v.q != 1 else f"{v}"
+        if v.q == 1:
+            return f"{v}"
+        sign = "-" if v < 0 else ""
+        return f"{sign}\\frac{{{abs(v.p)}}}{{{v.q}}}"
 
     def make(self, rng: SeededRNG):
         a, b, c, d = rng.choice(self._POOL)
@@ -1003,7 +1027,7 @@ class M01TriDetParam(BaseGenerator):
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
-                f"For the matrix $\\begin{{pmatrix}} {d1} & {x} & {y} \\\\ 0 & \\alpha & {z} \\\\ "
+                f"For the matrix $A = \\begin{{pmatrix}} {d1} & {x} & {y} \\\\ 0 & \\alpha & {z} \\\\ "
                 f"0 & 0 & {d3} \\end{{pmatrix}}$ with $d_1={d1}$, $x={x}$, $y={y}$, $z={z}$, "
                 f"$d_3={d3}$, if $|A|^2 = {k}$, then $|\\alpha|$ is"
             ),
@@ -1044,6 +1068,14 @@ class M01AdjParam(BaseGenerator):
         def row(i):
             return " & ".join(latex_expr(cells[i][j]) for j in range(3))
         ans = sp.simplify(k_val)
+        kk = sp.Symbol("k")
+        det_expr = sp.expand(sp.Matrix(cells).det())
+        const = sp.simplify(det_expr - coeff * kk)
+        # cofactor of the k cell in the given matrix = coefficient of k
+        cof_tex = (f"(-1)^{{{r}+{col}}}\\begin{{vmatrix}} "
+                   + " \\\\ ".join(" & ".join(latex_expr(cells[i][j]) for j in range(3) if j != col - 1)
+                                    for i in range(3) if i != r - 1)
+                   + " \\end{vmatrix}")
         values = [ans, sp.simplify(-ans), sp.simplify(ans + 1), sp.simplify(ans - 1)]
         if len({sp.simplify(v) for v in values}) < 4:
             values = [ans, ans + 1, ans - 1, ans + 2]
@@ -1060,8 +1092,12 @@ class M01AdjParam(BaseGenerator):
             "solution": {
                 "conceptSummary": "$\\left|\\operatorname{adj} A\\right| = |A|^{n-1}$; expanding the determinant of the given adjugate (linear in $k$) and solving gives $k$.",
                 "steps": [
-                    {"stepNumber": 1, "title": "Solve from the adjugate determinant",
-                     "bodyLatex": f"$\\left|\\operatorname{{adj}} A\\right| = |A|^{{3-1}} = {_p(det)}^2 = {latex_expr(det ** 2)}$. Expanding the given determinant gives an expression linear in $k$; setting it equal to ${latex_expr(det ** 2)}$ gives $k = {latex_expr(ans)}$."},
+                    {"stepNumber": 1, "title": "Value of the adjugate determinant",
+                     "bodyLatex": f"$\\left|\\operatorname{{adj}} A\\right| = |A|^{{3-1}} = {_p(det)}^2 = {latex_expr(det ** 2)}$."},
+                    {"stepNumber": 2, "title": "Expand the given determinant along the row containing k",
+                     "bodyLatex": f"The coefficient of $k$ is its cofactor ${cof_tex} = {latex_expr(coeff)}$; the other two terms of row ${r}$ add up to ${latex_expr(const)}$. So $\\left|\\operatorname{{adj}} A\\right| = {latex_expr(det_expr)}$."},
+                    {"stepNumber": 3, "title": "Solve the linear equation",
+                     "bodyLatex": f"${latex_expr(det_expr)} = {latex_expr(det ** 2)} \\Rightarrow k = \\dfrac{{{latex_expr(det ** 2)} - {_p(const)}}}{{{latex_expr(coeff)}}} = {latex_expr(ans)}$."},
                 ],
                 "verification_note": f"sympy: solve det(adj A) = |A|^2 for k -> k = {ans}.",
             },
@@ -1119,7 +1155,7 @@ class M01DetScalar(BaseGenerator):
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
-                f"For the matrix $\\begin{{pmatrix}} {a} & {b} & {c} \\\\ "
+                f"For the matrix $A = \\begin{{pmatrix}} {a} & {b} & {c} \\\\ "
                 f"{d} & {e} & {f} \\\\ {g} & {h} & {i} \\end{{pmatrix}}$ with "
                 f"$a={a}$, $b={b}$, $c={c}$, $d={d}$, $e={e}$, $f={f}$, "
                 f"$g={g}$, $h={h}$, $i={i}$, $k={k}$, the value of $\\det(kA)$ is"
@@ -1150,6 +1186,14 @@ class M01TracePower(BaseGenerator):
         A = _mat2(a, b, c, d)
         P = sp.simplify(A ** n)
         tr = sp.simplify(P.trace())
+        t1, dt = sp.simplify(a + d), sp.simplify(a * d - b * c)
+        traces = [sp.Integer(2), t1]                  # tr(A^0), tr(A^1)
+        for _ in range(2, int(n) + 1):
+            traces.append(sp.simplify(t1 * traces[-1] - dt * traces[-2]))
+        assert traces[int(n)] == tr
+        rec = ", ".join(
+            f"\\operatorname{{tr}}(A^{{{m}}}) = {_p(t1)} \\cdot {_p(traces[m - 1])} - {_p(dt)} \\cdot {_p(traces[m - 2])} = {latex_expr(traces[m])}"
+            for m in range(2, int(n) + 1))
         values = [tr, sp.simplify((a + d) ** n), sp.simplify(tr + 1),
                   sp.simplify(a ** n + d ** n)]
         if len({sp.simplify(v) for v in values}) < 4:
@@ -1163,10 +1207,14 @@ class M01TracePower(BaseGenerator):
             "options": options,
             "correct_letters": correct,
             "solution": {
-                "conceptSummary": "Multiply out $A^n$ (repeated squaring or step by step) and add its diagonal entries.",
+                "conceptSummary": "Cayley-Hamilton: $A^2 = (\\operatorname{tr} A)A - (\\det A)I$. Multiplying by $A^{m-2}$ and taking traces gives $\\operatorname{tr}(A^m) = (\\operatorname{tr} A)\\operatorname{tr}(A^{m-1}) - (\\det A)\\operatorname{tr}(A^{m-2})$, with $\\operatorname{tr}(A^0) = 2$.",
                 "steps": [
-                    {"stepNumber": 1, "title": "Matrix power then trace",
-                     "bodyLatex": f"$A^{{{n}}} = {_pm(P)}$, so $\\operatorname{{tr}}(A^{{{n}}}) = {latex_expr(P[0, 0])} + {latex_expr(P[1, 1])} = {latex_expr(tr)}$."},
+                    {"stepNumber": 1, "title": "Trace and determinant",
+                     "bodyLatex": f"$\\operatorname{{tr}} A = {a} + {d} = {latex_expr(t1)}$, $\\det A = {a} \\cdot {d} - {b} \\cdot {c} = {latex_expr(dt)}$."},
+                    {"stepNumber": 2, "title": "Run the trace recurrence",
+                     "bodyLatex": f"${rec}$."},
+                    {"stepNumber": 3, "title": "Check by direct multiplication",
+                     "bodyLatex": f"$A^{{{n}}} = {_pm(P)}$, and ${latex_expr(P[0, 0])} + {latex_expr(P[1, 1])} = {latex_expr(tr)}$."},
                 ],
                 "verification_note": f"sympy: trace(A^n) = {tr}.",
             },
@@ -1261,6 +1309,9 @@ class M01SimultaneousSolve(BaseGenerator):
             return sp.Matrix([[a, b], [c, d]])
         M1 = mat_with_trace(tr1)
         M2 = mat_with_trace(tr2)
+        if M1 == M2:
+            # A + 2B = 2A - B forces A = B by inspection (degenerate item)
+            raise AssertionError("simultaneous solve: M1 == M2")
         a1, b1 = M1[0, 0], M1[0, 1]
         c1, d1 = M1[1, 0], M1[1, 1]
         a2, b2 = M2[0, 0], M2[0, 1]
@@ -1287,8 +1338,10 @@ class M01SimultaneousSolve(BaseGenerator):
             "solution": {
                 "conceptSummary": "Treat the two equations like ordinary simultaneous equations. With $M_1 = A + 2B$ and $M_2 = 2A - B$: $A = (M_1 + 2M_2)/5$, $B = (2M_1 - M_2)/5$. Trace is linear, so only the traces are needed.",
                 "steps": [
-                    {"stepNumber": 1, "title": "Solve for A and B",
-                     "bodyLatex": f"$A = \\dfrac{{M_1 + 2M_2}}{{5}}$, $B = \\dfrac{{2M_1 - M_2}}{{5}}$; with $\\operatorname{{tr}} M_1 = {tr1}$, $\\operatorname{{tr}} M_2 = {tr2}$: $\\operatorname{{tr}}(A) - \\operatorname{{tr}}(B) = \\dfrac{{3\\operatorname{{tr}} M_2 - \\operatorname{{tr}} M_1}}{{5}} = {latex_expr(ans)}$."},
+                    {"stepNumber": 1, "title": "Eliminate to get A and B",
+                     "bodyLatex": "$(A + 2B) + 2(2A - B) = 5A \\Rightarrow A = \\dfrac{M_1 + 2M_2}{5}$ and $2(A + 2B) - (2A - B) = 5B \\Rightarrow B = \\dfrac{2M_1 - M_2}{5}$."},
+                    {"stepNumber": 2, "title": "Use linearity of the trace",
+                     "bodyLatex": f"$\\operatorname{{tr}} M_1 = {a1} + {d1} = {tr1}$, $\\operatorname{{tr}} M_2 = {a2} + {d2} = {tr2}$, so $\\operatorname{{tr}}(A) = \\dfrac{{{tr1} + 2 \\cdot {tr2}}}{{5}} = {latex_expr(A.trace())}$ and $\\operatorname{{tr}}(B) = \\dfrac{{2 \\cdot {tr1} - {tr2}}}{{5}} = {latex_expr(B.trace())}$. Hence $\\operatorname{{tr}}(A) - \\operatorname{{tr}}(B) = {latex_expr(ans)}$."},
                 ],
                 "verification_note": f"sympy: tr(A) - tr(B) = {ans}.",
             },
@@ -1311,6 +1364,20 @@ class M01CountTrAta(BaseGenerator):
             if sum(x * x for x in combo) == target:
                 count += 1
         ans = sp.Integer(count)
+        from math import comb
+        cases, total = [], 0
+        for n2 in range(0, 2 if k == 3 else 1):          # entries equal to 2 (square 4)
+            n1 = int(target) - 4 * n2                     # entries equal to 1 (square 1)
+            if n1 < 0 or n1 + n2 > 6:
+                continue
+            ways = comb(6, n2) * comb(6 - n2, n1)
+            total += ways
+            if n2:
+                cases.append(f"one entry $2$ and {n1} entr{'y' if n1 == 1 else 'ies'} $1$: "
+                             f"$\\binom{{6}}{{1}}\\binom{{5}}{{{n1}}} = {ways}$")
+            else:
+                cases.append(f"{n1} entr{'y' if n1 == 1 else 'ies'} $1$, rest $0$: $\\binom{{6}}{{{n1}}} = {ways}$")
+        assert total == count
         values = [ans, sp.Integer(count + 1), sp.Integer(max(count - 1, 0)),
                   sp.Integer(k ** (n * m))]
         if len({sp.simplify(v) for v in values}) < 4:
@@ -1328,9 +1395,242 @@ class M01CountTrAta(BaseGenerator):
             "solution": {
                 "conceptSummary": "$A^T A$ is $2 \\times 2$; its trace is the sum of squares of all six entries of $A$. Count the matrices whose entries square-sum to the target.",
                 "steps": [
-                    {"stepNumber": 1, "title": "Sum of squares condition",
-                     "bodyLatex": f"$\\operatorname{{tr}}(A^T A) = \\sum a_{{ij}}^2 = {target}$; enumerating all ${k}^6 = {k ** 6}$ matrices gives ${ans}$ such matrices."},
+                    {"stepNumber": 1, "title": "Turn the trace into a sum of squares",
+                     "bodyLatex": f"$(A^T A)_{{jj}} = \\sum_i a_{{ij}}^2$, so $\\operatorname{{tr}}(A^T A) = \\sum_{{i,j}} a_{{ij}}^2 = {target}$ over the six entries. The possible squares are " + ("$0, 1$" if k == 2 else "$0, 1, 4$") + "."},
+                    {"stepNumber": 2, "title": "Count by cases",
+                     "bodyLatex": "; ".join(cases) + f". Total $= {ans}$."},
                 ],
                 "verification_note": f"sympy: count of matrices with sum of squares = {target} is {ans}.",
+            },
+        }
+
+
+# --------------------------------------------------------------------------- #
+# Phase 20 — pre-merge review remediation (2026-12-06): five recurring PYQ types
+# that had neither a template nor an exclusion (JELET 2022-2025 official papers,
+# WBJEE 2017-2024, JEE Main 2019-2026). See record.md for the traces.
+# --------------------------------------------------------------------------- #
+def _distinct_wrong(ans, cands, k=3):
+    """First ``k`` candidates that differ from ``ans`` and from each other (after simplify)."""
+    out = []
+    for v in cands:
+        v = sp.nsimplify(sp.simplify(v))
+        if sp.simplify(v - ans) != 0 and all(sp.simplify(v - w) != 0 for w in out):
+            out.append(v)
+        if len(out) == k:
+            return out
+    raise AssertionError("not enough distinct distractors")
+
+
+class M01SingularParam(BaseGenerator):
+    unit_id = "M01"; subject_id = "MATH"; template = "matrix_singular_param"
+    difficulty = "medium"; tags = ["matrices", "singular", "determinant"]
+
+    def make(self, rng: SeededRNG):
+        a = sp.Integer(rng.choice([1, 2, 3]))
+        b = sp.Integer(rng.choice([1, 2, 3]))
+        d, e, f, g, h, i = [sp.Integer(rng.choice([1, 2, 3, 4])) for _ in range(6)]
+        m1 = sp.simplify(e * i - f * h)
+        m2 = sp.simplify(d * i - f * g)
+        m3 = sp.simplify(d * h - e * g)
+        if m3 == 0:
+            raise AssertionError("singular param: lambda does not enter det A")
+        # det A = a*m1 - b*m2 + lambda*m3 = 0
+        ans = sp.simplify((b * m2 - a * m1) / m3)
+        if not ans.is_integer or ans == 0:
+            raise AssertionError("singular param: want a non-zero integer lambda")
+        slip = sp.simplify(-(a * m1 + b * m2) / m3)    # dropped the minus on the middle cofactor
+        values = [ans, sp.simplify(-ans), slip, sp.simplify(ans + 1)]
+        if len({sp.simplify(v) for v in values}) < 4:
+            values = [ans, -ans, ans + 1, ans - 1]
+        if len({sp.simplify(v) for v in values}) < 4:
+            values = [ans, ans + 1, ans - 1, ans + 2]
+        options, correct = build_options(rng, values, [0])
+        return {
+            "stem": (
+                f"If the matrix $A = \\begin{{pmatrix}} {a} & {b} & \\lambda \\\\ "
+                f"{d} & {e} & {f} \\\\ {g} & {h} & {i} \\end{{pmatrix}}$ with "
+                f"$a={a}$, $b={b}$, $d={d}$, $e={e}$, $f={f}$, $g={g}$, $h={h}$, $i={i}$ "
+                f"is singular, then $\\lambda$ is"
+            ),
+            "options": options,
+            "correct_letters": correct,
+            "solution": {
+                "conceptSummary": "A matrix is singular exactly when its determinant is $0$; expanding along the row that contains $\\lambda$ gives a linear equation in $\\lambda$.",
+                "steps": [
+                    {"stepNumber": 1, "title": "Expand the determinant along row 1",
+                     "bodyLatex": f"$\\det A = {a}({e} \\cdot {i} - {f} \\cdot {h}) - {b}({d} \\cdot {i} - {f} \\cdot {g}) + \\lambda({d} \\cdot {h} - {e} \\cdot {g}) = {a} \\cdot {_p(m1)} - {b} \\cdot {_p(m2)} + {_p(m3)}\\lambda$."},
+                    {"stepNumber": 2, "title": "Set the determinant to zero",
+                     "bodyLatex": f"${latex_expr(sp.simplify(a * m1 - b * m2))} + {_p(m3)}\\lambda = 0 \\Rightarrow \\lambda = \\dfrac{{{latex_expr(sp.simplify(b * m2 - a * m1))}}}{{{latex_expr(m3)}}} = {latex_expr(ans)}$."},
+                ],
+                "verification_note": f"sympy: solve det(A) = 0 for lambda -> {ans}.",
+            },
+        }
+
+
+class M01RotationPower(BaseGenerator):
+    unit_id = "M01"; subject_id = "MATH"; template = "matrix_rotation_power"
+    difficulty = "medium"; tags = ["matrices", "rotation", "power"]
+
+    @staticmethod
+    def _rot(phi):
+        return sp.Matrix([[sp.cos(phi), -sp.sin(phi)], [sp.sin(phi), sp.cos(phi)]])
+
+    def make(self, rng: SeededRNG):
+        k = sp.Integer(rng.choice([3, 4, 6]))
+        n = sp.Integer(rng.choice([2, 3, 4, 5, 7, 8]))
+        r = sp.Integer(rng.choice([1, 2]))
+        col = sp.Integer(rng.choice([1, 2]))
+        theta = sp.pi / k
+        if sp.simplify(sp.Mod(n * theta, 2 * sp.pi)) == 0:
+            raise AssertionError("rotation power: A^n = I (trivial)")
+        P = sp.simplify(self._rot(n * theta))
+        ans = sp.nsimplify(sp.simplify(P[r - 1, col - 1]))
+        # slips: transposed position (sign of sin), off-by-one angle, R(theta) entry ** n
+        cands = [P[col - 1, r - 1], self._rot((n - 1) * theta)[r - 1, col - 1],
+                 self._rot((n + 1) * theta)[r - 1, col - 1],
+                 self._rot(theta)[r - 1, col - 1] ** n, -P[r - 1, col - 1]]
+        values = [ans] + _distinct_wrong(ans, cands)
+        options, correct = build_options(rng, values, [0])
+        angle = sp.simplify(n * theta)
+        return {
+            "stem": (
+                "If $A = \\begin{pmatrix} \\cos\\theta & -\\sin\\theta \\\\ \\sin\\theta & \\cos\\theta \\end{pmatrix}$ "
+                f"with $\\theta = \\dfrac{{\\pi}}{{{k}}}$ and $n={n}$, "
+                f"then the $({r},{col})$ element of $A^n$ is"
+            ),
+            "options": options,
+            "correct_letters": correct,
+            "solution": {
+                "conceptSummary": "$A = R(\\theta)$ is a rotation matrix. By the angle-addition formulas $R(\\alpha)R(\\beta) = R(\\alpha + \\beta)$, so $A^n = R(n\\theta)$.",
+                "steps": [
+                    {"stepNumber": 1, "title": "Rotations add their angles",
+                     "bodyLatex": "$R(\\alpha)R(\\beta) = \\begin{pmatrix} \\cos\\alpha\\cos\\beta - \\sin\\alpha\\sin\\beta & -(\\sin\\alpha\\cos\\beta + \\cos\\alpha\\sin\\beta) \\\\ \\sin\\alpha\\cos\\beta + \\cos\\alpha\\sin\\beta & \\cos\\alpha\\cos\\beta - \\sin\\alpha\\sin\\beta \\end{pmatrix} = R(\\alpha + \\beta)$, so $A^n = R(n\\theta)$."},
+                    {"stepNumber": 2, "title": "Evaluate at the given angle",
+                     "bodyLatex": f"$n\\theta = {n} \\cdot \\dfrac{{\\pi}}{{{k}}} = {sp.latex(angle)}$, so $A^{{{n}}} = {_pm(P)}$ and its $({r},{col})$ element is ${latex_expr(ans)}$."},
+                ],
+                "verification_note": f"sympy: R(pi/{k})^{n} entry ({r},{col}) = {ans}.",
+            },
+        }
+
+
+class M01UnipotentPower3(BaseGenerator):
+    unit_id = "M01"; subject_id = "MATH"; template = "matrix_unipotent_power_3x3"
+    difficulty = "hard"; tags = ["matrices", "power", "binomial"]
+
+    def make(self, rng: SeededRNG):
+        a = sp.Integer(rng.choice([1, 2, 3]))
+        b = sp.Integer(rng.choice([1, 2, 3]))
+        c = sp.Integer(rng.choice([1, 2, 3]))
+        n = sp.Integer(rng.choice([3, 4, 5, 6, 7, 8]))
+        A = sp.Matrix([[1, a, b], [0, 1, c], [0, 0, 1]])
+        ans = sp.simplify((A ** n)[0, 2])
+        c2 = sp.simplify(n * (n - 1) / 2)
+        assert ans == n * b + c2 * a * c
+        values = [ans, sp.simplify(n * b), sp.simplify(n * b + n * (n - 1) * a * c),
+                  sp.simplify(n * b + n * a * c)]
+        if len({sp.simplify(v) for v in values}) < 4:
+            values = [ans, ans + 1, ans - 1, ans + 2]
+        options, correct = build_options(rng, values, [0])
+        N = sp.Matrix([[0, a, b], [0, 0, c], [0, 0, 0]])
+        return {
+            "stem": (
+                f"For $A = \\begin{{pmatrix}} 1 & {a} & {b} \\\\ 0 & 1 & {c} \\\\ 0 & 0 & 1 \\end{{pmatrix}}$ "
+                f"with $a={a}$, $b={b}$, $c={c}$, $n={n}$, the $(1,3)$ element of $A^n$ is"
+            ),
+            "options": options,
+            "correct_letters": correct,
+            "solution": {
+                "conceptSummary": "Write $A = I + N$ with $N$ strictly upper triangular, so $N^3 = 0$. Since $I$ and $N$ commute, the binomial theorem gives $A^n = I + nN + \\binom{n}{2}N^2$.",
+                "steps": [
+                    {"stepNumber": 1, "title": "Split off the nilpotent part",
+                     "bodyLatex": f"$N = {_pm(N)}$, $N^2 = {_pm(N * N)}$, $N^3 = 0$."},
+                    {"stepNumber": 2, "title": "Binomial expansion",
+                     "bodyLatex": f"$A^n = I + nN + \\dfrac{{n(n-1)}}{{2}}N^2$, so $(A^n)_{{1,3}} = nb + \\dfrac{{n(n-1)}}{{2}}ac = {n} \\cdot {b} + \\dfrac{{{n} \\cdot {n - 1}}}{{2}} \\cdot {a} \\cdot {c} = {latex_expr(n * b)} + {latex_expr(c2 * a * c)} = {latex_expr(ans)}$."},
+                ],
+                "verification_note": f"sympy: (A^{n})[1,3] = {ans}.",
+            },
+        }
+
+
+class M01AdjScalarDet(BaseGenerator):
+    unit_id = "M01"; subject_id = "MATH"; template = "matrix_adj_scalar_det"
+    difficulty = "hard"; tags = ["matrices", "adjugate", "determinant-property", "scalar"]
+
+    def make(self, rng: SeededRNG):
+        n = sp.Integer(rng.choice([2, 3]))
+        d = sp.Integer(rng.choice([1, 2, 3]))
+        k = sp.Integer(rng.choice([2, 3]))
+        m = sp.Integer(rng.choice([2, 3]))
+        det_mA = sp.simplify(m ** n * d)               # |mA| = m^n |A|
+        det_adj = sp.simplify(det_mA ** (n - 1))       # |adj B| = |B|^(n-1)
+        ans = sp.simplify(k ** n * det_adj)            # |kC| = k^n |C|
+        # slips: k not raised to n; m not raised to n; adjugate power dropped; k^(n-1) outside
+        cands = [k * det_adj, k ** n * (m * d) ** (n - 1), k ** n * det_mA,
+                 k ** (n - 1) * det_adj, det_adj, k * det_mA]
+        values = [ans] + _distinct_wrong(ans, cands)
+        options, correct = build_options(rng, values, [0])
+        return {
+            "stem": (
+                f"If $A$ is a square matrix of order ${n}$ with $|A| = {d}$, $k={k}$ and $m={m}$, "
+                f"then the value of $\\left|k\\,\\operatorname{{adj}}(mA)\\right|$ is"
+            ),
+            "options": options,
+            "correct_letters": correct,
+            "solution": {
+                "conceptSummary": "For order $n$: $|cB| = c^n|B|$ and $\\left|\\operatorname{adj} B\\right| = |B|^{n-1}$. Apply them from the inside out.",
+                "steps": [
+                    {"stepNumber": 1, "title": "Scale inside the adjugate",
+                     "bodyLatex": f"$|mA| = m^n|A| = {m}^{{{n}}} \\cdot {d} = {latex_expr(det_mA)}$."},
+                    {"stepNumber": 2, "title": "Determinant of the adjugate",
+                     "bodyLatex": f"$\\left|\\operatorname{{adj}}(mA)\\right| = |mA|^{{n-1}} = {latex_expr(det_mA)}^{{{n - 1}}} = {latex_expr(det_adj)}$."},
+                    {"stepNumber": 3, "title": "Scale outside",
+                     "bodyLatex": f"$\\left|k\\,\\operatorname{{adj}}(mA)\\right| = k^n\\left|\\operatorname{{adj}}(mA)\\right| = {k}^{{{n}}} \\cdot {latex_expr(det_adj)} = {latex_expr(ans)}$."},
+                ],
+                "verification_note": f"sympy: k^n * (m^n |A|)^(n-1) = {ans}.",
+            },
+        }
+
+
+class M01InvolutoryIdempotent(BaseGenerator):
+    unit_id = "M01"; subject_id = "MATH"; template = "matrix_involutory_idempotent"
+    difficulty = "medium"; tags = ["matrices", "involutory", "idempotent"]
+
+    def make(self, rng: SeededRNG):
+        kind = rng.choice(["I", "A"])                 # A^2 = I (involutory) or A^2 = A (idempotent)
+        p = sp.Integer(rng.choice([2, 3, 4, 5]))
+        q = sp.Integer(rng.choice([1, 2, 3, 4, 5, 6]))
+        if kind == "I":
+            s = -p                                     # (1,2): q(p + s) = 0
+            ans = sp.simplify((1 - p ** 2) / q)        # (1,1): p^2 + qr = 1
+            wrong = [(p ** 2 - 1) / q, -(1 + p ** 2) / q, s, (1 - p ** 2) * q, 1 - p ** 2]
+            rhs12, rhs11, cond = "0", "1", "A^2 = I"
+        else:
+            s = 1 - p                                  # (1,2): q(p + s) = q
+            ans = sp.simplify((p - p ** 2) / q)        # (1,1): p^2 + qr = p
+            wrong = [(p ** 2 - p) / q, -(p + p ** 2) / q, s, (p - p ** 2) * q, p - p ** 2]
+            rhs12, rhs11, cond = str(q), str(p), "A^2 = A"
+        if not ans.is_integer:
+            raise AssertionError("involutory/idempotent: want an integer r")
+        # slips: sign of (1 - p^2), sign of p^2, r confused with s, multiplied by q
+        values = [ans] + _distinct_wrong(ans, wrong)
+        options, correct = build_options(rng, values, [0])
+        return {
+            "stem": (
+                f"If $A = \\begin{{pmatrix}} p & q \\\\ r & s \\end{{pmatrix}}$ with $p={p}$, $q={q}$ "
+                f"satisfies ${cond}$, then $r$ is"
+            ),
+            "options": options,
+            "correct_letters": correct,
+            "solution": {
+                "conceptSummary": "Write out $A^2 = \\begin{pmatrix} p^2 + qr & q(p+s) \\\\ r(p+s) & qr + s^2 \\end{pmatrix}$ and compare it entry by entry with "
+                                  + ("$I$." if kind == "I" else "$A$."),
+                "steps": [
+                    {"stepNumber": 1, "title": "Compare the (1,2) entries",
+                     "bodyLatex": f"$q(p + s) = {rhs12}$ with $q = {q} \\neq 0$ gives $p + s = {'0' if kind == 'I' else '1'}$, so $s = {latex_expr(s)}$."},
+                    {"stepNumber": 2, "title": "Compare the (1,1) entries",
+                     "bodyLatex": f"$p^2 + qr = {rhs11} \\Rightarrow {p}^2 + {q}r = {rhs11} \\Rightarrow r = \\dfrac{{{rhs11} - {latex_expr(p ** 2)}}}{{{q}}} = {latex_expr(ans)}$."},
+                ],
+                "verification_note": f"sympy: r from {cond} with p={p}, q={q} -> {ans}.",
             },
         }

@@ -36,7 +36,7 @@ matrix before-pool + unlimited bank. No `—` placeholders: every unit has a ful
 
 | Unit | Subject | Title | Repo 2022–25 | 07A JELET 2026 | 07A Legacy 17–21 | 07B WBJEE 15–26 | 07C/D JEE Main 19–26 | Combined before | Unlimited bank | After (matrix + bank) |
 |:-----|:--------|:------|-------------:|----------------:|------------------:|-----------------:|----------------------:|---------------:|---------------:|----------------------:|
-| M01 | MATH | Matrices up to Order 3 | 16 | 2 | 32 | 21 | 122 | 193 | 152 | 345 |
+| M01 | MATH | Matrices up to Order 3 | 16 | 2 | 32 | 21 | 122 | 193 | 172 | 365 |
 | M02 | MATH | Determinants up to Order 3 | 14 | 3 | 19 | 16 | 166 | 218 | 40 | 258 |
 | M03 | MATH | Complex Numbers | 10 | 3 | 8 | 15 | 175 | 211 | 40 | 251 |
 | M04 | MATH | Co-ordinate Geometry (2D) | 18 | 6 | 34 | 72 | 431 | 561 | 40 | 601 |
@@ -78,12 +78,12 @@ matrix before-pool + unlimited bank. No `—` placeholders: every unit has a ful
 | E06 | FEEE | Basic Semiconductor Devices | 5 | 1 | 1 | 0 | 34 | 41 | 40 | 81 |
 | E07 | FEEE | Analog Circuits (OP-AMP) | 3 | 1 | 0 | 0 | 0 | 4 | 40 | 44 |
 | E08 | FEEE | Digital Electronics | 4 | 0 | 81 | 0 | 3 | 88 | 44 | 132 |
-| **TOTAL** | **ALL** | **42 units** | **400** | **100** | **800** | **1119** | **6937** | **9356** | **1796** | **11152** |
+| **TOTAL** | **ALL** | **42 units** | **400** | **100** | **800** | **1119** | **6937** | **9356** | **1816** | **11172** |
 
 ### Two consistent totals
 
-- **In-Repo Verified Pool:** 400 → 2,196 (repo official PYQs + unlimited bank)
-- **Full Combined Pool:** 9,356 → 11,152 (9,356 matrix + unlimited bank)
+- **In-Repo Verified Pool:** 400 → 2,216 (repo official PYQs + unlimited bank)
+- **Full Combined Pool:** 9,356 → 11,172 (9,356 matrix + unlimited bank)
 
 **Repo cross-check:** ✅ all 42 units' matrix Repo column matches
 `_data/units/*.json` `pyqIds` (400/400 resolve to real paper questions).
@@ -109,7 +109,7 @@ Difficulty = `easy` / `medium` / `hard`. Category = `1` (single-correct, +12/-3)
 
 | Unit | easy | medium | hard | Cat-I | Cat-II | Total |
 |:-----|----:|-------:|-----:|------:|-------:|------:|
-| M01 | 22 | 86 | 44 | 152 | 0 | 152 |
+| M01 | 22 | 98 | 52 | 172 | 0 | 172 |
 | M02 | 10 | 30 | 0 | 40 | 0 | 40 |
 | M03 | 10 | 20 | 10 | 40 | 0 | 40 |
 | M04 | 20 | 20 | 0 | 40 | 0 | 40 |
@@ -151,7 +151,7 @@ Difficulty = `easy` / `medium` / `hard`. Category = `1` (single-correct, +12/-3)
 | E06 | 10 | 20 | 10 | 40 | 0 | 40 |
 | E07 | 16 | 16 | 8 | 32 | 8 | 40 |
 | E08 | 26 | 18 | 0 | 20 | 24 | 44 |
-| **Total** | **594** | **900** | **302** | **1764** | **32** | **1796** |
+| **Total** | **594** | **912** | **310** | **1784** | **32** | **1816** |
 
 **Category-II coverage (candidly):** only **2/42** units ship any Cat-II item;
 **40/42** units have **zero** Cat-II items. For those units, the twist
@@ -182,7 +182,7 @@ bounds on draws — they are not evidence of achieved or reachable variety.**
 | C07 | 40 | C08 | 40 | E01 | 40 |
 | E02 | 40 | E03 | 40 | E04 | 40 |
 | E05 | 40 | E06 | 40 | E07 | 40 |
-| E08 | 44 | M01 | 152 | M02 | 40 |
+| E08 | 44 | M01 | 172 | M02 | 40 |
 | M03 | 40 | M04 | 40 | M05 | 40 |
 | M06 | 40 | M07 | 40 | M08 | 40 |
 | M09 | 40 | M10 | 40 | M11 | 40 |
@@ -192,7 +192,7 @@ bounds on draws — they are not evidence of achieved or reachable variety.**
 | P10 | 40 | P11 | 40 | P12 | 40 |
 | P13 | 40 | P14 | 40 | P15 | 40 |
 
-**Shipped total: 1,796 verified questions** across 42 units (40 per unit, 44 for E08).
+**Shipped total: 1,816 verified questions** across 42 units (40 per unit, 44 for E08).
 
 ### 4b. Sampled generator item count (distinct items found in a seed sample)
 
@@ -206,7 +206,7 @@ produce, not a proven upper or lower bound on its true parameter space.
 
 | Unit | Shipped bank | Sampled distinct items (seeds 0–49) | Sample ≥ shipped? |
 |:-----|------------:|---------------------------------:|:------------------:|
-| M01 | 152 | 1,002 | ✅ |
+| M01 | 172 | 1,108 | ✅ |
 | M02 | 40 | 157 | ✅ |
 | M03 | 40 | 78 | ✅ |
 | M04 | 40 | 111 | ✅ |
@@ -248,13 +248,13 @@ produce, not a proven upper or lower bound on its true parameter space.
 | E06 | 40 | 50 | ✅ |
 | E07 | 40 | 127 | ✅ |
 | E08 | 44 | 44 | ✅ |
-| **Total** | **1,796** | **3,924** | |
+| **Total** | **1,816** | **4,030** | |
 
 **Limitations:** the sample covers only seeds 0–49 per generator class. The
 true number of producible distinct items is **at least** this sample and
 **likely larger** — the sampled count grows with the seed range. Computed
-in this run: `M01` yields **1,002** distinct keys at
-50 seeds but **2,938** at 200 seeds (same unit, same
+in this run: `M01` yields **1,108** distinct keys at
+50 seeds but **3,177** at 200 seeds (same unit, same
 counting method). The sample is a lower-bound-style estimate of generator
 depth; it is **not** an upper bound, and it is not a proof of any capacity
 claim.
@@ -293,7 +293,7 @@ for reachable draws.
 
 | Unit | N | C(N,10) | C(N,20) | C(N,30) | C(N,50) | P(N,10) | P(N,20) | P(N,30) |
 |:-----|--:|--------:|--------:|--------:|--------:|--------:|--------:|--------:|
-| M01 | 152 | 1,340,705,736,329,960 | 4,820,043,373,396,040,980,854,930 | 50,062,763,930,025,152,588,146,122,462,400 | 44,844,984,003,122,433,509,745,860,950,406,683,658,640 | 4,865,152,975,994,158,848,000 | 11,726,693,202,633,734,343,048,925,432,557,654,835,200,000 | 13,279,291,302,541,776,900,503,736,361,006,688,668,065,546,421,143,601,152,000,000,000 |
+| M01 | 172 | 4,783,506,715,442,026 | 66,906,450,292,056,635,360,706,606 | 2,985,582,190,724,007,247,236,414,529,362,384 | 71,071,033,588,015,526,474,522,690,745,051,679,311,038,640 | 17,358,389,168,996,023,948,800 | 162,776,837,275,515,129,998,375,790,106,380,062,883,840,000 | 791,934,214,293,889,362,396,019,300,649,786,046,783,249,856,190,765,932,216,320,000,000 |
 | M02 | 40 | 847,660,528 | 137,846,528,820 | 847,660,528 | 0 (B>N) | 3,075,990,524,006,400 | 335,367,096,786,357,081,410,764,800,000 | 224,844,379,201,911,853,600,532,206,127,677,440,000,000 |
 | M03 | 40 | 847,660,528 | 137,846,528,820 | 847,660,528 | 0 (B>N) | 3,075,990,524,006,400 | 335,367,096,786,357,081,410,764,800,000 | 224,844,379,201,911,853,600,532,206,127,677,440,000,000 |
 | M04 | 40 | 847,660,528 | 137,846,528,820 | 847,660,528 | 0 (B>N) | 3,075,990,524,006,400 | 335,367,096,786,357,081,410,764,800,000 | 224,844,379,201,911,853,600,532,206,127,677,440,000,000 |
@@ -357,7 +357,7 @@ can return the same 40 questions in different orders.
 
 | Unit | Combined before | Unlimited bank | After (matrix + bank) | Meets ≥40? |
 |:-----|----------------:|---------------:|----------------------:|:----------:|
-| M01 | 193 | 152 | 345 | ✅ |
+| M01 | 193 | 172 | 365 | ✅ |
 | M02 | 218 | 40 | 258 | ✅ |
 | M03 | 211 | 40 | 251 | ✅ |
 | M04 | 561 | 40 | 601 | ✅ |

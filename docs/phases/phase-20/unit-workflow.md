@@ -183,12 +183,15 @@ git add scripts/generators/units/<UID>.py \
         docs/phases/phase-18/CALIBRATION_REPORT.md \
         docs/phases/phase-20/record.md \
         docs/phases/phase-20/units-tracker.md
+# only if the rebuild changed asserted counts/totals (count + mutation assertions only):
+git add tests/phase17-qa-harness.test.mjs
 git commit -m "Phase 20 <UID>: add N template(s) (<names>), bank <old>→<new> Qs"
 ```
 
 - **One unit per commit.** No other units, no unrelated files.
 - Allowed paths only (`scripts/generators/`, `_data/practice-sets/`, `_data/solutions/`,
-  `_data/manifest.json`, `docs/phases/phase-1[5-9]/*`, `docs/phases/phase-20/*`).
+  `_data/manifest.json`, `docs/phases/phase-1[5-9]/*`, `docs/phases/phase-20/*`), plus
+  `tests/phase17-qa-harness.test.mjs` for count/total and mutation assertions only.
 - **No PR/merge to `main`** without owner sign-off (AGENTS §5.5). These commits change
   `_data/` truth data.
 

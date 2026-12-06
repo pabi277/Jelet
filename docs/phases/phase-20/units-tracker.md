@@ -40,7 +40,7 @@
 | C06 | CHEM | Metallurgy | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
 | P09 | PHYS | Thermal Expansion of Solids | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
 | P10 | PHYS | Transmission of Heat | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
-| M01 | MATH | Matrices up to Order 3 | 4 | 20 | 8 | 28 | 32 | 152 | DONE (correction re-review pending) | `c65e53f615077149727750a871397d5d81d69d93` + correction `18cef89afaab0acf2be9eb99f9260284802db5db` |
+| M01 | MATH | Matrices up to Order 3 | 4 | 25 | 8 | 33 | 37 | 172 | GATES GREEN — Step 8 re-review pending | `c65e53f` + correction `18cef89` + pre-merge remediation (this branch) |
 | M02 | MATH | Determinants up to Order 3 | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
 | M03 | MATH | Complex Numbers | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
 | M04 | MATH | Co-ordinate Geometry (2D) | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
@@ -78,8 +78,8 @@
 
 ## Summary
 
-- Units: **42** · Templates (baseline 170 → **198** after M01) · Questions (baseline 1,684 → **1,796** after M01)
-- Units DONE: **1 / 42** (M01 — first executed unit)
+- Units: **42** · Templates (baseline 170 → **203** after M01) · Questions (baseline 1,684 → **1,816** after M01)
+- Units DONE: **0 / 42**. M01 has all gates green and is waiting for its Step 8 `APPROVE`.
 - **M01 audit note (2026-11-29):** the initial survey was truncated by the Drive reader
   (middle of large files omitted), so tier-1 tags skewed to JEE-2026. A full-corpus audit
   (JEE 2019–2026 = 122 M01, JELET = 35, WBJEE = 6) found 14 additional value-computable
@@ -87,6 +87,11 @@
 - **M01 correction pass (2026-12-06, `18cef89`):** fixed empty matrix rows (88 Qs),
   degenerate items, and solution text; counts unchanged (32 templates, 152 Qs). The Step 8
   reviewer re-run on the correction commit is pending — see `record.md`.
+- **M01 pre-merge remediation (2026-12-06):** resolved the pre-merge `CHANGES REQUIRED`
+  report on `59e44ce`. Changes: 5 new PYQ-backed templates (singular parameter, rotation
+  power, 3×3 unipotent power, \|k·adj(mA)\|, involutory/idempotent); canonical forms to
+  stop duplicate draws; worked solutions; and the owner-approved `A^{-1}` text fix.
+  M01 now has 37 templates and 172 questions. It is marked DONE only after a Step 8 `APPROVE`.
 - **Execution rule:** pick the next NOT STARTED unit, run the survey (Step 0) and then
   `unit-workflow.md` end-to-end, commit, then mark it DONE here. One unit at a time;
   fully covered before moving on. **No unit is skipped.**

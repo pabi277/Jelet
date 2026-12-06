@@ -72,13 +72,13 @@ committed tree must reproduce the same numbers.
   | `matrix_eigen_2x2` | pyq-backed (JELET 2019 B.Sc. Q17; JEE 2024-0048) | larger eigenvalue, 2×2 | 4 |
   | `matrix_tri_det_param` | pyq-backed (WBJEE 2025 Q5) | triangular `|A|²` → `|α|` | 4 |
   | `matrix_adj_param` | pyq-backed (WBJEE 2025 Q28) | `|A|` + adj with `k` → solve `k` | 4 |
-  | `matrix_mul_ops` | pyq-backed (JELET 2026 Q106) | multiplication operation count | 4 |
+  | `matrix_mul_ops` | pyq-backed (JELET 2026 Set A Q13) | multiplication operation count | 4 |
   | `matrix_det_scalar` | pyq-backed (JEE 2025-0028, 2024-0038) | `det(kA) = k³·det(A)` | 4 |
   | `matrix_trace_power` | pyq-backed (JEE 2024-0052, 2023-0063) | `tr(Aⁿ)` | 4 |
   | `matrix_sym_count` | pyq-backed (JEE 2023-0057, 2025-0031) | count symmetric matrices | 4 |
   | `matrix_skew_count` | pyq-backed (WBJEE 2025 Q3; JEE 2022-0083) | count skew-symmetric matrices | 4 |
   | `matrix_simultaneous_solve` | pyq-backed (JEE 2021-0088) | two matrix eqs → `tr(A)−tr(B)` | 4 |
-  | `matrix_count_tr_ata` | pyq-backed (JEE 2023-0057, 2025-0031) | count `tr(AᵀA) = k` matrices | 4 |
+  | `matrix_count_tr_ata` | pyq-backed (JEE-M01-0013, -0098, -0103, -0115) | count `tr(AᵀA) = k` matrices | 4 |
 - **Tier 3 excluded (3):** skew-symmetric definition MCQ (WBJEE 2021), order-of-product factual MCQ, eigenvalue-disc inequality (JELET 2026 Q12 — answer format not value-computable). The audit confirmed no additional value-computable type is excluded.
 - **Templates:** 4 → **32**
 - **Bank:** 40 → **152** questions (112 new = 28 templates × 4; baseline 40 byte-identical, verified against `a08903e`)
@@ -244,8 +244,90 @@ correct; the defects below were presentation/pedagogy bugs that parse cleanly, s
 - **Docs updated:** authoring guide §3A (LaTeX pitfalls), §4A (degenerate draws), §4B
   (solutions show working); reviewer prompt criteria 1 and 8; unit-workflow Step 1;
   tracker step number / execution-order note; plan.md gate table (15/15) and tooling note.
-- **Open owner decision (unchanged):** the frozen baseline `matrix_inverse_element` still
-  renders `A^-1` in its 10 stems. Fixing it changes those 10 baseline questions (text only,
+- **Owner decision (resolved 2026-12-06 — fix, see the pre-merge remediation below):** at this
+  commit, the frozen baseline `matrix_inverse_element` still rendered `A^-1` in its 10 stems. Fixing it changes those 10 baseline questions (text only,
   not seeds/keys), which the frozen-baseline rule forbids without owner sign-off.
-- **Reviewer gate (Step 8) on this correction commit: PENDING** — hand
-  `reviewer-prompt.md` (updated) to a reviewer for this commit and record the verdict here.
+- **Reviewer gate (Step 8) on this correction commit:** superseded. The pre-merge review
+  of `59e44ce` (below) covered this commit and returned `CHANGES REQUIRED`. The Step 8
+  verdict for M01 is recorded once, against the remediation commit below.
+
+#### M01 — pre-merge remediation (2026-12-06, on branch `arena/210c4f6d-jelet`)
+
+The pre-merge reviewer (`pre-merge-reviewer-prompt.md`) reviewed HEAD `59e44ce` and
+returned **`CHANGES REQUIRED`**. It passed: 9/9 gates, 271/271 tests, all 112 new keys,
+PYQ overlap ≤ 26.7 %, and a clean merge-tree. Each finding and how it was resolved:
+
+- **MAJOR 1 — the tracker said DONE while Step 8 was PENDING.** **Fixed:** the M01 tracker
+  row now reads `GATES GREEN — Step 8 re-review pending`. It changes to DONE only after a
+  Step 8 `APPROVE` on this remediation commit.
+- **MAJOR 2 — q064 (`matrix_product_identity_t`) rendered `+-` and `\cdot-`, with t = 0.**
+  **Fixed:** the generator rejects draws with x + y = 0 (t = 0). Negative values are put in
+  parentheses (`_decp`), and the working is written as `x + (y)` over `1 + (x)·(y)`.
+- **MAJOR 3 — duplicate and degenerate draws.** **Fixed in the generators**, since
+  `bank_builder` only removes exact-duplicate stems:
+  - `matrix_product_identity_t`: x ≤ y canonical order (q061/q063 were an x↔y swap);
+  - `matrix_cayley_hamilton_k`: b ≥ c canonical order (q057/q059 were transposes);
+  - `matrix_trace`: a ≤ d canonical order (q071/q072 were a diagonal swap);
+  - `matrix_simultaneous_solve`: rejects M₁ = M₂ (q146);
+  - `matrix_equation_solve`: rejects x₁ + x₂ = 0 (q053/q054 both had key 0).
+- **MAJOR 4 — some solutions did not show the working.** **Fixed:**
+  - `matrix_equation_solve` (2 steps): find det A and A⁻¹, then multiply A⁻¹B with the numbers shown;
+  - `matrix_adj_param` (3 steps): \|adj A\| = \|A\|²; the cofactor of k in the row expansion plus the constant term; solve the linear equation;
+  - `matrix_trace_power` (3 steps): tr A and det A; the Cayley–Hamilton trace recurrence tr(Aᵏ) = t·tr(Aᵏ⁻¹) − d·tr(Aᵏ⁻²); a check by direct multiplication. The generator asserts that the recurrence matches SymPy;
+  - `matrix_count_tr_ata` (2 steps): tr(AᵀA) = Σ a²ᵢⱼ, then casework with binomial counts. The generator asserts the casework total equals brute-force enumeration.
+- **MAJOR 5 — PYQ coverage.** The 2026-11-29 audit missed WBJEE 2017–22 (16 M01 items)
+  and the repo's JELET 2022–25 papers (16 M01 items). Totals in the corpus: **122 JEE,
+  21 WBJEE, 51 JELET**. Five value-computable types were not covered. **Fixed:** I added
+  five tier-1 templates (yield 4 each):
+  | Template | Tier | Trace / justification | Yield |
+  |:---------|:-----|:----------------------|:------|
+  | `matrix_singular_param` | pyq-backed (JELET 2018 Q2, 2023 Q3; WBJEE 2017 Q42, 2020 Q48, 2022 Q1; JEE-M01-0024/0033/0035) | singular 3×3 with λ in row 1 → solve det = 0 | 4 |
+  | `matrix_rotation_power` | pyq-backed (WBJEE 2018 Q62; JELET 2023 Q2; JEE-M01-0020/0034/0061/0068/0093/0121/0122) | R(θ)ⁿ = R(nθ) → entry | 4 |
+  | `matrix_unipotent_power_3x3` | pyq-backed (WBJEE 2017 Q64; JEE-M01-0008/0078/0100/0107/0118) | 3×3 (I+N)ⁿ, uses the C(n,2) term → (1,3) entry | 4 |
+  | `matrix_adj_scalar_det` | pyq-backed (JELET 2017 Q2; JEE-M01-0006/0011/0025/0029/0044/0053/0067) | \|k·adj(mA)\| = kⁿ(mⁿ\|A\|)ⁿ⁻¹ | 4 |
+  | `matrix_involutory_idempotent` | pyq-backed (JELET 2017 B.Sc. Q99, 2024 Q31; JEE-M01-0065/0069/0081) | 2×2 with A² = I or A² = A → missing entry | 4 |
+  Each has a SPEC in `verify_bank.py`. `RAW_PARAMS` now includes `kind`. Distractors are
+  common slips (sign of sin, angle off by one, kⁿ⁻¹, a sign slip on p²), and
+  `_distinct_wrong` keeps them distinct after simplification. No `±1` padding is used.
+- **MINOR 6 — some stems lacked "A =".** **Fixed** for `matrix_adj_3x3_entry`,
+  `matrix_inverse_3x3_entry`, `matrix_det_scalar`, and `matrix_tri_det_param`.
+- **MINOR 7 — scaffolding parameters (`with a=…, b=…`) in stems.** **Deferred, accepted
+  for now.** The M01 SPECs parse these parameters to re-derive every key independently.
+  Removing them means rewriting the SPECs to parse the pmatrix. The parameters are
+  redundant but correct and consistent with the frozen baseline style. This is
+  tracked for a later harness change that would cover all units.
+- **MINOR 8 — `\frac{-4}{5}` and literal step titles.** **Fixed:** `matrix_orthogonal_params`
+  now renders `-\frac{4}{5}` (the SPEC regex accepts a leading `-`). The
+  `matrix_product_3x3_entry` and `matrix_square_entry` step titles now give the real row
+  and column ("Row 2 of A · Column 3 of B").
+- **MINOR 9 — "`SkewDiagonalSum` q045–048 keys all 0".** **Not reproduced.** No such
+  template exists in the tree. q045–048 are `matrix_double_adj_det`, seeds 21000–21313,
+  keys 16 / 81 / 625 / 256. No change made.
+- **MINOR 10 — wrong traces.** **Fixed:** `matrix_mul_ops` → JELET 2026 Set A Q13;
+  `matrix_count_tr_ata` → JEE-M01-0013/0098/0103/0115.
+- **MINOR 11 — inconsistencies between plan and workflow.** **Fixed:**
+  - `plan.md` §3 now lists the Step 8 reviewer gate;
+  - §4.2's worked example says "added to" the baseline instead of "replacing";
+  - §6 and `unit-workflow.md` Step 7 now list the test-harness allowance (count and mutation assertions only).
+- **OWNER 12 — frozen `matrix_inverse_element` rendered `A^-1`.** **Owner decision
+  (2026-12-06): fix.** This is a text-only exception to the frozen-baseline rule. The 10
+  stems q021–030 now render `A^{-1}`. Ids, seeds, numbers, options, keys, and all 40
+  baseline solutions are unchanged. A script check against `a08903e` shows the only
+  difference in the 40 baseline items is `A^-1 → A^{-1}` in those 10 stems. The A2
+  frozen-baseline check reports these 10 items; that report is expected and approved.
+- **Templates:** 32 → **37**. **Bank:** 152 → **172** (4 frozen × 10 + 33 new × 4).
+  **Repo:** 198 → 203 templates, 1,796 → 1,816 questions. Manifest: M01 maxTwelfths
+  1,824 → 2,064.
+- **Type inventory (updated):** tier 1: **25** · tier 2: **8** · tier 3: **3**.
+- **Gates (this tree):**
+  - verify_bank `--all`: ✅ 42 files, 1,816 questions, 0 failures
+  - render_check: ✅ 1,816 questions, 0 failures
+  - calibration `--check`: ✅ in sync after regeneration (M01 sampled capacity 1,002 → 1,108; total 3,924 → 4,030)
+  - verify_corpus: ✅ 400/400 · verify_solutions_sympy: ✅ 400/400
+  - check_tokens_and_links: ✅ 0 issues (605 files) · bump_version `--check`: ✅
+  - practice matrix: ✅ 15/15
+  - node tests: ✅ 271/271, 0 skipped. Harness counts updated: 1,796 → 1,816; M01 152 → 172
+  - A5 near-duplicates (new vs base): none · A7 LaTeX lint: clean · A8 originality against the in-repo JELET 2022–25 papers: no high-overlap items
+- **Reviewer gate (Step 8) on this remediation commit: PENDING.** Run `reviewer-prompt.md`
+  and then `pre-merge-reviewer-prompt.md`, and record both verdicts here. Owner sign-off
+  is still needed before any PR.
