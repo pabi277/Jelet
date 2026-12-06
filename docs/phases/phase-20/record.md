@@ -1207,6 +1207,9 @@ scope reasons, listed explicitly.
 | `test_m03_exactfour.py` | PASS — 4 tests (42 templates, 168 Qs, IDs q001–q004/q011–q014/q021–q024/q031–q034 + q041–q192) |
 | `test_m01_exactfour.py` / `test_m02_domains.py` | PASS — 3 + 3 |
 
+Second-wave commits: `f0fa20a` (22 templates + banks + docs) and `86bc899`
+(regression-test expectations to 42/168; first wave `f79718e`).
+
 **Review disposition:** M03 remains **GATES GREEN — combined M01+M03 review
 pending**. The combined single-reply independent review now covers the M01
 normalization (`639ce9a..733a87d`) plus the full M03 expansion
