@@ -76,6 +76,28 @@ UNITS_ORDER = ["E07", "P12", "C07", "M08", "C06", "P09", "P10", "M01", "M02", "M
 # (E07 has 5 templates -> 8 each = 40; the rest have 4 templates -> 10 each = 40)
 PER_TEMPLATE = {"E07": 8}
 DEFAULT_PER_TEMPLATE = 10
+# Phase 20: template-keyed override (3-4 per template) for new templates,
+# consulted after the unit-level value. Existing templates keep 10/8.
+PER_TEMPLATE_TPL = {
+    "matrix_adj_det_property": 4, "matrix_double_adj_det": 4,
+    "matrix_rank": 4, "matrix_equation_solve": 4,
+    "matrix_cayley_hamilton_k": 4, "matrix_product_identity_t": 4,
+    "matrix_transpose_entry": 4, "matrix_trace": 4,
+    "matrix_det_3x3": 4, "matrix_product_3x3_entry": 4,
+    "matrix_adj_3x3_entry": 4, "matrix_inverse_3x3_entry": 4,
+    "matrix_transpose_product_entry": 4, "matrix_square_entry": 4,
+    # Phase 20 audit remediation — 14 additional PYQ-backed M01 types
+    # (JEE 2019-2026, JELET legacy 2017-2021 + 2026, WBJEE 2021 + 2025)
+    "matrix_sym_skew_entry": 4, "matrix_orthogonal_params": 4,
+    "matrix_power_polynomial": 4, "matrix_inverse_linear": 4,
+    "matrix_eigen_2x2": 4, "matrix_tri_det_param": 4, "matrix_adj_param": 4,
+    "matrix_mul_ops": 4, "matrix_det_scalar": 4, "matrix_trace_power": 4,
+    "matrix_sym_count": 4, "matrix_skew_count": 4,
+    "matrix_simultaneous_solve": 4, "matrix_count_tr_ata": 4,
+    "matrix_singular_param": 4, "matrix_rotation_power": 4,
+    "matrix_unipotent_power_3x3": 4, "matrix_adj_scalar_det": 4,
+    "matrix_involutory_idempotent": 4,
+}
 SEED_BASE = 9000
 SEED_STRIDE_TEMPLATE = 1000   # separate seed windows per template
 SEED_STRIDE_INDEX = 100       # separate seed windows per question index (> max retries)
@@ -98,10 +120,11 @@ def build_unit(unit_id: str):
     entries = unit_classes(unit_id)
     questions, solutions = [], {}
     seen_stems = set()
+    seen_keys = set()
     seed_offset = SEED_BASE + UNITS_ORDER.index(unit_id) * 1000
     seq = 0
     for ci, (cls, tpl) in enumerate(entries):
-        per_tpl = PER_TEMPLATE.get(unit_id, DEFAULT_PER_TEMPLATE)
+        per_tpl = PER_TEMPLATE_TPL.get(tpl, PER_TEMPLATE.get(unit_id, DEFAULT_PER_TEMPLATE))
         base = seed_offset + ci * SEED_STRIDE_TEMPLATE
         for k in range(per_tpl):
             seed = base + k * SEED_STRIDE_INDEX
@@ -112,6 +135,12 @@ def build_unit(unit_id: str):
                     cand = _make_with_seed(cls, seed + attempt)
                     if cand["stem"] in seen_stems:
                         continue  # duplicate stem -> try next seed
+                    # optional semantic key: a generator may declare two draws that differ
+                    # only in inactive numbers to be the same problem (Phase 20, opt-in;
+                    # templates without it dedup on the exact stem as before)
+                    dkey = cand.get("dedup_key")
+                    if dkey is not None and (tpl, dkey) in seen_keys:
+                        continue
                     q = cand
                     used_seed = seed + attempt
                     break
@@ -121,6 +150,8 @@ def build_unit(unit_id: str):
                 # parameter pool exhausted for this template; stop adding from it
                 break
             seen_stems.add(q["stem"])
+            if q.get("dedup_key") is not None:
+                seen_keys.add((tpl, q["dedup_key"]))
             seq += 1
             qid = f"unlim-{unit_id}-q{seq:03d}"
             question = {

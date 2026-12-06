@@ -5,6 +5,12 @@
 > **This file is the execution checklist.** It is the procedure you run for **each unit,
 > one at a time**, from start to a committed, fully-verified state. Do not skip steps; a
 > unit is "fully covered" only when every step passes.
+>
+> **Phase 20 locked rule:** every *new* template contributes **3–4 questions — maximum**
+> (via the builder's per-template override); existing templates are frozen at their
+> original counts. Templates are sourced from the **tier model** — tier 1 PYQ-backed
+> (mandatory), tier 2 canonical gap-fill (include), tier 3 excluded (see `plan.md` §4.2
+> and the authoring guide §1A). **No unit is skipped.**
 
 ---
 
@@ -12,7 +18,7 @@
 
 1. **Confirm the environment** — sympy is available via the venv:
    ```bash
-   export PATH="/tmp/pyq_work/venv/bin:$PATH"
+   export PATH="/tmp/pyq_work/venv/bin:$PATH"            # or any venv with sympy installed
    python -c "import sympy; print(sympy.__version__)"   # must print a version, not an error
    ```
    If sympy is missing, the freshness gate (`calibration_report.py --check`) will **fail
@@ -40,25 +46,59 @@
 
 ---
 
-## The 8-step per-unit workflow
+## The per-unit workflow (survey + 9 steps)
+
+### Step 0 — Survey the unit's type inventory (do this FIRST)
+
+Before writing any code, reconstruct the unit's **full problem-type space** and turn it
+into a typed target list (`plan.md` §4.2–4.3):
+
+1. **Mine the three PYQ corpora** (Drive) for this unit — JEE Main 2019–2026 (mapped to
+   the 42 units), WBJEE 2015–2026, JELET legacy 2017–2021 + 2022–2026. Group every question
+   seen by **problem type** (structural pattern, not numbers).
+2. **Expand from the unit's canonical scope** — the unit reference/syllabus and its
+   parameter space (`docs/references/`): list the standard types the PYQs missed.
+3. **Classify every type**: tier 1 (PYQ-backed) · tier 2 (canonical gap-fill) ·
+   tier 3 (excluded: out of scope, or not SymPy-verifiable).
+4. **Compute the target**: all tier 1 + tier 2 types, minus those already registered.
+   Typical scale: ~15 PYQ types + ~4–5 canonical types ≈ **19–20 templates** per unit.
+5. **Record the inventory** in `record.md` before authoring: tier counts, the target
+   template list, and the expected bank size at 3–4 per template (e.g. 19–20 × 3–4 =
+   57–80 questions).
+
+If the survey yields **zero** new types for a unit (every canonical type is already
+registered), record that fact explicitly — that unit's phase-20 work is a no-op, and it
+is still marked DONE so it is never re-worked.
 
 ### Step 1 — Author the new template(s)
 
-Follow `template-authoring-guide.md` §2–§4. For each new template:
+Follow `template-authoring-guide.md` §2–§4 and the tier model (§1A). For each new
+template, from the Step 0 target list:
 
 - Write the `Generator` subclass in `scripts/generators/units/<UID>.py`.
 - Compute the answer with SymPy; derive plausible distractors; add the collision guard.
 - Use `latex_expr` for computed LaTeX; `build_options` (Cat-I) or `build_options_cat2`
   (Cat-II).
-- Build the full `solution` (`conceptSummary`, `steps[]`, `verification_note`).
+- Build the full `solution` (`conceptSummary`, `steps[]`, `verification_note`) — the steps
+  must show the actual working with the drawn numbers, never just "computed by SymPy".
+- Check the LaTeX pitfalls in the authoring guide §3A (row separators, f-string braces,
+  negative factors) and reject degenerate draws (§4A).
+- **Keep the target at 3–4 questions** — design the parameter pool to reach it
+  (≥6–10 varied values, interacting parameters). Never design for more.
+- **Note the tier** of each template (tier 1 PYQ-backed with exam/year trace, or tier 2
+  canonical gap-fill with scope justification) for the evidence log.
 
-### Step 2 — Register (append at end of unit's block)
+### Step 2 — Register (append at end of unit's block) + set the 3–4 count
 
 In `scripts/generators/registry.py`:
 
 - Add the class to the unit's **import** block.
 - **Append** the `(Class, template_name)` entry at the **END** of the unit's
   `REGISTRY` block (never insert mid-block — see the seed-stability rule in the guide).
+
+In `scripts/generators/bank_builder.py`, register each new template's **3–4** target in
+the per-template override (`PER_TEMPLATE_TPL["<template_name>"] = 3` or `4`). Existing
+templates are not touched — their banks stay byte-identical.
 
 ### Step 3 — Add the SPEC(s)
 
@@ -86,7 +126,7 @@ python scripts/generators/bank_builder.py
   python -c "import json; d=json.load(open('_data/practice-sets/unlimited-<UID>.json')); \
   print(len(d['questions']), 'questions')"
   ```
-- Check the **per-template yield** (did every new template reach `per_tpl`?):
+- Check the **per-template yield** — every new template must reach its 3–4 target:
   ```bash
   python - <<'EOF'
   import json
@@ -96,7 +136,8 @@ python scripts/generators/bank_builder.py
   for t, n in c.items(): print(f"  {t}: {n}")
   EOF
   ```
-  A template that capped out early is a design signal — note it in the record.
+  A new template that capped out **below 3** is a design signal — fix the parameter pool
+  (if pool exhaustion is genuine, note it in the record; do not silently accept it).
 
 ### Step 5 — Run the full gate suite
 
@@ -121,11 +162,14 @@ fix the stem formatting and the SPEC together, rebuild, re-run.
 
 Append to `docs/phases/phase-20/record.md`:
 
+- **Type inventory** (from Step 0): tier 1 / tier 2 / tier 3 counts, and the target
+  template list (tier-tagged).
 - Unit, baseline → new template count, baseline → new bank size.
-- Per-template yield (from Step 4).
-- The option chosen (A/B/C from `plan.md` §4) and the resulting count.
+- **Per-template yield** (from Step 4), with tier tags per template; any pool-exhaustion
+  note.
+- **The 3–4 rule**: confirm every new template is capped at 4 questions.
 - Gate results (one line each, or the key pass lines).
-- Any pool-exhaustion note.
+- Any design decisions, SPEC fixes, or caveats.
 
 ### Step 7 — Commit (one unit, allowed paths only)
 
@@ -139,19 +183,46 @@ git add scripts/generators/units/<UID>.py \
         docs/phases/phase-18/CALIBRATION_REPORT.md \
         docs/phases/phase-20/record.md \
         docs/phases/phase-20/units-tracker.md
+# only if the rebuild changed asserted counts/totals (count + mutation assertions only):
+git add tests/phase17-qa-harness.test.mjs
 git commit -m "Phase 20 <UID>: add N template(s) (<names>), bank <old>→<new> Qs"
 ```
 
 - **One unit per commit.** No other units, no unrelated files.
 - Allowed paths only (`scripts/generators/`, `_data/practice-sets/`, `_data/solutions/`,
-  `_data/manifest.json`, `docs/phases/phase-1[5-9]/*`, `docs/phases/phase-20/*`).
+  `_data/manifest.json`, `docs/phases/phase-1[5-9]/*`, `docs/phases/phase-20/*`), plus
+  `tests/phase17-qa-harness.test.mjs` for count/total and mutation assertions only.
 - **No PR/merge to `main`** without owner sign-off (AGENTS §5.5). These commits change
   `_data/` truth data.
 
-### Step 8 — Mark the unit DONE in the tracker
+### Step 8 — Reviewer gate (mandatory, after every unit)
+
+**A unit is not "finished" until a reviewer has checked it.** Hand the reviewer the
+prompt at `docs/phases/phase-20/reviewer-prompt.md` **verbatim**, scoped to this unit's
+committed diff. The reviewer reads and judges only — they do not edit files.
+
+1. **Run the reviewer** on the committed tree for this unit (after Step 7's commit).
+   The prompt lists the artifacts to review and the 10 criteria (math correctness, the
+   3–4 rule, tier fidelity, seed-stability, schema, originality, SPEC correctness,
+   LaTeX, gates green, commit discipline).
+2. **Record the verdict** in `docs/phases/phase-20/record.md` (one line: the reviewer's
+   `APPROVE` / `CHANGES REQUIRED` / `NEEDS DISCUSSION` verdict + the commit hash it
+   reviewed).
+3. **If `CHANGES REQUIRED`:** fix the reported blockers/majors, re-run the affected
+   gates, **re-commit** (amend or a follow-up commit on the same unit), then re-run the
+   reviewer. The unit is DONE only when the reviewer returns `APPROVE` (or a resolved
+   `NEEDS DISCUSSION`).
+4. **If `APPROVE`:** proceed to Step 9.
+
+Do **not** mark the unit DONE in the tracker (Step 9) until the reviewer has approved.
+This gate runs for **every** unit — including no-op units (the reviewer confirms the
+survey correctly found zero new types).
+
+### Step 9 — Mark the unit DONE in the tracker
 
 Update `docs/phases/phase-20/units-tracker.md`: status → **DONE**, with the new template
-count, new question count, and the commit hash. Then move to the next unit.
+count, new question count, and the commit hash (and note the reviewer verdict). Then move
+to the next unit.
 
 ---
 
@@ -159,18 +230,33 @@ count, new question count, and the commit hash. Then move to the next unit.
 
 A unit is **fully covered** only when **every** box is checked:
 
+- [ ] **Type inventory built** (Step 0): PYQ-backed + canonical gap types classified and
+  recorded, target template list produced
 - [ ] Baseline captured (template count + bank size)
-- [ ] New template(s) authored per the authoring guide
-- [ ] Registered — appended at end of unit's registry block
+- [ ] New template(s) authored per the authoring guide — each at a **3–4** target,
+  tier-tagged
+- [ ] Registered — appended at end of unit's registry block; 3–4 targets set in the
+  builder override
 - [ ] SPEC(s) added and matching the stems
-- [ ] `bank_builder.py` rebuild succeeds; bank at intended count
-- [ ] Per-template yield checked (no unexpected pool exhaustion, or documented)
+- [ ] `bank_builder.py` rebuild succeeds; bank at intended count; existing questions
+  byte-identical
+- [ ] Per-template yield checked — every new template at 3–4 (or documented)
 - [ ] `verify_bank.py --all` passes
 - [ ] `render_check.mjs` passes
 - [ ] `calibration_report.py --check` passes (report in sync)
 - [ ] Full gate suite green (corpus, solutions, tokens, matrix, version, node tests)
-- [ ] Evidence recorded in `record.md`
+- [ ] Evidence recorded in `record.md` (inventory + tier breakdown + yield)
 - [ ] Committed as a single unit-scoped commit on allowed paths
-- [ ] `units-tracker.md` updated → DONE
+- [ ] **Reviewer gate passed** — `docs/phases/phase-20/reviewer-prompt.md` handed
+      verbatim; reviewer verdict (`APPROVE` or resolved `NEEDS DISCUSSION`) recorded in
+      `record.md`; any `CHANGES REQUIRED` fixed and re-committed before DONE
+- [ ] `units-tracker.md` updated → DONE (with reviewer verdict noted)
 
-**Do not start the next unit until this list is complete for the current one.**
+> **Before merging the branch to `main`:** after the last unit on the branch is DONE, hand
+> `pre-merge-reviewer-prompt.md` to a reviewer for the whole branch, record its verdict in
+> `record.md`, then ask the owner for sign-off (AGENTS §5.5). Never merge on an
+> `APPROVE` alone.
+
+**Do not start the next unit until this list is complete for the current one. No unit is
+skipped — if the survey shows zero new types, that fact is recorded and the unit is still
+marked DONE.**

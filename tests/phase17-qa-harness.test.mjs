@@ -59,7 +59,7 @@ test("render_check.mjs parses every bank LaTeX through KaTeX (0 failures)", () =
     encoding: "utf8",
   });
   assert.equal(r.status, 0, `render_check failed:\n${r.stdout}\n${r.stderr}`);
-  assert.match(r.stdout, /Render-checked 42 practice-set files, 1684 questions, 0 failures/);
+  assert.match(r.stdout, /Render-checked 42 practice-set files, 1816 questions, 0 failures/);
   assert.match(r.stdout, /\[ok\]   unlimited-M01\.json/);
 });
 
@@ -69,10 +69,10 @@ test("verify_bank.py --all exits 0 with per-unit pass counts", { skip: !HAS_PY }
     encoding: "utf8",
   });
   assert.equal(r.status, 0, `verify_bank failed:\n${r.stdout}\n${r.stderr}`);
-  assert.match(r.stdout, /Verified 42 practice-set files, 1684 questions, 0 failures/);
+  assert.match(r.stdout, /Verified 42 practice-set files, 1816 questions, 0 failures/);
   assert.match(r.stdout, /Per-unit pass counts:/);
   assert.match(r.stdout, /unlimited-E08\s+44 questions\s+ok/);
-  assert.match(r.stdout, /unlimited-M01\s+40 questions\s+ok/);
+  assert.match(r.stdout, /unlimited-M01\s+172 questions\s+ok/);
   assert.match(r.stdout, /\[ok\]   orphan SVGs: 0/);
   assert.match(r.stdout, /\[ok\]   unit coverage: 42\/42 banks in manifest/);
 });
@@ -98,7 +98,9 @@ const MUTATIONS = [
     d.questions[0].bogus = 1;
   }],
   ["undeclared difficulty", (d) => {
-    d.questions[0].difficulty = "hard"; // M01 declares only easy/medium
+    // M01's generators declare easy/medium/hard (Phase 20 added hard), so
+    // use a value outside the declared enum entirely.
+    d.questions[0].difficulty = "expert";
   }],
   ["bad qNumber sequence", (d) => {
     d.questions[2].qNumber = 99;

@@ -650,6 +650,2286 @@
         "verifiedAt": "2026-11-28",
         "note": "sympy: adj(A)[1,2] = -2."
       }
+    },
+    "unlim-M01-q041": {
+      "conceptSummary": "For a square matrix of order $n$, $\\left|\\operatorname{adj} A\\right| = |A|^{n-1}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the adjugate-determinant property",
+          "bodyLatex": "$\\left|\\operatorname{adj} A\\right| = |A|^{3-1} = 5^{3-1} = 25$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: |adj A| = |A|^(n-1) = 5^(3-1) = 25."
+      }
+    },
+    "unlim-M01-q042": {
+      "conceptSummary": "For a square matrix of order $n$, $\\left|\\operatorname{adj} A\\right| = |A|^{n-1}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the adjugate-determinant property",
+          "bodyLatex": "$\\left|\\operatorname{adj} A\\right| = |A|^{3-1} = 2^{3-1} = 4$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: |adj A| = |A|^(n-1) = 2^(3-1) = 4."
+      }
+    },
+    "unlim-M01-q043": {
+      "conceptSummary": "For a square matrix of order $n$, $\\left|\\operatorname{adj} A\\right| = |A|^{n-1}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the adjugate-determinant property",
+          "bodyLatex": "$\\left|\\operatorname{adj} A\\right| = |A|^{2-1} = 2^{2-1} = 2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: |adj A| = |A|^(n-1) = 2^(2-1) = 2."
+      }
+    },
+    "unlim-M01-q044": {
+      "conceptSummary": "For a square matrix of order $n$, $\\left|\\operatorname{adj} A\\right| = |A|^{n-1}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the adjugate-determinant property",
+          "bodyLatex": "$\\left|\\operatorname{adj} A\\right| = |A|^{2-1} = 3^{2-1} = 3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: |adj A| = |A|^(n-1) = 3^(2-1) = 3."
+      }
+    },
+    "unlim-M01-q045": {
+      "conceptSummary": "For order $n$, $\\left|\\operatorname{adj}(\\operatorname{adj} A)\\right| = |A|^{(n-1)^2}$; here $n=3$, so the exponent is $4$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Double-adjugate determinant property",
+          "bodyLatex": "$\\left|\\operatorname{adj}\\left(\\operatorname{adj} A\\right)\\right| = |A|^{(3-1)^2} = 2^4 = 16$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: |adj(adj A)| = |A|^((3-1)^2) = 2^4 = 16."
+      }
+    },
+    "unlim-M01-q046": {
+      "conceptSummary": "For order $n$, $\\left|\\operatorname{adj}(\\operatorname{adj} A)\\right| = |A|^{(n-1)^2}$; here $n=3$, so the exponent is $4$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Double-adjugate determinant property",
+          "bodyLatex": "$\\left|\\operatorname{adj}\\left(\\operatorname{adj} A\\right)\\right| = |A|^{(3-1)^2} = 3^4 = 81$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: |adj(adj A)| = |A|^((3-1)^2) = 3^4 = 81."
+      }
+    },
+    "unlim-M01-q047": {
+      "conceptSummary": "For order $n$, $\\left|\\operatorname{adj}(\\operatorname{adj} A)\\right| = |A|^{(n-1)^2}$; here $n=3$, so the exponent is $4$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Double-adjugate determinant property",
+          "bodyLatex": "$\\left|\\operatorname{adj}\\left(\\operatorname{adj} A\\right)\\right| = |A|^{(3-1)^2} = 5^4 = 625$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: |adj(adj A)| = |A|^((3-1)^2) = 5^4 = 625."
+      }
+    },
+    "unlim-M01-q048": {
+      "conceptSummary": "For order $n$, $\\left|\\operatorname{adj}(\\operatorname{adj} A)\\right| = |A|^{(n-1)^2}$; here $n=3$, so the exponent is $4$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Double-adjugate determinant property",
+          "bodyLatex": "$\\left|\\operatorname{adj}\\left(\\operatorname{adj} A\\right)\\right| = |A|^{(3-1)^2} = 4^4 = 256$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: |adj(adj A)| = |A|^((3-1)^2) = 4^4 = 256."
+      }
+    },
+    "unlim-M01-q049": {
+      "conceptSummary": "The rank is the number of linearly independent rows (or columns) of the matrix.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Test the determinant, then a 2x2 minor",
+          "bodyLatex": "$\\det A = 0$, so the rank is below 3; the $2 \\times 2$ minor from rows $1,2$ and columns $1,2$ equals $5 \\neq 0$, so the rank is $2$. Hence $\\operatorname{rank} = 2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: rank of the given 3x3 matrix = 2."
+      }
+    },
+    "unlim-M01-q050": {
+      "conceptSummary": "The rank is the number of linearly independent rows (or columns) of the matrix.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Test the determinant, then a 2x2 minor",
+          "bodyLatex": "$\\det A = 8 \\neq 0$, so all three rows are independent. Hence $\\operatorname{rank} = 3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: rank of the given 3x3 matrix = 3."
+      }
+    },
+    "unlim-M01-q051": {
+      "conceptSummary": "The rank is the number of linearly independent rows (or columns) of the matrix.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Test the determinant, then a 2x2 minor",
+          "bodyLatex": "$\\det A = 0$, so the rank is below 3; the $2 \\times 2$ minor from rows $1,2$ and columns $1,3$ equals $-7 \\neq 0$, so the rank is $2$. Hence $\\operatorname{rank} = 2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: rank of the given 3x3 matrix = 2."
+      }
+    },
+    "unlim-M01-q052": {
+      "conceptSummary": "The rank is the number of linearly independent rows (or columns) of the matrix.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Test the determinant, then a 2x2 minor",
+          "bodyLatex": "$\\det A = 0$, so the rank is below 3; the $2 \\times 2$ minor from rows $1,2$ and columns $1,2$ equals $1 \\neq 0$, so the rank is $2$. Hence $\\operatorname{rank} = 2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: rank of the given 3x3 matrix = 2."
+      }
+    },
+    "unlim-M01-q053": {
+      "conceptSummary": "Solve $AX=B$ by inverting $A$: $X = A^{-1}B$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Invert A",
+          "bodyLatex": "$\\det A = 2 \\cdot 5 - 2 \\cdot 1 = 8$, so $A^{-1} = \\dfrac{1}{8}\\begin{pmatrix} 5 & -2 \\\\ -1 & 2 \\end{pmatrix}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Multiply by the inverse",
+          "bodyLatex": "$X = A^{-1}B = \\dfrac{1}{8}\\begin{pmatrix} 5 \\cdot \\left(-4\\right) - 2 \\cdot 2 \\\\ -1 \\cdot \\left(-4\\right) + 2 \\cdot 2 \\end{pmatrix} = \\dfrac{1}{8}\\begin{pmatrix} -24 \\\\ 8 \\end{pmatrix}$, so $x_1 = -3$, $x_2 = 1$ and $x_1 + x_2 = -2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: solve AX=B -> x1+x2 = -2."
+      }
+    },
+    "unlim-M01-q054": {
+      "conceptSummary": "Solve $AX=B$ by inverting $A$: $X = A^{-1}B$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Invert A",
+          "bodyLatex": "$\\det A = 3 \\cdot 3 - 1 \\cdot 1 = 8$, so $A^{-1} = \\dfrac{1}{8}\\begin{pmatrix} 3 & -1 \\\\ -1 & 3 \\end{pmatrix}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Multiply by the inverse",
+          "bodyLatex": "$X = A^{-1}B = \\dfrac{1}{8}\\begin{pmatrix} 3 \\cdot 3 - 1 \\cdot \\left(-7\\right) \\\\ -1 \\cdot 3 + 3 \\cdot \\left(-7\\right) \\end{pmatrix} = \\dfrac{1}{8}\\begin{pmatrix} 16 \\\\ -24 \\end{pmatrix}$, so $x_1 = 2$, $x_2 = -3$ and $x_1 + x_2 = -1$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: solve AX=B -> x1+x2 = -1."
+      }
+    },
+    "unlim-M01-q055": {
+      "conceptSummary": "Solve $AX=B$ by inverting $A$: $X = A^{-1}B$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Invert A",
+          "bodyLatex": "$\\det A = 3 \\cdot 3 - 2 \\cdot 2 = 5$, so $A^{-1} = \\dfrac{1}{5}\\begin{pmatrix} 3 & -2 \\\\ -2 & 3 \\end{pmatrix}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Multiply by the inverse",
+          "bodyLatex": "$X = A^{-1}B = \\dfrac{1}{5}\\begin{pmatrix} 3 \\cdot 10 - 2 \\cdot 10 \\\\ -2 \\cdot 10 + 3 \\cdot 10 \\end{pmatrix} = \\dfrac{1}{5}\\begin{pmatrix} 10 \\\\ 10 \\end{pmatrix}$, so $x_1 = 2$, $x_2 = 2$ and $x_1 + x_2 = 4$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: solve AX=B -> x1+x2 = 4."
+      }
+    },
+    "unlim-M01-q056": {
+      "conceptSummary": "Solve $AX=B$ by inverting $A$: $X = A^{-1}B$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Invert A",
+          "bodyLatex": "$\\det A = 3 \\cdot 3 - 2 \\cdot 1 = 7$, so $A^{-1} = \\dfrac{1}{7}\\begin{pmatrix} 3 & -2 \\\\ -1 & 3 \\end{pmatrix}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Multiply by the inverse",
+          "bodyLatex": "$X = A^{-1}B = \\dfrac{1}{7}\\begin{pmatrix} 3 \\cdot \\left(-7\\right) - 2 \\cdot \\left(-7\\right) \\\\ -1 \\cdot \\left(-7\\right) + 3 \\cdot \\left(-7\\right) \\end{pmatrix} = \\dfrac{1}{7}\\begin{pmatrix} -7 \\\\ -14 \\end{pmatrix}$, so $x_1 = -1$, $x_2 = -2$ and $x_1 + x_2 = -3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: solve AX=B -> x1+x2 = -3."
+      }
+    },
+    "unlim-M01-q057": {
+      "conceptSummary": "Cayley-Hamilton: $A^2 - (\\operatorname{tr} A)A + (\\det A)I = 0$, so $k = \\det A$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Match with Cayley-Hamilton",
+          "bodyLatex": "$\\operatorname{tr} A = 6$ matches the linear coefficient, so $k = \\det A = 2\\cdot4 - 2\\cdot1 = 6$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: CH constant k = det A = 6."
+      }
+    },
+    "unlim-M01-q058": {
+      "conceptSummary": "Cayley-Hamilton: $A^2 - (\\operatorname{tr} A)A + (\\det A)I = 0$, so $k = \\det A$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Match with Cayley-Hamilton",
+          "bodyLatex": "$\\operatorname{tr} A = 6$ matches the linear coefficient, so $k = \\det A = 3\\cdot3 - 2\\cdot1 = 7$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: CH constant k = det A = 7."
+      }
+    },
+    "unlim-M01-q059": {
+      "conceptSummary": "Cayley-Hamilton: $A^2 - (\\operatorname{tr} A)A + (\\det A)I = 0$, so $k = \\det A$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Match with Cayley-Hamilton",
+          "bodyLatex": "$\\operatorname{tr} A = 6$ matches the linear coefficient, so $k = \\det A = 2\\cdot4 - 1\\cdot1 = 7$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: CH constant k = det A = 7."
+      }
+    },
+    "unlim-M01-q060": {
+      "conceptSummary": "Cayley-Hamilton: $A^2 - (\\operatorname{tr} A)A + (\\det A)I = 0$, so $k = \\det A$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Match with Cayley-Hamilton",
+          "bodyLatex": "$\\operatorname{tr} A = 5$ matches the linear coefficient, so $k = \\det A = 3\\cdot2 - 1\\cdot1 = 5$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: CH constant k = det A = 5."
+      }
+    },
+    "unlim-M01-q061": {
+      "conceptSummary": "For this family, $A(x)A(y) = \\sqrt{1+xy}\\,A(t)$ with $t = \\dfrac{x+y}{1+xy}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the product identity",
+          "bodyLatex": "$t = \\dfrac{x+y}{1+xy} = \\dfrac{0.4 + 0.75}{1 + 0.4 \\cdot 0.75} = \\frac{23}{26}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: t = (x+y)/(1+xy) = 23/26."
+      }
+    },
+    "unlim-M01-q062": {
+      "conceptSummary": "For this family, $A(x)A(y) = \\sqrt{1+xy}\\,A(t)$ with $t = \\dfrac{x+y}{1+xy}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the product identity",
+          "bodyLatex": "$t = \\dfrac{x+y}{1+xy} = \\dfrac{0.75 + 0.75}{1 + 0.75 \\cdot 0.75} = \\frac{24}{25}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: t = (x+y)/(1+xy) = 24/25."
+      }
+    },
+    "unlim-M01-q063": {
+      "conceptSummary": "For this family, $A(x)A(y) = \\sqrt{1+xy}\\,A(t)$ with $t = \\dfrac{x+y}{1+xy}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the product identity",
+          "bodyLatex": "$t = \\dfrac{x+y}{1+xy} = \\dfrac{-0.25 + 0.5}{1 + (-0.25) \\cdot 0.5} = \\frac{2}{7}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: t = (x+y)/(1+xy) = 2/7."
+      }
+    },
+    "unlim-M01-q064": {
+      "conceptSummary": "For this family, $A(x)A(y) = \\sqrt{1+xy}\\,A(t)$ with $t = \\dfrac{x+y}{1+xy}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the product identity",
+          "bodyLatex": "$t = \\dfrac{x+y}{1+xy} = \\dfrac{-0.5 + 0.4}{1 + (-0.5) \\cdot 0.4} = - \\frac{1}{8}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: t = (x+y)/(1+xy) = -1/8."
+      }
+    },
+    "unlim-M01-q065": {
+      "conceptSummary": "The transpose swaps rows and columns: $(A^T)_{ij} = A_{ji}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Swap the indices",
+          "bodyLatex": "$A^T = \\begin{pmatrix} 4 & 1 \\\\ 3 & 5 \\end{pmatrix}$, so $(A^T)_{1,2} = A_{2,1} = 1$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (A^T)[1,2] = 1."
+      }
+    },
+    "unlim-M01-q066": {
+      "conceptSummary": "The transpose swaps rows and columns: $(A^T)_{ij} = A_{ji}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Swap the indices",
+          "bodyLatex": "$A^T = \\begin{pmatrix} 4 & 1 \\\\ 3 & 3 \\end{pmatrix}$, so $(A^T)_{2,1} = A_{1,2} = 3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (A^T)[2,1] = 3."
+      }
+    },
+    "unlim-M01-q067": {
+      "conceptSummary": "The transpose swaps rows and columns: $(A^T)_{ij} = A_{ji}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Swap the indices",
+          "bodyLatex": "$A^T = \\begin{pmatrix} 3 & 1 \\\\ 2 & 3 \\end{pmatrix}$, so $(A^T)_{2,1} = A_{1,2} = 2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (A^T)[2,1] = 2."
+      }
+    },
+    "unlim-M01-q068": {
+      "conceptSummary": "The transpose swaps rows and columns: $(A^T)_{ij} = A_{ji}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Swap the indices",
+          "bodyLatex": "$A^T = \\begin{pmatrix} 2 & 1 \\\\ 2 & 4 \\end{pmatrix}$, so $(A^T)_{1,2} = A_{2,1} = 1$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (A^T)[1,2] = 1."
+      }
+    },
+    "unlim-M01-q069": {
+      "conceptSummary": "The trace is the sum of the diagonal elements: $\\operatorname{tr}(A) = a + d$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Sum the diagonal",
+          "bodyLatex": "$\\operatorname{tr}(A) = 2 + 5 = 7$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: tr(A) = a+d = 7."
+      }
+    },
+    "unlim-M01-q070": {
+      "conceptSummary": "The trace is the sum of the diagonal elements: $\\operatorname{tr}(A) = a + d$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Sum the diagonal",
+          "bodyLatex": "$\\operatorname{tr}(A) = 2 + 3 = 5$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: tr(A) = a+d = 5."
+      }
+    },
+    "unlim-M01-q071": {
+      "conceptSummary": "The trace is the sum of the diagonal elements: $\\operatorname{tr}(A) = a + d$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Sum the diagonal",
+          "bodyLatex": "$\\operatorname{tr}(A) = 3 + 4 = 7$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: tr(A) = a+d = 7."
+      }
+    },
+    "unlim-M01-q072": {
+      "conceptSummary": "The trace is the sum of the diagonal elements: $\\operatorname{tr}(A) = a + d$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Sum the diagonal",
+          "bodyLatex": "$\\operatorname{tr}(A) = 4 + 4 = 8$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: tr(A) = a+d = 8."
+      }
+    },
+    "unlim-M01-q073": {
+      "conceptSummary": "Expand along row 1 with alternating signs: $\\det A = a(ei-fh) - b(di-fg) + c(dh-eg)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Cofactor expansion along row 1",
+          "bodyLatex": "$\\det A = 3(3 \\cdot 3 - 2 \\cdot 2) - 2(3 \\cdot 3 - 2 \\cdot 3) + 2(3 \\cdot 2 - 3 \\cdot 3) = 3 \\cdot 5 - 2 \\cdot 3 + 2 \\cdot \\left(-3\\right) = 3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: det of the given 3x3 matrix = 3."
+      }
+    },
+    "unlim-M01-q074": {
+      "conceptSummary": "Expand along row 1 with alternating signs: $\\det A = a(ei-fh) - b(di-fg) + c(dh-eg)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Cofactor expansion along row 1",
+          "bodyLatex": "$\\det A = 2(1 \\cdot 3 - 2 \\cdot 1) - 1(2 \\cdot 3 - 2 \\cdot 1) + 2(2 \\cdot 1 - 1 \\cdot 1) = 2 \\cdot 1 - 1 \\cdot 4 + 2 \\cdot 1 = 0$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: det of the given 3x3 matrix = 0."
+      }
+    },
+    "unlim-M01-q075": {
+      "conceptSummary": "Expand along row 1 with alternating signs: $\\det A = a(ei-fh) - b(di-fg) + c(dh-eg)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Cofactor expansion along row 1",
+          "bodyLatex": "$\\det A = 3(2 \\cdot 2 - 1 \\cdot 3) - 3(2 \\cdot 2 - 1 \\cdot 1) + 3(2 \\cdot 3 - 2 \\cdot 1) = 3 \\cdot 1 - 3 \\cdot 3 + 3 \\cdot 4 = 6$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: det of the given 3x3 matrix = 6."
+      }
+    },
+    "unlim-M01-q076": {
+      "conceptSummary": "Expand along row 1 with alternating signs: $\\det A = a(ei-fh) - b(di-fg) + c(dh-eg)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Cofactor expansion along row 1",
+          "bodyLatex": "$\\det A = 2(3 \\cdot 2 - 1 \\cdot 2) - 2(2 \\cdot 2 - 1 \\cdot 1) + 2(2 \\cdot 2 - 3 \\cdot 1) = 2 \\cdot 4 - 2 \\cdot 3 + 2 \\cdot 1 = 4$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: det of the given 3x3 matrix = 4."
+      }
+    },
+    "unlim-M01-q077": {
+      "conceptSummary": "The $(r,c)$ entry of $AB$ is the dot product of row $r$ of $A$ with column $c$ of $B$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Row 1 of A · Column 2 of B",
+          "bodyLatex": "$(AB)_{1,2} = 2 \\cdot 1 + 2 \\cdot 1 + 1 \\cdot 1 = 5$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (AB)[1,2] = 5."
+      }
+    },
+    "unlim-M01-q078": {
+      "conceptSummary": "The $(r,c)$ entry of $AB$ is the dot product of row $r$ of $A$ with column $c$ of $B$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Row 3 of A · Column 2 of B",
+          "bodyLatex": "$(AB)_{3,2} = 1 \\cdot 1 + 1 \\cdot 1 + 2 \\cdot 2 = 6$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (AB)[3,2] = 6."
+      }
+    },
+    "unlim-M01-q079": {
+      "conceptSummary": "The $(r,c)$ entry of $AB$ is the dot product of row $r$ of $A$ with column $c$ of $B$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Row 2 of A · Column 2 of B",
+          "bodyLatex": "$(AB)_{2,2} = 2 \\cdot 1 + 2 \\cdot 1 + 1 \\cdot 2 = 6$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (AB)[2,2] = 6."
+      }
+    },
+    "unlim-M01-q080": {
+      "conceptSummary": "The $(r,c)$ entry of $AB$ is the dot product of row $r$ of $A$ with column $c$ of $B$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Row 2 of A · Column 3 of B",
+          "bodyLatex": "$(AB)_{2,3} = 2 \\cdot 1 + 2 \\cdot 1 + 1 \\cdot 2 = 6$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (AB)[2,3] = 6."
+      }
+    },
+    "unlim-M01-q081": {
+      "conceptSummary": "The adjugate is the transpose of the cofactor matrix: $\\operatorname{adj}(A)_{ij} = C_{ji}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Cofactor transpose",
+          "bodyLatex": "$\\operatorname{adj}(A)_{2,1} = C_{12}$, and $C_{12} = (-1)^{1+2}\\left(1 \\cdot 2 - 1 \\cdot 1\\right) = -1$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: adj(A)[2,1] = -1."
+      }
+    },
+    "unlim-M01-q082": {
+      "conceptSummary": "The adjugate is the transpose of the cofactor matrix: $\\operatorname{adj}(A)_{ij} = C_{ji}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Cofactor transpose",
+          "bodyLatex": "$\\operatorname{adj}(A)_{2,1} = C_{12}$, and $C_{12} = (-1)^{1+2}\\left(3 \\cdot 1 - 2 \\cdot 1\\right) = -1$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: adj(A)[2,1] = -1."
+      }
+    },
+    "unlim-M01-q083": {
+      "conceptSummary": "The adjugate is the transpose of the cofactor matrix: $\\operatorname{adj}(A)_{ij} = C_{ji}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Cofactor transpose",
+          "bodyLatex": "$\\operatorname{adj}(A)_{3,2} = C_{23}$, and $C_{23} = (-1)^{2+3}\\left(2 \\cdot 2 - 2 \\cdot 1\\right) = -2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: adj(A)[3,2] = -2."
+      }
+    },
+    "unlim-M01-q084": {
+      "conceptSummary": "The adjugate is the transpose of the cofactor matrix: $\\operatorname{adj}(A)_{ij} = C_{ji}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Cofactor transpose",
+          "bodyLatex": "$\\operatorname{adj}(A)_{1,3} = C_{31}$, and $C_{31} = (-1)^{3+1}\\left(1 \\cdot 3 - 2 \\cdot 2\\right) = -1$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: adj(A)[1,3] = -1."
+      }
+    },
+    "unlim-M01-q085": {
+      "conceptSummary": "$A^{-1} = \\dfrac{1}{\\det A}\\operatorname{adj}(A)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Determinant (row-1 expansion)",
+          "bodyLatex": "$\\det A = 1(3 \\cdot 1 - 1 \\cdot 2) - 1(2 \\cdot 1 - 1 \\cdot 3) + 2(2 \\cdot 2 - 3 \\cdot 3) = 1 \\cdot 1 - 1 \\cdot \\left(-1\\right) + 2 \\cdot \\left(-5\\right) = -8$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "The needed adjugate entry",
+          "bodyLatex": "$\\operatorname{adj}(A)_{1,1} = C_{11}$, and $C_{11} = (-1)^{1+1}\\left(3 \\cdot 1 - 1 \\cdot 2\\right) = 1$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Adjugate over determinant",
+          "bodyLatex": "$(A^{-1})_{1,1} = \\dfrac{\\operatorname{adj}(A)_{1,1}}{\\det A} = \\dfrac{1}{-8} = - \\frac{1}{8}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (A^-1)[1,1] = -1/8."
+      }
+    },
+    "unlim-M01-q086": {
+      "conceptSummary": "$A^{-1} = \\dfrac{1}{\\det A}\\operatorname{adj}(A)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Determinant (row-1 expansion)",
+          "bodyLatex": "$\\det A = 3(1 \\cdot 1 - 2 \\cdot 3) - 3(1 \\cdot 1 - 2 \\cdot 1) + 3(1 \\cdot 3 - 1 \\cdot 1) = 3 \\cdot \\left(-5\\right) - 3 \\cdot \\left(-1\\right) + 3 \\cdot 2 = -6$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "The needed adjugate entry",
+          "bodyLatex": "$\\operatorname{adj}(A)_{2,3} = C_{32}$, and $C_{32} = (-1)^{3+2}\\left(3 \\cdot 2 - 3 \\cdot 1\\right) = -3$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Adjugate over determinant",
+          "bodyLatex": "$(A^{-1})_{2,3} = \\dfrac{\\operatorname{adj}(A)_{2,3}}{\\det A} = \\dfrac{-3}{-6} = \\frac{1}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (A^-1)[2,3] = 1/2."
+      }
+    },
+    "unlim-M01-q087": {
+      "conceptSummary": "$A^{-1} = \\dfrac{1}{\\det A}\\operatorname{adj}(A)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Determinant (row-1 expansion)",
+          "bodyLatex": "$\\det A = 2(2 \\cdot 1 - 2 \\cdot 3) - 3(2 \\cdot 1 - 2 \\cdot 1) + 3(2 \\cdot 3 - 2 \\cdot 1) = 2 \\cdot \\left(-4\\right) - 3 \\cdot 0 + 3 \\cdot 4 = 4$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "The needed adjugate entry",
+          "bodyLatex": "$\\operatorname{adj}(A)_{1,1} = C_{11}$, and $C_{11} = (-1)^{1+1}\\left(2 \\cdot 1 - 2 \\cdot 3\\right) = -4$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Adjugate over determinant",
+          "bodyLatex": "$(A^{-1})_{1,1} = \\dfrac{\\operatorname{adj}(A)_{1,1}}{\\det A} = \\dfrac{-4}{4} = -1$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (A^-1)[1,1] = -1."
+      }
+    },
+    "unlim-M01-q088": {
+      "conceptSummary": "$A^{-1} = \\dfrac{1}{\\det A}\\operatorname{adj}(A)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Determinant (row-1 expansion)",
+          "bodyLatex": "$\\det A = 2(1 \\cdot 2 - 3 \\cdot 3) - 3(2 \\cdot 2 - 3 \\cdot 3) + 2(2 \\cdot 3 - 1 \\cdot 3) = 2 \\cdot \\left(-7\\right) - 3 \\cdot \\left(-5\\right) + 2 \\cdot 3 = 7$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "The needed adjugate entry",
+          "bodyLatex": "$\\operatorname{adj}(A)_{2,2} = C_{22}$, and $C_{22} = (-1)^{2+2}\\left(2 \\cdot 2 - 2 \\cdot 3\\right) = -2$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Adjugate over determinant",
+          "bodyLatex": "$(A^{-1})_{2,2} = \\dfrac{\\operatorname{adj}(A)_{2,2}}{\\det A} = \\dfrac{-2}{7} = - \\frac{2}{7}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (A^-1)[2,2] = -2/7."
+      }
+    },
+    "unlim-M01-q089": {
+      "conceptSummary": "$(AB)^T = B^T A^T$, so $(AB)^T_{ij} = (AB)_{ji}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Transpose the product",
+          "bodyLatex": "$AB = \\begin{pmatrix} 8 & 7 \\\\ 10 & 14 \\end{pmatrix}$, and $(AB)^T_{2,1} = (AB)_{1,2} = 7$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (AB)^T[2,1] = 7."
+      }
+    },
+    "unlim-M01-q090": {
+      "conceptSummary": "$(AB)^T = B^T A^T$, so $(AB)^T_{ij} = (AB)_{ji}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Transpose the product",
+          "bodyLatex": "$AB = \\begin{pmatrix} 8 & 8 \\\\ 12 & 12 \\end{pmatrix}$, and $(AB)^T_{1,2} = (AB)_{2,1} = 12$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (AB)^T[1,2] = 12."
+      }
+    },
+    "unlim-M01-q091": {
+      "conceptSummary": "$(AB)^T = B^T A^T$, so $(AB)^T_{ij} = (AB)_{ji}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Transpose the product",
+          "bodyLatex": "$AB = \\begin{pmatrix} 7 & 12 \\\\ 7 & 11 \\end{pmatrix}$, and $(AB)^T_{2,1} = (AB)_{1,2} = 12$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (AB)^T[2,1] = 12."
+      }
+    },
+    "unlim-M01-q092": {
+      "conceptSummary": "$(AB)^T = B^T A^T$, so $(AB)^T_{ij} = (AB)_{ji}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Transpose the product",
+          "bodyLatex": "$AB = \\begin{pmatrix} 3 & 4 \\\\ 10 & 14 \\end{pmatrix}$, and $(AB)^T_{1,2} = (AB)_{2,1} = 10$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (AB)^T[1,2] = 10."
+      }
+    },
+    "unlim-M01-q093": {
+      "conceptSummary": "$A^2 = A \\cdot A$; its $(r,c)$ entry is the dot product of row $r$ of $A$ with column $c$ of $A$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Row 1 of A · Column 2 of A",
+          "bodyLatex": "$(A^2)_{1,2} = 1 \\cdot 2 + 2 \\cdot 4 = 10$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (A^2)[1,2] = 10."
+      }
+    },
+    "unlim-M01-q094": {
+      "conceptSummary": "$A^2 = A \\cdot A$; its $(r,c)$ entry is the dot product of row $r$ of $A$ with column $c$ of $A$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Row 1 of A · Column 2 of A",
+          "bodyLatex": "$(A^2)_{1,2} = 1 \\cdot 1 + 1 \\cdot 3 = 4$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (A^2)[1,2] = 4."
+      }
+    },
+    "unlim-M01-q095": {
+      "conceptSummary": "$A^2 = A \\cdot A$; its $(r,c)$ entry is the dot product of row $r$ of $A$ with column $c$ of $A$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Row 1 of A · Column 1 of A",
+          "bodyLatex": "$(A^2)_{1,1} = 3 \\cdot 3 + 1 \\cdot 2 = 11$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (A^2)[1,1] = 11."
+      }
+    },
+    "unlim-M01-q096": {
+      "conceptSummary": "$A^2 = A \\cdot A$; its $(r,c)$ entry is the dot product of row $r$ of $A$ with column $c$ of $A$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Row 2 of A · Column 2 of A",
+          "bodyLatex": "$(A^2)_{2,2} = 1 \\cdot 2 + 4 \\cdot 4 = 18$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (A^2)[2,2] = 18."
+      }
+    },
+    "unlim-M01-q097": {
+      "conceptSummary": "Split $M$ into symmetric $A=(M+M^T)/2$ and skew-symmetric $B=(M-M^T)/2$, then multiply.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Decompose and multiply",
+          "bodyLatex": "$A = \\frac{M+M^T}{2} = \\begin{pmatrix} 3 & 2 \\\\ 2 & 3 \\end{pmatrix}$, $B = \\frac{M-M^T}{2} = \\begin{pmatrix} 0 & -1 \\\\ 1 & 0 \\end{pmatrix}$, $AB = \\begin{pmatrix} 2 & -3 \\\\ 3 & -2 \\end{pmatrix}$, so $(AB)_{1,2} = -3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (AB)[1,2] = -3."
+      }
+    },
+    "unlim-M01-q098": {
+      "conceptSummary": "Split $M$ into symmetric $A=(M+M^T)/2$ and skew-symmetric $B=(M-M^T)/2$, then multiply.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Decompose and multiply",
+          "bodyLatex": "$A = \\frac{M+M^T}{2} = \\begin{pmatrix} 3 & 2 \\\\ 2 & 4 \\end{pmatrix}$, $B = \\frac{M-M^T}{2} = \\begin{pmatrix} 0 & 1 \\\\ -1 & 0 \\end{pmatrix}$, $AB = \\begin{pmatrix} -2 & 3 \\\\ -4 & 2 \\end{pmatrix}$, so $(AB)_{1,2} = 3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (AB)[1,2] = 3."
+      }
+    },
+    "unlim-M01-q099": {
+      "conceptSummary": "Split $M$ into symmetric $A=(M+M^T)/2$ and skew-symmetric $B=(M-M^T)/2$, then multiply.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Decompose and multiply",
+          "bodyLatex": "$A = \\frac{M+M^T}{2} = \\begin{pmatrix} 3 & \\frac{3}{2} \\\\ \\frac{3}{2} & 5 \\end{pmatrix}$, $B = \\frac{M-M^T}{2} = \\begin{pmatrix} 0 & - \\frac{1}{2} \\\\ \\frac{1}{2} & 0 \\end{pmatrix}$, $AB = \\begin{pmatrix} \\frac{3}{4} & - \\frac{3}{2} \\\\ \\frac{5}{2} & - \\frac{3}{4} \\end{pmatrix}$, so $(AB)_{1,1} = \\frac{3}{4}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (AB)[1,1] = 3/4."
+      }
+    },
+    "unlim-M01-q100": {
+      "conceptSummary": "Split $M$ into symmetric $A=(M+M^T)/2$ and skew-symmetric $B=(M-M^T)/2$, then multiply.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Decompose and multiply",
+          "bodyLatex": "$A = \\frac{M+M^T}{2} = \\begin{pmatrix} 4 & 2 \\\\ 2 & 4 \\end{pmatrix}$, $B = \\frac{M-M^T}{2} = \\begin{pmatrix} 0 & -1 \\\\ 1 & 0 \\end{pmatrix}$, $AB = \\begin{pmatrix} 2 & -4 \\\\ 4 & -2 \\end{pmatrix}$, so $(AB)_{1,2} = -4$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (AB)[1,2] = -4."
+      }
+    },
+    "unlim-M01-q101": {
+      "conceptSummary": "Orthogonality gives $AA^T = I$; the $(1,2)$ entry of $AA^T$ is $ac + bd = 0$, so $d = -ac/b$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Use the orthogonality condition",
+          "bodyLatex": "$ac + bd = 0 \\Rightarrow d = -\\dfrac{ac}{b} = \\frac{3}{5}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: d = -a*c/b = 3/5."
+      }
+    },
+    "unlim-M01-q102": {
+      "conceptSummary": "Orthogonality gives $AA^T = I$; the $(1,2)$ entry of $AA^T$ is $ac + bd = 0$, so $d = -ac/b$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Use the orthogonality condition",
+          "bodyLatex": "$ac + bd = 0 \\Rightarrow d = -\\dfrac{ac}{b} = - \\frac{3}{5}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: d = -a*c/b = -3/5."
+      }
+    },
+    "unlim-M01-q103": {
+      "conceptSummary": "Orthogonality gives $AA^T = I$; the $(1,2)$ entry of $AA^T$ is $ac + bd = 0$, so $d = -ac/b$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Use the orthogonality condition",
+          "bodyLatex": "$ac + bd = 0 \\Rightarrow d = -\\dfrac{ac}{b} = - \\frac{5}{13}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: d = -a*c/b = -5/13."
+      }
+    },
+    "unlim-M01-q104": {
+      "conceptSummary": "Orthogonality gives $AA^T = I$; the $(1,2)$ entry of $AA^T$ is $ac + bd = 0$, so $d = -ac/b$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Use the orthogonality condition",
+          "bodyLatex": "$ac + bd = 0 \\Rightarrow d = -\\dfrac{ac}{b} = - \\frac{4}{5}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: d = -a*c/b = -4/5."
+      }
+    },
+    "unlim-M01-q105": {
+      "conceptSummary": "$A = I + N$ with $N^2 = 0$, so by the binomial theorem $A^n = I + nN = \\begin{pmatrix}1 & nb\\\\0 & 1\\end{pmatrix}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Binomial expansion of the nilpotent part",
+          "bodyLatex": "$N = \\begin{pmatrix} 0 & 2 \\\\ 0 & 0 \\end{pmatrix}$, $N^2 = 0$, so $A^n = I + nN$ and $(A^n)_{1,2} = nb = 5 \\cdot 2 = 10$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (A^n)[1,2] = n*b = 10."
+      }
+    },
+    "unlim-M01-q106": {
+      "conceptSummary": "$A = I + N$ with $N^2 = 0$, so by the binomial theorem $A^n = I + nN = \\begin{pmatrix}1 & nb\\\\0 & 1\\end{pmatrix}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Binomial expansion of the nilpotent part",
+          "bodyLatex": "$N = \\begin{pmatrix} 0 & 3 \\\\ 0 & 0 \\end{pmatrix}$, $N^2 = 0$, so $A^n = I + nN$ and $(A^n)_{1,2} = nb = 5 \\cdot 3 = 15$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (A^n)[1,2] = n*b = 15."
+      }
+    },
+    "unlim-M01-q107": {
+      "conceptSummary": "$A = I + N$ with $N^2 = 0$, so by the binomial theorem $A^n = I + nN = \\begin{pmatrix}1 & nb\\\\0 & 1\\end{pmatrix}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Binomial expansion of the nilpotent part",
+          "bodyLatex": "$N = \\begin{pmatrix} 0 & 1 \\\\ 0 & 0 \\end{pmatrix}$, $N^2 = 0$, so $A^n = I + nN$ and $(A^n)_{1,2} = nb = 6 \\cdot 1 = 6$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (A^n)[1,2] = n*b = 6."
+      }
+    },
+    "unlim-M01-q108": {
+      "conceptSummary": "$A = I + N$ with $N^2 = 0$, so by the binomial theorem $A^n = I + nN = \\begin{pmatrix}1 & nb\\\\0 & 1\\end{pmatrix}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Binomial expansion of the nilpotent part",
+          "bodyLatex": "$N = \\begin{pmatrix} 0 & 1 \\\\ 0 & 0 \\end{pmatrix}$, $N^2 = 0$, so $A^n = I + nN$ and $(A^n)_{1,2} = nb = 4 \\cdot 1 = 4$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (A^n)[1,2] = n*b = 4."
+      }
+    },
+    "unlim-M01-q109": {
+      "conceptSummary": "Equating $A^{-1} = \\frac{1}{\\det A}\\operatorname{adj} A$ with $\\alpha I + \\beta A$ gives $\\alpha = \\frac{a+d}{\\det A}$, $\\beta = -\\frac{1}{\\det A}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Solve for alpha and beta",
+          "bodyLatex": "$\\alpha = \\dfrac{a+d}{\\det A} = \\frac{5}{4}$, $\\beta = -\\dfrac{1}{\\det A} = - \\frac{1}{4}$, so $4(\\alpha-\\beta) = 6$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 4(alpha-beta) = 6."
+      }
+    },
+    "unlim-M01-q110": {
+      "conceptSummary": "Equating $A^{-1} = \\frac{1}{\\det A}\\operatorname{adj} A$ with $\\alpha I + \\beta A$ gives $\\alpha = \\frac{a+d}{\\det A}$, $\\beta = -\\frac{1}{\\det A}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Solve for alpha and beta",
+          "bodyLatex": "$\\alpha = \\dfrac{a+d}{\\det A} = \\frac{6}{7}$, $\\beta = -\\dfrac{1}{\\det A} = - \\frac{1}{7}$, so $4(\\alpha-\\beta) = 4$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 4(alpha-beta) = 4."
+      }
+    },
+    "unlim-M01-q111": {
+      "conceptSummary": "Equating $A^{-1} = \\frac{1}{\\det A}\\operatorname{adj} A$ with $\\alpha I + \\beta A$ gives $\\alpha = \\frac{a+d}{\\det A}$, $\\beta = -\\frac{1}{\\det A}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Solve for alpha and beta",
+          "bodyLatex": "$\\alpha = \\dfrac{a+d}{\\det A} = \\frac{5}{3}$, $\\beta = -\\dfrac{1}{\\det A} = - \\frac{1}{3}$, so $4(\\alpha-\\beta) = 8$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 4(alpha-beta) = 8."
+      }
+    },
+    "unlim-M01-q112": {
+      "conceptSummary": "Equating $A^{-1} = \\frac{1}{\\det A}\\operatorname{adj} A$ with $\\alpha I + \\beta A$ gives $\\alpha = \\frac{a+d}{\\det A}$, $\\beta = -\\frac{1}{\\det A}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Solve for alpha and beta",
+          "bodyLatex": "$\\alpha = \\dfrac{a+d}{\\det A} = \\frac{8}{11}$, $\\beta = -\\dfrac{1}{\\det A} = - \\frac{1}{11}$, so $4(\\alpha-\\beta) = \\frac{36}{11}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 4(alpha-beta) = 36/11."
+      }
+    },
+    "unlim-M01-q113": {
+      "conceptSummary": "The eigenvalues are the roots of $\\det(A - \\lambda I) = \\lambda^2 - (\\operatorname{tr} A)\\lambda + \\det A = 0$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Quadratic formula on the characteristic equation",
+          "bodyLatex": "$\\operatorname{tr} A = 6$, $\\det A = 8$, so $\\lambda^2 - 6\\lambda + 8 = 0 \\Rightarrow (\\lambda - 4)(\\lambda - 2) = 0$; the larger root is $4$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: larger eigenvalue = 4."
+      }
+    },
+    "unlim-M01-q114": {
+      "conceptSummary": "The eigenvalues are the roots of $\\det(A - \\lambda I) = \\lambda^2 - (\\operatorname{tr} A)\\lambda + \\det A = 0$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Quadratic formula on the characteristic equation",
+          "bodyLatex": "$\\operatorname{tr} A = 5$, $\\det A = 4$, so $\\lambda^2 - 5\\lambda + 4 = 0 \\Rightarrow (\\lambda - 4)(\\lambda - 1) = 0$; the larger root is $4$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: larger eigenvalue = 4."
+      }
+    },
+    "unlim-M01-q115": {
+      "conceptSummary": "The eigenvalues are the roots of $\\det(A - \\lambda I) = \\lambda^2 - (\\operatorname{tr} A)\\lambda + \\det A = 0$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Quadratic formula on the characteristic equation",
+          "bodyLatex": "$\\operatorname{tr} A = 7$, $\\det A = 10$, so $\\lambda^2 - 7\\lambda + 10 = 0 \\Rightarrow (\\lambda - 5)(\\lambda - 2) = 0$; the larger root is $5$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: larger eigenvalue = 5."
+      }
+    },
+    "unlim-M01-q116": {
+      "conceptSummary": "The eigenvalues are the roots of $\\det(A - \\lambda I) = \\lambda^2 - (\\operatorname{tr} A)\\lambda + \\det A = 0$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Quadratic formula on the characteristic equation",
+          "bodyLatex": "$\\operatorname{tr} A = 4$, $\\det A = 3$, so $\\lambda^2 - 4\\lambda + 3 = 0 \\Rightarrow (\\lambda - 3)(\\lambda - 1) = 0$; the larger root is $3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: larger eigenvalue = 3."
+      }
+    },
+    "unlim-M01-q117": {
+      "conceptSummary": "The determinant of a triangular matrix is the product of its diagonal entries: $|A| = d_1 \\alpha d_3$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Product of diagonal entries",
+          "bodyLatex": "$|A| = d_1 \\cdot \\alpha \\cdot d_3$, so $|A| = \\pm\\sqrt{144} = \\pm 12$ and $|\\alpha| = \\dfrac{12}{3 \\cdot 2} = 2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: |alpha| = sqrt(k)/(d1*d3) = 2."
+      }
+    },
+    "unlim-M01-q118": {
+      "conceptSummary": "The determinant of a triangular matrix is the product of its diagonal entries: $|A| = d_1 \\alpha d_3$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Product of diagonal entries",
+          "bodyLatex": "$|A| = d_1 \\cdot \\alpha \\cdot d_3$, so $|A| = \\pm\\sqrt{324} = \\pm 18$ and $|\\alpha| = \\dfrac{18}{2 \\cdot 3} = 3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: |alpha| = sqrt(k)/(d1*d3) = 3."
+      }
+    },
+    "unlim-M01-q119": {
+      "conceptSummary": "The determinant of a triangular matrix is the product of its diagonal entries: $|A| = d_1 \\alpha d_3$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Product of diagonal entries",
+          "bodyLatex": "$|A| = d_1 \\cdot \\alpha \\cdot d_3$, so $|A| = \\pm\\sqrt{256} = \\pm 16$ and $|\\alpha| = \\dfrac{16}{4 \\cdot 2} = 2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: |alpha| = sqrt(k)/(d1*d3) = 2."
+      }
+    },
+    "unlim-M01-q120": {
+      "conceptSummary": "The determinant of a triangular matrix is the product of its diagonal entries: $|A| = d_1 \\alpha d_3$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Product of diagonal entries",
+          "bodyLatex": "$|A| = d_1 \\cdot \\alpha \\cdot d_3$, so $|A| = \\pm\\sqrt{576} = \\pm 24$ and $|\\alpha| = \\dfrac{24}{4 \\cdot 3} = 2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: |alpha| = sqrt(k)/(d1*d3) = 2."
+      }
+    },
+    "unlim-M01-q121": {
+      "conceptSummary": "$\\left|\\operatorname{adj} A\\right| = |A|^{n-1}$; expanding the determinant of the given adjugate (linear in $k$) and solving gives $k$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Value of the adjugate determinant",
+          "bodyLatex": "$\\left|\\operatorname{adj} A\\right| = |A|^{3-1} = \\left(-4\\right)^2 = 16$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Expand the given determinant along the row containing k",
+          "bodyLatex": "The coefficient of $k$ is its cofactor $(-1)^{1+2}\\begin{vmatrix} 1 & 0 \\\\ -2 & 4 \\end{vmatrix} = -4$; the other two terms of row $1$ add up to $32$. So $\\left|\\operatorname{adj} A\\right| = 32 - 4 \\cdot k$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Solve the linear equation",
+          "bodyLatex": "$32 - 4 \\cdot k = 16 \\Rightarrow k = \\dfrac{16 - 32}{-4} = 4$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: solve det(adj A) = |A|^2 for k -> k = 4."
+      }
+    },
+    "unlim-M01-q122": {
+      "conceptSummary": "$\\left|\\operatorname{adj} A\\right| = |A|^{n-1}$; expanding the determinant of the given adjugate (linear in $k$) and solving gives $k$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Value of the adjugate determinant",
+          "bodyLatex": "$\\left|\\operatorname{adj} A\\right| = |A|^{3-1} = 3^2 = 9$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Expand the given determinant along the row containing k",
+          "bodyLatex": "The coefficient of $k$ is its cofactor $(-1)^{1+2}\\begin{vmatrix} -3 & 3 \\\\ 3 & -1 \\end{vmatrix} = 6$; the other two terms of row $1$ add up to $-3$. So $\\left|\\operatorname{adj} A\\right| = 6 \\cdot k - 3$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Solve the linear equation",
+          "bodyLatex": "$6 \\cdot k - 3 = 9 \\Rightarrow k = \\dfrac{9 - \\left(-3\\right)}{6} = 2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: solve det(adj A) = |A|^2 for k -> k = 2."
+      }
+    },
+    "unlim-M01-q123": {
+      "conceptSummary": "$\\left|\\operatorname{adj} A\\right| = |A|^{n-1}$; expanding the determinant of the given adjugate (linear in $k$) and solving gives $k$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Value of the adjugate determinant",
+          "bodyLatex": "$\\left|\\operatorname{adj} A\\right| = |A|^{3-1} = \\left(-6\\right)^2 = 36$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Expand the given determinant along the row containing k",
+          "bodyLatex": "The coefficient of $k$ is its cofactor $(-1)^{1+2}\\begin{vmatrix} -6 & 7 \\\\ 0 & -3 \\end{vmatrix} = -18$; the other two terms of row $1$ add up to $36$. So $\\left|\\operatorname{adj} A\\right| = 36 - 18 \\cdot k$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Solve the linear equation",
+          "bodyLatex": "$36 - 18 \\cdot k = 36 \\Rightarrow k = \\dfrac{36 - 36}{-18} = 0$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: solve det(adj A) = |A|^2 for k -> k = 0."
+      }
+    },
+    "unlim-M01-q124": {
+      "conceptSummary": "$\\left|\\operatorname{adj} A\\right| = |A|^{n-1}$; expanding the determinant of the given adjugate (linear in $k$) and solving gives $k$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Value of the adjugate determinant",
+          "bodyLatex": "$\\left|\\operatorname{adj} A\\right| = |A|^{3-1} = \\left(-16\\right)^2 = 256$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Expand the given determinant along the row containing k",
+          "bodyLatex": "The coefficient of $k$ is its cofactor $(-1)^{3+2}\\begin{vmatrix} -6 & 0 \\\\ 2 & -8 \\end{vmatrix} = -48$; the other two terms of row $3$ add up to $-128$. So $\\left|\\operatorname{adj} A\\right| = - 48 \\cdot k - 128$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Solve the linear equation",
+          "bodyLatex": "$- 48 \\cdot k - 128 = 256 \\Rightarrow k = \\dfrac{256 - \\left(-128\\right)}{-48} = -8$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: solve det(adj A) = |A|^2 for k -> k = -8."
+      }
+    },
+    "unlim-M01-q125": {
+      "conceptSummary": "Each of the $m \\times p$ entries of $AB$ is a dot product of length $n$, requiring $n$ multiplications.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Count the multiplications",
+          "bodyLatex": "$AB$ is $3 \\times 3$, so it has $3 \\cdot 3 = 9$ entries; each entry is a row-column dot product of length $3$, needing $3$ multiplications. Total $= 9 \\cdot 3 = 27$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: m*n*p = 27."
+      }
+    },
+    "unlim-M01-q126": {
+      "conceptSummary": "Each of the $m \\times p$ entries of $AB$ is a dot product of length $n$, requiring $n$ multiplications.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Count the multiplications",
+          "bodyLatex": "$AB$ is $3 \\times 2$, so it has $3 \\cdot 2 = 6$ entries; each entry is a row-column dot product of length $3$, needing $3$ multiplications. Total $= 6 \\cdot 3 = 18$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: m*n*p = 18."
+      }
+    },
+    "unlim-M01-q127": {
+      "conceptSummary": "Each of the $m \\times p$ entries of $AB$ is a dot product of length $n$, requiring $n$ multiplications.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Count the multiplications",
+          "bodyLatex": "$AB$ is $3 \\times 3$, so it has $3 \\cdot 3 = 9$ entries; each entry is a row-column dot product of length $2$, needing $2$ multiplications. Total $= 9 \\cdot 2 = 18$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: m*n*p = 18."
+      }
+    },
+    "unlim-M01-q128": {
+      "conceptSummary": "Each of the $m \\times p$ entries of $AB$ is a dot product of length $n$, requiring $n$ multiplications.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Count the multiplications",
+          "bodyLatex": "$AB$ is $2 \\times 3$, so it has $2 \\cdot 3 = 6$ entries; each entry is a row-column dot product of length $4$, needing $4$ multiplications. Total $= 6 \\cdot 4 = 24$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: m*n*p = 24."
+      }
+    },
+    "unlim-M01-q129": {
+      "conceptSummary": "Scaling every entry of an $n \\times n$ matrix by $k$ scales the determinant by $k^n$: $\\det(kA) = k^n \\det A$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the scalar-multiplication rule",
+          "bodyLatex": "$\\det A = 2(3 \\cdot 1 - 2 \\cdot 2) - 3(3 \\cdot 1 - 2 \\cdot 3) + 3(3 \\cdot 2 - 3 \\cdot 3) = 2 \\cdot \\left(-1\\right) - 3 \\cdot \\left(-3\\right) + 3 \\cdot \\left(-3\\right) = -2$, so $\\det(kA) = k^3 \\det A = 4^3 \\cdot \\left(-2\\right) = -128$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: det(kA) = k^3 * det(A) = -128."
+      }
+    },
+    "unlim-M01-q130": {
+      "conceptSummary": "Scaling every entry of an $n \\times n$ matrix by $k$ scales the determinant by $k^n$: $\\det(kA) = k^n \\det A$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the scalar-multiplication rule",
+          "bodyLatex": "$\\det A = 3(2 \\cdot 1 - 2 \\cdot 2) - 3(3 \\cdot 1 - 2 \\cdot 3) + 3(3 \\cdot 2 - 2 \\cdot 3) = 3 \\cdot \\left(-2\\right) - 3 \\cdot \\left(-3\\right) + 3 \\cdot 0 = 3$, so $\\det(kA) = k^3 \\det A = 4^3 \\cdot 3 = 192$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: det(kA) = k^3 * det(A) = 192."
+      }
+    },
+    "unlim-M01-q131": {
+      "conceptSummary": "Scaling every entry of an $n \\times n$ matrix by $k$ scales the determinant by $k^n$: $\\det(kA) = k^n \\det A$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the scalar-multiplication rule",
+          "bodyLatex": "$\\det A = 1(1 \\cdot 2 - 3 \\cdot 1) - 3(2 \\cdot 2 - 3 \\cdot 1) + 1(2 \\cdot 1 - 1 \\cdot 1) = 1 \\cdot \\left(-1\\right) - 3 \\cdot 1 + 1 \\cdot 1 = -3$, so $\\det(kA) = k^3 \\det A = 3^3 \\cdot \\left(-3\\right) = -81$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: det(kA) = k^3 * det(A) = -81."
+      }
+    },
+    "unlim-M01-q132": {
+      "conceptSummary": "Scaling every entry of an $n \\times n$ matrix by $k$ scales the determinant by $k^n$: $\\det(kA) = k^n \\det A$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the scalar-multiplication rule",
+          "bodyLatex": "$\\det A = 1(2 \\cdot 1 - 2 \\cdot 3) - 3(1 \\cdot 1 - 2 \\cdot 2) + 2(1 \\cdot 3 - 2 \\cdot 2) = 1 \\cdot \\left(-4\\right) - 3 \\cdot \\left(-3\\right) + 2 \\cdot \\left(-1\\right) = 3$, so $\\det(kA) = k^3 \\det A = 4^3 \\cdot 3 = 192$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: det(kA) = k^3 * det(A) = 192."
+      }
+    },
+    "unlim-M01-q133": {
+      "conceptSummary": "Cayley-Hamilton: $A^2 = (\\operatorname{tr} A)A - (\\det A)I$. Multiplying by $A^{m-2}$ and taking traces gives $\\operatorname{tr}(A^m) = (\\operatorname{tr} A)\\operatorname{tr}(A^{m-1}) - (\\det A)\\operatorname{tr}(A^{m-2})$, with $\\operatorname{tr}(A^0) = 2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Trace and determinant",
+          "bodyLatex": "$\\operatorname{tr} A = 1 + 2 = 3$, $\\det A = 1 \\cdot 2 - 3 \\cdot 1 = -1$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Run the trace recurrence",
+          "bodyLatex": "$\\operatorname{tr}(A^{2}) = 3 \\cdot 3 - \\left(-1\\right) \\cdot 2 = 11, \\operatorname{tr}(A^{3}) = 3 \\cdot 11 - \\left(-1\\right) \\cdot 3 = 36, \\operatorname{tr}(A^{4}) = 3 \\cdot 36 - \\left(-1\\right) \\cdot 11 = 119$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Check by direct multiplication",
+          "bodyLatex": "$A^{4} = \\begin{pmatrix} 43 & 99 \\\\ 33 & 76 \\end{pmatrix}$, and $43 + 76 = 119$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: trace(A^n) = 119."
+      }
+    },
+    "unlim-M01-q134": {
+      "conceptSummary": "Cayley-Hamilton: $A^2 = (\\operatorname{tr} A)A - (\\det A)I$. Multiplying by $A^{m-2}$ and taking traces gives $\\operatorname{tr}(A^m) = (\\operatorname{tr} A)\\operatorname{tr}(A^{m-1}) - (\\det A)\\operatorname{tr}(A^{m-2})$, with $\\operatorname{tr}(A^0) = 2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Trace and determinant",
+          "bodyLatex": "$\\operatorname{tr} A = 1 + 3 = 4$, $\\det A = 1 \\cdot 3 - 2 \\cdot 1 = 1$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Run the trace recurrence",
+          "bodyLatex": "$\\operatorname{tr}(A^{2}) = 4 \\cdot 4 - 1 \\cdot 2 = 14$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Check by direct multiplication",
+          "bodyLatex": "$A^{2} = \\begin{pmatrix} 3 & 8 \\\\ 4 & 11 \\end{pmatrix}$, and $3 + 11 = 14$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: trace(A^n) = 14."
+      }
+    },
+    "unlim-M01-q135": {
+      "conceptSummary": "Cayley-Hamilton: $A^2 = (\\operatorname{tr} A)A - (\\det A)I$. Multiplying by $A^{m-2}$ and taking traces gives $\\operatorname{tr}(A^m) = (\\operatorname{tr} A)\\operatorname{tr}(A^{m-1}) - (\\det A)\\operatorname{tr}(A^{m-2})$, with $\\operatorname{tr}(A^0) = 2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Trace and determinant",
+          "bodyLatex": "$\\operatorname{tr} A = 2 + 3 = 5$, $\\det A = 2 \\cdot 3 - 1 \\cdot 1 = 5$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Run the trace recurrence",
+          "bodyLatex": "$\\operatorname{tr}(A^{2}) = 5 \\cdot 5 - 5 \\cdot 2 = 15, \\operatorname{tr}(A^{3}) = 5 \\cdot 15 - 5 \\cdot 5 = 50, \\operatorname{tr}(A^{4}) = 5 \\cdot 50 - 5 \\cdot 15 = 175$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Check by direct multiplication",
+          "bodyLatex": "$A^{4} = \\begin{pmatrix} 50 & 75 \\\\ 75 & 125 \\end{pmatrix}$, and $50 + 125 = 175$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: trace(A^n) = 175."
+      }
+    },
+    "unlim-M01-q136": {
+      "conceptSummary": "Cayley-Hamilton: $A^2 = (\\operatorname{tr} A)A - (\\det A)I$. Multiplying by $A^{m-2}$ and taking traces gives $\\operatorname{tr}(A^m) = (\\operatorname{tr} A)\\operatorname{tr}(A^{m-1}) - (\\det A)\\operatorname{tr}(A^{m-2})$, with $\\operatorname{tr}(A^0) = 2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Trace and determinant",
+          "bodyLatex": "$\\operatorname{tr} A = 1 + 2 = 3$, $\\det A = 1 \\cdot 2 - 1 \\cdot 2 = 0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Run the trace recurrence",
+          "bodyLatex": "$\\operatorname{tr}(A^{2}) = 3 \\cdot 3 - 0 \\cdot 2 = 9, \\operatorname{tr}(A^{3}) = 3 \\cdot 9 - 0 \\cdot 3 = 27, \\operatorname{tr}(A^{4}) = 3 \\cdot 27 - 0 \\cdot 9 = 81$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Check by direct multiplication",
+          "bodyLatex": "$A^{4} = \\begin{pmatrix} 27 & 27 \\\\ 54 & 54 \\end{pmatrix}$, and $27 + 54 = 81$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: trace(A^n) = 81."
+      }
+    },
+    "unlim-M01-q137": {
+      "conceptSummary": "A symmetric $n \\times n$ matrix has $n(n+1)/2$ independent entries (diagonal plus upper triangle); each can be chosen independently from the given set.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Count the free entries",
+          "bodyLatex": "$\\dfrac{n(n+1)}{2} = \\dfrac{3(3+1)}{2} = 6$ free entries, each with $2$ choices, so the count is $2^{6} = 64$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: k^(n(n+1)/2) = 64."
+      }
+    },
+    "unlim-M01-q138": {
+      "conceptSummary": "A symmetric $n \\times n$ matrix has $n(n+1)/2$ independent entries (diagonal plus upper triangle); each can be chosen independently from the given set.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Count the free entries",
+          "bodyLatex": "$\\dfrac{n(n+1)}{2} = \\dfrac{3(3+1)}{2} = 6$ free entries, each with $4$ choices, so the count is $4^{6} = 4096$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: k^(n(n+1)/2) = 4096."
+      }
+    },
+    "unlim-M01-q139": {
+      "conceptSummary": "A symmetric $n \\times n$ matrix has $n(n+1)/2$ independent entries (diagonal plus upper triangle); each can be chosen independently from the given set.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Count the free entries",
+          "bodyLatex": "$\\dfrac{n(n+1)}{2} = \\dfrac{2(2+1)}{2} = 3$ free entries, each with $4$ choices, so the count is $4^{3} = 64$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: k^(n(n+1)/2) = 64."
+      }
+    },
+    "unlim-M01-q140": {
+      "conceptSummary": "A symmetric $n \\times n$ matrix has $n(n+1)/2$ independent entries (diagonal plus upper triangle); each can be chosen independently from the given set.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Count the free entries",
+          "bodyLatex": "$\\dfrac{n(n+1)}{2} = \\dfrac{3(3+1)}{2} = 6$ free entries, each with $5$ choices, so the count is $5^{6} = 15625$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: k^(n(n+1)/2) = 15625."
+      }
+    },
+    "unlim-M01-q141": {
+      "conceptSummary": "A skew-symmetric $n \\times n$ matrix has zero diagonal (so $0$ must be in the set) and $n(n-1)/2$ independent off-diagonal entries. Because the set is closed under additive inverses, each free entry has $|S|$ choices, giving $|S|^{n(n-1)/2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Count the free off-diagonal entries",
+          "bodyLatex": "$\\dfrac{n(n-1)}{2} = \\dfrac{3(3-1)}{2} = 3$ free entries, each with $3$ choices, so the count is $3^{3} = 27$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: set_size^(n(n-1)/2) = 27."
+      }
+    },
+    "unlim-M01-q142": {
+      "conceptSummary": "A skew-symmetric $n \\times n$ matrix has zero diagonal (so $0$ must be in the set) and $n(n-1)/2$ independent off-diagonal entries. Because the set is closed under additive inverses, each free entry has $|S|$ choices, giving $|S|^{n(n-1)/2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Count the free off-diagonal entries",
+          "bodyLatex": "$\\dfrac{n(n-1)}{2} = \\dfrac{3(3-1)}{2} = 3$ free entries, each with $7$ choices, so the count is $7^{3} = 343$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: set_size^(n(n-1)/2) = 343."
+      }
+    },
+    "unlim-M01-q143": {
+      "conceptSummary": "A skew-symmetric $n \\times n$ matrix has zero diagonal (so $0$ must be in the set) and $n(n-1)/2$ independent off-diagonal entries. Because the set is closed under additive inverses, each free entry has $|S|$ choices, giving $|S|^{n(n-1)/2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Count the free off-diagonal entries",
+          "bodyLatex": "$\\dfrac{n(n-1)}{2} = \\dfrac{2(2-1)}{2} = 1$ free entries, each with $7$ choices, so the count is $7^{1} = 7$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: set_size^(n(n-1)/2) = 7."
+      }
+    },
+    "unlim-M01-q144": {
+      "conceptSummary": "A skew-symmetric $n \\times n$ matrix has zero diagonal (so $0$ must be in the set) and $n(n-1)/2$ independent off-diagonal entries. Because the set is closed under additive inverses, each free entry has $|S|$ choices, giving $|S|^{n(n-1)/2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Count the free off-diagonal entries",
+          "bodyLatex": "$\\dfrac{n(n-1)}{2} = \\dfrac{3(3-1)}{2} = 3$ free entries, each with $5$ choices, so the count is $5^{3} = 125$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: set_size^(n(n-1)/2) = 125."
+      }
+    },
+    "unlim-M01-q145": {
+      "conceptSummary": "Treat the two equations like ordinary simultaneous equations. With $M_1 = A + 2B$ and $M_2 = 2A - B$: $A = (M_1 + 2M_2)/5$, $B = (2M_1 - M_2)/5$. Trace is linear, so only the traces are needed.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Eliminate to get A and B",
+          "bodyLatex": "$(A + 2B) + 2(2A - B) = 5A \\Rightarrow A = \\dfrac{M_1 + 2M_2}{5}$ and $2(A + 2B) - (2A - B) = 5B \\Rightarrow B = \\dfrac{2M_1 - M_2}{5}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Use linearity of the trace",
+          "bodyLatex": "$\\operatorname{tr} M_1 = 2 + 8 = 10$, $\\operatorname{tr} M_2 = 1 + 14 = 15$, so $\\operatorname{tr}(A) = \\dfrac{10 + 2 \\cdot 15}{5} = 8$ and $\\operatorname{tr}(B) = \\dfrac{2 \\cdot 10 - 15}{5} = 1$. Hence $\\operatorname{tr}(A) - \\operatorname{tr}(B) = 7$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: tr(A) - tr(B) = 7."
+      }
+    },
+    "unlim-M01-q146": {
+      "conceptSummary": "Treat the two equations like ordinary simultaneous equations. With $M_1 = A + 2B$ and $M_2 = 2A - B$: $A = (M_1 + 2M_2)/5$, $B = (2M_1 - M_2)/5$. Trace is linear, so only the traces are needed.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Eliminate to get A and B",
+          "bodyLatex": "$(A + 2B) + 2(2A - B) = 5A \\Rightarrow A = \\dfrac{M_1 + 2M_2}{5}$ and $2(A + 2B) - (2A - B) = 5B \\Rightarrow B = \\dfrac{2M_1 - M_2}{5}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Use linearity of the trace",
+          "bodyLatex": "$\\operatorname{tr} M_1 = 2 + 3 = 5$, $\\operatorname{tr} M_2 = 3 + 2 = 5$, so $\\operatorname{tr}(A) = \\dfrac{5 + 2 \\cdot 5}{5} = 3$ and $\\operatorname{tr}(B) = \\dfrac{2 \\cdot 5 - 5}{5} = 1$. Hence $\\operatorname{tr}(A) - \\operatorname{tr}(B) = 2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: tr(A) - tr(B) = 2."
+      }
+    },
+    "unlim-M01-q147": {
+      "conceptSummary": "Treat the two equations like ordinary simultaneous equations. With $M_1 = A + 2B$ and $M_2 = 2A - B$: $A = (M_1 + 2M_2)/5$, $B = (2M_1 - M_2)/5$. Trace is linear, so only the traces are needed.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Eliminate to get A and B",
+          "bodyLatex": "$(A + 2B) + 2(2A - B) = 5A \\Rightarrow A = \\dfrac{M_1 + 2M_2}{5}$ and $2(A + 2B) - (2A - B) = 5B \\Rightarrow B = \\dfrac{2M_1 - M_2}{5}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Use linearity of the trace",
+          "bodyLatex": "$\\operatorname{tr} M_1 = 2 + 13 = 15$, $\\operatorname{tr} M_2 = 1 + 14 = 15$, so $\\operatorname{tr}(A) = \\dfrac{15 + 2 \\cdot 15}{5} = 9$ and $\\operatorname{tr}(B) = \\dfrac{2 \\cdot 15 - 15}{5} = 3$. Hence $\\operatorname{tr}(A) - \\operatorname{tr}(B) = 6$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: tr(A) - tr(B) = 6."
+      }
+    },
+    "unlim-M01-q148": {
+      "conceptSummary": "Treat the two equations like ordinary simultaneous equations. With $M_1 = A + 2B$ and $M_2 = 2A - B$: $A = (M_1 + 2M_2)/5$, $B = (2M_1 - M_2)/5$. Trace is linear, so only the traces are needed.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Eliminate to get A and B",
+          "bodyLatex": "$(A + 2B) + 2(2A - B) = 5A \\Rightarrow A = \\dfrac{M_1 + 2M_2}{5}$ and $2(A + 2B) - (2A - B) = 5B \\Rightarrow B = \\dfrac{2M_1 - M_2}{5}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Use linearity of the trace",
+          "bodyLatex": "$\\operatorname{tr} M_1 = 2 + 3 = 5$, $\\operatorname{tr} M_2 = 3 + 12 = 15$, so $\\operatorname{tr}(A) = \\dfrac{5 + 2 \\cdot 15}{5} = 7$ and $\\operatorname{tr}(B) = \\dfrac{2 \\cdot 5 - 15}{5} = -1$. Hence $\\operatorname{tr}(A) - \\operatorname{tr}(B) = 8$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: tr(A) - tr(B) = 8."
+      }
+    },
+    "unlim-M01-q149": {
+      "conceptSummary": "$A^T A$ is $2 \\times 2$; its trace is the sum of squares of all six entries of $A$. Count the matrices whose entries square-sum to the target.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Turn the trace into a sum of squares",
+          "bodyLatex": "$(A^T A)_{jj} = \\sum_i a_{ij}^2$, so $\\operatorname{tr}(A^T A) = \\sum_{i,j} a_{ij}^2 = 1$ over the six entries. The possible squares are $0, 1$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Count by cases",
+          "bodyLatex": "1 entry $1$, rest $0$: $\\binom{6}{1} = 6$. Total $= 6$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: count of matrices with sum of squares = 1 is 6."
+      }
+    },
+    "unlim-M01-q150": {
+      "conceptSummary": "$A^T A$ is $2 \\times 2$; its trace is the sum of squares of all six entries of $A$. Count the matrices whose entries square-sum to the target.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Turn the trace into a sum of squares",
+          "bodyLatex": "$(A^T A)_{jj} = \\sum_i a_{ij}^2$, so $\\operatorname{tr}(A^T A) = \\sum_{i,j} a_{ij}^2 = 2$ over the six entries. The possible squares are $0, 1$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Count by cases",
+          "bodyLatex": "2 entries $1$, rest $0$: $\\binom{6}{2} = 15$. Total $= 15$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: count of matrices with sum of squares = 2 is 15."
+      }
+    },
+    "unlim-M01-q151": {
+      "conceptSummary": "$A^T A$ is $2 \\times 2$; its trace is the sum of squares of all six entries of $A$. Count the matrices whose entries square-sum to the target.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Turn the trace into a sum of squares",
+          "bodyLatex": "$(A^T A)_{jj} = \\sum_i a_{ij}^2$, so $\\operatorname{tr}(A^T A) = \\sum_{i,j} a_{ij}^2 = 4$ over the six entries. The possible squares are $0, 1, 4$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Count by cases",
+          "bodyLatex": "4 entries $1$, rest $0$: $\\binom{6}{4} = 15$; one entry $2$ and 0 entries $1$: $\\binom{6}{1}\\binom{5}{0} = 6$. Total $= 21$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: count of matrices with sum of squares = 4 is 21."
+      }
+    },
+    "unlim-M01-q152": {
+      "conceptSummary": "$A^T A$ is $2 \\times 2$; its trace is the sum of squares of all six entries of $A$. Count the matrices whose entries square-sum to the target.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Turn the trace into a sum of squares",
+          "bodyLatex": "$(A^T A)_{jj} = \\sum_i a_{ij}^2$, so $\\operatorname{tr}(A^T A) = \\sum_{i,j} a_{ij}^2 = 3$ over the six entries. The possible squares are $0, 1, 4$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Count by cases",
+          "bodyLatex": "3 entries $1$, rest $0$: $\\binom{6}{3} = 20$. Total $= 20$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: count of matrices with sum of squares = 3 is 20."
+      }
+    },
+    "unlim-M01-q153": {
+      "conceptSummary": "A matrix is singular exactly when its determinant is $0$; expanding along the row that contains $\\lambda$ gives a linear equation in $\\lambda$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Expand the determinant along row 1",
+          "bodyLatex": "$\\det A = 1(4 \\cdot 3 - 4 \\cdot 1) - 2(2 \\cdot 3 - 4 \\cdot 3) + \\lambda(2 \\cdot 1 - 4 \\cdot 3) = 1 \\cdot 8 - 2 \\cdot \\left(-6\\right) + \\left(-10\\right)\\lambda$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Set the determinant to zero",
+          "bodyLatex": "$20 + \\left(-10\\right)\\lambda = 0 \\Rightarrow \\lambda = \\dfrac{-20}{-10} = 2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: solve det(A) = 0 for lambda -> 2."
+      }
+    },
+    "unlim-M01-q154": {
+      "conceptSummary": "A matrix is singular exactly when its determinant is $0$; expanding along the row that contains $\\lambda$ gives a linear equation in $\\lambda$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Expand the determinant along row 1",
+          "bodyLatex": "$\\det A = 1(2 \\cdot 4 - 3 \\cdot 2) - 2(3 \\cdot 4 - 3 \\cdot 4) + \\lambda(3 \\cdot 2 - 2 \\cdot 4) = 1 \\cdot 2 - 2 \\cdot 0 + \\left(-2\\right)\\lambda$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Set the determinant to zero",
+          "bodyLatex": "$2 + \\left(-2\\right)\\lambda = 0 \\Rightarrow \\lambda = \\dfrac{-2}{-2} = 1$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: solve det(A) = 0 for lambda -> 1."
+      }
+    },
+    "unlim-M01-q155": {
+      "conceptSummary": "A matrix is singular exactly when its determinant is $0$; expanding along the row that contains $\\lambda$ gives a linear equation in $\\lambda$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Expand the determinant along row 1",
+          "bodyLatex": "$\\det A = 1(4 \\cdot 1 - 3 \\cdot 1) - 1(3 \\cdot 1 - 3 \\cdot 1) + \\lambda(3 \\cdot 1 - 4 \\cdot 1) = 1 \\cdot 1 - 1 \\cdot 0 + \\left(-1\\right)\\lambda$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Set the determinant to zero",
+          "bodyLatex": "$1 + \\left(-1\\right)\\lambda = 0 \\Rightarrow \\lambda = \\dfrac{-1}{-1} = 1$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: solve det(A) = 0 for lambda -> 1."
+      }
+    },
+    "unlim-M01-q156": {
+      "conceptSummary": "A matrix is singular exactly when its determinant is $0$; expanding along the row that contains $\\lambda$ gives a linear equation in $\\lambda$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Expand the determinant along row 1",
+          "bodyLatex": "$\\det A = 2(4 \\cdot 3 - 2 \\cdot 1) - 1(4 \\cdot 3 - 2 \\cdot 2) + \\lambda(4 \\cdot 1 - 4 \\cdot 2) = 2 \\cdot 10 - 1 \\cdot 8 + \\left(-4\\right)\\lambda$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Set the determinant to zero",
+          "bodyLatex": "$12 + \\left(-4\\right)\\lambda = 0 \\Rightarrow \\lambda = \\dfrac{-12}{-4} = 3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: solve det(A) = 0 for lambda -> 3."
+      }
+    },
+    "unlim-M01-q157": {
+      "conceptSummary": "$A = R(\\theta)$ is a rotation matrix. By the angle-addition formulas $R(\\alpha)R(\\beta) = R(\\alpha + \\beta)$, so $A^n = R(n\\theta)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Rotations add their angles",
+          "bodyLatex": "$R(\\alpha)R(\\beta) = \\begin{pmatrix} \\cos\\alpha\\cos\\beta - \\sin\\alpha\\sin\\beta & -(\\sin\\alpha\\cos\\beta + \\cos\\alpha\\sin\\beta) \\\\ \\sin\\alpha\\cos\\beta + \\cos\\alpha\\sin\\beta & \\cos\\alpha\\cos\\beta - \\sin\\alpha\\sin\\beta \\end{pmatrix} = R(\\alpha + \\beta)$, so $A^n = R(n\\theta)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate at the given angle",
+          "bodyLatex": "$n\\theta = 2 \\cdot \\dfrac{\\pi}{3} = \\frac{2 \\pi}{3}$, so $A^{2} = \\begin{pmatrix} - \\frac{1}{2} & - \\frac{\\sqrt{3}}{2} \\\\ \\frac{\\sqrt{3}}{2} & - \\frac{1}{2} \\end{pmatrix}$ and its $(2,2)$ element is $- \\frac{1}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: R(pi/3)^2 entry (2,2) = -1/2."
+      }
+    },
+    "unlim-M01-q158": {
+      "conceptSummary": "$A = R(\\theta)$ is a rotation matrix. By the angle-addition formulas $R(\\alpha)R(\\beta) = R(\\alpha + \\beta)$, so $A^n = R(n\\theta)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Rotations add their angles",
+          "bodyLatex": "$R(\\alpha)R(\\beta) = \\begin{pmatrix} \\cos\\alpha\\cos\\beta - \\sin\\alpha\\sin\\beta & -(\\sin\\alpha\\cos\\beta + \\cos\\alpha\\sin\\beta) \\\\ \\sin\\alpha\\cos\\beta + \\cos\\alpha\\sin\\beta & \\cos\\alpha\\cos\\beta - \\sin\\alpha\\sin\\beta \\end{pmatrix} = R(\\alpha + \\beta)$, so $A^n = R(n\\theta)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate at the given angle",
+          "bodyLatex": "$n\\theta = 4 \\cdot \\dfrac{\\pi}{6} = \\frac{2 \\pi}{3}$, so $A^{4} = \\begin{pmatrix} - \\frac{1}{2} & - \\frac{\\sqrt{3}}{2} \\\\ \\frac{\\sqrt{3}}{2} & - \\frac{1}{2} \\end{pmatrix}$ and its $(1,2)$ element is $- \\frac{\\sqrt{3}}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: R(pi/6)^4 entry (1,2) = -sqrt(3)/2."
+      }
+    },
+    "unlim-M01-q159": {
+      "conceptSummary": "$A = R(\\theta)$ is a rotation matrix. By the angle-addition formulas $R(\\alpha)R(\\beta) = R(\\alpha + \\beta)$, so $A^n = R(n\\theta)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Rotations add their angles",
+          "bodyLatex": "$R(\\alpha)R(\\beta) = \\begin{pmatrix} \\cos\\alpha\\cos\\beta - \\sin\\alpha\\sin\\beta & -(\\sin\\alpha\\cos\\beta + \\cos\\alpha\\sin\\beta) \\\\ \\sin\\alpha\\cos\\beta + \\cos\\alpha\\sin\\beta & \\cos\\alpha\\cos\\beta - \\sin\\alpha\\sin\\beta \\end{pmatrix} = R(\\alpha + \\beta)$, so $A^n = R(n\\theta)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate at the given angle",
+          "bodyLatex": "$n\\theta = 7 \\cdot \\dfrac{\\pi}{3} = \\frac{7 \\pi}{3}$, so $A^{7} = \\begin{pmatrix} \\frac{1}{2} & - \\frac{\\sqrt{3}}{2} \\\\ \\frac{\\sqrt{3}}{2} & \\frac{1}{2} \\end{pmatrix}$ and its $(1,1)$ element is $\\frac{1}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: R(pi/3)^7 entry (1,1) = 1/2."
+      }
+    },
+    "unlim-M01-q160": {
+      "conceptSummary": "$A = R(\\theta)$ is a rotation matrix. By the angle-addition formulas $R(\\alpha)R(\\beta) = R(\\alpha + \\beta)$, so $A^n = R(n\\theta)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Rotations add their angles",
+          "bodyLatex": "$R(\\alpha)R(\\beta) = \\begin{pmatrix} \\cos\\alpha\\cos\\beta - \\sin\\alpha\\sin\\beta & -(\\sin\\alpha\\cos\\beta + \\cos\\alpha\\sin\\beta) \\\\ \\sin\\alpha\\cos\\beta + \\cos\\alpha\\sin\\beta & \\cos\\alpha\\cos\\beta - \\sin\\alpha\\sin\\beta \\end{pmatrix} = R(\\alpha + \\beta)$, so $A^n = R(n\\theta)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate at the given angle",
+          "bodyLatex": "$n\\theta = 7 \\cdot \\dfrac{\\pi}{4} = \\frac{7 \\pi}{4}$, so $A^{7} = \\begin{pmatrix} \\frac{\\sqrt{2}}{2} & \\frac{\\sqrt{2}}{2} \\\\ - \\frac{\\sqrt{2}}{2} & \\frac{\\sqrt{2}}{2} \\end{pmatrix}$ and its $(1,1)$ element is $\\frac{\\sqrt{2}}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: R(pi/4)^7 entry (1,1) = sqrt(2)/2."
+      }
+    },
+    "unlim-M01-q161": {
+      "conceptSummary": "Write $A = I + N$ with $N$ strictly upper triangular, so $N^3 = 0$. Since $I$ and $N$ commute, the binomial theorem gives $A^n = I + nN + \\binom{n}{2}N^2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Split off the nilpotent part",
+          "bodyLatex": "$N = \\begin{pmatrix} 0 & 2 & 1 \\\\ 0 & 0 & 1 \\\\ 0 & 0 & 0 \\end{pmatrix}$, $N^2 = \\begin{pmatrix} 0 & 0 & 2 \\\\ 0 & 0 & 0 \\\\ 0 & 0 & 0 \\end{pmatrix}$, $N^3 = 0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Binomial expansion",
+          "bodyLatex": "$A^n = I + nN + \\dfrac{n(n-1)}{2}N^2$, so $(A^n)_{1,3} = nb + \\dfrac{n(n-1)}{2}ac = 6 \\cdot 1 + \\dfrac{6 \\cdot 5}{2} \\cdot 2 \\cdot 1 = 6 + 30 = 36$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (A^6)[1,3] = 36."
+      }
+    },
+    "unlim-M01-q162": {
+      "conceptSummary": "Write $A = I + N$ with $N$ strictly upper triangular, so $N^3 = 0$. Since $I$ and $N$ commute, the binomial theorem gives $A^n = I + nN + \\binom{n}{2}N^2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Split off the nilpotent part",
+          "bodyLatex": "$N = \\begin{pmatrix} 0 & 3 & 3 \\\\ 0 & 0 & 1 \\\\ 0 & 0 & 0 \\end{pmatrix}$, $N^2 = \\begin{pmatrix} 0 & 0 & 3 \\\\ 0 & 0 & 0 \\\\ 0 & 0 & 0 \\end{pmatrix}$, $N^3 = 0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Binomial expansion",
+          "bodyLatex": "$A^n = I + nN + \\dfrac{n(n-1)}{2}N^2$, so $(A^n)_{1,3} = nb + \\dfrac{n(n-1)}{2}ac = 7 \\cdot 3 + \\dfrac{7 \\cdot 6}{2} \\cdot 3 \\cdot 1 = 21 + 63 = 84$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (A^7)[1,3] = 84."
+      }
+    },
+    "unlim-M01-q163": {
+      "conceptSummary": "Write $A = I + N$ with $N$ strictly upper triangular, so $N^3 = 0$. Since $I$ and $N$ commute, the binomial theorem gives $A^n = I + nN + \\binom{n}{2}N^2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Split off the nilpotent part",
+          "bodyLatex": "$N = \\begin{pmatrix} 0 & 1 & 1 \\\\ 0 & 0 & 2 \\\\ 0 & 0 & 0 \\end{pmatrix}$, $N^2 = \\begin{pmatrix} 0 & 0 & 2 \\\\ 0 & 0 & 0 \\\\ 0 & 0 & 0 \\end{pmatrix}$, $N^3 = 0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Binomial expansion",
+          "bodyLatex": "$A^n = I + nN + \\dfrac{n(n-1)}{2}N^2$, so $(A^n)_{1,3} = nb + \\dfrac{n(n-1)}{2}ac = 4 \\cdot 1 + \\dfrac{4 \\cdot 3}{2} \\cdot 1 \\cdot 2 = 4 + 12 = 16$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (A^4)[1,3] = 16."
+      }
+    },
+    "unlim-M01-q164": {
+      "conceptSummary": "Write $A = I + N$ with $N$ strictly upper triangular, so $N^3 = 0$. Since $I$ and $N$ commute, the binomial theorem gives $A^n = I + nN + \\binom{n}{2}N^2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Split off the nilpotent part",
+          "bodyLatex": "$N = \\begin{pmatrix} 0 & 2 & 3 \\\\ 0 & 0 & 2 \\\\ 0 & 0 & 0 \\end{pmatrix}$, $N^2 = \\begin{pmatrix} 0 & 0 & 4 \\\\ 0 & 0 & 0 \\\\ 0 & 0 & 0 \\end{pmatrix}$, $N^3 = 0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Binomial expansion",
+          "bodyLatex": "$A^n = I + nN + \\dfrac{n(n-1)}{2}N^2$, so $(A^n)_{1,3} = nb + \\dfrac{n(n-1)}{2}ac = 7 \\cdot 3 + \\dfrac{7 \\cdot 6}{2} \\cdot 2 \\cdot 2 = 21 + 84 = 105$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (A^7)[1,3] = 105."
+      }
+    },
+    "unlim-M01-q165": {
+      "conceptSummary": "For order $n$: $|cB| = c^n|B|$ and $\\left|\\operatorname{adj} B\\right| = |B|^{n-1}$. Apply them from the inside out.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Scale inside the adjugate",
+          "bodyLatex": "$|mA| = m^n|A| = 2^{2} \\cdot 3 = 12$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Determinant of the adjugate",
+          "bodyLatex": "$\\left|\\operatorname{adj}(mA)\\right| = |mA|^{n-1} = 12^{1} = 12$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Scale outside",
+          "bodyLatex": "$\\left|k\\,\\operatorname{adj}(mA)\\right| = k^n\\left|\\operatorname{adj}(mA)\\right| = 2^{2} \\cdot 12 = 48$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: k^n * (m^n |A|)^(n-1) = 48."
+      }
+    },
+    "unlim-M01-q166": {
+      "conceptSummary": "For order $n$: $|cB| = c^n|B|$ and $\\left|\\operatorname{adj} B\\right| = |B|^{n-1}$. Apply them from the inside out.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Scale inside the adjugate",
+          "bodyLatex": "$|mA| = m^n|A| = 2^{3} \\cdot 2 = 16$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Determinant of the adjugate",
+          "bodyLatex": "$\\left|\\operatorname{adj}(mA)\\right| = |mA|^{n-1} = 16^{2} = 256$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Scale outside",
+          "bodyLatex": "$\\left|k\\,\\operatorname{adj}(mA)\\right| = k^n\\left|\\operatorname{adj}(mA)\\right| = 2^{3} \\cdot 256 = 2048$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: k^n * (m^n |A|)^(n-1) = 2048."
+      }
+    },
+    "unlim-M01-q167": {
+      "conceptSummary": "For order $n$: $|cB| = c^n|B|$ and $\\left|\\operatorname{adj} B\\right| = |B|^{n-1}$. Apply them from the inside out.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Scale inside the adjugate",
+          "bodyLatex": "$|mA| = m^n|A| = 2^{3} \\cdot 3 = 24$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Determinant of the adjugate",
+          "bodyLatex": "$\\left|\\operatorname{adj}(mA)\\right| = |mA|^{n-1} = 24^{2} = 576$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Scale outside",
+          "bodyLatex": "$\\left|k\\,\\operatorname{adj}(mA)\\right| = k^n\\left|\\operatorname{adj}(mA)\\right| = 3^{3} \\cdot 576 = 15552$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: k^n * (m^n |A|)^(n-1) = 15552."
+      }
+    },
+    "unlim-M01-q168": {
+      "conceptSummary": "For order $n$: $|cB| = c^n|B|$ and $\\left|\\operatorname{adj} B\\right| = |B|^{n-1}$. Apply them from the inside out.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Scale inside the adjugate",
+          "bodyLatex": "$|mA| = m^n|A| = 2^{2} \\cdot 1 = 4$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Determinant of the adjugate",
+          "bodyLatex": "$\\left|\\operatorname{adj}(mA)\\right| = |mA|^{n-1} = 4^{1} = 4$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Scale outside",
+          "bodyLatex": "$\\left|k\\,\\operatorname{adj}(mA)\\right| = k^n\\left|\\operatorname{adj}(mA)\\right| = 2^{2} \\cdot 4 = 16$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: k^n * (m^n |A|)^(n-1) = 16."
+      }
+    },
+    "unlim-M01-q169": {
+      "conceptSummary": "Write out $A^2 = \\begin{pmatrix} p^2 + qr & q(p+s) \\\\ r(p+s) & qr + s^2 \\end{pmatrix}$ and compare it entry by entry with $A$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compare the (1,2) entries",
+          "bodyLatex": "$q(p + s) = 2$ with $q = 2 \\neq 0$ gives $p + s = 1$, so $s = -4$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Compare the (1,1) entries",
+          "bodyLatex": "$p^2 + qr = 5 \\Rightarrow 5^2 + 2r = 5 \\Rightarrow r = \\dfrac{5 - 25}{2} = -10$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: r from A^2 = A with p=5, q=2 -> -10."
+      }
+    },
+    "unlim-M01-q170": {
+      "conceptSummary": "Write out $A^2 = \\begin{pmatrix} p^2 + qr & q(p+s) \\\\ r(p+s) & qr + s^2 \\end{pmatrix}$ and compare it entry by entry with $I$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compare the (1,2) entries",
+          "bodyLatex": "$q(p + s) = 0$ with $q = 3 \\neq 0$ gives $p + s = 0$, so $s = -5$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Compare the (1,1) entries",
+          "bodyLatex": "$p^2 + qr = 1 \\Rightarrow 5^2 + 3r = 1 \\Rightarrow r = \\dfrac{1 - 25}{3} = -8$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: r from A^2 = I with p=5, q=3 -> -8."
+      }
+    },
+    "unlim-M01-q171": {
+      "conceptSummary": "Write out $A^2 = \\begin{pmatrix} p^2 + qr & q(p+s) \\\\ r(p+s) & qr + s^2 \\end{pmatrix}$ and compare it entry by entry with $A$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compare the (1,2) entries",
+          "bodyLatex": "$q(p + s) = 2$ with $q = 2 \\neq 0$ gives $p + s = 1$, so $s = -1$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Compare the (1,1) entries",
+          "bodyLatex": "$p^2 + qr = 2 \\Rightarrow 2^2 + 2r = 2 \\Rightarrow r = \\dfrac{2 - 4}{2} = -1$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: r from A^2 = A with p=2, q=2 -> -1."
+      }
+    },
+    "unlim-M01-q172": {
+      "conceptSummary": "Write out $A^2 = \\begin{pmatrix} p^2 + qr & q(p+s) \\\\ r(p+s) & qr + s^2 \\end{pmatrix}$ and compare it entry by entry with $A$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compare the (1,2) entries",
+          "bodyLatex": "$q(p + s) = 6$ with $q = 6 \\neq 0$ gives $p + s = 1$, so $s = -2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Compare the (1,1) entries",
+          "bodyLatex": "$p^2 + qr = 3 \\Rightarrow 3^2 + 6r = 3 \\Rightarrow r = \\dfrac{3 - 9}{6} = -1$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: r from A^2 = A with p=3, q=6 -> -1."
+      }
     }
   }
 }
