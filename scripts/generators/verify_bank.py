@@ -265,6 +265,30 @@ def _count_combos(pool, target):
     return count
 
 
+def _m02_params(names):
+    """Exact signed integer assignments in the Phase-20 M02 symbolic stems."""
+    return {name: rf"\${name}=(-?\d+)\$" for name in names.split()}
+
+
+def _m02_complementary_ratio(p):
+    A = sp.Matrix([[p["a"], p["h"], p["g"]],
+                   [p["h"], p["b"], p["f"]],
+                   [p["g"], p["f"], p["c"]]])
+    return sp.simplify((A.cofactor(1, 1)*A.cofactor(2, 2)
+                        - A.cofactor(1, 2)**2)/A.det())
+
+
+def _m02_nonsingular_fraction(m):
+    # Independent counting: for each first row count second rows not proportional.
+    nonsingular = 0
+    for a in range(m+1):
+        for b in range(m+1):
+            for c in range(m+1):
+                for d in range(m+1):
+                    nonsingular += (a*d != b*c)
+    return sp.Rational(nonsingular, (m+1)**4)
+
+
 SPECS = {
     # E07
     "inverting_gain": {
@@ -638,6 +662,155 @@ SPECS = {
     "det_scale": {
         "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)", "c": r"\$c=(\d+)", "d": r"\$d=(\d+)", "k": r"\$k=(\d+)"},
         "compute": lambda p: (p["k"] ** 2) * (p["a"] * p["d"] - p["b"] * p["c"]),
+    },
+    # Phase 20 M02 — independent re-derivation from symbolic stem parameters.
+    "det_infinite_params": {
+        "params": _m02_params("a b c d u v"),
+        "compute": lambda p: p["b"]+p["d"]+2*(p["u"]+p["v"]),
+    },
+    "det_inconsistent_param": {
+        "params": _m02_params("a b c d u v w"),
+        "compute": lambda p: sp.solve(sp.Matrix([[1,p["a"],p["b"]],[1,p["c"],p["d"]],[2,p["a"]+p["c"],sp.Symbol("t")]]).det(), sp.Symbol("t"))[0],
+    },
+    "det_unique_count": {
+        "params": _m02_params("a b n"),
+        "compute": lambda p: sp.Integer(sum(t not in (p["a"],p["b"]) for t in range(1,int(p["n"])+1))),
+    },
+    "det_homogeneous_root": {
+        "params": _m02_params("a b c"),
+        "compute": lambda p: max(p["a"],p["b"],p["c"]),
+    },
+    "det_null_ratio": {
+        "params": _m02_params("a b c"),
+        "compute": lambda p: p["a"]*p["c"]-p["b"],
+    },
+    "det_integer_solutions": {
+        "params": _m02_params("a b L"),
+        "compute": lambda p: 2*sp.floor(sp.sqrt(p["L"]/(p["a"]**2+p["b"]**2+1)))+1,
+    },
+    "det_vandermonde": {
+        "params": _m02_params("a b c"),
+        "compute": lambda p: sp.Matrix([[1,p["a"],p["a"]**2],[1,p["b"],p["b"]**2],[1,p["c"],p["c"]**2]]).det(),
+    },
+    "det_rank_one": {
+        "params": _m02_params("a b c s"),
+        "compute": lambda p: (p["s"]*sp.eye(3)+sp.ones(3,1)*sp.Matrix([[p["a"],p["b"],p["c"]]])).det(),
+    },
+    "det_circulant": {
+        "params": _m02_params("a b c"),
+        "compute": lambda p: sp.Matrix([[p["a"],p["b"],p["c"]],[p["c"],p["a"],p["b"]],[p["b"],p["c"],p["a"]]]).det(),
+    },
+    "det_polynomial_coeff": {
+        "params": _m02_params("a b c d"),
+        "compute": lambda p: sp.Poly(sp.Matrix([[sp.Symbol("x")+p["a"],1,0],[p["b"],sp.Symbol("x")+p["c"],1],[0,p["d"],sp.Symbol("x")**2+1]]).det(),sp.Symbol("x")).nth(2),
+    },
+    "det_linearity_sum": {
+        "params": _m02_params("a b c d n"),
+        "compute": lambda p: sum(sp.Matrix([[r,p["a"],p["b"]],[r*r,p["c"],p["d"]],[1,1,1]]).det() for r in range(1,int(p["n"])+1)),
+    },
+    "det_row_transform": {
+        "params": _m02_params("d k h"),
+        "compute": lambda p: -p["k"]*p["d"],
+    },
+    "det_cofactor_sum": {
+        "params": _m02_params("a b c u v w"),
+        "compute": lambda p: sp.Matrix([[p["u"],p["v"],p["w"]],[1,2,3],[2,1,1]]).det(),
+    },
+    "det_adjugate_product": {
+        "params": _m02_params("d e k"),
+        "compute": lambda p: p["k"]**3*p["d"]**2/p["e"],
+    },
+    "det_power_polynomial": {
+        "params": _m02_params("a b c n"),
+        "compute": lambda p: (sp.Matrix([[p["a"],1],[0,p["b"]]])**int(p["n"])-p["c"]*sp.Matrix([[p["a"],1],[0,p["b"]]])**(int(p["n"])-1)).det(),
+    },
+    "det_gram": {
+        "params": _m02_params("a b c"),
+        "compute": lambda p: (1+p["a"]*p["b"]*p["c"])**2,
+    },
+    "det_trig_range": {
+        "params": _m02_params("a b c s"),
+        "compute": lambda p: p["s"]**2*(p["s"]+p["a"]+p["b"]+sp.Abs(p["c"])),
+    },
+    "det_trig_roots": {
+        "params": _m02_params("a b m"),
+        "compute": lambda p: 2*p["m"],
+    },
+    "det_logarithms": {
+        "params": _m02_params("b p q r s"),
+        "compute": lambda p: sp.Matrix([[1,p["p"],p["q"]],[1,p["r"],p["s"]],[1,p["p"]+1,p["q"]+2]]).det(),
+    },
+    "det_rank_parameter": {
+        "params": _m02_params("a b c d k t"),
+        "compute": lambda p: sp.Matrix([[1,p["a"],p["b"]],[p["c"],p["a"]*p["c"]+p["t"],p["b"]*p["c"]],[p["d"],p["a"]*p["d"],p["b"]*p["d"]+p["t"]*(p["t"]-p["k"])]]).rank(),
+    },
+    "det_symmetric_cofactor": {
+        "params": _m02_params("a b c f g h"),
+        "compute": lambda p: _m02_complementary_ratio(p),
+    },
+    "det_bordered_factor": {
+        "params": _m02_params("a b c"),
+        "compute": lambda p: max(sp.solve(p["a"]*sp.Symbol("t")**2+2*p["b"]*sp.Symbol("t")+p["c"],sp.Symbol("t"))),
+    },
+    "det_floor_interval": {
+        "params": _m02_params("a b c N"),
+        "compute": lambda p: p["N"]/p["c"]+p["a"]*p["b"]+1,
+    },
+    "det_factor_multiplicity": {
+        "params": _m02_params("a b c e m"),
+        "compute": lambda p: p["m"]+1,
+    },
+    "det_skew_shift": {
+        "params": _m02_params("a b c t"),
+        "compute": lambda p: sp.Matrix([[p["t"],p["a"],p["b"]],[-p["a"],p["t"],p["c"]],[-p["b"],-p["c"],p["t"]]]).det(),
+    },
+    "det_linear_maps": {
+        "params": _m02_params("a b c d e f"),
+        "compute": lambda p: p["f"]*(p["d"]*p["e"]-1)/(p["a"]*p["b"]*p["c"]),
+    },
+    "det_hermitian": {
+        "params": _m02_params("a b c d"),
+        "compute": lambda p: sp.Matrix([[p["a"],p["b"]+sp.I*p["c"],0],[p["b"]-sp.I*p["c"],p["d"],1],[0,1,p["a"]]]).det(),
+    },
+    "det_dependency_param": {
+        "params": _m02_params("a b c d"),
+        "compute": lambda p: p["b"]+p["d"],
+    },
+    "det_rect_product": {
+        "params": _m02_params("a b c d"),
+        "compute": lambda p: (sp.Matrix([[1,p["a"],0],[0,1,p["b"]]])*sp.Matrix([[p["c"],0],[1,p["d"]],[0,1]])).det(),
+    },
+    "det_nonsingular_probability": {
+        "params": _m02_params("m k"),
+        "compute": lambda p: _m02_nonsingular_fraction(int(p["m"])),
+    },
+    "det_order2": {
+        "params": _m02_params("a b c d"),
+        "compute": lambda p: p["a"]*p["d"]-p["b"]*p["c"],
+    },
+    "det_signed_cofactor": {
+        "params": _m02_params("a b c d"),
+        "compute": lambda p: p["b"]*p["c"]-p["a"]*p["d"],
+    },
+    "det_cramer3": {
+        "params": _m02_params("a b c u v w"),
+        "compute": lambda p: sp.Matrix([[p["a"],1,p["u"]],[1,p["b"],p["v"]],[2,1,p["w"]]]).det()/sp.Matrix([[p["a"],1,2],[1,p["b"],1],[2,1,p["c"]]]).det(),
+    },
+    "det_triangle_area": {
+        "params": _m02_params("a b c d"),
+        "compute": lambda p: sp.Abs(p["a"]*p["d"]-p["b"]*p["c"])/2,
+    },
+    "det_rank_consistency": {
+        "params": _m02_params("a b u k h"),
+        "compute": lambda p: 3-sp.Matrix([[1,p["a"],p["b"]],[0,p["k"],0],[0,0,p["h"]]]).rank(),
+    },
+    "det_row_sum_max": {
+        "params": _m02_params("s"),
+        "compute": lambda p: p["s"]**3,
+    },
+    "det_positive_min": {
+        "params": _m02_params("u v w"),
+        "compute": lambda p: 2*p["w"]*sp.sqrt(p["u"]*p["v"]*(p["u"]-1)),
     },
     # M03
     "complex_modulus": {

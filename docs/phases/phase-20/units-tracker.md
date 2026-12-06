@@ -42,7 +42,7 @@
 | P09 | PHYS | Thermal Expansion of Solids | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
 | P10 | PHYS | Transmission of Heat | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
 | M01 | MATH | Matrices up to Order 3 | 4 | 25 | 8 | 33 | 37 | 172 | DONE | `c65e53f` + correction `18cef89` + remediation `ca9d5b5` + round 2 `059d1dd` |
-| M02 | MATH | Determinants up to Order 3 | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
+| M02 | MATH | Determinants up to Order 3 | 4 | 32 | 5 | 37 | 41 | 188 | GATES GREEN — Step 8 review pending | This M02 unit commit (base `98486a1`); not DONE |
 | M03 | MATH | Complex Numbers | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
 | M04 | MATH | Co-ordinate Geometry (2D) | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
 | M05 | MATH | Vector Algebra | 4 | — | — | — | 4 | 40 | NOT STARTED | — |

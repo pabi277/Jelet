@@ -437,3 +437,192 @@ the merge-tree is clean.
   P4 and C3 pass.
 - **Merge status:** M01 is DONE. Opening and merging a PR to `main` still needs the
   owner's final sign-off (AGENTS §5.5).
+
+
+### M02 — Determinants up to Order 3 (2026-12-06)
+
+- **Status:** Step 0 inventory recorded before authoring; reviewer approval pending.
+- **Baseline:** 4 templates / 40 questions, frozen against `98486a1`.
+- **Survey method:** downloaded whole Drive files, not previews. References and OCR
+  scratch files are outside Git at `/tmp/pyq/`. The complete 8,475,734-byte JEE
+  mapped JSON contains **166 M02 questions**: 2019:23, 2020:21, 2021:31,
+  2022:18, 2023:20, 2024:22, 2025:14, 2026:17. The 28-entry curated
+  mathematics markdown was cross-checked, not mistaken for the full corpus.
+  WBJEE: full topicwise 2015–24 markdown plus both official archive markdowns
+  (2017–24 and 2025–26), 16 M02-tagged entries in total. JELET: full legacy
+  800-question markdown/JSON (19 M02 items), full verified 2026 markdown/JSON
+  (3 M02 items), and full 2022–25 Set-A PDFs. 2023 has embedded text;
+  2022/24/25 were OCR-extracted page-by-page locally; repo's already verified
+  official questions were a cross-check for damaged mathematical OCR.
+  Archive labels are not a claim of complete annual paper coverage: the supplied
+  WBJEE 2017–24 archive lacks some mathematics years. No unseen PYQ is invented.
+- **Scope:** docs/01 M02 explicitly includes expansion, elementary properties,
+  minors/cofactors, Cramer up to three unknowns, rank, and consistency.
+- **Expansion inventory:** **30 tier-1 + 5 tier-2 new types** below. Four existing
+  types (direct 3×3 expansion, C11 minor/cofactor, Cramer 2×2, scalar determinant)
+  remain covered and untouched. Target **35 new templates × 4 = 140 new questions**,
+  **39 templates / 180 questions** after rebuilding.
+- **Tier 3 (3 excluded families):** determinants/Pfaffians of order >3;
+  abstract matrix-space/group proofs; external calculus/number-theory/geometry
+  follow-ons (integrals, prime valuations, circle intersections) beyond the M02
+  determinant/system kernel. These exclusions do not discard their in-scope
+  kernels. Constant-zero/constant-coefficient PYQ patterns are recast as a missing
+  entry, scaled evaluation or varying multiplicity, not shipped as degenerate draws.
+  Matrix-only powers/eigenvalue tasks map to the completed M01; their determinant
+  and system consequences are covered here.
+
+| New template | Tier | Trace / scope | Structural type | Target |
+|:--|:--|:--|:--|--:|
+| `det_infinite_params` | 1 | JEE 2019-0147, 2024-0032, 2026-0010; JELET 2026 Q37 | Consistent singular system: two missing constants | 4 |
+| `det_inconsistent_param` | 1 | JEE 2026-0001; JELET 2025 Q4 | Singular candidate plus augmented-rank contradiction | 4 |
+| `det_unique_count` | 1 | JEE 2026-0003 | Count parameter choices giving a unique solution | 4 |
+| `det_homogeneous_root` | 1 | JEE 2020-0142; JELET 2025 Q22 | Nontrivial homogeneous solution: largest singular parameter | 4 |
+| `det_null_ratio` | 1 | JEE 2019-0162, 2020-0129 | Homogeneous null vector component ratio | 4 |
+| `det_integer_solutions` | 1 | JEE 2020-0140, 2025-0029 | Bounded integer solutions of a rank-two system | 4 |
+| `det_vandermonde` | 1 | WBJEE 2020 Q62; JEE 2019-0160 | Alternating/Vandermonde determinant | 4 |
+| `det_rank_one` | 1 | JELET 2021 BSc Q1, Engg Q4; JEE 2023-0056 | Diagonal plus repeated-column rank-one update | 4 |
+| `det_circulant` | 1 | JELET 2019 Engg Q3; JELET 2022 Q32 | Cyclic determinant and factorization | 4 |
+| `det_polynomial_coeff` | 1 | WBJEE 2022 Q2; JELET 2024 Q4 | Coefficient of a polynomial determinant | 4 |
+| `det_linearity_sum` | 1 | WBJEE 2018 Q6; JEE 2023-0072, 2024-0044 | Sum of determinants using column linearity | 4 |
+| `det_row_transform` | 1 | JELET 2018 BSc Q27; WBJEE 2017 Q65 | Row swap, row scaling and row addition | 4 |
+| `det_cofactor_sum` | 1 | JEE 2025-0025; JELET 2017 BSc Q98 | Weighted cofactor sum via row replacement | 4 |
+| `det_adjugate_product` | 1 | JELET 2026 Q23; JEE 2024-0042, 2026-0017 | Products, inverses and adjugate determinant powers | 4 |
+| `det_power_polynomial` | 1 | JELET 2025 Q21; JEE 2026-0005 | Factor a matrix power polynomial before taking determinant | 4 |
+| `det_gram` | 1 | WBJEE 2026 Q2 | Gram determinant as a squared determinant | 4 |
+| `det_trig_range` | 1 | JEE 2019-0151, 2021-0122, 2025-0026 | Maximum of a trigonometric determinant | 4 |
+| `det_trig_roots` | 1 | JEE 2021-0106, 2022-0077, 2026-0015 | Count angles giving singular homogeneous systems | 4 |
+| `det_logarithms` | 1 | WBJEE 2025 Q4; JELET 2023 Q4 | Change-of-base and row dependence with a perturbation | 4 |
+| `det_rank_parameter` | 1 | WBJEE 2025 Q35; JELET 2022 Q27, 2023 Q3 | Parameter-dependent rank from nonzero minors | 4 |
+| `det_symmetric_cofactor` | 1 | JELET 2022 Q5 | Complementary minors of a symmetric determinant | 4 |
+| `det_bordered_factor` | 1 | JELET 2019 BSc Q6, 2021 BSc Q27, 2023 Q32 | Bordered determinant zero condition and quadratic factor | 4 |
+| `det_floor_interval` | 1 | JEE 2021-0111, -0112 | Floor-valued determinant and interval endpoint | 4 |
+| `det_factor_multiplicity` | 1 | JELET 2024 Q32 | Coincident polynomial rows and multiplicity of a determinant root | 4 |
+| `det_skew_shift` | 1 | JELET 2017 Engg Q1; JEE 2021-0100, -0102 | Skew-symmetric determinant property in orders two and three | 4 |
+| `det_linear_maps` | 1 | JEE 2020-0126, 2022-0079, 2026-0013 | Determine a determinant from images of a basis | 4 |
+| `det_hermitian` | 1 | JELET 2021 BSc Q28 | Conjugate-paired complex entries yielding a real determinant | 4 |
+| `det_dependency_param` | 1 | JELET 2021 BSc Q3, Q25; JEE 2021-0115 | Complete a dependent row instead of asking an invariant zero | 4 |
+| `det_rect_product` | 1 | JEE 2022-0089 | Determinant of a square product of rectangular factors | 4 |
+| `det_nonsingular_probability` | 1 | WBJEE 2022 Q7; JELET 2025 Q13 | Enumerate nonsingular order-two determinants from a finite set | 4 |
+| `det_order2` | 2 | docs/01 M02: order-two expansion | Direct signed order-two determinant | 4 |
+| `det_signed_cofactor` | 2 | docs/01 M02: minors and cofactors | Off-diagonal cofactor with negative sign | 4 |
+| `det_cramer3` | 2 | docs/01 M02: Cramer rule up to three unknowns | Cramer rule for the third unknown | 4 |
+| `det_triangle_area` | 2 | docs/01 M02: elementary determinant applications | Area from an order-three coordinate determinant | 4 |
+| `det_rank_consistency` | 2 | docs/01 M02: rank and consistency | Dimension of a consistent nonhomogeneous solution set | 4 |
+
+- **Full-corpus tail audit, before final two templates:** JEE 2024-0050 and
+  2019-0148 require two distinct optimization kernels, not merely the
+  trigonometric range kernel. Add tier-1 `det_row_sum_max` (nonnegative fixed
+  row-sum maximum) and `det_positive_min` (positive-parameter determinant
+  quotient, AM–GM minimum), **4 each**. Final expansion target:
+  **32 tier-1 + 5 tier-2 = 37 new templates**, **41 templates / 188 questions**.
+
+#### M02 implementation and evidence (Steps 1–7)
+
+- **Commit:** this M02 unit commit (base `98486a1`; one unit, one commit).
+- **Actual counts:** **4 → 41 templates; 40 → 188 questions**. Repository total:
+  **240 templates / 1,964 generated questions**. New questions: **148**.
+- **Per-template yield (script-computed, final rebuild):**
+
+| Template | Tier | Yield |
+|:--|:--|--:|
+| `det_3x3` | frozen baseline | 10 |
+| `cofactor_minor` | frozen baseline | 10 |
+| `cramers_x` | frozen baseline | 10 |
+| `det_scale` | frozen baseline | 10 |
+| `det_infinite_params` | T1 | 4 |
+| `det_inconsistent_param` | T1 | 4 |
+| `det_unique_count` | T1 | 4 |
+| `det_homogeneous_root` | T1 | 4 |
+| `det_null_ratio` | T1 | 4 |
+| `det_integer_solutions` | T1 | 4 |
+| `det_vandermonde` | T1 | 4 |
+| `det_rank_one` | T1 | 4 |
+| `det_circulant` | T1 | 4 |
+| `det_polynomial_coeff` | T1 | 4 |
+| `det_linearity_sum` | T1 | 4 |
+| `det_row_transform` | T1 | 4 |
+| `det_cofactor_sum` | T1 | 4 |
+| `det_adjugate_product` | T1 | 4 |
+| `det_power_polynomial` | T1 | 4 |
+| `det_gram` | T1 | 4 |
+| `det_trig_range` | T1 | 4 |
+| `det_trig_roots` | T1 | 4 |
+| `det_logarithms` | T1 | 4 |
+| `det_rank_parameter` | T1 | 4 |
+| `det_symmetric_cofactor` | T1 | 4 |
+| `det_bordered_factor` | T1 | 4 |
+| `det_floor_interval` | T1 | 4 |
+| `det_factor_multiplicity` | T1 | 4 |
+| `det_skew_shift` | T1 | 4 |
+| `det_linear_maps` | T1 | 4 |
+| `det_hermitian` | T1 | 4 |
+| `det_dependency_param` | T1 | 4 |
+| `det_rect_product` | T1 | 4 |
+| `det_nonsingular_probability` | T1 | 4 |
+| `det_order2` | T2 | 4 |
+| `det_signed_cofactor` | T2 | 4 |
+| `det_cramer3` | T2 | 4 |
+| `det_triangle_area` | T2 | 4 |
+| `det_rank_consistency` | T2 | 4 |
+| `det_row_sum_max` | T1 | 4 |
+| `det_positive_min` | T1 | 4 |
+
+- **3–4 rule:** all **37** new templates yield exactly **4**; all four old
+  templates remain at **10**. No pool exhaustion. Registry entries are appended
+  after `det_scale`; the per-template overrides apply only to new templates.
+- **SPECs:** one independent stem-parameter SPEC per new template; signed integer
+  assignments in symbolic stems avoid duplicated numeric-matrix scaffolding.
+  No generator implementation is imported by the verifier.
+- **Degeneracy/solution checks:** reject singular Cramer denominators, zero
+  determinant evaluations, dependent Vandermonde rows, identically singular
+  bordered minors, zero ratio numerators and collapsed variable contributions.
+  Rank/solution-dimension items deliberately permit zero pivots, with choices
+  restricted to legitimate dimensions/ranks. Author-side variety inspection
+  found the first rank draw sequence yielded four rank-1 items; drawing the
+  case before the entries fixed this (final ranks 3,2,2,2). The power-polynomial
+  pool was bounded to keep hand arithmetic reasonable.
+- **Author-side independent data-only oracle:** reconstructed matrices, solved
+  systems, counted integer/finite-set solutions, differentiated determinant
+  polynomials and checked rank directly for **all 148 new questions across all
+  37 templates**. All keys correct, exactly one matching option each. This is
+  supplementary author QA, **not** an independent Step-8 reviewer verdict.
+- **Rendered sample inspection:** opened the actual app's assisted-practice runner
+  for the first question of **each of the 37 new templates**, revealed the full
+  solution, captured screenshots, and visually read all 37. No empty matrix
+  rows, brace leaks, negative-base ambiguities, raw math, doubled brackets, page
+  errors or KaTeX errors. Temporary screenshots are outside the repo.
+
+**Full gates (final generated code/data tree):**
+
+| Gate | Actual result |
+|:--|:--|
+| `verify_bank.py --all` | PASS — 42 files, 1,964 questions, 0 failures |
+| `render_check.mjs` | PASS — 42 files, 1,964 questions, 0 failures |
+| `calibration_report.py --check` | PASS — in sync; unlimited 1,964; scarce units 6; all ≥40 |
+| `verify_corpus.py` | PASS — 400 questions, 109 figures, 42 units |
+| `verify_solutions_sympy.py` | PASS — 400/400 verified; existing official-paper notes unchanged |
+| `check_tokens_and_links.mjs` | PASS — 606 files, 0 issues / copyrighted files |
+| `bump_version.mjs --check` | PASS — version and SW in sync |
+| `check_practice_matrix.mjs` | PASS — 15/15 (12 mode×condition flows + 3 launcher bounds) |
+| `node --test tests/*.test.mjs` | PASS — 271 passed, 0 failed, 0 skipped |
+
+**Pre-review pre-merge checks (Appendix scripts, against merge-base):**
+
+- **A2:** `M02: bank 40->188; baseline items altered: 0 []`;
+  `FROZEN-BASELINE: PASS`. All **41 other banks and solutions byte-identical**.
+- **A5:** `NEAR-DUPLICATES: none` (new vs baseline and new vs new).
+- **A7:** `LATEX-LINT: clean` across all banks, including the new M02 items.
+- **A8 (supplementary):** `ORIGINALITY: no high-overlap items`, full downloaded
+  corpus references outside the repo. PYQs used for structural design only;
+  no downloaded references, OCR, screenshots or tooling are staged.
+- **Diff discipline:** only M02 generator/bank/solutions, append-only registry
+  additions, builder overrides, verifier SPECs, manifest, regenerated calibration,
+  Phase-20 evidence/tracker, and the two global total assertions in the Phase-17
+  harness. No app, official-paper, lesson, version or schema changes.
+
+**Reviewer gate (Step 8): PENDING — no reviewer verdict has been obtained.**
+The author checks above do not substitute for the mandatory read-only review.
+Review this commit using `reviewer-prompt.md` verbatim, then
+`pre-merge-reviewer-prompt.md` verbatim for the branch-wide review. Do not mark
+M02 DONE (Step 9) or open/merge a PR until the required approvals and owner
+sign-off are obtained. No PR has been opened or merged.
