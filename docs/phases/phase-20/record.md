@@ -754,6 +754,7 @@ inventory and generated questions, including manual judgment of any overlap flag
 | Full reference file | Bytes | SHA-256 |
 |:--|--:|:--|
 | `JEE_Main_2019_2026_Complete_Mapped_42_Unit_Corpus.json` | 8475734 | `b678faddf80e109896090a9e6d6efea4940f02e89d1caf933023e6c0e1dea0cd` |
+| `JEE_Main_2019_2026_Vol1_Mathematics_M01_M11.md` | 327932 | `0076f0aebf9fe22bd02955fea7fe23aacd855f91c8e8b5066c8fba16702d10a4` |
 | `JELET_2022_Paper_I_SetA.pdf` | 3739434 | `68fb0a904586af3a3d2e504e45ab8ee4a2e2a52a0e6228aab2e987d6dc5a3de3` |
 | `JELET_2023_Paper_I_SetA.pdf` | 1158920 | `a964f4ea8172d5bbad54b4af64f8ed7deca6927265610b3e7c29094e80f5b13b` |
 | `JELET_2024_Paper_I_SetA.pdf` | 7249660 | `f9de5246588259b260ba9a1d71c17041a9576443181d5074c18fe536efb4611d` |
@@ -932,3 +933,162 @@ assertions and the two M01 172→148 count assertions (permitted count/total sco
 normalized revision. Per the owner amendment, fresh review of this normalization is
 required. M01 is **GATES GREEN — Step 8 re-review pending**, not DONE. M03 remains
 paused until this unit's review returns `APPROVE`.
+
+#### Owner authorization — combined review (2026-12-06)
+
+At the M01 Step-8 review gate the owner authorized, in place of the sequential
+per-unit reviews for this cycle: **"Complete m03 then reviewer in single reply
+checks both."** One combined independent reviewer pass therefore covers the M01
+exact-four normalization (`639ce9a..733a87d`) **and** the M03 expansion below.
+The pass must still be independent — no self-approval — and uses
+`docs/phases/phase-20/reviewer-prompt.md` criteria for both units in a single
+reply. This decision is recorded before any combined review ran.
+
+### M03 — Complex Numbers (2026-12-06)
+
+- **Status:** gates green on the rebuilt tree; **combined M01+M03 review
+  pending**; not DONE.
+- **Baseline (captured before authoring):** 4 legacy templates
+  (`complex_modulus`, `complex_multiply_real`, `complex_divide_real`,
+  `complex_square_real`) × 10 = 40 questions, IDs `unlim-M03-q001–q040`
+  contiguous, `maxTwelfths` 480, `questionCount` 40.
+- **Survey method:** same whole-file Drive downloads recorded in the checksum
+  table above (now 11 files including the supplementary Vol-1 mathematics
+  markdown). M03-relevant mining: JEE mapped corpus **175 M03 questions**
+  (2019:17, 2020:15, 2021:29, 2022:28, 2023:24, 2024:24, 2025:19, 2026:19;
+  clusters: coord-geo applications 51, algebra 40, modulus 26, conjugate 15,
+  de Moivre 14, argument 14, cube-unity 7, nth-unity 7, square-root 1);
+  WBJEE **15 official PYQs** (2017–2025; 2026 archive has no M03 items);
+  JELET 2026 JSON **3**; JELET legacy-800 JSON **8** (2017–2021); JELET Set-A
+  PDFs: 2023 text-layer extraction, 2022/2024/2025 rendered @2.2× + RapidOCR,
+  **7 complex-number items located** (2022 Q7–Q8, 2023 Q7–Q8, 2024 Q33,
+  2025 Q1–Q2). OCR signs were treated as unreliable; every used design
+  reference was checked for sense against the derived mathematics, and no
+  source text is reproduced in the bank.
+- **Type inventory (recorded before authoring):**
+
+  **Tier 1 — PYQ-backed, mandatory (15 new templates; design references):**
+  1. `complex_conjugate_linear` — real x,y from a complex rational equation
+     (JEE 2026 M03 equation cluster).
+  2. `complex_abs_linear_decomp` — `|z+p| = αz+β(1+i)` with real α,β
+     (JEE Main 2024 M03).
+  3. `complex_modulus_sum_eq` — `|z|+z=A+Bi` (JEE Main 2019 modulus cluster).
+  4. `complex_root_modulus_sum` — sum of squared moduli of a complex quadratic's
+     roots (JEE 2026; JELET 2024 Q33 family).
+  5. `complex_de_moivre_power` — `z^n+z̄^n` on quadrant diagonals (JEE de Moivre
+     cluster; JELET 2023 Q7 family).
+  6. `complex_omega_power_expr` — `(1+ω)^k=A+Bω+Cω²` with A,B,C ≥ 0
+     (JEE cube-unity cluster; JELET 2023 Q8 cyclic sum; JELET 2025 Q2 family).
+  7. `complex_common_roots_count` — common roots of `z^n=1`, `z^k=1`
+     (JEE nth-unity cluster; WBJEE 2020 Q40 family).
+  8. `complex_lattice_count` — count Gaussian integers in an annulus
+     (JEE 2022/2024 locus-count cluster).
+  9. `complex_circle_distance` — minimum `|z−A|` on `|z−C|=r` (JEE 2019/2021/
+     2022 locus-distance cluster, the largest at 51 PYQs).
+  10. `complex_apollonius` — radius of the Apollonius circle `|z−a|=k|z−b|`
+      (JEE 2023/2025).
+  11. `complex_pure_imag_locus` — `(z−pi)/(z+qi)` purely imaginary → circle
+      radius (WBJEE 2017 Q34; purely-imaginary cluster).
+  12. `complex_triangle_area` — area of the triangle z, iz, z+iz
+      (JEE 2021; WBJEE 2025 Q53 family).
+  13. `complex_conjugate_eq_sum` — `z²+cz̄=0`, Σ|z|² (JEE 2022/2023/2026
+      conjugate-equation cluster).
+  14. `complex_quadratic_sym` — power sums αⁿ+βⁿ of conjugate roots
+      (JEE 2019/2022 roots cluster).
+  15. `complex_sec_modulus` — `|1+i·tanθ|²` (JELET 2022 Q7; JELET legacy B.Sc
+      2017 Q1; JEE modulus/argument-quadrant cluster).
+
+  **Tier 2 — canonical in-scope gap (1 new template):**
+  16. `complex_sqrt_part` — imaginary part of the principal square root of
+      `a+bi`. No mined Cat-I PYQ covers the square-root method directly
+      (JEE square-root cluster has a single item; JELET 2024 Q33 is
+      conjugate-square-root but Cat-II with garbled options), and the M03
+      concept notes require square-root coverage.
+
+  **Retained existing types (4):** the four legacy templates above stay covered
+  by their seeded templates; no redundant re-implementation.
+
+  **Tier 3 — excluded clusters (with reasons):**
+  - `(Z−Z̄)²+8a(Z+Z̄)=16a²` amplitude interval (JELET 2026 q1) and `|z−25i|≤15`
+    argument spread (WBJEE 2022 Q47): interval-valued multi-correct outcomes;
+    Cat-I SPEC re-derivation handles real values only, and Cat-II machinery is
+    out of this cycle's scope.
+  - `|z−1|+|z+1|≤3` ellipse region (JELET 2026 q24): region/inequality locus
+    overlapping M04 conic territory; interval answer.
+  - Principal-argument additivity multi-correct (WBJEE 2022 Q74): Cat-3
+    multi-correct.
+  - de Moivre infinite-series limit `{i,−i,1,∞}` (JELET 2023 Q7 exact item):
+    symbolic limit options outside the real-value answer grammar; the finite
+    power family is covered by `complex_de_moivre_power`.
+  - `iz³+z²−z+i=0` (JELET 2022 Q8) and `iz²−Z̄=0` (JELET 2024 Q33): OCR signs
+    unreliable in both sources; excluded rather than propagate unverifiable
+    source content; the root-modulus family is covered.
+  - `A^2025 ∈ {A,−A,I,A²}` (JELET 2025 Q2): matrix-power question, M01/M02
+    territory, not complex numbers.
+  - Areal velocity of `r=a cos ωt î + b sin ωt ĵ` (JELET 2026 q25): physics
+    vector area, outside the M03 concept scope.
+  - `i^{α+iβ}` complex exponentiation (legacy 2021 q34): beyond the M03
+    syllabus depth.
+  - Purely-imaginary quotient equivalence proofs (WBJEE 2018 Q48/Q60): proof
+    statements, not Cat-I value questions; the locus consequence is shipped as
+    `complex_pure_imag_locus`.
+  - Minimum `|z|+|z−1|=1` (WBJEE 2019 Q65): degenerate collinear case.
+  - Hyperbola eccentricity (legacy 2019 q45), irrationality of `(ax+b)/(cx+d)`
+    (legacy 2018 q41), kinematics (legacy 2018 q99): miscategorized legacy tags,
+    not M03.
+
+- **Expansion totals:** 16 new templates × 4 + 4 legacy templates normalized to
+  4 = **20 templates / 80 questions** (`maxTwelfths` 960). Repo actuals:
+  **1,956 questions / 256 registered templates** (was 1,916 / 240).
+  No new template was authored to inflate counts without a mined design
+  reference or a recorded canonical gap.
+- **Authoring mechanics:** new registrations appended at the END of the M03
+  registry block; seed rule `SEED_BASE + unit_index×1000 + template_index×1000 +
+  question_index×100` (M03 unit index 9 → legacy traces start at 18000, the 16
+  new templates at 22000–37000). Every new stem states its drawn parameters in
+  `$a=…$` form; all 16 new answers are real (integer/rational/surd) values so
+  `verify_bank.py` SPECS re-derive them independently; each template got its own
+  SPECS entry (helper `_m03_omega_form` for the cube-root canonical form) and
+  Cat-I uniqueness checking applies to all. `bank_builder.py` gained
+  `PER_TEMPLATE["M03"]=4`, `EXACT_FOUR_UNITS += M03`, and the four M03 legacy
+  IDs in `LEGACY_ID_SLOTS`.
+- **IDs:** retained legacy IDs `q001–q004, q011–q014, q021–q024, q031–q034`
+  (first four draws per legacy template); removed surplus
+  `q005–q010, q015–q020, q025–q030, q035–q040` (24 IDs, never reassigned);
+  64 new questions on `q041–q104`; display `qNumber` compacted 1–80.
+
+**Audit results (script-computed on the rebuilt tree):**
+
+| Check | Result |
+|:--|:--|
+| A2 retention vs `733a87d` | PASS — exactly 24 removed IDs, all inside the four authorized surplus slots; the 16 retained legacy questions byte-identical except display `qNumber`; solutions unchanged for every retained ID |
+| A2 other-unit isolation | PASS — the other 41 bank/solution pairs (82 files) byte-identical to `733a87d` |
+| A3 deterministic scratch rebuild | PASS — working-tree copy rebuilt in `/tmp/a3-m03`; scratch `_data/` byte-identical (`diff -rq` clean) |
+| A5 near-duplicates | PASS — no exact (stem, options) duplicates; cross-template stem Jaccard ≤ 0.632; worst within-template pair differs in parameters and answers (t=3/2 vs t=2/3 → 13/4 vs 13/9) |
+| A7 LaTeX lint | PASS — balanced `$`/braces/`\left`–`\right` across stems, options and solutions (verify_bank macro allowlist also clean) |
+| SPEC re-derivation sweep | PASS — all 16 new SPECS re-derive the correct letter on ~4,500 fresh draws (300 seeds per template, only non-rejected draws) |
+
+**Gate suite (all nine, sympy venv 1.14.0, rebuilt tree):**
+
+| Gate | Result |
+|:--|:--|
+| `verify_bank.py --all` | PASS — 42 files / **1,956 questions** / 0 failures |
+| `render_check.mjs` | PASS — 42 files / 1,956 questions / 0 failures |
+| `calibration_report.py --check` | PASS — report regenerated, in sync; 12-line count-only diff (M03 rows + totals) |
+| `verify_corpus.py` | PASS — 400 questions / 109 figures / 42 units |
+| `verify_solutions_sympy.py` | PASS — 400/400 |
+| `check_tokens_and_links.mjs` | PASS — zero issues (609 files) |
+| `check_practice_matrix.mjs` | PASS — 15/15 browser checks (12 flows + 3 launcher-bounds) |
+| `bump_version.mjs --check` | PASS — version/SW in sync |
+| `node --test tests/*.test.mjs` | PASS — 271 passed / 0 failed / 0 skipped |
+| `test_m01_exactfour.py` / `test_m02_domains.py` | PASS — 3 + 3 tests |
+| `test_m03_exactfour.py` (new) | PASS — 4 tests (exact counts + IDs, legacy seed traces, deterministic rebuild equality, fresh-seed domain checks) |
+
+`tests/phase17-qa-harness.test.mjs` changed **only** the two 1,916→1,956
+total assertions (permitted count/total scope, same pattern as the M01 pass).
+
+**Review disposition:** M03 is **GATES GREEN — combined M01+M03 review pending**.
+Per the owner's single-reply authorization recorded above, the next required
+action is one independent reviewer pass covering the M01 normalization diff
+(`639ce9a..733a87d`) and this M03 diff. No self-approval; M03 is not DONE and
+the branch is not approved for merge. M04 remains paused.

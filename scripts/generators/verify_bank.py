@@ -289,6 +289,22 @@ def _m02_nonsingular_fraction(m):
     return sp.Rational(nonsingular, (m+1)**4)
 
 
+def _m03_omega_form(k):
+    """(A, B, C) with A,B,C >= 0 in (1+omega)^k = A + B*omega + C*omega^2.
+
+    (1+omega) = -omega^2, so (1+omega)^k = (-1)^k * omega^(2k mod 3); negative
+    values are rewritten with 1+omega+omega^2 = 0 (e.g. -1 = omega+omega^2).
+    """
+    m = int(k) % 3
+    if m == 0:
+        return (1, 0, 0) if int(k) % 2 == 0 else (0, 1, 1)
+    if m == 1:
+        # 2k = 2 (mod 3): value is (+/-)omega^2; -omega^2 = 1+omega
+        return (0, 0, 1) if int(k) % 2 == 0 else (1, 1, 0)
+    # m == 2: 2k = 1 (mod 3): value is (+/-)omega; -omega = 1+omega^2
+    return (0, 1, 0) if int(k) % 2 == 0 else (1, 0, 1)
+
+
 SPECS = {
     # E07
     "inverting_gain": {
@@ -828,6 +844,81 @@ SPECS = {
     "complex_square_real": {
         "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)"},
         "compute": lambda p: p["a"] ** 2 - p["b"] ** 2,
+    },
+    # Phase 20 M03 additions (independent re-derivations)
+    "complex_conjugate_linear": {
+        "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)", "c": r"\$c=(-?\d+)",
+                   "d": r"\$d=(-?\d+)", "e": r"\$e=(\d+)"},
+        "compute": lambda p: p["e"] * (
+            (1 + p["a"] ** 2) * (-p["b"] * p["c"] - p["d"]) / (p["a"] - p["b"])
+            - (1 + p["b"] ** 2) * (p["d"] + p["a"] * p["c"]) / (p["a"] - p["b"])),
+    },
+    "complex_abs_linear_decomp": {
+        "params": {"a": r"\$a=(\d+)", "b": r"\$b=(-?\d+)", "p": r"\$p=(\d+)"},
+        "compute": lambda p: sp.sqrt((p["a"] + p["p"]) ** 2 + p["b"] ** 2) * (1 - p["b"]) / (p["a"] - p["b"]),
+    },
+    "complex_modulus_sum_eq": {
+        "params": {"A": r"\$A=(\d+)", "B": r"\$B=(-?\d+)"},
+        "compute": lambda p: (p["A"] ** 2 + p["B"] ** 2) / (2 * p["A"]),
+    },
+    "complex_root_modulus_sum": {
+        "params": {"A": r"\$A=(-?\d+)", "B": r"\$B=(-?\d+)", "C": r"\$C=(-?\d+)", "D": r"\$D=(-?\d+)"},
+        "compute": lambda p: sp.simplify(sum(sp.Abs(rt) ** 2 for rt in sp.solve(
+            sp.Symbol("z") ** 2 - (p["A"] + p["B"] * sp.I) * sp.Symbol("z")
+            + (p["C"] + p["D"] * sp.I), sp.Symbol("z")))),
+    },
+    "complex_de_moivre_power": {
+        "params": {"a": r"\$a=(-?\d+)", "b": r"\$b=(-?\d+)", "n": r"\$n=(\d+)"},
+        "compute": lambda p: 2 * sp.re(sp.expand((p["a"] + p["b"] * sp.I) ** p["n"])),
+    },
+    "complex_omega_power_expr": {
+        "params": {"k": r"\$k=(\d+)", "p": r"\$p=(\d+)", "q": r"\$q=(\d+)", "r": r"\$r=(\d+)"},
+        "compute": lambda p: (lambda f: p["p"] * f[0] + p["q"] * f[1] + p["r"] * f[2])(
+            _m03_omega_form(p["k"])),
+    },
+    "complex_common_roots_count": {
+        "params": {"n": r"\$n=(\d+)", "k": r"\$k=(\d+)"},
+        "compute": lambda p: sp.gcd(int(p["n"]), int(p["k"])),
+    },
+    "complex_lattice_count": {
+        "params": {"m": r"\$m=(\d+)", "p": r"\$p=(-?\d+)", "q": r"\$q=(-?\d+)", "M": r"\$M=(\d+)"},
+        "compute": lambda p: sum(1 for xx in range(int(p["p"]) - int(p["M"]) - 1, int(p["p"]) + int(p["M"]) + 2)
+                                 for yy in range(int(p["q"]) - int(p["M"]) - 1, int(p["q"]) + int(p["M"]) + 2)
+                                 if int(p["m"]) ** 2 < (xx - int(p["p"])) ** 2 + (yy - int(p["q"])) ** 2 < int(p["M"]) ** 2),
+    },
+    "complex_circle_distance": {
+        "params": {"a": r"\$a=(-?\d+)", "b": r"\$b=(-?\d+)", "c": r"\$c=(-?\d+)",
+                   "d": r"\$d=(-?\d+)", "r": r"\$r=(\d+)"},
+        "compute": lambda p: sp.Abs(sp.sqrt((p["a"] - p["c"]) ** 2 + (p["b"] - p["d"]) ** 2) - p["r"]),
+    },
+    "complex_apollonius": {
+        "params": {"a": r"\$a=(\d+)", "b": r"\$b=(-?\d+)", "k": r"\$k=(\d+)"},
+        "compute": lambda p: p["k"] * sp.Abs(p["a"] - p["b"]) / (p["k"] ** 2 - 1),
+    },
+    "complex_pure_imag_locus": {
+        "params": {"p": r"\$p=(\d+)", "q": r"\$q=(\d+)"},
+        "compute": lambda p: (p["p"] + p["q"]) / 2,
+    },
+    "complex_triangle_area": {
+        "params": {"a": r"\$a=(-?\d+)", "b": r"\$b=(-?\d+)"},
+        "compute": lambda p: (p["a"] ** 2 + p["b"] ** 2) / 2,
+    },
+    "complex_conjugate_eq_sum": {
+        "params": {"c": r"\$c=(\d+)"},
+        "compute": lambda p: 3 * p["c"] ** 2,
+    },
+    "complex_quadratic_sym": {
+        "params": {"b": r"\$b=(-?\d+)", "c": r"\$c=(\d+)", "n": r"\$n=(\d+)"},
+        "compute": lambda p: (lambda roots: sp.simplify(roots[0] ** p["n"] + roots[1] ** p["n"]))(
+            sp.solve(sp.Symbol("x") ** 2 + p["b"] * sp.Symbol("x") + p["c"], sp.Symbol("x"))),
+    },
+    "complex_sec_modulus": {
+        "params": {"t": r"\$t=([^$]+)\$"},
+        "compute": lambda p: 1 + p["t"] ** 2,
+    },
+    "complex_sqrt_part": {
+        "params": {"a": r"\$a=(-?\d+)", "b": r"\$b=(-?\d+)"},
+        "compute": lambda p: sp.sign(p["b"]) * sp.sqrt((sp.sqrt(p["a"] ** 2 + p["b"] ** 2) - p["a"]) / 2),
     },
     # M04
     "coord_distance": {

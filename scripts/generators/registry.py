@@ -73,6 +73,10 @@ from .units.M02 import (
 )
 from .units.M03 import (
     M03Modulus, M03MultiplyReal, M03DivideReal, M03SquareReal,
+    M03ConjugateLinear, M03AbsLinearDecomp, M03ModulusSumEq, M03RootModulusSum,
+    M03DeMoivrePower, M03OmegaPowerExpr, M03CommonRootsCount, M03LatticeCount,
+    M03CircleDistance, M03Apollonius, M03PureImagLocus, M03TriangleArea,
+    M03ConjugateEqSum, M03QuadraticSym, M03SecModulus, M03SqrtPart,
 )
 from .units.M04 import (
     M04Distance, M04Slope, M04YIntercept, M04LineAtX,
@@ -288,6 +292,24 @@ REGISTRY = [
     (M03MultiplyReal, "complex_multiply_real"),
     (M03DivideReal, "complex_divide_real"),
     (M03SquareReal, "complex_square_real"),
+    # Phase 20 M03 additions (appended — never inserted mid-block; seed windows
+    # of the four legacy templates above are unchanged)
+    (M03ConjugateLinear, "complex_conjugate_linear"),
+    (M03AbsLinearDecomp, "complex_abs_linear_decomp"),
+    (M03ModulusSumEq, "complex_modulus_sum_eq"),
+    (M03RootModulusSum, "complex_root_modulus_sum"),
+    (M03DeMoivrePower, "complex_de_moivre_power"),
+    (M03OmegaPowerExpr, "complex_omega_power_expr"),
+    (M03CommonRootsCount, "complex_common_roots_count"),
+    (M03LatticeCount, "complex_lattice_count"),
+    (M03CircleDistance, "complex_circle_distance"),
+    (M03Apollonius, "complex_apollonius"),
+    (M03PureImagLocus, "complex_pure_imag_locus"),
+    (M03TriangleArea, "complex_triangle_area"),
+    (M03ConjugateEqSum, "complex_conjugate_eq_sum"),
+    (M03QuadraticSym, "complex_quadratic_sym"),
+    (M03SecModulus, "complex_sec_modulus"),
+    (M03SqrtPart, "complex_sqrt_part"),
     # M04 · Co-ordinate Geometry
     (M04Distance, "coord_distance"),
     (M04Slope, "coord_slope"),

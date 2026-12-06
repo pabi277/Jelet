@@ -61,96 +61,6 @@
         "note": "sympy: |z| = sqrt(a^2+b^2) = 20."
       }
     },
-    "unlim-M03-q005": {
-      "conceptSummary": "$|z|=\\sqrt{a^2+b^2}$ for $z=a+bi$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Apply the modulus formula",
-          "bodyLatex": "$|z| = \\sqrt{a^2+b^2} = \\sqrt{7^2+24^2} = 25$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: |z| = sqrt(a^2+b^2) = 25."
-      }
-    },
-    "unlim-M03-q006": {
-      "conceptSummary": "$|z|=\\sqrt{a^2+b^2}$ for $z=a+bi$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Apply the modulus formula",
-          "bodyLatex": "$|z| = \\sqrt{a^2+b^2} = \\sqrt{6^2+8^2} = 10$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: |z| = sqrt(a^2+b^2) = 10."
-      }
-    },
-    "unlim-M03-q007": {
-      "conceptSummary": "$|z|=\\sqrt{a^2+b^2}$ for $z=a+bi$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Apply the modulus formula",
-          "bodyLatex": "$|z| = \\sqrt{a^2+b^2} = \\sqrt{15^2+20^2} = 25$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: |z| = sqrt(a^2+b^2) = 25."
-      }
-    },
-    "unlim-M03-q008": {
-      "conceptSummary": "$|z|=\\sqrt{a^2+b^2}$ for $z=a+bi$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Apply the modulus formula",
-          "bodyLatex": "$|z| = \\sqrt{a^2+b^2} = \\sqrt{9^2+40^2} = 41$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: |z| = sqrt(a^2+b^2) = 41."
-      }
-    },
-    "unlim-M03-q009": {
-      "conceptSummary": "$|z|=\\sqrt{a^2+b^2}$ for $z=a+bi$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Apply the modulus formula",
-          "bodyLatex": "$|z| = \\sqrt{a^2+b^2} = \\sqrt{9^2+12^2} = 15$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: |z| = sqrt(a^2+b^2) = 15."
-      }
-    },
-    "unlim-M03-q010": {
-      "conceptSummary": "$|z|=\\sqrt{a^2+b^2}$ for $z=a+bi$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Apply the modulus formula",
-          "bodyLatex": "$|z| = \\sqrt{a^2+b^2} = \\sqrt{5^2+12^2} = 13$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: |z| = sqrt(a^2+b^2) = 13."
-      }
-    },
     "unlim-M03-q011": {
       "conceptSummary": "$(a+bi)(c+di)=(ac-bd)+(ad+bc)i$, so the real part is $ac-bd$.",
       "steps": [
@@ -211,96 +121,6 @@
         "note": "sympy: Re(z1*z2) = a*c - b*d = 7."
       }
     },
-    "unlim-M03-q015": {
-      "conceptSummary": "$(a+bi)(c+di)=(ac-bd)+(ad+bc)i$, so the real part is $ac-bd$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Multiply",
-          "bodyLatex": "$z_1 z_2 = (3\\cdot3 - 2\\cdot2) + (3\\cdot2+2\\cdot3)i$, real part $= 5$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: Re(z1*z2) = a*c - b*d = 5."
-      }
-    },
-    "unlim-M03-q016": {
-      "conceptSummary": "$(a+bi)(c+di)=(ac-bd)+(ad+bc)i$, so the real part is $ac-bd$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Multiply",
-          "bodyLatex": "$z_1 z_2 = (2\\cdot3 - 3\\cdot1) + (2\\cdot1+3\\cdot3)i$, real part $= 3$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: Re(z1*z2) = a*c - b*d = 3."
-      }
-    },
-    "unlim-M03-q017": {
-      "conceptSummary": "$(a+bi)(c+di)=(ac-bd)+(ad+bc)i$, so the real part is $ac-bd$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Multiply",
-          "bodyLatex": "$z_1 z_2 = (4\\cdot3 - 1\\cdot1) + (4\\cdot1+1\\cdot3)i$, real part $= 11$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: Re(z1*z2) = a*c - b*d = 11."
-      }
-    },
-    "unlim-M03-q018": {
-      "conceptSummary": "$(a+bi)(c+di)=(ac-bd)+(ad+bc)i$, so the real part is $ac-bd$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Multiply",
-          "bodyLatex": "$z_1 z_2 = (2\\cdot3 - 2\\cdot1) + (2\\cdot1+2\\cdot3)i$, real part $= 4$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: Re(z1*z2) = a*c - b*d = 4."
-      }
-    },
-    "unlim-M03-q019": {
-      "conceptSummary": "$(a+bi)(c+di)=(ac-bd)+(ad+bc)i$, so the real part is $ac-bd$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Multiply",
-          "bodyLatex": "$z_1 z_2 = (2\\cdot2 - 3\\cdot2) + (2\\cdot2+3\\cdot2)i$, real part $= -2$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: Re(z1*z2) = a*c - b*d = -2."
-      }
-    },
-    "unlim-M03-q020": {
-      "conceptSummary": "$(a+bi)(c+di)=(ac-bd)+(ad+bc)i$, so the real part is $ac-bd$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Multiply",
-          "bodyLatex": "$z_1 z_2 = (4\\cdot3 - 2\\cdot1) + (4\\cdot1+2\\cdot3)i$, real part $= 10$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: Re(z1*z2) = a*c - b*d = 10."
-      }
-    },
     "unlim-M03-q021": {
       "conceptSummary": "$\\dfrac{z_1}{z_2}=\\dfrac{z_1\\bar{z_2}}{|z_2|^2}$, so the real part is $\\dfrac{ac+bd}{c^2+d^2}$.",
       "steps": [
@@ -353,96 +173,6 @@
           "stepNumber": 1,
           "title": "Rationalise the denominator",
           "bodyLatex": "Real part $= \\frac{ac+bd}{c^2+d^2} = \\frac{6}{10} = \\frac{3}{5}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: Re(z1/z2) = (a*c+b*d)/(c^2+d^2) = 3/5."
-      }
-    },
-    "unlim-M03-q025": {
-      "conceptSummary": "$\\dfrac{z_1}{z_2}=\\dfrac{z_1\\bar{z_2}}{|z_2|^2}$, so the real part is $\\dfrac{ac+bd}{c^2+d^2}$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Rationalise the denominator",
-          "bodyLatex": "Real part $= \\frac{ac+bd}{c^2+d^2} = \\frac{4}{5} = \\frac{4}{5}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: Re(z1/z2) = (a*c+b*d)/(c^2+d^2) = 4/5."
-      }
-    },
-    "unlim-M03-q026": {
-      "conceptSummary": "$\\dfrac{z_1}{z_2}=\\dfrac{z_1\\bar{z_2}}{|z_2|^2}$, so the real part is $\\dfrac{ac+bd}{c^2+d^2}$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Rationalise the denominator",
-          "bodyLatex": "Real part $= \\frac{ac+bd}{c^2+d^2} = \\frac{5}{13} = \\frac{5}{13}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: Re(z1/z2) = (a*c+b*d)/(c^2+d^2) = 5/13."
-      }
-    },
-    "unlim-M03-q027": {
-      "conceptSummary": "$\\dfrac{z_1}{z_2}=\\dfrac{z_1\\bar{z_2}}{|z_2|^2}$, so the real part is $\\dfrac{ac+bd}{c^2+d^2}$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Rationalise the denominator",
-          "bodyLatex": "Real part $= \\frac{ac+bd}{c^2+d^2} = \\frac{6}{5} = \\frac{6}{5}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: Re(z1/z2) = (a*c+b*d)/(c^2+d^2) = 6/5."
-      }
-    },
-    "unlim-M03-q028": {
-      "conceptSummary": "$\\dfrac{z_1}{z_2}=\\dfrac{z_1\\bar{z_2}}{|z_2|^2}$, so the real part is $\\dfrac{ac+bd}{c^2+d^2}$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Rationalise the denominator",
-          "bodyLatex": "Real part $= \\frac{ac+bd}{c^2+d^2} = \\frac{8}{8} = 1$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: Re(z1/z2) = (a*c+b*d)/(c^2+d^2) = 1."
-      }
-    },
-    "unlim-M03-q029": {
-      "conceptSummary": "$\\dfrac{z_1}{z_2}=\\dfrac{z_1\\bar{z_2}}{|z_2|^2}$, so the real part is $\\dfrac{ac+bd}{c^2+d^2}$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Rationalise the denominator",
-          "bodyLatex": "Real part $= \\frac{ac+bd}{c^2+d^2} = \\frac{7}{10} = \\frac{7}{10}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: Re(z1/z2) = (a*c+b*d)/(c^2+d^2) = 7/10."
-      }
-    },
-    "unlim-M03-q030": {
-      "conceptSummary": "$\\dfrac{z_1}{z_2}=\\dfrac{z_1\\bar{z_2}}{|z_2|^2}$, so the real part is $\\dfrac{ac+bd}{c^2+d^2}$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Rationalise the denominator",
-          "bodyLatex": "Real part $= \\frac{ac+bd}{c^2+d^2} = \\frac{3}{5} = \\frac{3}{5}$."
         }
       ],
       "verification": {
@@ -511,94 +241,1344 @@
         "note": "sympy: Re(z^2) = a^2 - b^2 = -7."
       }
     },
-    "unlim-M03-q035": {
-      "conceptSummary": "$(a+bi)^2=(a^2-b^2)+2abi$, so the real part is $a^2-b^2$.",
+    "unlim-M03-q041": {
+      "conceptSummary": "$\\dfrac{1}{1+ai}=\\dfrac{1-ai}{1+a^2}$; equate real and imaginary parts, solve the $2\\times2$ linear system for $x,y$.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Square the complex number",
-          "bodyLatex": "$z^2 = (2^2 - 4^2) + 2ab\\,i$, real part $= 2^2 - 4^2 = -12$."
+          "title": "Rationalise both denominators",
+          "bodyLatex": "$\\dfrac{x}{1+ai}+\\dfrac{y}{1+bi}=\\dfrac{x(1-ai)}{1+a^2}+\\dfrac{y(1-bi)}{1+b^2}$; with $u=\\dfrac{x}{1+a^2}$, $v=\\dfrac{y}{1+b^2}$: $u+v=3$ and $au+bv=2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve for u and v",
+          "bodyLatex": "$v=\\dfrac{d+ac}{a-b}=4$, $u=\\dfrac{-bc-d}{a-b}=-1$, so $x=(1+a^2)u=-5$ and $y=(1+b^2)v=8$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Evaluate the target",
+          "bodyLatex": "$5(x-y) = 5\\left(-5-8\\right) = -65$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: Re(z^2) = a^2 - b^2 = -12."
+        "note": "sympy: x=(1+a^2)(-bc-d)/(a-b), y=(1+b^2)(d+ac)/(a-b), e(x-y) = -65."
       }
     },
-    "unlim-M03-q036": {
-      "conceptSummary": "$(a+bi)^2=(a^2-b^2)+2abi$, so the real part is $a^2-b^2$.",
+    "unlim-M03-q042": {
+      "conceptSummary": "$\\dfrac{1}{1+ai}=\\dfrac{1-ai}{1+a^2}$; equate real and imaginary parts, solve the $2\\times2$ linear system for $x,y$.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Square the complex number",
-          "bodyLatex": "$z^2 = (3^2 - 2^2) + 2ab\\,i$, real part $= 3^2 - 2^2 = 5$."
+          "title": "Rationalise both denominators",
+          "bodyLatex": "$\\dfrac{x}{1+ai}+\\dfrac{y}{1+bi}=\\dfrac{x(1-ai)}{1+a^2}+\\dfrac{y(1-bi)}{1+b^2}$; with $u=\\dfrac{x}{1+a^2}$, $v=\\dfrac{y}{1+b^2}$: $u+v=3$ and $au+bv=1$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve for u and v",
+          "bodyLatex": "$v=\\dfrac{d+ac}{a-b}=-8$, $u=\\dfrac{-bc-d}{a-b}=11$, so $x=(1+a^2)u=110$ and $y=(1+b^2)v=-136$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Evaluate the target",
+          "bodyLatex": "$4(x-y) = 4\\left(110--136\\right) = 984$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: Re(z^2) = a^2 - b^2 = 5."
+        "note": "sympy: x=(1+a^2)(-bc-d)/(a-b), y=(1+b^2)(d+ac)/(a-b), e(x-y) = 984."
       }
     },
-    "unlim-M03-q037": {
-      "conceptSummary": "$(a+bi)^2=(a^2-b^2)+2abi$, so the real part is $a^2-b^2$.",
+    "unlim-M03-q043": {
+      "conceptSummary": "$\\dfrac{1}{1+ai}=\\dfrac{1-ai}{1+a^2}$; equate real and imaginary parts, solve the $2\\times2$ linear system for $x,y$.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Square the complex number",
-          "bodyLatex": "$z^2 = (3^2 - 1^2) + 2ab\\,i$, real part $= 3^2 - 1^2 = 8$."
+          "title": "Rationalise both denominators",
+          "bodyLatex": "$\\dfrac{x}{1+ai}+\\dfrac{y}{1+bi}=\\dfrac{x(1-ai)}{1+a^2}+\\dfrac{y(1-bi)}{1+b^2}$; with $u=\\dfrac{x}{1+a^2}$, $v=\\dfrac{y}{1+b^2}$: $u+v=4$ and $au+bv=-1$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve for u and v",
+          "bodyLatex": "$v=\\dfrac{d+ac}{a-b}=-9$, $u=\\dfrac{-bc-d}{a-b}=13$, so $x=(1+a^2)u=65$ and $y=(1+b^2)v=-90$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Evaluate the target",
+          "bodyLatex": "$5(x-y) = 5\\left(65--90\\right) = 775$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: Re(z^2) = a^2 - b^2 = 8."
+        "note": "sympy: x=(1+a^2)(-bc-d)/(a-b), y=(1+b^2)(d+ac)/(a-b), e(x-y) = 775."
       }
     },
-    "unlim-M03-q038": {
-      "conceptSummary": "$(a+bi)^2=(a^2-b^2)+2abi$, so the real part is $a^2-b^2$.",
+    "unlim-M03-q044": {
+      "conceptSummary": "$\\dfrac{1}{1+ai}=\\dfrac{1-ai}{1+a^2}$; equate real and imaginary parts, solve the $2\\times2$ linear system for $x,y$.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Square the complex number",
-          "bodyLatex": "$z^2 = (2^2 - 3^2) + 2ab\\,i$, real part $= 2^2 - 3^2 = -5$."
+          "title": "Rationalise both denominators",
+          "bodyLatex": "$\\dfrac{x}{1+ai}+\\dfrac{y}{1+bi}=\\dfrac{x(1-ai)}{1+a^2}+\\dfrac{y(1-bi)}{1+b^2}$; with $u=\\dfrac{x}{1+a^2}$, $v=\\dfrac{y}{1+b^2}$: $u+v=4$ and $au+bv=-1$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve for u and v",
+          "bodyLatex": "$v=\\dfrac{d+ac}{a-b}=- \\frac{9}{2}$, $u=\\dfrac{-bc-d}{a-b}=\\frac{17}{2}$, so $x=(1+a^2)u=\\frac{85}{2}$ and $y=(1+b^2)v=- \\frac{153}{2}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Evaluate the target",
+          "bodyLatex": "$4(x-y) = 4\\left(\\frac{85}{2}-- \\frac{153}{2}\\right) = 476$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: Re(z^2) = a^2 - b^2 = -5."
+        "note": "sympy: x=(1+a^2)(-bc-d)/(a-b), y=(1+b^2)(d+ac)/(a-b), e(x-y) = 476."
       }
     },
-    "unlim-M03-q039": {
-      "conceptSummary": "$(a+bi)^2=(a^2-b^2)+2abi$, so the real part is $a^2-b^2$.",
+    "unlim-M03-q045": {
+      "conceptSummary": "Write $\\alpha z+\\beta(1+i)=(\\alpha a+\\beta)+(\\alpha b+\\beta)i$ and equate to the real number $|z+p|$.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Square the complex number",
-          "bodyLatex": "$z^2 = (4^2 - 4^2) + 2ab\\,i$, real part $= 4^2 - 4^2 = 0$."
+          "title": "Compute the modulus",
+          "bodyLatex": "$|z+p|=|(a+p)+bi|=\\sqrt{(a+p)^2+b^2}=\\sqrt{121+3600}=61$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Equate components",
+          "bodyLatex": "$\\alpha a+\\beta=61$ and $\\alpha b+\\beta=0$; subtracting gives $\\alpha(a-b)=61$, so $\\alpha=- \\frac{61}{50}$ and $\\beta=-\\alpha b=\\frac{366}{5}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Add",
+          "bodyLatex": "$\\alpha+\\beta=\\alpha(1-b)=\\frac{3599}{50}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: Re(z^2) = a^2 - b^2 = 0."
+        "note": "sympy: r=sqrt((a+p)^2+b^2), alpha=r/(a-b), beta=-b*alpha, alpha+beta = 3599/50."
       }
     },
-    "unlim-M03-q040": {
-      "conceptSummary": "$(a+bi)^2=(a^2-b^2)+2abi$, so the real part is $a^2-b^2$.",
+    "unlim-M03-q046": {
+      "conceptSummary": "Write $\\alpha z+\\beta(1+i)=(\\alpha a+\\beta)+(\\alpha b+\\beta)i$ and equate to the real number $|z+p|$.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Square the complex number",
-          "bodyLatex": "$z^2 = (3^2 - 3^2) + 2ab\\,i$, real part $= 3^2 - 3^2 = 0$."
+          "title": "Compute the modulus",
+          "bodyLatex": "$|z+p|=|(a+p)+bi|=\\sqrt{(a+p)^2+b^2}=\\sqrt{36+64}=10$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Equate components",
+          "bodyLatex": "$\\alpha a+\\beta=10$ and $\\alpha b+\\beta=0$; subtracting gives $\\alpha(a-b)=10$, so $\\alpha=\\frac{5}{6}$ and $\\beta=-\\alpha b=\\frac{20}{3}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Add",
+          "bodyLatex": "$\\alpha+\\beta=\\alpha(1-b)=\\frac{15}{2}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: Re(z^2) = a^2 - b^2 = 0."
+        "note": "sympy: r=sqrt((a+p)^2+b^2), alpha=r/(a-b), beta=-b*alpha, alpha+beta = 15/2."
+      }
+    },
+    "unlim-M03-q047": {
+      "conceptSummary": "Write $\\alpha z+\\beta(1+i)=(\\alpha a+\\beta)+(\\alpha b+\\beta)i$ and equate to the real number $|z+p|$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute the modulus",
+          "bodyLatex": "$|z+p|=|(a+p)+bi|=\\sqrt{(a+p)^2+b^2}=\\sqrt{144+81}=15$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Equate components",
+          "bodyLatex": "$\\alpha a+\\beta=15$ and $\\alpha b+\\beta=0$; subtracting gives $\\alpha(a-b)=15$, so $\\alpha=\\frac{15}{19}$ and $\\beta=-\\alpha b=\\frac{135}{19}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Add",
+          "bodyLatex": "$\\alpha+\\beta=\\alpha(1-b)=\\frac{150}{19}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: r=sqrt((a+p)^2+b^2), alpha=r/(a-b), beta=-b*alpha, alpha+beta = 150/19."
+      }
+    },
+    "unlim-M03-q048": {
+      "conceptSummary": "Write $\\alpha z+\\beta(1+i)=(\\alpha a+\\beta)+(\\alpha b+\\beta)i$ and equate to the real number $|z+p|$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute the modulus",
+          "bodyLatex": "$|z+p|=|(a+p)+bi|=\\sqrt{(a+p)^2+b^2}=\\sqrt{144+256}=20$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Equate components",
+          "bodyLatex": "$\\alpha a+\\beta=20$ and $\\alpha b+\\beta=0$; subtracting gives $\\alpha(a-b)=20$, so $\\alpha=- \\frac{10}{3}$ and $\\beta=-\\alpha b=\\frac{160}{3}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Add",
+          "bodyLatex": "$\\alpha+\\beta=\\alpha(1-b)=50$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: r=sqrt((a+p)^2+b^2), alpha=r/(a-b), beta=-b*alpha, alpha+beta = 50."
+      }
+    },
+    "unlim-M03-q049": {
+      "conceptSummary": "Writing $z=A+Bi-|z|$ and squaring gives $|z|=\\dfrac{A^2+B^2}{2A}$ (needs $A>0$).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Isolate z",
+          "bodyLatex": "$z=A+Bi-|z|$; hence $\\operatorname{Re}(z)=A-|z|$ and $\\operatorname{Im}(z)=B$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Square and solve",
+          "bodyLatex": "$|z|^2=(A-|z|)^2+B^2 \\Rightarrow 2A|z|=A^2+B^2=\\dfrac{2500+400}{1}$, so $|z|=\\dfrac{A^2+B^2}{2A}=\\dfrac{2900}{100}=29$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: |z| = (A^2+B^2)/(2A) = 29."
+      }
+    },
+    "unlim-M03-q050": {
+      "conceptSummary": "Writing $z=A+Bi-|z|$ and squaring gives $|z|=\\dfrac{A^2+B^2}{2A}$ (needs $A>0$).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Isolate z",
+          "bodyLatex": "$z=A+Bi-|z|$; hence $\\operatorname{Re}(z)=A-|z|$ and $\\operatorname{Im}(z)=B$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Square and solve",
+          "bodyLatex": "$|z|^2=(A-|z|)^2+B^2 \\Rightarrow 2A|z|=A^2+B^2=\\dfrac{2500+1600}{1}$, so $|z|=\\dfrac{A^2+B^2}{2A}=\\dfrac{4100}{100}=41$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: |z| = (A^2+B^2)/(2A) = 41."
+      }
+    },
+    "unlim-M03-q051": {
+      "conceptSummary": "Writing $z=A+Bi-|z|$ and squaring gives $|z|=\\dfrac{A^2+B^2}{2A}$ (needs $A>0$).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Isolate z",
+          "bodyLatex": "$z=A+Bi-|z|$; hence $\\operatorname{Re}(z)=A-|z|$ and $\\operatorname{Im}(z)=B$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Square and solve",
+          "bodyLatex": "$|z|^2=(A-|z|)^2+B^2 \\Rightarrow 2A|z|=A^2+B^2=\\dfrac{1024+256}{1}$, so $|z|=\\dfrac{A^2+B^2}{2A}=\\dfrac{1280}{64}=20$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: |z| = (A^2+B^2)/(2A) = 20."
+      }
+    },
+    "unlim-M03-q052": {
+      "conceptSummary": "Writing $z=A+Bi-|z|$ and squaring gives $|z|=\\dfrac{A^2+B^2}{2A}$ (needs $A>0$).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Isolate z",
+          "bodyLatex": "$z=A+Bi-|z|$; hence $\\operatorname{Re}(z)=A-|z|$ and $\\operatorname{Im}(z)=B$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Square and solve",
+          "bodyLatex": "$|z|^2=(A-|z|)^2+B^2 \\Rightarrow 2A|z|=A^2+B^2=\\dfrac{6561+2025}{1}$, so $|z|=\\dfrac{A^2+B^2}{2A}=\\dfrac{8586}{162}=53$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: |z| = (A^2+B^2)/(2A) = 53."
+      }
+    },
+    "unlim-M03-q053": {
+      "conceptSummary": "Solve the quadratic (or use $z_1+z_2=A+Bi$, $z_1z_2=C+Di$), then sum the squared moduli of the two roots.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Find the roots",
+          "bodyLatex": "$z^2-(- i)z+(6)=0$ gives $z_1=- 3 \\cdot i$ and $z_2=2 \\cdot i$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Sum the squared moduli",
+          "bodyLatex": "$|z_1|^2+|z_2|^2=9+4=13$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: roots of z^2-(A+Bi)z+(C+Di)=0, sum |zi|^2 = 13."
+      }
+    },
+    "unlim-M03-q054": {
+      "conceptSummary": "Solve the quadratic (or use $z_1+z_2=A+Bi$, $z_1z_2=C+Di$), then sum the squared moduli of the two roots.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Find the roots",
+          "bodyLatex": "$z^2-(1 + 3 \\cdot i)z+(0)=0$ gives $z_1=0$ and $z_2=1 + 3 \\cdot i$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Sum the squared moduli",
+          "bodyLatex": "$|z_1|^2+|z_2|^2=0+10=10$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: roots of z^2-(A+Bi)z+(C+Di)=0, sum |zi|^2 = 10."
+      }
+    },
+    "unlim-M03-q055": {
+      "conceptSummary": "Solve the quadratic (or use $z_1+z_2=A+Bi$, $z_1z_2=C+Di$), then sum the squared moduli of the two roots.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Find the roots",
+          "bodyLatex": "$z^2-(4 + i)z+(4 + 2 \\cdot i)=0$ gives $z_1=2$ and $z_2=2 + i$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Sum the squared moduli",
+          "bodyLatex": "$|z_1|^2+|z_2|^2=4+5=9$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: roots of z^2-(A+Bi)z+(C+Di)=0, sum |zi|^2 = 9."
+      }
+    },
+    "unlim-M03-q056": {
+      "conceptSummary": "Solve the quadratic (or use $z_1+z_2=A+Bi$, $z_1z_2=C+Di$), then sum the squared moduli of the two roots.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Find the roots",
+          "bodyLatex": "$z^2-(-4 + i)z+(3 - 3 \\cdot i)=0$ gives $z_1=-3$ and $z_2=-1 + i$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Sum the squared moduli",
+          "bodyLatex": "$|z_1|^2+|z_2|^2=9+2=11$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: roots of z^2-(A+Bi)z+(C+Di)=0, sum |zi|^2 = 11."
+      }
+    },
+    "unlim-M03-q057": {
+      "conceptSummary": "$z^n+\\bar z^n=2\\operatorname{Re}(z^n)$; expand the power by the binomial theorem (de Moivre).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Expand the power",
+          "bodyLatex": "$z^{n}=(1 + i)^{8}=16$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Double the real part",
+          "bodyLatex": "$z^{n}+\\bar{z}^{n}=2\\operatorname{Re}(z^{n})=2\\left(16\\right)=32$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 2*Re((a+bi)^n) = 32."
+      }
+    },
+    "unlim-M03-q058": {
+      "conceptSummary": "$z^n+\\bar z^n=2\\operatorname{Re}(z^n)$; expand the power by the binomial theorem (de Moivre).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Expand the power",
+          "bodyLatex": "$z^{n}=(1 - i)^{8}=16$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Double the real part",
+          "bodyLatex": "$z^{n}+\\bar{z}^{n}=2\\operatorname{Re}(z^{n})=2\\left(16\\right)=32$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 2*Re((a+bi)^n) = 32."
+      }
+    },
+    "unlim-M03-q059": {
+      "conceptSummary": "$z^n+\\bar z^n=2\\operatorname{Re}(z^n)$; expand the power by the binomial theorem (de Moivre).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Expand the power",
+          "bodyLatex": "$z^{n}=(-2 - 2 \\cdot i)^{4}=-64$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Double the real part",
+          "bodyLatex": "$z^{n}+\\bar{z}^{n}=2\\operatorname{Re}(z^{n})=2\\left(-64\\right)=-128$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 2*Re((a+bi)^n) = -128."
+      }
+    },
+    "unlim-M03-q060": {
+      "conceptSummary": "$z^n+\\bar z^n=2\\operatorname{Re}(z^n)$; expand the power by the binomial theorem (de Moivre).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Expand the power",
+          "bodyLatex": "$z^{n}=(-1 + i)^{8}=16$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Double the real part",
+          "bodyLatex": "$z^{n}+\\bar{z}^{n}=2\\operatorname{Re}(z^{n})=2\\left(16\\right)=32$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 2*Re((a+bi)^n) = 32."
+      }
+    },
+    "unlim-M03-q061": {
+      "conceptSummary": "$1+\\omega=-\\omega^2$, so $(1+\\omega)^k=(-\\omega^2)^k=(-1)^k\\omega^{2k}$; reduce the exponent mod 3 and use $1+\\omega+\\omega^2=0$ for negative values.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Reduce the power",
+          "bodyLatex": "$(1+\\omega)^{4}=(-\\omega^2)^{4}=(-1)^{4}\\,\\omega^{2}$, i.e. $A=0$, $B=0$, $C=1$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Form the linear combination",
+          "bodyLatex": "$pA+qB+rC=1\\\\cdot0+3\\\\cdot0+4\\\\cdot1=4$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: rem((1+w)^k, w^2+w+1) = -1 + (-1)*w = 0+0w+1w^2 (A,B,C>=0), pA+qB+rC = 4."
+      }
+    },
+    "unlim-M03-q062": {
+      "conceptSummary": "$1+\\omega=-\\omega^2$, so $(1+\\omega)^k=(-\\omega^2)^k=(-1)^k\\omega^{2k}$; reduce the exponent mod 3 and use $1+\\omega+\\omega^2=0$ for negative values.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Reduce the power",
+          "bodyLatex": "$(1+\\omega)^{2}=(-\\omega^2)^{2}=(-1)^{2}\\,\\omega^{1}$, i.e. $A=0$, $B=1$, $C=0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Form the linear combination",
+          "bodyLatex": "$pA+qB+rC=1\\\\cdot0+2\\\\cdot1+5\\\\cdot0=2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: rem((1+w)^k, w^2+w+1) = 0 + (1)*w = 0+1w+0w^2 (A,B,C>=0), pA+qB+rC = 2."
+      }
+    },
+    "unlim-M03-q063": {
+      "conceptSummary": "$1+\\omega=-\\omega^2$, so $(1+\\omega)^k=(-\\omega^2)^k=(-1)^k\\omega^{2k}$; reduce the exponent mod 3 and use $1+\\omega+\\omega^2=0$ for negative values.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Reduce the power",
+          "bodyLatex": "$(1+\\omega)^{6}=(-\\omega^2)^{6}=(-1)^{6}\\,\\omega^{0}$, i.e. $A=1$, $B=0$, $C=0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Form the linear combination",
+          "bodyLatex": "$pA+qB+rC=3\\\\cdot1+4\\\\cdot0+5\\\\cdot0=3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: rem((1+w)^k, w^2+w+1) = 1 + (0)*w = 1+0w+0w^2 (A,B,C>=0), pA+qB+rC = 3."
+      }
+    },
+    "unlim-M03-q064": {
+      "conceptSummary": "$1+\\omega=-\\omega^2$, so $(1+\\omega)^k=(-\\omega^2)^k=(-1)^k\\omega^{2k}$; reduce the exponent mod 3 and use $1+\\omega+\\omega^2=0$ for negative values.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Reduce the power",
+          "bodyLatex": "$(1+\\omega)^{11}=(-\\omega^2)^{11}=(-1)^{11}\\,\\omega^{1}$, i.e. $A=1$, $B=0$, $C=1$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Form the linear combination",
+          "bodyLatex": "$pA+qB+rC=2\\\\cdot1+4\\\\cdot0+5\\\\cdot1=7$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: rem((1+w)^k, w^2+w+1) = 0 + (-1)*w = 1+0w+1w^2 (A,B,C>=0), pA+qB+rC = 7."
+      }
+    },
+    "unlim-M03-q065": {
+      "conceptSummary": "The nth and kth roots of unity are the roots of $z^{\\gcd(n,k)}=1$, so there are $\\gcd(n,k)$ common roots.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute the gcd",
+          "bodyLatex": "$\\gcd(14,10)=2$, and a complex number satisfies both $z^n=1$ and $z^k=1$ iff it is a $\\gcd(n,k)$-th root of unity."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Count",
+          "bodyLatex": "There are exactly $\\gcd(n,k)=2$ common roots."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: gcd(n,k) = 2."
+      }
+    },
+    "unlim-M03-q066": {
+      "conceptSummary": "The nth and kth roots of unity are the roots of $z^{\\gcd(n,k)}=1$, so there are $\\gcd(n,k)$ common roots.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute the gcd",
+          "bodyLatex": "$\\gcd(8,3)=1$, and a complex number satisfies both $z^n=1$ and $z^k=1$ iff it is a $\\gcd(n,k)$-th root of unity."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Count",
+          "bodyLatex": "There are exactly $\\gcd(n,k)=1$ common roots."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: gcd(n,k) = 1."
+      }
+    },
+    "unlim-M03-q067": {
+      "conceptSummary": "The nth and kth roots of unity are the roots of $z^{\\gcd(n,k)}=1$, so there are $\\gcd(n,k)$ common roots.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute the gcd",
+          "bodyLatex": "$\\gcd(9,8)=1$, and a complex number satisfies both $z^n=1$ and $z^k=1$ iff it is a $\\gcd(n,k)$-th root of unity."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Count",
+          "bodyLatex": "There are exactly $\\gcd(n,k)=1$ common roots."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: gcd(n,k) = 1."
+      }
+    },
+    "unlim-M03-q068": {
+      "conceptSummary": "The nth and kth roots of unity are the roots of $z^{\\gcd(n,k)}=1$, so there are $\\gcd(n,k)$ common roots.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute the gcd",
+          "bodyLatex": "$\\gcd(10,9)=1$, and a complex number satisfies both $z^n=1$ and $z^k=1$ iff it is a $\\gcd(n,k)$-th root of unity."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Count",
+          "bodyLatex": "There are exactly $\\gcd(n,k)=1$ common roots."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: gcd(n,k) = 1."
+      }
+    },
+    "unlim-M03-q069": {
+      "conceptSummary": "$|z-(p+qi)|<M$ and $|z-(p+qi)|>m$ bound $(x-p)^2+(y-q)^2$ strictly between $m^2$ and $M^2$; count the integer pairs directly.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Translate to a lattice count",
+          "bodyLatex": "Counting integer pairs $(x,y)$ with $4<(x-3)^2+(y+2)^2<25$, where $4=m^2$ and $25=M^2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enumerate",
+          "bodyLatex": "Enumerating $x\\in[-2,8]$, $y\\in[-7,3]$ gives exactly $56$ pairs."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy/independent enumeration: 56 lattice points with m^2 < d^2 < M^2."
+      }
+    },
+    "unlim-M03-q070": {
+      "conceptSummary": "$|z-(p+qi)|<M$ and $|z-(p+qi)|>m$ bound $(x-p)^2+(y-q)^2$ strictly between $m^2$ and $M^2$; count the integer pairs directly.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Translate to a lattice count",
+          "bodyLatex": "Counting integer pairs $(x,y)$ with $1<(x-0)^2+(y-2)^2<25$, where $1=m^2$ and $25=M^2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enumerate",
+          "bodyLatex": "Enumerating $x\\in[-5,5]$, $y\\in[-3,7]$ gives exactly $64$ pairs."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy/independent enumeration: 64 lattice points with m^2 < d^2 < M^2."
+      }
+    },
+    "unlim-M03-q071": {
+      "conceptSummary": "$|z-(p+qi)|<M$ and $|z-(p+qi)|>m$ bound $(x-p)^2+(y-q)^2$ strictly between $m^2$ and $M^2$; count the integer pairs directly.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Translate to a lattice count",
+          "bodyLatex": "Counting integer pairs $(x,y)$ with $4<(x-1)^2+(y+1)^2<16$, where $4=m^2$ and $16=M^2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enumerate",
+          "bodyLatex": "Enumerating $x\\in[-3,5]$, $y\\in[-5,3]$ gives exactly $32$ pairs."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy/independent enumeration: 32 lattice points with m^2 < d^2 < M^2."
+      }
+    },
+    "unlim-M03-q072": {
+      "conceptSummary": "$|z-(p+qi)|<M$ and $|z-(p+qi)|>m$ bound $(x-p)^2+(y-q)^2$ strictly between $m^2$ and $M^2$; count the integer pairs directly.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Translate to a lattice count",
+          "bodyLatex": "Counting integer pairs $(x,y)$ with $1<(x-0)^2+(y-2)^2<16$, where $1=m^2$ and $16=M^2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enumerate",
+          "bodyLatex": "Enumerating $x\\in[-4,4]$, $y\\in[-2,6]$ gives exactly $40$ pairs."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy/independent enumeration: 40 lattice points with m^2 < d^2 < M^2."
+      }
+    },
+    "unlim-M03-q073": {
+      "conceptSummary": "For a point $A$ and circle centre $C$ radius $r$, $\\min_{z\\in C}|z-A|=\\big||A-C|-r\\big|$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Centre-to-point distance",
+          "bodyLatex": "$|A-C|=\\sqrt{(a-c)^2+(b-d)^2}=\\sqrt{64+225}=17$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Subtract the radius",
+          "bodyLatex": "$\\min|z-A|=\\big|17-2\\big|=15$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: |sqrt((a-c)^2+(b-d)^2)-r| = 15."
+      }
+    },
+    "unlim-M03-q074": {
+      "conceptSummary": "For a point $A$ and circle centre $C$ radius $r$, $\\min_{z\\in C}|z-A|=\\big||A-C|-r\\big|$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Centre-to-point distance",
+          "bodyLatex": "$|A-C|=\\sqrt{(a-c)^2+(b-d)^2}=\\sqrt{144+81}=15$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Subtract the radius",
+          "bodyLatex": "$\\min|z-A|=\\big|15-2\\big|=13$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: |sqrt((a-c)^2+(b-d)^2)-r| = 13."
+      }
+    },
+    "unlim-M03-q075": {
+      "conceptSummary": "For a point $A$ and circle centre $C$ radius $r$, $\\min_{z\\in C}|z-A|=\\big||A-C|-r\\big|$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Centre-to-point distance",
+          "bodyLatex": "$|A-C|=\\sqrt{(a-c)^2+(b-d)^2}=\\sqrt{49+576}=25$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Subtract the radius",
+          "bodyLatex": "$\\min|z-A|=\\big|25-6\\big|=19$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: |sqrt((a-c)^2+(b-d)^2)-r| = 19."
+      }
+    },
+    "unlim-M03-q076": {
+      "conceptSummary": "For a point $A$ and circle centre $C$ radius $r$, $\\min_{z\\in C}|z-A|=\\big||A-C|-r\\big|$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Centre-to-point distance",
+          "bodyLatex": "$|A-C|=\\sqrt{(a-c)^2+(b-d)^2}=\\sqrt{1225+144}=37$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Subtract the radius",
+          "bodyLatex": "$\\min|z-A|=\\big|37-7\\big|=30$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: |sqrt((a-c)^2+(b-d)^2)-r| = 30."
+      }
+    },
+    "unlim-M03-q077": {
+      "conceptSummary": "$|z-a|^2=k^2|z-b|^2$ expands to a circle: radius $\\dfrac{k|a-b|}{|k^2-1|}$ (Apollonius circle).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Square and expand",
+          "bodyLatex": "$(x-a)^2+y^2=k^2\\left((x-b)^2+y^2\\right)$, i.e. $(1-k^2)(x^2+y^2)-2(a-k^2b)x+(a^2-k^2b^2)=0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Read off the radius",
+          "bodyLatex": "$R=\\dfrac{k|a-b|}{|k^2-1|}=\\dfrac{3\\cdot2}{8}=\\frac{3}{4}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: R = k*|a-b|/(k^2-1) = 3/4."
+      }
+    },
+    "unlim-M03-q078": {
+      "conceptSummary": "$|z-a|^2=k^2|z-b|^2$ expands to a circle: radius $\\dfrac{k|a-b|}{|k^2-1|}$ (Apollonius circle).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Square and expand",
+          "bodyLatex": "$(x-a)^2+y^2=k^2\\left((x-b)^2+y^2\\right)$, i.e. $(1-k^2)(x^2+y^2)-2(a-k^2b)x+(a^2-k^2b^2)=0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Read off the radius",
+          "bodyLatex": "$R=\\dfrac{k|a-b|}{|k^2-1|}=\\dfrac{2\\cdot6}{3}=4$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: R = k*|a-b|/(k^2-1) = 4."
+      }
+    },
+    "unlim-M03-q079": {
+      "conceptSummary": "$|z-a|^2=k^2|z-b|^2$ expands to a circle: radius $\\dfrac{k|a-b|}{|k^2-1|}$ (Apollonius circle).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Square and expand",
+          "bodyLatex": "$(x-a)^2+y^2=k^2\\left((x-b)^2+y^2\\right)$, i.e. $(1-k^2)(x^2+y^2)-2(a-k^2b)x+(a^2-k^2b^2)=0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Read off the radius",
+          "bodyLatex": "$R=\\dfrac{k|a-b|}{|k^2-1|}=\\dfrac{3\\cdot3}{8}=\\frac{9}{8}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: R = k*|a-b|/(k^2-1) = 9/8."
+      }
+    },
+    "unlim-M03-q080": {
+      "conceptSummary": "$|z-a|^2=k^2|z-b|^2$ expands to a circle: radius $\\dfrac{k|a-b|}{|k^2-1|}$ (Apollonius circle).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Square and expand",
+          "bodyLatex": "$(x-a)^2+y^2=k^2\\left((x-b)^2+y^2\\right)$, i.e. $(1-k^2)(x^2+y^2)-2(a-k^2b)x+(a^2-k^2b^2)=0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Read off the radius",
+          "bodyLatex": "$R=\\dfrac{k|a-b|}{|k^2-1|}=\\dfrac{3\\cdot3}{8}=\\frac{9}{8}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: R = k*|a-b|/(k^2-1) = 9/8."
+      }
+    },
+    "unlim-M03-q081": {
+      "conceptSummary": "$\\dfrac{z-pi}{z+qi}$ purely imaginary $\\Leftrightarrow \\operatorname{Re}\\left((z-pi)\\overline{(z+qi)}\\right)=0$, i.e. $x^2+y^2-(p-q)y-pq=0$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Set the real part to zero",
+          "bodyLatex": "$(z-pi)(\\bar z-qi)=|z|^2-pq-i(qz+p\\bar z)$; taking real parts gives $x^2+y^2-(p-q)y-pq=0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Complete the square",
+          "bodyLatex": "$x^2+\\left(y-\\dfrac{p-q}{2}\\right)^2=pq+\\dfrac{(p-q)^2}{4}=\\dfrac{(p+q)^2}{4}$, so the radius is $\\dfrac{p+q}{2}=\\dfrac{1+3}{2}=2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: radius = (p+q)/2 = 2."
+      }
+    },
+    "unlim-M03-q082": {
+      "conceptSummary": "$\\dfrac{z-pi}{z+qi}$ purely imaginary $\\Leftrightarrow \\operatorname{Re}\\left((z-pi)\\overline{(z+qi)}\\right)=0$, i.e. $x^2+y^2-(p-q)y-pq=0$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Set the real part to zero",
+          "bodyLatex": "$(z-pi)(\\bar z-qi)=|z|^2-pq-i(qz+p\\bar z)$; taking real parts gives $x^2+y^2-(p-q)y-pq=0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Complete the square",
+          "bodyLatex": "$x^2+\\left(y-\\dfrac{p-q}{2}\\right)^2=pq+\\dfrac{(p-q)^2}{4}=\\dfrac{(p+q)^2}{4}$, so the radius is $\\dfrac{p+q}{2}=\\dfrac{5+1}{2}=3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: radius = (p+q)/2 = 3."
+      }
+    },
+    "unlim-M03-q083": {
+      "conceptSummary": "$\\dfrac{z-pi}{z+qi}$ purely imaginary $\\Leftrightarrow \\operatorname{Re}\\left((z-pi)\\overline{(z+qi)}\\right)=0$, i.e. $x^2+y^2-(p-q)y-pq=0$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Set the real part to zero",
+          "bodyLatex": "$(z-pi)(\\bar z-qi)=|z|^2-pq-i(qz+p\\bar z)$; taking real parts gives $x^2+y^2-(p-q)y-pq=0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Complete the square",
+          "bodyLatex": "$x^2+\\left(y-\\dfrac{p-q}{2}\\right)^2=pq+\\dfrac{(p-q)^2}{4}=\\dfrac{(p+q)^2}{4}$, so the radius is $\\dfrac{p+q}{2}=\\dfrac{5+3}{2}=4$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: radius = (p+q)/2 = 4."
+      }
+    },
+    "unlim-M03-q084": {
+      "conceptSummary": "$\\dfrac{z-pi}{z+qi}$ purely imaginary $\\Leftrightarrow \\operatorname{Re}\\left((z-pi)\\overline{(z+qi)}\\right)=0$, i.e. $x^2+y^2-(p-q)y-pq=0$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Set the real part to zero",
+          "bodyLatex": "$(z-pi)(\\bar z-qi)=|z|^2-pq-i(qz+p\\bar z)$; taking real parts gives $x^2+y^2-(p-q)y-pq=0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Complete the square",
+          "bodyLatex": "$x^2+\\left(y-\\dfrac{p-q}{2}\\right)^2=pq+\\dfrac{(p-q)^2}{4}=\\dfrac{(p+q)^2}{4}$, so the radius is $\\dfrac{p+q}{2}=\\dfrac{2+6}{2}=4$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: radius = (p+q)/2 = 4."
+      }
+    },
+    "unlim-M03-q085": {
+      "conceptSummary": "With vertices $z$, $iz$, $z+iz$, two sides from $A$ are $iz-z=z(i-1)$ and $iz$; the area is $\\tfrac12|\\operatorname{Im}((iz-z)\\overline{iz})| = \\tfrac12|z|^2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Sides from A",
+          "bodyLatex": "$\\overrightarrow{AB}=iz-z=z(i-1)$ and $\\overrightarrow{AC}=iz$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Cross-product (imaginary part) formula",
+          "bodyLatex": "$\\operatorname{Im}\\left(z(i-1)\\overline{iz}\\right)=|z|^2\\operatorname{Im}((i-1)(-i))=|z|^2$, so the area is $\\dfrac{|z|^2}{2}=\\dfrac{{32}}{2}=16$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: area = |z|^2/2 = 16."
+      }
+    },
+    "unlim-M03-q086": {
+      "conceptSummary": "With vertices $z$, $iz$, $z+iz$, two sides from $A$ are $iz-z=z(i-1)$ and $iz$; the area is $\\tfrac12|\\operatorname{Im}((iz-z)\\overline{iz})| = \\tfrac12|z|^2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Sides from A",
+          "bodyLatex": "$\\overrightarrow{AB}=iz-z=z(i-1)$ and $\\overrightarrow{AC}=iz$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Cross-product (imaginary part) formula",
+          "bodyLatex": "$\\operatorname{Im}\\left(z(i-1)\\overline{iz}\\right)=|z|^2\\operatorname{Im}((i-1)(-i))=|z|^2$, so the area is $\\dfrac{|z|^2}{2}=\\dfrac{{25}}{2}=\\frac{25}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: area = |z|^2/2 = 25/2."
+      }
+    },
+    "unlim-M03-q087": {
+      "conceptSummary": "With vertices $z$, $iz$, $z+iz$, two sides from $A$ are $iz-z=z(i-1)$ and $iz$; the area is $\\tfrac12|\\operatorname{Im}((iz-z)\\overline{iz})| = \\tfrac12|z|^2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Sides from A",
+          "bodyLatex": "$\\overrightarrow{AB}=iz-z=z(i-1)$ and $\\overrightarrow{AC}=iz$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Cross-product (imaginary part) formula",
+          "bodyLatex": "$\\operatorname{Im}\\left(z(i-1)\\overline{iz}\\right)=|z|^2\\operatorname{Im}((i-1)(-i))=|z|^2$, so the area is $\\dfrac{|z|^2}{2}=\\dfrac{{20}}{2}=10$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: area = |z|^2/2 = 10."
+      }
+    },
+    "unlim-M03-q088": {
+      "conceptSummary": "With vertices $z$, $iz$, $z+iz$, two sides from $A$ are $iz-z=z(i-1)$ and $iz$; the area is $\\tfrac12|\\operatorname{Im}((iz-z)\\overline{iz})| = \\tfrac12|z|^2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Sides from A",
+          "bodyLatex": "$\\overrightarrow{AB}=iz-z=z(i-1)$ and $\\overrightarrow{AC}=iz$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Cross-product (imaginary part) formula",
+          "bodyLatex": "$\\operatorname{Im}\\left(z(i-1)\\overline{iz}\\right)=|z|^2\\operatorname{Im}((i-1)(-i))=|z|^2$, so the area is $\\dfrac{|z|^2}{2}=\\dfrac{{2}}{2}=1$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: area = |z|^2/2 = 1."
+      }
+    },
+    "unlim-M03-q089": {
+      "conceptSummary": "$|z^2|=|c\\bar z|$ gives $|z|=0$ or $|z|=c$; for $|z|=c$, multiplying $z^2=-c\\bar z$ by $z$ yields $z^3=-c^3$, whose three roots each have modulus $c$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Take moduli",
+          "bodyLatex": "$|z^{2}|=|c|\\,|z| \\Rightarrow |z|^{2}=c|z| \\Rightarrow |z|=0$ or $|z|=4$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Non-zero solutions",
+          "bodyLatex": "For $|z|=4$: $z^{3}=-c\\,|z|^{2}=-c^{3}$, giving the three cube roots $-4,\\ 4\\left(\\dfrac{1\\pm i\\sqrt{3}}{2}\\right)$, each of modulus $4$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Sum the squared moduli",
+          "bodyLatex": "$\\sum_{z\\in S}|z|^2 = 0 + 3c^2 = 3\\\\cdot16 = 48$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: solutions of z^2+c*conj(z)=0 have moduli 0,c,c,c so the sum is 3c^2 = 48."
+      }
+    },
+    "unlim-M03-q090": {
+      "conceptSummary": "$|z^2|=|c\\bar z|$ gives $|z|=0$ or $|z|=c$; for $|z|=c$, multiplying $z^2=-c\\bar z$ by $z$ yields $z^3=-c^3$, whose three roots each have modulus $c$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Take moduli",
+          "bodyLatex": "$|z^{2}|=|c|\\,|z| \\Rightarrow |z|^{2}=c|z| \\Rightarrow |z|=0$ or $|z|=3$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Non-zero solutions",
+          "bodyLatex": "For $|z|=3$: $z^{3}=-c\\,|z|^{2}=-c^{3}$, giving the three cube roots $-3,\\ 3\\left(\\dfrac{1\\pm i\\sqrt{3}}{2}\\right)$, each of modulus $3$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Sum the squared moduli",
+          "bodyLatex": "$\\sum_{z\\in S}|z|^2 = 0 + 3c^2 = 3\\\\cdot9 = 27$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: solutions of z^2+c*conj(z)=0 have moduli 0,c,c,c so the sum is 3c^2 = 27."
+      }
+    },
+    "unlim-M03-q091": {
+      "conceptSummary": "$|z^2|=|c\\bar z|$ gives $|z|=0$ or $|z|=c$; for $|z|=c$, multiplying $z^2=-c\\bar z$ by $z$ yields $z^3=-c^3$, whose three roots each have modulus $c$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Take moduli",
+          "bodyLatex": "$|z^{2}|=|c|\\,|z| \\Rightarrow |z|^{2}=c|z| \\Rightarrow |z|=0$ or $|z|=6$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Non-zero solutions",
+          "bodyLatex": "For $|z|=6$: $z^{3}=-c\\,|z|^{2}=-c^{3}$, giving the three cube roots $-6,\\ 6\\left(\\dfrac{1\\pm i\\sqrt{3}}{2}\\right)$, each of modulus $6$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Sum the squared moduli",
+          "bodyLatex": "$\\sum_{z\\in S}|z|^2 = 0 + 3c^2 = 3\\\\cdot36 = 108$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: solutions of z^2+c*conj(z)=0 have moduli 0,c,c,c so the sum is 3c^2 = 108."
+      }
+    },
+    "unlim-M03-q092": {
+      "conceptSummary": "$|z^2|=|c\\bar z|$ gives $|z|=0$ or $|z|=c$; for $|z|=c$, multiplying $z^2=-c\\bar z$ by $z$ yields $z^3=-c^3$, whose three roots each have modulus $c$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Take moduli",
+          "bodyLatex": "$|z^{2}|=|c|\\,|z| \\Rightarrow |z|^{2}=c|z| \\Rightarrow |z|=0$ or $|z|=5$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Non-zero solutions",
+          "bodyLatex": "For $|z|=5$: $z^{3}=-c\\,|z|^{2}=-c^{3}$, giving the three cube roots $-5,\\ 5\\left(\\dfrac{1\\pm i\\sqrt{3}}{2}\\right)$, each of modulus $5$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Sum the squared moduli",
+          "bodyLatex": "$\\sum_{z\\in S}|z|^2 = 0 + 3c^2 = 3\\\\cdot25 = 75$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: solutions of z^2+c*conj(z)=0 have moduli 0,c,c,c so the sum is 3c^2 = 75."
+      }
+    },
+    "unlim-M03-q093": {
+      "conceptSummary": "For roots of $x^2+bx+c$, the power sums obey $P_n=-bP_{n-1}-cP_{n-2}$ with $P_0=2$, $P_1=-b$ (the roots are conjugate, so $P_n$ is real).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Start the recurrence",
+          "bodyLatex": "$P_0=2$, $P_1=-b=2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Iterate to P_n",
+          "bodyLatex": "$P_m=-bP_{m-1}-cP_{m-2}$ up to $P_{5}=152$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: alpha^n+beta^n (Newton sums / direct solve) = 152."
+      }
+    },
+    "unlim-M03-q094": {
+      "conceptSummary": "For roots of $x^2+bx+c$, the power sums obey $P_n=-bP_{n-1}-cP_{n-2}$ with $P_0=2$, $P_1=-b$ (the roots are conjugate, so $P_n$ is real).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Start the recurrence",
+          "bodyLatex": "$P_0=2$, $P_1=-b=3$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Iterate to P_n",
+          "bodyLatex": "$P_m=-bP_{m-1}-cP_{m-2}$ up to $P_{6}=1001$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: alpha^n+beta^n (Newton sums / direct solve) = 1001."
+      }
+    },
+    "unlim-M03-q095": {
+      "conceptSummary": "For roots of $x^2+bx+c$, the power sums obey $P_n=-bP_{n-1}-cP_{n-2}$ with $P_0=2$, $P_1=-b$ (the roots are conjugate, so $P_n$ is real).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Start the recurrence",
+          "bodyLatex": "$P_0=2$, $P_1=-b=-3$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Iterate to P_n",
+          "bodyLatex": "$P_m=-bP_{m-1}-cP_{m-2}$ up to $P_{5}=-33$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: alpha^n+beta^n (Newton sums / direct solve) = -33."
+      }
+    },
+    "unlim-M03-q096": {
+      "conceptSummary": "For roots of $x^2+bx+c$, the power sums obey $P_n=-bP_{n-1}-cP_{n-2}$ with $P_0=2$, $P_1=-b$ (the roots are conjugate, so $P_n$ is real).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Start the recurrence",
+          "bodyLatex": "$P_0=2$, $P_1=-b=0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Iterate to P_n",
+          "bodyLatex": "$P_m=-bP_{m-1}-cP_{m-2}$ up to $P_{5}=0$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: alpha^n+beta^n (Newton sums / direct solve) = 0."
+      }
+    },
+    "unlim-M03-q097": {
+      "conceptSummary": "$|1+i\\tan\\theta|^2 = 1+\\tan^2\\theta = \\sec^2\\theta$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the modulus formula",
+          "bodyLatex": "$|z|^2=1^2+\\tan^2\\theta=1+t^2=1+\\left(\\frac{3}{2}\\right)^2=\\frac{13}{4}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Identify the identity",
+          "bodyLatex": "$1+\\tan^2\\theta=\\sec^2\\theta$, so $|z|=|\\sec\\theta|$ and $|z|^2=\\frac{13}{4}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: |z|^2 = 1 + t^2 = 13/4."
+      }
+    },
+    "unlim-M03-q098": {
+      "conceptSummary": "$|1+i\\tan\\theta|^2 = 1+\\tan^2\\theta = \\sec^2\\theta$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the modulus formula",
+          "bodyLatex": "$|z|^2=1^2+\\tan^2\\theta=1+t^2=1+\\left(1\\right)^2=2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Identify the identity",
+          "bodyLatex": "$1+\\tan^2\\theta=\\sec^2\\theta$, so $|z|=|\\sec\\theta|$ and $|z|^2=2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: |z|^2 = 1 + t^2 = 2."
+      }
+    },
+    "unlim-M03-q099": {
+      "conceptSummary": "$|1+i\\tan\\theta|^2 = 1+\\tan^2\\theta = \\sec^2\\theta$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the modulus formula",
+          "bodyLatex": "$|z|^2=1^2+\\tan^2\\theta=1+t^2=1+\\left(\\frac{2}{3}\\right)^2=\\frac{13}{9}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Identify the identity",
+          "bodyLatex": "$1+\\tan^2\\theta=\\sec^2\\theta$, so $|z|=|\\sec\\theta|$ and $|z|^2=\\frac{13}{9}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: |z|^2 = 1 + t^2 = 13/9."
+      }
+    },
+    "unlim-M03-q100": {
+      "conceptSummary": "$|1+i\\tan\\theta|^2 = 1+\\tan^2\\theta = \\sec^2\\theta$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the modulus formula",
+          "bodyLatex": "$|z|^2=1^2+\\tan^2\\theta=1+t^2=1+\\left(3\\right)^2=10$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Identify the identity",
+          "bodyLatex": "$1+\\tan^2\\theta=\\sec^2\\theta$, so $|z|=|\\sec\\theta|$ and $|z|^2=10$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: |z|^2 = 1 + t^2 = 10."
+      }
+    },
+    "unlim-M03-q101": {
+      "conceptSummary": "For $\\sqrt{a+bi}=X+iY$: $X=\\sqrt{\\frac{m+a}{2}}$, $Y=\\operatorname{sgn}(b)\\sqrt{\\frac{m-a}{2}}$ with $m=\\sqrt{a^2+b^2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Modulus of the radicand",
+          "bodyLatex": "$m=\\sqrt{a^2+b^2}=\\sqrt{49+576}=25$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Imaginary part of the root",
+          "bodyLatex": "$Y=\\operatorname{sgn}(b)\\sqrt{\\dfrac{m-a}{2}}=\\operatorname{sgn}(24)\\sqrt{\\dfrac{18}{2}}=3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: sqrt(a+bi) principal branch, Im = sign(b)*sqrt((m-a)/2) = 3."
+      }
+    },
+    "unlim-M03-q102": {
+      "conceptSummary": "For $\\sqrt{a+bi}=X+iY$: $X=\\sqrt{\\frac{m+a}{2}}$, $Y=\\operatorname{sgn}(b)\\sqrt{\\frac{m-a}{2}}$ with $m=\\sqrt{a^2+b^2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Modulus of the radicand",
+          "bodyLatex": "$m=\\sqrt{a^2+b^2}=\\sqrt{225+64}=17$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Imaginary part of the root",
+          "bodyLatex": "$Y=\\operatorname{sgn}(b)\\sqrt{\\dfrac{m-a}{2}}=\\operatorname{sgn}(8)\\sqrt{\\dfrac{32}{2}}=4$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: sqrt(a+bi) principal branch, Im = sign(b)*sqrt((m-a)/2) = 4."
+      }
+    },
+    "unlim-M03-q103": {
+      "conceptSummary": "For $\\sqrt{a+bi}=X+iY$: $X=\\sqrt{\\frac{m+a}{2}}$, $Y=\\operatorname{sgn}(b)\\sqrt{\\frac{m-a}{2}}$ with $m=\\sqrt{a^2+b^2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Modulus of the radicand",
+          "bodyLatex": "$m=\\sqrt{a^2+b^2}=\\sqrt{144+256}=20$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Imaginary part of the root",
+          "bodyLatex": "$Y=\\operatorname{sgn}(b)\\sqrt{\\dfrac{m-a}{2}}=\\operatorname{sgn}(16)\\sqrt{\\dfrac{32}{2}}=4$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: sqrt(a+bi) principal branch, Im = sign(b)*sqrt((m-a)/2) = 4."
+      }
+    },
+    "unlim-M03-q104": {
+      "conceptSummary": "For $\\sqrt{a+bi}=X+iY$: $X=\\sqrt{\\frac{m+a}{2}}$, $Y=\\operatorname{sgn}(b)\\sqrt{\\frac{m-a}{2}}$ with $m=\\sqrt{a^2+b^2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Modulus of the radicand",
+          "bodyLatex": "$m=\\sqrt{a^2+b^2}=\\sqrt{0+64}=8$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Imaginary part of the root",
+          "bodyLatex": "$Y=\\operatorname{sgn}(b)\\sqrt{\\dfrac{m-a}{2}}=\\operatorname{sgn}(8)\\sqrt{\\dfrac{8}{2}}=2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: sqrt(a+bi) principal branch, Im = sign(b)*sqrt((m-a)/2) = 2."
       }
     }
   }

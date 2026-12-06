@@ -74,12 +74,12 @@ UNITS = {
 UNITS_ORDER = ["E07", "P12", "C07", "M08", "C06", "P09", "P10", "M01", "M02", "M03", "M04", "M05", "M06", "M07", "M09", "M10", "M11", "P01", "P02", "P03", "P04", "P05", "P06", "P07", "P08", "P11", "P13", "P14", "P15", "C01", "C02", "C03", "C04", "C05", "C08", "E01", "E02", "E03", "E04", "E05", "E06", "E08"]
 # questions per template so each unit reaches >= 40 distinct items
 # (E07 has 5 templates -> 8 each = 40; the rest have 4 templates -> 10 each = 40)
-PER_TEMPLATE = {"E07": 8, "M01": 4, "M02": 4}
+PER_TEMPLATE = {"E07": 8, "M01": 4, "M02": 4, "M03": 4}
 DEFAULT_PER_TEMPLATE = 10
 # Phase 20 owner amendment (2026-12-06): every type/template — existing and new —
 # emits exactly 4 questions when its unit is processed or normalized. The old
-# new-only 3–4 rule and the legacy-count freeze are superseded. M02 and M01 are
-# normalized here; other units are unchanged and still carry their Phase 15
+# new-only 3–4 rule and the legacy-count freeze are superseded. M01, M02 and M03
+# are normalized here; other units are unchanged and still carry their Phase 15
 # counts until their own normalization pass. Template-keyed overrides are
 # consulted after the unit-level value.
 PER_TEMPLATE_TPL = {
@@ -138,6 +138,15 @@ PER_TEMPLATE_TPL = {
     "det_triangle_area": 4,
     "det_rank_consistency": 4,
     "det_row_sum_max": 4, "det_positive_min": 4,
+    # Phase 20 M03 — all 20 types, including the four legacy types, emit four.
+    "complex_conjugate_linear": 4, "complex_abs_linear_decomp": 4,
+    "complex_modulus_sum_eq": 4, "complex_root_modulus_sum": 4,
+    "complex_de_moivre_power": 4, "complex_omega_power_expr": 4,
+    "complex_common_roots_count": 4, "complex_lattice_count": 4,
+    "complex_circle_distance": 4, "complex_apollonius": 4,
+    "complex_pure_imag_locus": 4, "complex_triangle_area": 4,
+    "complex_conjugate_eq_sum": 4, "complex_quadratic_sym": 4,
+    "complex_sec_modulus": 4, "complex_sqrt_part": 4,
 }
 SEED_BASE = 9000
 SEED_STRIDE_TEMPLATE = 1000   # separate seed windows per template
@@ -146,7 +155,7 @@ MAX_RETRIES = 60
 
 # Units normalized to the owner's exact-four amendment: every type in these units
 # must emit exactly 4 questions and pool exhaustion below four is a hard failure.
-EXACT_FOUR_UNITS = {"M01", "M02"}
+EXACT_FOUR_UNITS = {"M01", "M02", "M03"}
 # Legacy types whose original 10-draw ID blocks are preserved when their unit is
 # normalized: only the first four draws keep their shipped IDs; the six surplus
 # slots per block become holes that are NEVER reassigned to different questions
@@ -155,6 +164,8 @@ LEGACY_ID_SLOTS = {
     "M01": {"matrix_determinant", "matrix_product_entry",
             "matrix_inverse_element", "matrix_adjugate_element"},
     "M02": {"det_3x3", "cofactor_minor", "cramers_x", "det_scale"},
+    "M03": {"complex_modulus", "complex_multiply_real",
+            "complex_divide_real", "complex_square_real"},
 }
 LEGACY_SLOT_WIDTH = 10
 
