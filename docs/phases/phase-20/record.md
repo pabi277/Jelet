@@ -620,9 +620,87 @@ the merge-tree is clean.
   Phase-20 evidence/tracker, and the two global total assertions in the Phase-17
   harness. No app, official-paper, lesson, version or schema changes.
 
-**Reviewer gate (Step 8): PENDING — no reviewer verdict has been obtained.**
+**Initial handoff at `4b474f3`: Step 8 review was pending.**
+This historical status is superseded by the `CHANGES REQUIRED` review and
+correction evidence below; M02 still has no `APPROVE` verdict.
 The author checks above do not substitute for the mandatory read-only review.
 Review this commit using `reviewer-prompt.md` verbatim, then
 `pre-merge-reviewer-prompt.md` verbatim for the branch-wide review. Do not mark
 M02 DONE (Step 9) or open/merge a PR until the required approvals and owner
 sign-off are obtained. No PR has been opened or merged.
+
+
+#### M02 review corrections — review of `4b474f3` (2026-12-06)
+
+- **Review received:** `CHANGES REQUIRED` for `4b474f3` against `98486a1`.
+  The reviewer independently confirmed all 148 new keys, frozen-baseline identity,
+  deterministic rebuilding and all nine gates, but reported impossible Gram/count
+  distractors, stale tracker totals and weak multiplicity variety. P1/P2 remain
+  unsatisfied: a correction is not an approval, and M02 must not be marked DONE yet.
+- **Finding 1 (approval/completion):** recorded the actual verdict rather than the
+  obsolete “no reviewer verdict” state. **Re-review pending; not resolved by the
+  author.** Latest corrected code needs per-unit `APPROVE` before Step 9, followed
+  by branch-wide review and owner sign-off. No PR opened, no merge performed.
+- **Finding 2 — `det_gram`, q101–q104:** replaced negative/unsquared options with
+  adjacent squared-magnitude slips. For `d = |det V| > 1`, wrong options are
+  `(d-1)^2`, `(d+1)^2`, `(d+2)^2`; the key is `d^2`. All four options are distinct,
+  positive integers and perfect squares, respecting the stronger integer-vector
+  Gram domain as well as nonnegativity. Stems and answers unchanged.
+- **Finding 3 — `det_unique_count`, q049–q052:** choose the three distractors from
+  `n,n-1,n-2,n-3`, excluding the key. Since `n >= 4` and there are at most two
+  singular candidates, this always supplies exactly three distinct wrong integers
+  in `[0,n]`. It cannot trigger the generic collision fallback or emit `n+1`.
+  Stems and answers unchanged.
+- **Finding 4 (tracker):** current authored totals are explicitly **240 templates /
+  1,964 questions**; approved progress remains **M01 only, 1/42 units DONE**.
+  M02 remains **41 templates / 188 questions**, pending correction re-review.
+- **Finding 5 — `det_factor_multiplicity`, q133–q136:** select the active exponent
+  first, and use the existing builder's `dedup_key` on that exponent. Final
+  `m = 4,3,1,5`, giving exact multiplicities **5,4,2,6**. Four distinct active
+  cases are now enforced, not merely hoped for from a different seed ordering.
+- **Persistent regression checks:** added
+  `scripts/generators/test_m02_domains.py` (within the generator allowlist).
+  It independently re-derives answers and checks distinct, domain-valid options
+  on all eight emitted Gram/count questions and 128 seeds per generator
+  (allowing explicit degenerate-draw rejections). It also requires the emitted
+  multiplicity questions to contain four distinct exponents. Two tests pass.
+- **Change isolation:** exactly **12** question objects changed relative to
+  `4b474f3`: q049–052, q101–104, q133–136. Only the four multiplicity solutions
+  change; the other 176 question objects and 184 solution objects remain identical.
+  No count, template registration, SPEC, manifest or test-total changes needed.
+- **Rendering:** captured all **12** corrected questions with full solutions in the
+  actual assisted-practice runner (0 page errors / KaTeX errors); visually inspected
+  a representative from each of the three corrected templates. Screenshots/tooling
+  remain outside the repository.
+- **Independent-review limitations preserved:** the supplied review did **not**
+  complete external-corpus C9/C10. The existing full-file survey and the author's
+  A8 run against all downloaded markdown/JSON/OCR references at `/tmp/pyq/` are
+  supplementary evidence, **not** a completed independent coverage/originality
+  verdict. Reviewer confirmation remains outstanding.
+
+**Correction verification (all rerun on final corrected code/data):**
+
+| Check | Actual result |
+|:--|:--|
+| Domain/variety regression | PASS — 2 tests; emitted cases plus 128 seeds per domain generator |
+| Independent data-only oracle | PASS — all 148 new keys across 37 templates; exactly one matching option |
+| `verify_bank.py --all` | PASS — 42 files, 1,964 questions, 0 failures |
+| `render_check.mjs` | PASS — 42 files, 1,964 questions, 0 failures |
+| `calibration_report.py --check` | PASS — in sync; no report regeneration needed |
+| `verify_corpus.py` | PASS — 400 questions, 109 figures, 42 units |
+| `verify_solutions_sympy.py` | PASS — 400/400; pre-existing official-paper interpretation notes unchanged |
+| `check_tokens_and_links.mjs` | PASS — 0 issues / copyrighted files |
+| `bump_version.mjs --check` | PASS — version/SW in sync |
+| `check_practice_matrix.mjs` | PASS — 15/15 |
+| `node --test tests/*.test.mjs` | PASS — 271 passed, 0 failed, 0 skipped |
+| A2 frozen baseline | PASS — 0 altered baseline M02 items; other 41 banks/solutions byte-identical |
+| A5 near-duplicates | PASS — none |
+| A7 LaTeX lint | PASS — clean |
+| A8 full local reference overlap (author QA) | No high-overlap items; independent C9/C10 still outstanding |
+| Scratch rebuild determinism | PASS — corrected `_data/` byte-identical after a clean scratch rebuild |
+| `git diff --check` | PASS |
+
+**Latest disposition:** author corrections complete; `CHANGES REQUIRED` review
+recorded; **Step 8 re-review pending** on this correction commit. Counts remain
+37 new templates × 4 questions, M02 188 questions, repository 1,964 questions.
+Do not infer `APPROVE` or mark DONE from the green author checks.

@@ -2477,18 +2477,18 @@
         {
           "stepNumber": 1,
           "title": "Separate the vanishing factors",
-          "bodyLatex": "$D(x)=(x-\\left(2\\right))\\,\\left(-5\\right)(x-\\left(2\\right))^{1}=\\left(-5\\right)(x-\\left(2\\right))^{2}$."
+          "bodyLatex": "$D(x)=(x-\\left(6\\right))\\,\\left(-5\\right)(x-\\left(6\\right))^{4}=\\left(-5\\right)(x-\\left(6\\right))^{5}$."
         },
         {
           "stepNumber": 2,
           "title": "Check exactness",
-          "bodyLatex": "Since $e=-5\\ne0$, the exact multiplicity is $2$."
+          "bodyLatex": "Since $e=-5\\ne0$, the exact multiplicity is $5$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: independently computed value = 2."
+        "note": "sympy: independently computed value = 5."
       }
     },
     "unlim-M02-q134": {
@@ -2497,18 +2497,18 @@
         {
           "stepNumber": 1,
           "title": "Separate the vanishing factors",
-          "bodyLatex": "$D(x)=(x-\\left(6\\right))\\,\\left(-1\\right)(x-\\left(6\\right))^{2}=\\left(-1\\right)(x-\\left(6\\right))^{3}$."
+          "bodyLatex": "$D(x)=(x-\\left(-4\\right))\\,\\left(6\\right)(x-\\left(-4\\right))^{3}=\\left(6\\right)(x-\\left(-4\\right))^{4}$."
         },
         {
           "stepNumber": 2,
           "title": "Check exactness",
-          "bodyLatex": "Since $e=-1\\ne0$, the exact multiplicity is $3$."
+          "bodyLatex": "Since $e=6\\ne0$, the exact multiplicity is $4$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: independently computed value = 3."
+        "note": "sympy: independently computed value = 4."
       }
     },
     "unlim-M02-q135": {
@@ -2517,12 +2517,12 @@
         {
           "stepNumber": 1,
           "title": "Separate the vanishing factors",
-          "bodyLatex": "$D(x)=(x-\\left(-4\\right))\\,\\left(1\\right)(x-\\left(-4\\right))^{1}=\\left(1\\right)(x-\\left(-4\\right))^{2}$."
+          "bodyLatex": "$D(x)=(x-\\left(5\\right))\\,\\left(-4\\right)(x-\\left(5\\right))^{1}=\\left(-4\\right)(x-\\left(5\\right))^{2}$."
         },
         {
           "stepNumber": 2,
           "title": "Check exactness",
-          "bodyLatex": "Since $e=1\\ne0$, the exact multiplicity is $2$."
+          "bodyLatex": "Since $e=-4\\ne0$, the exact multiplicity is $2$."
         }
       ],
       "verification": {
@@ -2537,18 +2537,18 @@
         {
           "stepNumber": 1,
           "title": "Separate the vanishing factors",
-          "bodyLatex": "$D(x)=(x-\\left(3\\right))\\,\\left(-5\\right)(x-\\left(3\\right))^{2}=\\left(-5\\right)(x-\\left(3\\right))^{3}$."
+          "bodyLatex": "$D(x)=(x-\\left(-1\\right))\\,\\left(1\\right)(x-\\left(-1\\right))^{5}=\\left(1\\right)(x-\\left(-1\\right))^{6}$."
         },
         {
           "stepNumber": 2,
           "title": "Check exactness",
-          "bodyLatex": "Since $e=-5\\ne0$, the exact multiplicity is $3$."
+          "bodyLatex": "Since $e=1\\ne0$, the exact multiplicity is $6$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: independently computed value = 3."
+        "note": "sympy: independently computed value = 6."
       }
     },
     "unlim-M02-q137": {

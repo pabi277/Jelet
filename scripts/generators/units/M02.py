@@ -242,6 +242,8 @@ class M02UniqueCount(BaseGenerator):
     def make(self, rng):
         n = rng.randint(4,12); a,b = rng.sample(list(range(1,n+4)),2)
         ans = sp.Integer(sum(t not in (a,b) for t in range(1,n+1)))
+        # All choices count members of the same n-element candidate set.
+        wrong = [sp.Integer(j) for j in (n, n-1, n-2, n-3) if j != ans]
         return _question(rng, ans,
             r"Let $A(t)=\begin{pmatrix}t-a&1&2\\0&t-b&1\\0&0&3\end{pmatrix}$. "
             + _params(a=a,b=b,n=n)
@@ -250,7 +252,7 @@ class M02UniqueCount(BaseGenerator):
             [("Use triangularity", f"$\\det A(t)=3(t-{a})(t-{b})$. The singular parameters are ${a},{b}$."),
              ("Count only parameters in the set", f"Of the ${n}$ allowed integers, "
               f"${n-int(ans)}$ are singular, leaving ${n}-{n-int(ans)}={ans}$.")],
-            [ans+1, ans-1, n+1])
+            wrong[:3])
 
 
 class M02HomogeneousRoot(BaseGenerator):
@@ -476,7 +478,7 @@ class M02Gram(BaseGenerator):
             r"For row vectors assembled into $V$, $G=VV^T$, hence $\det G=(\det V)^2$.",
             [("Evaluate the vector determinant", f"$\\det V=1+abc=1+{_p(a*b*c)}={latex_expr(V.det())}$."),
              ("Square", f"$\\det G={_p(V.det())}^2={latex_expr(ans)}$.")],
-            [V.det(), -ans, 1+a*a*b*b*c*c])
+            [(abs(V.det())-1)**2, (abs(V.det())+1)**2, (abs(V.det())+2)**2])
 
 
 class M02TrigRange(BaseGenerator):
@@ -610,11 +612,11 @@ class M02FactorMultiplicity(BaseGenerator):
     difficulty = "medium"; tags = ["determinants", "polynomial-factor"]
 
     def make(self,rng):
-        a,b,c,e=_ints(rng,4); m=sp.Integer(rng.randint(1,5)); x=sp.Symbol('x')
+        m=sp.Integer(rng.randint(1,5)); a,b,c,e=_ints(rng,4); x=sp.Symbol('x')
         A=sp.Matrix([[1,b,c],[1,b+x-a,c],[1,b,c+e*(x-a)**m]])
         multiplicity=sp.Integer(m+1)
         assert sp.expand(A.det()-e*(x-a)**(m+1))==0
-        return _question(rng,multiplicity,
+        question = _question(rng,multiplicity,
             r"For $D(x)=\det\begin{pmatrix}1&b&c\\1&b+x-a&c\\1&b&c+e(x-a)^m\end{pmatrix}$, "
             +_params(a=a,b=b,c=c,e=e,m=m)+r", find the exact multiplicity of the root $x=a$.",
             "Subtract the first row from the other two, then factor the resulting diagonal entries.",
@@ -622,6 +624,10 @@ class M02FactorMultiplicity(BaseGenerator):
               f"={_p(e)}(x-{_p(a)})^{{{m+1}}}$."),
              ("Check exactness", f"Since $e={latex_expr(e)}\\ne0$, the exact multiplicity is ${multiplicity}$.")],
             [m,m+2,m+3])
+        # Only m changes the multiplicity calculation. Do not spend the four
+        # slots on repeated exponents disguised by a shifted root or multiplier.
+        question["dedup_key"] = str(m)
+        return question
 
 
 class M02SkewShift(BaseGenerator):
