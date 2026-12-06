@@ -1113,7 +1113,7 @@ scope reasons, listed explicitly.
   template indices 20–41). Registry: 240 → **278 templates**; M03 bank:
   80 → **168 questions** (42 templates × 4, `maxTwelfths` 2016); repo:
   1,956 → **2,044 questions**.
-- **Tier 1 — PYQ-backed (17):**
+- **Tier 1 — PYQ-backed (18):**
   1. `complex_distance_between` — |z1−z2| (JEE coord-geo cluster, 51 items).
   2. `complex_principal_arg` — principal argument of a+bi with quadrant rules
      (JEE argument cluster 14 items; consistent with `_data/units/M03.json`).
@@ -1187,7 +1187,7 @@ scope reasons, listed explicitly.
 | A2 retention vs `f79718e` | PASS — 0 removed, the 80 wave-1 questions byte-identical except display `qNumber`; 88 new questions `q105–q192`; `qNumber` compacted 1–168 |
 | A2 other-unit isolation | PASS — the other 41 bank/solution pairs byte-identical to `f79718e` |
 | A3 deterministic scratch rebuild | PASS — `/tmp/a3-m03b` copy rebuilt; `_data/` byte-identical (`diff -rq` clean) |
-| A5 near-duplicates | PASS with note — 0 exact (stem, options) duplicates; cross-template token Jaccard ≤ 0.867 at the `complex_circle_distance`/`complex_circle_distance_max` sibling pair (shared scaffold, different questions: min \|z−A\|=\|D−r\|=30 vs max \|z−A\|=D+r=22, different parameters and answers — deliberate distinct types per the owner's no-cap directive) |
+| A5 near-duplicates | PASS with note — 0 exact (stem, options) duplicates; no accidental cross-template duplicates; the highest word-overlap pairs are deliberate sibling types sharing scaffold wording only (`complex_circle_distance`/`complex_circle_distance_max`: min \|z−A\|=\|D−r\| vs max \|z−A\|=D+r, different parameters and answers; `complex_modulus_sum_law`/`complex_quotient_modulus`; the pre-existing legacy `complex_multiply_real`/`complex_divide_real` scaffold pair). The exact numeric bound is tokenizer-dependent (≤0.867 author tokenizer vs 0.905 reviewer tokenizer) and is not load-bearing; the load-bearing facts are the 0 exact duplicates and pairwise-distinct options (independently confirmed by the reviewer) |
 | A7 LaTeX lint | PASS — stems/options/solutions balanced; the series stems use `\ldots` because the shared lint regex treats `\cdots` as a broken `\cdot`+letter macro |
 | SPEC re-derivation sweep | PASS — all 38 new SPECS re-derive the correct letter on ~7,000 fresh draws (200 seeds per template; 26 `complex_principal_arg` extraction failures were fixed by widening the `b` capture to surd forms, re-verified 300/300) |
 
@@ -1215,3 +1215,77 @@ pending**. The combined single-reply independent review now covers the M01
 normalization (`639ce9a..733a87d`) plus the full M03 expansion
 (`733a87d..HEAD`, both waves, 42 templates / 168 questions). No self-approval;
 not DONE; no merge authorization; M04 paused.
+
+#### Combined independent review — verdict (2026-12-06)
+
+- **Reviewer session:** independent (reviewer's own session branch
+  `arena/27ae4f77-jelet` at base `639ce9a`; the range was reviewed from a
+  detached worktree at `9bf37ea`; the reviewer modified nothing).
+- **Range reviewed:** `639ce9a..9bf37ea` — all six commits: M01 exact-four
+  normalization, both M03 waves, regression-test expectations, combined-review
+  prompt, record note.
+- **Gates re-run by the reviewer (actual output):** verify_bank 42 / 2,044 / 0;
+  render 2,044 / 0; calibration in sync; corpus 400 / 109 / 42; solutions
+  400/400; tokens 0 (610 files); bump in sync; node 271/0; exact-four suites
+  3 + 3 + 4 OK. Practice matrix returned **14/15** on the reviewer's run
+  (Finding 1 below; the author's own recorded runs were 15/15 — the failing
+  cell is draw-dependent).
+- **Audits reproduced by the reviewer:** A2 (only the M01/M03 bank+solution
+  pairs differ vs `639ce9a`; removed IDs exactly the authorized 24 + 24 surplus
+  slots, never reused; retained content byte-identical except `qNumber`), A3
+  (scratch rebuild `diff -rq` clean), A5 (0 exact (stem, options) duplicates),
+  A7 (clean for M01/M03; 50 pre-existing C05/C06 `\right`-without-`\left` hits
+  are baseline, byte-identical, out of scope).
+- **Math correctness:** the reviewer independently re-derived **all 152 new
+  M03 questions** (parameters parsed from the stems, recomputed with sympy,
+  including the ω-basis non-negative reduction, principal-value wrapping,
+  lattice enumeration, Apollonius/pure-imaginary radii, de Moivre, power sums,
+  π-multiple answers) — **152/152 keys correct**, exactly one matching option
+  each, distractors distinct; plus a hand check of one draw of each of the 38
+  templates and M01 spot-checks — all correct, no degenerate items.
+- **Originality/tiers:** the reviewer re-downloaded all 11 reference files
+  whole from Drive; every byte size and SHA-256 matches the table above;
+  8-gram shingle overlap of every new stem against all references (including
+  the 8.4 MB JEE mapped corpus) shows max 4 boilerplate shingles — no
+  transcription; the JEE corpus contains exactly 175 M03 items with the
+  claimed year distribution; all recorded tier-3 exclusions verified absent
+  from the templates.
+- **Verdict: M01 — APPROVE. M03 — APPROVE. Overall — APPROVE**
+  (findings 1–4 all MINOR, non-blocking).
+
+**Findings and author actions:**
+
+1. **MINOR — practice-matrix gate is draw-dependent; root cause pre-existing
+   and outside this diff.** Sweeping all 2,044 questions through the real
+   runner at 360×800 shows exactly 8 overflowing items, all E07 `opamp_facts`
+   (`unlimited-E07.json` q033–q040, seeds 13000–13700; a wide `\text{…}`
+   option ≈396 px that cannot wrap) — byte-identical to `639ce9a`; 0 of the
+   new M01/M03 questions overflow. The gate only inspects the first drawn
+   question of a random session, so the cell passes/fails by draw luck.
+   **Action:** flake acknowledged here (the "15/15" rows above are genuine
+   runs of a stochastic gate). **Follow-up raised (separate cycle,
+   owner-gated):** widen/wrap the E07 `opamp_facts` option rendering — the
+   E07 bank itself must stay byte-identical in this cycle.
+2. **MINOR — `docs/phases/phase-20/combined-review-prompt.md` sits outside the
+   phase-20 allowlist.** **Action:** owner-directed — on 2026-12-06 the owner
+   asked for the combined review prompt to be written out on the branch; the
+   standalone file is the deliverable of that request and is acknowledged here
+   as an authorized docs addition.
+3. **MINOR — wave-2 A5 similarity bound tokenizer-dependent.** **Action:**
+   the recorded claim was softened (see the wave-2 audit table above): the
+   load-bearing facts are 0 exact duplicates and pairwise-distinct options;
+   the numeric bound (0.867 author vs 0.905 reviewer tokenizer) is no longer
+   stated as a spec.
+4. **MINOR — all four shipped `complex_arg_quotient` draws key to letter D**
+   (`unlim-M03-q113`–`q116`). Keys verified correct; the generator is unbiased
+   over 100 consecutive seeds (24 A / 25 B / 22 C / 22 D), so 4×D on the
+   shipped seeds is chance (~0.4%). **Action:** recorded as an owner-decision
+   note — no reshuffle (it would change shipped seed traces) unless the owner
+   directs otherwise.
+
+Post-review commits are docs-only bookkeeping (this file + `units-tracker.md`);
+the APPROVE covers the reviewed code/bank content at `9bf37ea`.
+
+**Disposition:** M01 and M03 are **DONE** under the exact-four rule
+(2 / 42 units). Merge to `main` still requires explicit owner authorization
+(AGENTS §5.5). M04 not started.
