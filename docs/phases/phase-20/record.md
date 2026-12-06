@@ -335,6 +335,8 @@ PYQ overlap ≤ 26.7 %, and a clean merge-tree. Each finding and how it was reso
 
 #### M01 — pre-merge round 2 (2026-12-06, on branch `arena/210c4f6d-jelet`)
 
+- **Commit:** `059d1dd` (unit commit; this hash line was added in a docs-only follow-up)
+
 The second pre-merge review, of HEAD `0f46168`, returned **`CHANGES REQUIRED`**. It passed
 P3, C1–C5, and C8–C13: 9/9 gates; an independent SymPy check found 132/132 new keys correct
 with no second correct option; A8 against all 12 Drive PYQ files gave max 27.8 % overlap;
