@@ -327,6 +327,7 @@ diff -rq /tmp/review/_data ./_data && echo "DETERMINISM: PASS" || echo "DETERMIN
 
 ```bash
 cd /tmp/review
+export PATH=/path/to/sympy-venv/bin:$PATH JELET_PW_ROOT=/tmp/pptr   # node tests need BOTH (else calibration + browser tests fail/skip)
 echo "=== verify_bank ===";      python scripts/generators/verify_bank.py --all 2>&1 | tail -1
 echo "=== render_check ===";     node scripts/generators/render_check.mjs 2>&1 | tail -1
 echo "=== calibration ===";      python scripts/generators/calibration_report.py --check 2>&1 | tail -1
@@ -334,12 +335,14 @@ echo "=== verify_corpus ===";    python scripts/verify_corpus.py 2>&1 | tail -1
 echo "=== verify_solutions ==="; python scripts/verify_solutions_sympy.py 2>&1 | tail -1
 echo "=== tokens_links ===";     node scripts/check_tokens_and_links.mjs 2>&1 | tail -1
 echo "=== bump_version ===";     node scripts/bump_version.mjs --check 2>&1 | tail -1
-echo "=== practice matrix ===";  JELET_PW_ROOT=/tmp/pptr node scripts/generators/check_practice_matrix.mjs 2>&1 | tail -1
+echo "=== practice matrix ===";  node scripts/generators/check_practice_matrix.mjs 2>&1 | tail -1
 echo "=== node tests ===";       node --test tests/*.test.mjs 2>&1 | tail -4
 ```
 
 The practice matrix needs `npm i puppeteer-core @sparticuz/chromium` in `/tmp/pptr`. Use
-`tests/*.test.mjs`, not `tests/`: the directory form reports one synthetic failure.
+`tests/*.test.mjs`, not `tests/`: the directory form reports one synthetic failure. Expect
+`# fail 0` **and** `# skipped 0`. Skips mean the browser was not found, and must be
+reported as `NOT RUN`.
 
 ### A5 — Near-duplicates among new items
 
