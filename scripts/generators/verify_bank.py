@@ -305,6 +305,11 @@ def _m03_omega_form(k):
     return (0, 1, 0) if int(k) % 2 == 0 else (1, 0, 1)
 
 
+def _pi_wrap_spec(d):
+    """Wrap a sympy angle into the principal interval (-pi, pi]."""
+    return sp.simplify(d - 2 * sp.pi * sp.ceiling((d - sp.pi) / (2 * sp.pi)))
+
+
 SPECS = {
     # E07
     "inverting_gain": {
@@ -919,6 +924,114 @@ SPECS = {
     "complex_sqrt_part": {
         "params": {"a": r"\$a=(-?\d+)", "b": r"\$b=(-?\d+)"},
         "compute": lambda p: sp.sign(p["b"]) * sp.sqrt((sp.sqrt(p["a"] ** 2 + p["b"] ** 2) - p["a"]) / 2),
+    },
+    # Phase 20 M03 second wave (owner directive: no cap)
+    "complex_distance_between": {
+        "params": {"a": r"\$a=(-?\d+)", "b": r"\$b=(-?\d+)",
+                   "c": r"\$c=(-?\d+)", "d": r"\$d=(-?\d+)"},
+        "compute": lambda p: sp.sqrt((p["a"] - p["c"]) ** 2 + (p["b"] - p["d"]) ** 2),
+    },
+    "complex_principal_arg": {
+        "params": {"re": r"\$a=([^$]+)", "im": r"\$b=([^$]+)"},
+        "compute": lambda p: sp.atan2(p["im"], p["re"]),
+    },
+    "complex_arg_quotient": {
+        "params": {"re1": r"\$a=([^$]+)", "im1": r"\$b=([^$]+)",
+                   "re2": r"\$c=([^$]+)", "im2": r"\$d=([^$]+)"},
+        "compute": lambda p: _pi_wrap_spec(sp.atan2(p["im1"], p["re1"]) - sp.atan2(p["im2"], p["re2"])),
+    },
+    "complex_modulus_sum_law": {
+        "params": {"a": r"\$a=(-?\d+)", "b": r"\$b=(-?\d+)",
+                   "c": r"\$c=(-?\d+)", "d": r"\$d=(-?\d+)"},
+        "compute": lambda p: (p["a"] + p["c"]) ** 2 + (p["b"] + p["d"]) ** 2,
+    },
+    "complex_unit_circle_count": {
+        "params": {"n": r"\$n=(\d+)"},
+        "compute": lambda p: 2 * p["n"],
+    },
+    "complex_omega_product": {
+        "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)"},
+        "compute": lambda p: (p["a"] ** 2 + p["a"] + 1) * (p["b"] ** 2 + p["b"] + 1),
+    },
+    "complex_quotient_modulus": {
+        "params": {"a": r"\$a=(-?\d+)", "b": r"\$b=(-?\d+)",
+                   "c": r"\$c=(-?\d+)", "d": r"\$d=(-?\d+)"},
+        "compute": lambda p: sp.Rational(int(p["a"]) ** 2 + int(p["b"]) ** 2,
+                                         int(p["c"]) ** 2 + int(p["d"]) ** 2),
+    },
+    "complex_multiply_imag": {
+        "params": {"a": r"\$a=(-?\d+)", "b": r"\$b=(-?\d+)",
+                   "c": r"\$c=(-?\d+)", "d": r"\$d=(-?\d+)"},
+        "compute": lambda p: p["a"] * p["d"] + p["b"] * p["c"],
+    },
+    "complex_square_imag": {
+        "params": {"a": r"\$a=(-?\d+)", "b": r"\$b=(-?\d+)"},
+        "compute": lambda p: 2 * p["a"] * p["b"],
+    },
+    "complex_linear_z_conj": {
+        "params": {"p": r"\$p=(\d+)", "q": r"\$q=(\d+)",
+                   "c": r"\$c=(-?\d+)", "d": r"\$d=(-?\d+)"},
+        "compute": lambda p: (p["c"] / (p["p"] + p["q"])) ** 2 + (p["d"] / (p["p"] - p["q"])) ** 2,
+    },
+    "complex_line_distance": {
+        "params": {"x1": r"\$x_1=(-?\d+)", "y1": r"\$y_1=(-?\d+)",
+                   "x2": r"\$x_2=(-?\d+)", "y2": r"\$y_2=(-?\d+)",
+                   "u": r"\$u=(-?\d+)", "v": r"\$v=(-?\d+)"},
+        "compute": lambda p: sp.Abs((p["x2"] - p["x1"]) * (p["v"] - p["y1"])
+                                    - (p["y2"] - p["y1"]) * (p["u"] - p["x1"])) / \
+                   sp.sqrt((p["x2"] - p["x1"]) ** 2 + (p["y2"] - p["y1"]) ** 2),
+    },
+    "complex_roots_polygon_area": {
+        "params": {"n": r"\$n=(\d+)", "r": r"\$r=(\d+)"},
+        "compute": lambda p: sp.simplify(p["r"] ** 2 * p["n"] * sp.sin(2 * sp.pi / int(p["n"])) / 2),
+    },
+    "complex_solution_count": {
+        "params": {"n": r"\$n=(\d+)"},
+        "compute": lambda p: len(sp.solve(sp.Symbol("z") ** (int(p["n"]) + 1) - 1, sp.Symbol("z"))) + 1,
+    },
+    "complex_euler_cos_sum": {
+        "params": {"k": r"\$k=(\d+)", "n": r"\$n=(\d+)"},
+        "compute": lambda p: sp.simplify(2 * sp.cos(int(p["n"]) * sp.pi / int(p["k"]))),
+    },
+    "complex_power_modulus": {
+        "params": {"a": r"\$a=(-?\d+)", "b": r"\$b=(-?\d+)", "n": r"\$n=(\d+)"},
+        "compute": lambda p: sp.simplify(sp.sqrt(p["a"] ** 2 + p["b"] ** 2) ** p["n"]),
+    },
+    "complex_pure_real_param": {
+        "params": {"a": r"\$a=(\d+)", "c": r"\$c=(\d+)", "d": r"\$d=(\d+)"},
+        "compute": lambda p: -p["a"] * p["c"] / p["d"],
+    },
+    "complex_rotation_image": {
+        "params": {"a": r"\$a=(-?\d+)", "b": r"\$b=(-?\d+)",
+                   "c": r"\$c=(-?\d+)", "d": r"\$d=(-?\d+)"},
+        "compute": lambda p: p["c"] - p["b"] + p["d"],
+    },
+    "complex_i_series": {
+        "params": {"n": r"\$n=(\d+)"},
+        "compute": lambda p: sp.simplify(sp.Abs((1 - sp.I ** int(p["n"])) / (1 - sp.I))),
+    },
+    "complex_circle_distance_max": {
+        "params": {"a": r"\$a=(-?\d+)", "b": r"\$b=(-?\d+)", "c": r"\$c=(-?\d+)",
+                   "d": r"\$d=(-?\d+)", "r": r"\$r=(\d+)"},
+        "compute": lambda p: sp.sqrt((p["a"] - p["c"]) ** 2 + (p["b"] - p["d"]) ** 2) + p["r"],
+    },
+    "complex_triangle_area_general": {
+        "params": {"x1": r"\$x_1=(-?\d+)", "y1": r"\$y_1=(-?\d+)",
+                   "x2": r"\$x_2=(-?\d+)", "y2": r"\$y_2=(-?\d+)",
+                   "x3": r"\$x_3=(-?\d+)", "y3": r"\$y_3=(-?\d+)"},
+        "compute": lambda p: sp.Abs((p["x2"] - p["x1"]) * (p["y3"] - p["y1"])
+                                    - (p["y2"] - p["y1"]) * (p["x3"] - p["x1"])) / 2,
+    },
+    "complex_collinear_param": {
+        "params": {"x1": r"\$x_1=(-?\d+)", "y1": r"\$y_1=(-?\d+)",
+                   "x2": r"\$x_2=(-?\d+)", "y2": r"\$y_2=(-?\d+)",
+                   "x3": r"\$x_3=(-?\d+)"},
+        "compute": lambda p: p["y1"] + (p["y2"] - p["y1"]) * (p["x3"] - p["x1"]) / (p["x2"] - p["x1"]),
+    },
+    "complex_amp_power_ratio": {
+        "params": {"m": r"\$m=(\d+)", "n": r"\$n=(\d+)"},
+        "compute": lambda p: (lambda r_: sp.simplify(r_ * sp.pi / 4) if r_ <= 4
+                              else sp.simplify((r_ - 8) * sp.pi / 4))((int(p["m"]) + int(p["n"])) % 8),
     },
     # M04
     "coord_distance": {

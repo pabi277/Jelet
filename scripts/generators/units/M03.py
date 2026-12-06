@@ -815,3 +815,878 @@ class M03SqrtPart(BaseGenerator):
                 "verification_note": f"sympy: sqrt(a+bi) principal branch, Im = sign(b)*sqrt((m-a)/2) = {ans}.",
             },
         }
+
+
+# --------------------------------------------------------------------------- #
+# Phase 20 — second expansion wave (owner directive 2026-12-06: no cap; every
+# family that can be verified as a real-valued Cat-I question is authored).
+# 22 further templates; several previously excluded tier-3 clusters were
+# redesigned into Cat-I value/count questions and are now included.
+# --------------------------------------------------------------------------- #
+def _pi_wrap(d):
+    """Wrap a sympy angle into the principal interval (-pi, pi]."""
+    return sp.simplify(d - 2 * sp.pi * sp.ceiling((d - sp.pi) / (2 * sp.pi)))
+
+
+def _arg_entries():
+    """(coords, argument) pool with single-token components (ints or sqrt{k})."""
+    s3 = sp.sqrt(3)
+    entries = []
+    for k in (1, 2, 3):
+        entries += [((sp.Integer(k), sp.Integer(k)), sp.pi / 4),
+                    ((sp.Integer(k), -sp.Integer(k)), -sp.pi / 4),
+                    ((-sp.Integer(k), sp.Integer(k)), 3 * sp.pi / 4),
+                    ((-sp.Integer(k), -sp.Integer(k)), -3 * sp.pi / 4),
+                    ((sp.Integer(0), sp.Integer(k)), sp.pi / 2),
+                    ((sp.Integer(0), -sp.Integer(k)), -sp.pi / 2),
+                    ((-sp.Integer(k), sp.Integer(0)), sp.pi)]
+    entries += [((s3, sp.Integer(1)), sp.pi / 6), ((s3, sp.Integer(-1)), -sp.pi / 6),
+                ((-s3, sp.Integer(1)), 5 * sp.pi / 6), ((-s3, sp.Integer(-1)), -5 * sp.pi / 6),
+                ((sp.Integer(1), s3), sp.pi / 3), ((sp.Integer(1), -s3), -sp.pi / 3),
+                ((sp.Integer(-1), s3), 2 * sp.pi / 3), ((sp.Integer(-1), -s3), -2 * sp.pi / 3)]
+    return entries
+
+
+def _coord_latex(v):
+    """Stem fragment for a component that may be sqrt(3) or an integer."""
+    return latex_expr(v)
+
+
+class M03DistanceBetween(BaseGenerator):
+    """Tier 1 (JEE coord-geo cluster): distance |z1 - z2| on the Argand plane."""
+    unit_id = "M03"; subject_id = "MATH"; template = "complex_distance_between"
+    difficulty = "easy"; tags = ["complex-numbers", "modulus"]
+
+    def make(self, rng: SeededRNG):
+        p, q, h = rng.choice(_TRIPS)
+        s1 = sp.Integer(rng.choice([1, -1])); s2 = sp.Integer(rng.choice([1, -1]))
+        c = sp.Integer(rng.randint(-3, 3)); d = sp.Integer(rng.randint(-3, 3))
+        a = c + s1 * sp.Integer(p); b = d + s2 * sp.Integer(q)
+        ans = sp.Integer(h)
+        slips = _dw(ans, [sp.Integer(p), sp.Integer(q), sp.Integer(p + q), ans - 1],
+                    positive=True)
+        values = [ans] + slips
+        options, correct = build_options(rng, values, [0])
+        return {
+            "stem": (
+                f"If $z_1=a+bi$ and $z_2=c+di$ ($i=\\sqrt{{-1}}$), where $a={a}$, "
+                f"$b={b}$, $c={c}$ and $d={d}$, then $|z_1-z_2|$ is equal to"
+            ),
+            "options": options,
+            "correct_letters": correct,
+            "solution": {
+                "conceptSummary": "$|z_1-z_2|$ is the distance between the points $(a,b)$ and $(c,d)$: $\\sqrt{(a-c)^2+(b-d)^2}$.",
+                "steps": [
+                    {"stepNumber": 1, "title": "Differences",
+                     "bodyLatex": f"$a-c={latex_expr(a-c)}$, $b-d={latex_expr(b-d)}$."},
+                    {"stepNumber": 2, "title": "Distance",
+                     "bodyLatex": f"$|z_1-z_2|=\\sqrt{{(a-c)^2+(b-d)^2}}=\\sqrt{{{latex_expr((a-c)**2)}+{latex_expr((b-d)**2)}}}={latex_expr(ans)}$."},
+                ],
+                "verification_note": f"sympy: |z1-z2| = sqrt((a-c)^2+(b-d)^2) = {ans}.",
+            },
+        }
+
+
+class M03PrincipalArg(BaseGenerator):
+    """Tier 1 (JEE argument cluster): principal argument of a+bi, quadrant rules."""
+    unit_id = "M03"; subject_id = "MATH"; template = "complex_principal_arg"
+    difficulty = "easy"; tags = ["complex-numbers", "argument"]
+
+    def make(self, rng: SeededRNG):
+        (a, b), ang = rng.choice(_arg_entries())
+        pool = sorted({e[1] for e in _arg_entries()} - {ang}, key=lambda v: v.evalf())
+        wrong = rng.sample(pool, 3)
+        ans = ang
+        values = [ans] + wrong
+        options, correct = build_options(rng, values, [0])
+        return {
+            "stem": (
+                f"The principal argument of $z=a+bi$ ($i=\\sqrt{{-1}}$), where "
+                f"$a={_coord_latex(a)}$ and $b={_coord_latex(b)}$, is"
+            ),
+            "options": options,
+            "correct_letters": correct,
+            "solution": {
+                "conceptSummary": "$\\arg z=\\tan^{-1}(b/a)$ adjusted by quadrant; the principal value lies in $(-\\pi,\\pi]$.",
+                "steps": [
+                    {"stepNumber": 1, "title": "Locate the quadrant",
+                     "bodyLatex": f"The point $({_coord_latex(a)},{b})$ lies in quadrant {1 if a>0 and b>0 else 2 if a<0 and b>0 else 3 if a<0 and b<0 else 4}, so $\\arg z=\\tan^{{-1}}\\dfrac{{b}}{{a}}$ adjusted by the quadrant rule."},
+                    {"stepNumber": 2, "title": "Principal argument",
+                     "bodyLatex": f"$\\arg z={latex_expr(ans)}$."},
+                ],
+                "verification_note": f"sympy: arg = atan2(b,a) = {ans}.",
+            },
+            "dedup_key": str(ans),
+        }
+
+
+class M03ArgQuotient(BaseGenerator):
+    """Tier 1 (JEE argument cluster): principal argument of z1/z2."""
+    unit_id = "M03"; subject_id = "MATH"; template = "complex_arg_quotient"
+    difficulty = "medium"; tags = ["complex-numbers", "argument"]
+
+    def make(self, rng: SeededRNG):
+        entries = _arg_entries()
+        e1, e2 = rng.sample(entries, 2)
+        (a, b), ang1 = e1
+        (c, d), ang2 = e2
+        if sp.simplify(ang1 - ang2) == 0:
+            raise AssertionError("same arguments")
+        ans = _pi_wrap(ang1 - ang2)
+        pool = sorted({sp.pi / 4, -sp.pi / 4, sp.pi / 2, -sp.pi / 2, 3 * sp.pi / 4,
+                       -3 * sp.pi / 4, sp.pi / 6, -sp.pi / 6, sp.pi / 3, -sp.pi / 3,
+                       2 * sp.pi / 3, -2 * sp.pi / 3, 5 * sp.pi / 6, -5 * sp.pi / 6,
+                       sp.pi} - {ans}, key=lambda v: v.evalf())
+        wrong = rng.sample(pool, 3)
+        values = [ans] + wrong
+        options, correct = build_options(rng, values, [0])
+        return {
+            "stem": (
+                f"If $z_1=a+bi$ and $z_2=c+di$ ($i=\\sqrt{{-1}}$), where $a={_coord_latex(a)}$, "
+                f"$b={_coord_latex(b)}$, $c={_coord_latex(c)}$ and $d={_coord_latex(d)}$, "
+                f"then the principal argument of $\\dfrac{{z_1}}{{z_2}}$ is"
+            ),
+            "options": options,
+            "correct_letters": correct,
+            "solution": {
+                "conceptSummary": "$\\arg(z_1/z_2)=\\arg z_1-\\arg z_2$, wrapped into $(-\\pi,\\pi]$.",
+                "steps": [
+                    {"stepNumber": 1, "title": "Arguments of the factors",
+                     "bodyLatex": f"$\\arg z_1={latex_expr(ang1)}$ and $\\arg z_2={latex_expr(ang2)}$."},
+                    {"stepNumber": 2, "title": "Subtract and wrap",
+                     "bodyLatex": f"$\\arg\\dfrac{{z_1}}{{z_2}}={latex_expr(ang1)}-{latex_expr(ang2)}={latex_expr(_pi_wrap(ang1-ang2))}$ (principal value)."},
+                ],
+                "verification_note": f"sympy: atan2(b,a)-atan2(d,c) wrapped to (-pi,pi] = {ans}.",
+            },
+            "dedup_key": f"{ang1}|{ang2}|{a}|{c}",
+        }
+
+
+class M03ModulusSumLaw(BaseGenerator):
+    """Tier 1 (WBJEE 2018 Q48 perpendicular-moduli family): |z1+z2|^2."""
+    unit_id = "M03"; subject_id = "MATH"; template = "complex_modulus_sum_law"
+    difficulty = "medium"; tags = ["complex-numbers", "modulus"]
+
+    def make(self, rng: SeededRNG):
+        a, b, h = rng.choice(_TRIPS)
+        k = sp.Integer(rng.choice([1, 2, 3]))
+        c = k * sp.Integer(b); d = -k * sp.Integer(a)
+        if c == 0 and d == 0:
+            raise AssertionError("degenerate z2")
+        ans = sp.expand((a + c) ** 2 + (b + d) ** 2)
+        slips = _dw(ans, [sp.Integer(h ** 2), sp.Integer(h ** 2 * k),
+                          sp.Integer(h ** 2 * (1 + k) ** 2)], positive=True)
+        values = [ans] + slips
+        options, correct = build_options(rng, values, [0])
+        return {
+            "stem": (
+                f"If $z_1=a+bi$ and $z_2=c+di$ ($i=\\sqrt{{-1}}$), where $a={a}$, "
+                f"$b={b}$, $c={c}$ and $d={d}$, then $|z_1+z_2|^{{2}}$ is equal to"
+            ),
+            "options": options,
+            "correct_letters": correct,
+            "solution": {
+                "conceptSummary": "$z_1\\bar z_2$ is purely imaginary here, so $z_1\\perp z_2$ and $|z_1+z_2|^2=|z_1|^2+|z_2|^2$; adding the coordinates directly gives the same result.",
+                "steps": [
+                    {"stepNumber": 1, "title": "Add the numbers",
+                     "bodyLatex": f"$z_1+z_2=(a+c)+(b+d)i=({latex_expr(a+c)})+({latex_expr(b+d)})i$."},
+                    {"stepNumber": 2, "title": "Square modulus",
+                     "bodyLatex": f"$|z_1+z_2|^2=(a+c)^2+(b+d)^2={latex_expr(ans)}$."},
+                ],
+                "verification_note": f"sympy: (a+c)^2+(b+d)^2 = {ans}.",
+            },
+            "dedup_key": f"{a}|{b}|{k}",
+        }
+
+
+class M03UnitCircleCount(BaseGenerator):
+    """Tier 1 (WBJEE 2020 Q40): # of z on |z|=1 with Im(z^n)=0."""
+    unit_id = "M03"; subject_id = "MATH"; template = "complex_unit_circle_count"
+    difficulty = "medium"; tags = ["complex-numbers", "roots-of-unity"]
+
+    def make(self, rng: SeededRNG):
+        n = sp.Integer(rng.choice([3, 4, 5, 6]))
+        ans = 2 * n
+        slips = _dw(ans, [n, n + 1, 2 * n - 2, 4 * n], positive=True)
+        values = [ans] + slips
+        options, correct = build_options(rng, values, [0])
+        return {
+            "stem": (
+                f"The number of complex numbers $z$ such that $|z|=1$ and "
+                f"$\\operatorname{{Im}}\\left(z^{{n}}\\right)=0$, where $n={n}$, is"
+            ),
+            "options": options,
+            "correct_letters": correct,
+            "solution": {
+                "conceptSummary": "$|z|=1$ with $z^n$ real forces $z^n=\\pm1$; each equation has $n$ distinct solutions on the unit circle and the two sets are disjoint.",
+                "steps": [
+                    {"stepNumber": 1, "title": "Reduce to roots of unity",
+                     "bodyLatex": f"$z^{{n}}$ real with $|z|=1$ means $z^{{n}}=\\pm1$; $z^{{n}}=1$ gives $n$ solutions and $z^{{n}}=-1$ gives $n$ more, all distinct."},
+                    {"stepNumber": 2, "title": "Count",
+                     "bodyLatex": f"Total $=2n={2 * int(n)}$."},
+                ],
+                "verification_note": f"sympy: 2n = {ans} solutions (n-th roots of 1 and of -1).",
+            },
+            "dedup_key": str(n),
+        }
+
+
+class M03OmegaProduct(BaseGenerator):
+    """Tier 1 (JEE/WBJEE cube-unity cluster): (a-w)(a-w^2)(b-w)(b-w^2)."""
+    unit_id = "M03"; subject_id = "MATH"; template = "complex_omega_product"
+    difficulty = "medium"; tags = ["complex-numbers", "roots-of-unity"]
+
+    def make(self, rng: SeededRNG):
+        a, b = rng.sample([1, 2, 3, 4, 5], 2)
+        ans = sp.expand((a ** 2 + a + 1) * (b ** 2 + b + 1))
+        slips = _dw(ans, [sp.Integer(a ** 2 + a + 1), sp.Integer(b ** 2 + b + 1),
+                          sp.Integer((a + b) ** 2 + a + b + 1), ans - 1])
+        values = [ans] + slips
+        options, correct = build_options(rng, values, [0])
+        return {
+            "stem": (
+                f"If $\\omega\\neq1$ is a cube root of unity, then the value of "
+                f"$(a-\\omega)(a-\\omega^{{2}})(b-\\omega)(b-\\omega^{{2}})$, where "
+                f"$a={a}$ and $b={b}$, is"
+            ),
+            "options": options,
+            "correct_letters": correct,
+            "solution": {
+                "conceptSummary": "$(t-\\omega)(t-\\omega^2)=t^2-t(\\omega+\\omega^2)+\\omega^3=t^2+t+1$ since $\\omega+\\omega^2=-1$ and $\\omega^3=1$.",
+                "steps": [
+                    {"stepNumber": 1, "title": "Evaluate one pair",
+                     "bodyLatex": f"$(t-\\omega)(t-\\omega^2)=t^2+t+1$; with $t={a}$: ${a ** 2 + a + 1}$, and with $t={b}$: ${b ** 2 + b + 1}$."},
+                    {"stepNumber": 2, "title": "Multiply",
+                     "bodyLatex": f"$({a ** 2 + a + 1})({b ** 2 + b + 1})={latex_expr(ans)}$."},
+                ],
+                "verification_note": f"sympy: (a^2+a+1)(b^2+b+1) = {ans}.",
+            },
+            "dedup_key": str(frozenset((a, b))),
+        }
+
+
+class M03QuotientModulus(BaseGenerator):
+    """Tier 1 (JEE modulus cluster): |(a+bi)/(c+di)|^2 via |z1/z2|=|z1|/|z2|."""
+    unit_id = "M03"; subject_id = "MATH"; template = "complex_quotient_modulus"
+    difficulty = "easy"; tags = ["complex-numbers", "modulus"]
+
+    def make(self, rng: SeededRNG):
+        p1, q1, h1 = rng.choice(_TRIPS)
+        p2, q2, h2 = rng.choice(_TRIPS)
+        if h1 <= h2:
+            raise AssertionError("denominator too large")
+        s1 = sp.Integer(rng.choice([1, -1])); s2 = sp.Integer(rng.choice([1, -1]))
+        t1 = sp.Integer(rng.choice([1, -1])); t2 = sp.Integer(rng.choice([1, -1]))
+        a, b = s1 * sp.Integer(p1), s2 * sp.Integer(q1)
+        c, d = t1 * sp.Integer(p2), t2 * sp.Integer(q2)
+        ans = sp.Rational(h1 ** 2, h2 ** 2)
+        slips = _dw(ans, [sp.Rational(h2 ** 2, h1 ** 2), sp.Rational((h1 + 1) ** 2, h2 ** 2),
+                          sp.Rational(h1 ** 2, (h2 + 1) ** 2), sp.Rational(h1, h2)],
+                    positive=True)
+        values = [ans] + slips
+        options, correct = build_options(rng, values, [0])
+        return {
+            "stem": (
+                f"If $z_1=a+bi$ and $z_2=c+di$ ($i=\\sqrt{{-1}}$), where $a={a}$, "
+                f"$b={b}$, $c={c}$ and $d={d}$, then $\\left|\\dfrac{{z_1}}{{z_2}}\\right|^{{2}}$ "
+                f"is equal to"
+            ),
+            "options": options,
+            "correct_letters": correct,
+            "solution": {
+                "conceptSummary": "$\\left|\\dfrac{z_1}{z_2}\\right|^2=\\dfrac{|z_1|^2}{|z_2|^2}=\\dfrac{a^2+b^2}{c^2+d^2}$.",
+                "steps": [
+                    {"stepNumber": 1, "title": "Squared moduli",
+                     "bodyLatex": f"$|z_1|^2={latex_expr(a**2+b**2)}$ and $|z_2|^2={latex_expr(c**2+d**2)}$."},
+                    {"stepNumber": 2, "title": "Divide",
+                     "bodyLatex": f"$\\left|\\dfrac{{z_1}}{{z_2}}\\right|^2=\\dfrac{{{latex_expr(a**2+b**2)}}}{{{latex_expr(c**2+d**2)}}}={latex_expr(ans)}$."},
+                ],
+                "verification_note": f"sympy: (a^2+b^2)/(c^2+d^2) = {ans}.",
+            },
+            "dedup_key": f"{h1}|{h2}|{p1}|{p2}",
+        }
+
+
+class M03MultiplyImag(BaseGenerator):
+    """Tier 1 (JEE algebra cluster): Im(z1 z2) = ad + bc."""
+    unit_id = "M03"; subject_id = "MATH"; template = "complex_multiply_imag"
+    difficulty = "easy"; tags = ["complex-numbers", "algebra"]
+
+    def make(self, rng: SeededRNG):
+        a = sp.Integer(rng.randint(-5, 5)); b = sp.Integer(rng.randint(-5, 5))
+        c = sp.Integer(rng.randint(-5, 5)); d = sp.Integer(rng.randint(-5, 5))
+        if (a, b) == (0, 0) or (c, d) == (0, 0) or a * d + b * c == 0:
+            raise AssertionError("degenerate draw")
+        ans = sp.expand(a * d + b * c)
+        slips = _dw(ans, [sp.expand(a * c - b * d), sp.expand(a * d - b * c),
+                          ans - 1, ans + 1])
+        values = [ans] + slips
+        options, correct = build_options(rng, values, [0])
+        return {
+            "stem": (
+                f"If $z_1=a+bi$ and $z_2=c+di$ ($i=\\sqrt{{-1}}$), where $a={a}$, "
+                f"$b={b}$, $c={c}$ and $d={d}$, then $\\operatorname{{Im}}\\left(z_1z_2\\right)$ "
+                f"is equal to"
+            ),
+            "options": options,
+            "correct_letters": correct,
+            "solution": {
+                "conceptSummary": "$(a+bi)(c+di)=(ac-bd)+(ad+bc)i$, so $\\operatorname{Im}(z_1z_2)=ad+bc$.",
+                "steps": [
+                    {"stepNumber": 1, "title": "Expand the product",
+                     "bodyLatex": f"$z_1z_2=({latex_expr(a*c-b*d)})+({latex_expr(a*d+b*c)})i$."},
+                    {"stepNumber": 2, "title": "Read the imaginary part",
+                     "bodyLatex": f"$\\operatorname{{Im}}(z_1z_2)=ad+bc={latex_expr(ans)}$."},
+                ],
+                "verification_note": f"sympy: Im((a+bi)(c+di)) = ad+bc = {ans}.",
+            },
+            "dedup_key": f"{a}|{b}|{c}|{d}",
+        }
+
+
+class M03SquareImag(BaseGenerator):
+    """Tier 1 (JEE algebra cluster): Im(z^2) = 2ab."""
+    unit_id = "M03"; subject_id = "MATH"; template = "complex_square_imag"
+    difficulty = "easy"; tags = ["complex-numbers", "algebra"]
+
+    def make(self, rng: SeededRNG):
+        a = sp.Integer(rng.choice([-6, -5, -4, -3, -2, 2, 3, 4, 5, 6]))
+        b = sp.Integer(rng.choice([-6, -5, -4, -3, -2, 2, 3, 4, 5, 6]))
+        ans = sp.expand(2 * a * b)
+        slips = _dw(ans, [sp.expand(a ** 2 - b ** 2), -ans, sp.Integer(a * b), ans - 1])
+        values = [ans] + slips
+        options, correct = build_options(rng, values, [0])
+        return {
+            "stem": (
+                f"If $z=a+bi$ ($i=\\sqrt{{-1}}$) with $a={a}$ and $b={b}$, then "
+                f"$\\operatorname{{Im}}\\left(z^{{2}}\\right)$ is equal to"
+            ),
+            "options": options,
+            "correct_letters": correct,
+            "solution": {
+                "conceptSummary": "$z^2=(a^2-b^2)+2abi$, so $\\operatorname{Im}(z^2)=2ab$.",
+                "steps": [
+                    {"stepNumber": 1, "title": "Square",
+                     "bodyLatex": f"$z^2=({latex_expr(a**2-b**2)})+({latex_expr(2*a*b)})i$."},
+                    {"stepNumber": 2, "title": "Imaginary part",
+                     "bodyLatex": f"$\\operatorname{{Im}}(z^2)=2ab={latex_expr(ans)}$."},
+                ],
+                "verification_note": f"sympy: Im((a+bi)^2) = 2ab = {ans}.",
+            },
+            "dedup_key": str(sorted((int(a), int(b)))),
+        }
+
+
+class M03LinearZConj(BaseGenerator):
+    """Tier 1 (JEE conjugate-equation cluster): pz + q*conj(z) = c + di, find |z|^2."""
+    unit_id = "M03"; subject_id = "MATH"; template = "complex_linear_z_conj"
+    difficulty = "hard"; tags = ["complex-numbers", "conjugate"]
+
+    def make(self, rng: SeededRNG):
+        p_ = sp.Integer(rng.choice([1, 2, 3]))
+        q_ = sp.Integer(rng.choice([1, 2, 3]))
+        if p_ == q_:
+            raise AssertionError("p == q")
+        x = sp.Integer(rng.randint(1, 4)); y = sp.Integer(rng.randint(1, 4))
+        c = sp.expand(x * (p_ + q_)); d = sp.expand(y * (p_ - q_))
+        if d == 0:
+            raise AssertionError("zero imaginary part")
+        ans = sp.expand(x ** 2 + y ** 2)
+        slips = _dw(ans, [sp.Integer((x + y) ** 2), sp.expand(x ** 2 - y ** 2),
+                          2 * ans, ans - 1], positive=True)
+        values = [ans] + slips
+        options, correct = build_options(rng, values, [0])
+        return {
+            "stem": (
+                f"If $z$ is a complex number ($i=\\sqrt{{-1}}$) satisfying "
+                f"$pz+q\\bar{{z}}=c+di$ with real constants $p={p_}$, $q={q_}$, "
+                f"$c={c}$ and $d={d}$, then $|z|^{{2}}$ is equal to"
+            ),
+            "options": options,
+            "correct_letters": correct,
+            "solution": {
+                "conceptSummary": "Writing $z=x+iy$: $pz+q\\bar z=(p+q)x+i(p-q)y$, so $x=\\dfrac{c}{p+q}$, $y=\\dfrac{d}{p-q}$.",
+                "steps": [
+                    {"stepNumber": 1, "title": "Split into components",
+                     "bodyLatex": f"$(p+q)x=c$ and $(p-q)y=d$ give $x=\\dfrac{{{c}}}{{{p_ + q_}}}={latex_expr(x)}$, $y=\\dfrac{{{d}}}{{{p_ - q_}}}={latex_expr(y)}$."},
+                    {"stepNumber": 2, "title": "Squared modulus",
+                     "bodyLatex": f"$|z|^2=x^2+y^2={latex_expr(ans)}$."},
+                ],
+                "verification_note": f"sympy: (c/(p+q))^2+(d/(p-q))^2 = {ans}.",
+            },
+            "dedup_key": f"{p_}|{q_}|{x}|{y}",
+        }
+
+
+class M03LineDistance(BaseGenerator):
+    """Tier 1 (JEE coord-geo cluster): least |z-p| for z on the line z1z2."""
+    unit_id = "M03"; subject_id = "MATH"; template = "complex_line_distance"
+    difficulty = "hard"; tags = ["complex-numbers", "loci"]
+
+    def make(self, rng: SeededRNG):
+        dx, dy, L = rng.choice(_TRIPS)
+        m = sp.Integer(rng.choice([1, 2, 3, 4]))
+        g = sp.gcd(int(dx), int(dy))
+        N = int(L) * int(m)
+        # solve dx*v - dy*u = N over the integers via an extended-gcd identity
+        A, B = sp.extended_euclid(int(dx), int(dy)) if hasattr(sp, "extended_euclid") else (None, None)
+        if A is None:
+            def egcd(a_, b_):
+                if b_ == 0:
+                    return (1, 0)
+                q_, r_ = divmod(a_, b_)
+                A_, B_ = egcd(b_, r_)
+                return (B_, A_ - q_ * B_)
+            A, B = egcd(int(dx), int(dy))
+        u0 = -B * N // g
+        v0 = A * N // g
+        t = sp.Integer(rng.randint(-3, 3))
+        u = sp.Integer(u0 + t * int(dx) // g)
+        v = sp.Integer(v0 + t * int(dy) // g)
+        if sp.simplify(sp.Integer(dx) * v - sp.Integer(dy) * u) != N:
+            raise AssertionError("egcd construction failed")
+        ans = m
+        slips = _dw(ans, [ans + 1, ans - 1 if ans > 1 else ans + 3, ans + 2,
+                          sp.Integer(int(L) - int(m))], positive=True)
+        values = [ans] + slips
+        options, correct = build_options(rng, values, [0])
+        return {
+            "stem": (
+                f"For $z=x+iy$ ($i=\\sqrt{{-1}}$) lying on the line through "
+                f"$z_1=x_1+y_1i$ and $z_2=x_2+y_2i$, the least value of $|z-p|$, where "
+                f"$p=u+vi$, is: $x_1=0$, $y_1=0$, $x_2={dx}$, $y_2={dy}$, $u={u}$, $v={v}$"
+            ),
+            "options": options,
+            "correct_letters": correct,
+            "solution": {
+                "conceptSummary": "The least distance from $p$ to the line equals $\\dfrac{|(x_2-x_1)(v-y_1)-(y_2-y_1)(u-x_1)|}{|z_2-z_1|}$ (cross-product over base length).",
+                "steps": [
+                    {"stepNumber": 1, "title": "Cross product with the direction",
+                     "bodyLatex": f"$|(x_2-x_1)(v-y_1)-(y_2-y_1)(u-x_1)|=|{dx}\\\\cdot{v}-{dy}\\\\cdot{u}|={latex_expr(sp.Integer(dx) * v - sp.Integer(dy) * u)}$."},
+                    {"stepNumber": 2, "title": "Divide by the base length",
+                     "bodyLatex": f"$|z_2-z_1|=\\sqrt{{{latex_expr(dx**2)}+{latex_expr(dy**2)}}}={latex_expr(L)}$, so the least distance is $\\dfrac{{{latex_expr(sp.Integer(dx) * v - sp.Integer(dy) * u)}}}{{{latex_expr(L)}}}={latex_expr(ans)}$."},
+                ],
+                "verification_note": f"sympy: |cross|/|z2-z1| = {ans}.",
+            },
+            "dedup_key": f"{dx}|{dy}|{m}|{t}",
+        }
+
+
+class M03RootsPolygonArea(BaseGenerator):
+    """Tier 1 (WBJEE 2025 Q53 family): area of the n-gon formed by z^n = r^n."""
+    unit_id = "M03"; subject_id = "MATH"; template = "complex_roots_polygon_area"
+    difficulty = "medium"; tags = ["complex-numbers", "roots-of-unity"]
+
+    def make(self, rng: SeededRNG):
+        n = sp.Integer(rng.choice([3, 4, 6]))
+        r = sp.Integer(rng.choice([1, 2, 3]))
+        base = sp.simplify(n * sp.sin(2 * sp.pi / int(n)) / 2)
+        ans = sp.simplify(r ** 2 * base)
+        others = [sp.simplify(rr ** 2 * sp.simplify(nn * sp.sin(2 * sp.pi / int(nn)) / 2))
+                  for nn, rr in ((3, 1), (4, 1), (6, 1)) if nn != int(n)]
+        slips = _dw(ans, others + [sp.simplify(r * base), sp.simplify(r ** 2 * base / 2)],
+                    positive=True)
+        values = [ans] + slips
+        options, correct = build_options(rng, values, [0])
+        return {
+            "stem": (
+                f"The solutions of $z^{{n}}=r^{{n}}$ ($r>0$) form a regular polygon of "
+                f"$n$ sides inscribed in the circle $|z|=r$. Its area, for $n={n}$ and "
+                f"$r={r}$, is"
+            ),
+            "options": options,
+            "correct_letters": correct,
+            "solution": {
+                "conceptSummary": "A regular $n$-gon inscribed in a circle of radius $r$ has area $\\dfrac{n}{2}r^2\\sin\\dfrac{2\\pi}{n}$.",
+                "steps": [
+                    {"stepNumber": 1, "title": "Area formula",
+                     "bodyLatex": f"$\\dfrac{{n}}{{2}}r^2\\sin\\dfrac{{2\\pi}}{{n}}=\\dfrac{{{n}}}{{2}}\\\\cdot{latex_expr(r**2)}\\\\cdot\\sin\\dfrac{{2\\pi}}{{{n}}}$."},
+                    {"stepNumber": 2, "title": "Evaluate",
+                     "bodyLatex": f"$={latex_expr(ans)}$."},
+                ],
+                "verification_note": f"sympy: r^2 * n/2 * sin(2*pi/n) = {ans}.",
+            },
+            "dedup_key": f"{n}|{r}",
+        }
+
+
+class M03SolutionCount(BaseGenerator):
+    """Tier 1 (JELET 2024 Q33 family, Cat-I redesign): solutions of z^n = conj(z)."""
+    unit_id = "M03"; subject_id = "MATH"; template = "complex_solution_count"
+    difficulty = "medium"; tags = ["complex-numbers", "conjugate"]
+
+    def make(self, rng: SeededRNG):
+        n = sp.Integer(rng.choice([2, 3, 4, 5]))
+        ans = n + 2
+        slips = _dw(ans, [n + 1, n, n + 3, 2 * n], positive=True)
+        values = [ans] + slips
+        options, correct = build_options(rng, values, [0])
+        return {
+            "stem": (
+                f"The number of solutions of $z^{{n}}=\\bar{{z}}$ ($z\\in\\mathbb{{C}}$, "
+                f"$i=\\sqrt{{-1}}$), where $n={n}$, is"
+            ),
+            "options": options,
+            "correct_letters": correct,
+            "solution": {
+                "conceptSummary": "Taking moduli: $|z|^{n}=|z|$, so $z=0$ or $|z|=1$; for $|z|=1$, $\\bar z=z^{-1}$ gives $z^{n+1}=1$ with $n+1$ roots.",
+                "steps": [
+                    {"stepNumber": 1, "title": "Modulus analysis",
+                     "bodyLatex": f"$|z|^{{n}}=|z| \\Rightarrow |z|=0$ or $|z|=1$."},
+                    {"stepNumber": 2, "title": "Count the unit-circle branch",
+                     "bodyLatex": f"For $|z|=1$: $z^{{n}}=z^{{-1}} \\Rightarrow z^{{{{n + 1}}}}=1$ has ${int(n) + 1}$ solutions; together with $z=0$ the total is ${int(n) + 2}$."},
+                ],
+                "verification_note": f"sympy: (n+1 roots of z^(n+1)=1) + z=0 = {ans}.",
+            },
+            "dedup_key": str(n),
+        }
+
+
+class M03EulerCosSum(BaseGenerator):
+    """Tier 2 (Euler form in M03 scope): z^n + z^-n = 2 cos(n pi/k)."""
+    unit_id = "M03"; subject_id = "MATH"; template = "complex_euler_cos_sum"
+    difficulty = "medium"; tags = ["complex-numbers", "euler-form"]
+
+    def make(self, rng: SeededRNG):
+        k = sp.Integer(rng.choice([2, 3, 4, 6]))
+        n = sp.Integer(rng.choice([1, 2, 3]))
+        ans = sp.simplify(2 * sp.cos(int(n) * sp.pi / int(k)))
+        pool = sorted({sp.Integer(0), sp.Integer(1), sp.Integer(-1), sp.Integer(2),
+                       sp.Integer(-2), sp.sqrt(2), -sp.sqrt(2), sp.sqrt(3), -sp.sqrt(3)}
+                      - {ans}, key=lambda v: v.evalf())
+        wrong = rng.sample(pool, 3)
+        values = [ans] + wrong
+        options, correct = build_options(rng, values, [0])
+        return {
+            "stem": (
+                f"If $z=e^{{i\\pi/k}}$ ($i=\\sqrt{{-1}}$), then $z^{{n}}+z^{{-n}}$ for "
+                f"$k={k}$ and $n={n}$ is equal to"
+            ),
+            "options": options,
+            "correct_letters": correct,
+            "solution": {
+                "conceptSummary": "By Euler's form $e^{i\\theta}+e^{-i\\theta}=2\\cos\\theta$, so $z^n+z^{-n}=2\\cos\\dfrac{n\\pi}{k}$.",
+                "steps": [
+                    {"stepNumber": 1, "title": "Apply Euler's identity",
+                     "bodyLatex": f"$z^{{n}}+z^{{-n}}=2\\cos\\dfrac{{n\\pi}}{{k}}=2\\cos\\dfrac{{{n}\\pi}}{{{k}}}$."},
+                    {"stepNumber": 2, "title": "Evaluate",
+                     "bodyLatex": f"$={latex_expr(ans)}$."},
+                ],
+                "verification_note": f"sympy: 2*cos(n*pi/k) = {ans}.",
+            },
+            "dedup_key": f"{k}|{n}",
+        }
+
+
+class M03PowerModulus(BaseGenerator):
+    """Tier 1 (JEE modulus cluster): |(a+bi)^n| = (a^2+b^2)^(n/2) = h^n."""
+    unit_id = "M03"; subject_id = "MATH"; template = "complex_power_modulus"
+    difficulty = "easy"; tags = ["complex-numbers", "modulus"]
+
+    def make(self, rng: SeededRNG):
+        a, b, h = rng.choice(_TRIPS)
+        if a == 0 or b == 0:
+            raise AssertionError("zero component")
+        n = sp.Integer(rng.choice([2, 3, 4]))
+        ans = sp.Integer(h) ** n
+        slips = _dw(ans, [sp.Integer(h) ** (n - 1), sp.Integer(h) ** (n + 1),
+                          n * sp.Integer(h) ** 2, ans - sp.Integer(h)], positive=True)
+        values = [ans] + slips
+        options, correct = build_options(rng, values, [0])
+        return {
+            "stem": (
+                f"If $z=a+bi$ ($i=\\sqrt{{-1}}$) with $a={a}$, $b={b}$ and $n={n}$, "
+                f"then $\\left|z^{{n}}\\right|$ is equal to"
+            ),
+            "options": options,
+            "correct_letters": correct,
+            "solution": {
+                "conceptSummary": "$|z^n|=|z|^n=(a^2+b^2)^{n/2}$.",
+                "steps": [
+                    {"stepNumber": 1, "title": "Modulus of z",
+                     "bodyLatex": f"$|z|=\\sqrt{{{latex_expr(a**2)}+{latex_expr(b**2)}}}={latex_expr(h)}$."},
+                    {"stepNumber": 2, "title": "Raise to the power",
+                     "bodyLatex": f"$|z^{{n}}|=|z|^{{n}}={latex_expr(h)}^{{{n}}}={latex_expr(ans)}$."},
+                ],
+                "verification_note": f"sympy: sqrt(a^2+b^2)^n = {ans}.",
+            },
+            "dedup_key": f"{a}|{b}|{n}",
+        }
+
+
+class M03PureRealParam(BaseGenerator):
+    """Tier 1 (JEE purely-real/imaginary cluster): real x making (a+xi)(c-di) purely imaginary."""
+    unit_id = "M03"; subject_id = "MATH"; template = "complex_pure_real_param"
+    difficulty = "medium"; tags = ["complex-numbers", "algebra"]
+
+    def make(self, rng: SeededRNG):
+        a = sp.Integer(rng.randint(1, 5)); c = sp.Integer(rng.randint(1, 5))
+        d = sp.Integer(rng.choice([1, 2, 3]))
+        if (a * c) % d != 0:
+            raise AssertionError("non-integer x")
+        ans = sp.simplify(-a * c / d)
+        if ans == 0:
+            raise AssertionError("zero x")
+        slips = _dw(ans, [sp.simplify(a * c / d), sp.simplify(-a * c * d),
+                          ans - 1, ans + 1])
+        values = [ans] + slips
+        options, correct = build_options(rng, values, [0])
+        return {
+            "stem": (
+                f"If $x$ is real and $(a+xi)(c-di)$ ($i=\\sqrt{{-1}}$) is purely "
+                f"imaginary, where $a={a}$, $c={c}$ and $d={d}$, then $x$ is equal to"
+            ),
+            "options": options,
+            "correct_letters": correct,
+            "solution": {
+                "conceptSummary": "$(a+xi)(c-di)=(ac+xd)+(xc-ad)i$; purely imaginary forces the real part $ac+xd$ to vanish.",
+                "steps": [
+                    {"stepNumber": 1, "title": "Set the real part to zero",
+                     "bodyLatex": f"$ac+xd={a * c}+{d}x=0$."},
+                    {"stepNumber": 2, "title": "Solve",
+                     "bodyLatex": f"$x=-\\dfrac{{ac}}{{d}}={latex_expr(ans)}$ (the imaginary part $xc-ad={latex_expr(ans * c - a * d)}\\neq0$, so the number is indeed purely imaginary)."},
+                ],
+                "verification_note": f"sympy: x = -a*c/d = {ans}.",
+            },
+            "dedup_key": f"{a}|{c}|{d}",
+        }
+
+
+class M03RotationImage(BaseGenerator):
+    """Tier 2 (Argand rotation): Re of the image of z under a 90-degree turn about C."""
+    unit_id = "M03"; subject_id = "MATH"; template = "complex_rotation_image"
+    difficulty = "medium"; tags = ["complex-numbers", "geometry"]
+
+    def make(self, rng: SeededRNG):
+        a = sp.Integer(rng.randint(-5, 5)); b = sp.Integer(rng.randint(-5, 5))
+        c = sp.Integer(rng.randint(-3, 3)); d = sp.Integer(rng.randint(-3, 3))
+        if (a, b) == (c, d):
+            raise AssertionError("point equals centre")
+        ans = sp.expand(c - b + d)
+        slips = _dw(ans, [sp.expand(c + b - d), sp.expand(-b + d - c),
+                          sp.expand(a + d - c), ans - 1])
+        values = [ans] + slips
+        options, correct = build_options(rng, values, [0])
+        return {
+            "stem": (
+                f"The point $z=a+bi$ ($i=\\sqrt{{-1}}$) is rotated through a right angle "
+                f"in the anticlockwise direction about the point $C=c+di$, where "
+                f"$a={a}$, $b={b}$, $c={c}$ and $d={d}$. The real part of the image is"
+            ),
+            "options": options,
+            "correct_letters": correct,
+            "solution": {
+                "conceptSummary": "A $90^\\circ$ anticlockwise turn about $C$ maps $z$ to $z'=C+i(z-C)$; multiplication by $i$ swaps and negates components.",
+                "steps": [
+                    {"stepNumber": 1, "title": "Relative position",
+                     "bodyLatex": f"$z-C=({latex_expr(a-c)})+({latex_expr(b-d)})i$."},
+                    {"stepNumber": 2, "title": "Rotate and translate",
+                     "bodyLatex": f"$i(z-C)=({latex_expr(-(b-d))})+({latex_expr(a-c)})i$, so $z'=({latex_expr(c-(b-d))})+({latex_expr(d+(a-c))})i$ and $\\operatorname{{Re}}(z')={latex_expr(ans)}$."},
+                ],
+                "verification_note": f"sympy: Re(c + i(z-c)) = c-b+d = {ans}.",
+            },
+            "dedup_key": f"{a}|{b}|{c}|{d}",
+        }
+
+
+class M03ISeries(BaseGenerator):
+    """Tier 2 (canonical geometric-series gap): |1 + i + ... + i^(n-1)|."""
+    unit_id = "M03"; subject_id = "MATH"; template = "complex_i_series"
+    difficulty = "easy"; tags = ["complex-numbers", "series"]
+
+    def make(self, rng: SeededRNG):
+        n = sp.Integer(rng.randint(7, 30))
+        top = int(n) - 1
+        ans = sp.simplify(sp.Abs((1 - sp.I ** int(n)) / (1 - sp.I)))
+        pool = sorted({sp.Integer(0), sp.Integer(1), sp.sqrt(2), sp.Integer(2)}
+                      - {ans}, key=lambda v: v.evalf())
+        wrong = rng.sample(pool, 3)
+        values = [ans] + wrong
+        options, correct = build_options(rng, values, [0])
+        return {
+            "stem": (
+                f"If $S=1+i+i^{{2}}+\\ldots+i^{{{top}}}$ ($n$ terms, "
+                f"$i=\\sqrt{{-1}}$) with $n={n}$, then $|S|$ is equal to"
+            ),
+            "options": options,
+            "correct_letters": correct,
+            "solution": {
+                "conceptSummary": "$S=\\dfrac{1-i^n}{1-i}$ (geometric series); powers of $i$ repeat with period $4$, so $|S|\\in\\{0,1,\\sqrt2\\}$.",
+                "steps": [
+                    {"stepNumber": 1, "title": "Sum the series",
+                     "bodyLatex": f"$S=\\dfrac{{1-i^{{n}}}}{{1-i}}=\\dfrac{{1-i^{{{n}}}}}{{1-i}}={latex_expr(sp.simplify((1 - sp.I ** int(n)) / (1 - sp.I)))}$."},
+                    {"stepNumber": 2, "title": "Modulus",
+                     "bodyLatex": f"$|S|={latex_expr(ans)}$."},
+                ],
+                "verification_note": f"sympy: |(1-i^n)/(1-i)| = {ans}.",
+            },
+            "dedup_key": str(n),
+        }
+
+
+class M03CircleDistanceMax(BaseGenerator):
+    """Tier 1 (JEE locus-distance cluster): maximum |z-A| on |z-C|=r."""
+    unit_id = "M03"; subject_id = "MATH"; template = "complex_circle_distance_max"
+    difficulty = "easy"; tags = ["complex-numbers", "loci"]
+
+    def make(self, rng: SeededRNG):
+        dx, dy, D = rng.choice(_TRIPS)
+        sx = sp.Integer(rng.choice([1, -1])); sy = sp.Integer(rng.choice([1, -1]))
+        c = sp.Integer(rng.choice([0, 1, 2]))
+        d = sp.Integer(rng.choice([0, 1, 2]))
+        r = sp.Integer(rng.choice([2, 3, 4, 5, 6, 7, 8, 9, 10, 11]))
+        a = c + sx * sp.Integer(dx)
+        b = d + sy * sp.Integer(dy)
+        ans = sp.Integer(D) + r
+        slips = _dw(ans, [sp.Abs(sp.Integer(D) - r), sp.Integer(D), r, ans - 1],
+                    positive=True)
+        values = [ans] + slips
+        options, correct = build_options(rng, values, [0])
+        return {
+            "stem": (
+                f"If $z$ lies on the circle $|z-(c+di)|=r$ ($z\\in\\mathbb{{C}}$, "
+                f"$i=\\sqrt{{-1}}$), where $a={a}$, $b={b}$, $c={c}$, $d={d}$, $r={r}$, "
+                f"then the maximum value of $|z-(a+bi)|$ is"
+            ),
+            "options": options,
+            "correct_letters": correct,
+            "solution": {
+                "conceptSummary": "For a point $A$ and circle centre $C$ radius $r$, $\\max_{z\\in C}|z-A|=|A-C|+r$.",
+                "steps": [
+                    {"stepNumber": 1, "title": "Centre-to-point distance",
+                     "bodyLatex": f"$|A-C|=\\sqrt{{(a-c)^2+(b-d)^2}}=\\sqrt{{{latex_expr((a-c)**2)}+{latex_expr((b-d)**2)}}}={latex_expr(D)}$."},
+                    {"stepNumber": 2, "title": "Add the radius",
+                     "bodyLatex": f"$\\max|z-A|={latex_expr(D)}+{r}={latex_expr(ans)}$."},
+                ],
+                "verification_note": f"sympy: sqrt((a-c)^2+(b-d)^2)+r = {ans}.",
+            },
+            "dedup_key": f"{a}|{b}|{c}|{d}|{r}",
+        }
+
+
+class M03TriangleAreaGeneral(BaseGenerator):
+    """Tier 1 (JEE area items): shoelace area of a triangle with Gaussian vertices."""
+    unit_id = "M03"; subject_id = "MATH"; template = "complex_triangle_area_general"
+    difficulty = "medium"; tags = ["complex-numbers", "geometry"]
+
+    def make(self, rng: SeededRNG):
+        x1 = sp.Integer(rng.randint(-3, 3)); y1 = sp.Integer(rng.randint(-3, 3))
+        p, q, _h = rng.choice(_TRIPS)
+        s1 = sp.Integer(rng.choice([1, -1])); s2 = sp.Integer(rng.choice([1, -1]))
+        x2 = x1 + s1 * sp.Integer(p); y2 = y1 + s2 * sp.Integer(q)
+        u = sp.Integer(rng.choice([-4, -3, -2, -1, 1, 2, 3, 4]))
+        w = sp.Integer(rng.choice([-4, -3, -2, -1, 1, 2, 3, 4]))
+        x3 = x1 + u; y3 = y1 + w
+        cross = sp.expand((x2 - x1) * (y3 - y1) - (y2 - y1) * (x3 - x1))
+        if cross == 0:
+            raise AssertionError("collinear vertices")
+        ans = sp.Abs(cross) / 2
+        slips = _dw(ans, [sp.Abs(cross), sp.Abs(cross) / 4,
+                          (sp.Abs(cross) + 2) / 2, (sp.Abs(cross) - 2) / 2],
+                    positive=True)
+        values = [ans] + slips
+        options, correct = build_options(rng, values, [0])
+        return {
+            "stem": (
+                f"The points $A(z_1)$, $B(z_2)$ and $C(z_3)$ in the Argand plane "
+                f"($i=\\sqrt{{-1}}$) have $z_1=x_1+y_1i$, $z_2=x_2+y_2i$, "
+                f"$z_3=x_3+y_3i$, where $x_1={x1}$, $y_1={y1}$, $x_2={x2}$, $y_2={y2}$, "
+                f"$x_3={x3}$, $y_3={y3}$. The area of triangle $ABC$ is"
+            ),
+            "options": options,
+            "correct_letters": correct,
+            "solution": {
+                "conceptSummary": "The area equals half the absolute cross product $\\tfrac12\\left|(x_2-x_1)(y_3-y_1)-(y_2-y_1)(x_3-x_1)\\right|$.",
+                "steps": [
+                    {"stepNumber": 1, "title": "Cross product",
+                     "bodyLatex": f"$\\left|(x_2-x_1)(y_3-y_1)-(y_2-y_1)(x_3-x_1)\\right|={latex_expr(sp.Abs(cross))}$."},
+                    {"stepNumber": 2, "title": "Half",
+                     "bodyLatex": f"$\\text{{area}}=\\dfrac{{{latex_expr(sp.Abs(cross))}}}{{2}}={latex_expr(ans)}$."},
+                ],
+                "verification_note": f"sympy: |cross|/2 = {ans}.",
+            },
+            "dedup_key": f"{cross}|{x1}|{y1}",
+        }
+
+
+class M03CollinearParam(BaseGenerator):
+    """Tier 1 (JELET legacy 2019 q3 family): real y making three Argand points collinear."""
+    unit_id = "M03"; subject_id = "MATH"; template = "complex_collinear_param"
+    difficulty = "medium"; tags = ["complex-numbers", "geometry"]
+
+    def make(self, rng: SeededRNG):
+        for _ in range(10):
+            x1 = sp.Integer(rng.randint(-4, 4)); y1 = sp.Integer(rng.randint(-4, 4))
+            x2 = sp.Integer(rng.randint(-4, 4)); y2 = sp.Integer(rng.randint(-4, 4))
+            x3 = sp.Integer(rng.randint(-4, 4))
+            if x1 == x2 or x3 == x1 or x3 == x2 or y1 == y2:
+                continue
+            num = sp.expand((y2 - y1) * (x3 - x1))
+            if num % (x2 - x1) != 0:
+                continue
+            ans = sp.simplify(y1 + num / (x2 - x1))
+            if not ans.is_Integer or ans == y1 or (ans == y2 and x3 == x2) or ans == 0:
+                continue
+            break
+        else:
+            raise AssertionError("no collinear draw")
+        slips = _dw(ans, [y1, y2, ans + 1, ans - 1])
+        values = [ans] + slips
+        options, correct = build_options(rng, values, [0])
+        return {
+            "stem": (
+                f"The points $z_1=x_1+y_1i$, $z_2=x_2+y_2i$ and $z_3=x_3+yi$ "
+                f"($i=\\sqrt{{-1}}$) are collinear, where $x_1={x1}$, $y_1={y1}$, "
+                f"$x_2={x2}$, $y_2={y2}$ and $x_3={x3}$. The real number $y$ is"
+            ),
+            "options": options,
+            "correct_letters": correct,
+            "solution": {
+                "conceptSummary": "Collinearity means the cross product vanishes: $(x_2-x_1)(y-y_1)-(y_2-y_1)(x_3-x_1)=0$.",
+                "steps": [
+                    {"stepNumber": 1, "title": "Cross-product condition",
+                     "bodyLatex": f"$(x_2-x_1)(y-y_1)=(y_2-y_1)(x_3-x_1)={latex_expr(num)}$."},
+                    {"stepNumber": 2, "title": "Solve for y",
+                     "bodyLatex": f"$y=y_1+\\dfrac{{(y_2-y_1)(x_3-x_1)}}{{x_2-x_1}}={latex_expr(ans)}$."},
+                ],
+                "verification_note": f"sympy: y1+(y2-y1)(x3-x1)/(x2-x1) = {ans}.",
+            },
+            "dedup_key": f"{x1}|{y1}|{x2}|{y2}|{x3}",
+        }
+
+
+class M03AmpPowerRatio(BaseGenerator):
+    """Tier 1 (JEE argument cluster): principal argument of (1+i)^m/(1-i)^n."""
+    unit_id = "M03"; subject_id = "MATH"; template = "complex_amp_power_ratio"
+    difficulty = "hard"; tags = ["complex-numbers", "argument"]
+
+    def make(self, rng: SeededRNG):
+        m = sp.Integer(rng.randint(1, 4)); n = sp.Integer(rng.randint(1, 4))
+        r = (int(m) + int(n)) % 8
+        if r == 0:
+            raise AssertionError("zero argument")
+        ans = sp.simplify(r * sp.pi / 4) if r <= 4 else sp.simplify((r - 8) * sp.pi / 4)
+        pool = sorted({sp.pi / 2, 3 * sp.pi / 4, sp.pi, -3 * sp.pi / 4, -sp.pi / 2,
+                       -sp.pi / 4, sp.pi / 4} - {ans}, key=lambda v: v.evalf())
+        wrong = rng.sample(pool, 3)
+        values = [ans] + wrong
+        options, correct = build_options(rng, values, [0])
+        return {
+            "stem": (
+                f"The principal argument of $\\dfrac{{(1+i)^{{m}}}}{{(1-i)^{{n}}}}$ "
+                f"($i=\\sqrt{{-1}}$), where $m={m}$ and $n={n}$, is"
+            ),
+            "options": options,
+            "correct_letters": correct,
+            "solution": {
+                "conceptSummary": "$\\arg(1+i)=\\pi/4$ and $\\arg(1-i)=-\\pi/4$, so the quotient has argument $(m+n)\\pi/4$, wrapped into $(-\\pi,\\pi]$.",
+                "steps": [
+                    {"stepNumber": 1, "title": "Argument of the quotient",
+                     "bodyLatex": f"$m\\cdot\\dfrac{{\\pi}}{{4}}-n\\left(-\\dfrac{{\\pi}}{{4}}\\right)=\\dfrac{{(m+n)\\pi}}{{4}}=\\dfrac{{{int(m) + int(n)}\\pi}}{{4}}$."},
+                    {"stepNumber": 2, "title": "Principal value",
+                     "bodyLatex": f"$\\arg={latex_expr(ans)}$."},
+                ],
+                "verification_note": f"sympy: (m+n)*pi/4 wrapped into (-pi,pi] = {ans}.",
+            },
+            "dedup_key": f"{m + n}",
+        }

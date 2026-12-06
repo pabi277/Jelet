@@ -147,6 +147,18 @@ PER_TEMPLATE_TPL = {
     "complex_pure_imag_locus": 4, "complex_triangle_area": 4,
     "complex_conjugate_eq_sum": 4, "complex_quadratic_sym": 4,
     "complex_sec_modulus": 4, "complex_sqrt_part": 4,
+    # Phase 20 M03 second wave (owner directive: no cap)
+    "complex_distance_between": 4, "complex_principal_arg": 4,
+    "complex_arg_quotient": 4, "complex_modulus_sum_law": 4,
+    "complex_unit_circle_count": 4, "complex_omega_product": 4,
+    "complex_quotient_modulus": 4, "complex_multiply_imag": 4,
+    "complex_square_imag": 4, "complex_linear_z_conj": 4,
+    "complex_line_distance": 4, "complex_roots_polygon_area": 4,
+    "complex_solution_count": 4, "complex_euler_cos_sum": 4,
+    "complex_power_modulus": 4, "complex_pure_real_param": 4,
+    "complex_rotation_image": 4, "complex_i_series": 4,
+    "complex_circle_distance_max": 4, "complex_triangle_area_general": 4,
+    "complex_collinear_param": 4, "complex_amp_power_ratio": 4,
 }
 SEED_BASE = 9000
 SEED_STRIDE_TEMPLATE = 1000   # separate seed windows per template

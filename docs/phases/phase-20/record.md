@@ -1092,3 +1092,123 @@ Per the owner's single-reply authorization recorded above, the next required
 action is one independent reviewer pass covering the M01 normalization diff
 (`639ce9a..733a87d`) and this M03 diff. No self-approval; M03 is not DONE and
 the branch is not approved for merge. M04 remains paused.
+
+#### Owner directive — no template cap (2026-12-06)
+
+After the 20-template M03 expansion the owner asked: **"Why are you making a
+cap? … clear it, as many possible templates can be created … I am using 1 chat
+per unit so I need 110% result."** The 20-type count was evidence-derived, not
+a rule, but per this directive the ceiling is rescinded: every remaining M03
+family that can be verified as a real-valued Cat-I question was authored in a
+second wave below, including several earlier tier-3 exclusions redesigned into
+Cat-I value/count questions. Exclusions now remain only for verification-grammar
+(interval/multi-correct answers), source-integrity (unreliable OCR), or
+scope reasons, listed explicitly.
+
+### M03 — second expansion wave (2026-12-06, no cap)
+
+- **22 further templates × 4 = 88 questions**, appended at the END of the M03
+  registry block (`complex_distance_between` … `complex_amp_power_ratio`),
+  seed windows 38000–59304 per the standard seed rule (M03 unit index 9,
+  template indices 20–41). Registry: 240 → **278 templates**; M03 bank:
+  80 → **168 questions** (42 templates × 4, `maxTwelfths` 2016); repo:
+  1,956 → **2,044 questions**.
+- **Tier 1 — PYQ-backed (17):**
+  1. `complex_distance_between` — |z1−z2| (JEE coord-geo cluster, 51 items).
+  2. `complex_principal_arg` — principal argument of a+bi with quadrant rules
+     (JEE argument cluster 14 items; consistent with `_data/units/M03.json`).
+  3. `complex_arg_quotient` — principal argument of z1/z2 (argument cluster).
+  4. `complex_modulus_sum_law` — |z1+z2|² for perpendicular-moduli pairs
+     (WBJEE 2018 Q48/Q60 family).
+  5. `complex_unit_circle_count` — # of unit-circle z with Im(zⁿ)=0 = 2n
+     (WBJEE 2020 Q40, answer 8 at n=4 — earlier tier-3 entry now redesigned
+     as a Cat-I count).
+  6. `complex_omega_product` — (a−ω)(a−ω²)(b−ω)(b−ω²) = (a²+a+1)(b²+b+1)
+     (cube-unity cluster; JELET 2023 Q8 cyclic family, redesigned Cat-I).
+  7. `complex_quotient_modulus` — |z1/z2|² (JEE modulus cluster 26 items).
+  8. `complex_multiply_imag` — Im(z1z2) = ad+bc (JEE algebra cluster, sibling
+     of retained `complex_multiply_real`).
+  9. `complex_square_imag` — Im(z²) = 2ab (sibling of retained
+     `complex_square_real`).
+  10. `complex_linear_z_conj` — pz+qz̄=c+di, find |z|² (JEE conjugate cluster).
+  11. `complex_line_distance` — least |z−p| for z on the line z1z2
+      (coord-geo cluster, point-to-line distance).
+  12. `complex_roots_polygon_area` — area of the regular n-gon of zⁿ=rⁿ
+      (WBJEE 2025 Q53, area 3√3/4 — redesigned Cat-I with radius parameter).
+  13. `complex_solution_count` — # solutions of zⁿ = z̄ = n+2 (JELET 2024 Q33
+      family — the earlier OCR-damaged numeric form is replaced by a clean
+      Cat-I count question; tier-3 exclusion rescinded).
+  14. `complex_power_modulus` — |(a+bi)ⁿ| = (a²+b²)^(n/2) (modulus cluster).
+  15. `complex_circle_distance_max` — max |z−A| on |z−C|=r (sibling of the
+      min-distance type; both appear in the JEE locus-distance cluster).
+  16. `complex_triangle_area_general` — shoelace area of a triangle with
+      Gaussian-integer vertices (JEE area items; distinct from the z,iz,z+iz
+      construction retained in wave 1).
+  17. `complex_collinear_param` — real y making z3=x3+yi collinear with z1, z2
+      (JELET legacy-800 2019 q3 collinearity family, redesigned Cat-I).
+  18. `complex_amp_power_ratio` — principal argument of (1+i)^m/(1−i)^n
+      (argument cluster).
+- **Tier 2 — canonical in-scope gaps (4):**
+  19. `complex_euler_cos_sum` — zⁿ+z⁻ⁿ = 2cos(nπ/k) (Euler form is explicitly
+      in the M03 concept notes).
+  20. `complex_pure_real_param` — real x making (a+xi)(c−di) purely imaginary
+      (purely-real/imaginary conditions cluster).
+  21. `complex_rotation_image` — real part of the image of z under a 90° turn
+      about C (Argand-plane geometry).
+  22. `complex_i_series` — |1+i+⋯+i^(n−1)| (geometric series with period 4).
+- **Remaining tier-3 exclusions (with reasons):**
+  - Interval/multi-correct answers (verification grammar, `_latex_num` parses
+    real values only; Cat-II re-derivation remains out of M03 scope): (Z−Z̄)²+
+    8a(Z+Z̄)=16a² amplitude interval (JELET 2026 q1); |z−25i|≤15 argument
+    spread (WBJEE 2022 Q47); |z−1|+|z+1|≤3 ellipse region (JELET 2026 q24);
+    principal-argument additivity Cat-3 (WBJEE 2022 Q74); de Moivre series
+    limit {i,−i,1,∞} (JELET 2023 Q7).
+  - Source integrity: iz³+z²−z+i=0 (JELET 2022 Q8) numeric item — OCR signs
+    unreliable; its root-modulus kernel is covered by `complex_root_modulus_sum`
+    and `complex_solution_count`.
+  - Scope: A^2025 matrix power (JELET 2025 Q2, M01/M02 territory); areal
+    velocity (JELET 2026 q25, physics); i^{α+iβ} (legacy 2021 q34, beyond
+    syllabus depth); hyperbola eccentricity / irrationality / kinematics
+    (legacy miscategorized tags).
+- **Mechanics:** every stem states its parameters (`$a=…$`, `$x_1=…$` forms;
+  surd components rendered through `latex_expr`); 22 new SPECS entries in
+  `verify_bank.py` (helper `_pi_wrap_spec` for principal-angle wrapping;
+  surd-capturing params use non-`a` names because `_extract_params` coerces
+  `a`/`coeff`/`O` via `sp.Integer`); `PER_TEMPLATE` gained 22 M03 entries;
+  REGISTRY block appended, seed windows 38000–59304, no collisions with
+  18000–37302. Options are rendered exclusively through `latex_expr` because
+  hand-assembled implicit juxtaposition (e.g. `\frac{3\pi}{4}` without
+  `\cdot`) does not parse in `_latex_num`.
+
+**Audit results (script-computed on the rebuilt tree):**
+
+| Check | Result |
+|:--|:--|
+| A2 retention vs `f79718e` | PASS — 0 removed, the 80 wave-1 questions byte-identical except display `qNumber`; 88 new questions `q105–q192`; `qNumber` compacted 1–168 |
+| A2 other-unit isolation | PASS — the other 41 bank/solution pairs byte-identical to `f79718e` |
+| A3 deterministic scratch rebuild | PASS — `/tmp/a3-m03b` copy rebuilt; `_data/` byte-identical (`diff -rq` clean) |
+| A5 near-duplicates | PASS with note — 0 exact (stem, options) duplicates; cross-template token Jaccard ≤ 0.867 at the `complex_circle_distance`/`complex_circle_distance_max` sibling pair (shared scaffold, different questions: min \|z−A\|=\|D−r\|=30 vs max \|z−A\|=D+r=22, different parameters and answers — deliberate distinct types per the owner's no-cap directive) |
+| A7 LaTeX lint | PASS — stems/options/solutions balanced; the series stems use `\ldots` because the shared lint regex treats `\cdots` as a broken `\cdot`+letter macro |
+| SPEC re-derivation sweep | PASS — all 38 new SPECS re-derive the correct letter on ~7,000 fresh draws (200 seeds per template; 26 `complex_principal_arg` extraction failures were fixed by widening the `b` capture to surd forms, re-verified 300/300) |
+
+**Gate suite (all nine, sympy venv 1.14.0, rebuilt tree):**
+
+| Gate | Result |
+|:--|:--|
+| `verify_bank.py --all` | PASS — 42 files / **2,044 questions** / 0 failures |
+| `render_check.mjs` | PASS — 42 files / 2,044 questions / 0 failures |
+| `calibration_report.py --check` | PASS — regenerated, in sync; 12-line count-only diff |
+| `verify_corpus.py` | PASS — 400 / 109 figures / 42 units |
+| `verify_solutions_sympy.py` | PASS — 400/400 |
+| `check_tokens_and_links.mjs` | PASS — 0 issues (609 files) |
+| `check_practice_matrix.mjs` | PASS — 15/15 browser checks |
+| `bump_version.mjs --check` | PASS — in sync |
+| `node --test tests/*.test.mjs` | PASS — 271/0/0 (qa-harness totals 1,956 → 2,044, count-only) |
+| `test_m03_exactfour.py` | PASS — 4 tests (42 templates, 168 Qs, IDs q001–q004/q011–q014/q021–q024/q031–q034 + q041–q192) |
+| `test_m01_exactfour.py` / `test_m02_domains.py` | PASS — 3 + 3 |
+
+**Review disposition:** M03 remains **GATES GREEN — combined M01+M03 review
+pending**. The combined single-reply independent review now covers the M01
+normalization (`639ce9a..733a87d`) plus the full M03 expansion
+(`733a87d..HEAD`, both waves, 42 templates / 168 questions). No self-approval;
+not DONE; no merge authorization; M04 paused.

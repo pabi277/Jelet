@@ -1580,6 +1580,1766 @@
         "verifiedAt": "2026-11-28",
         "note": "sympy: sqrt(a+bi) principal branch, Im = sign(b)*sqrt((m-a)/2) = 2."
       }
+    },
+    "unlim-M03-q105": {
+      "conceptSummary": "$|z_1-z_2|$ is the distance between the points $(a,b)$ and $(c,d)$: $\\sqrt{(a-c)^2+(b-d)^2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Differences",
+          "bodyLatex": "$a-c=-12$, $b-d=-16$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Distance",
+          "bodyLatex": "$|z_1-z_2|=\\sqrt{(a-c)^2+(b-d)^2}=\\sqrt{144+256}=20$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: |z1-z2| = sqrt((a-c)^2+(b-d)^2) = 20."
+      }
+    },
+    "unlim-M03-q106": {
+      "conceptSummary": "$|z_1-z_2|$ is the distance between the points $(a,b)$ and $(c,d)$: $\\sqrt{(a-c)^2+(b-d)^2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Differences",
+          "bodyLatex": "$a-c=7$, $b-d=24$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Distance",
+          "bodyLatex": "$|z_1-z_2|=\\sqrt{(a-c)^2+(b-d)^2}=\\sqrt{49+576}=25$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: |z1-z2| = sqrt((a-c)^2+(b-d)^2) = 25."
+      }
+    },
+    "unlim-M03-q107": {
+      "conceptSummary": "$|z_1-z_2|$ is the distance between the points $(a,b)$ and $(c,d)$: $\\sqrt{(a-c)^2+(b-d)^2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Differences",
+          "bodyLatex": "$a-c=-9$, $b-d=40$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Distance",
+          "bodyLatex": "$|z_1-z_2|=\\sqrt{(a-c)^2+(b-d)^2}=\\sqrt{81+1600}=41$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: |z1-z2| = sqrt((a-c)^2+(b-d)^2) = 41."
+      }
+    },
+    "unlim-M03-q108": {
+      "conceptSummary": "$|z_1-z_2|$ is the distance between the points $(a,b)$ and $(c,d)$: $\\sqrt{(a-c)^2+(b-d)^2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Differences",
+          "bodyLatex": "$a-c=15$, $b-d=8$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Distance",
+          "bodyLatex": "$|z_1-z_2|=\\sqrt{(a-c)^2+(b-d)^2}=\\sqrt{225+64}=17$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: |z1-z2| = sqrt((a-c)^2+(b-d)^2) = 17."
+      }
+    },
+    "unlim-M03-q109": {
+      "conceptSummary": "$\\arg z=\\tan^{-1}(b/a)$ adjusted by quadrant; the principal value lies in $(-\\pi,\\pi]$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Locate the quadrant",
+          "bodyLatex": "The point $(2,2)$ lies in quadrant 1, so $\\arg z=\\tan^{-1}\\dfrac{b}{a}$ adjusted by the quadrant rule."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Principal argument",
+          "bodyLatex": "$\\arg z=\\frac{\\pi}{4}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: arg = atan2(b,a) = pi/4."
+      }
+    },
+    "unlim-M03-q110": {
+      "conceptSummary": "$\\arg z=\\tan^{-1}(b/a)$ adjusted by quadrant; the principal value lies in $(-\\pi,\\pi]$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Locate the quadrant",
+          "bodyLatex": "The point $(0,1)$ lies in quadrant 4, so $\\arg z=\\tan^{-1}\\dfrac{b}{a}$ adjusted by the quadrant rule."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Principal argument",
+          "bodyLatex": "$\\arg z=\\frac{\\pi}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: arg = atan2(b,a) = pi/2."
+      }
+    },
+    "unlim-M03-q111": {
+      "conceptSummary": "$\\arg z=\\tan^{-1}(b/a)$ adjusted by quadrant; the principal value lies in $(-\\pi,\\pi]$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Locate the quadrant",
+          "bodyLatex": "The point $(1,sqrt(3))$ lies in quadrant 1, so $\\arg z=\\tan^{-1}\\dfrac{b}{a}$ adjusted by the quadrant rule."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Principal argument",
+          "bodyLatex": "$\\arg z=\\frac{\\pi}{3}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: arg = atan2(b,a) = pi/3."
+      }
+    },
+    "unlim-M03-q112": {
+      "conceptSummary": "$\\arg z=\\tan^{-1}(b/a)$ adjusted by quadrant; the principal value lies in $(-\\pi,\\pi]$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Locate the quadrant",
+          "bodyLatex": "The point $(3,-3)$ lies in quadrant 4, so $\\arg z=\\tan^{-1}\\dfrac{b}{a}$ adjusted by the quadrant rule."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Principal argument",
+          "bodyLatex": "$\\arg z=- \\frac{\\pi}{4}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: arg = atan2(b,a) = -pi/4."
+      }
+    },
+    "unlim-M03-q113": {
+      "conceptSummary": "$\\arg(z_1/z_2)=\\arg z_1-\\arg z_2$, wrapped into $(-\\pi,\\pi]$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Arguments of the factors",
+          "bodyLatex": "$\\arg z_1=\\pi$ and $\\arg z_2=- \\frac{\\pi}{2}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Subtract and wrap",
+          "bodyLatex": "$\\arg\\dfrac{z_1}{z_2}=\\pi-- \\frac{\\pi}{2}=- \\frac{\\pi}{2}$ (principal value)."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: atan2(b,a)-atan2(d,c) wrapped to (-pi,pi] = -pi/2."
+      }
+    },
+    "unlim-M03-q114": {
+      "conceptSummary": "$\\arg(z_1/z_2)=\\arg z_1-\\arg z_2$, wrapped into $(-\\pi,\\pi]$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Arguments of the factors",
+          "bodyLatex": "$\\arg z_1=\\frac{3 \\cdot \\pi}{4}$ and $\\arg z_2=- \\frac{3 \\cdot \\pi}{4}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Subtract and wrap",
+          "bodyLatex": "$\\arg\\dfrac{z_1}{z_2}=\\frac{3 \\cdot \\pi}{4}-- \\frac{3 \\cdot \\pi}{4}=- \\frac{\\pi}{2}$ (principal value)."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: atan2(b,a)-atan2(d,c) wrapped to (-pi,pi] = -pi/2."
+      }
+    },
+    "unlim-M03-q115": {
+      "conceptSummary": "$\\arg(z_1/z_2)=\\arg z_1-\\arg z_2$, wrapped into $(-\\pi,\\pi]$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Arguments of the factors",
+          "bodyLatex": "$\\arg z_1=\\frac{\\pi}{4}$ and $\\arg z_2=\\frac{5 \\cdot \\pi}{6}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Subtract and wrap",
+          "bodyLatex": "$\\arg\\dfrac{z_1}{z_2}=\\frac{\\pi}{4}-\\frac{5 \\cdot \\pi}{6}=- \\frac{7 \\cdot \\pi}{12}$ (principal value)."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: atan2(b,a)-atan2(d,c) wrapped to (-pi,pi] = -7*pi/12."
+      }
+    },
+    "unlim-M03-q116": {
+      "conceptSummary": "$\\arg(z_1/z_2)=\\arg z_1-\\arg z_2$, wrapped into $(-\\pi,\\pi]$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Arguments of the factors",
+          "bodyLatex": "$\\arg z_1=- \\frac{\\pi}{2}$ and $\\arg z_2=- \\frac{\\pi}{4}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Subtract and wrap",
+          "bodyLatex": "$\\arg\\dfrac{z_1}{z_2}=- \\frac{\\pi}{2}-- \\frac{\\pi}{4}=- \\frac{\\pi}{4}$ (principal value)."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: atan2(b,a)-atan2(d,c) wrapped to (-pi,pi] = -pi/4."
+      }
+    },
+    "unlim-M03-q117": {
+      "conceptSummary": "$z_1\\bar z_2$ is purely imaginary here, so $z_1\\perp z_2$ and $|z_1+z_2|^2=|z_1|^2+|z_2|^2$; adding the coordinates directly gives the same result.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Add the numbers",
+          "bodyLatex": "$z_1+z_2=(a+c)+(b+d)i=(59)+(-58)i$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Square modulus",
+          "bodyLatex": "$|z_1+z_2|^2=(a+c)^2+(b+d)^2=6845$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (a+c)^2+(b+d)^2 = 6845."
+      }
+    },
+    "unlim-M03-q118": {
+      "conceptSummary": "$z_1\\bar z_2$ is purely imaginary here, so $z_1\\perp z_2$ and $|z_1+z_2|^2=|z_1|^2+|z_2|^2$; adding the coordinates directly gives the same result.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Add the numbers",
+          "bodyLatex": "$z_1+z_2=(a+c)+(b+d)i=(33)+(-6)i$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Square modulus",
+          "bodyLatex": "$|z_1+z_2|^2=(a+c)^2+(b+d)^2=1125$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (a+c)^2+(b+d)^2 = 1125."
+      }
+    },
+    "unlim-M03-q119": {
+      "conceptSummary": "$z_1\\bar z_2$ is purely imaginary here, so $z_1\\perp z_2$ and $|z_1+z_2|^2=|z_1|^2+|z_2|^2$; adding the coordinates directly gives the same result.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Add the numbers",
+          "bodyLatex": "$z_1+z_2=(a+c)+(b+d)i=(31)+(-17)i$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Square modulus",
+          "bodyLatex": "$|z_1+z_2|^2=(a+c)^2+(b+d)^2=1250$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (a+c)^2+(b+d)^2 = 1250."
+      }
+    },
+    "unlim-M03-q120": {
+      "conceptSummary": "$z_1\\bar z_2$ is purely imaginary here, so $z_1\\perp z_2$ and $|z_1+z_2|^2=|z_1|^2+|z_2|^2$; adding the coordinates directly gives the same result.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Add the numbers",
+          "bodyLatex": "$z_1+z_2=(a+c)+(b+d)i=(27)+(-31)i$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Square modulus",
+          "bodyLatex": "$|z_1+z_2|^2=(a+c)^2+(b+d)^2=1690$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (a+c)^2+(b+d)^2 = 1690."
+      }
+    },
+    "unlim-M03-q121": {
+      "conceptSummary": "$|z|=1$ with $z^n$ real forces $z^n=\\pm1$; each equation has $n$ distinct solutions on the unit circle and the two sets are disjoint.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Reduce to roots of unity",
+          "bodyLatex": "$z^{n}$ real with $|z|=1$ means $z^{n}=\\pm1$; $z^{n}=1$ gives $n$ solutions and $z^{n}=-1$ gives $n$ more, all distinct."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Count",
+          "bodyLatex": "Total $=2n=12$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 2n = 12 solutions (n-th roots of 1 and of -1)."
+      }
+    },
+    "unlim-M03-q122": {
+      "conceptSummary": "$|z|=1$ with $z^n$ real forces $z^n=\\pm1$; each equation has $n$ distinct solutions on the unit circle and the two sets are disjoint.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Reduce to roots of unity",
+          "bodyLatex": "$z^{n}$ real with $|z|=1$ means $z^{n}=\\pm1$; $z^{n}=1$ gives $n$ solutions and $z^{n}=-1$ gives $n$ more, all distinct."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Count",
+          "bodyLatex": "Total $=2n=10$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 2n = 10 solutions (n-th roots of 1 and of -1)."
+      }
+    },
+    "unlim-M03-q123": {
+      "conceptSummary": "$|z|=1$ with $z^n$ real forces $z^n=\\pm1$; each equation has $n$ distinct solutions on the unit circle and the two sets are disjoint.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Reduce to roots of unity",
+          "bodyLatex": "$z^{n}$ real with $|z|=1$ means $z^{n}=\\pm1$; $z^{n}=1$ gives $n$ solutions and $z^{n}=-1$ gives $n$ more, all distinct."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Count",
+          "bodyLatex": "Total $=2n=8$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 2n = 8 solutions (n-th roots of 1 and of -1)."
+      }
+    },
+    "unlim-M03-q124": {
+      "conceptSummary": "$|z|=1$ with $z^n$ real forces $z^n=\\pm1$; each equation has $n$ distinct solutions on the unit circle and the two sets are disjoint.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Reduce to roots of unity",
+          "bodyLatex": "$z^{n}$ real with $|z|=1$ means $z^{n}=\\pm1$; $z^{n}=1$ gives $n$ solutions and $z^{n}=-1$ gives $n$ more, all distinct."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Count",
+          "bodyLatex": "Total $=2n=6$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 2n = 6 solutions (n-th roots of 1 and of -1)."
+      }
+    },
+    "unlim-M03-q125": {
+      "conceptSummary": "$(t-\\omega)(t-\\omega^2)=t^2-t(\\omega+\\omega^2)+\\omega^3=t^2+t+1$ since $\\omega+\\omega^2=-1$ and $\\omega^3=1$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Evaluate one pair",
+          "bodyLatex": "$(t-\\omega)(t-\\omega^2)=t^2+t+1$; with $t=1$: $3$, and with $t=2$: $7$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Multiply",
+          "bodyLatex": "$(3)(7)=21$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (a^2+a+1)(b^2+b+1) = 21."
+      }
+    },
+    "unlim-M03-q126": {
+      "conceptSummary": "$(t-\\omega)(t-\\omega^2)=t^2-t(\\omega+\\omega^2)+\\omega^3=t^2+t+1$ since $\\omega+\\omega^2=-1$ and $\\omega^3=1$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Evaluate one pair",
+          "bodyLatex": "$(t-\\omega)(t-\\omega^2)=t^2+t+1$; with $t=5$: $31$, and with $t=2$: $7$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Multiply",
+          "bodyLatex": "$(31)(7)=217$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (a^2+a+1)(b^2+b+1) = 217."
+      }
+    },
+    "unlim-M03-q127": {
+      "conceptSummary": "$(t-\\omega)(t-\\omega^2)=t^2-t(\\omega+\\omega^2)+\\omega^3=t^2+t+1$ since $\\omega+\\omega^2=-1$ and $\\omega^3=1$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Evaluate one pair",
+          "bodyLatex": "$(t-\\omega)(t-\\omega^2)=t^2+t+1$; with $t=4$: $21$, and with $t=1$: $3$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Multiply",
+          "bodyLatex": "$(21)(3)=63$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (a^2+a+1)(b^2+b+1) = 63."
+      }
+    },
+    "unlim-M03-q128": {
+      "conceptSummary": "$(t-\\omega)(t-\\omega^2)=t^2-t(\\omega+\\omega^2)+\\omega^3=t^2+t+1$ since $\\omega+\\omega^2=-1$ and $\\omega^3=1$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Evaluate one pair",
+          "bodyLatex": "$(t-\\omega)(t-\\omega^2)=t^2+t+1$; with $t=5$: $31$, and with $t=1$: $3$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Multiply",
+          "bodyLatex": "$(31)(3)=93$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (a^2+a+1)(b^2+b+1) = 93."
+      }
+    },
+    "unlim-M03-q129": {
+      "conceptSummary": "$\\left|\\dfrac{z_1}{z_2}\\right|^2=\\dfrac{|z_1|^2}{|z_2|^2}=\\dfrac{a^2+b^2}{c^2+d^2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Squared moduli",
+          "bodyLatex": "$|z_1|^2=1156$ and $|z_2|^2=625$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Divide",
+          "bodyLatex": "$\\left|\\dfrac{z_1}{z_2}\\right|^2=\\dfrac{1156}{625}=\\frac{1156}{625}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (a^2+b^2)/(c^2+d^2) = 1156/625."
+      }
+    },
+    "unlim-M03-q130": {
+      "conceptSummary": "$\\left|\\dfrac{z_1}{z_2}\\right|^2=\\dfrac{|z_1|^2}{|z_2|^2}=\\dfrac{a^2+b^2}{c^2+d^2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Squared moduli",
+          "bodyLatex": "$|z_1|^2=3721$ and $|z_2|^2=225$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Divide",
+          "bodyLatex": "$\\left|\\dfrac{z_1}{z_2}\\right|^2=\\dfrac{3721}{225}=\\frac{3721}{225}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (a^2+b^2)/(c^2+d^2) = 3721/225."
+      }
+    },
+    "unlim-M03-q131": {
+      "conceptSummary": "$\\left|\\dfrac{z_1}{z_2}\\right|^2=\\dfrac{|z_1|^2}{|z_2|^2}=\\dfrac{a^2+b^2}{c^2+d^2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Squared moduli",
+          "bodyLatex": "$|z_1|^2=2809$ and $|z_2|^2=841$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Divide",
+          "bodyLatex": "$\\left|\\dfrac{z_1}{z_2}\\right|^2=\\dfrac{2809}{841}=\\frac{2809}{841}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (a^2+b^2)/(c^2+d^2) = 2809/841."
+      }
+    },
+    "unlim-M03-q132": {
+      "conceptSummary": "$\\left|\\dfrac{z_1}{z_2}\\right|^2=\\dfrac{|z_1|^2}{|z_2|^2}=\\dfrac{a^2+b^2}{c^2+d^2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Squared moduli",
+          "bodyLatex": "$|z_1|^2=3721$ and $|z_2|^2=25$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Divide",
+          "bodyLatex": "$\\left|\\dfrac{z_1}{z_2}\\right|^2=\\dfrac{3721}{25}=\\frac{3721}{25}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (a^2+b^2)/(c^2+d^2) = 3721/25."
+      }
+    },
+    "unlim-M03-q133": {
+      "conceptSummary": "$(a+bi)(c+di)=(ac-bd)+(ad+bc)i$, so $\\operatorname{Im}(z_1z_2)=ad+bc$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Expand the product",
+          "bodyLatex": "$z_1z_2=(15)+(29)i$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Read the imaginary part",
+          "bodyLatex": "$\\operatorname{Im}(z_1z_2)=ad+bc=29$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: Im((a+bi)(c+di)) = ad+bc = 29."
+      }
+    },
+    "unlim-M03-q134": {
+      "conceptSummary": "$(a+bi)(c+di)=(ac-bd)+(ad+bc)i$, so $\\operatorname{Im}(z_1z_2)=ad+bc$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Expand the product",
+          "bodyLatex": "$z_1z_2=(-6)+(-15)i$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Read the imaginary part",
+          "bodyLatex": "$\\operatorname{Im}(z_1z_2)=ad+bc=-15$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: Im((a+bi)(c+di)) = ad+bc = -15."
+      }
+    },
+    "unlim-M03-q135": {
+      "conceptSummary": "$(a+bi)(c+di)=(ac-bd)+(ad+bc)i$, so $\\operatorname{Im}(z_1z_2)=ad+bc$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Expand the product",
+          "bodyLatex": "$z_1z_2=(12)+(8)i$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Read the imaginary part",
+          "bodyLatex": "$\\operatorname{Im}(z_1z_2)=ad+bc=8$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: Im((a+bi)(c+di)) = ad+bc = 8."
+      }
+    },
+    "unlim-M03-q136": {
+      "conceptSummary": "$(a+bi)(c+di)=(ac-bd)+(ad+bc)i$, so $\\operatorname{Im}(z_1z_2)=ad+bc$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Expand the product",
+          "bodyLatex": "$z_1z_2=(2)+(14)i$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Read the imaginary part",
+          "bodyLatex": "$\\operatorname{Im}(z_1z_2)=ad+bc=14$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: Im((a+bi)(c+di)) = ad+bc = 14."
+      }
+    },
+    "unlim-M03-q137": {
+      "conceptSummary": "$z^2=(a^2-b^2)+2abi$, so $\\operatorname{Im}(z^2)=2ab$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Square",
+          "bodyLatex": "$z^2=(0)+(32)i$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Imaginary part",
+          "bodyLatex": "$\\operatorname{Im}(z^2)=2ab=32$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: Im((a+bi)^2) = 2ab = 32."
+      }
+    },
+    "unlim-M03-q138": {
+      "conceptSummary": "$z^2=(a^2-b^2)+2abi$, so $\\operatorname{Im}(z^2)=2ab$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Square",
+          "bodyLatex": "$z^2=(-20)+(48)i$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Imaginary part",
+          "bodyLatex": "$\\operatorname{Im}(z^2)=2ab=48$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: Im((a+bi)^2) = 2ab = 48."
+      }
+    },
+    "unlim-M03-q139": {
+      "conceptSummary": "$z^2=(a^2-b^2)+2abi$, so $\\operatorname{Im}(z^2)=2ab$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Square",
+          "bodyLatex": "$z^2=(-5)+(12)i$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Imaginary part",
+          "bodyLatex": "$\\operatorname{Im}(z^2)=2ab=12$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: Im((a+bi)^2) = 2ab = 12."
+      }
+    },
+    "unlim-M03-q140": {
+      "conceptSummary": "$z^2=(a^2-b^2)+2abi$, so $\\operatorname{Im}(z^2)=2ab$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Square",
+          "bodyLatex": "$z^2=(0)+(-72)i$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Imaginary part",
+          "bodyLatex": "$\\operatorname{Im}(z^2)=2ab=-72$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: Im((a+bi)^2) = 2ab = -72."
+      }
+    },
+    "unlim-M03-q141": {
+      "conceptSummary": "Writing $z=x+iy$: $pz+q\\bar z=(p+q)x+i(p-q)y$, so $x=\\dfrac{c}{p+q}$, $y=\\dfrac{d}{p-q}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Split into components",
+          "bodyLatex": "$(p+q)x=c$ and $(p-q)y=d$ give $x=\\dfrac{4}{4}=1$, $y=\\dfrac{-2}{-2}=1$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Squared modulus",
+          "bodyLatex": "$|z|^2=x^2+y^2=2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (c/(p+q))^2+(d/(p-q))^2 = 2."
+      }
+    },
+    "unlim-M03-q142": {
+      "conceptSummary": "Writing $z=x+iy$: $pz+q\\bar z=(p+q)x+i(p-q)y$, so $x=\\dfrac{c}{p+q}$, $y=\\dfrac{d}{p-q}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Split into components",
+          "bodyLatex": "$(p+q)x=c$ and $(p-q)y=d$ give $x=\\dfrac{8}{4}=2$, $y=\\dfrac{8}{2}=4$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Squared modulus",
+          "bodyLatex": "$|z|^2=x^2+y^2=20$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (c/(p+q))^2+(d/(p-q))^2 = 20."
+      }
+    },
+    "unlim-M03-q143": {
+      "conceptSummary": "Writing $z=x+iy$: $pz+q\\bar z=(p+q)x+i(p-q)y$, so $x=\\dfrac{c}{p+q}$, $y=\\dfrac{d}{p-q}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Split into components",
+          "bodyLatex": "$(p+q)x=c$ and $(p-q)y=d$ give $x=\\dfrac{16}{4}=4$, $y=\\dfrac{-4}{-2}=2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Squared modulus",
+          "bodyLatex": "$|z|^2=x^2+y^2=20$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (c/(p+q))^2+(d/(p-q))^2 = 20."
+      }
+    },
+    "unlim-M03-q144": {
+      "conceptSummary": "Writing $z=x+iy$: $pz+q\\bar z=(p+q)x+i(p-q)y$, so $x=\\dfrac{c}{p+q}$, $y=\\dfrac{d}{p-q}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Split into components",
+          "bodyLatex": "$(p+q)x=c$ and $(p-q)y=d$ give $x=\\dfrac{15}{5}=3$, $y=\\dfrac{-2}{-1}=2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Squared modulus",
+          "bodyLatex": "$|z|^2=x^2+y^2=13$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (c/(p+q))^2+(d/(p-q))^2 = 13."
+      }
+    },
+    "unlim-M03-q145": {
+      "conceptSummary": "The least distance from $p$ to the line equals $\\dfrac{|(x_2-x_1)(v-y_1)-(y_2-y_1)(u-x_1)|}{|z_2-z_1|}$ (cross-product over base length).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Cross product with the direction",
+          "bodyLatex": "$|(x_2-x_1)(v-y_1)-(y_2-y_1)(u-x_1)|=|12\\\\cdot-63-5\\\\cdot-159|=39$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Divide by the base length",
+          "bodyLatex": "$|z_2-z_1|=\\sqrt{144+25}=13$, so the least distance is $\\dfrac{39}{13}=3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: |cross|/|z2-z1| = 3."
+      }
+    },
+    "unlim-M03-q146": {
+      "conceptSummary": "The least distance from $p$ to the line equals $\\dfrac{|(x_2-x_1)(v-y_1)-(y_2-y_1)(u-x_1)|}{|z_2-z_1|}$ (cross-product over base length).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Cross product with the direction",
+          "bodyLatex": "$|(x_2-x_1)(v-y_1)-(y_2-y_1)(u-x_1)|=|5\\\\cdot118-12\\\\cdot47|=26$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Divide by the base length",
+          "bodyLatex": "$|z_2-z_1|=\\sqrt{25+144}=13$, so the least distance is $\\dfrac{26}{13}=2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: |cross|/|z2-z1| = 2."
+      }
+    },
+    "unlim-M03-q147": {
+      "conceptSummary": "The least distance from $p$ to the line equals $\\dfrac{|(x_2-x_1)(v-y_1)-(y_2-y_1)(u-x_1)|}{|z_2-z_1|}$ (cross-product over base length).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Cross product with the direction",
+          "bodyLatex": "$|(x_2-x_1)(v-y_1)-(y_2-y_1)(u-x_1)|=|20\\\\cdot-66-21\\\\cdot-67|=87$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Divide by the base length",
+          "bodyLatex": "$|z_2-z_1|=\\sqrt{400+441}=29$, so the least distance is $\\dfrac{87}{29}=3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: |cross|/|z2-z1| = 3."
+      }
+    },
+    "unlim-M03-q148": {
+      "conceptSummary": "The least distance from $p$ to the line equals $\\dfrac{|(x_2-x_1)(v-y_1)-(y_2-y_1)(u-x_1)|}{|z_2-z_1|}$ (cross-product over base length).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Cross product with the direction",
+          "bodyLatex": "$|(x_2-x_1)(v-y_1)-(y_2-y_1)(u-x_1)|=|12\\\\cdot-1-16\\\\cdot-2|=20$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Divide by the base length",
+          "bodyLatex": "$|z_2-z_1|=\\sqrt{144+256}=20$, so the least distance is $\\dfrac{20}{20}=1$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: |cross|/|z2-z1| = 1."
+      }
+    },
+    "unlim-M03-q149": {
+      "conceptSummary": "A regular $n$-gon inscribed in a circle of radius $r$ has area $\\dfrac{n}{2}r^2\\sin\\dfrac{2\\pi}{n}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Area formula",
+          "bodyLatex": "$\\dfrac{n}{2}r^2\\sin\\dfrac{2\\pi}{n}=\\dfrac{3}{2}\\\\cdot1\\\\cdot\\sin\\dfrac{2\\pi}{3}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate",
+          "bodyLatex": "$=\\frac{3 \\cdot \\sqrt{3}}{4}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: r^2 * n/2 * sin(2*pi/n) = 3*sqrt(3)/4."
+      }
+    },
+    "unlim-M03-q150": {
+      "conceptSummary": "A regular $n$-gon inscribed in a circle of radius $r$ has area $\\dfrac{n}{2}r^2\\sin\\dfrac{2\\pi}{n}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Area formula",
+          "bodyLatex": "$\\dfrac{n}{2}r^2\\sin\\dfrac{2\\pi}{n}=\\dfrac{6}{2}\\\\cdot4\\\\cdot\\sin\\dfrac{2\\pi}{6}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate",
+          "bodyLatex": "$=6 \\cdot \\sqrt{3}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: r^2 * n/2 * sin(2*pi/n) = 6*sqrt(3)."
+      }
+    },
+    "unlim-M03-q151": {
+      "conceptSummary": "A regular $n$-gon inscribed in a circle of radius $r$ has area $\\dfrac{n}{2}r^2\\sin\\dfrac{2\\pi}{n}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Area formula",
+          "bodyLatex": "$\\dfrac{n}{2}r^2\\sin\\dfrac{2\\pi}{n}=\\dfrac{3}{2}\\\\cdot9\\\\cdot\\sin\\dfrac{2\\pi}{3}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate",
+          "bodyLatex": "$=\\frac{27 \\cdot \\sqrt{3}}{4}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: r^2 * n/2 * sin(2*pi/n) = 27*sqrt(3)/4."
+      }
+    },
+    "unlim-M03-q152": {
+      "conceptSummary": "A regular $n$-gon inscribed in a circle of radius $r$ has area $\\dfrac{n}{2}r^2\\sin\\dfrac{2\\pi}{n}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Area formula",
+          "bodyLatex": "$\\dfrac{n}{2}r^2\\sin\\dfrac{2\\pi}{n}=\\dfrac{4}{2}\\\\cdot9\\\\cdot\\sin\\dfrac{2\\pi}{4}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate",
+          "bodyLatex": "$=18$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: r^2 * n/2 * sin(2*pi/n) = 18."
+      }
+    },
+    "unlim-M03-q153": {
+      "conceptSummary": "Taking moduli: $|z|^{n}=|z|$, so $z=0$ or $|z|=1$; for $|z|=1$, $\\bar z=z^{-1}$ gives $z^{n+1}=1$ with $n+1$ roots.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Modulus analysis",
+          "bodyLatex": "$|z|^{n}=|z| \\Rightarrow |z|=0$ or $|z|=1$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Count the unit-circle branch",
+          "bodyLatex": "For $|z|=1$: $z^{n}=z^{-1} \\Rightarrow z^{{n + 1}}=1$ has $6$ solutions; together with $z=0$ the total is $7$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (n+1 roots of z^(n+1)=1) + z=0 = 7."
+      }
+    },
+    "unlim-M03-q154": {
+      "conceptSummary": "Taking moduli: $|z|^{n}=|z|$, so $z=0$ or $|z|=1$; for $|z|=1$, $\\bar z=z^{-1}$ gives $z^{n+1}=1$ with $n+1$ roots.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Modulus analysis",
+          "bodyLatex": "$|z|^{n}=|z| \\Rightarrow |z|=0$ or $|z|=1$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Count the unit-circle branch",
+          "bodyLatex": "For $|z|=1$: $z^{n}=z^{-1} \\Rightarrow z^{{n + 1}}=1$ has $3$ solutions; together with $z=0$ the total is $4$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (n+1 roots of z^(n+1)=1) + z=0 = 4."
+      }
+    },
+    "unlim-M03-q155": {
+      "conceptSummary": "Taking moduli: $|z|^{n}=|z|$, so $z=0$ or $|z|=1$; for $|z|=1$, $\\bar z=z^{-1}$ gives $z^{n+1}=1$ with $n+1$ roots.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Modulus analysis",
+          "bodyLatex": "$|z|^{n}=|z| \\Rightarrow |z|=0$ or $|z|=1$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Count the unit-circle branch",
+          "bodyLatex": "For $|z|=1$: $z^{n}=z^{-1} \\Rightarrow z^{{n + 1}}=1$ has $4$ solutions; together with $z=0$ the total is $5$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (n+1 roots of z^(n+1)=1) + z=0 = 5."
+      }
+    },
+    "unlim-M03-q156": {
+      "conceptSummary": "Taking moduli: $|z|^{n}=|z|$, so $z=0$ or $|z|=1$; for $|z|=1$, $\\bar z=z^{-1}$ gives $z^{n+1}=1$ with $n+1$ roots.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Modulus analysis",
+          "bodyLatex": "$|z|^{n}=|z| \\Rightarrow |z|=0$ or $|z|=1$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Count the unit-circle branch",
+          "bodyLatex": "For $|z|=1$: $z^{n}=z^{-1} \\Rightarrow z^{{n + 1}}=1$ has $5$ solutions; together with $z=0$ the total is $6$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (n+1 roots of z^(n+1)=1) + z=0 = 6."
+      }
+    },
+    "unlim-M03-q157": {
+      "conceptSummary": "By Euler's form $e^{i\\theta}+e^{-i\\theta}=2\\cos\\theta$, so $z^n+z^{-n}=2\\cos\\dfrac{n\\pi}{k}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply Euler's identity",
+          "bodyLatex": "$z^{n}+z^{-n}=2\\cos\\dfrac{n\\pi}{k}=2\\cos\\dfrac{3\\pi}{2}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate",
+          "bodyLatex": "$=0$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 2*cos(n*pi/k) = 0."
+      }
+    },
+    "unlim-M03-q158": {
+      "conceptSummary": "By Euler's form $e^{i\\theta}+e^{-i\\theta}=2\\cos\\theta$, so $z^n+z^{-n}=2\\cos\\dfrac{n\\pi}{k}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply Euler's identity",
+          "bodyLatex": "$z^{n}+z^{-n}=2\\cos\\dfrac{n\\pi}{k}=2\\cos\\dfrac{2\\pi}{6}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate",
+          "bodyLatex": "$=1$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 2*cos(n*pi/k) = 1."
+      }
+    },
+    "unlim-M03-q159": {
+      "conceptSummary": "By Euler's form $e^{i\\theta}+e^{-i\\theta}=2\\cos\\theta$, so $z^n+z^{-n}=2\\cos\\dfrac{n\\pi}{k}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply Euler's identity",
+          "bodyLatex": "$z^{n}+z^{-n}=2\\cos\\dfrac{n\\pi}{k}=2\\cos\\dfrac{3\\pi}{6}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate",
+          "bodyLatex": "$=0$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 2*cos(n*pi/k) = 0."
+      }
+    },
+    "unlim-M03-q160": {
+      "conceptSummary": "By Euler's form $e^{i\\theta}+e^{-i\\theta}=2\\cos\\theta$, so $z^n+z^{-n}=2\\cos\\dfrac{n\\pi}{k}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply Euler's identity",
+          "bodyLatex": "$z^{n}+z^{-n}=2\\cos\\dfrac{n\\pi}{k}=2\\cos\\dfrac{1\\pi}{3}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate",
+          "bodyLatex": "$=1$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 2*cos(n*pi/k) = 1."
+      }
+    },
+    "unlim-M03-q161": {
+      "conceptSummary": "$|z^n|=|z|^n=(a^2+b^2)^{n/2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Modulus of z",
+          "bodyLatex": "$|z|=\\sqrt{144+25}=13$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Raise to the power",
+          "bodyLatex": "$|z^{n}|=|z|^{n}=13^{3}=2197$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: sqrt(a^2+b^2)^n = 2197."
+      }
+    },
+    "unlim-M03-q162": {
+      "conceptSummary": "$|z^n|=|z|^n=(a^2+b^2)^{n/2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Modulus of z",
+          "bodyLatex": "$|z|=\\sqrt{9+16}=5$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Raise to the power",
+          "bodyLatex": "$|z^{n}|=|z|^{n}=5^{3}=125$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: sqrt(a^2+b^2)^n = 125."
+      }
+    },
+    "unlim-M03-q163": {
+      "conceptSummary": "$|z^n|=|z|^n=(a^2+b^2)^{n/2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Modulus of z",
+          "bodyLatex": "$|z|=\\sqrt{256+900}=34$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Raise to the power",
+          "bodyLatex": "$|z^{n}|=|z|^{n}=34^{4}=1336336$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: sqrt(a^2+b^2)^n = 1336336."
+      }
+    },
+    "unlim-M03-q164": {
+      "conceptSummary": "$|z^n|=|z|^n=(a^2+b^2)^{n/2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Modulus of z",
+          "bodyLatex": "$|z|=\\sqrt{225+64}=17$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Raise to the power",
+          "bodyLatex": "$|z^{n}|=|z|^{n}=17^{4}=83521$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: sqrt(a^2+b^2)^n = 83521."
+      }
+    },
+    "unlim-M03-q165": {
+      "conceptSummary": "$(a+xi)(c-di)=(ac+xd)+(xc-ad)i$; purely imaginary forces the real part $ac+xd$ to vanish.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Set the real part to zero",
+          "bodyLatex": "$ac+xd=8+2x=0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve",
+          "bodyLatex": "$x=-\\dfrac{ac}{d}=-4$ (the imaginary part $xc-ad=-16\\neq0$, so the number is indeed purely imaginary)."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: x = -a*c/d = -4."
+      }
+    },
+    "unlim-M03-q166": {
+      "conceptSummary": "$(a+xi)(c-di)=(ac+xd)+(xc-ad)i$; purely imaginary forces the real part $ac+xd$ to vanish.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Set the real part to zero",
+          "bodyLatex": "$ac+xd=2+1x=0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve",
+          "bodyLatex": "$x=-\\dfrac{ac}{d}=-2$ (the imaginary part $xc-ad=-5\\neq0$, so the number is indeed purely imaginary)."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: x = -a*c/d = -2."
+      }
+    },
+    "unlim-M03-q167": {
+      "conceptSummary": "$(a+xi)(c-di)=(ac+xd)+(xc-ad)i$; purely imaginary forces the real part $ac+xd$ to vanish.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Set the real part to zero",
+          "bodyLatex": "$ac+xd=6+1x=0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve",
+          "bodyLatex": "$x=-\\dfrac{ac}{d}=-6$ (the imaginary part $xc-ad=-15\\neq0$, so the number is indeed purely imaginary)."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: x = -a*c/d = -6."
+      }
+    },
+    "unlim-M03-q168": {
+      "conceptSummary": "$(a+xi)(c-di)=(ac+xd)+(xc-ad)i$; purely imaginary forces the real part $ac+xd$ to vanish.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Set the real part to zero",
+          "bodyLatex": "$ac+xd=9+3x=0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve",
+          "bodyLatex": "$x=-\\dfrac{ac}{d}=-3$ (the imaginary part $xc-ad=-18\\neq0$, so the number is indeed purely imaginary)."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: x = -a*c/d = -3."
+      }
+    },
+    "unlim-M03-q169": {
+      "conceptSummary": "A $90^\\circ$ anticlockwise turn about $C$ maps $z$ to $z'=C+i(z-C)$; multiplication by $i$ swaps and negates components.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Relative position",
+          "bodyLatex": "$z-C=(2)+(-1)i$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Rotate and translate",
+          "bodyLatex": "$i(z-C)=(1)+(2)i$, so $z'=(2)+(2)i$ and $\\operatorname{Re}(z')=2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: Re(c + i(z-c)) = c-b+d = 2."
+      }
+    },
+    "unlim-M03-q170": {
+      "conceptSummary": "A $90^\\circ$ anticlockwise turn about $C$ maps $z$ to $z'=C+i(z-C)$; multiplication by $i$ swaps and negates components.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Relative position",
+          "bodyLatex": "$z-C=(4)+(-5)i$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Rotate and translate",
+          "bodyLatex": "$i(z-C)=(5)+(4)i$, so $z'=(2)+(6)i$ and $\\operatorname{Re}(z')=2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: Re(c + i(z-c)) = c-b+d = 2."
+      }
+    },
+    "unlim-M03-q171": {
+      "conceptSummary": "A $90^\\circ$ anticlockwise turn about $C$ maps $z$ to $z'=C+i(z-C)$; multiplication by $i$ swaps and negates components.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Relative position",
+          "bodyLatex": "$z-C=(3)+(7)i$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Rotate and translate",
+          "bodyLatex": "$i(z-C)=(-7)+(3)i$, so $z'=(-9)+(0)i$ and $\\operatorname{Re}(z')=-9$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: Re(c + i(z-c)) = c-b+d = -9."
+      }
+    },
+    "unlim-M03-q172": {
+      "conceptSummary": "A $90^\\circ$ anticlockwise turn about $C$ maps $z$ to $z'=C+i(z-C)$; multiplication by $i$ swaps and negates components.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Relative position",
+          "bodyLatex": "$z-C=(3)+(1)i$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Rotate and translate",
+          "bodyLatex": "$i(z-C)=(-1)+(3)i$, so $z'=(-2)+(2)i$ and $\\operatorname{Re}(z')=-2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: Re(c + i(z-c)) = c-b+d = -2."
+      }
+    },
+    "unlim-M03-q173": {
+      "conceptSummary": "$S=\\dfrac{1-i^n}{1-i}$ (geometric series); powers of $i$ repeat with period $4$, so $|S|\\in\\{0,1,\\sqrt2\\}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Sum the series",
+          "bodyLatex": "$S=\\dfrac{1-i^{n}}{1-i}=\\dfrac{1-i^{15}}{1-i}=i$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Modulus",
+          "bodyLatex": "$|S|=1$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: |(1-i^n)/(1-i)| = 1."
+      }
+    },
+    "unlim-M03-q174": {
+      "conceptSummary": "$S=\\dfrac{1-i^n}{1-i}$ (geometric series); powers of $i$ repeat with period $4$, so $|S|\\in\\{0,1,\\sqrt2\\}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Sum the series",
+          "bodyLatex": "$S=\\dfrac{1-i^{n}}{1-i}=\\dfrac{1-i^{13}}{1-i}=1$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Modulus",
+          "bodyLatex": "$|S|=1$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: |(1-i^n)/(1-i)| = 1."
+      }
+    },
+    "unlim-M03-q175": {
+      "conceptSummary": "$S=\\dfrac{1-i^n}{1-i}$ (geometric series); powers of $i$ repeat with period $4$, so $|S|\\in\\{0,1,\\sqrt2\\}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Sum the series",
+          "bodyLatex": "$S=\\dfrac{1-i^{n}}{1-i}=\\dfrac{1-i^{26}}{1-i}=1 + i$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Modulus",
+          "bodyLatex": "$|S|=\\sqrt{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: |(1-i^n)/(1-i)| = sqrt(2)."
+      }
+    },
+    "unlim-M03-q176": {
+      "conceptSummary": "$S=\\dfrac{1-i^n}{1-i}$ (geometric series); powers of $i$ repeat with period $4$, so $|S|\\in\\{0,1,\\sqrt2\\}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Sum the series",
+          "bodyLatex": "$S=\\dfrac{1-i^{n}}{1-i}=\\dfrac{1-i^{12}}{1-i}=0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Modulus",
+          "bodyLatex": "$|S|=0$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: |(1-i^n)/(1-i)| = 0."
+      }
+    },
+    "unlim-M03-q177": {
+      "conceptSummary": "For a point $A$ and circle centre $C$ radius $r$, $\\max_{z\\in C}|z-A|=|A-C|+r$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Centre-to-point distance",
+          "bodyLatex": "$|A-C|=\\sqrt{(a-c)^2+(b-d)^2}=\\sqrt{25+144}=13$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Add the radius",
+          "bodyLatex": "$\\max|z-A|=13+7=20$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: sqrt((a-c)^2+(b-d)^2)+r = 20."
+      }
+    },
+    "unlim-M03-q178": {
+      "conceptSummary": "For a point $A$ and circle centre $C$ radius $r$, $\\max_{z\\in C}|z-A|=|A-C|+r$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Centre-to-point distance",
+          "bodyLatex": "$|A-C|=\\sqrt{(a-c)^2+(b-d)^2}=\\sqrt{81+144}=15$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Add the radius",
+          "bodyLatex": "$\\max|z-A|=15+7=22$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: sqrt((a-c)^2+(b-d)^2)+r = 22."
+      }
+    },
+    "unlim-M03-q179": {
+      "conceptSummary": "For a point $A$ and circle centre $C$ radius $r$, $\\max_{z\\in C}|z-A|=|A-C|+r$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Centre-to-point distance",
+          "bodyLatex": "$|A-C|=\\sqrt{(a-c)^2+(b-d)^2}=\\sqrt{121+3600}=61$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Add the radius",
+          "bodyLatex": "$\\max|z-A|=61+10=71$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: sqrt((a-c)^2+(b-d)^2)+r = 71."
+      }
+    },
+    "unlim-M03-q180": {
+      "conceptSummary": "For a point $A$ and circle centre $C$ radius $r$, $\\max_{z\\in C}|z-A|=|A-C|+r$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Centre-to-point distance",
+          "bodyLatex": "$|A-C|=\\sqrt{(a-c)^2+(b-d)^2}=\\sqrt{400+441}=29$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Add the radius",
+          "bodyLatex": "$\\max|z-A|=29+4=33$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: sqrt((a-c)^2+(b-d)^2)+r = 33."
+      }
+    },
+    "unlim-M03-q181": {
+      "conceptSummary": "The area equals half the absolute cross product $\\tfrac12\\left|(x_2-x_1)(y_3-y_1)-(y_2-y_1)(x_3-x_1)\\right|$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Cross product",
+          "bodyLatex": "$\\left|(x_2-x_1)(y_3-y_1)-(y_2-y_1)(x_3-x_1)\\right|=28$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Half",
+          "bodyLatex": "$\\text{area}=\\dfrac{28}{2}=14$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: |cross|/2 = 14."
+      }
+    },
+    "unlim-M03-q182": {
+      "conceptSummary": "The area equals half the absolute cross product $\\tfrac12\\left|(x_2-x_1)(y_3-y_1)-(y_2-y_1)(x_3-x_1)\\right|$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Cross product",
+          "bodyLatex": "$\\left|(x_2-x_1)(y_3-y_1)-(y_2-y_1)(x_3-x_1)\\right|=16$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Half",
+          "bodyLatex": "$\\text{area}=\\dfrac{16}{2}=8$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: |cross|/2 = 8."
+      }
+    },
+    "unlim-M03-q183": {
+      "conceptSummary": "The area equals half the absolute cross product $\\tfrac12\\left|(x_2-x_1)(y_3-y_1)-(y_2-y_1)(x_3-x_1)\\right|$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Cross product",
+          "bodyLatex": "$\\left|(x_2-x_1)(y_3-y_1)-(y_2-y_1)(x_3-x_1)\\right|=69$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Half",
+          "bodyLatex": "$\\text{area}=\\dfrac{69}{2}=\\frac{69}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: |cross|/2 = 69/2."
+      }
+    },
+    "unlim-M03-q184": {
+      "conceptSummary": "The area equals half the absolute cross product $\\tfrac12\\left|(x_2-x_1)(y_3-y_1)-(y_2-y_1)(x_3-x_1)\\right|$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Cross product",
+          "bodyLatex": "$\\left|(x_2-x_1)(y_3-y_1)-(y_2-y_1)(x_3-x_1)\\right|=4$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Half",
+          "bodyLatex": "$\\text{area}=\\dfrac{4}{2}=2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: |cross|/2 = 2."
+      }
+    },
+    "unlim-M03-q185": {
+      "conceptSummary": "Collinearity means the cross product vanishes: $(x_2-x_1)(y-y_1)-(y_2-y_1)(x_3-x_1)=0$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Cross-product condition",
+          "bodyLatex": "$(x_2-x_1)(y-y_1)=(y_2-y_1)(x_3-x_1)=-4$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve for y",
+          "bodyLatex": "$y=y_1+\\dfrac{(y_2-y_1)(x_3-x_1)}{x_2-x_1}=4$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: y1+(y2-y1)(x3-x1)/(x2-x1) = 4."
+      }
+    },
+    "unlim-M03-q186": {
+      "conceptSummary": "Collinearity means the cross product vanishes: $(x_2-x_1)(y-y_1)-(y_2-y_1)(x_3-x_1)=0$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Cross-product condition",
+          "bodyLatex": "$(x_2-x_1)(y-y_1)=(y_2-y_1)(x_3-x_1)=-15$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve for y",
+          "bodyLatex": "$y=y_1+\\dfrac{(y_2-y_1)(x_3-x_1)}{x_2-x_1}=2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: y1+(y2-y1)(x3-x1)/(x2-x1) = 2."
+      }
+    },
+    "unlim-M03-q187": {
+      "conceptSummary": "Collinearity means the cross product vanishes: $(x_2-x_1)(y-y_1)-(y_2-y_1)(x_3-x_1)=0$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Cross-product condition",
+          "bodyLatex": "$(x_2-x_1)(y-y_1)=(y_2-y_1)(x_3-x_1)=-4$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve for y",
+          "bodyLatex": "$y=y_1+\\dfrac{(y_2-y_1)(x_3-x_1)}{x_2-x_1}=4$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: y1+(y2-y1)(x3-x1)/(x2-x1) = 4."
+      }
+    },
+    "unlim-M03-q188": {
+      "conceptSummary": "Collinearity means the cross product vanishes: $(x_2-x_1)(y-y_1)-(y_2-y_1)(x_3-x_1)=0$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Cross-product condition",
+          "bodyLatex": "$(x_2-x_1)(y-y_1)=(y_2-y_1)(x_3-x_1)=-12$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve for y",
+          "bodyLatex": "$y=y_1+\\dfrac{(y_2-y_1)(x_3-x_1)}{x_2-x_1}=-4$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: y1+(y2-y1)(x3-x1)/(x2-x1) = -4."
+      }
+    },
+    "unlim-M03-q189": {
+      "conceptSummary": "$\\arg(1+i)=\\pi/4$ and $\\arg(1-i)=-\\pi/4$, so the quotient has argument $(m+n)\\pi/4$, wrapped into $(-\\pi,\\pi]$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Argument of the quotient",
+          "bodyLatex": "$m\\cdot\\dfrac{\\pi}{4}-n\\left(-\\dfrac{\\pi}{4}\\right)=\\dfrac{(m+n)\\pi}{4}=\\dfrac{5\\pi}{4}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Principal value",
+          "bodyLatex": "$\\arg=- \\frac{3 \\cdot \\pi}{4}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (m+n)*pi/4 wrapped into (-pi,pi] = -3*pi/4."
+      }
+    },
+    "unlim-M03-q190": {
+      "conceptSummary": "$\\arg(1+i)=\\pi/4$ and $\\arg(1-i)=-\\pi/4$, so the quotient has argument $(m+n)\\pi/4$, wrapped into $(-\\pi,\\pi]$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Argument of the quotient",
+          "bodyLatex": "$m\\cdot\\dfrac{\\pi}{4}-n\\left(-\\dfrac{\\pi}{4}\\right)=\\dfrac{(m+n)\\pi}{4}=\\dfrac{3\\pi}{4}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Principal value",
+          "bodyLatex": "$\\arg=\\frac{3 \\cdot \\pi}{4}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (m+n)*pi/4 wrapped into (-pi,pi] = 3*pi/4."
+      }
+    },
+    "unlim-M03-q191": {
+      "conceptSummary": "$\\arg(1+i)=\\pi/4$ and $\\arg(1-i)=-\\pi/4$, so the quotient has argument $(m+n)\\pi/4$, wrapped into $(-\\pi,\\pi]$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Argument of the quotient",
+          "bodyLatex": "$m\\cdot\\dfrac{\\pi}{4}-n\\left(-\\dfrac{\\pi}{4}\\right)=\\dfrac{(m+n)\\pi}{4}=\\dfrac{4\\pi}{4}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Principal value",
+          "bodyLatex": "$\\arg=\\pi$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (m+n)*pi/4 wrapped into (-pi,pi] = pi."
+      }
+    },
+    "unlim-M03-q192": {
+      "conceptSummary": "$\\arg(1+i)=\\pi/4$ and $\\arg(1-i)=-\\pi/4$, so the quotient has argument $(m+n)\\pi/4$, wrapped into $(-\\pi,\\pi]$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Argument of the quotient",
+          "bodyLatex": "$m\\cdot\\dfrac{\\pi}{4}-n\\left(-\\dfrac{\\pi}{4}\\right)=\\dfrac{(m+n)\\pi}{4}=\\dfrac{6\\pi}{4}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Principal value",
+          "bodyLatex": "$\\arg=- \\frac{\\pi}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (m+n)*pi/4 wrapped into (-pi,pi] = -pi/2."
+      }
     }
   }
 }

@@ -56,7 +56,7 @@
 | P10 | PHYS | Transmission of Heat | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
 | M01 | MATH | Matrices up to Order 3 | 4 | 25 | 8 | 33 | 37 | 148 | GATES GREEN — Step 8 re-review pending | Owner exact-four normalization supersedes prior DONE at `059d1dd`; review required |
 | M02 | MATH | Determinants up to Order 3 | 4 | 32 | 5 | 37 | 41 | 164 | GATES GREEN — Step 8 re-review pending | Owner exact-four normalization supersedes prior approval at `b249b2c`; review required |
-| M03 | MATH | Complex Numbers | 4 | 12 | 1 | 3 | 20 | 80 | GATES GREEN — combined M01+M03 review pending | Owner exact-four normalization + 16 new templates (15 tier-1, 1 tier-2); single-reply combined review authorized |
+| M03 | MATH | Complex Numbers | 4 | 12 | 1 | 3 | 42 | 168 | GATES GREEN — combined M01+M03 review pending | Owner no-cap directive: 2 waves, 38 new templates (33 tier-1, 5 tier-2); single-reply combined review authorized |
 | M04 | MATH | Co-ordinate Geometry (2D) | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
 | M05 | MATH | Vector Algebra | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
 | M06 | MATH | Differential Calculus | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
@@ -92,7 +92,7 @@
 
 ## Summary
 
-- Units: **42** · Current authored totals: **256 templates / 1,956 questions**.
+- Units: **42** · Current authored totals: **278 templates / 2,044 questions**.
   Owner amendment (2026-12-06): every type/template — existing and new — emits
   exactly 4 questions when its unit is processed or normalized; the legacy-count
   freeze is superseded.
@@ -102,11 +102,16 @@
 - M03 normalization + expansion (2026-12-06) removes its 24 surplus legacy
   draws and adds 16 templates × 4: 1,916 → **1,956** questions;
   20 templates × 4 = 80 (15 tier-1 PYQ-backed, 1 tier-2 canonical gap).
+- M03 second wave (2026-12-06, owner no-cap directive) adds 22 templates × 4:
+  1,956 → **2,044** questions; 42 templates × 4 = 168 (17 further tier-1,
+  4 tier-2, plus the 4 legacy types); several earlier tier-3 exclusions were
+  redesigned into Cat-I value/count questions and included.
 - Units DONE: **0 / 42** under the exact-four rule. M01 (37 templates), M02
-  (41 templates) and M03 (20 templates) are **GATES GREEN — combined
+  (41 templates) and M03 (42 templates) are **GATES GREEN — combined
   M01+M03 review pending**: the owner authorized a single independent reviewer
-  reply covering the M01 normalization (`639ce9a..733a87d`) and the M03
-  expansion together; earlier approvals are historical.
+  reply covering the M01 normalization (`639ce9a..733a87d`) and the full M03
+  expansion (both waves, `733a87d..HEAD`) together; earlier approvals are
+  historical.
 - M01: **37 templates × 4 = 148 questions**; prior approvals (`059d1dd`, and the
   branch audits before it) are historical. Exact-four revision needs fresh review.
 - M02: **41 templates × 4 = 164 questions**; prior approval at `b249b2c` and supplied

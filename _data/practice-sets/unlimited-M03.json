@@ -9,10 +9,10 @@
   "unitIds": [
     "M03"
   ],
-  "questionCount": 80,
-  "maxTwelfths": 960,
-  "recommendedMinutes": 160,
-  "authoringNote": "Procedurally generated, 100% originally authored, SymPy-verified (80 questions).",
+  "questionCount": 168,
+  "maxTwelfths": 2016,
+  "recommendedMinutes": 336,
+  "authoringNote": "Procedurally generated, 100% originally authored, SymPy-verified (168 questions).",
   "questions": [
     {
       "id": "unlim-M03-q001",
@@ -3772,6 +3772,4142 @@
       "tags": [
         "complex-numbers",
         "square-root"
+      ]
+    },
+    {
+      "id": "unlim-M03-q105",
+      "qNumber": 81,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $z_1=a+bi$ and $z_2=c+di$ ($i=\\sqrt{-1}$), where $a=-9$, $b=-14$, $c=3$ and $d=2$, then $|z_1-z_2|$ is equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$28$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$12$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$16$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_distance_between (seed=38000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "complex-numbers",
+        "modulus"
+      ]
+    },
+    {
+      "id": "unlim-M03-q106",
+      "qNumber": 82,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $z_1=a+bi$ and $z_2=c+di$ ($i=\\sqrt{-1}$), where $a=10$, $b=24$, $c=3$ and $d=0$, then $|z_1-z_2|$ is equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$24$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$31$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$25$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$7$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_distance_between (seed=38100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "complex-numbers",
+        "modulus"
+      ]
+    },
+    {
+      "id": "unlim-M03-q107",
+      "qNumber": 83,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $z_1=a+bi$ and $z_2=c+di$ ($i=\\sqrt{-1}$), where $a=-8$, $b=37$, $c=1$ and $d=-3$, then $|z_1-z_2|$ is equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$40$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$41$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$49$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$9$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_distance_between (seed=38200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "complex-numbers",
+        "modulus"
+      ]
+    },
+    {
+      "id": "unlim-M03-q108",
+      "qNumber": 84,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $z_1=a+bi$ and $z_2=c+di$ ($i=\\sqrt{-1}$), where $a=15$, $b=8$, $c=0$ and $d=0$, then $|z_1-z_2|$ is equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$23$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$17$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$15$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_distance_between (seed=38300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "complex-numbers",
+        "modulus"
+      ]
+    },
+    {
+      "id": "unlim-M03-q109",
+      "qNumber": 85,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The principal argument of $z=a+bi$ ($i=\\sqrt{-1}$), where $a=2$ and $b=2$, is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{\\pi}{4}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$- \\frac{\\pi}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$- \\frac{\\pi}{4}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$- \\frac{5 \\cdot \\pi}{6}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_principal_arg (seed=39000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "complex-numbers",
+        "argument"
+      ]
+    },
+    {
+      "id": "unlim-M03-q110",
+      "qNumber": 86,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The principal argument of $z=a+bi$ ($i=\\sqrt{-1}$), where $a=0$ and $b=1$, is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{3 \\cdot \\pi}{4}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\pi$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{5 \\cdot \\pi}{6}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{\\pi}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_principal_arg (seed=39100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "complex-numbers",
+        "argument"
+      ]
+    },
+    {
+      "id": "unlim-M03-q111",
+      "qNumber": 87,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The principal argument of $z=a+bi$ ($i=\\sqrt{-1}$), where $a=1$ and $b=\\sqrt{3}$, is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$- \\frac{\\pi}{4}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{\\pi}{3}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{3 \\cdot \\pi}{4}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$- \\frac{\\pi}{6}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_principal_arg (seed=39201)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "complex-numbers",
+        "argument"
+      ]
+    },
+    {
+      "id": "unlim-M03-q112",
+      "qNumber": 88,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The principal argument of $z=a+bi$ ($i=\\sqrt{-1}$), where $a=3$ and $b=-3$, is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$- \\frac{\\pi}{4}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{\\pi}{3}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$- \\frac{\\pi}{6}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$- \\frac{3 \\cdot \\pi}{4}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_principal_arg (seed=39300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "complex-numbers",
+        "argument"
+      ]
+    },
+    {
+      "id": "unlim-M03-q113",
+      "qNumber": 89,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $z_1=a+bi$ and $z_2=c+di$ ($i=\\sqrt{-1}$), where $a=-3$, $b=0$, $c=0$ and $d=-2$, then the principal argument of $\\dfrac{z_1}{z_2}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$- \\frac{\\pi}{4}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$- \\frac{2 \\cdot \\pi}{3}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{2 \\cdot \\pi}{3}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$- \\frac{\\pi}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_arg_quotient (seed=40000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "complex-numbers",
+        "argument"
+      ]
+    },
+    {
+      "id": "unlim-M03-q114",
+      "qNumber": 90,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $z_1=a+bi$ and $z_2=c+di$ ($i=\\sqrt{-1}$), where $a=-2$, $b=2$, $c=-3$ and $d=-3$, then the principal argument of $\\dfrac{z_1}{z_2}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{5 \\cdot \\pi}{6}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{\\pi}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$- \\frac{3 \\cdot \\pi}{4}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$- \\frac{\\pi}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_arg_quotient (seed=40100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "complex-numbers",
+        "argument"
+      ]
+    },
+    {
+      "id": "unlim-M03-q115",
+      "qNumber": 91,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $z_1=a+bi$ and $z_2=c+di$ ($i=\\sqrt{-1}$), where $a=3$, $b=3$, $c=- \\sqrt{3}$ and $d=1$, then the principal argument of $\\dfrac{z_1}{z_2}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{2 \\cdot \\pi}{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{5 \\cdot \\pi}{6}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\pi$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$- \\frac{7 \\cdot \\pi}{12}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_arg_quotient (seed=40200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "complex-numbers",
+        "argument"
+      ]
+    },
+    {
+      "id": "unlim-M03-q116",
+      "qNumber": 92,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $z_1=a+bi$ and $z_2=c+di$ ($i=\\sqrt{-1}$), where $a=0$, $b=-2$, $c=2$ and $d=-2$, then the principal argument of $\\dfrac{z_1}{z_2}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$- \\frac{2 \\cdot \\pi}{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$- \\frac{5 \\cdot \\pi}{6}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{\\pi}{6}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$- \\frac{\\pi}{4}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_arg_quotient (seed=40300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "complex-numbers",
+        "argument"
+      ]
+    },
+    {
+      "id": "unlim-M03-q117",
+      "qNumber": 93,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $z_1=a+bi$ and $z_2=c+di$ ($i=\\sqrt{-1}$), where $a=35$, $b=12$, $c=24$ and $d=-70$, then $|z_1+z_2|^{2}$ is equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$6845$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$1369$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$12321$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$2738$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_modulus_sum_law (seed=41000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "complex-numbers",
+        "modulus"
+      ]
+    },
+    {
+      "id": "unlim-M03-q118",
+      "qNumber": 94,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $z_1=a+bi$ and $z_2=c+di$ ($i=\\sqrt{-1}$), where $a=9$, $b=12$, $c=24$ and $d=-18$, then $|z_1+z_2|^{2}$ is equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1125$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2025$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$450$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$225$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_modulus_sum_law (seed=41100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "complex-numbers",
+        "modulus"
+      ]
+    },
+    {
+      "id": "unlim-M03-q119",
+      "qNumber": 95,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $z_1=a+bi$ and $z_2=c+di$ ($i=\\sqrt{-1}$), where $a=24$, $b=7$, $c=7$ and $d=-24$, then $|z_1+z_2|^{2}$ is equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$625$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$1250$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$1251$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$2500$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_modulus_sum_law (seed=41200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "complex-numbers",
+        "modulus"
+      ]
+    },
+    {
+      "id": "unlim-M03-q120",
+      "qNumber": 96,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $z_1=a+bi$ and $z_2=c+di$ ($i=\\sqrt{-1}$), where $a=12$, $b=5$, $c=15$ and $d=-36$, then $|z_1+z_2|^{2}$ is equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$2704$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$1690$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$169$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$507$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_modulus_sum_law (seed=41300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "complex-numbers",
+        "modulus"
+      ]
+    },
+    {
+      "id": "unlim-M03-q121",
+      "qNumber": 97,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The number of complex numbers $z$ such that $|z|=1$ and $\\operatorname{Im}\\left(z^{n}\\right)=0$, where $n=6$, is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$12$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$7$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$10$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_unit_circle_count (seed=42000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "complex-numbers",
+        "roots-of-unity"
+      ]
+    },
+    {
+      "id": "unlim-M03-q122",
+      "qNumber": 98,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The number of complex numbers $z$ such that $|z|=1$ and $\\operatorname{Im}\\left(z^{n}\\right)=0$, where $n=5$, is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$6$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_unit_circle_count (seed=42100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "complex-numbers",
+        "roots-of-unity"
+      ]
+    },
+    {
+      "id": "unlim-M03-q123",
+      "qNumber": 99,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The number of complex numbers $z$ such that $|z|=1$ and $\\operatorname{Im}\\left(z^{n}\\right)=0$, where $n=4$, is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$8$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_unit_circle_count (seed=42200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "complex-numbers",
+        "roots-of-unity"
+      ]
+    },
+    {
+      "id": "unlim-M03-q124",
+      "qNumber": 100,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The number of complex numbers $z$ such that $|z|=1$ and $\\operatorname{Im}\\left(z^{n}\\right)=0$, where $n=3$, is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$12$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_unit_circle_count (seed=42301)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "complex-numbers",
+        "roots-of-unity"
+      ]
+    },
+    {
+      "id": "unlim-M03-q125",
+      "qNumber": 101,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $\\omega\\neq1$ is a cube root of unity, then the value of $(a-\\omega)(a-\\omega^{2})(b-\\omega)(b-\\omega^{2})$, where $a=1$ and $b=2$, is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$13$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$7$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$21$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_omega_product (seed=43000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "complex-numbers",
+        "roots-of-unity"
+      ]
+    },
+    {
+      "id": "unlim-M03-q126",
+      "qNumber": 102,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $\\omega\\neq1$ is a cube root of unity, then the value of $(a-\\omega)(a-\\omega^{2})(b-\\omega)(b-\\omega^{2})$, where $a=5$ and $b=2$, is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$57$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$31$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$217$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$7$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_omega_product (seed=43100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "complex-numbers",
+        "roots-of-unity"
+      ]
+    },
+    {
+      "id": "unlim-M03-q127",
+      "qNumber": 103,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $\\omega\\neq1$ is a cube root of unity, then the value of $(a-\\omega)(a-\\omega^{2})(b-\\omega)(b-\\omega^{2})$, where $a=4$ and $b=1$, is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$31$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$21$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$63$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_omega_product (seed=43200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "complex-numbers",
+        "roots-of-unity"
+      ]
+    },
+    {
+      "id": "unlim-M03-q128",
+      "qNumber": 104,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $\\omega\\neq1$ is a cube root of unity, then the value of $(a-\\omega)(a-\\omega^{2})(b-\\omega)(b-\\omega^{2})$, where $a=5$ and $b=1$, is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$31$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$93$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$43$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_omega_product (seed=43301)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "complex-numbers",
+        "roots-of-unity"
+      ]
+    },
+    {
+      "id": "unlim-M03-q129",
+      "qNumber": 105,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $z_1=a+bi$ and $z_2=c+di$ ($i=\\sqrt{-1}$), where $a=30$, $b=16$, $c=7$ and $d=24$, then $\\left|\\dfrac{z_1}{z_2}\\right|^{2}$ is equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{49}{25}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1156}{625}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{289}{169}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{625}{1156}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_quotient_modulus (seed=44000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "complex-numbers",
+        "modulus"
+      ]
+    },
+    {
+      "id": "unlim-M03-q130",
+      "qNumber": 106,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $z_1=a+bi$ and $z_2=c+di$ ($i=\\sqrt{-1}$), where $a=60$, $b=-11$, $c=9$ and $d=-12$, then $\\left|\\dfrac{z_1}{z_2}\\right|^{2}$ is equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{225}{3721}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{3721}{256}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{3844}{225}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{3721}{225}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_quotient_modulus (seed=44100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "complex-numbers",
+        "modulus"
+      ]
+    },
+    {
+      "id": "unlim-M03-q131",
+      "qNumber": 107,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $z_1=a+bi$ and $z_2=c+di$ ($i=\\sqrt{-1}$), where $a=45$, $b=28$, $c=-20$ and $d=21$, then $\\left|\\dfrac{z_1}{z_2}\\right|^{2}$ is equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{841}{2809}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{2809}{841}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{2809}{900}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{2916}{841}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_quotient_modulus (seed=44201)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "complex-numbers",
+        "modulus"
+      ]
+    },
+    {
+      "id": "unlim-M03-q132",
+      "qNumber": 108,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $z_1=a+bi$ and $z_2=c+di$ ($i=\\sqrt{-1}$), where $a=-60$, $b=-11$, $c=-3$ and $d=4$, then $\\left|\\dfrac{z_1}{z_2}\\right|^{2}$ is equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{3844}{25}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{25}{3721}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{3721}{25}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{3721}{36}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_quotient_modulus (seed=44301)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "complex-numbers",
+        "modulus"
+      ]
+    },
+    {
+      "id": "unlim-M03-q133",
+      "qNumber": 109,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $z_1=a+bi$ and $z_2=c+di$ ($i=\\sqrt{-1}$), where $a=1$, $b=-5$, $c=-5$ and $d=4$, then $\\operatorname{Im}\\left(z_1z_2\\right)$ is equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-21$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$28$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$29$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$15$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_multiply_imag (seed=45000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "complex-numbers",
+        "algebra"
+      ]
+    },
+    {
+      "id": "unlim-M03-q134",
+      "qNumber": 110,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $z_1=a+bi$ and $z_2=c+di$ ($i=\\sqrt{-1}$), where $a=0$, $b=-3$, $c=5$ and $d=-2$, then $\\operatorname{Im}\\left(z_1z_2\\right)$ is equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-15$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-6$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$15$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-16$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_multiply_imag (seed=45100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "complex-numbers",
+        "algebra"
+      ]
+    },
+    {
+      "id": "unlim-M03-q135",
+      "qNumber": 111,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $z_1=a+bi$ and $z_2=c+di$ ($i=\\sqrt{-1}$), where $a=-3$, $b=-2$, $c=-4$ and $d=0$, then $\\operatorname{Im}\\left(z_1z_2\\right)$ is equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$12$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-8$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$7$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_multiply_imag (seed=45200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "complex-numbers",
+        "algebra"
+      ]
+    },
+    {
+      "id": "unlim-M03-q136",
+      "qNumber": 112,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $z_1=a+bi$ and $z_2=c+di$ ($i=\\sqrt{-1}$), where $a=-1$, $b=3$, $c=4$ and $d=-2$, then $\\operatorname{Im}\\left(z_1z_2\\right)$ is equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$14$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$13$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-10$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_multiply_imag (seed=45300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "complex-numbers",
+        "algebra"
+      ]
+    },
+    {
+      "id": "unlim-M03-q137",
+      "qNumber": 113,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $z=a+bi$ ($i=\\sqrt{-1}$) with $a=4$ and $b=4$, then $\\operatorname{Im}\\left(z^{2}\\right)$ is equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$0$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$16$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$32$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-32$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_square_imag (seed=46000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "complex-numbers",
+        "algebra"
+      ]
+    },
+    {
+      "id": "unlim-M03-q138",
+      "qNumber": 114,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $z=a+bi$ ($i=\\sqrt{-1}$) with $a=-4$ and $b=-6$, then $\\operatorname{Im}\\left(z^{2}\\right)$ is equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-48$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$48$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$24$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-20$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_square_imag (seed=46100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "complex-numbers",
+        "algebra"
+      ]
+    },
+    {
+      "id": "unlim-M03-q139",
+      "qNumber": 115,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $z=a+bi$ ($i=\\sqrt{-1}$) with $a=2$ and $b=3$, then $\\operatorname{Im}\\left(z^{2}\\right)$ is equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-12$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$12$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-5$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_square_imag (seed=46200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "complex-numbers",
+        "algebra"
+      ]
+    },
+    {
+      "id": "unlim-M03-q140",
+      "qNumber": 116,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $z=a+bi$ ($i=\\sqrt{-1}$) with $a=-6$ and $b=6$, then $\\operatorname{Im}\\left(z^{2}\\right)$ is equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$0$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-72$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-36$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$72$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_square_imag (seed=46300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "complex-numbers",
+        "algebra"
+      ]
+    },
+    {
+      "id": "unlim-M03-q141",
+      "qNumber": 117,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $z$ is a complex number ($i=\\sqrt{-1}$) satisfying $pz+q\\bar{z}=c+di$ with real constants $p=1$, $q=3$, $c=4$ and $d=-2$, then $|z|^{2}$ is equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$3$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_linear_z_conj (seed=47002)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "complex-numbers",
+        "conjugate"
+      ]
+    },
+    {
+      "id": "unlim-M03-q142",
+      "qNumber": 118,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $z$ is a complex number ($i=\\sqrt{-1}$) satisfying $pz+q\\bar{z}=c+di$ with real constants $p=3$, $q=1$, $c=8$ and $d=8$, then $|z|^{2}$ is equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$36$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$19$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$40$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_linear_z_conj (seed=47100)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "complex-numbers",
+        "conjugate"
+      ]
+    },
+    {
+      "id": "unlim-M03-q143",
+      "qNumber": 119,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $z$ is a complex number ($i=\\sqrt{-1}$) satisfying $pz+q\\bar{z}=c+di$ with real constants $p=1$, $q=3$, $c=16$ and $d=-4$, then $|z|^{2}$ is equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$36$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$40$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$12$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_linear_z_conj (seed=47201)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "complex-numbers",
+        "conjugate"
+      ]
+    },
+    {
+      "id": "unlim-M03-q144",
+      "qNumber": 120,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $z$ is a complex number ($i=\\sqrt{-1}$) satisfying $pz+q\\bar{z}=c+di$ with real constants $p=2$, $q=3$, $c=15$ and $d=-2$, then $|z|^{2}$ is equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$26$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$25$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$13$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_linear_z_conj (seed=47300)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "complex-numbers",
+        "conjugate"
+      ]
+    },
+    {
+      "id": "unlim-M03-q145",
+      "qNumber": 121,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $z=x+iy$ ($i=\\sqrt{-1}$) lying on the line through $z_1=x_1+y_1i$ and $z_2=x_2+y_2i$, the least value of $|z-p|$, where $p=u+vi$, is: $x_1=0$, $y_1=0$, $x_2=12$, $y_2=5$, $u=-159$, $v=-63$",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_line_distance (seed=48000)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "complex-numbers",
+        "loci"
+      ]
+    },
+    {
+      "id": "unlim-M03-q146",
+      "qNumber": 122,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $z=x+iy$ ($i=\\sqrt{-1}$) lying on the line through $z_1=x_1+y_1i$ and $z_2=x_2+y_2i$, the least value of $|z-p|$, where $p=u+vi$, is: $x_1=0$, $y_1=0$, $x_2=5$, $y_2=12$, $u=47$, $v=118$",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$3$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_line_distance (seed=48100)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "complex-numbers",
+        "loci"
+      ]
+    },
+    {
+      "id": "unlim-M03-q147",
+      "qNumber": 123,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $z=x+iy$ ($i=\\sqrt{-1}$) lying on the line through $z_1=x_1+y_1i$ and $z_2=x_2+y_2i$, the least value of $|z-p|$, where $p=u+vi$, is: $x_1=0$, $y_1=0$, $x_2=20$, $y_2=21$, $u=-67$, $v=-66$",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$3$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_line_distance (seed=48200)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "complex-numbers",
+        "loci"
+      ]
+    },
+    {
+      "id": "unlim-M03-q148",
+      "qNumber": 124,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $z=x+iy$ ($i=\\sqrt{-1}$) lying on the line through $z_1=x_1+y_1i$ and $z_2=x_2+y_2i$, the least value of $|z-p|$, where $p=u+vi$, is: $x_1=0$, $y_1=0$, $x_2=12$, $y_2=16$, $u=-2$, $v=-1$",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$3$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_line_distance (seed=48300)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "complex-numbers",
+        "loci"
+      ]
+    },
+    {
+      "id": "unlim-M03-q149",
+      "qNumber": 125,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The solutions of $z^{n}=r^{n}$ ($r>0$) form a regular polygon of $n$ sides inscribed in the circle $|z|=r$. Its area, for $n=3$ and $r=1$, is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{3 \\cdot \\sqrt{3}}{8}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{3 \\cdot \\sqrt{3}}{4}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{3 \\cdot \\sqrt{3}}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_roots_polygon_area (seed=49000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "complex-numbers",
+        "roots-of-unity"
+      ]
+    },
+    {
+      "id": "unlim-M03-q150",
+      "qNumber": 126,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The solutions of $z^{n}=r^{n}$ ($r>0$) form a regular polygon of $n$ sides inscribed in the circle $|z|=r$. Its area, for $n=6$ and $r=2$, is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$3 \\cdot \\sqrt{3}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{3 \\cdot \\sqrt{3}}{4}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$6 \\cdot \\sqrt{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_roots_polygon_area (seed=49100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "complex-numbers",
+        "roots-of-unity"
+      ]
+    },
+    {
+      "id": "unlim-M03-q151",
+      "qNumber": 127,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The solutions of $z^{n}=r^{n}$ ($r>0$) form a regular polygon of $n$ sides inscribed in the circle $|z|=r$. Its area, for $n=3$ and $r=3$, is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{9 \\cdot \\sqrt{3}}{4}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{3 \\cdot \\sqrt{3}}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{27 \\cdot \\sqrt{3}}{4}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$2$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_roots_polygon_area (seed=49200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "complex-numbers",
+        "roots-of-unity"
+      ]
+    },
+    {
+      "id": "unlim-M03-q152",
+      "qNumber": 128,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The solutions of $z^{n}=r^{n}$ ($r>0$) form a regular polygon of $n$ sides inscribed in the circle $|z|=r$. Its area, for $n=4$ and $r=3$, is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{3 \\cdot \\sqrt{3}}{4}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{3 \\cdot \\sqrt{3}}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$18$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_roots_polygon_area (seed=49300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "complex-numbers",
+        "roots-of-unity"
+      ]
+    },
+    {
+      "id": "unlim-M03-q153",
+      "qNumber": 129,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The number of solutions of $z^{n}=\\bar{z}$ ($z\\in\\mathbb{C}$, $i=\\sqrt{-1}$), where $n=5$, is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$7$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_solution_count (seed=50000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "complex-numbers",
+        "conjugate"
+      ]
+    },
+    {
+      "id": "unlim-M03-q154",
+      "qNumber": 130,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The number of solutions of $z^{n}=\\bar{z}$ ($z\\in\\mathbb{C}$, $i=\\sqrt{-1}$), where $n=2$, is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$5$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_solution_count (seed=50100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "complex-numbers",
+        "conjugate"
+      ]
+    },
+    {
+      "id": "unlim-M03-q155",
+      "qNumber": 131,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The number of solutions of $z^{n}=\\bar{z}$ ($z\\in\\mathbb{C}$, $i=\\sqrt{-1}$), where $n=3$, is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_solution_count (seed=50200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "complex-numbers",
+        "conjugate"
+      ]
+    },
+    {
+      "id": "unlim-M03-q156",
+      "qNumber": 132,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The number of solutions of $z^{n}=\\bar{z}$ ($z\\in\\mathbb{C}$, $i=\\sqrt{-1}$), where $n=4$, is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$7$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_solution_count (seed=50300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "complex-numbers",
+        "conjugate"
+      ]
+    },
+    {
+      "id": "unlim-M03-q157",
+      "qNumber": 133,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $z=e^{i\\pi/k}$ ($i=\\sqrt{-1}$), then $z^{n}+z^{-n}$ for $k=2$ and $n=3$ is equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-2$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$0$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$- \\sqrt{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\sqrt{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_euler_cos_sum (seed=51000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "complex-numbers",
+        "euler-form"
+      ]
+    },
+    {
+      "id": "unlim-M03-q158",
+      "qNumber": 134,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $z=e^{i\\pi/k}$ ($i=\\sqrt{-1}$), then $z^{n}+z^{-n}$ for $k=6$ and $n=2$ is equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\sqrt{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$0$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$- \\sqrt{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_euler_cos_sum (seed=51100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "complex-numbers",
+        "euler-form"
+      ]
+    },
+    {
+      "id": "unlim-M03-q159",
+      "qNumber": 135,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $z=e^{i\\pi/k}$ ($i=\\sqrt{-1}$), then $z^{n}+z^{-n}$ for $k=6$ and $n=3$ is equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\sqrt{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$0$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$- \\sqrt{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_euler_cos_sum (seed=51200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "complex-numbers",
+        "euler-form"
+      ]
+    },
+    {
+      "id": "unlim-M03-q160",
+      "qNumber": 136,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $z=e^{i\\pi/k}$ ($i=\\sqrt{-1}$), then $z^{n}+z^{-n}$ for $k=3$ and $n=1$ is equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-1$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-2$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\sqrt{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_euler_cos_sum (seed=51300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "complex-numbers",
+        "euler-form"
+      ]
+    },
+    {
+      "id": "unlim-M03-q161",
+      "qNumber": 137,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $z=a+bi$ ($i=\\sqrt{-1}$) with $a=12$, $b=5$ and $n=3$, then $\\left|z^{n}\\right|$ is equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$507$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2197$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$28561$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$169$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_power_modulus (seed=52000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "complex-numbers",
+        "modulus"
+      ]
+    },
+    {
+      "id": "unlim-M03-q162",
+      "qNumber": 138,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $z=a+bi$ ($i=\\sqrt{-1}$) with $a=3$, $b=4$ and $n=3$, then $\\left|z^{n}\\right|$ is equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$125$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$75$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$25$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$625$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_power_modulus (seed=52100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "complex-numbers",
+        "modulus"
+      ]
+    },
+    {
+      "id": "unlim-M03-q163",
+      "qNumber": 139,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $z=a+bi$ ($i=\\sqrt{-1}$) with $a=16$, $b=30$ and $n=4$, then $\\left|z^{n}\\right|$ is equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$39304$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$45435424$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$1336336$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$4624$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_power_modulus (seed=52200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "complex-numbers",
+        "modulus"
+      ]
+    },
+    {
+      "id": "unlim-M03-q164",
+      "qNumber": 140,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $z=a+bi$ ($i=\\sqrt{-1}$) with $a=15$, $b=8$ and $n=4$, then $\\left|z^{n}\\right|$ is equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$83521$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$4913$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$1419857$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$1156$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_power_modulus (seed=52300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "complex-numbers",
+        "modulus"
+      ]
+    },
+    {
+      "id": "unlim-M03-q165",
+      "qNumber": 141,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $x$ is real and $(a+xi)(c-di)$ ($i=\\sqrt{-1}$) is purely imaginary, where $a=4$, $c=2$ and $d=2$, then $x$ is equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-5$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-16$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_pure_real_param (seed=53000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "complex-numbers",
+        "algebra"
+      ]
+    },
+    {
+      "id": "unlim-M03-q166",
+      "qNumber": 142,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $x$ is real and $(a+xi)(c-di)$ ($i=\\sqrt{-1}$) is purely imaginary, where $a=1$, $c=2$ and $d=1$, then $x$ is equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-3$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-1$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_pure_real_param (seed=53100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "complex-numbers",
+        "algebra"
+      ]
+    },
+    {
+      "id": "unlim-M03-q167",
+      "qNumber": 143,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $x$ is real and $(a+xi)(c-di)$ ($i=\\sqrt{-1}$) is purely imaginary, where $a=3$, $c=2$ and $d=1$, then $x$ is equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-5$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-6$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-7$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_pure_real_param (seed=53202)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "complex-numbers",
+        "algebra"
+      ]
+    },
+    {
+      "id": "unlim-M03-q168",
+      "qNumber": 144,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $x$ is real and $(a+xi)(c-di)$ ($i=\\sqrt{-1}$) is purely imaginary, where $a=3$, $c=3$ and $d=3$, then $x$ is equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-3$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-27$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_pure_real_param (seed=53300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "complex-numbers",
+        "algebra"
+      ]
+    },
+    {
+      "id": "unlim-M03-q169",
+      "qNumber": 145,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The point $z=a+bi$ ($i=\\sqrt{-1}$) is rotated through a right angle in the anticlockwise direction about the point $C=c+di$, where $a=3$, $b=-1$, $c=1$ and $d=0$. The real part of the image is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$0$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$1$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_rotation_image (seed=54000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "complex-numbers",
+        "geometry"
+      ]
+    },
+    {
+      "id": "unlim-M03-q170",
+      "qNumber": 146,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The point $z=a+bi$ ($i=\\sqrt{-1}$) is rotated through a right angle in the anticlockwise direction about the point $C=c+di$, where $a=1$, $b=-3$, $c=-3$ and $d=2$. The real part of the image is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-8$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$6$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_rotation_image (seed=54100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "complex-numbers",
+        "geometry"
+      ]
+    },
+    {
+      "id": "unlim-M03-q171",
+      "qNumber": 147,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The point $z=a+bi$ ($i=\\sqrt{-1}$) is rotated through a right angle in the anticlockwise direction about the point $C=c+di$, where $a=1$, $b=4$, $c=-2$ and $d=-3$. The real part of the image is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-5$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-9$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$0$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_rotation_image (seed=54200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "complex-numbers",
+        "geometry"
+      ]
+    },
+    {
+      "id": "unlim-M03-q172",
+      "qNumber": 148,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The point $z=a+bi$ ($i=\\sqrt{-1}$) is rotated through a right angle in the anticlockwise direction about the point $C=c+di$, where $a=2$, $b=0$, $c=-1$ and $d=-1$. The real part of the image is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-3$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$0$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-2$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_rotation_image (seed=54300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "complex-numbers",
+        "geometry"
+      ]
+    },
+    {
+      "id": "unlim-M03-q173",
+      "qNumber": 149,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $S=1+i+i^{2}+\\ldots+i^{14}$ ($n$ terms, $i=\\sqrt{-1}$) with $n=15$, then $|S|$ is equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$0$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\sqrt{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$1$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_i_series (seed=55000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "complex-numbers",
+        "series"
+      ]
+    },
+    {
+      "id": "unlim-M03-q174",
+      "qNumber": 150,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $S=1+i+i^{2}+\\ldots+i^{12}$ ($n$ terms, $i=\\sqrt{-1}$) with $n=13$, then $|S|$ is equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$0$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\sqrt{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$2$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_i_series (seed=55101)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "complex-numbers",
+        "series"
+      ]
+    },
+    {
+      "id": "unlim-M03-q175",
+      "qNumber": 151,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $S=1+i+i^{2}+\\ldots+i^{25}$ ($n$ terms, $i=\\sqrt{-1}$) with $n=26$, then $|S|$ is equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$0$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\sqrt{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$2$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_i_series (seed=55201)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "complex-numbers",
+        "series"
+      ]
+    },
+    {
+      "id": "unlim-M03-q176",
+      "qNumber": 152,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $S=1+i+i^{2}+\\ldots+i^{11}$ ($n$ terms, $i=\\sqrt{-1}$) with $n=12$, then $|S|$ is equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$0$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\sqrt{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_i_series (seed=55300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "complex-numbers",
+        "series"
+      ]
+    },
+    {
+      "id": "unlim-M03-q177",
+      "qNumber": 153,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $z$ lies on the circle $|z-(c+di)|=r$ ($z\\in\\mathbb{C}$, $i=\\sqrt{-1}$), where $a=-3$, $b=-10$, $c=2$, $d=2$, $r=7$, then the maximum value of $|z-(a+bi)|$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$13$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$7$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_circle_distance_max (seed=56000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "complex-numbers",
+        "loci"
+      ]
+    },
+    {
+      "id": "unlim-M03-q178",
+      "qNumber": 154,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $z$ lies on the circle $|z-(c+di)|=r$ ($z\\in\\mathbb{C}$, $i=\\sqrt{-1}$), where $a=-8$, $b=14$, $c=1$, $d=2$, $r=7$, then the maximum value of $|z-(a+bi)|$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$15$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$22$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$7$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_circle_distance_max (seed=56100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "complex-numbers",
+        "loci"
+      ]
+    },
+    {
+      "id": "unlim-M03-q179",
+      "qNumber": 155,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $z$ lies on the circle $|z-(c+di)|=r$ ($z\\in\\mathbb{C}$, $i=\\sqrt{-1}$), where $a=11$, $b=60$, $c=0$, $d=0$, $r=10$, then the maximum value of $|z-(a+bi)|$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$71$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$61$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$51$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_circle_distance_max (seed=56200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "complex-numbers",
+        "loci"
+      ]
+    },
+    {
+      "id": "unlim-M03-q180",
+      "qNumber": 156,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $z$ lies on the circle $|z-(c+di)|=r$ ($z\\in\\mathbb{C}$, $i=\\sqrt{-1}$), where $a=20$, $b=-19$, $c=0$, $d=2$, $r=4$, then the maximum value of $|z-(a+bi)|$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$25$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$29$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$33$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_circle_distance_max (seed=56300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "complex-numbers",
+        "loci"
+      ]
+    },
+    {
+      "id": "unlim-M03-q181",
+      "qNumber": 157,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The points $A(z_1)$, $B(z_2)$ and $C(z_3)$ in the Argand plane ($i=\\sqrt{-1}$) have $z_1=x_1+y_1i$, $z_2=x_2+y_2i$, $z_3=x_3+y_3i$, where $x_1=-1$, $y_1=-3$, $x_2=4$, $y_2=-15$, $x_3=3$, $y_3=-7$. The area of triangle $ABC$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$7$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$14$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$28$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$15$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_triangle_area_general (seed=57000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "complex-numbers",
+        "geometry"
+      ]
+    },
+    {
+      "id": "unlim-M03-q182",
+      "qNumber": 158,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The points $A(z_1)$, $B(z_2)$ and $C(z_3)$ in the Argand plane ($i=\\sqrt{-1}$) have $z_1=x_1+y_1i$, $z_2=x_2+y_2i$, $z_3=x_3+y_3i$, where $x_1=-3$, $y_1=2$, $x_2=-6$, $y_2=6$, $x_3=-2$, $y_3=6$. The area of triangle $ABC$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$9$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$16$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_triangle_area_general (seed=57100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "complex-numbers",
+        "geometry"
+      ]
+    },
+    {
+      "id": "unlim-M03-q183",
+      "qNumber": 159,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The points $A(z_1)$, $B(z_2)$ and $C(z_3)$ in the Argand plane ($i=\\sqrt{-1}$) have $z_1=x_1+y_1i$, $z_2=x_2+y_2i$, $z_3=x_3+y_3i$, where $x_1=1$, $y_1=2$, $x_2=-23$, $y_2=-5$, $x_3=-2$, $y_3=4$. The area of triangle $ABC$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{69}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{71}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$69$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{69}{4}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_triangle_area_general (seed=57200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "complex-numbers",
+        "geometry"
+      ]
+    },
+    {
+      "id": "unlim-M03-q184",
+      "qNumber": 160,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The points $A(z_1)$, $B(z_2)$ and $C(z_3)$ in the Argand plane ($i=\\sqrt{-1}$) have $z_1=x_1+y_1i$, $z_2=x_2+y_2i$, $z_3=x_3+y_3i$, where $x_1=3$, $y_1=3$, $x_2=-1$, $y_2=0$, $x_3=7$, $y_3=5$. The area of triangle $ABC$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$2$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_triangle_area_general (seed=57300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "complex-numbers",
+        "geometry"
+      ]
+    },
+    {
+      "id": "unlim-M03-q185",
+      "qNumber": 161,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The points $z_1=x_1+y_1i$, $z_2=x_2+y_2i$ and $z_3=x_3+yi$ ($i=\\sqrt{-1}$) are collinear, where $x_1=-2$, $y_1=0$, $x_2=-3$, $y_2=2$ and $x_3=-4$. The real number $y$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$0$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$5$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_collinear_param (seed=58000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "complex-numbers",
+        "geometry"
+      ]
+    },
+    {
+      "id": "unlim-M03-q186",
+      "qNumber": 162,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The points $z_1=x_1+y_1i$, $z_2=x_2+y_2i$ and $z_3=x_3+yi$ ($i=\\sqrt{-1}$) are collinear, where $x_1=3$, $y_1=-3$, $x_2=0$, $y_2=0$ and $x_3=-2$. The real number $y$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-3$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$0$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$3$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_collinear_param (seed=58100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "complex-numbers",
+        "geometry"
+      ]
+    },
+    {
+      "id": "unlim-M03-q187",
+      "qNumber": 163,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The points $z_1=x_1+y_1i$, $z_2=x_2+y_2i$ and $z_3=x_3+yi$ ($i=\\sqrt{-1}$) are collinear, where $x_1=0$, $y_1=0$, $x_2=-1$, $y_2=-4$ and $x_3=1$. The real number $y$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$0$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_collinear_param (seed=58200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "complex-numbers",
+        "geometry"
+      ]
+    },
+    {
+      "id": "unlim-M03-q188",
+      "qNumber": 164,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The points $z_1=x_1+y_1i$, $z_2=x_2+y_2i$ and $z_3=x_3+yi$ ($i=\\sqrt{-1}$) are collinear, where $x_1=-4$, $y_1=2$, $x_2=-2$, $y_2=0$ and $x_3=2$. The real number $y$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$0$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-3$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_collinear_param (seed=58300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "complex-numbers",
+        "geometry"
+      ]
+    },
+    {
+      "id": "unlim-M03-q189",
+      "qNumber": 165,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The principal argument of $\\dfrac{(1+i)^{m}}{(1-i)^{n}}$ ($i=\\sqrt{-1}$), where $m=2$ and $n=3$, is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$- \\frac{3 \\cdot \\pi}{4}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{3 \\cdot \\pi}{4}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$- \\frac{\\pi}{4}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$- \\frac{\\pi}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_amp_power_ratio (seed=59000)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "complex-numbers",
+        "argument"
+      ]
+    },
+    {
+      "id": "unlim-M03-q190",
+      "qNumber": 166,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The principal argument of $\\dfrac{(1+i)^{m}}{(1-i)^{n}}$ ($i=\\sqrt{-1}$), where $m=1$ and $n=2$, is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{\\pi}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$- \\frac{\\pi}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$- \\frac{3 \\cdot \\pi}{4}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{3 \\cdot \\pi}{4}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_amp_power_ratio (seed=59100)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "complex-numbers",
+        "argument"
+      ]
+    },
+    {
+      "id": "unlim-M03-q191",
+      "qNumber": 167,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The principal argument of $\\dfrac{(1+i)^{m}}{(1-i)^{n}}$ ($i=\\sqrt{-1}$), where $m=1$ and $n=3$, is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\pi$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{3 \\cdot \\pi}{4}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$- \\frac{\\pi}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$- \\frac{\\pi}{4}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_amp_power_ratio (seed=59200)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "complex-numbers",
+        "argument"
+      ]
+    },
+    {
+      "id": "unlim-M03-q192",
+      "qNumber": 168,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The principal argument of $\\dfrac{(1+i)^{m}}{(1-i)^{n}}$ ($i=\\sqrt{-1}$), where $m=2$ and $n=4$, is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$- \\frac{3 \\cdot \\pi}{4}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$- \\frac{\\pi}{4}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$- \\frac{\\pi}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{\\pi}{4}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator complex_amp_power_ratio (seed=59304)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "complex-numbers",
+        "argument"
       ]
     }
   ]
