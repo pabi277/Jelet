@@ -622,7 +622,8 @@ the merge-tree is clean.
 
 **Initial handoff at `4b474f3`: Step 8 review was pending.**
 This historical status is superseded by the `CHANGES REQUIRED` review and
-correction evidence below; M02 still has no `APPROVE` verdict.
+correction evidence below; at that point M02 had no `APPROVE` verdict.
+The later approval of `b249b2c` is recorded in the Step 8/9 closure below.
 The author checks above do not substitute for the mandatory read-only review.
 Review this commit using `reviewer-prompt.md` verbatim, then
 `pre-merge-reviewer-prompt.md` verbatim for the branch-wide review. Do not mark
@@ -700,7 +701,79 @@ sign-off are obtained. No PR has been opened or merged.
 | Scratch rebuild determinism | PASS — corrected `_data/` byte-identical after a clean scratch rebuild |
 | `git diff --check` | PASS |
 
-**Latest disposition:** author corrections complete; `CHANGES REQUIRED` review
-recorded; **Step 8 re-review pending** on this correction commit. Counts remain
+**Correction-handoff disposition (historical):** author corrections complete;
+`CHANGES REQUIRED` review recorded; Step 8 re-review was pending. Counts remained
 37 new templates × 4 questions, M02 188 questions, repository 1,964 questions.
-Do not infer `APPROVE` or mark DONE from the green author checks.
+Author checks did not supply approval. This status is superseded by the explicit
+reviewer approval recorded below, not by the author checks.
+
+
+#### M02 Step 8 approval and Step 9 closure (2026-12-06)
+
+- **Per-unit reviewer verdict: `APPROVE — M02 at b249b2c`**
+  (`b249b2ccfa98e2664c34ce94f13ba470aa40a727`), as supplied in the owner's
+  re-review message. This is the latest M02 **code** commit and an ancestor of
+  this documentation-only closure commit. The reviewer confirmed the corrected
+  option domains, four distinct multiplicity exponents, accurate tracker totals,
+  all 148 independently checked answers, baseline stability and determinism.
+- **Reviewer gate evidence:** all nine gates passed on the reviewed code/data:
+  verify-bank/render 42 files / 1,964 questions / 0 failures; calibration in sync;
+  corpus and solutions 400/400; token/link/copyright and version gates green;
+  practice matrix 15/15; Node tests 271 passed / 0 failed / 0 skipped. The domain
+  regression script passed 2/2. These are the supplied review results; this
+  documentation-only update does not claim a fresh full-suite run.
+- **Step 9:** M02 is now **DONE at the per-unit level** — **41 templates /
+  188 questions** (37 new templates / 148 new questions). M01 + M02 are now
+  **2/42 units DONE**; repository totals remain **240 templates / 1,964 questions**.
+- **Branch-wide verdict remains `CHANGES REQUIRED`.** The reviewer explicitly did
+  **not** complete C9 (full external PYQ coverage) or C10 (full external originality
+  comparison). The per-unit approval does not close those checks, assert a clean
+  full-corpus verdict, or authorize a PR/merge. Owner merge sign-off is still
+  required after the branch gate completes.
+- **Change scope:** only `record.md` and `units-tracker.md` change in this closure.
+  No generator, regression test, question, solution, manifest or calibration data
+  changes relative to the approved code commit `b249b2c`.
+- **Closure checks run:** `git diff --check`, token/link/copyright gate (559 files,
+  zero issues), and version/SW synchronization check all passed. Code/data/test
+  paths are unchanged from `b249b2c`; the full suite was not rerun for this docs update.
+
+##### Full-file reference handoff for remaining C9/C10
+
+The prior `/tmp/pyq/` scratch files were absent in this resumed workspace. The full
+files below were downloaded again through the Drive **raw-download** connector and
+moved to `/tmp/pyq/`, outside Git. The complete mapped JSON parses successfully and
+contains **166 M02 questions**: 2019:23, 2020:21, 2021:31, 2022:18, 2023:20,
+2024:22, 2025:14, 2026:17. No truncated text-reader response was used as a substitute.
+The four PDF files are the original full JELET 2022–25 Set-A booklets; a future
+reviewer still needs embedded-text extraction/OCR as applicable.
+
+These are acquisition/integrity facts, **not an independent coverage or originality
+verdict**. The reviewer must still compare the full references with the tier
+inventory and generated questions, including manual judgment of any overlap flags.
+
+| Full reference file | Bytes | SHA-256 |
+|:--|--:|:--|
+| `JEE_Main_2019_2026_Complete_Mapped_42_Unit_Corpus.json` | 8475734 | `b678faddf80e109896090a9e6d6efea4940f02e89d1caf933023e6c0e1dea0cd` |
+| `JELET_2022_Paper_I_SetA.pdf` | 3739434 | `68fb0a904586af3a3d2e504e45ab8ee4a2e2a52a0e6228aab2e987d6dc5a3de3` |
+| `JELET_2023_Paper_I_SetA.pdf` | 1158920 | `a964f4ea8172d5bbad54b4af64f8ed7deca6927265610b3e7c29094e80f5b13b` |
+| `JELET_2024_Paper_I_SetA.pdf` | 7249660 | `f9de5246588259b260ba9a1d71c17041a9576443181d5074c18fe536efb4611d` |
+| `JELET_2025_Paper_I_SetA.pdf` | 5775076 | `07215719c4f67d963e014bbc91c4a16cf0671979caf384d595cdde29680be861` |
+| `JELET_2026_Paper1_SetA_Verified.json` | 78175 | `4a9c3f7f01579ceef4de34fce4cb6427da3ebcbe4c4f49ac263d687f0b37674f` |
+| `JELET_Legacy_2017_2021_Engg_and_BSc_800_PYQs.json` | 436394 | `ec6b2603d8d2e97f62776e1a91c4a978d2f3b7f1d0518a1424f07c32312eded7` |
+| `WBJEE_2015_2024_Solved_Topicwise_300_PYQs.md` | 107982 | `e808ee4e4f1df0c0214a398f13d0f00c83f4d8a09da6f933247b70343cf38bbf` |
+| `WBJEE_2017_2024_Official_Papers_and_Keys.md` | 169706 | `e1ade19b4cd69aa9edfba5d16d1be93a55abbda90a6f4fa4192cf07be4867111` |
+| `WBJEE_2025_2026_Official_Papers_and_Keys.md` | 119817 | `a476d23a463d03596e664200c487cd56dd7e11daf0f318cd861ce1ee37fbee90` |
+
+**Reproduction note:** `/tmp` is temporary, workspace-local and not committed;
+another reviewer session must first check that the references actually exist.
+If absent, locate the named files in Drive, use the raw whole-file download tool
+(not `read_file_text`), then move each returned `file_path` outside the checkout
+before inspecting its contents or staging Git files. A missing destination
+parameter does not imply a truncated download: the connector materializes the
+whole file, which can then be relocated with a local filesystem operation.
+Verify the byte sizes/checksums above and JSON parse success before auditing.
+Never commit, deploy or upload the reference corpus to GitHub. No external
+reference content or OCR is included in this documentation commit.
+
+**Next required action:** independent reviewer completes C9/C10 and issues the
+branch-wide verdict. The branch is **not yet approved for owner sign-off or merge**.

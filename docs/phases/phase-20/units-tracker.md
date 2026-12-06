@@ -42,7 +42,7 @@
 | P09 | PHYS | Thermal Expansion of Solids | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
 | P10 | PHYS | Transmission of Heat | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
 | M01 | MATH | Matrices up to Order 3 | 4 | 25 | 8 | 33 | 37 | 172 | DONE | `c65e53f` + correction `18cef89` + remediation `ca9d5b5` + round 2 `059d1dd` |
-| M02 | MATH | Determinants up to Order 3 | 4 | 32 | 5 | 37 | 41 | 188 | GATES GREEN — Step 8 re-review pending | `4b474f3` reviewed: CHANGES REQUIRED; this M02 correction commit awaits re-review; not DONE |
+| M02 | MATH | Determinants up to Order 3 | 4 | 32 | 5 | 37 | 41 | 188 | DONE | `4b474f3` + correction `b249b2c`; Step 8 APPROVE at `b249b2c`; branch C9/C10 pending |
 | M03 | MATH | Complex Numbers | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
 | M04 | MATH | Co-ordinate Geometry (2D) | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
 | M05 | MATH | Vector Algebra | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
@@ -81,10 +81,14 @@
 
 - Units: **42** · Current authored totals: **240 templates / 1,964 questions**
   (baseline 170 / 1,684; after approved M01 203 / 1,816; M02 adds 37 / 148).
-- Approved/DONE expansion: **M01 only** (37 templates / 172 questions).
-  M02 has **41 templates / 188 questions**, technically checked but **not DONE**;
-  the review of `4b474f3` returned `CHANGES REQUIRED`. Corrections need re-review.
-- Units DONE: **1 / 42** (M01, Step 8 `APPROVE` on `059d1dd`, recorded in `record.md`).
+- Approved/DONE expansion: **M01 and M02**. M01 has **37 templates / 172 questions**;
+  M02 has **41 templates / 188 questions**, Step 8 `APPROVE` at `b249b2c`.
+- Units DONE: **2 / 42** (M01 approved at `059d1dd`; M02 approved at `b249b2c`;
+  both verdicts recorded in `record.md`).
+- **Branch merge hold:** latest branch-wide verdict is `CHANGES REQUIRED`; full
+  independent external-corpus checks **C9/C10 remain outstanding**. Per-unit DONE
+  does not mean branch approval or owner merge authorization. Full-file acquisition
+  sizes/checksums and a temporary-reference handoff are recorded in `record.md`.
 - **M01 audit note (2026-11-29):** the initial survey was truncated by the Drive reader
   (middle of large files omitted), so tier-1 tags skewed to JEE-2026. A full-corpus audit
   (JEE 2019–2026 = 122 M01, JELET = 35, WBJEE = 6) found 14 additional value-computable
