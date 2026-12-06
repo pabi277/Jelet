@@ -7,6 +7,11 @@
 > expansion in a single reply. The pass must be **independent**: the author of
 > these changes cannot approve them, and this prompt must be executed by a fresh
 > reviewer session with no handoff bias.
+>
+> **Delivery rule (AGENTS §5.8):** this prompt must be **written out in full in the
+> chat, stating the working branch name** (base commit, review range and expected
+> end state included), so the owner can paste it verbatim into the reviewer session;
+> the repo copy below does not replace the chat delivery.
 
 ---
 
@@ -111,12 +116,14 @@ Also spot-run the four audits and confirm they match `record.md`:
    template in M01 and M03 contributes **exactly 4 questions**; pool exhaustion below
    four is a failure. Retained legacy draws keep IDs/content/solutions/seed traces;
    only `qNumber` and count metadata changed; removed IDs are never reassigned.
-3. **Tier fidelity.** Every new template is tier-tagged in `record.md` with an exam +
-   year trace (tier 1) or a scope justification (tier 2). The recorded tier-3
-   exclusions (interval/multi-correct answer grammar, OCR-damaged numeric items,
-   matrix/physics/miscategorized items) must not appear as templates. The owner's
-   no-cap directive (2026-12-06) applies: exclusions need a recorded reason, not a
-   count target.
+3. **Tier fidelity & 100% coverage.** Every new template is tier-tagged in `record.md`
+   with an exam + year trace (tier 1) or a scope justification (tier 2). The recorded
+   tier-3 exclusions (interval/multi-correct answer grammar, OCR-damaged numeric
+   items, matrix/physics/miscategorized items) must not appear as templates. Per the
+   owner's **100% coverage rule** (AGENTS §5.7), the inventory must be **fully
+   covered**: every tier-1 and tier-2 family authored, every remaining exclusion with
+   a recorded valid reason — no skipped families, no count cap, no redundant
+   duplicates of an already-covered family.
 4. **Seed stability & append-only registry.** New registrations sit at the END of the
    M01/M03 registry blocks (wave-1 M03 seeds 22000–37302, wave-2 38000–59304; legacy
    M03 traces 18000–21300 unchanged; M01 legacy traces unchanged). No mid-block

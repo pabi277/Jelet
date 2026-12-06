@@ -13,10 +13,13 @@
 > banks require fresh gates and reviewer approval before DONE.
 
 
-*Hand this to the reviewer verbatim after **every** Phase 20 unit finishes. The reviewer
-READS and JUDGES only — they do not edit files. They return findings as feedback, which
-the author acts on. A unit is **not** marked DONE until the reviewer returns an
-`APPROVE` (or `NEEDS DISCUSSION` resolved) verdict.*
+*Hand this to the reviewer verbatim after **every** Phase 20 unit finishes: per
+AGENTS §5.8 the full prompt (with the working branch name, base commit, review range
+and expected end state) MUST be **written out in the chat** so the owner can paste it
+into a fresh independent reviewer session — a repo copy alone does not satisfy the
+rule. The reviewer READS and JUDGES only — they do not edit files. They return findings
+as feedback, which the author acts on. A unit is **not** marked DONE until the reviewer
+returns an `APPROVE` (or `NEEDS DISCUSSION` resolved) verdict.*
 
 > **When to run:** after the unit's commit (Step 7 of `unit-workflow.md`). The reviewer
 > reviews the **committed** diff for that one unit. Run it again after any fix re-commit.
@@ -65,11 +68,15 @@ The diff for a single unit `<UID>`. Typical touched artifacts:
    draws alone are removed; retained IDs/content/solutions are unchanged (display
    `qNumber` may be compacted). Untouched units remain byte-identical. Fail any
    count other than four, including pool-exhaustion shortfalls.
-3. **Tier fidelity.** Every new template is tier-tagged: **tier 1** PYQ-backed (with an
-   exam + year trace from the JEE/JELET/WBJEE corpora) or **tier 2** canonical gap-fill
-   (with a scope justification). **Tier 3** types (out of scope, or not SymPy-verifiable)
-   must be **excluded**, not authored. Flag any untagged template, a tier-1 template with
-   no year trace, or a tier-3 type that was wrongly included.
+3. **Tier fidelity & 100% coverage.** Every new template is tier-tagged: **tier 1**
+   PYQ-backed (with an exam + year trace from the JEE/JELET/WBJEE corpora) or
+   **tier 2** canonical gap-fill (with a scope justification). **Tier 3** types
+   (out of scope, or not SymPy-verifiable) must be **excluded**, not authored. Per the
+   owner's **100% coverage rule** (AGENTS §5.7), the unit's inventory must be **fully
+   covered**: every tier-1 and tier-2 family authored, and every remaining exclusion
+   carrying a recorded valid reason in `record.md`. Flag any untagged template, a
+   tier-1 template with no year trace, a tier-3 type that was wrongly included, **or
+   an in-scope family skipped without a recorded reason**.
 4. **Seed-stability.** Retained questions preserve IDs and content (except display `qNumber`);
    owner-authorized surplus legacy removals are allowed relative to the baseline (registry entries appended at the end of the unit block; only the unit's
    own bank changes). Flag any pre-existing question whose stem/options/key changed, or

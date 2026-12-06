@@ -209,9 +209,12 @@ git commit -m "Phase 20 <UID>: add N template(s) (<names>), bank <old>→<new> Q
 
 ### Step 8 — Reviewer gate (mandatory, after every unit)
 
-**A unit is not "finished" until a reviewer has checked it.** Hand the reviewer the
-prompt at `docs/phases/phase-20/reviewer-prompt.md` **verbatim**, scoped to this unit's
-committed diff. The reviewer reads and judges only — they do not edit files.
+**A unit is not "finished" until a reviewer has checked it.** Write the reviewer prompt
+at `docs/phases/phase-20/reviewer-prompt.md` out **in full in the chat** (AGENTS §5.8),
+scoped to this unit's committed diff, **stating the working branch name** (e.g.
+`arena/<id>-jelet`), the base commit, the review range and the expected end state, so
+the owner can paste it verbatim into a fresh independent reviewer session. The
+reviewer reads and judges only — they do not edit files.
 
 1. **Run the reviewer** on the committed tree for this unit (after Step 7's commit).
    The prompt lists the artifacts to review and the 10 criteria (math correctness, the
@@ -244,6 +247,9 @@ A unit is **fully covered** only when **every** box is checked:
 
 - [ ] **Type inventory built** (Step 0): PYQ-backed + canonical gap types classified and
   recorded, target template list produced
+- [ ] **100% coverage confirmed** (AGENTS §5.7): every tier-1 and tier-2 family in the
+  inventory is authored, or carries a recorded valid exclusion reason in `record.md`
+  — no skipped families, no count cap, no redundant duplicates
 - [ ] Baseline captured (template count + bank size)
 - [ ] New template(s) authored per the authoring guide — each at a **4** target,
   tier-tagged
@@ -259,8 +265,9 @@ A unit is **fully covered** only when **every** box is checked:
 - [ ] Full gate suite green (corpus, solutions, tokens, matrix, version, node tests)
 - [ ] Evidence recorded in `record.md` (inventory + tier breakdown + yield)
 - [ ] Committed as a single unit-scoped commit on allowed paths
-- [ ] **Reviewer gate passed** — `docs/phases/phase-20/reviewer-prompt.md` handed
-      verbatim; reviewer verdict (`APPROVE` or resolved `NEEDS DISCUSSION`) recorded in
+- [ ] **Reviewer gate passed** — the review prompt written out **in the chat with the
+      working branch name** (AGENTS §5.8; `reviewer-prompt.md` as the base text);
+      reviewer verdict (`APPROVE` or resolved `NEEDS DISCUSSION`) recorded in
       `record.md`; any `CHANGES REQUIRED` fixed and re-committed before DONE
 - [ ] `units-tracker.md` updated → DONE (with reviewer verdict noted)
 

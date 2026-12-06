@@ -96,6 +96,16 @@
   Owner amendment (2026-12-06): every type/template — existing and new — emits
   exactly 4 questions when its unit is processed or normalized; the legacy-count
   freeze is superseded.
+- **Owner 100% coverage rule (2026-12-06, AGENTS §5.7 — MUST):** no template count
+  cap; every unit reaches 100% coverage of its in-scope type inventory before DONE —
+  every tier-1 and tier-2 family authored, any remaining exclusion carrying a recorded
+  valid reason in `record.md` (checked by review). Completeness of the inventory, not
+  a number.
+- **Owner review-prompt delivery rule (2026-12-06, AGENTS §5.8 — MUST):** the full
+  review prompt (with the working branch name, base commit, review range and expected
+  end state) is written out in the chat after the unit's gates are green, for the
+  owner to paste into a fresh independent reviewer session; repo copies alone do not
+  satisfy the rule.
 - M02 normalization removes 24 legacy draws: 1,964 → 1,940; no types removed.
 - M01 normalization (2026-12-06) removes its 24 surplus legacy draws:
   1,940 → **1,916** questions; no types removed; 37 templates × 4 = 148.
