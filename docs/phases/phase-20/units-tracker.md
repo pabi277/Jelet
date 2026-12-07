@@ -143,10 +143,15 @@
     = 112`, `2592322`): combined independent Step 8 review returned **APPROVE**
     on 2026-12-06 (`0` blockers, `0` majors; minor notes documented in
     `record.md`).
-- **Merged to `main` (2026-12-06, `27b4f8f`) with explicit owner authorization** —
-  PR #26 shipped M01 + M03 DONE alongside M02's exact-four bank; M02, M04 (`184`
-  Qs, `b13e8d7`), and M05 (`112` Qs, `2592322`) are now closed **DONE** on
-  `arena/41ff4166-jelet`.
+- **Merged to `main` with explicit owner authorization (`AGENTS.md` §5.5):**
+  - PR #26 (`27b4f8f`, 2026-12-06) shipped M01 + M03 DONE alongside M02's
+    exact-four bank.
+  - Branch `arena/41ff4166-jelet` (2026-12-06, owner directive: *"No i want to
+    close this branch with merge"*) ships M02 DONE closure (`33cc968`) plus
+    review-approved M04 (`46` templates / `184` Qs, `b13e8d7`) and M05 (`28`
+    templates / `112` Qs, `2592322`) DONE — **`5 / 42` units DONE**, `344`
+    templates / `2,260` questions; next NOT STARTED unit (`M06` or next in
+    `UNITS_ORDER`) begins on a fresh branch.
 - **M01 audit note (2026-11-29):** the initial survey was truncated by the Drive reader
   (middle of large files omitted), so tier-1 tags skewed to JEE-2026. A full-corpus audit
   (JEE 2019–2026 = 122 M01, JELET = 35, WBJEE = 6) found 14 additional value-computable

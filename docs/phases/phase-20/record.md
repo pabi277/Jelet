@@ -2154,3 +2154,17 @@ two review-approved units ahead of it on the owner's explicit authorization
      launcher-bounds checks)`.
 - **Unit M05 status:** **`DONE (exact-four)`** at code commit `2592322` (`28`
   templates / `112` questions).
+
+#### Owner merge authorization for `arena/41ff4166-jelet` (2026-12-06)
+
+Following the combined independent Step 8 **`APPROVE`** covering `M04`
+(`b13e8d7`, `46` templates / `184` Qs) and `M05` (`2592322`, `28` templates /
+`112` Qs) alongside the earlier owner-signed-off `M02` `DONE` closure
+(`33cc968`), the owner explicitly authorized closing and merging branch
+`arena/41ff4166-jelet` into `main` with: **"No i want to close this branch with
+merge"** (`AGENTS.md` §5.5). Branch `arena/41ff4166-jelet` merges to `main` via
+PR at the tip below with **`5 / 42` units `DONE` (`M01, M02, M03, M04, M05`)**
+and **`344` templates / `2,260` questions** (`37` units `NOT STARTED`). As on PR
+#26 (`c7fbe15` / `27b4f8f`), the phase-wide pre-merge pass remains scheduled for
+when the final Phase 20 unit is `DONE`; this PR ships the review-approved
+`M02`+`M04`+`M05` `DONE` state on explicit owner authorization.
