@@ -1869,5 +1869,254 @@ two review-approved units ahead of it on the owner's explicit authorization
   - `test_m04_exactfour.py`: `Ran 5 tests ... OK` (`0` dead parameters, `160` pruned + `24` legacy surplus IDs verified absent, `184` surviving items verified byte-identical to `7982ecf` apart from `qNumber`).
   - `verify_corpus.py` (`400/400`), `verify_solutions_sympy.py` (`400/400`), `check_tokens_and_links.mjs`, `bump_version.mjs --check`: all `PASSED`.
 - **Step 8 review status:** `GATES GREEN — Step 8 re-review pending` on the
-  pruned M04 commit (`f825bd4..<M04-prune-commit>`; prior `APPROVE` on
-  `7982ecf` is historical per `AGENTS.md` §5.6).
+  pruned M04 commit (`f825bd4..b13e8d7`; prior `APPROVE` on `7982ecf` is
+  historical per `AGENTS.md` §5.6).
+
+---
+
+### Unit M05 — Vector Algebra (`Math-E`)
+
+#### Step 0 — Full PYQ corpus survey & JELET-focused type inventory (2026-12-06)
+
+- **Baseline (`unlimited-M05.json` at `b13e8d7`):** `4` legacy 2D templates
+  (`vector_dot`, `vector_cross_mag`, `vector_magnitude`, `vector_projection`)
+  $\times 10 = 40$ questions (`maxTwelfths = 480`, `UNITS_ORDER.index("M05") ==
+  11`, `seed_offset = 20000`).
+  - Retained legacy IDs & exact seeds under `AGENTS.md` §5.6:
+    - `vector_dot`: `unlim-M05-q001..q004` (`[20000, 20100, 20200, 20300]`;
+      retire `q005..q010`).
+    - `vector_cross_mag`: `unlim-M05-q011..q014` (`[21000, 21100, 21200,
+      21300]`; retire `q015..q020`).
+    - `vector_magnitude`: `unlim-M05-q021..q024` (`[22000, 22100, 22202,
+      22300]`; retire `q025..q030`).
+    - `vector_projection`: `unlim-M05-q031..q034` (`[23000, 23100, 23200,
+      23300]`; retire `q035..q040`).
+- **Official syllabus scope (`docs/01-PRODUCT-AND-EXAM-SPEC.md` `Math-E` &
+  `_data/units/M05.json`):**
+  > *Position vector & section/ratio formula; rectangular resolution; addition,
+  > subtraction, scalar multiplication; dot product (work done, projection);
+  > cross product (vector area, moment of force); scalar & vector triple
+  > products & geometrical interpretation; linear combination, dependence &
+  > independence of 3 vectors.*
+- **Full corpus survey across all 12 Drive PYQ files + repo official papers
+  (`253` Math vector items inspected in full under `/tmp/pyq/`, strictly
+  outside the repo):**
+  - **Official WBJEEB JELET 2022–2026 (`16` M05 items):**
+    - `2026` (`JELET_2026_Paper1_SetA_Verified.json`, 3): Q17 tetrahedron
+      volume $V=2$ fourth-vertex plane locus, Q26 unit vector parallel to
+      $xy$-plane and perpendicular to $4\hat{i}-3\hat{j}+\hat{k}$, Q35 moment
+      of a $15$-unit force along $\hat{i}-2\hat{j}+2\hat{k}$ through a point
+      about another point.
+    - `2025` (`_data/papers/2025.json`, 3 + 1 cross-unit): Q11 (`jelet-2025-q011`)
+      coplanarity parameter $\lambda$, Q19 (`jelet-2025-q019`) vector of given
+      magnitude perpendicular to two vectors, Q23 (`jelet-2025-q023`)
+      anti-parallel cross products $\vec{a}\times\vec{b}$ vs
+      $\vec{b}\times\vec{a}$, plus Cat-II modulus/orthogonality identities.
+    - `2024` (`_data/papers/2024.json`, 4): `q011` $\vec{a}+\vec{b}+\vec{c}=
+      \vec{0}$ pairwise dot sum, `q012` unit normal to plane of two vectors,
+      `q013` dot/angle identity, `q035` Cat-II work done & moment of force.
+    - `2023` (`_data/papers/2023.json`, 3): `q012` Lagrange's identity
+      $|\vec{a}\times\vec{b}|^2+(\vec{a}\cdot\vec{b})^2=|\vec{a}|^2|\vec{b}|^2$,
+      `q013` 3D triangle area $\frac{1}{2}|\overrightarrow{AB}\times
+      \overrightarrow{AC}|$, `q035` Cat-II vector triple product BAC-CAB &
+      non-associativity.
+    - `2022` (`_data/papers/2022.json`, 3 + Q43): `q012` parallelepiped volume
+      $|[\vec{a}\;\vec{b}\;\vec{c}]|$, `q013` work done by resultant of forces,
+      `q035` Cat-II linear combination / linear dependence & independence of 3
+      vectors (+ Q43 3D triangle area).
+  - **JELET Legacy 2017–2021 (`JELET_Legacy_2017_2021_Engg_and_BSc_800_PYQs.md`,
+    `23` Math vector items including `M06`-mistagged items):** Engg `2017 Q3`
+    ($\vec{a}+\vec{b}+\vec{c}=\vec{0}$ pairwise dot), `2017 Q4` ($\sum
+    \hat{i}\cdot(\hat{j}\times\hat{k})=3$), `2018 Q20` & `2019 Q6` (collinear /
+    parallel 3D position-vector segments), `2019 Q5` (mutually orthogonal STP),
+    `2021 Q5` (unit basis identities), `2021 Q6` (section-ratio cevian vectors);
+    B.Sc. `2017 Q22–Q25` (resolution, $|\vec{a}\times\vec{b}|=|\vec{a}\cdot
+    \vec{b}|$, tetrahedron volume, $[\vec{a}\times\vec{b}\;\dots]=[\vec{a}\;
+    \vec{b}\;\vec{c}]^2$), `2018 Q40` (unit vector $\perp \vec{p},\vec{q}$),
+    `2019 Q56–Q60` (angle between linear combinations, $[\vec{a}\;\vec{b}+
+    \vec{c}\;\vec{a}+\vec{b}+\vec{c}]$, quadrilateral area, midpoint medians),
+    `2021 Q54–Q58` ($\vec{\alpha}\times\vec{\beta}=\vec{\beta}\times\vec{\gamma}$,
+    $\vec{\alpha}+\vec{\beta}+\vec{\gamma}=\vec{0}$ angle, unit vector in
+    $xy$-plane $\perp \vec{\alpha}$, reciprocal vectors, $\sum|\vec{a}\times
+    \hat{i}|^2$).
+  - **WBJEE 2015–2026 (`Solved 300` + `2017–2024` + `2025–2026`, `29` Math
+    vector items):** orthogonal modulus (`#075`), direction-cosine angle
+    (`#244`), 3D sum & dot (`#228, #299`), unit-sum difference (`2017 Q61`),
+    cross-basis squares (`2017 Q60`), coplanar projection (`2018 Q58`),
+    unit orthogonal cross (`2018 Q59, 2025 Q41`), four-point coplanarity
+    (`2019 Q63`), coordinate-plane unit vector (`2020 Q3`), unit normal to
+    coplanar pair (`2022 Q40`), max STP (`2022 Q61`), non-coplanar parameter
+    (`2025 Q19`), Lagrange parallelogram area (`2025 Q42, Q43`), Gram
+    determinant (`2026 Q2`), cross equations (`2026 Q15`).
+  - **JEE Main 2019–2026 (`JEE_Main_2019_2026_Complete_Mapped_42_Unit_Corpus.json`,
+    `185` M05 items):** surveyed in full (`1..185`) to verify JELET-level
+    foundations (section formula, direction cosines, 3D projection on sum,
+    orthogonal component resolution, parallelogram diagonal area) and classify
+    JEE-Main-only multi-step puzzles under Tier 3 per owner scope rule
+    (`jelet_focused_22_28`).
+
+- **Target type inventory (recorded before authoring — `4` retained legacy +
+  `24` new = `28` templates $\to$ `112` questions, `maxTwelfths = 1,344`):**
+
+  **Retained existing types (`4` legacy 2D templates, normalized `10 → 4` each):**
+  1. `vector_dot` — 2D scalar product $\vec{a}\cdot\vec{b}$.
+  2. `vector_cross_mag` — 2D cross-product magnitude $|\vec{a}\times\vec{b}|$.
+  3. `vector_magnitude` — 2D magnitude $|\vec{a}|$.
+  4. `vector_projection` — 2D scalar projection $\frac{\vec{a}\cdot\vec{b}}{|\vec{b}|}$.
+
+  **Tier 1 — PYQ-backed, JELET-focused (`23` new templates):**
+  - *Position vectors, section formula & collinearity (2):*
+    1. `vec_section_internal_sum` — internal section formula $\vec{r}_P =
+       \frac{m\vec{b}+n\vec{a}}{m+n}$ in $\mathbb{R}^3$, coordinate sum
+       $x_P+y_P+z_P$ (JEE 2025-0026, 2020-0175; JELET Legacy 2021 Q6).
+    2. `vec_collinear_points_param` — collinear 3D position vectors
+       $A(a_1,a_2,a_3), B(b_1,b_2,b_3), C(\alpha,\beta,c_3)$, value of
+       $\alpha+\beta$ (JELET Legacy 2019 Q6, 2018 Q20; JEE 2023-0106).
+  - *Rectangular resolution, unit vectors & direction cosines (3):*
+    3. `vec_direction_cosines_comp` — first-octant vector of magnitude $R$ at
+       axis angles $\alpha,\beta,\gamma$ ($l^2+m^2+n^2=1$), $z$-component
+       $R\cos\gamma$ (`_data/units/M05.json` SF02; WBJEE Solved #244; JEE
+       2019-0182, 2023-0101).
+    4. `vec_unit_xy_perp_weighted` — unit vector $\hat{u}=u_1\hat{i}+u_2\hat{j}$
+       ($u_1>0$) parallel to $xy$-plane and perpendicular to
+       $p\hat{i}-q\hat{j}+\hat{k}$, weighted sum $c_1 u_1+c_2 u_2$ (Official
+       JELET 2026 Set A Q26; JELET Legacy B.Sc. 2021 Q56).
+    5. `vec_decomp_perp_mag_sq` — rectangular resolution $\vec{a}=\vec{a}_{\parallel}
+       +\vec{a}_{\perp}$ parallel and perpendicular to $\vec{b}$ in
+       $\mathbb{R}^3$, $|\vec{a}_{\perp}|^2$ (JEE 2025-0029, 2023-0095,
+       2019-0183; `Math-E` rectangular resolution & projection).
+  - *Vector addition, subtraction, scalar multiplication & modulus identities (3):*
+    6. `vec_zero_sum_pairwise_dot` — $\vec{a}+\vec{b}+\vec{c}=\vec{0}$ with
+       given $|\vec{a}|,|\vec{b}|,|\vec{c}|$, value of $\vec{a}\cdot\vec{b}+
+       \vec{b}\cdot\vec{c}+\vec{c}\cdot\vec{a}$ (Official JELET 2024 Q19; JELET
+       Legacy 2017 Q3; JEE 2020-0166).
+    7. `vec_zero_sum_angle_cos` — $\vec{a}+\vec{b}+\vec{c}=\vec{0}$ with given
+       $|\vec{a}|,|\vec{b}|,|\vec{c}|$, $\cos\theta$ between $\vec{a}$ and
+       $\vec{b}$ (JELET Legacy B.Sc. 2021 Q55; WBJEE 2017 Q61).
+    8. `vec_linear_comb_modulus_sq` — $|m\vec{a}-n\vec{b}|^2$ from $|\vec{a}|,
+       |\vec{b}|$ and angle $\theta$ (Official JELET 2025 Q37; WBJEE Solved
+       #075; JEE 2021-0150).
+  - *3D dot product, angle, orthogonality, work done & projection (4):*
+    9. `vec_angle_cos_3d` — $\cos\theta = \frac{\vec{a}\cdot\vec{b}}{|\vec{a}|
+       |\vec{b}|}$ between 3D component vectors (WBJEE Solved #244, #299;
+       `_data/units/M05.json` SF03; JEE 2024-0056).
+    10. `vec_orthogonal_param` — parameter $\lambda$ for perpendicularity
+        $\vec{a}\cdot\vec{b}=0$ in $\mathbb{R}^3$ (`_data/units/M05.json` SF04;
+        JEE 2024-0056, 2019-0177).
+    11. `vec_work_done_resultant` — work done $(\vec{F}_1+\vec{F}_2)\cdot
+        (\vec{r}_B-\vec{r}_A)$ by resultant of forces in $\mathbb{R}^3$
+        (Official JELET 2022 Set A Q13; Official JELET 2024 Set A Q35).
+    12. `vec_projection_3d_on_sum` — 3D scalar projection of $\vec{a}$ on
+        $\vec{b}+\vec{c}$ (`_data/units/M05.json` EX01 & SF05; JEE 2026-0004,
+        2021-0158).
+  - *3D cross product, Lagrange's identity, vector area & moment of force (5):*
+    13. `vec_perp_both_scaled` — vector $\vec{v}$ of magnitude $M$ perpendicular
+        to both $\vec{a}$ and $\vec{b}$ ($\vec{v}\cdot\hat{k}>0$), evaluated via
+        $\vec{v}\cdot(\hat{i}+2\hat{j}+3\hat{k})$ (Official JELET 2025 Set A Q19;
+        Official JELET 2024 Q20; JELET Legacy B.Sc. 2018 Q40).
+    14. `vec_lagrange_identity` — $|\vec{a}\times\vec{b}| = \sqrt{|\vec{a}|^2
+        |\vec{b}|^2 - (\vec{a}\cdot\vec{b})^2}$ from $|\vec{a}|,|\vec{b}|,
+        \vec{a}\cdot\vec{b}$ (Official JELET 2023 Set A Q12; WBJEE 2025 Q42 &
+        Q43; `_data/units/M05.json` SF08).
+    15. `vec_triangle_area_3d` — area $\frac{1}{2}|\overrightarrow{AB}\times
+        \overrightarrow{AC}|$ of $\triangle ABC$ in $\mathbb{R}^3$ (Official
+        JELET 2023 Set A Q13; Official JELET 2022 Q43; JEE 2026-0019).
+    16. `vec_parallelogram_diag_area` — area $\frac{1}{2}|\vec{d}_1\times
+        \vec{d}_2|$ of parallelogram from 3D diagonals (`_data/units/M05.json`
+        CMP03; JEE 2024-0054, 2024-0068).
+    17. `vec_moment_of_force_dir` — magnitude $|\vec{M}|$ of moment $\vec{M} =
+        (\vec{r}_P-\vec{r}_A)\times\vec{F}$ about $A$ for a force of magnitude
+        $F$ along $\vec{u}$ through $P$ (Official JELET 2026 Set A Q35; Official
+        JELET 2024 Set A Q35).
+  - *Scalar & vector triple products & geometrical interpretation (5):*
+    18. `vec_parallelepiped_volume` — volume $|[\vec{a}\;\vec{b}\;\vec{c}]|$ of
+        parallelepiped on coterminous edges (Official JELET 2022 Set A Q12;
+        `_data/units/M05.json` SF09).
+    19. `vec_tetrahedron_fourth_vertex` — fourth-vertex coordinate $z$ of a
+        tetrahedron of given volume $V$ from $(\overrightarrow{AD})\cdot
+        (\overrightarrow{AB}\times\overrightarrow{AC}) = 6V$ (Official JELET
+        2026 Set A Q17; JELET Legacy B.Sc. 2017 Q24).
+    20. `vec_coplanar_param` — parameter $\lambda$ for coplanarity / linear
+        dependence $[\vec{a}\;\vec{b}\;\vec{c}] = 0$ (Official JELET 2025 Set A
+        Q11; WBJEE 2019 Q63; JEE 2023-0099, 2019-0179).
+    21. `vec_stp_linear_cycle` — $[p\vec{a}+q\vec{b},\;r\vec{b}+s\vec{c},\;
+        t\vec{c}+u\vec{a}] = (prt+qsu)[\vec{a}\;\vec{b}\;\vec{c}]$ (JELET Legacy
+        B.Sc. 2019 Q57; `_data/units/M05.json` SF13 & MCQ07; WBJEE 2026 Q2).
+    22. `vec_vtp_baccab_dot` — BAC-CAB expansion $\vec{w} = \vec{a}\times
+        (\vec{b}\times\vec{c}) = (\vec{a}\cdot\vec{c})\vec{b} - (\vec{a}\cdot
+        \vec{b})\vec{c}$, evaluated via $\vec{w}\cdot(\hat{i}+2\hat{j}+3\hat{k})$
+        (Official JELET 2023 Set A Q35; `_data/units/M05.json` SF12 & EX02; JEE
+        2025-0027).
+  - *Linear combination, dependence & independence of 3 vectors (1):*
+    23. `vec_linear_comb_3d_coeffs` — expressing $\vec{v} = x\vec{a}+y\vec{b}+
+        z\vec{c}$ over 3 linearly independent vectors in $\mathbb{R}^3$,
+        evaluating $x+2y+3z$ (Official JELET 2022 Set A Q35).
+
+  **Tier 2 — Canonical in-scope syllabus gap-fill (`1` new template):**
+  24. `vec_section_external_mag_sq` — external section/ratio formula
+      $\vec{r}_Q = \frac{m\vec{b}-n\vec{a}}{m-n}$ ($m\neq n$), evaluating
+      $|\vec{r}_Q|^2$ (`docs/01` `Math-E` explicitly lists *"Position vector &
+      section/ratio formula"*; PYQs hit internal division while external
+      division is the canonical partner).
+
+  **Tier 3 — Excluded clusters (explicitly verified reasons):**
+  - *Out of JELET `Math-E` syllabus / miscategorized in external corpora:*
+    - 3D analytical Cartesian line/plane geometry (skew lines $\frac{x-1}{2}=
+      \dots$ `JELET Legacy B.Sc. 2021 Q41`, Cartesian plane through point
+      parallel to two lines `WBJEE 2020 Q18`, plane intercepts `WBJEE 2026 Q38`,
+      2D parabola subnormal `WBJEE 2022 Q16`), ODE/calculus time-varying
+      vectors $\vec{P}(t)$ (`WBJEE 2026 Q18`, `JELET 2026 Q25`), and Physics
+      units/mechanics/EM items (`JELET Legacy 2018 Q71`, `WBJEE Solved #144`,
+      `WBJEE 2023 Q8–Q38`, `WBJEE 2025 Q2/Q22/Q40`, `WBJEE 2026 Q22`).
+  - *JEE-Main / WBJEE-UG / B.Sc.-only advanced puzzles beyond JELET `Math-E`
+    depth (per owner `jelet_focused_22_28` calibration):*
+    - Multi-equation simultaneous cross-product systems ($\vec{r}\times\vec{a}=
+      \vec{b}\times\vec{a}$ combined with quadratic/angle/conic constraints,
+      `JEE-M05-0001..0010, 0018, 0021, 0023, 0032, 0033, 0041, 0042, 0055,
+      0059, 0064, 0072, 0075–0077, 0091, 0094, 0097, 0102, 0110, 0113, 0143,
+      0155, 0168`; `WBJEE 2026 Q15`), 3D triangle orthocentre/circumcentre/angle
+      bisectors (`JEE-M05-0011, 0024, 0046, 0078–0080, 0082, 0086`), tetrahedron
+      altitude-median intersection (`JEE-M05-0044`), circular-arc & 2D/3D frame
+      rotations (`JEE-M05-0014, 0030, 0045, 0096, 0114, 0120, 0145, 0161, 0164,
+      0178`), Cauchy-Schwarz / trigonometric vector extrema (`JEE-M05-0015,
+      0060, 0173`, `WBJEE 2025 Q18`, `WBJEE 2026 Q67`), and B.Sc.-only
+      reciprocal-system identities (`JELET Legacy B.Sc. 2021 Q57`).
+  - *Authoring-guide §4A parameter-independent fixed-constant identities &
+    Cat-II statement-classification limits:*
+    - Fixed constants independent of any drawn parameter: angle $\pi$ between
+      $\vec{a}\times\vec{b}$ and $\vec{b}\times\vec{a}$ (`JELET 2025 Q23`),
+      $\sum \hat{i}\cdot(\hat{j}\times\hat{k}) = 3$ (`JELET Legacy 2017 Q4,
+      2021 Q5`), $\sum (\vec{r}\cdot\hat{i})\hat{i} = \vec{r}$ (`B.Sc. 2017
+      Q22`), sum of triangle medians $= \vec{0}$ (`B.Sc. 2019 Q60`), $|\vec{a}
+      \times\vec{b}|=|\vec{a}\cdot\vec{b}| \implies \theta=45^\circ$ (`B.Sc.
+      2017 Q23`), and qualitative Cat-II statement sets (`JELET 2022 Q35, 2023
+      Q35, 2024 Q35`); every underlying computational law is covered by the
+      parameterized Cat-I templates above.
+
+#### Steps 1–7 — Authoring, independent SymPy verification & gate audit (2026-12-06)
+
+- **Authored & wired (`scripts/generators/units/M05.py`, `registry.py`,
+  `bank_builder.py`, `verify_bank.py`, `test_m05_exactfour.py`):**
+  - `4` retained legacy 2D templates (`vector_dot`, `vector_cross_mag`,
+    `vector_magnitude`, `vector_projection`) normalized `10 → 4` (`unlim-M05-
+    q001..q004, q011..q014, q021..q024, q031..q034` byte-identical to
+    `origin/main` apart from `qNumber`; `24` surplus slots `q005..q010,
+    q015..q020, q025..q030, q035..q040` permanently retired).
+  - `24` new 3D Vector Algebra templates (`23` Tier-1 PYQ-backed + `1` Tier-2
+    canonical syllabus gap) appended in `REGISTRY` order (`unlim-M05-q041..
+    q136`), yielding **`28` templates $\times 4 = 112$ questions**
+    (`maxTwelfths = 1,344`; difficulty mix `easy` / `medium` / `hard` across 7
+    `Math-E` blocks).
+  - Independent SymPy `SPECS` added in `scripts/generators/verify_bank.py`
+    re-deriving every item from 3D `sp.Matrix` cross/dot/determinant/linear-solve
+    primitives (`0` parameter keys colliding with `_latex_num` SymPy symbols;
+    `0` dead/inactive parameters verified by perturbation across all `28`
+    templates; `0` near-duplicate groups; `max_retry_offset = 7 <= 45`).
+- **Gates verified (`344` repo templates / `2,260` repo Qs):**
+  - `verify_bank.py --all`: `Verified 42 practice-set files, 2260 questions, 0 failures.`
+  - `render_check.mjs`: `Render-checked 42 practice-set files, 2260 questions, 0 failures.`
+  - `calibration_report.py --check`: `[ok] CALIBRATION_REPORT.md is in sync`
+  - `test_m05_exactfour.py`: `Ran 5 tests ... OK` (`0` dead parameters, `0` near-duplicates, `24` retired legacy IDs absent, `16` retained legacy draws verified against `origin/main`).
+  - `npm test`, `verify_corpus.py` (`400/400`), `verify_solutions_sympy.py` (`400/400`), `check_tokens_and_links.mjs`, `bump_version.mjs --check`: all `PASSED`.
+- **Step 8 review status:** `GATES GREEN — Step 8 re-review pending` (awaiting
+  independent Step 8 review `APPROVE`).

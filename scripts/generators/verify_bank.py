@@ -1348,6 +1348,390 @@ SPECS = {
         "params": {"a1": r"\$a_1=(\d+)", "a2": r"\$a_2=(\d+)", "b1": r"\$b_1=(\d+)", "b2": r"\$b_2=(\d+)"},
         "compute": lambda p: (p["a1"] * p["b1"] + p["a2"] * p["b2"]) / sp.sqrt(p["b1"] ** 2 + p["b2"] ** 2),
     },
+    # Phase 20 — 24 JELET-focused 3D Vector Algebra templates (M05)
+    "vec_section_internal_sum": {
+        "params": {
+            "a1": r"\$A\((-?\d+),\s*-?\d+,\s*-?\d+\)\$",
+            "a2": r"\$A\(-?\d+,\s*(-?\d+),\s*-?\d+\)\$",
+            "a3": r"\$A\(-?\d+,\s*-?\d+,\s*(-?\d+)\)\$",
+            "b1": r"\$B\((-?\d+),\s*-?\d+,\s*-?\d+\)\$",
+            "b2": r"\$B\(-?\d+,\s*(-?\d+),\s*-?\d+\)\$",
+            "b3": r"\$B\(-?\d+,\s*-?\d+,\s*(-?\d+)\)\$",
+            "m": r"ratio \$(\d+):\d+\$",
+            "n": r"ratio \$\d+:(\d+)\$",
+        },
+        "compute": lambda p: sum(
+            (p["m"] * sp.Matrix([p["b1"], p["b2"], p["b3"]]) + p["n"] * sp.Matrix([p["a1"], p["a2"], p["a3"]]))
+            / (p["m"] + p["n"])
+        ),
+    },
+    "vec_section_external_mag_sq": {
+        "params": {
+            "a1": r"\$A\((-?\d+),\s*-?\d+,\s*-?\d+\)\$",
+            "a2": r"\$A\(-?\d+,\s*(-?\d+),\s*-?\d+\)\$",
+            "a3": r"\$A\(-?\d+,\s*-?\d+,\s*(-?\d+)\)\$",
+            "b1": r"\$B\((-?\d+),\s*-?\d+,\s*-?\d+\)\$",
+            "b2": r"\$B\(-?\d+,\s*(-?\d+),\s*-?\d+\)\$",
+            "b3": r"\$B\(-?\d+,\s*-?\d+,\s*(-?\d+)\)\$",
+            "m": r"ratio \$(\d+):\d+\$",
+            "n": r"ratio \$\d+:(\d+)\$",
+        },
+        "compute": lambda p: (
+            (p["m"] * sp.Matrix([p["b1"], p["b2"], p["b3"]]) - p["n"] * sp.Matrix([p["a1"], p["a2"], p["a3"]]))
+            / (p["m"] - p["n"])
+        ).dot(
+            (p["m"] * sp.Matrix([p["b1"], p["b2"], p["b3"]]) - p["n"] * sp.Matrix([p["a1"], p["a2"], p["a3"]]))
+            / (p["m"] - p["n"])
+        ),
+    },
+    "vec_collinear_points_param": {
+        "params": {
+            "a1": r"\$A\((-?\d+),\s*-?\d+,\s*-?\d+\)\$",
+            "a2": r"\$A\(-?\d+,\s*(-?\d+),\s*-?\d+\)\$",
+            "a3": r"\$A\(-?\d+,\s*-?\d+,\s*(-?\d+)\)\$",
+            "b1": r"\$B\((-?\d+),\s*-?\d+,\s*-?\d+\)\$",
+            "b2": r"\$B\(-?\d+,\s*(-?\d+),\s*-?\d+\)\$",
+            "b3": r"\$B\(-?\d+,\s*-?\d+,\s*(-?\d+)\)\$",
+            "c3": r"\$C\(\\alpha,\s*\\beta,\s*(-?\d+)\)\$",
+        },
+        "compute": lambda p: (
+            p["a1"] + p["a2"]
+            + ((p["c3"] - p["a3"]) / (p["b3"] - p["a3"])) * ((p["b1"] - p["a1"]) + (p["b2"] - p["a2"]))
+        ),
+    },
+    "vec_direction_cosines_comp": {
+        "params": {
+            "R": r"\$R=(\d+)\$",
+            "a_deg": r"\$\\alpha=(\d+)\^\{\\circ\}\$",
+            "b_deg": r"\$\\beta=(\d+)\^\{\\circ\}\$",
+        },
+        "compute": lambda p: p["R"] * sp.sqrt(
+            1 - sp.cos(p["a_deg"] * sp.pi / 180) ** 2 - sp.cos(p["b_deg"] * sp.pi / 180) ** 2
+        ),
+    },
+    "vec_unit_xy_perp_weighted": {
+        "params": {
+            "vp": r"\\vec\{v\}\s*=\s*(\d+)\\hat\{i\}",
+            "vq": r"\\vec\{v\}\s*=\s*\d+\\hat\{i\}\s*-\s*(\d+)\\hat\{j\}",
+            "w1": r"\$w_\{1\}=(-?\d+)\$",
+            "w2": r"\$w_\{2\}=(-?\d+)\$",
+        },
+        "compute": lambda p: (p["w1"] * p["vq"] + p["w2"] * p["vp"]) / sp.sqrt(p["vp"] ** 2 + p["vq"] ** 2),
+    },
+    "vec_decomp_perp_mag_sq": {
+        "params": {
+            "a1": r"\$\\vec\{a\}\s*=\s*(-?\d+)\\hat\{i\}",
+            "a2": r"\$\\vec\{a\}\s*=\s*-?\d+\\hat\{i\}\s*([+-]\s*\d+)\\hat\{j\}",
+            "a3": r"\$\\vec\{a\}\s*=\s*-?\d+\\hat\{i\}\s*[+-]\s*\d+\\hat\{j\}\s*([+-]\s*\d+)\\hat\{k\}\$",
+            "b1": r"\$\\vec\{b\}\s*=\s*(-?\d+)\\hat\{i\}",
+            "b2": r"\$\\vec\{b\}\s*=\s*-?\d+\\hat\{i\}\s*([+-]\s*\d+)\\hat\{j\}",
+            "b3": r"\$\\vec\{b\}\s*=\s*-?\d+\\hat\{i\}\s*[+-]\s*\d+\\hat\{j\}\s*([+-]\s*\d+)\\hat\{k\}\$",
+        },
+        "compute": lambda p: (
+            sp.Matrix([p["a1"], p["a2"], p["a3"]]).cross(sp.Matrix([p["b1"], p["b2"], p["b3"]])).dot(
+                sp.Matrix([p["a1"], p["a2"], p["a3"]]).cross(sp.Matrix([p["b1"], p["b2"], p["b3"]]))
+            )
+            / sp.Matrix([p["b1"], p["b2"], p["b3"]]).dot(sp.Matrix([p["b1"], p["b2"], p["b3"]]))
+        ),
+    },
+    "vec_zero_sum_pairwise_dot": {
+        "params": {
+            "ma": r"\$\|\\vec\{a\}\|=(\d+)\$",
+            "mb": r"\$\|\\vec\{b\}\|=(\d+)\$",
+            "mc": r"\$\|\\vec\{c\}\|=(\d+)\$",
+        },
+        "compute": lambda p: -(p["ma"] ** 2 + p["mb"] ** 2 + p["mc"] ** 2) / sp.Integer(2),
+    },
+    "vec_zero_sum_angle_cos": {
+        "params": {
+            "ma": r"\$\|\\vec\{a\}\|=(\d+)\$",
+            "mb": r"\$\|\\vec\{b\}\|=(\d+)\$",
+            "mc": r"\$\|\\vec\{c\}\|=(\d+)\$",
+        },
+        "compute": lambda p: (p["mc"] ** 2 - p["ma"] ** 2 - p["mb"] ** 2) / (2 * p["ma"] * p["mb"]),
+    },
+    "vec_linear_comb_modulus_sq": {
+        "params": {
+            "ma": r"\$\|\\vec\{a\}\|=(\d+)\$",
+            "mb": r"\$\|\\vec\{b\}\|=(\d+)\$",
+            "th_deg": r"\$\\theta=(\d+)\^\{\\circ\}\$",
+            "m": r"\$m=(\d+)\$",
+            "n": r"\$n=(\d+)\$",
+        },
+        "compute": lambda p: (
+            p["m"] ** 2 * p["ma"] ** 2
+            + p["n"] ** 2 * p["mb"] ** 2
+            - 2 * p["m"] * p["n"] * p["ma"] * p["mb"] * sp.cos(p["th_deg"] * sp.pi / 180)
+        ),
+    },
+    "vec_angle_cos_3d": {
+        "params": {
+            "a1": r"\$\\vec\{a\}\s*=\s*(-?\d+)\\hat\{i\}",
+            "a2": r"\$\\vec\{a\}\s*=\s*-?\d+\\hat\{i\}\s*([+-]\s*\d+)\\hat\{j\}",
+            "a3": r"\$\\vec\{a\}\s*=\s*-?\d+\\hat\{i\}\s*[+-]\s*\d+\\hat\{j\}\s*([+-]\s*\d+)\\hat\{k\}\$",
+            "b1": r"\$\\vec\{b\}\s*=\s*(-?\d+)\\hat\{i\}",
+            "b2": r"\$\\vec\{b\}\s*=\s*-?\d+\\hat\{i\}\s*([+-]\s*\d+)\\hat\{j\}",
+            "b3": r"\$\\vec\{b\}\s*=\s*-?\d+\\hat\{i\}\s*[+-]\s*\d+\\hat\{j\}\s*([+-]\s*\d+)\\hat\{k\}\$",
+        },
+        "compute": lambda p: (
+            sp.Matrix([p["a1"], p["a2"], p["a3"]]).dot(sp.Matrix([p["b1"], p["b2"], p["b3"]]))
+            / (
+                sp.Matrix([p["a1"], p["a2"], p["a3"]]).norm()
+                * sp.Matrix([p["b1"], p["b2"], p["b3"]]).norm()
+            )
+        ),
+    },
+    "vec_orthogonal_param": {
+        "params": {
+            "a1": r"\$\\vec\{a\}\s*=\s*(-?\d+)\\hat\{i\}\s*\+\s*\\lambda\\hat\{j\}",
+            "a3": r"\$\\vec\{a\}\s*=\s*-?\d+\\hat\{i\}\s*\+\s*\\lambda\\hat\{j\}\s*([+-]\s*\d+)\\hat\{k\}\$",
+            "b1": r"\$\\vec\{b\}\s*=\s*(-?\d+)\\hat\{i\}",
+            "b2": r"\$\\vec\{b\}\s*=\s*-?\d+\\hat\{i\}\s*([+-]\s*\d+)\\hat\{j\}",
+            "b3": r"\$\\vec\{b\}\s*=\s*-?\d+\\hat\{i\}\s*[+-]\s*\d+\\hat\{j\}\s*([+-]\s*\d+)\\hat\{k\}\$",
+        },
+        "compute": lambda p: -(p["a1"] * p["b1"] + p["a3"] * p["b3"]) / p["b2"],
+    },
+    "vec_work_done_resultant": {
+        "params": {
+            "f1": r"\$\\vec\{F\}_1\s*=\s*(-?\d+)\\hat\{i\}",
+            "f2": r"\$\\vec\{F\}_1\s*=\s*-?\d+\\hat\{i\}\s*([+-]\s*\d+)\\hat\{j\}",
+            "f3": r"\$\\vec\{F\}_1\s*=\s*-?\d+\\hat\{i\}\s*[+-]\s*\d+\\hat\{j\}\s*([+-]\s*\d+)\\hat\{k\}\$",
+            "g1": r"\$\\vec\{F\}_2\s*=\s*(-?\d+)\\hat\{i\}",
+            "g2": r"\$\\vec\{F\}_2\s*=\s*-?\d+\\hat\{i\}\s*([+-]\s*\d+)\\hat\{j\}",
+            "g3": r"\$\\vec\{F\}_2\s*=\s*-?\d+\\hat\{i\}\s*[+-]\s*\d+\\hat\{j\}\s*([+-]\s*\d+)\\hat\{k\}\$",
+            "x1": r"\$A\((-?\d+),\s*-?\d+,\s*-?\d+\)\$",
+            "y1": r"\$A\(-?\d+,\s*(-?\d+),\s*-?\d+\)\$",
+            "z1": r"\$A\(-?\d+,\s*-?\d+,\s*(-?\d+)\)\$",
+            "x2": r"\$B\((-?\d+),\s*-?\d+,\s*-?\d+\)\$",
+            "y2": r"\$B\(-?\d+,\s*(-?\d+),\s*-?\d+\)\$",
+            "z2": r"\$B\(-?\d+,\s*-?\d+,\s*(-?\d+)\)\$",
+        },
+        "compute": lambda p: (
+            sp.Matrix([p["f1"] + p["g1"], p["f2"] + p["g2"], p["f3"] + p["g3"]]).dot(
+                sp.Matrix([p["x2"] - p["x1"], p["y2"] - p["y1"], p["z2"] - p["z1"]])
+            )
+        ),
+    },
+    "vec_projection_3d_on_sum": {
+        "params": {
+            "a1": r"\$\\vec\{a\}\s*=\s*(-?\d+)\\hat\{i\}",
+            "a2": r"\$\\vec\{a\}\s*=\s*-?\d+\\hat\{i\}\s*([+-]\s*\d+)\\hat\{j\}",
+            "a3": r"\$\\vec\{a\}\s*=\s*-?\d+\\hat\{i\}\s*[+-]\s*\d+\\hat\{j\}\s*([+-]\s*\d+)\\hat\{k\}\$",
+            "b1": r"\$\\vec\{b\}\s*=\s*(-?\d+)\\hat\{i\}",
+            "b2": r"\$\\vec\{b\}\s*=\s*-?\d+\\hat\{i\}\s*([+-]\s*\d+)\\hat\{j\}",
+            "b3": r"\$\\vec\{b\}\s*=\s*-?\d+\\hat\{i\}\s*[+-]\s*\d+\\hat\{j\}\s*([+-]\s*\d+)\\hat\{k\}\$",
+            "c1": r"\$\\vec\{c\}\s*=\s*(-?\d+)\\hat\{i\}",
+            "c2": r"\$\\vec\{c\}\s*=\s*-?\d+\\hat\{i\}\s*([+-]\s*\d+)\\hat\{j\}",
+            "c3": r"\$\\vec\{c\}\s*=\s*-?\d+\\hat\{i\}\s*[+-]\s*\d+\\hat\{j\}\s*([+-]\s*\d+)\\hat\{k\}\$",
+        },
+        "compute": lambda p: (
+            sp.Matrix([p["a1"], p["a2"], p["a3"]]).dot(
+                sp.Matrix([p["b1"] + p["c1"], p["b2"] + p["c2"], p["b3"] + p["c3"]])
+            )
+            / sp.Matrix([p["b1"] + p["c1"], p["b2"] + p["c2"], p["b3"] + p["c3"]]).norm()
+        ),
+    },
+    "vec_perp_both_scaled": {
+        "params": {
+            "M": r"\$M=(\d+)\$",
+            "a1": r"\$\\vec\{a\}\s*=\s*(-?\d+)\\hat\{i\}",
+            "a2": r"\$\\vec\{a\}\s*=\s*-?\d+\\hat\{i\}\s*([+-]\s*\d+)\\hat\{j\}",
+            "a3": r"\$\\vec\{a\}\s*=\s*-?\d+\\hat\{i\}\s*[+-]\s*\d+\\hat\{j\}\s*([+-]\s*\d+)\\hat\{k\}\$",
+            "b1": r"\$\\vec\{b\}\s*=\s*(-?\d+)\\hat\{i\}",
+            "b2": r"\$\\vec\{b\}\s*=\s*-?\d+\\hat\{i\}\s*([+-]\s*\d+)\\hat\{j\}",
+            "b3": r"\$\\vec\{b\}\s*=\s*-?\d+\\hat\{i\}\s*[+-]\s*\d+\\hat\{j\}\s*([+-]\s*\d+)\\hat\{k\}\$",
+        },
+        "compute": lambda p: (
+            lambda n_vec: (
+                sp.sign(n_vec[2]) * p["M"] * n_vec.dot(sp.Matrix([1, 2, 3])) / n_vec.norm()
+            )
+        )(sp.Matrix([p["a1"], p["a2"], p["a3"]]).cross(sp.Matrix([p["b1"], p["b2"], p["b3"]]))),
+    },
+    "vec_lagrange_identity": {
+        "params": {
+            "ma": r"\$\|\\vec\{a\}\|=(\d+)\$",
+            "mb": r"\$\|\\vec\{b\}\|=(\d+)\$",
+            "dot": r"\$\\vec\{a\}\\cdot\\vec\{b\}=(-?\d+)\$",
+        },
+        "compute": lambda p: sp.sqrt(p["ma"] ** 2 * p["mb"] ** 2 - p["dot"] ** 2),
+    },
+    "vec_triangle_area_3d": {
+        "params": {
+            "a1": r"\$A\((-?\d+),\s*-?\d+,\s*-?\d+\)\$",
+            "a2": r"\$A\(-?\d+,\s*(-?\d+),\s*-?\d+\)\$",
+            "a3": r"\$A\(-?\d+,\s*-?\d+,\s*(-?\d+)\)\$",
+            "b1": r"\$B\((-?\d+),\s*-?\d+,\s*-?\d+\)\$",
+            "b2": r"\$B\(-?\d+,\s*(-?\d+),\s*-?\d+\)\$",
+            "b3": r"\$B\(-?\d+,\s*-?\d+,\s*(-?\d+)\)\$",
+            "c1": r"\$C\((-?\d+),\s*-?\d+,\s*-?\d+\)\$",
+            "c2": r"\$C\(-?\d+,\s*(-?\d+),\s*-?\d+\)\$",
+            "c3": r"\$C\(-?\d+,\s*-?\d+,\s*(-?\d+)\)\$",
+        },
+        "compute": lambda p: (
+            sp.Matrix([p["b1"] - p["a1"], p["b2"] - p["a2"], p["b3"] - p["a3"]])
+            .cross(sp.Matrix([p["c1"] - p["a1"], p["c2"] - p["a2"], p["c3"] - p["a3"]]))
+            .norm()
+            / sp.Integer(2)
+        ),
+    },
+    "vec_parallelogram_diag_area": {
+        "params": {
+            "a1": r"\$\\vec\{d\}_1\s*=\s*(-?\d+)\\hat\{i\}",
+            "a2": r"\$\\vec\{d\}_1\s*=\s*-?\d+\\hat\{i\}\s*([+-]\s*\d+)\\hat\{j\}",
+            "a3": r"\$\\vec\{d\}_1\s*=\s*-?\d+\\hat\{i\}\s*[+-]\s*\d+\\hat\{j\}\s*([+-]\s*\d+)\\hat\{k\}\$",
+            "b1": r"\$\\vec\{d\}_2\s*=\s*(-?\d+)\\hat\{i\}",
+            "b2": r"\$\\vec\{d\}_2\s*=\s*-?\d+\\hat\{i\}\s*([+-]\s*\d+)\\hat\{j\}",
+            "b3": r"\$\\vec\{d\}_2\s*=\s*-?\d+\\hat\{i\}\s*[+-]\s*\d+\\hat\{j\}\s*([+-]\s*\d+)\\hat\{k\}\$",
+        },
+        "compute": lambda p: (
+            sp.Matrix([p["a1"], p["a2"], p["a3"]]).cross(sp.Matrix([p["b1"], p["b2"], p["b3"]])).norm()
+            / sp.Integer(2)
+        ),
+    },
+    "vec_moment_of_force_dir": {
+        "params": {
+            "Fmag": r"\$F=(\d+)\$",
+            "u1": r"\$\\vec\{u\}\s*=\s*(-?\d+)\\hat\{i\}",
+            "u2": r"\$\\vec\{u\}\s*=\s*-?\d+\\hat\{i\}\s*([+-]\s*\d+)\\hat\{j\}",
+            "u3": r"\$\\vec\{u\}\s*=\s*-?\d+\\hat\{i\}\s*[+-]\s*\d+\\hat\{j\}\s*([+-]\s*\d+)\\hat\{k\}\$",
+            "x1": r"\$P\((-?\d+),\s*-?\d+,\s*-?\d+\)\$",
+            "y1": r"\$P\(-?\d+,\s*(-?\d+),\s*-?\d+\)\$",
+            "z1": r"\$P\(-?\d+,\s*-?\d+,\s*(-?\d+)\)\$",
+            "x0": r"\$A\((-?\d+),\s*-?\d+,\s*-?\d+\)\$",
+            "y0": r"\$A\(-?\d+,\s*(-?\d+),\s*-?\d+\)\$",
+            "z0": r"\$A\(-?\d+,\s*-?\d+,\s*(-?\d+)\)\$",
+        },
+        "compute": lambda p: (
+            lambda u_vec, r_vec: (
+                r_vec.cross(p["Fmag"] * u_vec / u_vec.norm()).dot(sp.Matrix([1, 2, 3]))
+            )
+        )(
+            sp.Matrix([p["u1"], p["u2"], p["u3"]]),
+            sp.Matrix([p["x1"] - p["x0"], p["y1"] - p["y0"], p["z1"] - p["z0"]]),
+        ),
+    },
+    "vec_parallelepiped_volume": {
+        "params": {
+            "a1": r"\$\\vec\{a\}\s*=\s*(-?\d+)\\hat\{i\}",
+            "a2": r"\$\\vec\{a\}\s*=\s*-?\d+\\hat\{i\}\s*([+-]\s*\d+)\\hat\{j\}",
+            "a3": r"\$\\vec\{a\}\s*=\s*-?\d+\\hat\{i\}\s*[+-]\s*\d+\\hat\{j\}\s*([+-]\s*\d+)\\hat\{k\}\$",
+            "b1": r"\$\\vec\{b\}\s*=\s*(-?\d+)\\hat\{i\}",
+            "b2": r"\$\\vec\{b\}\s*=\s*-?\d+\\hat\{i\}\s*([+-]\s*\d+)\\hat\{j\}",
+            "b3": r"\$\\vec\{b\}\s*=\s*-?\d+\\hat\{i\}\s*[+-]\s*\d+\\hat\{j\}\s*([+-]\s*\d+)\\hat\{k\}\$",
+            "c1": r"\$\\vec\{c\}\s*=\s*(-?\d+)\\hat\{i\}",
+            "c2": r"\$\\vec\{c\}\s*=\s*-?\d+\\hat\{i\}\s*([+-]\s*\d+)\\hat\{j\}",
+            "c3": r"\$\\vec\{c\}\s*=\s*-?\d+\\hat\{i\}\s*[+-]\s*\d+\\hat\{j\}\s*([+-]\s*\d+)\\hat\{k\}\$",
+        },
+        "compute": lambda p: sp.Abs(
+            sp.Matrix([[p["a1"], p["a2"], p["a3"]], [p["b1"], p["b2"], p["b3"]], [p["c1"], p["c2"], p["c3"]]]).det()
+        ),
+    },
+    "vec_tetrahedron_fourth_vertex": {
+        "params": {
+            "V": r"\$V=(\d+)\$",
+            "a1": r"\$A\((-?\d+),\s*-?\d+,\s*-?\d+\)\$",
+            "a2": r"\$A\(-?\d+,\s*(-?\d+),\s*-?\d+\)\$",
+            "a3": r"\$A\(-?\d+,\s*-?\d+,\s*(-?\d+)\)\$",
+            "b1": r"\$B\((-?\d+),\s*-?\d+,\s*-?\d+\)\$",
+            "b2": r"\$B\(-?\d+,\s*(-?\d+),\s*-?\d+\)\$",
+            "b3": r"\$B\(-?\d+,\s*-?\d+,\s*(-?\d+)\)\$",
+            "c1": r"\$C\((-?\d+),\s*-?\d+,\s*-?\d+\)\$",
+            "c2": r"\$C\(-?\d+,\s*(-?\d+),\s*-?\d+\)\$",
+            "c3": r"\$C\(-?\d+,\s*-?\d+,\s*(-?\d+)\)\$",
+            "x0": r"\$D\((-?\d+),\s*-?\d+,\s*z\)\$",
+            "y0": r"\$D\(-?\d+,\s*(-?\d+),\s*z\)\$",
+        },
+        "compute": lambda p: sp.solve(
+            sp.Matrix([
+                [p["b1"] - p["a1"], p["b2"] - p["a2"], p["b3"] - p["a3"]],
+                [p["c1"] - p["a1"], p["c2"] - p["a2"], p["c3"] - p["a3"]],
+                [p["x0"] - p["a1"], p["y0"] - p["a2"], sp.Symbol("z") - p["a3"]],
+            ]).det() - 6 * p["V"],
+            sp.Symbol("z"),
+        )[0],
+    },
+    "vec_coplanar_param": {
+        "params": {
+            "a1": r"\$\\vec\{a\}\s*=\s*(-?\d+)\\hat\{i\}",
+            "a2": r"\$\\vec\{a\}\s*=\s*-?\d+\\hat\{i\}\s*([+-]\s*\d+)\\hat\{j\}",
+            "a3": r"\$\\vec\{a\}\s*=\s*-?\d+\\hat\{i\}\s*[+-]\s*\d+\\hat\{j\}\s*([+-]\s*\d+)\\hat\{k\}\$",
+            "b1": r"\$\\vec\{b\}\s*=\s*(-?\d+)\\hat\{i\}",
+            "b2": r"\$\\vec\{b\}\s*=\s*-?\d+\\hat\{i\}\s*([+-]\s*\d+)\\hat\{j\}",
+            "b3": r"\$\\vec\{b\}\s*=\s*-?\d+\\hat\{i\}\s*[+-]\s*\d+\\hat\{j\}\s*([+-]\s*\d+)\\hat\{k\}\$",
+            "c2": r"\$\\vec\{c\}\s*=\s*\\lambda\\hat\{i\}\s*([+-]\s*\d+)\\hat\{j\}",
+            "c3": r"\$\\vec\{c\}\s*=\s*\\lambda\\hat\{i\}\s*[+-]\s*\d+\\hat\{j\}\s*([+-]\s*\d+)\\hat\{k\}\$",
+        },
+        "compute": lambda p: sp.solve(
+            sp.Matrix([
+                [p["a1"], p["a2"], p["a3"]],
+                [p["b1"], p["b2"], p["b3"]],
+                [sp.Symbol("lam"), p["c2"], p["c3"]],
+            ]).det(),
+            sp.Symbol("lam"),
+        )[0],
+    },
+    "vec_stp_linear_cycle": {
+        "params": {
+            "K": r"\$\[\\vec\{a\}\\\;\\vec\{b\}\\\;\\vec\{c\}\]\s*=\s*(-?\d+)\$",
+            "p": r"\$\[(-?\d+)\\vec\{a\}",
+            "q": r"\$\[-?\d+\\vec\{a\}\s*([+-]\s*\d+)\\vec\{b\}",
+            "r": r"\\vec\{b\},\s*\\;\s*(-?\d+)\\vec\{b\}",
+            "s": r"\\vec\{b\},\s*\\;\s*-?\d+\\vec\{b\}\s*([+-]\s*\d+)\\vec\{c\}",
+            "t": r"\\vec\{c\},\s*\\;\s*(-?\d+)\\vec\{c\}",
+            "u": r"\\vec\{c\},\s*\\;\s*-?\d+\\vec\{c\}\s*([+-]\s*\d+)\\vec\{a\}\]\$",
+        },
+        "compute": lambda p: sp.Matrix([
+            [p["p"], p["q"], 0],
+            [0, p["r"], p["s"]],
+            [p["u"], 0, p["t"]],
+        ]).det() * p["K"],
+    },
+    "vec_vtp_baccab_dot": {
+        "params": {
+            "a1": r"\$\\vec\{a\}\s*=\s*(-?\d+)\\hat\{i\}",
+            "a2": r"\$\\vec\{a\}\s*=\s*-?\d+\\hat\{i\}\s*([+-]\s*\d+)\\hat\{j\}",
+            "a3": r"\$\\vec\{a\}\s*=\s*-?\d+\\hat\{i\}\s*[+-]\s*\d+\\hat\{j\}\s*([+-]\s*\d+)\\hat\{k\}\$",
+            "b1": r"\$\\vec\{b\}\s*=\s*(-?\d+)\\hat\{i\}",
+            "b2": r"\$\\vec\{b\}\s*=\s*-?\d+\\hat\{i\}\s*([+-]\s*\d+)\\hat\{j\}",
+            "b3": r"\$\\vec\{b\}\s*=\s*-?\d+\\hat\{i\}\s*[+-]\s*\d+\\hat\{j\}\s*([+-]\s*\d+)\\hat\{k\}\$",
+            "c1": r"\$\\vec\{c\}\s*=\s*(-?\d+)\\hat\{i\}",
+            "c2": r"\$\\vec\{c\}\s*=\s*-?\d+\\hat\{i\}\s*([+-]\s*\d+)\\hat\{j\}",
+            "c3": r"\$\\vec\{c\}\s*=\s*-?\d+\\hat\{i\}\s*[+-]\s*\d+\\hat\{j\}\s*([+-]\s*\d+)\\hat\{k\}\$",
+        },
+        "compute": lambda p: (
+            sp.Matrix([p["a1"], p["a2"], p["a3"]])
+            .cross(
+                sp.Matrix([p["b1"], p["b2"], p["b3"]]).cross(sp.Matrix([p["c1"], p["c2"], p["c3"]]))
+            )
+            .dot(sp.Matrix([1, 2, 3]))
+        ),
+    },
+    "vec_linear_comb_3d_coeffs": {
+        "params": {
+            "a1": r"\$\\vec\{a\}\s*=\s*(-?\d+)\\hat\{i\}",
+            "a2": r"\$\\vec\{a\}\s*=\s*-?\d+\\hat\{i\}\s*([+-]\s*\d+)\\hat\{j\}",
+            "a3": r"\$\\vec\{a\}\s*=\s*-?\d+\\hat\{i\}\s*[+-]\s*\d+\\hat\{j\}\s*([+-]\s*\d+)\\hat\{k\}\$",
+            "b1": r"\$\\vec\{b\}\s*=\s*(-?\d+)\\hat\{i\}",
+            "b2": r"\$\\vec\{b\}\s*=\s*-?\d+\\hat\{i\}\s*([+-]\s*\d+)\\hat\{j\}",
+            "b3": r"\$\\vec\{b\}\s*=\s*-?\d+\\hat\{i\}\s*[+-]\s*\d+\\hat\{j\}\s*([+-]\s*\d+)\\hat\{k\}\$",
+            "c1": r"\$\\vec\{c\}\s*=\s*(-?\d+)\\hat\{i\}",
+            "c2": r"\$\\vec\{c\}\s*=\s*-?\d+\\hat\{i\}\s*([+-]\s*\d+)\\hat\{j\}",
+            "c3": r"\$\\vec\{c\}\s*=\s*-?\d+\\hat\{i\}\s*[+-]\s*\d+\\hat\{j\}\s*([+-]\s*\d+)\\hat\{k\}\$",
+            "v1": r"\$\\vec\{v\}\s*=\s*(-?\d+)\\hat\{i\}",
+            "v2": r"\$\\vec\{v\}\s*=\s*-?\d+\\hat\{i\}\s*([+-]\s*\d+)\\hat\{j\}",
+            "v3": r"\$\\vec\{v\}\s*=\s*-?\d+\\hat\{i\}\s*[+-]\s*\d+\\hat\{j\}\s*([+-]\s*\d+)\\hat\{k\}\s*=",
+        },
+        "compute": lambda p: (
+            sp.Matrix([1, 2, 3]).dot(
+                sp.Matrix([
+                    [p["a1"], p["b1"], p["c1"]],
+                    [p["a2"], p["b2"], p["c2"]],
+                    [p["a3"], p["b3"], p["c3"]],
+                ]).inv()
+                * sp.Matrix([p["v1"], p["v2"], p["v3"]])
+            )
+        ),
+    },
     # M06
     "derivative_value": {
         "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)", "c": r"\$c=(\d+)", "x0": r"\$x_0=(\d+)"},
