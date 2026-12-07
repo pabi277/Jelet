@@ -2520,6 +2520,265 @@ SPECS = {
         "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)", "x0": r"\$x_0=(\d+)"},
         "compute": lambda p: -1 / (2 * p["a"] * p["x0"] + p["b"]),
     },
+    # Phase 20 M07 — JELET-focused Application of Derivative (36 new types)
+    "tangent_slope_parametric": {
+        "params": {
+            "a": r"x = (\d+)t\^\{2\}",
+            "b": r"x = \d+t\^\{2\} \+ (\d+)t\$,",
+            "d": r"\$y = (\d+)t\^\{2\}",
+            "e": r"\$y = \d+t\^\{2\} \+ (\d+)t\$",
+            "t0": r"at \$t = (\d+)\$",
+        },
+        "compute": lambda p: sp.Rational(2 * p["d"] * p["t0"] + p["e"], 2 * p["a"] * p["t0"] + p["b"]),
+    },
+    "tangent_slope_trig_param": {
+        "params": {
+            "a": r"x = (\d+)\\cos t",
+            "b": r"y = (\d+)\\sin t",
+        },
+        "compute": lambda p: sp.Rational(-p["b"], p["a"]),
+    },
+    "shadow_related_rate": {
+        "params": {
+            "h": r"height \$(\d+)\$ m walks",
+            "H": r"lamp post of height \$(\d+)\$ m",
+            "v": r"speed of \$(\d+)\$ km/h",
+        },
+        "compute": lambda p: sp.Rational(p["h"] * p["v"], p["H"] - p["h"]),
+    },
+    "cone_wetted_rate": {
+        "params": {
+            "D": r"reservoir, \$(\d+)\$ cm deep",
+            "R": r"\$(\d+)\$ cm in radius",
+            "Q": r"rate of \$(\d+)\$ cc/min",
+            "d": r"water is \$(\d+)\$ cm deep",
+        },
+        "check_stem": lambda s, p: p["D"] == 2 * p["R"] and p["d"] < p["D"],
+        "compute": lambda p: 2 * p["Q"] * sp.sqrt(p["D"]**2 + p["R"]**2) / (p["R"] * p["d"]),
+    },
+    "cylinder_min_surface": {
+        "params": {"k": r"volume \$V = (\d+)\\pi\$"},
+        "compute": lambda p: (p["k"] / 2) ** sp.Rational(1, 3),
+    },
+    "cone_cylinder_volume_ratio": {
+        "params": {
+            "R": r"base radius \$(\d+)\$",
+            "H": r"height \$(\d+)\$",
+        },
+        "compute": lambda p: sp.Rational(4, 27) * sp.pi * p["R"]**2 * p["H"],
+    },
+    "max_product_linear_constraint": {
+        "params": {
+            "a": r"condition \$(\d+)x \+ ",
+            "b": r"condition \$\d+x \+ (\d+)y = ",
+            "c": r"condition \$\d+x \+ \d+y = (\d+)\$",
+        },
+        "compute": lambda p: sp.Rational(p["c"]**2, 4 * p["a"] * p["b"]),
+    },
+    "min_max_quadratic_relation": {
+        "params": {
+            "B": r"f\(x\) = x\^\{2\} \+ (\d+)x",
+            "C": r"g\(x\) = -x\^\{2\} - (\d+)x",
+        },
+        "compute": lambda p: sp.Rational(p["C"]**2, 4) - sp.Rational(p["B"]**2, 2),
+    },
+    "normal_hyperbola_chord": {
+        "params": {"t1": r"t_1 = (\d+)"},
+        "compute": lambda p: sp.Rational(-1, p["t1"]**3),
+    },
+    "increasing_interval_log_quad": {
+        "params": {
+            "a": r"\$f\(x\) = (\d+)\\log_e",
+            "h": r"\\log_e\(x - (\d+)\)",
+        },
+        "compute": lambda p: p["h"] + sp.sqrt(sp.Rational(p["a"], 2)),
+    },
+    "cubic_derivative_min": {
+        "params": {
+            "p": r"f\(x\) = x\^\{3\} \+ (\d+)x\^\{2\}",
+            "q": r"f\(x\) = x\^\{3\} \+ \d+x\^\{2\} \+ (\d+)x",
+        },
+        "check_stem": lambda s, p: p["p"]**2 < 3 * p["q"],
+        "compute": lambda p: sp.Rational(3 * p["q"] - p["p"]**2, 3),
+    },
+    "monotonicity_inverse_trig_log": {
+        "params": {
+            "a": r"\$y = (\d+)x \+ \\cot",
+            "m": r"at \$x = \\sqrt\{(\d+)\}\$",
+        },
+        "compute": lambda p: p["a"] - sp.Rational(1, 1 + p["m"]) - 1 / sp.sqrt(1 + p["m"]),
+    },
+    "piecewise_max_value": {
+        "params": {
+            "a": r"\{cases\} (\d+)x\^\{2\}",
+            "b": r"\{cases\} \d+x\^\{2\} \+ (\d+)x",
+            "c": r"\{cases\} \d+x\^\{2\} \+ \d+x \+ (\d+),",
+        },
+        "check_stem": lambda s, p: p["a"] > 0 and p["b"] > 2 * p["a"],
+        "compute": lambda p: 4 * p["a"] + 2 * p["b"] + p["c"],
+    },
+    "rectangle_triangle_max_area": {
+        "params": {
+            "p": r"legs \$(\d+)\$ and",
+            "q": r"legs \$\d+\$ and \$(\d+)\$",
+        },
+        "compute": lambda p: sp.Rational(p["p"] * p["q"], 4),
+    },
+    "interp_error_bound": {
+        "params": {"n": r"h = \\dfrac\{1\}\{(\d+)\}"},
+        "compute": lambda p: sp.Rational(1, 8 * p["n"]**2),
+    },
+    "normal_hyperbola_slope": {
+        "params": {
+            "k": r"curve \$xy = (\d+)\$",
+            "x0": r"point \$\((\d+), \\dfrac",
+        },
+        "compute": lambda p: sp.Rational(p["x0"]**2, p["k"]),
+    },
+    "parabola_min_value": {
+        "params": {
+            "a": r"\$f\(x\) = (\d+)x\^\{2\}",
+            "b": r"\$f\(x\) = \d+x\^\{2\} - (\d+)x",
+            "c": r"\$f\(x\) = \d+x\^\{2\} - \d+x \+ (\d+)\$",
+        },
+        "compute": lambda p: p["c"] - sp.Rational(p["b"]**2, 4 * p["a"]),
+    },
+    "ladder_sliding_rate": {
+        "params": {
+            "x": r"foot is \$(\d+)\$ m from",
+            "y": r"top is \$(\d+)\$ m above",
+            "v": r"at \$(\d+)\$ m/s",
+        },
+        "compute": lambda p: sp.Rational(-p["x"] * p["v"], p["y"]),
+    },
+    "sphere_volume_rate": {
+        "params": {
+            "r": r"radius \$(\d+)\$ cm",
+            "k": r"with \$k = (\d+)\$",
+        },
+        "compute": lambda p: sp.Rational(p["k"], p["r"]**2),
+    },
+    "approx_delta_y": {
+        "params": {
+            "a": r"\$f\(x\) = (\d+)x\^\{2\}",
+            "b": r"\$f\(x\) = \d+x\^\{2\} \+ (\d+)x\$",
+            "x0": r"increases from \$(\d+)\$ by",
+            "n": r"\\Delta x = \\dfrac\{1\}\{(\d+)\}",
+        },
+        "compute": lambda p: sp.Rational(2 * p["a"] * p["x0"] + p["b"], p["n"]),
+    },
+    "tangent_intercept_x": {
+        "params": {
+            "a": r"\$y = (\d+)x\^\{2\}",
+            "b": r"\$y = \d+x\^\{2\} \+ (\d+)x\$",
+            "x0": r"at \$x = (\d+)\$ meets",
+        },
+        "compute": lambda p: sp.Rational(p["x0"] * (p["a"] * p["x0"] + p["b"]), 2 * p["a"] * p["x0"] + p["b"]),
+    },
+    "normal_intercept_x": {
+        "params": {
+            "a": r"\$y = (\d+)x\^\{2\}",
+            "b": r"\$y = \d+x\^\{2\} \+ (\d+)x\$",
+            "x0": r"at \$x = (\d+)\$",
+        },
+        "compute": lambda p: p["x0"] + (p["a"] * p["x0"]**2 + p["b"] * p["x0"]) * (2 * p["a"] * p["x0"] + p["b"]),
+    },
+    "tangent_parallel_line": {
+        "params": {
+            "a": r"\$y = (\d+)x\^\{2\}",
+            "b": r"\$y = \d+x\^\{2\} \+ (\d+)x\$",
+            "m": r"slope \$(\d+)\$",
+        },
+        "compute": lambda p: sp.Rational(p["m"] - p["b"], 2 * p["a"]),
+    },
+    "subtangent_length": {
+        "params": {
+            "a": r"\$y = (\d+)x\^\{2\}",
+            "b": r"\$y = \d+x\^\{2\} \+ (\d+)x\$",
+            "x0": r"at \$x = (\d+)\$ is",
+        },
+        "compute": lambda p: sp.Rational(p["a"] * p["x0"]**2 + p["b"] * p["x0"], 2 * p["a"] * p["x0"] + p["b"]),
+    },
+    "subnormal_length": {
+        "params": {
+            "a": r"\$y = (\d+)x\^\{2\}",
+            "b": r"\$y = \d+x\^\{2\} \+ (\d+)x\$",
+            "x0": r"at \$x = (\d+)\$ is",
+        },
+        "compute": lambda p: (p["a"] * p["x0"]**2 + p["b"] * p["x0"]) * (2 * p["a"] * p["x0"] + p["b"]),
+    },
+    "increasing_interval_cubic": {
+        "params": {
+            "p": r"f\(x\) = x\^\{3\} \+ (\d+)x\^\{2\}",
+            "q": r"f\(x\) = x\^\{3\} \+ \d+x\^\{2\} \+ (\d+)x",
+        },
+        "check_stem": lambda s, p: p["p"]**2 > 3 * p["q"],
+        "compute": lambda p: (-p["p"] - sp.sqrt(p["p"]**2 - 3 * p["q"])) / 3,
+    },
+    "local_max_min_values_cubic": {
+        "params": {
+            "p": r"f\(x\) = x\^\{3\} \+ (\d+)x\^\{2\}",
+            "q": r"f\(x\) = x\^\{3\} \+ \d+x\^\{2\} \+ (\d+)x",
+            "r": r"f\(x\) = x\^\{3\} \+ \d+x\^\{2\} \+ \d+x \+ (\d+)\$",
+        },
+        "check_stem": lambda s, p: p["p"]**2 > 3 * p["q"],
+        "compute": lambda p: (lambda x1: x1**3 + p["p"] * x1**2 + p["q"] * x1 + p["r"])((-p["p"] - sp.sqrt(p["p"]**2 - 3 * p["q"])) / 3),
+    },
+    "global_max_endpoint": {
+        "params": {
+            "a": r"\$f\(x\) = (-?\d+)x\^\{2\}",
+            "b": r"\$f\(x\) = -?\d+x\^\{2\} \+ (\d+)x",
+            "c": r"\$f\(x\) = -?\d+x\^\{2\} \+ \d+x \+ (\d+)\$",
+            "l": r"interval \$\[(\d+),",
+        },
+        "check_stem": lambda s, p: p["a"] < 0 and sp.Rational(-p["b"], 2 * p["a"]) < p["l"],
+        "compute": lambda p: p["a"] * p["l"]**2 + p["b"] * p["l"] + p["c"],
+    },
+    "inflection_point_x": {
+        "params": {"p": r"f\(x\) = x\^\{3\} \+ (\d+)x\^\{2\}"},
+        "compute": lambda p: sp.Rational(-p["p"], 3),
+    },
+    "open_box_max_volume": {
+        "params": {"W": r"side \$(\d+)\$ to form"},
+        "compute": lambda p: sp.Rational(2 * p["W"]**3, 27),
+    },
+    "fence_max_area": {
+        "params": {"F": r"length \$(\d+)\$ m is used"},
+        "compute": lambda p: sp.Rational(p["F"]**2, 8),
+    },
+    "min_distance_point_curve": {
+        "params": {
+            "n": r"point \$\(0, \\dfrac\{(\d+)\}",
+            "d": r"point \$\(0, \\dfrac\{\d+\}\{(\d+)\}\)\$",
+        },
+        "compute": lambda p: sp.sqrt(sp.Rational(p["n"], p["d"]) - sp.Rational(1, 4)),
+    },
+    "open_cylinder_min_surface": {
+        "params": {"n": r"with \$n = (\d+)\$"},
+        "compute": lambda p: 3 * sp.pi * p["n"]**2,
+    },
+    "normal_line_y_intercept": {
+        "params": {
+            "a": r"\$y = (\d+)x\^\{2\}",
+            "b": r"\$y = \d+x\^\{2\} \+ (\d+)x\$",
+            "x0": r"at \$x = (\d+)\$ meets",
+        },
+        "compute": lambda p: p["a"] * p["x0"]**2 + p["b"] * p["x0"] + sp.Rational(p["x0"], 2 * p["a"] * p["x0"] + p["b"]),
+    },
+    "tangent_line_y_intercept": {
+        "params": {
+            "a": r"\$y = (\d+)x\^\{2\}",
+            "x0": r"at \$x = (\d+)\$ meets",
+        },
+        "compute": lambda p: -p["a"] * p["x0"]**2,
+    },
+    "cubic_extrema_count": {
+        "params": {
+            "p": r"f\(x\) = x\^\{3\} \+ (\d+)x\^\{2\}",
+            "q": r"f\(x\) = x\^\{3\} \+ \d+x\^\{2\} \+ (\d+)x",
+        },
+        "compute": lambda p: sp.Integer(0) if p["p"]**2 < 3 * p["q"] else sp.Integer(2),
+    },
     # M09
     "integral_linear": {
         "params": {"a": r"\$a=(\d+)", "x0": r"\$x_0=(\d+)"},

@@ -60,7 +60,7 @@
 | M04 | MATH | Co-ordinate Geometry (2D) | 4 | 37 | 5 | 42 | 46 | 184 | DONE (exact-four) | Pruned JELET-focused bank at `b13e8d7` (`86→46` tpls, `344→184` Qs from `7982ecf`; surviving IDs/seeds pinned); independent Step 8 `APPROVE` (2026-12-06) |
 | M05 | MATH | Vector Algebra | 4 | 23 | 1 | 24 | 28 | 112 | DONE (exact-four) | JELET-focused exact-four normalization + 24 new 3D templates at `2592322` (`23` Tier-1 + `1` Tier-2); independent Step 8 `APPROVE` (2026-12-06) |
 | M06 | MATH | Differential Calculus | 4 | 38 | 14 | 52 | 56 | 224 | DONE (exact-four) | JELET-focused exact-four normalization + 52 new templates at `d86201e` (`293ae71..d86201e`; `38` Tier-1 + `14` Tier-2); independent Step 8 Round-2 `APPROVE` (2026-12-07) |
-| M07 | MATH | Application of Derivative | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
+| M07 | MATH | Application of Derivative | 4 | 17 | 19 | 36 | 40 | 160 | AWAITING REVIEW | JELET-focused exact-four implementation on `arena/1f13e7ca-jelet` (`17` Tier-1 + `19` Tier-2); Step 8 independent review pending |
 | M09 | MATH | Integral Calculus | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
 | M10 | MATH | Ordinary Differential Equations | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
 | M11 | MATH | Probability | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
@@ -142,6 +142,12 @@
   **APPROVE** on 2026-12-07 (`0` blockers, `0` majors; 6 minor notes documented
   in `record.md`) — closed **DONE** and merged to `main` on explicit owner
   authorization.
+- M07 normalization + JELET-focused expansion (2026-12-07, awaiting independent
+  Step 8 review on `arena/1f13e7ca-jelet`): removes its 24 surplus legacy draws
+  and adds 36 Application-of-Derivative templates × 4 (`+120` net questions:
+  2,444 → **2,564** questions; **40 templates × 4 = 160 questions**, `4` legacy +
+  `17` Tier-1 PYQ-backed + `19` Tier-2 canonical syllabus/study-pack gaps,
+  `maxTwelfths = 1,920`). Not counted DONE until reviewer `APPROVE`.
 - Units DONE: **6 / 42** under the exact-four rule:
   - **M01** (`37 templates × 4 = 148`) and **M03** (`42 templates × 4 = 168`):
     combined single-reply independent review (`639ce9a..9bf37ea`) returned
