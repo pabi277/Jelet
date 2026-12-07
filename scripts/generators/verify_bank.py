@@ -397,6 +397,44 @@ def _m04_mirror_circle_sum(p):
     return (-2 * xc) + (-2 * yc) + (xc ** 2 + yc ** 2 - r2)
 
 
+def _m06_unique_root_in(expr, x, lo, hi):
+    """Solve `expr == 0` and return the unique real root strictly in `(lo, hi)`."""
+    lo_s, hi_s = sp.simplify(lo), sp.simplify(hi)
+    roots = []
+    for rt in sp.solve(expr, x):
+        rt_s = sp.simplify(rt)
+        if rt_s.is_real is False:
+            continue
+        try:
+            if float(sp.N(lo_s)) < float(sp.N(rt_s)) < float(sp.N(hi_s)):
+                roots.append(rt_s)
+        except (TypeError, ValueError):
+            continue
+    assert len(roots) == 1, f"Expected 1 root in ({lo_s}, {hi_s}), got {roots}"
+    return roots[0]
+
+
+def _m06_mod_sum(c1, s1, c2, s2, c3, s3, x0):
+    """Corner sum + f'(x0) for c1|x + s1| + c2|x + s2| + c3|x + s3|."""
+    r1, r2, r3 = -s1, -s2, -s3
+    if x0 in (r1, r2, r3):
+        raise ValueError("x0 lies on a corner")
+    corner_sum = r1 + r2 + r3
+    slope = (
+        c1 * (1 if x0 > r1 else -1)
+        + c2 * (1 if x0 > r2 else -1)
+        + c3 * (1 if x0 > r3 else -1)
+    )
+    return sp.simplify(corner_sum + slope)
+
+
+def _m06_implicit_slope(ca, cb, cc, ck, x0, y0):
+    """Implicit dy/dx for ca*x^2 + cb*x*y + cc*y^2 = ck at (x0, y0)."""
+    x, y = sp.symbols("x y")
+    F = ca * x**2 + cb * x * y + cc * y**2 - ck
+    return sp.simplify(-sp.diff(F, x).subs({x: x0, y: y0}) / sp.diff(F, y).subs({x: x0, y: y0}))
+
+
 SPECS = {
     # E07
     "inverting_gain": {
@@ -1749,6 +1787,722 @@ SPECS = {
         "params": {"a": r"\$a=(\d+)"},
         "compute": lambda p: 2 * p["a"],
     },
+    # M06 Phase 20 independent SymPy re-derivation specs (52 new types)
+    "func_domain_sqrt_interval": {
+        "params": {
+            "b": r"\\sqrt\{(\d+)\s*-\s*\d+x\}",
+            "p": r"\\sqrt\{\d+\s*-\s*(\d+)x\}",
+            "q": r"\\dfrac\{1\}\{\\sqrt\{(\d+)x\s*-\s*\d+\}\}",
+            "a0": r"\\dfrac\{1\}\{\\sqrt\{\d+x\s*-\s*(\d+)\}\}",
+        },
+        "compute": lambda p: sp.Rational(p["b"], p["p"]) - sp.Rational(p["a0"], p["q"]),
+    },
+    "func_domain_arcsin_log": {
+        "params": {
+            "b": r"\\log_\{(\d+)\}",
+            "k": r"\\dfrac\{x\^\{2\}\}\{(\d+)\}",
+        },
+        "compute": lambda p: sp.sqrt(sp.Rational(p["k"], p["b"])) + sp.sqrt(p["k"] * p["b"]),
+    },
+    "func_range_trig_linear": {
+        "params": {
+            "p": r"f\(x\)\s*=\s*(\d+)\\sin x",
+            "q": r"\\sin x\s*\+\s*(\d+)\\cos x",
+            "c": r"\\cos x\s*([+-]\s*\d+)",
+        },
+        "compute": lambda p: (
+            2 * (p["c"] + sp.sqrt(p["p"]**2 + p["q"]**2))
+            + (p["c"] - sp.sqrt(p["p"]**2 + p["q"]**2))
+        ),
+    },
+    "func_range_quad_rational": {
+        "params": {
+            "p": r"\\dfrac\{(\d+)x\^\{2\}",
+            "q": r"x\^\{2\}\s*\+\s*(\d+)\}\{x\^\{2\}",
+            "r": r"\}\{x\^\{2\}\s*\+\s*(\d+)\}",
+        },
+        "compute": lambda p: (
+            sp.limit((p["p"] * sp.Symbol("x")**2 + p["q"]) / (sp.Symbol("x")**2 + p["r"]), sp.Symbol("x"), sp.oo)
+            + sp.Rational(p["q"], p["r"])
+        ),
+    },
+    "func_period_trig_sum": {
+        "params": {
+            "p": r"\\sin\\!\\left\(\\dfrac\{\\pi x\}\{(\d+)\}",
+            "q": r"\\cos\\!\\left\(\\dfrac\{\\pi x\}\{(\d+)\}",
+        },
+        "compute": lambda p: sp.lcm(2 * p["p"], 2 * p["q"]),
+    },
+    "func_composition_eval": {
+        "params": {
+            "ca": r"f\(x\)\s*=\s*(-?\d+)x\^\{2\}",
+            "cb": r"x\^\{2\}\s*([+-]\s*\d+)x",
+            "cc": r"x\s*([+-]\s*\d+)\$\s*and\s*\$g",
+            "gp": r"g\(x\)\s*=\s*(-?\d+)x",
+            "gq": r"g\(x\)\s*=\s*-?\d+x\s*([+-]\s*\d+)\$",
+            "x0": r"\\circ g\)\((-?\d+)\)",
+        },
+        "compute": lambda p: (
+            lambda u: p["ca"] * u**2 + p["cb"] * u + p["cc"]
+        )(p["gp"] * p["x0"] + p["gq"]),
+    },
+    "func_even_odd_decomp": {
+        "params": {
+            "p": r"f\(x\)\s*=\s*(\d+)\\cdot",
+            "base": r"\\cdot\s*(\d+)\^\{x\}",
+            "m": r"\$g\((\d+)\)",
+            "n": r"\+\s*h\((\d+)\)\$",
+        },
+        "compute": lambda p: (
+            sp.Rational(p["p"], 2) * (p["base"]**p["m"] + p["base"]**(-p["m"]))
+            + sp.Rational(p["p"], 2) * (p["base"]**p["n"] - p["base"]**(-p["n"]))
+        ),
+    },
+    "func_exp_sym_sum": {
+        "defaults": {"k": 1},
+        "params": {
+            "big_a": r"f\(x\)\s*=\s*\\dfrac\{(\d+)\^\{x\}\}",
+            "n": r"f\\!\\left\(\\dfrac\{1\}\{(\d+)\}",
+            "k": r"value of \$(\d*)(?:\\!)?\\left\[f",
+        },
+        "check_stem": lambda s, p: (
+            sp.sqrt(p["big_a"]).is_integer
+            and int(p["n"]) >= 4
+            and int(p["n"]) % 2 == 0
+            and f"\\dfrac{{{int(p['big_a'])}^{{x}}}}{{{int(p['big_a'])}^{{x}} + {int(sp.sqrt(p['big_a']))}}}" in s
+            and f"f\\!\\left(\\dfrac{{2}}{{{int(p['n'])}}}\\right)" in s
+            and f"f\\!\\left(\\dfrac{{{int(p['n']) - 1}}}{{{int(p['n'])}}}\\right)\\right] + f(1)$" in s
+        ),
+        "compute": lambda p: (
+            p["k"] * sum(
+                sp.simplify(
+                    p["big_a"]**sp.Rational(r, int(p["n"]))
+                    / (p["big_a"]**sp.Rational(r, int(p["n"])) + sp.sqrt(p["big_a"]))
+                )
+                for r in range(1, int(p["n"]))
+            )
+            + sp.Rational(p["big_a"], p["big_a"] + sp.sqrt(p["big_a"]))
+        ),
+    },
+    "lim_inf_radical_diff": {
+        "defaults": {"big_a": 1, "b": 1, "c": 1},
+        "params": {
+            "big_a": r"\\sqrt\{(\d*)x\^\{2\}\s*\+",
+            "b": r"\\sqrt\{\d*x\^\{2\}\s*\+\s*(\d*)x\}",
+            "c": r"-\s*\\sqrt\{\d*x\^\{2\}\s*-\s*(\d*)x\}",
+        },
+        "compute": lambda p: (
+            lambda x: sp.limit(
+                sp.sqrt(p["big_a"] * x**2 + p["b"] * x)
+                - sp.sqrt(p["big_a"] * x**2 - p["c"] * x),
+                x, sp.oo,
+            )
+        )(sp.Symbol("x", positive=True)),
+    },
+    "lim_alg_radical_zero": {
+        "defaults": {"p": 1, "q": 1},
+        "params": {
+            "big_a": r"\\sqrt\{(\d+)\s*\+",
+            "p": r"\\sqrt\{\d+\s*\+\s*(\d*)x\}",
+            "q": r"-\s*\\sqrt\{\d+\s*-\s*(\d*)x\}",
+        },
+        "compute": lambda p: (
+            lambda x: sp.limit(
+                (sp.sqrt(p["big_a"] + p["p"] * x) - sp.sqrt(p["big_a"] - p["q"] * x)) / x,
+                x, 0,
+            )
+        )(sp.Symbol("x", real=True)),
+    },
+    "lim_power_formula": {
+        "params": {
+            "a0": r"\\lim_\{x\\to\s*(\d+)\}",
+            "n": r"\\dfrac\{x\^\{(\d+)\}",
+            "m": r"\}\{x\^\{(\d+)\}",
+        },
+        "compute": lambda p: (
+            lambda x: sp.limit(
+                (x**p["n"] - p["a0"]**p["n"]) / (x**p["m"] - p["a0"]**p["m"]),
+                x, p["a0"],
+            )
+        )(sp.Symbol("x")),
+    },
+    "lim_trig_standard": {
+        "params": {
+            "p": r"\\sin\((\d+)x\)",
+            "q": r"\\tan\((\d+)x\)",
+            "r": r"\}\{(\d+)x\}",
+        },
+        "compute": lambda p: (
+            lambda x: sp.limit((sp.sin(p["p"] * x) + sp.tan(p["q"] * x)) / (p["r"] * x), x, 0)
+        )(sp.Symbol("x")),
+    },
+    "lim_trig_sin_pi_cos2": {
+        "defaults": {"n": 1, "p": 1, "b": 1},
+        "params": {
+            "n": r"\\sin\\!\\left\((\d*)\\pi",
+            "p": r"\\cos\^\{2\}\((\d*)x\)",
+            "b": r"\}\{(\d*)x\^\{2\}\}",
+        },
+        "compute": lambda p: (
+            lambda x: sp.limit(
+                sp.sin(p["n"] * sp.pi * sp.cos(p["p"] * x)**2) / (p["b"] * x**2),
+                x, 0,
+            )
+        )(sp.Symbol("x", real=True)),
+    },
+    "lim_exp_log_standard": {
+        "defaults": {"b": 1},
+        "params": {
+            "p": r"\\dfrac\{e\^\{(-?\d+)x\}",
+            "b": r"-\s*e\^\{(-?\d*)x\}\}",
+            "c": r"\\ln\(1\s*\+\s*(\d+)x\)",
+        },
+        "compute": lambda p: (
+            lambda x: sp.limit(
+                (sp.exp(p["p"] * x) - sp.exp(p["b"] * x)) / sp.log(1 + p["c"] * x),
+                x, 0,
+            )
+        )(sp.Symbol("x", real=True)),
+    },
+    "lim_one_inf_rational": {
+        "defaults": {"p": 1, "b": 1},
+        "params": {
+            "p": r"\\dfrac\{1\s*\+\s*(\d*)x\}",
+            "b": r"\}\{1\s*-\s*(\d*)x\}",
+            "c": r"\^\{(\d+)/x\}",
+        },
+        "compute": lambda p: (
+            lambda x: sp.limit(
+                (p["c"] / x) * sp.log((1 + p["p"] * x) / (1 - p["b"] * x)),
+                x, 0,
+            )
+        )(sp.Symbol("x", real=True)),
+    },
+    "lim_one_inf_exp_trig": {
+        "defaults": {"p": 1, "b": 1, "c": 1},
+        "params": {
+            "p": r"e\^\{(\d*)x\}",
+            "b": r"\+\s*(\d*)\\sin\(",
+            "c": r"\\sin\((\d*)x\)",
+            "d": r"\^\{(\d+)/x\}",
+        },
+        "compute": lambda p: (
+            lambda x: sp.limit(
+                (p["d"] / x) * sp.log(sp.exp(p["p"] * x) + p["b"] * sp.sin(p["c"] * x)),
+                x, 0,
+            )
+        )(sp.Symbol("x", real=True)),
+    },
+    "lim_lhospital_log_cos": {
+        "defaults": {"p": 1, "b": 1, "c": 1},
+        "params": {
+            "p": r"\\dfrac\{(\d*)x\\ln",
+            "b": r"\\cos\s*(\d*)x\)",
+            "c": r"\\ln\(1\s*\+\s*(\d*)x\)",
+        },
+        "check_stem": lambda s, p: (
+            (lambda cx: f"e^{{-\\sin({cx})}} - 1 + \\ln(1 + {cx})" in s)(
+                "x" if p["c"] == 1 else f"{int(p['c'])}x"
+            )
+        ),
+        "compute": lambda p: (
+            lambda x: sp.limit(
+                p["p"] * x * sp.log(sp.cos(p["b"] * x))
+                / (sp.exp(-sp.sin(p["c"] * x)) - 1 + sp.log(1 + p["c"] * x)),
+                x, 0,
+            )
+        )(sp.Symbol("x", real=True)),
+    },
+    "lim_lhospital_two_param": {
+        "defaults": {"p": 1, "c": 1},
+        "params": {
+            "p": r"a\\sin\((\d*)x\)",
+            "c": r"-\s*bx\s*\+\s*(\d*)x\^\{3\}",
+            "L": r"=\s*(-?\d+)\$",
+        },
+        "compute": lambda p: (
+            lambda a_s, b_s, x: (
+                lambda sol: sp.simplify(sol[a_s] + sol[b_s])
+            )(
+                sp.solve(
+                    [
+                        sp.series(a_s * sp.sin(p["p"] * x) - b_s * x + p["c"] * x**3, x, 0, 4).removeO().coeff(x, 1),
+                        sp.series(a_s * sp.sin(p["p"] * x) - b_s * x + p["c"] * x**3, x, 0, 4).removeO().coeff(x, 3) - p["L"],
+                    ],
+                    [a_s, b_s],
+                )
+            )
+        )(*sp.symbols("a_s b_s x")),
+    },
+    "lim_lhospital_sqrt_ratio": {
+        "params": {
+            "fa": r"f\(a\)\s*=\s*(\d+)",
+            "pa": r"\\phi\(a\)\s*=\s*(\d+)",
+            "k": r"f'\(a\)\s*=\s*(\d+)\\phi'\(a\)",
+        },
+        "compute": lambda p: p["k"] * sp.sqrt(p["pa"]) / sp.sqrt(p["fa"]),
+    },
+    "lim_composite_piecewise": {
+        "params": {
+            "c": r"\\begin\{cases\}\s*(-?\d+)\s*\+\s*\\sin x",
+            "p": r"g\(x\)\s*=\s*\\begin\{cases\}\s*(\d+)x\^\{2\}",
+            "q": r"g\(x\)\s*=\s*\\begin\{cases\}\s*\d+x\^\{2\}\s*([+-]\s*\d+),",
+        },
+        "compute": lambda p: p["p"] * p["c"]**2 + p["q"],
+    },
+    "lim_pointwise_power_n": {
+        "defaults": {"c": 1},
+        "params": {
+            "p": r"\\dfrac\{(\d+)x\^\{2n\}",
+            "b": r"x\^\{2n\}\s*-\s*(\d+)\}",
+            "c": r"\}\{(\d*)x\^\{2n\}\s*\+",
+            "d": r"x\^\{2n\}\s*\+\s*(\d+)\}",
+        },
+        "compute": lambda p: (
+            lambda n: sum(
+                sp.limit(
+                    (p["p"] * xv**(2 * n) - p["b"]) / (p["c"] * xv**(2 * n) + p["d"]),
+                    n, sp.oo,
+                )
+                for xv in (sp.Integer(2), sp.Integer(1), sp.Rational(1, 2))
+            )
+        )(sp.Symbol("n", integer=True, positive=True)),
+    },
+    "lim_pointwise_cos_power": {
+        "defaults": {"r": 1},
+        "params": {
+            "p": r"\\dfrac\{(\d+)\s*\+",
+            "q": r"\+\s*(\d+)\\cos\^\{2n\}",
+            "r": r"\}\{1\s*\+\s*(\d*)\\cos\^\{2n\}",
+        },
+        "compute": lambda p: (
+            sp.Rational(p["p"] + p["q"], 1 + p["r"]) + 2 * p["p"]
+        ),
+    },
+    "lim_floor_squeeze": {
+        "params": {
+            "b": r"\\dfrac\{x\}\{(\d+)\}",
+            "step": r"\\left\\lfloor\s*\\dfrac\{(\d+)\}\{x\}",
+            "n": r"\((\d+)\s+terms",
+        },
+        "compute": lambda p: sp.Rational(p["step"] * p["n"] * (p["n"] + 1), 2 * p["b"]),
+    },
+    "lim_double_root_residue": {
+        "params": {
+            "sa": r"f\(x\)\s*=\s*\(x\s*([+-]\s*\d+)\)\^",
+            "m": r"\)\^\{(\d+)\}\(",
+            "sb": r"\)\^\{\d+\}\(x\s*([+-]\s*\d+)\)",
+        },
+        "compute": lambda p: (
+            lambda x, av, bv, mv: (
+                sp.Rational(1, mv)
+                + sp.limit(
+                    sp.Rational(1, mv) * sp.diff((x - av)**mv * (x - bv), x) / ((x - av)**mv * (x - bv))
+                    - 1 / (x - av),
+                    x, av,
+                )
+            )
+        )(sp.Symbol("x"), -p["sa"], -p["sb"], p["m"]),
+    },
+    "cont_removable_rational": {
+        "params": {
+            "r": r"x\s*-\s*(\d+)\},",
+            "L": r"\\\\\s*(-?\d+),\s*&\s*x\s*=",
+        },
+        "check_stem": lambda s, p: (
+            f"\\dfrac{{x^{{2}} - (A + {int(p['r'])})x + {int(p['r'])}A}}{{x - {int(p['r'])}}}, "
+            f"& x \\neq {int(p['r'])} \\\\ {int(p['L'])}, & x = {int(p['r'])} \\end{{cases}}$ "
+            f"is continuous at $x = {int(p['r'])}$."
+        ) in s,
+        "compute": lambda p: p["r"] - p["L"],
+    },
+    "cont_trig_one_minus_cos": {
+        "defaults": {"b": 1},
+        "params": {
+            "p": r"\\cos\\!\\left\((\d+)\(x\s*-\s*\\pi\)",
+            "b": r"\}\{(\d*)\(x\s*-\s*\\pi\)\^\{2\}\}",
+        },
+        "compute": lambda p: (
+            lambda x: sp.limit(
+                (1 - sp.cos(p["p"] * (x - sp.pi))) / (p["b"] * (x - sp.pi)**2),
+                x, sp.pi,
+            )
+        )(sp.Symbol("x", real=True)),
+    },
+    "cont_piecewise_two_join": {
+        "params": {
+            "p": r"\\begin\{cases\}\s*(-?\d+),\s*&\s*x\s*\\le",
+            "x1": r"x\s*\\le\s*(-?\d+)\s*\\\\",
+            "x2": r"<\s*x\s*<\s*(-?\d+)\s*\\\\",
+            "q": r"\\\\\s*(-?\d+),\s*&\s*x\s*\\ge",
+        },
+        "compute": lambda p: (
+            lambda a_s, b_s: (
+                lambda sol: sp.simplify(sol[a_s] + sol[b_s])
+            )(sp.solve([a_s * p["x1"] + b_s - p["p"], a_s * p["x2"] + b_s - p["q"]], [a_s, b_s]))
+        )(*sp.symbols("a_s b_s")),
+    },
+    "cont_jump_magnitude": {
+        "params": {
+            "x0": r"at \$x\s*=\s*(-?\d+)\$",
+            "la": r"\\begin\{cases\}\s*(-?\d+)x",
+            "lb": r"\\begin\{cases\}\s*-?\d+x\s*([+-]\s*\d+),",
+            "ra": r"\\\\\s*(-?\d+)x",
+            "rb": r"\\\\\s*-?\d+x\s*([+-]\s*\d+),",
+        },
+        "compute": lambda p: sp.Abs(
+            (p["ra"] * p["x0"] + p["rb"]) - (p["la"] * p["x0"] + p["lb"])
+        ),
+    },
+    "diff_piecewise_smooth": {
+        "params": {
+            "x0": r"x\s*\\le\s*(\d+)\s*\\\\",
+            "c": r"\\\\\s*(-?\d+)x",
+            "d": r"\\\\\s*-?\d+x\s*([+-]\s*\d+),",
+        },
+        "compute": lambda p: (
+            lambda a_s, b_s: (
+                lambda sol: sp.simplify(sol[a_s] + sol[b_s])
+            )(
+                sp.solve(
+                    [
+                        a_s * p["x0"]**2 + b_s * p["x0"] - (p["c"] * p["x0"] + p["d"]),
+                        2 * a_s * p["x0"] + b_s - p["c"],
+                    ],
+                    [a_s, b_s],
+                )
+            )
+        )(*sp.symbols("a_s b_s")),
+    },
+    "diff_abs_trig_exp_zero": {
+        "params": {
+            "ca": r"f\(x\)\s*=\s*(-?\d+)\|\\sin",
+            "p": r"\\sin\((\d+)x\)",
+            "q": r"e\^\{\|(\d+)x\|\}",
+        },
+        "compute": lambda p: sp.Rational(-p["ca"] * p["p"], p["q"]),
+    },
+    "diff_mod_sum_slope": {
+        "defaults": {"c1": 1, "c2": 1, "c3": 1, "s1": 0, "s2": 0, "s3": 0},
+        "params": {
+            "c1": r"f\(x\)\s*=\s*(\d*)\|x",
+            "s1": r"f\(x\)\s*=\s*\d*\|x(\s*[+-]\s*\d+)?\|",
+            "c2": r"f\(x\)\s*=\s*\d*\|x(?:\s*[+-]\s*\d+)?\|\s*\+\s*(\d*)\|x",
+            "s2": r"f\(x\)\s*=\s*\d*\|x(?:\s*[+-]\s*\d+)?\|\s*\+\s*\d*\|x(\s*[+-]\s*\d+)?\|",
+            "c3": r"\+\s*(\d*)\|x(?:\s*[+-]\s*\d+)?\|\$,",
+            "s3": r"\+\s*\d*\|x(\s*[+-]\s*\d+)?\|\$,",
+            "x0": r"f'\((-?\d+)\)",
+        },
+        "compute": lambda p: _m06_mod_sum(
+            p["c1"], p["s1"], p["c2"], p["s2"], p["c3"], p["s3"], p["x0"]
+        ),
+    },
+    "diff_oscillatory_xp_sin": {
+        "defaults": {"k": 1},
+        "params": {
+            "m": r"\|x\|\^\{p/(\d+)\}",
+            "k": r"\\dfrac\{1\}\{x(?:\^\{(\d+)\})?\}",
+        },
+        "compute": lambda p: p["m"] * (p["k"] + 1) + 1,
+    },
+    "diff_difference_quotient": {
+        "defaults": {"p": 1, "q": 1, "r": 1},
+        "params": {
+            "m": r"f'\(a\)\s*=\s*(-?\d+)\$",
+            "p": r"f\(a\s*\+\s*(\d*)h\)",
+            "q": r"f\(a\s*-\s*(\d*)h\)",
+            "r": r"\}\{(\d*)h\}",
+        },
+        "compute": lambda p: sp.Rational(p["m"] * (p["p"] + p["q"]), p["r"]),
+    },
+    "diff_func_eq_first_prin": {
+        "params": {
+            "k": r"f\(y\)\s*([+-]\s*\d+)xy",
+            "c": r"\\dfrac\{f\(h\)\}\{h\}\s*=\s*(-?\d+)\$",
+            "x0": r"value of \$f\((\d+)\)\$",
+        },
+        "compute": lambda p: p["c"] * p["x0"] + sp.Rational(p["k"] * p["x0"]**2, 2),
+    },
+    "diff_quotient_rule_val": {
+        "params": {
+            "ca": r"\\dfrac\{(-?\d+)x",
+            "cb": r"\\dfrac\{-?\d+x\s*([+-]\s*\d+)\}",
+            "cc": r"\}\{(-?\d+)x",
+            "cd": r"\}\{-?\d+x\s*([+-]\s*\d+)\}",
+            "x0": r"f'\((-?\d+)\)",
+        },
+        "compute": lambda p: (
+            lambda x: sp.diff((p["ca"] * x + p["cb"]) / (p["cc"] * x + p["cd"]), x).subs(x, p["x0"])
+        )(sp.Symbol("x")),
+    },
+    "diff_exp_trig_second": {
+        "params": {
+            "ca": r"e\^\{(-?\d+)x\}",
+            "p": r"\\left\((-?\d+)\\cos",
+            "b": r"\\cos\((\d+)x\)",
+            "q": r"\\cos\(\d+x\)\s*([+-]\s*\d+)\\sin",
+        },
+        "check_stem": lambda s, p: f"\\sin({int(p['b'])}x)\\right)" in s,
+        "compute": lambda p: (
+            lambda x: sp.diff(
+                sp.exp(p["ca"] * x) * (p["p"] * sp.cos(p["b"] * x) + p["q"] * sp.sin(p["b"] * x)),
+                x, 2,
+            ).subs(x, 0)
+        )(sp.Symbol("x")),
+    },
+    "diff_implicit_curve_slope": {
+        "defaults": {"ca": 1, "cc": 1},
+        "params": {
+            "ca": r"curve \$(\d*)x\^\{2\}",
+            "cb": r"x\^\{2\}\s*([+-]\s*\d+)xy",
+            "cc": r"xy\s*\+\s*(\d*)y\^\{2\}",
+            "x0": r"point \$\((-?\d+),",
+            "y0": r"point \$\(-?\d+,\s*(-?\d+)\)\$",
+        },
+        "check_stem": lambda s, p: bool(
+            (m := re.search(r"y\^\{2\}\s*=\s*(-?\d+)\$", s))
+            and sp.Integer(m.group(1))
+            == p["ca"] * p["x0"]**2 + p["cb"] * p["x0"] * p["y0"] + p["cc"] * p["y0"]**2
+        ),
+        "compute": lambda p: _m06_implicit_slope(
+            p["ca"], p["cb"], p["cc"],
+            p["ca"] * p["x0"]**2 + p["cb"] * p["x0"] * p["y0"] + p["cc"] * p["y0"]**2,
+            p["x0"], p["y0"],
+        ),
+    },
+    "diff_implicit_mod_slope": {
+        "defaults": {"p": 1, "q": 1},
+        "params": {
+            "p": r"relation \$(\d*)x\s*\+",
+            "q": r"\+\s*(\d*)\|y\|",
+            "r": r"=\s*(\d+)y\$",
+        },
+        "compute": lambda p: sp.Rational(p["p"], p["r"] - p["q"]) - sp.Rational(p["p"], p["r"] + p["q"]),
+    },
+    "diff_parametric_first": {
+        "defaults": {"ca": 1, "cc": 1},
+        "params": {
+            "ca": r"\$x\s*=\s*(\d*)t\^\{2\}",
+            "cb": r"t\^\{2\}\s*([+-]\s*\d+)t\$",
+            "cc": r"\$y\s*=\s*(\d*)t\^\{3\}",
+            "cd": r"t\^\{3\}\s*([+-]\s*\d+)t\$",
+            "t0": r"at \$t\s*=\s*(-?\d+)\$",
+        },
+        "compute": lambda p: (
+            lambda t: (
+                sp.diff(p["cc"] * t**3 + p["cd"] * t, t)
+                / sp.diff(p["ca"] * t**2 + p["cb"] * t, t)
+            ).subs(t, p["t0"])
+        )(sp.Symbol("t")),
+    },
+    "diff_parametric_second": {
+        "defaults": {"ca": 1, "cb": 1},
+        "params": {
+            "ca": r"\$x\s*=\s*(\d*)t\^\{2\}\$",
+            "cb": r"\$y\s*=\s*(\d*)t\^\{3\}",
+            "cc": r"t\^\{3\}\s*([+-]\s*\d+)t\$",
+            "t0": r"at \$t\s*=\s*(-?\d+)\$",
+        },
+        "compute": lambda p: (
+            lambda t: (
+                sp.diff(
+                    sp.diff(p["cb"] * t**3 + p["cc"] * t, t) / sp.diff(p["ca"] * t**2, t),
+                    t,
+                ) / sp.diff(p["ca"] * t**2, t)
+            ).subs(t, p["t0"])
+        )(sp.Symbol("t")),
+    },
+    "diff_logarithmic_power": {
+        "defaults": {"ca": 1, "cb": 1},
+        "params": {
+            "k": r"\\dfrac\{x\}\{(\d+)\}",
+            "ca": r"\)\^\{(\d*)x\^\{2\}",
+            "cb": r"x\^\{2\}\s*([+-]\s*\d*)x\}",
+        },
+        "compute": lambda p: (
+            lambda x: sp.diff(
+                (x / p["k"])**(p["ca"] * x**2 + p["cb"] * x), x
+            ).subs(x, p["k"])
+        )(sp.Symbol("x", positive=True)),
+    },
+    "diff_log_trig_ratio": {
+        "defaults": {"b": 1},
+        "params": {
+            "p": r"\\dfrac\{(\d+)\s*\+",
+            "b": r"\+\s*(\d*)\\tan\\theta",
+        },
+        "check_stem": lambda s, p: (
+            (lambda bt: f"\\dfrac{{{int(p['p'])} + {bt}}}{{{int(p['p'])} - {bt}}}" in s)(
+                "\\tan\\theta" if p["b"] == 1 else f"{int(p['b'])}\\tan\\theta"
+            )
+            and r"\phi'\!\left(\dfrac{\pi}{4}\right)" in s
+        ),
+        "compute": lambda p: (
+            lambda th: sp.diff(
+                sp.log((p["p"] + p["b"] * sp.tan(th)) / (p["p"] - p["b"] * sp.tan(th))),
+                th,
+            ).subs(th, sp.pi / 4)
+        )(sp.Symbol("th", real=True)),
+    },
+    "diff_arctan_telescope": {
+        "params": {
+            "n_m1": r"\\sum_\{k=0\}\^\{(\d+)\}",
+            "x0": r"x=(\d+)\}\$",
+        },
+        "compute": lambda p: (
+            lambda x: sp.diff(
+                sum(sp.atan(sp.Integer(1) / (1 + (x + k) * (x + k + 1))) for k in range(int(p["n_m1"]) + 1)),
+                x,
+            ).subs(x, p["x0"])
+        )(sp.Symbol("x", positive=True)),
+    },
+    "diff_harmonic_linear_h": {
+        "params": {
+            "W": r"f''\(x\)\s*=\s*-(\d+)f\(x\)",
+            "p": r"f\(0\)\s*=\s*(\d+)",
+            "q": r"f'\(0\)\s*=\s*(\d+)",
+            "x1": r"If \$h\((\d+)\)\s*=",
+            "y1": r"If \$h\(\d+\)\s*=\s*(-?\d+)\$",
+            "x2": r"then \$h\((\d+)\)\$",
+        },
+        "compute": lambda p: p["y1"] + (p["W"] * p["p"]**2 + p["q"]**2) * (p["x2"] - p["x1"]),
+    },
+    "diff_inv_trig_rational": {
+        "defaults": {"p": 1},
+        "params": {
+            "p": r"For \$\|(\d*)x\|\s*<\s*1\$",
+            "m": r"x\s*=\s*\\dfrac\{1\}\{(\d+)\}",
+        },
+        "check_stem": lambda s, p: (
+            p["p"] < p["m"]
+            and (
+                lambda a, a2x2: f"\\dfrac{{{2 * a}x}}{{1 - {a2x2}}}" in s
+            )(int(p["p"]), "x^{2}" if p["p"] == 1 else f"{int(p['p'])**2}x^{{2}}")
+        ),
+        "compute": lambda p: (
+            lambda x: sp.diff(
+                sp.atan(2 * p["p"] * x / (1 - p["p"]**2 * x**2)), x
+            ).subs(x, sp.Rational(1, p["m"]))
+        )(sp.Symbol("x", real=True)),
+    },
+    "diff_leibniz_nth_zero": {
+        "defaults": {"p": 1, "q": 1},
+        "params": {
+            "p": r"f\(x\)\s*=\s*\((-?\d*)x\^\{2\}",
+            "q": r"x\^\{2\}\s*([+-]\s*\d*)x\)",
+            "ca": r"e\^\{(-?\d+)x\}",
+            "n": r"f\^\{\((\d+)\)\}\(0\)",
+        },
+        "compute": lambda p: (
+            lambda x: sp.diff(
+                (p["p"] * x**2 + p["q"] * x) * sp.exp(p["ca"] * x),
+                x, int(p["n"]),
+            ).subs(x, 0)
+        )(sp.Symbol("x")),
+    },
+    "diff_nth_trig_zero": {
+        "defaults": {"ca": 1, "cb": 1},
+        "params": {
+            "p": r"y\s*=\s*(-?\d+)\\sin\(",
+            "ca": r"y\s*=\s*-?\d+\\sin\((\d*)x\)",
+            "q": r"\\sin\(\d*x\)\s*([+-]\s*\d+)\\sin\(",
+            "cb": r"\\sin\(\d*x\)\s*[+-]\s*\d+\\sin\((\d*)x\)",
+            "n": r"d\^\{(\d+)\}y",
+        },
+        "compute": lambda p: (
+            lambda x: sp.diff(
+                p["p"] * sp.sin(p["ca"] * x) + p["q"] * sp.sin(p["cb"] * x),
+                x, int(p["n"]),
+            ).subs(x, 0)
+        )(sp.Symbol("x")),
+    },
+    "mvt_rolle_power": {
+        "defaults": {"m": 1, "n": 1},
+        "params": {
+            "lo": r"on \$\[(-?\d+),",
+            "hi": r"on \$\[-?\d+,\s*(-?\d+)\]\$",
+            "m": r"f\(x\)\s*=\s*\(x\s*[+-]\s*\d+\)(?:\^\{(\d+)\})?\(",
+            "n": r"f\(x\)\s*=\s*\(x\s*[+-]\s*\d+\)(?:\^\{\d+\})?\(x\s*[+-]\s*\d+\)(?:\^\{(\d+)\})?\$",
+        },
+        "check_stem": lambda s, p: (
+            (lambda sx, lo, hi, m, n: (
+                f"f(x) = ({sx(lo)}){'' if m == 1 else f'^{{{m}}}'}"
+                f"({sx(hi)}){'' if n == 1 else f'^{{{n}}}'}$ on $[{lo}, {hi}]$" in s
+                and f"c \\in ({lo}, {hi})$" in s
+            ))(
+                lambda r: f"x - {r}" if r > 0 else (f"x + {-r}" if r < 0 else "x"),
+                int(p["lo"]), int(p["hi"]), int(p["m"]), int(p["n"]),
+            )
+        ),
+        "compute": lambda p: (
+            lambda x: _m06_unique_root_in(
+                sp.diff((x - p["lo"])**p["m"] * (x - p["hi"])**p["n"], x),
+                x, p["lo"], p["hi"],
+            )
+        )(sp.Symbol("x", real=True)),
+    },
+    "mvt_rolle_poly_exp": {
+        "params": {
+            "a0": r"x\(x\s*\+\s*(\d+)\)",
+            "p": r"e\^\{-\\frac\{(\d+)\}",
+            "q": r"e\^\{-\\frac\{\d+\}\{(\d+)\}x\}",
+        },
+        "compute": lambda p: (
+            lambda x: _m06_unique_root_in(
+                sp.diff(x * (x + p["a0"]) * sp.exp(-sp.Rational(p["p"], p["q"]) * x), x),
+                x, -p["a0"], 0,
+            )
+        )(sp.Symbol("x", real=True)),
+    },
+    "mvt_lagrange_cubic": {
+        "defaults": {"p": 1, "q": 1},
+        "params": {
+            "p": r"f\(x\)\s*=\s*(\d*)x\^\{3\}",
+            "q": r"x\^\{3\}\s*([+-]\s*\d*)x\^\{2\}\$",
+            "lo": r"on \$\[(-?\d+),",
+            "hi": r"on \$\[-?\d+,\s*(-?\d+)\]\$",
+        },
+        "compute": lambda p: (
+            lambda x: (
+                lambda f: _m06_unique_root_in(
+                    sp.diff(f, x) - (f.subs(x, p["hi"]) - f.subs(x, p["lo"])) / (p["hi"] - p["lo"]),
+                    x, p["lo"], p["hi"],
+                )
+            )(p["p"] * x**3 + p["q"] * x**2)
+        )(sp.Symbol("x", real=True)),
+    },
+    "mvt_lagrange_sqrt": {
+        "defaults": {"p": 1},
+        "params": {
+            "p": r"\\sqrt\{(\d*)x",
+            "q": r"\\sqrt\{\d*x\s*([+-]\s*\d+)\}",
+            "lo": r"on \$\[(-?\d+),",
+            "hi": r"on \$\[-?\d+,\s*(-?\d+)\]\$",
+        },
+        "compute": lambda p: (
+            lambda x: (
+                lambda f: _m06_unique_root_in(
+                    sp.diff(f, x) - (f.subs(x, p["hi"]) - f.subs(x, p["lo"])) / (p["hi"] - p["lo"]),
+                    x, p["lo"], p["hi"],
+                )
+            )(sp.sqrt(p["p"] * x + p["q"]))
+        )(sp.Symbol("x", real=True)),
+    },
+    "mvt_ineq_sqrt_bound": {
+        "params": {
+            "x0": r"f\((\d+)\)\s*=\s*\d+",
+            "y0": r"f\(\d+\)\s*=\s*(\d+)\$",
+            "k": r"\\ge\s*(\d+)\\sqrt\{f\(x\)\}",
+            "x1": r"value of \$f\((\d+)\)\$",
+        },
+        "check_stem": lambda s, p: (
+            p["y0"] > 0
+            and p["x1"] > p["x0"]
+            and f"$f:[{int(p['x0'])},\\infty)\\to(0,\\infty)$" in s
+            and f"for all $x \\ge {int(p['x0'])}$." in s
+        ),
+        "compute": lambda p: (sp.sqrt(p["y0"]) + sp.Rational(p["k"], 2) * (p["x1"] - p["x0"]))**2,
+    },
     # M07
     "max_value": {
         "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)"},
@@ -2333,10 +3087,25 @@ def _extract_params(spec, stem):
             params[name] = m.group(1)
             continue
         val = m.group(1)
+        defaults = spec.get("defaults")
+        if defaults and name in defaults:
+            stripped = (val or "").replace(" ", "")
+            if stripped == "":
+                params[name] = sp.Integer(defaults[name])
+                continue
+            if stripped == "+":
+                params[name] = sp.Integer(1)
+                continue
+            if stripped == "-":
+                params[name] = sp.Integer(-1)
+                continue
         num = _latex_num(val)
         if num is None:
             return None
         params[name] = num
+    check_stem = spec.get("check_stem")
+    if check_stem and not check_stem(stem, params):
+        return None
     return params
 
 

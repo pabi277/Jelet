@@ -61,96 +61,6 @@
         "note": "sympy: f'(x0) = 2*a*x0 + b = 14."
       }
     },
-    "unlim-M06-q005": {
-      "conceptSummary": "$f'(x)=2ax+b$, so $f'(x_0)=2ax_0+b$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Differentiate and evaluate",
-          "bodyLatex": "$f'(x) = 2 a x + b = 2\\cdot2\\cdot x + 2$; at $x=1$: $f'(1) = 6$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: f'(x0) = 2*a*x0 + b = 6."
-      }
-    },
-    "unlim-M06-q006": {
-      "conceptSummary": "$f'(x)=2ax+b$, so $f'(x_0)=2ax_0+b$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Differentiate and evaluate",
-          "bodyLatex": "$f'(x) = 2 a x + b = 2\\cdot4\\cdot x + 3$; at $x=2$: $f'(2) = 19$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: f'(x0) = 2*a*x0 + b = 19."
-      }
-    },
-    "unlim-M06-q007": {
-      "conceptSummary": "$f'(x)=2ax+b$, so $f'(x_0)=2ax_0+b$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Differentiate and evaluate",
-          "bodyLatex": "$f'(x) = 2 a x + b = 2\\cdot3\\cdot x + 2$; at $x=1$: $f'(1) = 8$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: f'(x0) = 2*a*x0 + b = 8."
-      }
-    },
-    "unlim-M06-q008": {
-      "conceptSummary": "$f'(x)=2ax+b$, so $f'(x_0)=2ax_0+b$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Differentiate and evaluate",
-          "bodyLatex": "$f'(x) = 2 a x + b = 2\\cdot3\\cdot x + 1$; at $x=1$: $f'(1) = 7$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: f'(x0) = 2*a*x0 + b = 7."
-      }
-    },
-    "unlim-M06-q009": {
-      "conceptSummary": "$f'(x)=2ax+b$, so $f'(x_0)=2ax_0+b$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Differentiate and evaluate",
-          "bodyLatex": "$f'(x) = 2 a x + b = 2\\cdot4\\cdot x + 2$; at $x=1$: $f'(1) = 10$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: f'(x0) = 2*a*x0 + b = 10."
-      }
-    },
-    "unlim-M06-q010": {
-      "conceptSummary": "$f'(x)=2ax+b$, so $f'(x_0)=2ax_0+b$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Differentiate and evaluate",
-          "bodyLatex": "$f'(x) = 2 a x + b = 2\\cdot3\\cdot x + 2$; at $x=1$: $f'(1) = 8$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: f'(x0) = 2*a*x0 + b = 8."
-      }
-    },
     "unlim-M06-q011": {
       "conceptSummary": "$f''(x)=6ax+2b$, so $f''(x_0)=6ax_0+2b$.",
       "steps": [
@@ -209,96 +119,6 @@
         "method": "sympy",
         "verifiedAt": "2026-11-28",
         "note": "sympy: f''(x0) = 6*a*x0 + 2*b = 28."
-      }
-    },
-    "unlim-M06-q015": {
-      "conceptSummary": "$f''(x)=6ax+2b$, so $f''(x_0)=6ax_0+2b$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Second derivative",
-          "bodyLatex": "$f''(x) = 6 a x + 2 b$; at $x=2$: $f''(2) = 6\\cdot3\\cdot2 + 2\\cdot1 = 38$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: f''(x0) = 6*a*x0 + 2*b = 38."
-      }
-    },
-    "unlim-M06-q016": {
-      "conceptSummary": "$f''(x)=6ax+2b$, so $f''(x_0)=6ax_0+2b$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Second derivative",
-          "bodyLatex": "$f''(x) = 6 a x + 2 b$; at $x=1$: $f''(1) = 6\\cdot3\\cdot1 + 2\\cdot1 = 20$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: f''(x0) = 6*a*x0 + 2*b = 20."
-      }
-    },
-    "unlim-M06-q017": {
-      "conceptSummary": "$f''(x)=6ax+2b$, so $f''(x_0)=6ax_0+2b$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Second derivative",
-          "bodyLatex": "$f''(x) = 6 a x + 2 b$; at $x=1$: $f''(1) = 6\\cdot1\\cdot1 + 2\\cdot2 = 10$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: f''(x0) = 6*a*x0 + 2*b = 10."
-      }
-    },
-    "unlim-M06-q018": {
-      "conceptSummary": "$f''(x)=6ax+2b$, so $f''(x_0)=6ax_0+2b$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Second derivative",
-          "bodyLatex": "$f''(x) = 6 a x + 2 b$; at $x=1$: $f''(1) = 6\\cdot3\\cdot1 + 2\\cdot2 = 22$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: f''(x0) = 6*a*x0 + 2*b = 22."
-      }
-    },
-    "unlim-M06-q019": {
-      "conceptSummary": "$f''(x)=6ax+2b$, so $f''(x_0)=6ax_0+2b$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Second derivative",
-          "bodyLatex": "$f''(x) = 6 a x + 2 b$; at $x=1$: $f''(1) = 6\\cdot2\\cdot1 + 2\\cdot2 = 16$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: f''(x0) = 6*a*x0 + 2*b = 16."
-      }
-    },
-    "unlim-M06-q020": {
-      "conceptSummary": "$f''(x)=6ax+2b$, so $f''(x_0)=6ax_0+2b$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Second derivative",
-          "bodyLatex": "$f''(x) = 6 a x + 2 b$; at $x=1$: $f''(1) = 6\\cdot2\\cdot1 + 2\\cdot2 = 16$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: f''(x0) = 6*a*x0 + 2*b = 16."
       }
     },
     "unlim-M06-q021": {
@@ -361,96 +181,6 @@
         "note": "sympy: tangent slope = 2*a*x0 + b = 8."
       }
     },
-    "unlim-M06-q025": {
-      "conceptSummary": "Tangent slope $=\\dfrac{dy}{dx}\\big|_{x=x_0}=2ax_0+b$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Differentiate",
-          "bodyLatex": "$\\frac{dy}{dx} = 2 a x + b$; at $x=2$: slope $= 2\\cdot4\\cdot2 + 1 = 17$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: tangent slope = 2*a*x0 + b = 17."
-      }
-    },
-    "unlim-M06-q026": {
-      "conceptSummary": "Tangent slope $=\\dfrac{dy}{dx}\\big|_{x=x_0}=2ax_0+b$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Differentiate",
-          "bodyLatex": "$\\frac{dy}{dx} = 2 a x + b$; at $x=1$: slope $= 2\\cdot3\\cdot1 + 1 = 7$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: tangent slope = 2*a*x0 + b = 7."
-      }
-    },
-    "unlim-M06-q027": {
-      "conceptSummary": "Tangent slope $=\\dfrac{dy}{dx}\\big|_{x=x_0}=2ax_0+b$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Differentiate",
-          "bodyLatex": "$\\frac{dy}{dx} = 2 a x + b$; at $x=1$: slope $= 2\\cdot2\\cdot1 + 1 = 5$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: tangent slope = 2*a*x0 + b = 5."
-      }
-    },
-    "unlim-M06-q028": {
-      "conceptSummary": "Tangent slope $=\\dfrac{dy}{dx}\\big|_{x=x_0}=2ax_0+b$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Differentiate",
-          "bodyLatex": "$\\frac{dy}{dx} = 2 a x + b$; at $x=1$: slope $= 2\\cdot4\\cdot1 + 2 = 10$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: tangent slope = 2*a*x0 + b = 10."
-      }
-    },
-    "unlim-M06-q029": {
-      "conceptSummary": "Tangent slope $=\\dfrac{dy}{dx}\\big|_{x=x_0}=2ax_0+b$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Differentiate",
-          "bodyLatex": "$\\frac{dy}{dx} = 2 a x + b$; at $x=2$: slope $= 2\\cdot3\\cdot2 + 1 = 13$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: tangent slope = 2*a*x0 + b = 13."
-      }
-    },
-    "unlim-M06-q030": {
-      "conceptSummary": "Tangent slope $=\\dfrac{dy}{dx}\\big|_{x=x_0}=2ax_0+b$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Differentiate",
-          "bodyLatex": "$\\frac{dy}{dx} = 2 a x + b$; at $x=1$: slope $= 2\\cdot2\\cdot1 + 2 = 6$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: tangent slope = 2*a*x0 + b = 6."
-      }
-    },
     "unlim-M06-q031": {
       "conceptSummary": "$\\lim_{x\\to a}\\dfrac{x^2-a^2}{x-a}=\\lim_{x\\to a}(x+a)=2a$.",
       "steps": [
@@ -511,94 +241,4544 @@
         "note": "sympy: limit = 2*a = 22."
       }
     },
-    "unlim-M06-q035": {
-      "conceptSummary": "$\\lim_{x\\to a}\\dfrac{x^2-a^2}{x-a}=\\lim_{x\\to a}(x+a)=2a$.",
+    "unlim-M06-q041": {
+      "conceptSummary": "For real values, a numerator square root requires radicand $\\ge 0$, while a denominator square root requires radicand $> 0$.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Factor and cancel",
-          "bodyLatex": "$\\dfrac{x^2-2^2}{x-2} = x+2$; as $x\\to 2$, the limit is $2\\cdot2 = 4$."
+          "title": "Apply domain inequalities",
+          "bodyLatex": "$9 - 5x \\ge 0 \\implies x \\le \\frac{9}{5}$, and $5x - 1 > 0 \\implies x > \\frac{1}{5}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Compute interval length",
+          "bodyLatex": "Domain is $\\left(\\frac{1}{5},\\, \\frac{9}{5}\\right]$, so $\\beta - \\alpha = \\frac{9}{5} - \\frac{1}{5} = \\frac{8}{5}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: limit = 2*a = 4."
+        "note": "sympy: b/p - a/q = 9/5 - 1/5 = 8/5."
       }
     },
-    "unlim-M06-q036": {
-      "conceptSummary": "$\\lim_{x\\to a}\\dfrac{x^2-a^2}{x-a}=\\lim_{x\\to a}(x+a)=2a$.",
+    "unlim-M06-q042": {
+      "conceptSummary": "For real values, a numerator square root requires radicand $\\ge 0$, while a denominator square root requires radicand $> 0$.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Factor and cancel",
-          "bodyLatex": "$\\dfrac{x^2-6^2}{x-6} = x+6$; as $x\\to 6$, the limit is $2\\cdot6 = 12$."
+          "title": "Apply domain inequalities",
+          "bodyLatex": "$13 - 5x \\ge 0 \\implies x \\le \\frac{13}{5}$, and $5x - 5 > 0 \\implies x > 1$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Compute interval length",
+          "bodyLatex": "Domain is $\\left(1,\\, \\frac{13}{5}\\right]$, so $\\beta - \\alpha = \\frac{13}{5} - 1 = \\frac{8}{5}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: limit = 2*a = 12."
+        "note": "sympy: b/p - a/q = 13/5 - 1 = 8/5."
       }
     },
-    "unlim-M06-q037": {
-      "conceptSummary": "$\\lim_{x\\to a}\\dfrac{x^2-a^2}{x-a}=\\lim_{x\\to a}(x+a)=2a$.",
+    "unlim-M06-q043": {
+      "conceptSummary": "For real values, a numerator square root requires radicand $\\ge 0$, while a denominator square root requires radicand $> 0$.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Factor and cancel",
-          "bodyLatex": "$\\dfrac{x^2-5^2}{x-5} = x+5$; as $x\\to 5$, the limit is $2\\cdot5 = 10$."
+          "title": "Apply domain inequalities",
+          "bodyLatex": "$8 - 5x \\ge 0 \\implies x \\le \\frac{8}{5}$, and $4x - 3 > 0 \\implies x > \\frac{3}{4}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Compute interval length",
+          "bodyLatex": "Domain is $\\left(\\frac{3}{4},\\, \\frac{8}{5}\\right]$, so $\\beta - \\alpha = \\frac{8}{5} - \\frac{3}{4} = \\frac{17}{20}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: limit = 2*a = 10."
+        "note": "sympy: b/p - a/q = 8/5 - 3/4 = 17/20."
       }
     },
-    "unlim-M06-q038": {
-      "conceptSummary": "$\\lim_{x\\to a}\\dfrac{x^2-a^2}{x-a}=\\lim_{x\\to a}(x+a)=2a$.",
+    "unlim-M06-q044": {
+      "conceptSummary": "For real values, a numerator square root requires radicand $\\ge 0$, while a denominator square root requires radicand $> 0$.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Factor and cancel",
-          "bodyLatex": "$\\dfrac{x^2-8^2}{x-8} = x+8$; as $x\\to 8$, the limit is $2\\cdot8 = 16$."
+          "title": "Apply domain inequalities",
+          "bodyLatex": "$9 - 4x \\ge 0 \\implies x \\le \\frac{9}{4}$, and $2x - 4 > 0 \\implies x > 2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Compute interval length",
+          "bodyLatex": "Domain is $\\left(2,\\, \\frac{9}{4}\\right]$, so $\\beta - \\alpha = \\frac{9}{4} - 2 = \\frac{1}{4}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: limit = 2*a = 16."
+        "note": "sympy: b/p - a/q = 9/4 - 2 = 1/4."
       }
     },
-    "unlim-M06-q039": {
-      "conceptSummary": "$\\lim_{x\\to a}\\dfrac{x^2-a^2}{x-a}=\\lim_{x\\to a}(x+a)=2a$.",
+    "unlim-M06-q045": {
+      "conceptSummary": "For $\\sin^{-1}(\\log_b u)$ with $b>1$, require $-1 \\le \\log_b u \\le 1 \\iff b^{-1} \\le u \\le b$.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Factor and cancel",
-          "bodyLatex": "$\\dfrac{x^2-4^2}{x-4} = x+4$; as $x\\to 4$, the limit is $2\\cdot4 = 8$."
+          "title": "Bound the logarithm",
+          "bodyLatex": "$-1 \\le \\log_{2}\\!\\left(\\dfrac{x^2}{32}\\right) \\le 1 \\implies \\dfrac{1}{2} \\le \\dfrac{x^2}{32} \\le 2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve for $|x|$",
+          "bodyLatex": "Multiplying by $32$ gives $16 \\le x^2 \\le 64$, so $\\alpha = 4$ and $\\beta = 8$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Sum positive endpoints",
+          "bodyLatex": "$\\alpha + \\beta = 4 + 8 = 12$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: limit = 2*a = 8."
+        "note": "sympy: sqrt(k/b) + sqrt(k*b) = 4 + 8 = 12."
       }
     },
-    "unlim-M06-q040": {
-      "conceptSummary": "$\\lim_{x\\to a}\\dfrac{x^2-a^2}{x-a}=\\lim_{x\\to a}(x+a)=2a$.",
+    "unlim-M06-q046": {
+      "conceptSummary": "For $\\sin^{-1}(\\log_b u)$ with $b>1$, require $-1 \\le \\log_b u \\le 1 \\iff b^{-1} \\le u \\le b$.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Factor and cancel",
-          "bodyLatex": "$\\dfrac{x^2-3^2}{x-3} = x+3$; as $x\\to 3$, the limit is $2\\cdot3 = 6$."
+          "title": "Bound the logarithm",
+          "bodyLatex": "$-1 \\le \\log_{4}\\!\\left(\\dfrac{x^2}{64}\\right) \\le 1 \\implies \\dfrac{1}{4} \\le \\dfrac{x^2}{64} \\le 4$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve for $|x|$",
+          "bodyLatex": "Multiplying by $64$ gives $16 \\le x^2 \\le 256$, so $\\alpha = 4$ and $\\beta = 16$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Sum positive endpoints",
+          "bodyLatex": "$\\alpha + \\beta = 4 + 16 = 20$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: limit = 2*a = 6."
+        "note": "sympy: sqrt(k/b) + sqrt(k*b) = 4 + 16 = 20."
+      }
+    },
+    "unlim-M06-q047": {
+      "conceptSummary": "For $\\sin^{-1}(\\log_b u)$ with $b>1$, require $-1 \\le \\log_b u \\le 1 \\iff b^{-1} \\le u \\le b$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Bound the logarithm",
+          "bodyLatex": "$-1 \\le \\log_{4}\\!\\left(\\dfrac{x^2}{36}\\right) \\le 1 \\implies \\dfrac{1}{4} \\le \\dfrac{x^2}{36} \\le 4$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve for $|x|$",
+          "bodyLatex": "Multiplying by $36$ gives $9 \\le x^2 \\le 144$, so $\\alpha = 3$ and $\\beta = 12$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Sum positive endpoints",
+          "bodyLatex": "$\\alpha + \\beta = 3 + 12 = 15$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: sqrt(k/b) + sqrt(k*b) = 3 + 12 = 15."
+      }
+    },
+    "unlim-M06-q048": {
+      "conceptSummary": "For $\\sin^{-1}(\\log_b u)$ with $b>1$, require $-1 \\le \\log_b u \\le 1 \\iff b^{-1} \\le u \\le b$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Bound the logarithm",
+          "bodyLatex": "$-1 \\le \\log_{3}\\!\\left(\\dfrac{x^2}{12}\\right) \\le 1 \\implies \\dfrac{1}{3} \\le \\dfrac{x^2}{12} \\le 3$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve for $|x|$",
+          "bodyLatex": "Multiplying by $12$ gives $4 \\le x^2 \\le 36$, so $\\alpha = 2$ and $\\beta = 6$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Sum positive endpoints",
+          "bodyLatex": "$\\alpha + \\beta = 2 + 6 = 8$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: sqrt(k/b) + sqrt(k*b) = 2 + 6 = 8."
+      }
+    },
+    "unlim-M06-q049": {
+      "conceptSummary": "The range of $a\\sin x + b\\cos x + c$ on $\\mathbb{R}$ is $[c - R,\\, c + R]$ where $R = \\sqrt{a^2 + b^2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute amplitude $R$",
+          "bodyLatex": "$R = \\sqrt{5^2 + 12^2} = \\sqrt{169} = 13$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate range endpoints and combination",
+          "bodyLatex": "$\\alpha = 2 - 13 = -11$ and $\\beta = 2 + 13 = 15$. Hence $2\\beta + \\alpha = 2\\cdot 15 + (-11) = 19$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 2*(c+R)+(c-R) = 3*c+R = 19."
+      }
+    },
+    "unlim-M06-q050": {
+      "conceptSummary": "The range of $a\\sin x + b\\cos x + c$ on $\\mathbb{R}$ is $[c - R,\\, c + R]$ where $R = \\sqrt{a^2 + b^2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute amplitude $R$",
+          "bodyLatex": "$R = \\sqrt{3^2 + 4^2} = \\sqrt{25} = 5$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate range endpoints and combination",
+          "bodyLatex": "$\\alpha = 8 - 5 = 3$ and $\\beta = 8 + 5 = 13$. Hence $2\\beta + \\alpha = 2\\cdot 13 + 3 = 29$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 2*(c+R)+(c-R) = 3*c+R = 29."
+      }
+    },
+    "unlim-M06-q051": {
+      "conceptSummary": "The range of $a\\sin x + b\\cos x + c$ on $\\mathbb{R}$ is $[c - R,\\, c + R]$ where $R = \\sqrt{a^2 + b^2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute amplitude $R$",
+          "bodyLatex": "$R = \\sqrt{6^2 + 8^2} = \\sqrt{100} = 10$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate range endpoints and combination",
+          "bodyLatex": "$\\alpha = 2 - 10 = -8$ and $\\beta = 2 + 10 = 12$. Hence $2\\beta + \\alpha = 2\\cdot 12 + (-8) = 16$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 2*(c+R)+(c-R) = 3*c+R = 16."
+      }
+    },
+    "unlim-M06-q052": {
+      "conceptSummary": "The range of $a\\sin x + b\\cos x + c$ on $\\mathbb{R}$ is $[c - R,\\, c + R]$ where $R = \\sqrt{a^2 + b^2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute amplitude $R$",
+          "bodyLatex": "$R = \\sqrt{7^2 + 24^2} = \\sqrt{625} = 25$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate range endpoints and combination",
+          "bodyLatex": "$\\alpha = -7 - 25 = -32$ and $\\beta = -7 + 25 = 18$. Hence $2\\beta + \\alpha = 2\\cdot 18 + (-32) = 4$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 2*(c+R)+(c-R) = 3*c+R = 4."
+      }
+    },
+    "unlim-M06-q053": {
+      "conceptSummary": "Write $f(x) = p + \\dfrac{q - pr}{x^2 + r}$; as $x^2$ spans $[0, \\infty)$, $\\dfrac{1}{x^2 + r}$ spans $\\left(0, \\dfrac{1}{r}\\right]$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Divide out the leading term",
+          "bodyLatex": "$f(x) = 6 + \\dfrac{-14}{x^2 + 4}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Find the closed and open endpoints",
+          "bodyLatex": "At $x = 0$, $f(0) = \\frac{5}{2}$ (attained). As $x \\to \\pm\\infty$, $f(x) \\to 6$ (never attained). The range is $\\left[\\frac{5}{2},\\, 6\\right)$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Sum the endpoints",
+          "bodyLatex": "$\\alpha + \\beta = \\frac{5}{2} + 6 = \\frac{17}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: p + q/r = 6 + 10/4 = 17/2 (interval [5/2, 6])."
+      }
+    },
+    "unlim-M06-q054": {
+      "conceptSummary": "Write $f(x) = p + \\dfrac{q - pr}{x^2 + r}$; as $x^2$ spans $[0, \\infty)$, $\\dfrac{1}{x^2 + r}$ spans $\\left(0, \\dfrac{1}{r}\\right]$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Divide out the leading term",
+          "bodyLatex": "$f(x) = 4 + \\dfrac{-19}{x^2 + 5}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Find the closed and open endpoints",
+          "bodyLatex": "At $x = 0$, $f(0) = \\frac{1}{5}$ (attained). As $x \\to \\pm\\infty$, $f(x) \\to 4$ (never attained). The range is $\\left[\\frac{1}{5},\\, 4\\right)$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Sum the endpoints",
+          "bodyLatex": "$\\alpha + \\beta = \\frac{1}{5} + 4 = \\frac{21}{5}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: p + q/r = 4 + 1/5 = 21/5 (interval [1/5, 4])."
+      }
+    },
+    "unlim-M06-q055": {
+      "conceptSummary": "Write $f(x) = p + \\dfrac{q - pr}{x^2 + r}$; as $x^2$ spans $[0, \\infty)$, $\\dfrac{1}{x^2 + r}$ spans $\\left(0, \\dfrac{1}{r}\\right]$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Divide out the leading term",
+          "bodyLatex": "$f(x) = 4 + \\dfrac{-17}{x^2 + 6}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Find the closed and open endpoints",
+          "bodyLatex": "At $x = 0$, $f(0) = \\frac{7}{6}$ (attained). As $x \\to \\pm\\infty$, $f(x) \\to 4$ (never attained). The range is $\\left[\\frac{7}{6},\\, 4\\right)$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Sum the endpoints",
+          "bodyLatex": "$\\alpha + \\beta = \\frac{7}{6} + 4 = \\frac{31}{6}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: p + q/r = 4 + 7/6 = 31/6 (interval [7/6, 4])."
+      }
+    },
+    "unlim-M06-q056": {
+      "conceptSummary": "Write $f(x) = p + \\dfrac{q - pr}{x^2 + r}$; as $x^2$ spans $[0, \\infty)$, $\\dfrac{1}{x^2 + r}$ spans $\\left(0, \\dfrac{1}{r}\\right]$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Divide out the leading term",
+          "bodyLatex": "$f(x) = 5 + \\dfrac{-12}{x^2 + 4}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Find the closed and open endpoints",
+          "bodyLatex": "At $x = 0$, $f(0) = 2$ (attained). As $x \\to \\pm\\infty$, $f(x) \\to 5$ (never attained). The range is $\\left[2,\\, 5\\right)$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Sum the endpoints",
+          "bodyLatex": "$\\alpha + \\beta = 2 + 5 = 7$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: p + q/r = 5 + 8/4 = 7 (interval [2, 5])."
+      }
+    },
+    "unlim-M06-q057": {
+      "conceptSummary": "The period of $\\sin(\\omega x)$ or $\\cos(\\omega x)$ is $\\dfrac{2\\pi}{|\\omega|}$; the sum of distinct-frequency sinusoids has fundamental period $\\operatorname{lcm}(T_1, T_2)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Individual periods",
+          "bodyLatex": "$T_1 = \\dfrac{2\\pi}{\\pi/8} = 16$ and $T_2 = \\dfrac{2\\pi}{\\pi/12} = 24$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Take the LCM",
+          "bodyLatex": "$T = \\operatorname{lcm}(16, 24) = 48$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: lcm(2*8, 2*12) = 48."
+      }
+    },
+    "unlim-M06-q058": {
+      "conceptSummary": "The period of $\\sin(\\omega x)$ or $\\cos(\\omega x)$ is $\\dfrac{2\\pi}{|\\omega|}$; the sum of distinct-frequency sinusoids has fundamental period $\\operatorname{lcm}(T_1, T_2)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Individual periods",
+          "bodyLatex": "$T_1 = \\dfrac{2\\pi}{\\pi/4} = 8$ and $T_2 = \\dfrac{2\\pi}{\\pi/9} = 18$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Take the LCM",
+          "bodyLatex": "$T = \\operatorname{lcm}(8, 18) = 72$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: lcm(2*4, 2*9) = 72."
+      }
+    },
+    "unlim-M06-q059": {
+      "conceptSummary": "The period of $\\sin(\\omega x)$ or $\\cos(\\omega x)$ is $\\dfrac{2\\pi}{|\\omega|}$; the sum of distinct-frequency sinusoids has fundamental period $\\operatorname{lcm}(T_1, T_2)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Individual periods",
+          "bodyLatex": "$T_1 = \\dfrac{2\\pi}{\\pi/3} = 6$ and $T_2 = \\dfrac{2\\pi}{\\pi/8} = 16$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Take the LCM",
+          "bodyLatex": "$T = \\operatorname{lcm}(6, 16) = 48$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: lcm(2*3, 2*8) = 48."
+      }
+    },
+    "unlim-M06-q060": {
+      "conceptSummary": "The period of $\\sin(\\omega x)$ or $\\cos(\\omega x)$ is $\\dfrac{2\\pi}{|\\omega|}$; the sum of distinct-frequency sinusoids has fundamental period $\\operatorname{lcm}(T_1, T_2)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Individual periods",
+          "bodyLatex": "$T_1 = \\dfrac{2\\pi}{\\pi/6} = 12$ and $T_2 = \\dfrac{2\\pi}{\\pi/8} = 16$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Take the LCM",
+          "bodyLatex": "$T = \\operatorname{lcm}(12, 16) = 48$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: lcm(2*6, 2*8) = 48."
+      }
+    },
+    "unlim-M06-q061": {
+      "conceptSummary": "Composite evaluation: $(f \\circ g)(x_0) = f(g(x_0))$ — apply the inner function $g$ first, then $f$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Evaluate inner function",
+          "bodyLatex": "$g(-2) = 2\\cdot (-2) - 2 = -6$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Substitute into outer function",
+          "bodyLatex": "$f(-6) = 2\\cdot (-6)^2 - 4\\cdot (-6) + 1 = 97$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: f(g(-2)) = f(-6) = 97."
+      }
+    },
+    "unlim-M06-q062": {
+      "conceptSummary": "Composite evaluation: $(f \\circ g)(x_0) = f(g(x_0))$ — apply the inner function $g$ first, then $f$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Evaluate inner function",
+          "bodyLatex": "$g(2) = -2\\cdot 2 - 1 = -5$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Substitute into outer function",
+          "bodyLatex": "$f(-5) = 3\\cdot (-5)^2 + 4\\cdot (-5) + 5 = 60$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: f(g(2)) = f(-5) = 60."
+      }
+    },
+    "unlim-M06-q063": {
+      "conceptSummary": "Composite evaluation: $(f \\circ g)(x_0) = f(g(x_0))$ — apply the inner function $g$ first, then $f$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Evaluate inner function",
+          "bodyLatex": "$g(1) = -2\\cdot 1 - 3 = -5$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Substitute into outer function",
+          "bodyLatex": "$f(-5) = 3\\cdot (-5)^2 - 2\\cdot (-5) - 1 = 84$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: f(g(1)) = f(-5) = 84."
+      }
+    },
+    "unlim-M06-q064": {
+      "conceptSummary": "Composite evaluation: $(f \\circ g)(x_0) = f(g(x_0))$ — apply the inner function $g$ first, then $f$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Evaluate inner function",
+          "bodyLatex": "$g(-1) = -2\\cdot (-1) - 1 = 1$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Substitute into outer function",
+          "bodyLatex": "$f(1) = 2\\cdot 1^2 - 3\\cdot 1 + 1 = 0$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: f(g(-1)) = f(1) = 0."
+      }
+    },
+    "unlim-M06-q065": {
+      "conceptSummary": "Unique even–odd split: $g(x) = \\dfrac{f(x)+f(-x)}{2}$ (even) and $h(x) = \\dfrac{f(x)-f(-x)}{2}$ (odd).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute even part at $x = 2$",
+          "bodyLatex": "$g(2) = \\dfrac{2}{2}\\left(5^{2} + 5^{-2}\\right) = \\frac{626}{25}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Compute odd part at $x = 1$",
+          "bodyLatex": "$h(1) = \\dfrac{2}{2}\\left(5^{1} - 5^{-1}\\right) = \\frac{24}{5}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Add the two values",
+          "bodyLatex": "$g(2) + h(1) = \\frac{626}{25} + \\frac{24}{5} = \\frac{746}{25}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: g(2) + h(1) = 626/25 + 24/5 = 746/25."
+      }
+    },
+    "unlim-M06-q066": {
+      "conceptSummary": "Unique even–odd split: $g(x) = \\dfrac{f(x)+f(-x)}{2}$ (even) and $h(x) = \\dfrac{f(x)-f(-x)}{2}$ (odd).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute even part at $x = 2$",
+          "bodyLatex": "$g(2) = \\dfrac{4}{2}\\left(3^{2} + 3^{-2}\\right) = \\frac{164}{9}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Compute odd part at $x = 1$",
+          "bodyLatex": "$h(1) = \\dfrac{4}{2}\\left(3^{1} - 3^{-1}\\right) = \\frac{16}{3}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Add the two values",
+          "bodyLatex": "$g(2) + h(1) = \\frac{164}{9} + \\frac{16}{3} = \\frac{212}{9}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: g(2) + h(1) = 164/9 + 16/3 = 212/9."
+      }
+    },
+    "unlim-M06-q067": {
+      "conceptSummary": "Unique even–odd split: $g(x) = \\dfrac{f(x)+f(-x)}{2}$ (even) and $h(x) = \\dfrac{f(x)-f(-x)}{2}$ (odd).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute even part at $x = 2$",
+          "bodyLatex": "$g(2) = \\dfrac{4}{2}\\left(5^{2} + 5^{-2}\\right) = \\frac{1252}{25}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Compute odd part at $x = 1$",
+          "bodyLatex": "$h(1) = \\dfrac{4}{2}\\left(5^{1} - 5^{-1}\\right) = \\frac{48}{5}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Add the two values",
+          "bodyLatex": "$g(2) + h(1) = \\frac{1252}{25} + \\frac{48}{5} = \\frac{1492}{25}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: g(2) + h(1) = 1252/25 + 48/5 = 1492/25."
+      }
+    },
+    "unlim-M06-q068": {
+      "conceptSummary": "Unique even–odd split: $g(x) = \\dfrac{f(x)+f(-x)}{2}$ (even) and $h(x) = \\dfrac{f(x)-f(-x)}{2}$ (odd).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute even part at $x = 2$",
+          "bodyLatex": "$g(2) = \\dfrac{2}{2}\\left(4^{2} + 4^{-2}\\right) = \\frac{257}{16}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Compute odd part at $x = 1$",
+          "bodyLatex": "$h(1) = \\dfrac{2}{2}\\left(4^{1} - 4^{-1}\\right) = \\frac{15}{4}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Add the two values",
+          "bodyLatex": "$g(2) + h(1) = \\frac{257}{16} + \\frac{15}{4} = \\frac{317}{16}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: g(2) + h(1) = 257/16 + 15/4 = 317/16."
+      }
+    },
+    "unlim-M06-q069": {
+      "conceptSummary": "For $f(x) = \\dfrac{a^{2x}}{a^{2x} + a}$, we have $f(x) + f(1 - x) = 1$ and $f\\!\\left(\\tfrac{1}{2}\\right) = \\tfrac{1}{2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Verify symmetry $f(x) + f(1-x) = 1$",
+          "bodyLatex": "$f(1 - x) = \\dfrac{16^{1-x}}{16^{1-x} + 4} = \\dfrac{4}{4 + 16^{x}}$, so $f(x) + f(1 - x) = 1$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Pair terms in the sum",
+          "bodyLatex": "The $5$ terms form $2$ complementary pairs summing to $1$ each, plus the middle term $f\\!\\left(\\tfrac{1}{2}\\right) = \\tfrac{1}{2}$, giving $\\frac{5}{2}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Add $f(1)$",
+          "bodyLatex": "$f(1) = \\dfrac{16}{20} = \\frac{4}{5}$, so the total is $4\\cdot \\frac{5}{2} + \\frac{4}{5} = \\frac{54}{5}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: k*(n-1)/2 + a/(a+1) = 54/5."
+      }
+    },
+    "unlim-M06-q070": {
+      "conceptSummary": "For $f(x) = \\dfrac{a^{2x}}{a^{2x} + a}$, we have $f(x) + f(1 - x) = 1$ and $f\\!\\left(\\tfrac{1}{2}\\right) = \\tfrac{1}{2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Verify symmetry $f(x) + f(1-x) = 1$",
+          "bodyLatex": "$f(1 - x) = \\dfrac{36^{1-x}}{36^{1-x} + 6} = \\dfrac{6}{6 + 36^{x}}$, so $f(x) + f(1 - x) = 1$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Pair terms in the sum",
+          "bodyLatex": "The $5$ terms form $2$ complementary pairs summing to $1$ each, plus the middle term $f\\!\\left(\\tfrac{1}{2}\\right) = \\tfrac{1}{2}$, giving $\\frac{5}{2}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Add $f(1)$",
+          "bodyLatex": "$f(1) = \\dfrac{36}{42} = \\frac{6}{7}$, so the total is $4\\cdot \\frac{5}{2} + \\frac{6}{7} = \\frac{76}{7}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: k*(n-1)/2 + a/(a+1) = 76/7."
+      }
+    },
+    "unlim-M06-q071": {
+      "conceptSummary": "For $f(x) = \\dfrac{a^{2x}}{a^{2x} + a}$, we have $f(x) + f(1 - x) = 1$ and $f\\!\\left(\\tfrac{1}{2}\\right) = \\tfrac{1}{2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Verify symmetry $f(x) + f(1-x) = 1$",
+          "bodyLatex": "$f(1 - x) = \\dfrac{36^{1-x}}{36^{1-x} + 6} = \\dfrac{6}{6 + 36^{x}}$, so $f(x) + f(1 - x) = 1$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Pair terms in the sum",
+          "bodyLatex": "The $13$ terms form $6$ complementary pairs summing to $1$ each, plus the middle term $f\\!\\left(\\tfrac{1}{2}\\right) = \\tfrac{1}{2}$, giving $\\frac{13}{2}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Add $f(1)$",
+          "bodyLatex": "$f(1) = \\dfrac{36}{42} = \\frac{6}{7}$, so the total is $4\\cdot \\frac{13}{2} + \\frac{6}{7} = \\frac{188}{7}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: k*(n-1)/2 + a/(a+1) = 188/7."
+      }
+    },
+    "unlim-M06-q072": {
+      "conceptSummary": "For $f(x) = \\dfrac{a^{2x}}{a^{2x} + a}$, we have $f(x) + f(1 - x) = 1$ and $f\\!\\left(\\tfrac{1}{2}\\right) = \\tfrac{1}{2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Verify symmetry $f(x) + f(1-x) = 1$",
+          "bodyLatex": "$f(1 - x) = \\dfrac{4^{1-x}}{4^{1-x} + 2} = \\dfrac{2}{2 + 4^{x}}$, so $f(x) + f(1 - x) = 1$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Pair terms in the sum",
+          "bodyLatex": "The $13$ terms form $6$ complementary pairs summing to $1$ each, plus the middle term $f\\!\\left(\\tfrac{1}{2}\\right) = \\tfrac{1}{2}$, giving $\\frac{13}{2}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Add $f(1)$",
+          "bodyLatex": "$f(1) = \\dfrac{4}{6} = \\frac{2}{3}$, so the total is $\\frac{13}{2} + \\frac{2}{3} = \\frac{43}{6}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: k*(n-1)/2 + a/(a+1) = 43/6."
+      }
+    },
+    "unlim-M06-q073": {
+      "conceptSummary": "Rationalize the $\\infty - \\infty$ radical difference by multiplying by its conjugate and dividing by $x$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Multiply by the conjugate",
+          "bodyLatex": "$\\dfrac{(x^{2} + 5x) - (x^{2} - 7x)}{\\sqrt{x^{2} + 5x} + \\sqrt{x^{2} - 7x}} = \\dfrac{12x}{\\sqrt{x^{2} + 5x} + \\sqrt{x^{2} - 7x}}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Divide numerator and denominator by $x > 0$",
+          "bodyLatex": "As $x \\to \\infty$, the denominator tends to $\\sqrt{1} + \\sqrt{1} = 2$, so the limit is $\\dfrac{12}{2} = 6$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: limit = (b+c)/(2*a) = 6."
+      }
+    },
+    "unlim-M06-q074": {
+      "conceptSummary": "Rationalize the $\\infty - \\infty$ radical difference by multiplying by its conjugate and dividing by $x$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Multiply by the conjugate",
+          "bodyLatex": "$\\dfrac{(x^{2} + 2x) - (x^{2} - 8x)}{\\sqrt{x^{2} + 2x} + \\sqrt{x^{2} - 8x}} = \\dfrac{10x}{\\sqrt{x^{2} + 2x} + \\sqrt{x^{2} - 8x}}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Divide numerator and denominator by $x > 0$",
+          "bodyLatex": "As $x \\to \\infty$, the denominator tends to $\\sqrt{1} + \\sqrt{1} = 2$, so the limit is $\\dfrac{10}{2} = 5$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: limit = (b+c)/(2*a) = 5."
+      }
+    },
+    "unlim-M06-q075": {
+      "conceptSummary": "Rationalize the $\\infty - \\infty$ radical difference by multiplying by its conjugate and dividing by $x$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Multiply by the conjugate",
+          "bodyLatex": "$\\dfrac{(x^{2} + 4x) - (x^{2} - 8x)}{\\sqrt{x^{2} + 4x} + \\sqrt{x^{2} - 8x}} = \\dfrac{12x}{\\sqrt{x^{2} + 4x} + \\sqrt{x^{2} - 8x}}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Divide numerator and denominator by $x > 0$",
+          "bodyLatex": "As $x \\to \\infty$, the denominator tends to $\\sqrt{1} + \\sqrt{1} = 2$, so the limit is $\\dfrac{12}{2} = 6$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: limit = (b+c)/(2*a) = 6."
+      }
+    },
+    "unlim-M06-q076": {
+      "conceptSummary": "Rationalize the $\\infty - \\infty$ radical difference by multiplying by its conjugate and dividing by $x$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Multiply by the conjugate",
+          "bodyLatex": "$\\dfrac{(4x^{2} + 4x) - (4x^{2} - 2x)}{\\sqrt{4x^{2} + 4x} + \\sqrt{4x^{2} - 2x}} = \\dfrac{6x}{\\sqrt{4x^{2} + 4x} + \\sqrt{4x^{2} - 2x}}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Divide numerator and denominator by $x > 0$",
+          "bodyLatex": "As $x \\to \\infty$, the denominator tends to $\\sqrt{4} + \\sqrt{4} = 4$, so the limit is $\\dfrac{6}{4} = \\frac{3}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: limit = (b+c)/(2*a) = 3/2."
+      }
+    },
+    "unlim-M06-q077": {
+      "conceptSummary": "Rationalize the $0/0$ radical numerator using $(u - v)(u + v) = u^2 - v^2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Rationalize the numerator",
+          "bodyLatex": "$\\dfrac{(25 + 7x) - (25 - 5x)}{x\\left(\\sqrt{25 + 7x} + \\sqrt{25 - 5x}\\right)} = \\dfrac{12}{\\sqrt{25 + 7x} + \\sqrt{25 - 5x}}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Substitute $x = 0$",
+          "bodyLatex": "Limit $= \\dfrac{12}{5 + 5} = \\frac{6}{5}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: limit = (p+q)/(2*sqrt(A)) = 6/5."
+      }
+    },
+    "unlim-M06-q078": {
+      "conceptSummary": "Rationalize the $0/0$ radical numerator using $(u - v)(u + v) = u^2 - v^2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Rationalize the numerator",
+          "bodyLatex": "$\\dfrac{(16 + 7x) - (16 - x)}{x\\left(\\sqrt{16 + 7x} + \\sqrt{16 - x}\\right)} = \\dfrac{8}{\\sqrt{16 + 7x} + \\sqrt{16 - x}}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Substitute $x = 0$",
+          "bodyLatex": "Limit $= \\dfrac{8}{4 + 4} = 1$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: limit = (p+q)/(2*sqrt(A)) = 1."
+      }
+    },
+    "unlim-M06-q079": {
+      "conceptSummary": "Rationalize the $0/0$ radical numerator using $(u - v)(u + v) = u^2 - v^2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Rationalize the numerator",
+          "bodyLatex": "$\\dfrac{(16 + 2x) - (16 - 3x)}{x\\left(\\sqrt{16 + 2x} + \\sqrt{16 - 3x}\\right)} = \\dfrac{5}{\\sqrt{16 + 2x} + \\sqrt{16 - 3x}}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Substitute $x = 0$",
+          "bodyLatex": "Limit $= \\dfrac{5}{4 + 4} = \\frac{5}{8}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: limit = (p+q)/(2*sqrt(A)) = 5/8."
+      }
+    },
+    "unlim-M06-q080": {
+      "conceptSummary": "Rationalize the $0/0$ radical numerator using $(u - v)(u + v) = u^2 - v^2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Rationalize the numerator",
+          "bodyLatex": "$\\dfrac{(4 + 5x) - (4 - 4x)}{x\\left(\\sqrt{4 + 5x} + \\sqrt{4 - 4x}\\right)} = \\dfrac{9}{\\sqrt{4 + 5x} + \\sqrt{4 - 4x}}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Substitute $x = 0$",
+          "bodyLatex": "Limit $= \\dfrac{9}{2 + 2} = \\frac{9}{4}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: limit = (p+q)/(2*sqrt(A)) = 9/4."
+      }
+    },
+    "unlim-M06-q081": {
+      "conceptSummary": "Using the standard limit $\\lim_{x\\to a}\\dfrac{x^k - a^k}{x - a} = k a^{k-1}$, the ratio gives $\\dfrac{n}{m} a^{n-m}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Divide top and bottom by $(x - 2)$",
+          "bodyLatex": "$\\dfrac{\\lim_{x\\to 2}(x^{5}-2^{5})/(x-2)}{\\lim_{x\\to 2}(x^{2}-2^{2})/(x-2)} = \\dfrac{5\\cdot 2^{4}}{2\\cdot 2^{1}}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Simplify",
+          "bodyLatex": "$\\dfrac{5}{2}\\cdot 2^{3} = 20$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: limit = (n/m)*a^(n-m) = 20."
+      }
+    },
+    "unlim-M06-q082": {
+      "conceptSummary": "Using the standard limit $\\lim_{x\\to a}\\dfrac{x^k - a^k}{x - a} = k a^{k-1}$, the ratio gives $\\dfrac{n}{m} a^{n-m}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Divide top and bottom by $(x - 2)$",
+          "bodyLatex": "$\\dfrac{\\lim_{x\\to 2}(x^{6}-2^{6})/(x-2)}{\\lim_{x\\to 2}(x^{3}-2^{3})/(x-2)} = \\dfrac{6\\cdot 2^{5}}{3\\cdot 2^{2}}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Simplify",
+          "bodyLatex": "$\\dfrac{6}{3}\\cdot 2^{3} = 16$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: limit = (n/m)*a^(n-m) = 16."
+      }
+    },
+    "unlim-M06-q083": {
+      "conceptSummary": "Using the standard limit $\\lim_{x\\to a}\\dfrac{x^k - a^k}{x - a} = k a^{k-1}$, the ratio gives $\\dfrac{n}{m} a^{n-m}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Divide top and bottom by $(x - 4)$",
+          "bodyLatex": "$\\dfrac{\\lim_{x\\to 4}(x^{6}-4^{6})/(x-4)}{\\lim_{x\\to 4}(x^{4}-4^{4})/(x-4)} = \\dfrac{6\\cdot 4^{5}}{4\\cdot 4^{3}}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Simplify",
+          "bodyLatex": "$\\dfrac{6}{4}\\cdot 4^{2} = 24$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: limit = (n/m)*a^(n-m) = 24."
+      }
+    },
+    "unlim-M06-q084": {
+      "conceptSummary": "Using the standard limit $\\lim_{x\\to a}\\dfrac{x^k - a^k}{x - a} = k a^{k-1}$, the ratio gives $\\dfrac{n}{m} a^{n-m}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Divide top and bottom by $(x - 3)$",
+          "bodyLatex": "$\\dfrac{\\lim_{x\\to 3}(x^{5}-3^{5})/(x-3)}{\\lim_{x\\to 3}(x^{2}-3^{2})/(x-3)} = \\dfrac{5\\cdot 3^{4}}{2\\cdot 3^{1}}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Simplify",
+          "bodyLatex": "$\\dfrac{5}{2}\\cdot 3^{3} = \\frac{135}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: limit = (n/m)*a^(n-m) = 135/2."
+      }
+    },
+    "unlim-M06-q085": {
+      "conceptSummary": "Use the standard limits $\\lim_{u\\to 0}\\dfrac{\\sin u}{u} = 1$ and $\\lim_{u\\to 0}\\dfrac{\\tan u}{u} = 1$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Split and scale arguments",
+          "bodyLatex": "$\\dfrac{2}{4}\\cdot\\dfrac{\\sin(2x)}{2x} + \\dfrac{4}{4}\\cdot\\dfrac{\\tan(4x)}{4x}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Take the limit as $x \\to 0$",
+          "bodyLatex": "$\\dfrac{2}{4}(1) + \\dfrac{4}{4}(1) = \\frac{3}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: limit = (a+b)/c = 3/2."
+      }
+    },
+    "unlim-M06-q086": {
+      "conceptSummary": "Use the standard limits $\\lim_{u\\to 0}\\dfrac{\\sin u}{u} = 1$ and $\\lim_{u\\to 0}\\dfrac{\\tan u}{u} = 1$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Split and scale arguments",
+          "bodyLatex": "$\\dfrac{7}{4}\\cdot\\dfrac{\\sin(7x)}{7x} + \\dfrac{4}{4}\\cdot\\dfrac{\\tan(4x)}{4x}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Take the limit as $x \\to 0$",
+          "bodyLatex": "$\\dfrac{7}{4}(1) + \\dfrac{4}{4}(1) = \\frac{11}{4}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: limit = (a+b)/c = 11/4."
+      }
+    },
+    "unlim-M06-q087": {
+      "conceptSummary": "Use the standard limits $\\lim_{u\\to 0}\\dfrac{\\sin u}{u} = 1$ and $\\lim_{u\\to 0}\\dfrac{\\tan u}{u} = 1$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Split and scale arguments",
+          "bodyLatex": "$\\dfrac{3}{5}\\cdot\\dfrac{\\sin(3x)}{3x} + \\dfrac{6}{5}\\cdot\\dfrac{\\tan(6x)}{6x}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Take the limit as $x \\to 0$",
+          "bodyLatex": "$\\dfrac{3}{5}(1) + \\dfrac{6}{5}(1) = \\frac{9}{5}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: limit = (a+b)/c = 9/5."
+      }
+    },
+    "unlim-M06-q088": {
+      "conceptSummary": "Use the standard limits $\\lim_{u\\to 0}\\dfrac{\\sin u}{u} = 1$ and $\\lim_{u\\to 0}\\dfrac{\\tan u}{u} = 1$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Split and scale arguments",
+          "bodyLatex": "$\\dfrac{2}{3}\\cdot\\dfrac{\\sin(2x)}{2x} + \\dfrac{6}{3}\\cdot\\dfrac{\\tan(6x)}{6x}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Take the limit as $x \\to 0$",
+          "bodyLatex": "$\\dfrac{2}{3}(1) + \\dfrac{6}{3}(1) = \\frac{8}{3}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: limit = (a+b)/c = 8/3."
+      }
+    },
+    "unlim-M06-q089": {
+      "conceptSummary": "Substitute $\\cos^2 u = 1 - \\sin^2 u$ and apply $\\sin(n\\pi - \\theta) = (-1)^{n-1}\\sin\\theta$ with $\\lim_{\\theta\\to 0}\\frac{\\sin\\theta}{\\theta} = 1$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Rewrite using $\\cos^2 u = 1 - \\sin^2 u$",
+          "bodyLatex": "$\\sin\\!\\left(5\\pi(1 - \\sin^2(3x))\\right) = \\sin\\!\\left(5\\pi\\sin^2(3x)\\right)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Apply standard sine limit",
+          "bodyLatex": "As $x\\to 0$, $\\sin(3x) \\sim 3x$, so the ratio tends to $\\dfrac{5\\pi\\cdot 3^2}{6} = \\frac{15 \\cdot \\pi}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: limit = (-1)^(n-1)*n*a^2*pi/b = 15*pi/2."
+      }
+    },
+    "unlim-M06-q090": {
+      "conceptSummary": "Substitute $\\cos^2 u = 1 - \\sin^2 u$ and apply $\\sin(n\\pi - \\theta) = (-1)^{n-1}\\sin\\theta$ with $\\lim_{\\theta\\to 0}\\frac{\\sin\\theta}{\\theta} = 1$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Rewrite using $\\cos^2 u = 1 - \\sin^2 u$",
+          "bodyLatex": "$\\sin\\!\\left(\\pi(1 - \\sin^2(3x))\\right) = \\sin\\!\\left(\\pi\\sin^2(3x)\\right)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Apply standard sine limit",
+          "bodyLatex": "As $x\\to 0$, $\\sin(3x) \\sim 3x$, so the ratio tends to $\\dfrac{\\pi\\cdot 3^2}{4} = \\frac{9 \\cdot \\pi}{4}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: limit = (-1)^(n-1)*n*a^2*pi/b = 9*pi/4."
+      }
+    },
+    "unlim-M06-q091": {
+      "conceptSummary": "Substitute $\\cos^2 u = 1 - \\sin^2 u$ and apply $\\sin(n\\pi - \\theta) = (-1)^{n-1}\\sin\\theta$ with $\\lim_{\\theta\\to 0}\\frac{\\sin\\theta}{\\theta} = 1$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Rewrite using $\\cos^2 u = 1 - \\sin^2 u$",
+          "bodyLatex": "$\\sin\\!\\left(2\\pi(1 - \\sin^2(2x))\\right) = -\\sin\\!\\left(2\\pi\\sin^2(2x)\\right)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Apply standard sine limit",
+          "bodyLatex": "As $x\\to 0$, $\\sin(2x) \\sim 2x$, so the ratio tends to $-2\\pi\\cdot 2^2 = - 8 \\cdot \\pi$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: limit = (-1)^(n-1)*n*a^2*pi/b = -8*pi."
+      }
+    },
+    "unlim-M06-q092": {
+      "conceptSummary": "Substitute $\\cos^2 u = 1 - \\sin^2 u$ and apply $\\sin(n\\pi - \\theta) = (-1)^{n-1}\\sin\\theta$ with $\\lim_{\\theta\\to 0}\\frac{\\sin\\theta}{\\theta} = 1$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Rewrite using $\\cos^2 u = 1 - \\sin^2 u$",
+          "bodyLatex": "$\\sin\\!\\left(5\\pi(1 - \\sin^2(3x))\\right) = \\sin\\!\\left(5\\pi\\sin^2(3x)\\right)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Apply standard sine limit",
+          "bodyLatex": "As $x\\to 0$, $\\sin(3x) \\sim 3x$, so the ratio tends to $\\dfrac{5\\pi\\cdot 3^2}{3} = 15 \\cdot \\pi$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: limit = (-1)^(n-1)*n*a^2*pi/b = 15*pi."
+      }
+    },
+    "unlim-M06-q093": {
+      "conceptSummary": "Apply $\\lim_{x\\to 0}\\dfrac{e^{kx}-1}{x} = k$ and $\\lim_{x\\to 0}\\dfrac{\\ln(1+cx)}{x} = c$ (or L'Hospital's rule).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Divide numerator and denominator by $x$",
+          "bodyLatex": "$\\dfrac{(e^{4x} - 1)/x - (e^{x} - 1)/x}{\\ln(1 + 5x)/x}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate the limit",
+          "bodyLatex": "$\\dfrac{4 - 1}{5} = \\frac{3}{5}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: limit = (a-b)/c = 3/5."
+      }
+    },
+    "unlim-M06-q094": {
+      "conceptSummary": "Apply $\\lim_{x\\to 0}\\dfrac{e^{kx}-1}{x} = k$ and $\\lim_{x\\to 0}\\dfrac{\\ln(1+cx)}{x} = c$ (or L'Hospital's rule).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Divide numerator and denominator by $x$",
+          "bodyLatex": "$\\dfrac{(e^{5x} - 1)/x - (e^{-4x} - 1)/x}{\\ln(1 + 2x)/x}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate the limit",
+          "bodyLatex": "$\\dfrac{5 - (-4)}{2} = \\frac{9}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: limit = (a-b)/c = 9/2."
+      }
+    },
+    "unlim-M06-q095": {
+      "conceptSummary": "Apply $\\lim_{x\\to 0}\\dfrac{e^{kx}-1}{x} = k$ and $\\lim_{x\\to 0}\\dfrac{\\ln(1+cx)}{x} = c$ (or L'Hospital's rule).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Divide numerator and denominator by $x$",
+          "bodyLatex": "$\\dfrac{(e^{6x} - 1)/x - (e^{-2x} - 1)/x}{\\ln(1 + 2x)/x}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate the limit",
+          "bodyLatex": "$\\dfrac{6 - (-2)}{2} = 4$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: limit = (a-b)/c = 4."
+      }
+    },
+    "unlim-M06-q096": {
+      "conceptSummary": "Apply $\\lim_{x\\to 0}\\dfrac{e^{kx}-1}{x} = k$ and $\\lim_{x\\to 0}\\dfrac{\\ln(1+cx)}{x} = c$ (or L'Hospital's rule).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Divide numerator and denominator by $x$",
+          "bodyLatex": "$\\dfrac{(e^{3x} - 1)/x - (e^{-3x} - 1)/x}{\\ln(1 + 3x)/x}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate the limit",
+          "bodyLatex": "$\\dfrac{3 - (-3)}{3} = 2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: limit = (a-b)/c = 2."
+      }
+    },
+    "unlim-M06-q097": {
+      "conceptSummary": "For a $1^\\infty$ form $\\lim u(x)^{v(x)} = e^k$, compute $k = \\lim v(x)\\,[u(x) - 1]$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute $u(x) - 1$",
+          "bodyLatex": "$\\dfrac{1 + 2x}{1 - 2x} - 1 = \\dfrac{(2 + 2)x}{1 - 2x} = \\dfrac{4x}{1 - 2x}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Multiply by exponent and take limit",
+          "bodyLatex": "$k = \\lim_{x\\to 0} \\dfrac{2}{x}\\cdot\\dfrac{4x}{1 - 2x} = 2\\cdot 4 = 8$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: log-limit k = c*(a+b) = 8."
+      }
+    },
+    "unlim-M06-q098": {
+      "conceptSummary": "For a $1^\\infty$ form $\\lim u(x)^{v(x)} = e^k$, compute $k = \\lim v(x)\\,[u(x) - 1]$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute $u(x) - 1$",
+          "bodyLatex": "$\\dfrac{1 + 2x}{1 - x} - 1 = \\dfrac{(2 + 1)x}{1 - x} = \\dfrac{3x}{1 - x}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Multiply by exponent and take limit",
+          "bodyLatex": "$k = \\lim_{x\\to 0} \\dfrac{2}{x}\\cdot\\dfrac{3x}{1 - x} = 2\\cdot 3 = 6$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: log-limit k = c*(a+b) = 6."
+      }
+    },
+    "unlim-M06-q099": {
+      "conceptSummary": "For a $1^\\infty$ form $\\lim u(x)^{v(x)} = e^k$, compute $k = \\lim v(x)\\,[u(x) - 1]$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute $u(x) - 1$",
+          "bodyLatex": "$\\dfrac{1 + 3x}{1 - 5x} - 1 = \\dfrac{(3 + 5)x}{1 - 5x} = \\dfrac{8x}{1 - 5x}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Multiply by exponent and take limit",
+          "bodyLatex": "$k = \\lim_{x\\to 0} \\dfrac{4}{x}\\cdot\\dfrac{8x}{1 - 5x} = 4\\cdot 8 = 32$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: log-limit k = c*(a+b) = 32."
+      }
+    },
+    "unlim-M06-q100": {
+      "conceptSummary": "For a $1^\\infty$ form $\\lim u(x)^{v(x)} = e^k$, compute $k = \\lim v(x)\\,[u(x) - 1]$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute $u(x) - 1$",
+          "bodyLatex": "$\\dfrac{1 + 4x}{1 - x} - 1 = \\dfrac{(4 + 1)x}{1 - x} = \\dfrac{5x}{1 - x}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Multiply by exponent and take limit",
+          "bodyLatex": "$k = \\lim_{x\\to 0} \\dfrac{4}{x}\\cdot\\dfrac{5x}{1 - x} = 4\\cdot 5 = 20$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: log-limit k = c*(a+b) = 20."
+      }
+    },
+    "unlim-M06-q101": {
+      "conceptSummary": "For the $1^\\infty$ form $\\lim u(x)^{v(x)} = e^k$, evaluate $k = \\lim_{x\\to 0} v(x)\\,[u(x) - 1]$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply $1^\\infty$ collapse",
+          "bodyLatex": "$k = \\lim_{x\\to 0} \\left(\\dfrac{e^{4x} - 1}{x} + 2\\cdot \\dfrac{\\sin(2x)}{x}\\right)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate standard limits",
+          "bodyLatex": "$k = 4 + 2\\cdot 2 = 8$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: log-limit k = d*(a + b*c) = 8."
+      }
+    },
+    "unlim-M06-q102": {
+      "conceptSummary": "For the $1^\\infty$ form $\\lim u(x)^{v(x)} = e^k$, evaluate $k = \\lim_{x\\to 0} v(x)\\,[u(x) - 1]$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply $1^\\infty$ collapse",
+          "bodyLatex": "$k = \\lim_{x\\to 0} \\left(\\dfrac{e^{3x} - 1}{x} + \\dfrac{\\sin(x)}{x}\\right)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate standard limits",
+          "bodyLatex": "$k = 3 + 1 = 4$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: log-limit k = d*(a + b*c) = 4."
+      }
+    },
+    "unlim-M06-q103": {
+      "conceptSummary": "For the $1^\\infty$ form $\\lim u(x)^{v(x)} = e^k$, evaluate $k = \\lim_{x\\to 0} v(x)\\,[u(x) - 1]$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply $1^\\infty$ collapse",
+          "bodyLatex": "$k = \\lim_{x\\to 0} 2\\left(\\dfrac{e^{4x} - 1}{x} + \\dfrac{\\sin(3x)}{x}\\right)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate standard limits",
+          "bodyLatex": "$k = 2(4 + 3) = 14$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: log-limit k = d*(a + b*c) = 14."
+      }
+    },
+    "unlim-M06-q104": {
+      "conceptSummary": "For the $1^\\infty$ form $\\lim u(x)^{v(x)} = e^k$, evaluate $k = \\lim_{x\\to 0} v(x)\\,[u(x) - 1]$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply $1^\\infty$ collapse",
+          "bodyLatex": "$k = \\lim_{x\\to 0} 2\\left(\\dfrac{e^{4x} - 1}{x} + 3\\cdot \\dfrac{\\sin(2x)}{x}\\right)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate standard limits",
+          "bodyLatex": "$k = 2(4 + 3\\cdot 2) = 20$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: log-limit k = d*(a + b*c) = 20."
+      }
+    },
+    "unlim-M06-q105": {
+      "conceptSummary": "Expand both numerator and denominator to order $x^3$ (or apply L'Hospital's rule three times): $\\ln(\\cos u) = -\\tfrac{u^2}{2} + O(u^4)$ and $e^{-\\sin u} - 1 + \\ln(1+u) = \\tfrac{u^3}{3} + O(u^4)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Leading term of the numerator",
+          "bodyLatex": "$\\ln(\\cos 2x) = -\\dfrac{2^2 x^2}{2} + O(x^4)$, so $4x\\ln(\\cos 2x) = -8 x^3 + O(x^5)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Leading term of the denominator",
+          "bodyLatex": "Setting $u = x$: $e^{-\\sin u} - 1 = -u + \\tfrac{u^2}{2} + O(u^4)$ and $\\ln(1+u) = u - \\tfrac{u^2}{2} + \\tfrac{u^3}{3} + O(u^4)$. Their sum is $\\tfrac{u^3}{3} + O(u^4) = \\frac{1}{3} x^3 + O(x^4)$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Ratio of $x^3$ coefficients",
+          "bodyLatex": "Limit $= \\dfrac{-8}{\\frac{1}{3}} = -24$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: limit = -3*a*b^2/(2*c^3) = -24."
+      }
+    },
+    "unlim-M06-q106": {
+      "conceptSummary": "Expand both numerator and denominator to order $x^3$ (or apply L'Hospital's rule three times): $\\ln(\\cos u) = -\\tfrac{u^2}{2} + O(u^4)$ and $e^{-\\sin u} - 1 + \\ln(1+u) = \\tfrac{u^3}{3} + O(u^4)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Leading term of the numerator",
+          "bodyLatex": "$\\ln(\\cos 4x) = -\\dfrac{4^2 x^2}{2} + O(x^4)$, so $3x\\ln(\\cos 4x) = -24 x^3 + O(x^5)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Leading term of the denominator",
+          "bodyLatex": "Setting $u = x$: $e^{-\\sin u} - 1 = -u + \\tfrac{u^2}{2} + O(u^4)$ and $\\ln(1+u) = u - \\tfrac{u^2}{2} + \\tfrac{u^3}{3} + O(u^4)$. Their sum is $\\tfrac{u^3}{3} + O(u^4) = \\frac{1}{3} x^3 + O(x^4)$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Ratio of $x^3$ coefficients",
+          "bodyLatex": "Limit $= \\dfrac{-24}{\\frac{1}{3}} = -72$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: limit = -3*a*b^2/(2*c^3) = -72."
+      }
+    },
+    "unlim-M06-q107": {
+      "conceptSummary": "Expand both numerator and denominator to order $x^3$ (or apply L'Hospital's rule three times): $\\ln(\\cos u) = -\\tfrac{u^2}{2} + O(u^4)$ and $e^{-\\sin u} - 1 + \\ln(1+u) = \\tfrac{u^3}{3} + O(u^4)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Leading term of the numerator",
+          "bodyLatex": "$\\ln(\\cos 3x) = -\\dfrac{3^2 x^2}{2} + O(x^4)$, so $4x\\ln(\\cos 3x) = -18 x^3 + O(x^5)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Leading term of the denominator",
+          "bodyLatex": "Setting $u = x$: $e^{-\\sin u} - 1 = -u + \\tfrac{u^2}{2} + O(u^4)$ and $\\ln(1+u) = u - \\tfrac{u^2}{2} + \\tfrac{u^3}{3} + O(u^4)$. Their sum is $\\tfrac{u^3}{3} + O(u^4) = \\frac{1}{3} x^3 + O(x^4)$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Ratio of $x^3$ coefficients",
+          "bodyLatex": "Limit $= \\dfrac{-18}{\\frac{1}{3}} = -54$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: limit = -3*a*b^2/(2*c^3) = -54."
+      }
+    },
+    "unlim-M06-q108": {
+      "conceptSummary": "Expand both numerator and denominator to order $x^3$ (or apply L'Hospital's rule three times): $\\ln(\\cos u) = -\\tfrac{u^2}{2} + O(u^4)$ and $e^{-\\sin u} - 1 + \\ln(1+u) = \\tfrac{u^3}{3} + O(u^4)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Leading term of the numerator",
+          "bodyLatex": "$\\ln(\\cos 3x) = -\\dfrac{3^2 x^2}{2} + O(x^4)$, so $2x\\ln(\\cos 3x) = -9 x^3 + O(x^5)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Leading term of the denominator",
+          "bodyLatex": "Setting $u = 2x$: $e^{-\\sin u} - 1 = -u + \\tfrac{u^2}{2} + O(u^4)$ and $\\ln(1+u) = u - \\tfrac{u^2}{2} + \\tfrac{u^3}{3} + O(u^4)$. Their sum is $\\tfrac{u^3}{3} + O(u^4) = \\frac{8}{3} x^3 + O(x^4)$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Ratio of $x^3$ coefficients",
+          "bodyLatex": "Limit $= \\dfrac{-9}{\\frac{8}{3}} = - \\frac{27}{8}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: limit = -3*a*b^2/(2*c^3) = -27/8."
+      }
+    },
+    "unlim-M06-q109": {
+      "conceptSummary": "For a finite limit over $x^3$, eliminate the $x$-term in the numerator and match the $x^3$-term coefficient using $\\sin u = u - \\tfrac{u^3}{6} + O(u^5)$ (or L'Hospital's rule).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Expand $\\sin(3x)$ to order $x^3$",
+          "bodyLatex": "$a\\sin(3x) - bx + 19x^{3} = (3a - b)x + \\left(19 - \\dfrac{27a}{6}\\right)x^3 + O(x^5)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve for $a$ and $b$",
+          "bodyLatex": "Setting $19 - \\dfrac{27a}{6} = 1$ gives $a = 4$, and $3a - b = 0$ gives $b = 12$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Add $a + b$",
+          "bodyLatex": "$a + b = 4 + 12 = 16$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: a=4, b=12, a+b=16."
+      }
+    },
+    "unlim-M06-q110": {
+      "conceptSummary": "For a finite limit over $x^3$, eliminate the $x$-term in the numerator and match the $x^3$-term coefficient using $\\sin u = u - \\tfrac{u^3}{6} + O(u^5)$ (or L'Hospital's rule).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Expand $\\sin(x)$ to order $x^3$",
+          "bodyLatex": "$a\\sin(x) - bx + 3x^{3} = (a - b)x + \\left(3 - \\dfrac{a}{6}\\right)x^3 + O(x^5)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve for $a$ and $b$",
+          "bodyLatex": "Setting $3 - \\dfrac{a}{6} = 2$ gives $a = 6$, and $a - b = 0$ gives $b = 6$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Add $a + b$",
+          "bodyLatex": "$a + b = 6 + 6 = 12$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: a=6, b=6, a+b=12."
+      }
+    },
+    "unlim-M06-q111": {
+      "conceptSummary": "For a finite limit over $x^3$, eliminate the $x$-term in the numerator and match the $x^3$-term coefficient using $\\sin u = u - \\tfrac{u^3}{6} + O(u^5)$ (or L'Hospital's rule).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Expand $\\sin(x)$ to order $x^3$",
+          "bodyLatex": "$a\\sin(x) - bx + 6x^{3} = (a - b)x + \\left(6 - \\dfrac{a}{6}\\right)x^3 + O(x^5)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve for $a$ and $b$",
+          "bodyLatex": "Setting $6 - \\dfrac{a}{6} = 4$ gives $a = 12$, and $a - b = 0$ gives $b = 12$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Add $a + b$",
+          "bodyLatex": "$a + b = 12 + 12 = 24$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: a=12, b=12, a+b=24."
+      }
+    },
+    "unlim-M06-q112": {
+      "conceptSummary": "For a finite limit over $x^3$, eliminate the $x$-term in the numerator and match the $x^3$-term coefficient using $\\sin u = u - \\tfrac{u^3}{6} + O(u^5)$ (or L'Hospital's rule).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Expand $\\sin(x)$ to order $x^3$",
+          "bodyLatex": "$a\\sin(x) - bx + 4x^{3} = (a - b)x + \\left(4 - \\dfrac{a}{6}\\right)x^3 + O(x^5)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve for $a$ and $b$",
+          "bodyLatex": "Setting $4 - \\dfrac{a}{6} = 1$ gives $a = 18$, and $a - b = 0$ gives $b = 18$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Add $a + b$",
+          "bodyLatex": "$a + b = 18 + 18 = 36$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: a=18, b=18, a+b=36."
+      }
+    },
+    "unlim-M06-q113": {
+      "conceptSummary": "Divide numerator and denominator by $(x - a)$ and apply the derivative definition and chain rule to $g(x)=\\sqrt{f(x)}$ and $h(x)=\\sqrt{\\phi(x)}$ at $x = a$ (valid from point differentiability alone since $f(a)>0$, $\\phi(a)>0$, $\\phi'(a)\\neq 0$).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Rewrite as a ratio of difference quotients",
+          "bodyLatex": "Set $g(x)=\\sqrt{f(x)}$ ($g(a)=2$) and $h(x)=\\sqrt{\\phi(x)}$ ($h(a)=7$). Dividing top and bottom by $(x-a)$ gives $\\dfrac{(g(x)-g(a))/(x-a)}{(h(x)-h(a))/(x-a)} \\to \\dfrac{g'(a)}{h'(a)} = \\dfrac{f'(a)/(2\\cdot 2)}{\\phi'(a)/(2\\cdot 7)} = \\dfrac{f'(a)}{\\phi'(a)}\\cdot\\dfrac{7}{2}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Substitute given values",
+          "bodyLatex": "$3\\cdot\\dfrac{7}{2} = \\frac{21}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: g'(a)/h'(a) = k*sqrt(phi(a))/sqrt(f(a)) = 3*7/2 = 21/2."
+      }
+    },
+    "unlim-M06-q114": {
+      "conceptSummary": "Divide numerator and denominator by $(x - a)$ and apply the derivative definition and chain rule to $g(x)=\\sqrt{f(x)}$ and $h(x)=\\sqrt{\\phi(x)}$ at $x = a$ (valid from point differentiability alone since $f(a)>0$, $\\phi(a)>0$, $\\phi'(a)\\neq 0$).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Rewrite as a ratio of difference quotients",
+          "bodyLatex": "Set $g(x)=\\sqrt{f(x)}$ ($g(a)=6$) and $h(x)=\\sqrt{\\phi(x)}$ ($h(a)=3$). Dividing top and bottom by $(x-a)$ gives $\\dfrac{(g(x)-g(a))/(x-a)}{(h(x)-h(a))/(x-a)} \\to \\dfrac{g'(a)}{h'(a)} = \\dfrac{f'(a)/(2\\cdot 6)}{\\phi'(a)/(2\\cdot 3)} = \\dfrac{f'(a)}{\\phi'(a)}\\cdot\\dfrac{3}{6}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Substitute given values",
+          "bodyLatex": "$4\\cdot\\dfrac{3}{6} = 2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: g'(a)/h'(a) = k*sqrt(phi(a))/sqrt(f(a)) = 4*3/6 = 2."
+      }
+    },
+    "unlim-M06-q115": {
+      "conceptSummary": "Divide numerator and denominator by $(x - a)$ and apply the derivative definition and chain rule to $g(x)=\\sqrt{f(x)}$ and $h(x)=\\sqrt{\\phi(x)}$ at $x = a$ (valid from point differentiability alone since $f(a)>0$, $\\phi(a)>0$, $\\phi'(a)\\neq 0$).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Rewrite as a ratio of difference quotients",
+          "bodyLatex": "Set $g(x)=\\sqrt{f(x)}$ ($g(a)=5$) and $h(x)=\\sqrt{\\phi(x)}$ ($h(a)=2$). Dividing top and bottom by $(x-a)$ gives $\\dfrac{(g(x)-g(a))/(x-a)}{(h(x)-h(a))/(x-a)} \\to \\dfrac{g'(a)}{h'(a)} = \\dfrac{f'(a)/(2\\cdot 5)}{\\phi'(a)/(2\\cdot 2)} = \\dfrac{f'(a)}{\\phi'(a)}\\cdot\\dfrac{2}{5}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Substitute given values",
+          "bodyLatex": "$2\\cdot\\dfrac{2}{5} = \\frac{4}{5}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: g'(a)/h'(a) = k*sqrt(phi(a))/sqrt(f(a)) = 2*2/5 = 4/5."
+      }
+    },
+    "unlim-M06-q116": {
+      "conceptSummary": "Divide numerator and denominator by $(x - a)$ and apply the derivative definition and chain rule to $g(x)=\\sqrt{f(x)}$ and $h(x)=\\sqrt{\\phi(x)}$ at $x = a$ (valid from point differentiability alone since $f(a)>0$, $\\phi(a)>0$, $\\phi'(a)\\neq 0$).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Rewrite as a ratio of difference quotients",
+          "bodyLatex": "Set $g(x)=\\sqrt{f(x)}$ ($g(a)=6$) and $h(x)=\\sqrt{\\phi(x)}$ ($h(a)=2$). Dividing top and bottom by $(x-a)$ gives $\\dfrac{(g(x)-g(a))/(x-a)}{(h(x)-h(a))/(x-a)} \\to \\dfrac{g'(a)}{h'(a)} = \\dfrac{f'(a)/(2\\cdot 6)}{\\phi'(a)/(2\\cdot 2)} = \\dfrac{f'(a)}{\\phi'(a)}\\cdot\\dfrac{2}{6}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Substitute given values",
+          "bodyLatex": "$6\\cdot\\dfrac{2}{6} = 2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: g'(a)/h'(a) = k*sqrt(phi(a))/sqrt(f(a)) = 6*2/6 = 2."
+      }
+    },
+    "unlim-M06-q117": {
+      "conceptSummary": "To evaluate $\\lim_{x\\to 0} g(f(x))$, check whether $f(x)$ actually equals $L = \\lim_{x\\to 0} f(x)$ on a deleted neighbourhood of $0$. If $f(x) \\neq L$, take $\\lim_{u\\to L} g(u)$, not $g(L)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Find the punctured behaviour of $f(x)$ near $0$",
+          "bodyLatex": "For $0 < |x| < \\pi$, $\\sin x \\neq 0$, so $f(x) = 3 + \\sin x \\neq 3$ and $\\lim_{x\\to 0} f(x) = 3$ (ignoring $f(0) = 5$)."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate the outer limit as $u \\to 3$",
+          "bodyLatex": "Since $u = f(x) \\neq 3$ near $0$, use the $x \\neq 3$ branch of $g$: $\\lim_{u\\to 3} (5u^{2} + 4) = 5\\cdot 3^2 + 4 = 49$ (note $g(3) = 54$ is irrelevant to the limit)."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: p*c^2 + q = 49."
+      }
+    },
+    "unlim-M06-q118": {
+      "conceptSummary": "To evaluate $\\lim_{x\\to 0} g(f(x))$, check whether $f(x)$ actually equals $L = \\lim_{x\\to 0} f(x)$ on a deleted neighbourhood of $0$. If $f(x) \\neq L$, take $\\lim_{u\\to L} g(u)$, not $g(L)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Find the punctured behaviour of $f(x)$ near $0$",
+          "bodyLatex": "For $0 < |x| < \\pi$, $\\sin x \\neq 0$, so $f(x) = 3 + \\sin x \\neq 3$ and $\\lim_{x\\to 0} f(x) = 3$ (ignoring $f(0) = 5$)."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate the outer limit as $u \\to 3$",
+          "bodyLatex": "Since $u = f(x) \\neq 3$ near $0$, use the $x \\neq 3$ branch of $g$: $\\lim_{u\\to 3} (4u^{2} - 5) = 4\\cdot 3^2 - 5 = 31$ (note $g(3) = 36$ is irrelevant to the limit)."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: p*c^2 + q = 31."
+      }
+    },
+    "unlim-M06-q119": {
+      "conceptSummary": "To evaluate $\\lim_{x\\to 0} g(f(x))$, check whether $f(x)$ actually equals $L = \\lim_{x\\to 0} f(x)$ on a deleted neighbourhood of $0$. If $f(x) \\neq L$, take $\\lim_{u\\to L} g(u)$, not $g(L)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Find the punctured behaviour of $f(x)$ near $0$",
+          "bodyLatex": "For $0 < |x| < \\pi$, $\\sin x \\neq 0$, so $f(x) = -3 + \\sin x \\neq -3$ and $\\lim_{x\\to 0} f(x) = -3$ (ignoring $f(0) = -1$)."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate the outer limit as $u \\to -3$",
+          "bodyLatex": "Since $u = f(x) \\neq -3$ near $0$, use the $x \\neq -3$ branch of $g$: $\\lim_{u\\to -3} (4u^{2} - 1) = 4\\cdot (-3)^2 - 1 = 35$ (note $g(-3) = 40$ is irrelevant to the limit)."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: p*c^2 + q = 35."
+      }
+    },
+    "unlim-M06-q120": {
+      "conceptSummary": "To evaluate $\\lim_{x\\to 0} g(f(x))$, check whether $f(x)$ actually equals $L = \\lim_{x\\to 0} f(x)$ on a deleted neighbourhood of $0$. If $f(x) \\neq L$, take $\\lim_{u\\to L} g(u)$, not $g(L)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Find the punctured behaviour of $f(x)$ near $0$",
+          "bodyLatex": "For $0 < |x| < \\pi$, $\\sin x \\neq 0$, so $f(x) = 1 + \\sin x \\neq 1$ and $\\lim_{x\\to 0} f(x) = 1$ (ignoring $f(0) = 3$)."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate the outer limit as $u \\to 1$",
+          "bodyLatex": "Since $u = f(x) \\neq 1$ near $0$, use the $x \\neq 1$ branch of $g$: $\\lim_{u\\to 1} (5u^{2} - 1) = 5\\cdot 1^2 - 1 = 4$ (note $g(1) = 9$ is irrelevant to the limit)."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: p*c^2 + q = 4."
+      }
+    },
+    "unlim-M06-q121": {
+      "conceptSummary": "As $n\\to\\infty$, $x^{2n} \\to 0$ for $|x|<1$, equals $1$ for $|x|=1$, and diverges to $\\infty$ for $|x|>1$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Evaluate each regime",
+          "bodyLatex": "For $|x| > 1$ ($x=2$): divide by $x^{2n}$ to get $f(2) = 5$. At $x = 1$: $f(1) = \\dfrac{5 - 1}{1 + 2} = \\frac{4}{3}$. For $|x| < 1$ ($x=\\tfrac{1}{2}$): $x^{2n}\\to 0$, so $f\\!\\left(\\tfrac{1}{2}\\right) = - \\frac{1}{2}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Sum the three values",
+          "bodyLatex": "$5 + \\frac{4}{3} + (- \\frac{1}{2}) = \\frac{35}{6}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: a/c + (a-b)/(c+d) - b/d = 35/6."
+      }
+    },
+    "unlim-M06-q122": {
+      "conceptSummary": "As $n\\to\\infty$, $x^{2n} \\to 0$ for $|x|<1$, equals $1$ for $|x|=1$, and diverges to $\\infty$ for $|x|>1$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Evaluate each regime",
+          "bodyLatex": "For $|x| > 1$ ($x=2$): divide by $x^{2n}$ to get $f(2) = 2$. At $x = 1$: $f(1) = \\dfrac{4 - 2}{2 + 4} = \\frac{1}{3}$. For $|x| < 1$ ($x=\\tfrac{1}{2}$): $x^{2n}\\to 0$, so $f\\!\\left(\\tfrac{1}{2}\\right) = - \\frac{1}{2}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Sum the three values",
+          "bodyLatex": "$2 + \\frac{1}{3} + (- \\frac{1}{2}) = \\frac{11}{6}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: a/c + (a-b)/(c+d) - b/d = 11/6."
+      }
+    },
+    "unlim-M06-q123": {
+      "conceptSummary": "As $n\\to\\infty$, $x^{2n} \\to 0$ for $|x|<1$, equals $1$ for $|x|=1$, and diverges to $\\infty$ for $|x|>1$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Evaluate each regime",
+          "bodyLatex": "For $|x| > 1$ ($x=2$): divide by $x^{2n}$ to get $f(2) = 3$. At $x = 1$: $f(1) = \\dfrac{3 - 2}{1 + 3} = \\frac{1}{4}$. For $|x| < 1$ ($x=\\tfrac{1}{2}$): $x^{2n}\\to 0$, so $f\\!\\left(\\tfrac{1}{2}\\right) = - \\frac{2}{3}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Sum the three values",
+          "bodyLatex": "$3 + \\frac{1}{4} + (- \\frac{2}{3}) = \\frac{31}{12}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: a/c + (a-b)/(c+d) - b/d = 31/12."
+      }
+    },
+    "unlim-M06-q124": {
+      "conceptSummary": "As $n\\to\\infty$, $x^{2n} \\to 0$ for $|x|<1$, equals $1$ for $|x|=1$, and diverges to $\\infty$ for $|x|>1$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Evaluate each regime",
+          "bodyLatex": "For $|x| > 1$ ($x=2$): divide by $x^{2n}$ to get $f(2) = 2$. At $x = 1$: $f(1) = \\dfrac{4 - 5}{2 + 3} = - \\frac{1}{5}$. For $|x| < 1$ ($x=\\tfrac{1}{2}$): $x^{2n}\\to 0$, so $f\\!\\left(\\tfrac{1}{2}\\right) = - \\frac{5}{3}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Sum the three values",
+          "bodyLatex": "$2 + (- \\frac{1}{5}) + (- \\frac{5}{3}) = \\frac{2}{15}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: a/c + (a-b)/(c+d) - b/d = 2/15."
+      }
+    },
+    "unlim-M06-q125": {
+      "conceptSummary": "$\\cos^{2n}(\\pi t)$ equals $1$ whenever $t \\in \\mathbb{Z}$ and tends to $0$ as $n\\to\\infty$ whenever $t \\notin \\mathbb{Z}$ (since $0 \\le \\cos^2(\\pi t) < 1$).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Evaluate at $t = 2$ (integer)",
+          "bodyLatex": "$\\cos(2\\pi) = 1 \\implies \\cos^{2n}(2\\pi) = 1$, so $\\phi(2) = \\dfrac{4 + 7}{1 + 4} = \\frac{11}{5}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate at $t = \\tfrac{1}{3}$ (non-integer)",
+          "bodyLatex": "$\\cos^2(\\pi/3) = \\tfrac{1}{4} < 1 \\implies \\cos^{2n}(\\pi/3) \\to 0$, so $\\phi\\!\\left(\\tfrac{1}{3}\\right) = 4$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Combine",
+          "bodyLatex": "$\\phi(2) + 2\\phi\\!\\left(\\tfrac{1}{3}\\right) = \\frac{11}{5} + 8 = \\frac{51}{5}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (p+q)/(1+r) + 2*p = 51/5."
+      }
+    },
+    "unlim-M06-q126": {
+      "conceptSummary": "$\\cos^{2n}(\\pi t)$ equals $1$ whenever $t \\in \\mathbb{Z}$ and tends to $0$ as $n\\to\\infty$ whenever $t \\notin \\mathbb{Z}$ (since $0 \\le \\cos^2(\\pi t) < 1$).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Evaluate at $t = 2$ (integer)",
+          "bodyLatex": "$\\cos(2\\pi) = 1 \\implies \\cos^{2n}(2\\pi) = 1$, so $\\phi(2) = \\dfrac{2 + 2}{1 + 2} = \\frac{4}{3}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate at $t = \\tfrac{1}{3}$ (non-integer)",
+          "bodyLatex": "$\\cos^2(\\pi/3) = \\tfrac{1}{4} < 1 \\implies \\cos^{2n}(\\pi/3) \\to 0$, so $\\phi\\!\\left(\\tfrac{1}{3}\\right) = 2$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Combine",
+          "bodyLatex": "$\\phi(2) + 2\\phi\\!\\left(\\tfrac{1}{3}\\right) = \\frac{4}{3} + 4 = \\frac{16}{3}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (p+q)/(1+r) + 2*p = 16/3."
+      }
+    },
+    "unlim-M06-q127": {
+      "conceptSummary": "$\\cos^{2n}(\\pi t)$ equals $1$ whenever $t \\in \\mathbb{Z}$ and tends to $0$ as $n\\to\\infty$ whenever $t \\notin \\mathbb{Z}$ (since $0 \\le \\cos^2(\\pi t) < 1$).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Evaluate at $t = 2$ (integer)",
+          "bodyLatex": "$\\cos(2\\pi) = 1 \\implies \\cos^{2n}(2\\pi) = 1$, so $\\phi(2) = \\dfrac{3 + 5}{1 + 5} = \\frac{4}{3}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate at $t = \\tfrac{1}{3}$ (non-integer)",
+          "bodyLatex": "$\\cos^2(\\pi/3) = \\tfrac{1}{4} < 1 \\implies \\cos^{2n}(\\pi/3) \\to 0$, so $\\phi\\!\\left(\\tfrac{1}{3}\\right) = 3$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Combine",
+          "bodyLatex": "$\\phi(2) + 2\\phi\\!\\left(\\tfrac{1}{3}\\right) = \\frac{4}{3} + 6 = \\frac{22}{3}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (p+q)/(1+r) + 2*p = 22/3."
+      }
+    },
+    "unlim-M06-q128": {
+      "conceptSummary": "$\\cos^{2n}(\\pi t)$ equals $1$ whenever $t \\in \\mathbb{Z}$ and tends to $0$ as $n\\to\\infty$ whenever $t \\notin \\mathbb{Z}$ (since $0 \\le \\cos^2(\\pi t) < 1$).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Evaluate at $t = 2$ (integer)",
+          "bodyLatex": "$\\cos(2\\pi) = 1 \\implies \\cos^{2n}(2\\pi) = 1$, so $\\phi(2) = \\dfrac{1 + 6}{1 + 3} = \\frac{7}{4}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate at $t = \\tfrac{1}{3}$ (non-integer)",
+          "bodyLatex": "$\\cos^2(\\pi/3) = \\tfrac{1}{4} < 1 \\implies \\cos^{2n}(\\pi/3) \\to 0$, so $\\phi\\!\\left(\\tfrac{1}{3}\\right) = 1$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Combine",
+          "bodyLatex": "$\\phi(2) + 2\\phi\\!\\left(\\tfrac{1}{3}\\right) = \\frac{7}{4} + 2 = \\frac{15}{4}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (p+q)/(1+r) + 2*p = 15/4."
+      }
+    },
+    "unlim-M06-q129": {
+      "conceptSummary": "Use $u - 1 < \\lfloor u \\rfloor \\le u$ for every term and apply the Squeeze Theorem as $x \\to 0^+$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Bound each floor term",
+          "bodyLatex": "For $r = 1, \\dots, 6$ and $x > 0$: $\\dfrac{2r}{x} - 1 < \\left\\lfloor \\dfrac{2r}{x} \\right\\rfloor \\le \\dfrac{2r}{x}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Sum and multiply by $x/2$",
+          "bodyLatex": "Using $\\sum_{r=1}^{6} r = \\dfrac{6(7)}{2} = 21$: $21 - \\dfrac{6x}{2} < \\text{expr} \\le 21$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Apply the Squeeze Theorem",
+          "bodyLatex": "As $x \\to 0^+$, $\\dfrac{6x}{2} \\to 0$, so the limit is $21$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: a*n*(n+1)/(2*b) = 21."
+      }
+    },
+    "unlim-M06-q130": {
+      "conceptSummary": "Use $u - 1 < \\lfloor u \\rfloor \\le u$ for every term and apply the Squeeze Theorem as $x \\to 0^+$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Bound each floor term",
+          "bodyLatex": "For $r = 1, \\dots, 8$ and $x > 0$: $\\dfrac{2r}{x} - 1 < \\left\\lfloor \\dfrac{2r}{x} \\right\\rfloor \\le \\dfrac{2r}{x}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Sum and multiply by $x/3$",
+          "bodyLatex": "Using $\\sum_{r=1}^{8} r = \\dfrac{8(9)}{2} = 36$: $24 - \\dfrac{8x}{3} < \\text{expr} \\le 24$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Apply the Squeeze Theorem",
+          "bodyLatex": "As $x \\to 0^+$, $\\dfrac{8x}{3} \\to 0$, so the limit is $24$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: a*n*(n+1)/(2*b) = 24."
+      }
+    },
+    "unlim-M06-q131": {
+      "conceptSummary": "Use $u - 1 < \\lfloor u \\rfloor \\le u$ for every term and apply the Squeeze Theorem as $x \\to 0^+$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Bound each floor term",
+          "bodyLatex": "For $r = 1, \\dots, 12$ and $x > 0$: $\\dfrac{4r}{x} - 1 < \\left\\lfloor \\dfrac{4r}{x} \\right\\rfloor \\le \\dfrac{4r}{x}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Sum and multiply by $x/5$",
+          "bodyLatex": "Using $\\sum_{r=1}^{12} r = \\dfrac{12(13)}{2} = 78$: $\\frac{312}{5} - \\dfrac{12x}{5} < \\text{expr} \\le \\frac{312}{5}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Apply the Squeeze Theorem",
+          "bodyLatex": "As $x \\to 0^+$, $\\dfrac{12x}{5} \\to 0$, so the limit is $\\frac{312}{5}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: a*n*(n+1)/(2*b) = 312/5."
+      }
+    },
+    "unlim-M06-q132": {
+      "conceptSummary": "Use $u - 1 < \\lfloor u \\rfloor \\le u$ for every term and apply the Squeeze Theorem as $x \\to 0^+$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Bound each floor term",
+          "bodyLatex": "For $r = 1, \\dots, 12$ and $x > 0$: $\\dfrac{4r}{x} - 1 < \\left\\lfloor \\dfrac{4r}{x} \\right\\rfloor \\le \\dfrac{4r}{x}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Sum and multiply by $x/4$",
+          "bodyLatex": "Using $\\sum_{r=1}^{12} r = \\dfrac{12(13)}{2} = 78$: $78 - \\dfrac{12x}{4} < \\text{expr} \\le 78$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Apply the Squeeze Theorem",
+          "bodyLatex": "As $x \\to 0^+$, $\\dfrac{12x}{4} \\to 0$, so the limit is $78$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: a*n*(n+1)/(2*b) = 78."
+      }
+    },
+    "unlim-M06-q133": {
+      "conceptSummary": "The logarithmic derivative of $(x-a)^m(x-b)$ splits as $\\dfrac{f'(x)}{f(x)} = \\dfrac{m}{x-a} + \\dfrac{1}{x-b}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Decompose $f'(x)/f(x)$",
+          "bodyLatex": "$\\dfrac{\\lambda f'(x)}{f(x)} - \\dfrac{1}{x - 3} = \\dfrac{2\\lambda - 1}{x - 3} + \\dfrac{\\lambda}{x + 1}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Cancel the pole and evaluate $L$",
+          "bodyLatex": "Finiteness forces $2\\lambda - 1 = 0 \\implies \\lambda = \\frac{1}{2}$. Then $L = \\dfrac{\\lambda}{3 - (-1)} = \\frac{1}{8}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Add $\\lambda + L$",
+          "bodyLatex": "$\\lambda + L = \\frac{1}{2} + \\frac{1}{8} = \\frac{5}{8}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 1/m + 1/(m*(a-b)) = 5/8."
+      }
+    },
+    "unlim-M06-q134": {
+      "conceptSummary": "The logarithmic derivative of $(x-a)^m(x-b)$ splits as $\\dfrac{f'(x)}{f(x)} = \\dfrac{m}{x-a} + \\dfrac{1}{x-b}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Decompose $f'(x)/f(x)$",
+          "bodyLatex": "$\\dfrac{\\lambda f'(x)}{f(x)} - \\dfrac{1}{x - 5} = \\dfrac{3\\lambda - 1}{x - 5} + \\dfrac{\\lambda}{x - 1}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Cancel the pole and evaluate $L$",
+          "bodyLatex": "Finiteness forces $3\\lambda - 1 = 0 \\implies \\lambda = \\frac{1}{3}$. Then $L = \\dfrac{\\lambda}{5 - 1} = \\frac{1}{12}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Add $\\lambda + L$",
+          "bodyLatex": "$\\lambda + L = \\frac{1}{3} + \\frac{1}{12} = \\frac{5}{12}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 1/m + 1/(m*(a-b)) = 5/12."
+      }
+    },
+    "unlim-M06-q135": {
+      "conceptSummary": "The logarithmic derivative of $(x-a)^m(x-b)$ splits as $\\dfrac{f'(x)}{f(x)} = \\dfrac{m}{x-a} + \\dfrac{1}{x-b}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Decompose $f'(x)/f(x)$",
+          "bodyLatex": "$\\dfrac{\\lambda f'(x)}{f(x)} - \\dfrac{1}{x - 3} = \\dfrac{3\\lambda - 1}{x - 3} + \\dfrac{\\lambda}{x + 3}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Cancel the pole and evaluate $L$",
+          "bodyLatex": "Finiteness forces $3\\lambda - 1 = 0 \\implies \\lambda = \\frac{1}{3}$. Then $L = \\dfrac{\\lambda}{3 - (-3)} = \\frac{1}{18}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Add $\\lambda + L$",
+          "bodyLatex": "$\\lambda + L = \\frac{1}{3} + \\frac{1}{18} = \\frac{7}{18}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 1/m + 1/(m*(a-b)) = 7/18."
+      }
+    },
+    "unlim-M06-q136": {
+      "conceptSummary": "The logarithmic derivative of $(x-a)^m(x-b)$ splits as $\\dfrac{f'(x)}{f(x)} = \\dfrac{m}{x-a} + \\dfrac{1}{x-b}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Decompose $f'(x)/f(x)$",
+          "bodyLatex": "$\\dfrac{\\lambda f'(x)}{f(x)} - \\dfrac{1}{x - 1} = \\dfrac{3\\lambda - 1}{x - 1} + \\dfrac{\\lambda}{x - 4}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Cancel the pole and evaluate $L$",
+          "bodyLatex": "Finiteness forces $3\\lambda - 1 = 0 \\implies \\lambda = \\frac{1}{3}$. Then $L = \\dfrac{\\lambda}{1 - 4} = - \\frac{1}{9}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Add $\\lambda + L$",
+          "bodyLatex": "$\\lambda + L = \\frac{1}{3} + (- \\frac{1}{9}) = \\frac{2}{9}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 1/m + 1/(m*(a-b)) = 2/9."
+      }
+    },
+    "unlim-M06-q137": {
+      "conceptSummary": "Continuity at $x = r$ requires $\\lim_{x\\to r} f(x) = f(r)$; factor the numerator to remove the $0/0$ discontinuity.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Factor the numerator",
+          "bodyLatex": "$x^2 - (A + 4)x + 4A = (x - 4)(x - A)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Equate limit to $f(4)$",
+          "bodyLatex": "$\\lim_{x\\to 4}(x - A) = 4 - A = -6 \\implies A = 4 - (-6) = 10$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: r - L = 4 - -6 = 10."
+      }
+    },
+    "unlim-M06-q138": {
+      "conceptSummary": "Continuity at $x = r$ requires $\\lim_{x\\to r} f(x) = f(r)$; factor the numerator to remove the $0/0$ discontinuity.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Factor the numerator",
+          "bodyLatex": "$x^2 - (A + 8)x + 8A = (x - 8)(x - A)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Equate limit to $f(8)$",
+          "bodyLatex": "$\\lim_{x\\to 8}(x - A) = 8 - A = 1 \\implies A = 8 - 1 = 7$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: r - L = 8 - 1 = 7."
+      }
+    },
+    "unlim-M06-q139": {
+      "conceptSummary": "Continuity at $x = r$ requires $\\lim_{x\\to r} f(x) = f(r)$; factor the numerator to remove the $0/0$ discontinuity.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Factor the numerator",
+          "bodyLatex": "$x^2 - (A + 4)x + 4A = (x - 4)(x - A)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Equate limit to $f(4)$",
+          "bodyLatex": "$\\lim_{x\\to 4}(x - A) = 4 - A = 7 \\implies A = 4 - 7 = -3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: r - L = 4 - 7 = -3."
+      }
+    },
+    "unlim-M06-q140": {
+      "conceptSummary": "Continuity at $x = r$ requires $\\lim_{x\\to r} f(x) = f(r)$; factor the numerator to remove the $0/0$ discontinuity.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Factor the numerator",
+          "bodyLatex": "$x^2 - (A + 7)x + 7A = (x - 7)(x - A)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Equate limit to $f(7)$",
+          "bodyLatex": "$\\lim_{x\\to 7}(x - A) = 7 - A = 10 \\implies A = 7 - 10 = -3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: r - L = 7 - 10 = -3."
+      }
+    },
+    "unlim-M06-q141": {
+      "conceptSummary": "Substitute $h = x - \\pi \\to 0$ and use $\\lim_{h\\to 0}\\dfrac{1 - \\cos(ah)}{h^2} = \\dfrac{a^2}{2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Shift variable to $h = x - \\pi$",
+          "bodyLatex": "$f(\\pi) = \\lim_{h\\to 0}\\dfrac{1 - \\cos(5h)}{h^2} = \\lim_{h\\to 0}\\dfrac{2\\sin^2(5h/2)}{h^2}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Apply standard sine limit",
+          "bodyLatex": "$f(\\pi) = \\dfrac{5^2}{2} = \\frac{25}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: limit = a^2/(2*b) = 25/2."
+      }
+    },
+    "unlim-M06-q142": {
+      "conceptSummary": "Substitute $h = x - \\pi \\to 0$ and use $\\lim_{h\\to 0}\\dfrac{1 - \\cos(ah)}{h^2} = \\dfrac{a^2}{2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Shift variable to $h = x - \\pi$",
+          "bodyLatex": "$f(\\pi) = \\lim_{h\\to 0}\\dfrac{1 - \\cos(8h)}{5h^2} = \\lim_{h\\to 0}\\dfrac{2\\sin^2(8h/2)}{5h^2}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Apply standard sine limit",
+          "bodyLatex": "$f(\\pi) = \\dfrac{8^2}{2\\cdot 5} = \\frac{32}{5}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: limit = a^2/(2*b) = 32/5."
+      }
+    },
+    "unlim-M06-q143": {
+      "conceptSummary": "Substitute $h = x - \\pi \\to 0$ and use $\\lim_{h\\to 0}\\dfrac{1 - \\cos(ah)}{h^2} = \\dfrac{a^2}{2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Shift variable to $h = x - \\pi$",
+          "bodyLatex": "$f(\\pi) = \\lim_{h\\to 0}\\dfrac{1 - \\cos(3h)}{2h^2} = \\lim_{h\\to 0}\\dfrac{2\\sin^2(3h/2)}{2h^2}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Apply standard sine limit",
+          "bodyLatex": "$f(\\pi) = \\dfrac{3^2}{2\\cdot 2} = \\frac{9}{4}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: limit = a^2/(2*b) = 9/4."
+      }
+    },
+    "unlim-M06-q144": {
+      "conceptSummary": "Substitute $h = x - \\pi \\to 0$ and use $\\lim_{h\\to 0}\\dfrac{1 - \\cos(ah)}{h^2} = \\dfrac{a^2}{2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Shift variable to $h = x - \\pi$",
+          "bodyLatex": "$f(\\pi) = \\lim_{h\\to 0}\\dfrac{1 - \\cos(4h)}{3h^2} = \\lim_{h\\to 0}\\dfrac{2\\sin^2(4h/2)}{3h^2}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Apply standard sine limit",
+          "bodyLatex": "$f(\\pi) = \\dfrac{4^2}{2\\cdot 3} = \\frac{8}{3}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: limit = a^2/(2*b) = 8/3."
+      }
+    },
+    "unlim-M06-q145": {
+      "conceptSummary": "Match one-sided limits at both boundary points $x = x_1$ and $x = x_2$ to obtain a $2\\times 2$ linear system for $(a, b)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Write boundary continuity equations",
+          "bodyLatex": "At $x = -3$: $-3a + b = -6$. At $x = 3$: $3a + b = 18$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve for $a$ and $b$",
+          "bodyLatex": "Subtracting: $6a = 24 \\implies a = 4$. Then $b = -6 - 4\\cdot (-3) = 6$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Compute $a + b$",
+          "bodyLatex": "$a + b = 4 + 6 = 10$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: a=4, b=6, a+b=10."
+      }
+    },
+    "unlim-M06-q146": {
+      "conceptSummary": "Match one-sided limits at both boundary points $x = x_1$ and $x = x_2$ to obtain a $2\\times 2$ linear system for $(a, b)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Write boundary continuity equations",
+          "bodyLatex": "At $x = 0$: $b = 5$. At $x = 5$: $5a + b = -15$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve for $a$ and $b$",
+          "bodyLatex": "Subtracting: $5a = -20 \\implies a = -4$. Then $b = 5 - (-4)\\cdot 0 = 5$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Compute $a + b$",
+          "bodyLatex": "$a + b = -4 + 5 = 1$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: a=-4, b=5, a+b=1."
+      }
+    },
+    "unlim-M06-q147": {
+      "conceptSummary": "Match one-sided limits at both boundary points $x = x_1$ and $x = x_2$ to obtain a $2\\times 2$ linear system for $(a, b)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Write boundary continuity equations",
+          "bodyLatex": "At $x = 0$: $b = 5$. At $x = 5$: $5a + b = -10$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve for $a$ and $b$",
+          "bodyLatex": "Subtracting: $5a = -15 \\implies a = -3$. Then $b = 5 - (-3)\\cdot 0 = 5$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Compute $a + b$",
+          "bodyLatex": "$a + b = -3 + 5 = 2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: a=-3, b=5, a+b=2."
+      }
+    },
+    "unlim-M06-q148": {
+      "conceptSummary": "Match one-sided limits at both boundary points $x = x_1$ and $x = x_2$ to obtain a $2\\times 2$ linear system for $(a, b)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Write boundary continuity equations",
+          "bodyLatex": "At $x = -2$: $-2a + b = 5$. At $x = 3$: $3a + b = 30$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve for $a$ and $b$",
+          "bodyLatex": "Subtracting: $5a = 25 \\implies a = 5$. Then $b = 5 - 5\\cdot (-2) = 15$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Compute $a + b$",
+          "bodyLatex": "$a + b = 5 + 15 = 20$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: a=5, b=15, a+b=20."
+      }
+    },
+    "unlim-M06-q149": {
+      "conceptSummary": "A finite jump discontinuity (first kind) has jump magnitude $|\\text{RHL} - \\text{LHL}|$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute one-sided limits at $x = -2$",
+          "bodyLatex": "$\\text{LHL} = -3\\cdot (-2) - 2 = 4$ and $\\text{RHL} = 4\\cdot (-2) - 3 = -11$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Take absolute difference",
+          "bodyLatex": "$|-11 - 4| = 15$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: |RHL - LHL| = |-11 - 4| = 15."
+      }
+    },
+    "unlim-M06-q150": {
+      "conceptSummary": "A finite jump discontinuity (first kind) has jump magnitude $|\\text{RHL} - \\text{LHL}|$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute one-sided limits at $x = 1$",
+          "bodyLatex": "$\\text{LHL} = 5\\cdot 1 - 6 = -1$ and $\\text{RHL} = 2\\cdot 1 + 8 = 10$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Take absolute difference",
+          "bodyLatex": "$|10 - (-1)| = 11$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: |RHL - LHL| = |10 - -1| = 11."
+      }
+    },
+    "unlim-M06-q151": {
+      "conceptSummary": "A finite jump discontinuity (first kind) has jump magnitude $|\\text{RHL} - \\text{LHL}|$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute one-sided limits at $x = -2$",
+          "bodyLatex": "$\\text{LHL} = 5\\cdot (-2) + 5 = -5$ and $\\text{RHL} = 4\\cdot (-2) + 2 = -6$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Take absolute difference",
+          "bodyLatex": "$|-6 - (-5)| = 1$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: |RHL - LHL| = |-6 - -5| = 1."
+      }
+    },
+    "unlim-M06-q152": {
+      "conceptSummary": "A finite jump discontinuity (first kind) has jump magnitude $|\\text{RHL} - \\text{LHL}|$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute one-sided limits at $x = 1$",
+          "bodyLatex": "$\\text{LHL} = -3\\cdot 1 + 5 = 2$ and $\\text{RHL} = 2\\cdot 1 + 4 = 6$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Take absolute difference",
+          "bodyLatex": "$|6 - 2| = 4$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: |RHL - LHL| = |6 - 2| = 4."
+      }
+    },
+    "unlim-M06-q153": {
+      "conceptSummary": "Differentiability at a join point $x_0$ requires both continuity ($\\text{LHL} = \\text{RHL}$) and equal one-sided derivatives ($f'(x_0^-) = f'(x_0^+)$).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Continuity and derivative matching at $x = 2$",
+          "bodyLatex": "Continuity: $4a + 2b = 0$. Derivative: $4a + b = 4$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve for $a$ and $b$",
+          "bodyLatex": "Eliminating $b$: $-4a = -8 \\implies a = 2$, and $b = 4 - 4\\cdot 2 = -4$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Add $a + b$",
+          "bodyLatex": "$a + b = 2 + (-4) = -2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: a=2, b=-4, a+b=-2."
+      }
+    },
+    "unlim-M06-q154": {
+      "conceptSummary": "Differentiability at a join point $x_0$ requires both continuity ($\\text{LHL} = \\text{RHL}$) and equal one-sided derivatives ($f'(x_0^-) = f'(x_0^+)$).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Continuity and derivative matching at $x = 3$",
+          "bodyLatex": "Continuity: $9a + 3b = -30$. Derivative: $6a + b = 2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve for $a$ and $b$",
+          "bodyLatex": "Eliminating $b$: $-9a = -36 \\implies a = 4$, and $b = 2 - 6\\cdot 4 = -22$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Add $a + b$",
+          "bodyLatex": "$a + b = 4 + (-22) = -18$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: a=4, b=-22, a+b=-18."
+      }
+    },
+    "unlim-M06-q155": {
+      "conceptSummary": "Differentiability at a join point $x_0$ requires both continuity ($\\text{LHL} = \\text{RHL}$) and equal one-sided derivatives ($f'(x_0^-) = f'(x_0^+)$).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Continuity and derivative matching at $x = 2$",
+          "bodyLatex": "Continuity: $4a + 2b = -8$. Derivative: $4a + b = 4$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve for $a$ and $b$",
+          "bodyLatex": "Eliminating $b$: $-4a = -16 \\implies a = 4$, and $b = 4 - 4\\cdot 4 = -12$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Add $a + b$",
+          "bodyLatex": "$a + b = 4 + (-12) = -8$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: a=4, b=-12, a+b=-8."
+      }
+    },
+    "unlim-M06-q156": {
+      "conceptSummary": "Differentiability at a join point $x_0$ requires both continuity ($\\text{LHL} = \\text{RHL}$) and equal one-sided derivatives ($f'(x_0^-) = f'(x_0^+)$).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Continuity and derivative matching at $x = 2$",
+          "bodyLatex": "Continuity: $4a + 2b = 20$. Derivative: $4a + b = 6$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve for $a$ and $b$",
+          "bodyLatex": "Eliminating $b$: $-4a = 8 \\implies a = -2$, and $b = 6 - 4\\cdot (-2) = 14$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Add $a + b$",
+          "bodyLatex": "$a + b = -2 + 14 = 12$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: a=-2, b=14, a+b=12."
+      }
+    },
+    "unlim-M06-q157": {
+      "conceptSummary": "Near $x = 0$, $|\\sin(px)| = p|x| + O(|x|^3)$ and $e^{|qx|} = 1 + q|x| + O(x^2)$. A corner $|x|$ disappears if and only if its net coefficient is $0$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute one-sided derivatives at $x = 0$",
+          "bodyLatex": "For $x > 0$ near $0$: $f'(0^+) = 8\\cdot 6 + 4b = 48 + 4b$. For $x < 0$ near $0$: $f'(0^-) = -48 - 4b$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Equate $f'(0^+) = f'(0^-)$",
+          "bodyLatex": "$2(48 + 4b) = 0 \\implies b = \\dfrac{-48}{4} = -12$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: b = -a*p/q = -12."
+      }
+    },
+    "unlim-M06-q158": {
+      "conceptSummary": "Near $x = 0$, $|\\sin(px)| = p|x| + O(|x|^3)$ and $e^{|qx|} = 1 + q|x| + O(x^2)$. A corner $|x|$ disappears if and only if its net coefficient is $0$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute one-sided derivatives at $x = 0$",
+          "bodyLatex": "For $x > 0$ near $0$: $f'(0^+) = (-6)\\cdot 5 + 3b = -30 + 3b$. For $x < 0$ near $0$: $f'(0^-) = 30 - 3b$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Equate $f'(0^+) = f'(0^-)$",
+          "bodyLatex": "$2(-30 + 3b) = 0 \\implies b = \\dfrac{30}{3} = 10$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: b = -a*p/q = 10."
+      }
+    },
+    "unlim-M06-q159": {
+      "conceptSummary": "Near $x = 0$, $|\\sin(px)| = p|x| + O(|x|^3)$ and $e^{|qx|} = 1 + q|x| + O(x^2)$. A corner $|x|$ disappears if and only if its net coefficient is $0$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute one-sided derivatives at $x = 0$",
+          "bodyLatex": "For $x > 0$ near $0$: $f'(0^+) = (-4)\\cdot 5 + 3b = -20 + 3b$. For $x < 0$ near $0$: $f'(0^-) = 20 - 3b$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Equate $f'(0^+) = f'(0^-)$",
+          "bodyLatex": "$2(-20 + 3b) = 0 \\implies b = \\frac{20}{3}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: b = -a*p/q = 20/3."
+      }
+    },
+    "unlim-M06-q160": {
+      "conceptSummary": "Near $x = 0$, $|\\sin(px)| = p|x| + O(|x|^3)$ and $e^{|qx|} = 1 + q|x| + O(x^2)$. A corner $|x|$ disappears if and only if its net coefficient is $0$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute one-sided derivatives at $x = 0$",
+          "bodyLatex": "For $x > 0$ near $0$: $f'(0^+) = 3\\cdot 5 + 4b = 15 + 4b$. For $x < 0$ near $0$: $f'(0^-) = -15 - 4b$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Equate $f'(0^+) = f'(0^-)$",
+          "bodyLatex": "$2(15 + 4b) = 0 \\implies b = - \\frac{15}{4}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: b = -a*p/q = -15/4."
+      }
+    },
+    "unlim-M06-q161": {
+      "conceptSummary": "A positive linear combination $\\sum c_i |x - r_i|$ with distinct $r_i$ is continuous everywhere and fails to be differentiable precisely at the corners $x = r_i$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Locate corner points",
+          "bodyLatex": "Corners are at $x = -2, 1, 5$ (each $c_i > 0$), so $S = -2 + 1 + 5 = 4$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate $f'(2)$",
+          "bodyLatex": "On the open interval containing $x = 2$, the signs of $(x - r_i)$ give $f'(2) = +4 + 2 - 1 = 5$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Add $S + f'(2)$",
+          "bodyLatex": "$S + f'(2) = 4 + 5 = 9$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: S=4, f'(x0)=5, sum=9."
+      }
+    },
+    "unlim-M06-q162": {
+      "conceptSummary": "A positive linear combination $\\sum c_i |x - r_i|$ with distinct $r_i$ is continuous everywhere and fails to be differentiable precisely at the corners $x = r_i$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Locate corner points",
+          "bodyLatex": "Corners are at $x = -2, 1, 4$ (each $c_i > 0$), so $S = -2 + 1 + 4 = 3$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate $f'(-1)$",
+          "bodyLatex": "On the open interval containing $x = -1$, the signs of $(x - r_i)$ give $f'(-1) = +1 - 3 - 1 = -3$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Add $S + f'(-1)$",
+          "bodyLatex": "$S + f'(-1) = 3 + (-3) = 0$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: S=3, f'(x0)=-3, sum=0."
+      }
+    },
+    "unlim-M06-q163": {
+      "conceptSummary": "A positive linear combination $\\sum c_i |x - r_i|$ with distinct $r_i$ is continuous everywhere and fails to be differentiable precisely at the corners $x = r_i$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Locate corner points",
+          "bodyLatex": "Corners are at $x = -2, 0, 4$ (each $c_i > 0$), so $S = -2 + 0 + 4 = 2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate $f'(1)$",
+          "bodyLatex": "On the open interval containing $x = 1$, the signs of $(x - r_i)$ give $f'(1) = +3 + 3 - 4 = 2$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Add $S + f'(1)$",
+          "bodyLatex": "$S + f'(1) = 2 + 2 = 4$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: S=2, f'(x0)=2, sum=4."
+      }
+    },
+    "unlim-M06-q164": {
+      "conceptSummary": "A positive linear combination $\\sum c_i |x - r_i|$ with distinct $r_i$ is continuous everywhere and fails to be differentiable precisely at the corners $x = r_i$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Locate corner points",
+          "bodyLatex": "Corners are at $x = -3, 1, 4$ (each $c_i > 0$), so $S = -3 + 1 + 4 = 2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate $f'(2)$",
+          "bodyLatex": "On the open interval containing $x = 2$, the signs of $(x - r_i)$ give $f'(2) = +2 + 3 - 2 = 3$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Add $S + f'(2)$",
+          "bodyLatex": "$S + f'(2) = 2 + 3 = 5$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: S=2, f'(x0)=3, sum=5."
+      }
+    },
+    "unlim-M06-q165": {
+      "conceptSummary": "For $f(x) = |x|^{\\alpha}\\sin(x^{-k})$ ($x\\neq 0$), $f$ is continuous iff $\\alpha > 0$, differentiable at $0$ iff $\\alpha > 1$ (with $f'(0)=0$), and $f'$ is continuous at $0$ iff $\\alpha > k + 1$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Check differentiability at $0$",
+          "bodyLatex": "$f'(0) = \\lim_{x\\to 0} \\frac{|x|^{p/3}}{x}\\sin(x^{-4})$ exists (and equals $0$) iff $p/3 > 1$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Require $\\lim_{x\\to 0} f'(x) = f'(0) = 0$",
+          "bodyLatex": "For $x \\neq 0$, the dominant oscillating term in $f'(x)$ has amplitude $4|x|^{p/3 - 4 - 1}|\\cos(x^{-4})|$, which tends to $0$ iff $\\dfrac{p}{3} > 5 \\iff p > 15$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Take the least integer $p$",
+          "bodyLatex": "The smallest integer strictly exceeding $15$ is $p = 16$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: m*(k+1) + 1 = 3*(4+1) + 1 = 16."
+      }
+    },
+    "unlim-M06-q166": {
+      "conceptSummary": "For $f(x) = |x|^{\\alpha}\\sin(x^{-k})$ ($x\\neq 0$), $f$ is continuous iff $\\alpha > 0$, differentiable at $0$ iff $\\alpha > 1$ (with $f'(0)=0$), and $f'$ is continuous at $0$ iff $\\alpha > k + 1$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Check differentiability at $0$",
+          "bodyLatex": "$f'(0) = \\lim_{x\\to 0} \\frac{|x|^{p/4}}{x}\\sin(x^{-4})$ exists (and equals $0$) iff $p/4 > 1$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Require $\\lim_{x\\to 0} f'(x) = f'(0) = 0$",
+          "bodyLatex": "For $x \\neq 0$, the dominant oscillating term in $f'(x)$ has amplitude $4|x|^{p/4 - 4 - 1}|\\cos(x^{-4})|$, which tends to $0$ iff $\\dfrac{p}{4} > 5 \\iff p > 20$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Take the least integer $p$",
+          "bodyLatex": "The smallest integer strictly exceeding $20$ is $p = 21$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: m*(k+1) + 1 = 4*(4+1) + 1 = 21."
+      }
+    },
+    "unlim-M06-q167": {
+      "conceptSummary": "For $f(x) = |x|^{\\alpha}\\sin(x^{-k})$ ($x\\neq 0$), $f$ is continuous iff $\\alpha > 0$, differentiable at $0$ iff $\\alpha > 1$ (with $f'(0)=0$), and $f'$ is continuous at $0$ iff $\\alpha > k + 1$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Check differentiability at $0$",
+          "bodyLatex": "$f'(0) = \\lim_{x\\to 0} \\frac{|x|^{p/3}}{x}\\sin(x^{-2})$ exists (and equals $0$) iff $p/3 > 1$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Require $\\lim_{x\\to 0} f'(x) = f'(0) = 0$",
+          "bodyLatex": "For $x \\neq 0$, the dominant oscillating term in $f'(x)$ has amplitude $2|x|^{p/3 - 2 - 1}|\\cos(x^{-2})|$, which tends to $0$ iff $\\dfrac{p}{3} > 3 \\iff p > 9$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Take the least integer $p$",
+          "bodyLatex": "The smallest integer strictly exceeding $9$ is $p = 10$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: m*(k+1) + 1 = 3*(2+1) + 1 = 10."
+      }
+    },
+    "unlim-M06-q168": {
+      "conceptSummary": "For $f(x) = |x|^{\\alpha}\\sin(x^{-k})$ ($x\\neq 0$), $f$ is continuous iff $\\alpha > 0$, differentiable at $0$ iff $\\alpha > 1$ (with $f'(0)=0$), and $f'$ is continuous at $0$ iff $\\alpha > k + 1$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Check differentiability at $0$",
+          "bodyLatex": "$f'(0) = \\lim_{x\\to 0} \\frac{|x|^{p/5}}{x}\\sin(x^{-2})$ exists (and equals $0$) iff $p/5 > 1$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Require $\\lim_{x\\to 0} f'(x) = f'(0) = 0$",
+          "bodyLatex": "For $x \\neq 0$, the dominant oscillating term in $f'(x)$ has amplitude $2|x|^{p/5 - 2 - 1}|\\cos(x^{-2})|$, which tends to $0$ iff $\\dfrac{p}{5} > 3 \\iff p > 15$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Take the least integer $p$",
+          "bodyLatex": "The smallest integer strictly exceeding $15$ is $p = 16$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: m*(k+1) + 1 = 5*(2+1) + 1 = 16."
+      }
+    },
+    "unlim-M06-q169": {
+      "conceptSummary": "Add and subtract $f(a)$ in the numerator and apply the derivative definition: $\\lim_{h\\to 0}\\dfrac{f(a+ph)-f(a-qh)}{rh} = \\dfrac{p+q}{r}f'(a)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Split around $f(a)$",
+          "bodyLatex": "$\\dfrac{f(a+h)-f(a)}{h} + 2\\cdot\\dfrac{f(a-2h)-f(a)}{-2h} \\to (1 + 2) f'(a)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Substitute $f'(a) = -2$",
+          "bodyLatex": "$3\\cdot (-2) = -6$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: m*(p+q)/r = -6."
+      }
+    },
+    "unlim-M06-q170": {
+      "conceptSummary": "Add and subtract $f(a)$ in the numerator and apply the derivative definition: $\\lim_{h\\to 0}\\dfrac{f(a+ph)-f(a-qh)}{rh} = \\dfrac{p+q}{r}f'(a)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Split around $f(a)$",
+          "bodyLatex": "$\\dfrac{f(a+h)-f(a)}{h} + 3\\cdot\\dfrac{f(a-3h)-f(a)}{-3h} \\to (1 + 3) f'(a)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Substitute $f'(a) = -6$",
+          "bodyLatex": "$4\\cdot (-6) = -24$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: m*(p+q)/r = -24."
+      }
+    },
+    "unlim-M06-q171": {
+      "conceptSummary": "Add and subtract $f(a)$ in the numerator and apply the derivative definition: $\\lim_{h\\to 0}\\dfrac{f(a+ph)-f(a-qh)}{rh} = \\dfrac{p+q}{r}f'(a)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Split around $f(a)$",
+          "bodyLatex": "$\\frac{4}{3}\\cdot\\dfrac{f(a+4h)-f(a)}{4h} + \\frac{4}{3}\\cdot\\dfrac{f(a-4h)-f(a)}{-4h} \\to \\dfrac{4 + 4}{3} f'(a)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Substitute $f'(a) = 6$",
+          "bodyLatex": "$\\frac{8}{3}\\cdot 6 = 16$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: m*(p+q)/r = 16."
+      }
+    },
+    "unlim-M06-q172": {
+      "conceptSummary": "Add and subtract $f(a)$ in the numerator and apply the derivative definition: $\\lim_{h\\to 0}\\dfrac{f(a+ph)-f(a-qh)}{rh} = \\dfrac{p+q}{r}f'(a)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Split around $f(a)$",
+          "bodyLatex": "$\\frac{3}{4}\\cdot\\dfrac{f(a+3h)-f(a)}{3h} + \\dfrac{f(a-4h)-f(a)}{-4h} \\to \\dfrac{3 + 4}{4} f'(a)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Substitute $f'(a) = -6$",
+          "bodyLatex": "$\\frac{7}{4}\\cdot (-6) = - \\frac{21}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: m*(p+q)/r = -21/2."
+      }
+    },
+    "unlim-M06-q173": {
+      "conceptSummary": "Apply the first-principles definition of $f'(x)$ to convert the functional equation into $f'(x) = f'(0) + kx$, then recover $f(x)$ using $f(0) = 0$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Differentiate from first principles",
+          "bodyLatex": "$f'(x) = \\lim_{h\\to 0}\\dfrac{f(x+h)-f(x)}{h} = \\lim_{h\\to 0}\\left(\\dfrac{f(h)}{h} - 4x\\right) = -2 - 4x$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Antidifferentiate with $f(0) = 0$",
+          "bodyLatex": "$f(x) = 2 \\cdot x \\cdot \\left(- x - 1\\right)$ (constant is $0$ since $f(0) = 0$)."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Evaluate at $x = 4$",
+          "bodyLatex": "$f(4) = -2\\cdot 4 + \\dfrac{-4}{2}\\cdot 4^2 = -40$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: c*x0 + k*x0^2/2 = -40."
+      }
+    },
+    "unlim-M06-q174": {
+      "conceptSummary": "Apply the first-principles definition of $f'(x)$ to convert the functional equation into $f'(x) = f'(0) + kx$, then recover $f(x)$ using $f(0) = 0$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Differentiate from first principles",
+          "bodyLatex": "$f'(x) = \\lim_{h\\to 0}\\dfrac{f(x+h)-f(x)}{h} = \\lim_{h\\to 0}\\left(\\dfrac{f(h)}{h} + 5x\\right) = 5 + 5x$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Antidifferentiate with $f(0) = 0$",
+          "bodyLatex": "$f(x) = \\frac{5 \\cdot x \\cdot \\left(x + 2\\right)}{2}$ (constant is $0$ since $f(0) = 0$)."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Evaluate at $x = 6$",
+          "bodyLatex": "$f(6) = 5\\cdot 6 + \\dfrac{5}{2}\\cdot 6^2 = 120$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: c*x0 + k*x0^2/2 = 120."
+      }
+    },
+    "unlim-M06-q175": {
+      "conceptSummary": "Apply the first-principles definition of $f'(x)$ to convert the functional equation into $f'(x) = f'(0) + kx$, then recover $f(x)$ using $f(0) = 0$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Differentiate from first principles",
+          "bodyLatex": "$f'(x) = \\lim_{h\\to 0}\\dfrac{f(x+h)-f(x)}{h} = \\lim_{h\\to 0}\\left(\\dfrac{f(h)}{h} + 3x\\right) = -2 + 3x$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Antidifferentiate with $f(0) = 0$",
+          "bodyLatex": "$f(x) = \\frac{x \\cdot \\left(3 \\cdot x - 4\\right)}{2}$ (constant is $0$ since $f(0) = 0$)."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Evaluate at $x = 6$",
+          "bodyLatex": "$f(6) = -2\\cdot 6 + \\dfrac{3}{2}\\cdot 6^2 = 42$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: c*x0 + k*x0^2/2 = 42."
+      }
+    },
+    "unlim-M06-q176": {
+      "conceptSummary": "Apply the first-principles definition of $f'(x)$ to convert the functional equation into $f'(x) = f'(0) + kx$, then recover $f(x)$ using $f(0) = 0$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Differentiate from first principles",
+          "bodyLatex": "$f'(x) = \\lim_{h\\to 0}\\dfrac{f(x+h)-f(x)}{h} = \\lim_{h\\to 0}\\left(\\dfrac{f(h)}{h} + 2x\\right) = 5 + 2x$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Antidifferentiate with $f(0) = 0$",
+          "bodyLatex": "$f(x) = x \\cdot \\left(x + 5\\right)$ (constant is $0$ since $f(0) = 0$)."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Evaluate at $x = 3$",
+          "bodyLatex": "$f(3) = 5\\cdot 3 + \\dfrac{2}{2}\\cdot 3^2 = 24$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: c*x0 + k*x0^2/2 = 24."
+      }
+    },
+    "unlim-M06-q177": {
+      "conceptSummary": "Quotient rule for a Möbius function: $\\dfrac{d}{dx}\\left(\\dfrac{ax+b}{cx+d}\\right) = \\dfrac{ad - bc}{(cx+d)^2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the quotient rule",
+          "bodyLatex": "$f'(x) = \\dfrac{3(2x + 3) - 2(3x - 1)}{(2x + 3)^2} = \\dfrac{11}{(2x + 3)^2}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate at $x = -1$",
+          "bodyLatex": "$f'(-1) = \\dfrac{11}{1^2} = 11$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (a*d - b*c)/(c*x0 + d)^2 = 11."
+      }
+    },
+    "unlim-M06-q178": {
+      "conceptSummary": "Quotient rule for a Möbius function: $\\dfrac{d}{dx}\\left(\\dfrac{ax+b}{cx+d}\\right) = \\dfrac{ad - bc}{(cx+d)^2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the quotient rule",
+          "bodyLatex": "$f'(x) = \\dfrac{-3(2x - 5) - 2(-3x - 5)}{(2x - 5)^2} = \\dfrac{25}{(2x - 5)^2}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate at $x = 1$",
+          "bodyLatex": "$f'(1) = \\dfrac{25}{(-3)^2} = \\frac{25}{9}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (a*d - b*c)/(c*x0 + d)^2 = 25/9."
+      }
+    },
+    "unlim-M06-q179": {
+      "conceptSummary": "Quotient rule for a Möbius function: $\\dfrac{d}{dx}\\left(\\dfrac{ax+b}{cx+d}\\right) = \\dfrac{ad - bc}{(cx+d)^2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the quotient rule",
+          "bodyLatex": "$f'(x) = \\dfrac{-3(2x - 1) - 2(-3x + 2)}{(2x - 1)^2} = \\dfrac{-1}{(2x - 1)^2}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate at $x = 2$",
+          "bodyLatex": "$f'(2) = \\dfrac{-1}{3^2} = - \\frac{1}{9}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (a*d - b*c)/(c*x0 + d)^2 = -1/9."
+      }
+    },
+    "unlim-M06-q180": {
+      "conceptSummary": "Quotient rule for a Möbius function: $\\dfrac{d}{dx}\\left(\\dfrac{ax+b}{cx+d}\\right) = \\dfrac{ad - bc}{(cx+d)^2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the quotient rule",
+          "bodyLatex": "$f'(x) = \\dfrac{-3(4x - 5) - 4(-3x + 5)}{(4x - 5)^2} = \\dfrac{-5}{(4x - 5)^2}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate at $x = 3$",
+          "bodyLatex": "$f'(3) = \\dfrac{-5}{7^2} = - \\frac{5}{49}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (a*d - b*c)/(c*x0 + d)^2 = -5/49."
+      }
+    },
+    "unlim-M06-q181": {
+      "conceptSummary": "For $y = e^{ax}(p\\cos(bx) + q\\sin(bx))$, apply the product rule twice (or the ODE $y'' - 2ay' + (a^2 + b^2)y = 0$) to obtain $y''(0) = p(a^2 - b^2) + 2abq$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "First derivative at $x = 0$",
+          "bodyLatex": "$y'(x) = e^{4x}\\bigl[14\\cos(3x) + 2\\sin(3x)\\bigr]$, so $y'(0) = 14$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Second derivative at $x = 0$",
+          "bodyLatex": "Differentiating once more and setting $x = 0$ (matching $a=4, b=3, p=2, q=2$): $y''(0) = 2(16 - 9) + 2\\cdot 4\\cdot 3\\cdot 2 = 62$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: y''(0) = 62."
+      }
+    },
+    "unlim-M06-q182": {
+      "conceptSummary": "For $y = e^{ax}(p\\cos(bx) + q\\sin(bx))$, apply the product rule twice (or the ODE $y'' - 2ay' + (a^2 + b^2)y = 0$) to obtain $y''(0) = p(a^2 - b^2) + 2abq$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "First derivative at $x = 0$",
+          "bodyLatex": "$y'(x) = e^{-2x}\\bigl[14\\cos(5x) + 6\\sin(5x)\\bigr]$, so $y'(0) = 14$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Second derivative at $x = 0$",
+          "bodyLatex": "Differentiating once more and setting $x = 0$ (matching $a=-2, b=5, p=-2, q=2$): $y''(0) = (-2)(4 - 25) + 2\\cdot (-2)\\cdot 5\\cdot 2 = 2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: y''(0) = 2."
+      }
+    },
+    "unlim-M06-q183": {
+      "conceptSummary": "For $y = e^{ax}(p\\cos(bx) + q\\sin(bx))$, apply the product rule twice (or the ODE $y'' - 2ay' + (a^2 + b^2)y = 0$) to obtain $y''(0) = p(a^2 - b^2) + 2abq$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "First derivative at $x = 0$",
+          "bodyLatex": "$y'(x) = e^{-3x}\\bigl[3\\cos(4x) - 21\\sin(4x)\\bigr]$, so $y'(0) = 3$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Second derivative at $x = 0$",
+          "bodyLatex": "Differentiating once more and setting $x = 0$ (matching $a=-3, b=4, p=3, q=3$): $y''(0) = 3(9 - 16) + 2\\cdot (-3)\\cdot 4\\cdot 3 = -93$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: y''(0) = -93."
+      }
+    },
+    "unlim-M06-q184": {
+      "conceptSummary": "For $y = e^{ax}(p\\cos(bx) + q\\sin(bx))$, apply the product rule twice (or the ODE $y'' - 2ay' + (a^2 + b^2)y = 0$) to obtain $y''(0) = p(a^2 - b^2) + 2abq$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "First derivative at $x = 0$",
+          "bodyLatex": "$y'(x) = e^{4x}\\bigl[20\\cos(3x) + 10\\sin(3x)\\bigr]$, so $y'(0) = 20$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Second derivative at $x = 0$",
+          "bodyLatex": "Differentiating once more and setting $x = 0$ (matching $a=4, b=3, p=2, q=4$): $y''(0) = 2(16 - 9) + 2\\cdot 4\\cdot 3\\cdot 4 = 110$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: y''(0) = 110."
+      }
+    },
+    "unlim-M06-q185": {
+      "conceptSummary": "Differentiate term by term w.r.t. $x$ using the product rule on $bxy$ and chain rule on $cy^2$: $\\dfrac{dy}{dx} = -\\dfrac{2ax + by}{bx + 2cy}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Differentiate implicitly w.r.t. $x$",
+          "bodyLatex": "$8x - 3\\left(y + x\\dfrac{dy}{dx}\\right) + 4y\\dfrac{dy}{dx} = 0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve and substitute $(2, -1)$",
+          "bodyLatex": "$\\dfrac{dy}{dx} = -\\dfrac{8\\cdot 2 - 3\\cdot (-1)}{-3\\cdot 2 + 4\\cdot (-1)} = -\\dfrac{19}{-10} = \\frac{19}{10}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: -(2*a*x0 + b*y0)/(b*x0 + 2*c*y0) = 19/10 (k=24)."
+      }
+    },
+    "unlim-M06-q186": {
+      "conceptSummary": "Differentiate term by term w.r.t. $x$ using the product rule on $bxy$ and chain rule on $cy^2$: $\\dfrac{dy}{dx} = -\\dfrac{2ax + by}{bx + 2cy}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Differentiate implicitly w.r.t. $x$",
+          "bodyLatex": "$8x - 3\\left(y + x\\dfrac{dy}{dx}\\right) + 4y\\dfrac{dy}{dx} = 0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve and substitute $(-1, -1)$",
+          "bodyLatex": "$\\dfrac{dy}{dx} = -\\dfrac{8\\cdot (-1) - 3\\cdot (-1)}{-3\\cdot (-1) + 4\\cdot (-1)} = -\\dfrac{-5}{-1} = -5$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: -(2*a*x0 + b*y0)/(b*x0 + 2*c*y0) = -5 (k=3)."
+      }
+    },
+    "unlim-M06-q187": {
+      "conceptSummary": "Differentiate term by term w.r.t. $x$ using the product rule on $bxy$ and chain rule on $cy^2$: $\\dfrac{dy}{dx} = -\\dfrac{2ax + by}{bx + 2cy}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Differentiate implicitly w.r.t. $x$",
+          "bodyLatex": "$6x - 3\\left(y + x\\dfrac{dy}{dx}\\right) + 4y\\dfrac{dy}{dx} = 0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve and substitute $(3, 3)$",
+          "bodyLatex": "$\\dfrac{dy}{dx} = -\\dfrac{6\\cdot 3 - 3\\cdot 3}{-3\\cdot 3 + 4\\cdot 3} = -\\dfrac{9}{3} = -3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: -(2*a*x0 + b*y0)/(b*x0 + 2*c*y0) = -3 (k=18)."
+      }
+    },
+    "unlim-M06-q188": {
+      "conceptSummary": "Differentiate term by term w.r.t. $x$ using the product rule on $bxy$ and chain rule on $cy^2$: $\\dfrac{dy}{dx} = -\\dfrac{2ax + by}{bx + 2cy}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Differentiate implicitly w.r.t. $x$",
+          "bodyLatex": "$2x + 3\\left(y + x\\dfrac{dy}{dx}\\right) + 6y\\dfrac{dy}{dx} = 0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve and substitute $(1, 3)$",
+          "bodyLatex": "$\\dfrac{dy}{dx} = -\\dfrac{2\\cdot 1 + 3\\cdot 3}{3\\cdot 1 + 6\\cdot 3} = -\\dfrac{11}{21} = - \\frac{11}{21}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: -(2*a*x0 + b*y0)/(b*x0 + 2*c*y0) = -11/21 (k=37)."
+      }
+    },
+    "unlim-M06-q189": {
+      "conceptSummary": "Since $r > q > 0$, $y$ and $x$ share the same sign; split $|y|$ into $y \\ge 0$ and $y < 0$ to obtain two linear branches meeting at the origin.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Split into $x \\ge 0$ and $x < 0$ branches",
+          "bodyLatex": "For $y \\ge 0$ ($x \\ge 0$): $3x = (3 - 2)y \\implies y = 3x$. For $y < 0$ ($x < 0$): $3x = (3 + 2)y \\implies y = \\frac{3}{5}x$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Subtract the slopes at $x = 1$ and $x = -1$",
+          "bodyLatex": "$y'(1) - y'(-1) = 3 - \\frac{3}{5} = \\frac{12}{5}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: p/(r-q) - p/(r+q) = 2*p*q/(r^2-q^2) = 12/5."
+      }
+    },
+    "unlim-M06-q190": {
+      "conceptSummary": "Since $r > q > 0$, $y$ and $x$ share the same sign; split $|y|$ into $y \\ge 0$ and $y < 0$ to obtain two linear branches meeting at the origin.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Split into $x \\ge 0$ and $x < 0$ branches",
+          "bodyLatex": "For $y \\ge 0$ ($x \\ge 0$): $x = (7 - 3)y \\implies y = \\frac{1}{4}x$. For $y < 0$ ($x < 0$): $x = (7 + 3)y \\implies y = \\frac{1}{10}x$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Subtract the slopes at $x = 1$ and $x = -1$",
+          "bodyLatex": "$y'(1) - y'(-1) = \\frac{1}{4} - \\frac{1}{10} = \\frac{3}{20}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: p/(r-q) - p/(r+q) = 2*p*q/(r^2-q^2) = 3/20."
+      }
+    },
+    "unlim-M06-q191": {
+      "conceptSummary": "Since $r > q > 0$, $y$ and $x$ share the same sign; split $|y|$ into $y \\ge 0$ and $y < 0$ to obtain two linear branches meeting at the origin.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Split into $x \\ge 0$ and $x < 0$ branches",
+          "bodyLatex": "For $y \\ge 0$ ($x \\ge 0$): $x = (7 - 4)y \\implies y = \\frac{1}{3}x$. For $y < 0$ ($x < 0$): $x = (7 + 4)y \\implies y = \\frac{1}{11}x$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Subtract the slopes at $x = 1$ and $x = -1$",
+          "bodyLatex": "$y'(1) - y'(-1) = \\frac{1}{3} - \\frac{1}{11} = \\frac{8}{33}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: p/(r-q) - p/(r+q) = 2*p*q/(r^2-q^2) = 8/33."
+      }
+    },
+    "unlim-M06-q192": {
+      "conceptSummary": "Since $r > q > 0$, $y$ and $x$ share the same sign; split $|y|$ into $y \\ge 0$ and $y < 0$ to obtain two linear branches meeting at the origin.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Split into $x \\ge 0$ and $x < 0$ branches",
+          "bodyLatex": "For $y \\ge 0$ ($x \\ge 0$): $2x = (3 - 1)y \\implies y = x$. For $y < 0$ ($x < 0$): $2x = (3 + 1)y \\implies y = \\frac{1}{2}x$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Subtract the slopes at $x = 1$ and $x = -1$",
+          "bodyLatex": "$y'(1) - y'(-1) = 1 - \\frac{1}{2} = \\frac{1}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: p/(r-q) - p/(r+q) = 2*p*q/(r^2-q^2) = 1/2."
+      }
+    },
+    "unlim-M06-q193": {
+      "conceptSummary": "Parametric chain rule: $\\dfrac{dy}{dx} = \\dfrac{dy/dt}{dx/dt}$ whenever $\\dfrac{dx}{dt} \\neq 0$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Differentiate $x(t)$ and $y(t)$ w.r.t. $t$",
+          "bodyLatex": "$\\dfrac{dx}{dt} = 4t + 3 \\Big|_{t=-1} = -1$, and $\\dfrac{dy}{dt} = 3t^2 + 2 \\Big|_{t=-1} = 5$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Take the ratio",
+          "bodyLatex": "$\\dfrac{dy}{dx} = \\dfrac{5}{-1} = -5$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dy/dx at t=-1 is 5/-1 = -5."
+      }
+    },
+    "unlim-M06-q194": {
+      "conceptSummary": "Parametric chain rule: $\\dfrac{dy}{dx} = \\dfrac{dy/dt}{dx/dt}$ whenever $\\dfrac{dx}{dt} \\neq 0$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Differentiate $x(t)$ and $y(t)$ w.r.t. $t$",
+          "bodyLatex": "$\\dfrac{dx}{dt} = 6t + 4 \\Big|_{t=2} = 16$, and $\\dfrac{dy}{dt} = 3t^2 + 5 \\Big|_{t=2} = 17$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Take the ratio",
+          "bodyLatex": "$\\dfrac{dy}{dx} = \\frac{17}{16}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dy/dx at t=2 is 17/16 = 17/16."
+      }
+    },
+    "unlim-M06-q195": {
+      "conceptSummary": "Parametric chain rule: $\\dfrac{dy}{dx} = \\dfrac{dy/dt}{dx/dt}$ whenever $\\dfrac{dx}{dt} \\neq 0$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Differentiate $x(t)$ and $y(t)$ w.r.t. $t$",
+          "bodyLatex": "$\\dfrac{dx}{dt} = 6t + 3 \\Big|_{t=-2} = -9$, and $\\dfrac{dy}{dt} = 3t^2 + 2 \\Big|_{t=-2} = 14$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Take the ratio",
+          "bodyLatex": "$\\dfrac{dy}{dx} = \\dfrac{14}{-9} = - \\frac{14}{9}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dy/dx at t=-2 is 14/-9 = -14/9."
+      }
+    },
+    "unlim-M06-q196": {
+      "conceptSummary": "Parametric chain rule: $\\dfrac{dy}{dx} = \\dfrac{dy/dt}{dx/dt}$ whenever $\\dfrac{dx}{dt} \\neq 0$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Differentiate $x(t)$ and $y(t)$ w.r.t. $t$",
+          "bodyLatex": "$\\dfrac{dx}{dt} = 8t - 4 \\Big|_{t=1} = 4$, and $\\dfrac{dy}{dt} = 3t^2 + 5 \\Big|_{t=1} = 8$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Take the ratio",
+          "bodyLatex": "$\\dfrac{dy}{dx} = \\dfrac{8}{4} = 2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dy/dx at t=1 is 8/4 = 2."
+      }
+    },
+    "unlim-M06-q197": {
+      "conceptSummary": "Never divide $\\ddot{y}$ by $\\ddot{x}$! Use $\\dfrac{d^2y}{dx^2} = \\dfrac{d}{dt}\\!\\left(\\dfrac{dy}{dx}\\right) \\cdot \\dfrac{1}{dx/dt} = \\dfrac{\\dot{x}\\ddot{y} - \\dot{y}\\ddot{x}}{\\dot{x}^3}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute $dy/dx$",
+          "bodyLatex": "$\\dot{x} = 4t$, $\\dot{y} = 6t^2 - 6$, so $\\dfrac{dy}{dx} = \\frac{3}{2}t - \\frac{3}{2}t^{-1}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Differentiate w.r.t. $t$ and divide by $\\dot{x} = 4t$",
+          "bodyLatex": "$\\dfrac{d^2y}{dx^2} = \\dfrac{1}{4t}\\cdot\\dfrac{6t^2 + 6}{4t^2} = \\dfrac{6t^2 + 6}{16t^3}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Substitute $t = -2$",
+          "bodyLatex": "$\\left.\\dfrac{d^2y}{dx^2}\\right|_{t=-2} = \\dfrac{30}{-128} = - \\frac{15}{64}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (3*b*t0^2 - c)/(4*a^2*t0^3) = -15/64."
+      }
+    },
+    "unlim-M06-q198": {
+      "conceptSummary": "Never divide $\\ddot{y}$ by $\\ddot{x}$! Use $\\dfrac{d^2y}{dx^2} = \\dfrac{d}{dt}\\!\\left(\\dfrac{dy}{dx}\\right) \\cdot \\dfrac{1}{dx/dt} = \\dfrac{\\dot{x}\\ddot{y} - \\dot{y}\\ddot{x}}{\\dot{x}^3}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute $dy/dx$",
+          "bodyLatex": "$\\dot{x} = 2t$, $\\dot{y} = 9t^2 + 2$, so $\\dfrac{dy}{dx} = \\frac{9}{2}t + t^{-1}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Differentiate w.r.t. $t$ and divide by $\\dot{x} = 2t$",
+          "bodyLatex": "$\\dfrac{d^2y}{dx^2} = \\dfrac{1}{2t}\\cdot\\dfrac{9t^2 - 2}{2t^2} = \\dfrac{9t^2 - 2}{4t^3}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Substitute $t = -2$",
+          "bodyLatex": "$\\left.\\dfrac{d^2y}{dx^2}\\right|_{t=-2} = \\dfrac{34}{-32} = - \\frac{17}{16}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (3*b*t0^2 - c)/(4*a^2*t0^3) = -17/16."
+      }
+    },
+    "unlim-M06-q199": {
+      "conceptSummary": "Never divide $\\ddot{y}$ by $\\ddot{x}$! Use $\\dfrac{d^2y}{dx^2} = \\dfrac{d}{dt}\\!\\left(\\dfrac{dy}{dx}\\right) \\cdot \\dfrac{1}{dx/dt} = \\dfrac{\\dot{x}\\ddot{y} - \\dot{y}\\ddot{x}}{\\dot{x}^3}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute $dy/dx$",
+          "bodyLatex": "$\\dot{x} = 6t$, $\\dot{y} = 3t^2 - 6$, so $\\dfrac{dy}{dx} = \\frac{1}{2}t - t^{-1}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Differentiate w.r.t. $t$ and divide by $\\dot{x} = 6t$",
+          "bodyLatex": "$\\dfrac{d^2y}{dx^2} = \\dfrac{1}{6t}\\cdot\\dfrac{3t^2 + 6}{6t^2} = \\dfrac{3t^2 + 6}{36t^3}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Substitute $t = 1$",
+          "bodyLatex": "$\\left.\\dfrac{d^2y}{dx^2}\\right|_{t=1} = \\dfrac{9}{36} = \\frac{1}{4}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (3*b*t0^2 - c)/(4*a^2*t0^3) = 1/4."
+      }
+    },
+    "unlim-M06-q200": {
+      "conceptSummary": "Never divide $\\ddot{y}$ by $\\ddot{x}$! Use $\\dfrac{d^2y}{dx^2} = \\dfrac{d}{dt}\\!\\left(\\dfrac{dy}{dx}\\right) \\cdot \\dfrac{1}{dx/dt} = \\dfrac{\\dot{x}\\ddot{y} - \\dot{y}\\ddot{x}}{\\dot{x}^3}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute $dy/dx$",
+          "bodyLatex": "$\\dot{x} = 2t$, $\\dot{y} = 3t^2 - 2$, so $\\dfrac{dy}{dx} = \\frac{3}{2}t - t^{-1}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Differentiate w.r.t. $t$ and divide by $\\dot{x} = 2t$",
+          "bodyLatex": "$\\dfrac{d^2y}{dx^2} = \\dfrac{1}{2t}\\cdot\\dfrac{3t^2 + 2}{2t^2} = \\dfrac{3t^2 + 2}{4t^3}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Substitute $t = -1$",
+          "bodyLatex": "$\\left.\\dfrac{d^2y}{dx^2}\\right|_{t=-1} = \\dfrac{5}{-4} = - \\frac{5}{4}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (3*b*t0^2 - c)/(4*a^2*t0^3) = -5/4."
+      }
+    },
+    "unlim-M06-q201": {
+      "conceptSummary": "For variable base and exponent $y = u^v$, take $\\ln y = v\\ln u$ and differentiate: $y' = u^v\\left(v'\\ln u + \\dfrac{v u'}{u}\\right)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Take natural logarithm and differentiate",
+          "bodyLatex": "$\\ln y = (4x^{2} - 5x)\\ln\\!\\left(\\dfrac{x}{5}\\right) \\implies \\dfrac{y'}{y} = (8x - 5)\\ln\\!\\left(\\dfrac{x}{5}\\right) + \\dfrac{4x^{2} - 5x}{x}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Substitute $x = 5$",
+          "bodyLatex": "At $x = 5$, $y = 1$ and $\\ln 1 = 0$, so $y'(5) = 4\\cdot 5 - 5 = 15$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: y'(k) = a*k + b = 15."
+      }
+    },
+    "unlim-M06-q202": {
+      "conceptSummary": "For variable base and exponent $y = u^v$, take $\\ln y = v\\ln u$ and differentiate: $y' = u^v\\left(v'\\ln u + \\dfrac{v u'}{u}\\right)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Take natural logarithm and differentiate",
+          "bodyLatex": "$\\ln y = (3x^{2} + 5x)\\ln\\!\\left(\\dfrac{x}{2}\\right) \\implies \\dfrac{y'}{y} = (6x + 5)\\ln\\!\\left(\\dfrac{x}{2}\\right) + \\dfrac{3x^{2} + 5x}{x}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Substitute $x = 2$",
+          "bodyLatex": "At $x = 2$, $y = 1$ and $\\ln 1 = 0$, so $y'(2) = 3\\cdot 2 + 5 = 11$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: y'(k) = a*k + b = 11."
+      }
+    },
+    "unlim-M06-q203": {
+      "conceptSummary": "For variable base and exponent $y = u^v$, take $\\ln y = v\\ln u$ and differentiate: $y' = u^v\\left(v'\\ln u + \\dfrac{v u'}{u}\\right)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Take natural logarithm and differentiate",
+          "bodyLatex": "$\\ln y = (3x^{2} + 4x)\\ln\\!\\left(\\dfrac{x}{3}\\right) \\implies \\dfrac{y'}{y} = (6x + 4)\\ln\\!\\left(\\dfrac{x}{3}\\right) + \\dfrac{3x^{2} + 4x}{x}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Substitute $x = 3$",
+          "bodyLatex": "At $x = 3$, $y = 1$ and $\\ln 1 = 0$, so $y'(3) = 3\\cdot 3 + 4 = 13$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: y'(k) = a*k + b = 13."
+      }
+    },
+    "unlim-M06-q204": {
+      "conceptSummary": "For variable base and exponent $y = u^v$, take $\\ln y = v\\ln u$ and differentiate: $y' = u^v\\left(v'\\ln u + \\dfrac{v u'}{u}\\right)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Take natural logarithm and differentiate",
+          "bodyLatex": "$\\ln y = (3x^{2} - 2x)\\ln\\!\\left(\\dfrac{x}{3}\\right) \\implies \\dfrac{y'}{y} = (6x - 2)\\ln\\!\\left(\\dfrac{x}{3}\\right) + \\dfrac{3x^{2} - 2x}{x}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Substitute $x = 3$",
+          "bodyLatex": "At $x = 3$, $y = 1$ and $\\ln 1 = 0$, so $y'(3) = 3\\cdot 3 - 2 = 7$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: y'(k) = a*k + b = 7."
+      }
+    },
+    "unlim-M06-q205": {
+      "conceptSummary": "Split $\\ln(u/v) = \\ln u - \\ln v$ before differentiating, then substitute $\\tan(\\pi/4) = 1$ and $\\sec^2(\\pi/4) = 2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Differentiate after splitting the log",
+          "bodyLatex": "$\\phi'(\\theta) = \\dfrac{\\sec^2\\theta}{6 + \\tan\\theta} + \\dfrac{\\sec^2\\theta}{6 - \\tan\\theta} = \\dfrac{12\\sec^2\\theta}{36 - \\tan^2\\theta}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate at $\\theta = \\pi/4$",
+          "bodyLatex": "$\\phi'(\\pi/4) = \\dfrac{12\\cdot 2}{36 - 1} = \\frac{24}{35}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 4*a*b/(a^2 - b^2) = 24/35."
+      }
+    },
+    "unlim-M06-q206": {
+      "conceptSummary": "Split $\\ln(u/v) = \\ln u - \\ln v$ before differentiating, then substitute $\\tan(\\pi/4) = 1$ and $\\sec^2(\\pi/4) = 2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Differentiate after splitting the log",
+          "bodyLatex": "$\\phi'(\\theta) = \\dfrac{2\\sec^2\\theta}{5 + 2\\tan\\theta} + \\dfrac{2\\sec^2\\theta}{5 - 2\\tan\\theta} = \\dfrac{20\\sec^2\\theta}{25 - 4\\tan^2\\theta}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate at $\\theta = \\pi/4$",
+          "bodyLatex": "$\\phi'(\\pi/4) = \\dfrac{20\\cdot 2}{25 - 4} = \\frac{40}{21}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 4*a*b/(a^2 - b^2) = 40/21."
+      }
+    },
+    "unlim-M06-q207": {
+      "conceptSummary": "Split $\\ln(u/v) = \\ln u - \\ln v$ before differentiating, then substitute $\\tan(\\pi/4) = 1$ and $\\sec^2(\\pi/4) = 2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Differentiate after splitting the log",
+          "bodyLatex": "$\\phi'(\\theta) = \\dfrac{4\\sec^2\\theta}{5 + 4\\tan\\theta} + \\dfrac{4\\sec^2\\theta}{5 - 4\\tan\\theta} = \\dfrac{40\\sec^2\\theta}{25 - 16\\tan^2\\theta}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate at $\\theta = \\pi/4$",
+          "bodyLatex": "$\\phi'(\\pi/4) = \\dfrac{40\\cdot 2}{25 - 16} = \\frac{80}{9}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 4*a*b/(a^2 - b^2) = 80/9."
+      }
+    },
+    "unlim-M06-q208": {
+      "conceptSummary": "Split $\\ln(u/v) = \\ln u - \\ln v$ before differentiating, then substitute $\\tan(\\pi/4) = 1$ and $\\sec^2(\\pi/4) = 2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Differentiate after splitting the log",
+          "bodyLatex": "$\\phi'(\\theta) = \\dfrac{2\\sec^2\\theta}{3 + 2\\tan\\theta} + \\dfrac{2\\sec^2\\theta}{3 - 2\\tan\\theta} = \\dfrac{12\\sec^2\\theta}{9 - 4\\tan^2\\theta}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate at $\\theta = \\pi/4$",
+          "bodyLatex": "$\\phi'(\\pi/4) = \\dfrac{12\\cdot 2}{9 - 4} = \\frac{24}{5}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 4*a*b/(a^2 - b^2) = 24/5."
+      }
+    },
+    "unlim-M06-q209": {
+      "conceptSummary": "For $u, v > 0$, $\\tan^{-1}\\!\\left(\\dfrac{u - v}{1 + uv}\\right) = \\tan^{-1} u - \\tan^{-1} v$; here $u = x+k+1$, $v = x+k$ telescopes the entire sum.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Telescope the sum",
+          "bodyLatex": "Each term splits as $\\tan^{-1}(x+k+1) - \\tan^{-1}(x+k)$, so $y = \\tan^{-1}(x + 5) - \\tan^{-1}(x)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Differentiate and evaluate at $x = 4$",
+          "bodyLatex": "$\\dfrac{dy}{dx} = \\dfrac{1}{1 + (x+5)^2} - \\dfrac{1}{1 + x^2} \\implies y'(4) = \\frac{1}{82} - \\frac{1}{17} = - \\frac{65}{1394}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 1/(1+(x0+n)^2) - 1/(1+x0^2) = -65/1394."
+      }
+    },
+    "unlim-M06-q210": {
+      "conceptSummary": "For $u, v > 0$, $\\tan^{-1}\\!\\left(\\dfrac{u - v}{1 + uv}\\right) = \\tan^{-1} u - \\tan^{-1} v$; here $u = x+k+1$, $v = x+k$ telescopes the entire sum.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Telescope the sum",
+          "bodyLatex": "Each term splits as $\\tan^{-1}(x+k+1) - \\tan^{-1}(x+k)$, so $y = \\tan^{-1}(x + 7) - \\tan^{-1}(x)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Differentiate and evaluate at $x = 2$",
+          "bodyLatex": "$\\dfrac{dy}{dx} = \\dfrac{1}{1 + (x+7)^2} - \\dfrac{1}{1 + x^2} \\implies y'(2) = \\frac{1}{82} - \\frac{1}{5} = - \\frac{77}{410}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 1/(1+(x0+n)^2) - 1/(1+x0^2) = -77/410."
+      }
+    },
+    "unlim-M06-q211": {
+      "conceptSummary": "For $u, v > 0$, $\\tan^{-1}\\!\\left(\\dfrac{u - v}{1 + uv}\\right) = \\tan^{-1} u - \\tan^{-1} v$; here $u = x+k+1$, $v = x+k$ telescopes the entire sum.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Telescope the sum",
+          "bodyLatex": "Each term splits as $\\tan^{-1}(x+k+1) - \\tan^{-1}(x+k)$, so $y = \\tan^{-1}(x + 4) - \\tan^{-1}(x)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Differentiate and evaluate at $x = 2$",
+          "bodyLatex": "$\\dfrac{dy}{dx} = \\dfrac{1}{1 + (x+4)^2} - \\dfrac{1}{1 + x^2} \\implies y'(2) = \\frac{1}{37} - \\frac{1}{5} = - \\frac{32}{185}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 1/(1+(x0+n)^2) - 1/(1+x0^2) = -32/185."
+      }
+    },
+    "unlim-M06-q212": {
+      "conceptSummary": "For $u, v > 0$, $\\tan^{-1}\\!\\left(\\dfrac{u - v}{1 + uv}\\right) = \\tan^{-1} u - \\tan^{-1} v$; here $u = x+k+1$, $v = x+k$ telescopes the entire sum.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Telescope the sum",
+          "bodyLatex": "Each term splits as $\\tan^{-1}(x+k+1) - \\tan^{-1}(x+k)$, so $y = \\tan^{-1}(x + 3) - \\tan^{-1}(x)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Differentiate and evaluate at $x = 1$",
+          "bodyLatex": "$\\dfrac{dy}{dx} = \\dfrac{1}{1 + (x+3)^2} - \\dfrac{1}{1 + x^2} \\implies y'(1) = \\frac{1}{17} - \\frac{1}{2} = - \\frac{15}{34}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 1/(1+(x0+n)^2) - 1/(1+x0^2) = -15/34."
+      }
+    },
+    "unlim-M06-q213": {
+      "conceptSummary": "Differentiating $h'(x) = W f^2 + (f')^2$ gives $h''(x) = 2f'(Wf + f'') = 0$, so $h'(x)$ is constant and $h(x)$ is linear.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Prove $h'(x)$ is constant",
+          "bodyLatex": "$h''(x) = 2\\cdot 16 f(x)f'(x) + 2f'(x)f''(x) = 2f'(x)\\bigl(16f(x) - 16f(x)\\bigr) = 0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate the constant slope at $x = 0$",
+          "bodyLatex": "$h'(x) = h'(0) = 16\\cdot 2^2 + 3^2 = 73$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Compute $h(3)$",
+          "bodyLatex": "$h(3) = h(1) + 73(3 - 1) = -2 + 146 = 144$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: y1 + (W*p^2 + q^2)*(x2 - x1) = 144."
+      }
+    },
+    "unlim-M06-q214": {
+      "conceptSummary": "Differentiating $h'(x) = W f^2 + (f')^2$ gives $h''(x) = 2f'(Wf + f'') = 0$, so $h'(x)$ is constant and $h(x)$ is linear.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Prove $h'(x)$ is constant",
+          "bodyLatex": "$h''(x) = 2\\cdot 4 f(x)f'(x) + 2f'(x)f''(x) = 2f'(x)\\bigl(4f(x) - 4f(x)\\bigr) = 0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate the constant slope at $x = 0$",
+          "bodyLatex": "$h'(x) = h'(0) = 4\\cdot 3^2 + 4^2 = 52$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Compute $h(5)$",
+          "bodyLatex": "$h(5) = h(1) + 52(5 - 1) = -5 + 208 = 203$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: y1 + (W*p^2 + q^2)*(x2 - x1) = 203."
+      }
+    },
+    "unlim-M06-q215": {
+      "conceptSummary": "Differentiating $h'(x) = W f^2 + (f')^2$ gives $h''(x) = 2f'(Wf + f'') = 0$, so $h'(x)$ is constant and $h(x)$ is linear.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Prove $h'(x)$ is constant",
+          "bodyLatex": "$h''(x) = 2\\cdot 16 f(x)f'(x) + 2f'(x)f''(x) = 2f'(x)\\bigl(16f(x) - 16f(x)\\bigr) = 0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate the constant slope at $x = 0$",
+          "bodyLatex": "$h'(x) = h'(0) = 16\\cdot 3^2 + 1^2 = 145$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Compute $h(5)$",
+          "bodyLatex": "$h(5) = h(1) + 145(5 - 1) = -5 + 580 = 575$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: y1 + (W*p^2 + q^2)*(x2 - x1) = 575."
+      }
+    },
+    "unlim-M06-q216": {
+      "conceptSummary": "Differentiating $h'(x) = W f^2 + (f')^2$ gives $h''(x) = 2f'(Wf + f'') = 0$, so $h'(x)$ is constant and $h(x)$ is linear.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Prove $h'(x)$ is constant",
+          "bodyLatex": "$h''(x) = 2\\cdot 9 f(x)f'(x) + 2f'(x)f''(x) = 2f'(x)\\bigl(9f(x) - 9f(x)\\bigr) = 0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate the constant slope at $x = 0$",
+          "bodyLatex": "$h'(x) = h'(0) = 9\\cdot 1^2 + 1^2 = 10$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Compute $h(4)$",
+          "bodyLatex": "$h(4) = h(1) + 10(4 - 1) = 5 + 30 = 35$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: y1 + (W*p^2 + q^2)*(x2 - x1) = 35."
+      }
+    },
+    "unlim-M06-q217": {
+      "conceptSummary": "Substitute $ax = \\tan\\theta$ with $|\\theta| < \\pi/4$: $\\tan^{-1}\\!\\left(\\dfrac{2ax}{1 - a^2x^2}\\right) = 2\\tan^{-1}(ax)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Simplify via double-angle substitution",
+          "bodyLatex": "Since $|2x| < 1$, $y = 2\\tan^{-1}(2x)$, so $\\dfrac{dy}{dx} = \\dfrac{4}{1 + 4x^{2}}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate at $x = 1/6$",
+          "bodyLatex": "$\\dfrac{4}{1 + 4/36} = \\dfrac{144}{40} = \\frac{18}{5}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 2*a*m^2/(m^2 + a^2) = 18/5."
+      }
+    },
+    "unlim-M06-q218": {
+      "conceptSummary": "Substitute $ax = \\tan\\theta$ with $|\\theta| < \\pi/4$: $\\tan^{-1}\\!\\left(\\dfrac{2ax}{1 - a^2x^2}\\right) = 2\\tan^{-1}(ax)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Simplify via double-angle substitution",
+          "bodyLatex": "Since $|2x| < 1$, $y = 2\\tan^{-1}(2x)$, so $\\dfrac{dy}{dx} = \\dfrac{4}{1 + 4x^{2}}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate at $x = 1/5$",
+          "bodyLatex": "$\\dfrac{4}{1 + 4/25} = \\frac{100}{29}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 2*a*m^2/(m^2 + a^2) = 100/29."
+      }
+    },
+    "unlim-M06-q219": {
+      "conceptSummary": "Substitute $ax = \\tan\\theta$ with $|\\theta| < \\pi/4$: $\\tan^{-1}\\!\\left(\\dfrac{2ax}{1 - a^2x^2}\\right) = 2\\tan^{-1}(ax)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Simplify via double-angle substitution",
+          "bodyLatex": "Since $|4x| < 1$, $y = 2\\tan^{-1}(4x)$, so $\\dfrac{dy}{dx} = \\dfrac{8}{1 + 16x^{2}}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate at $x = 1/5$",
+          "bodyLatex": "$\\dfrac{8}{1 + 16/25} = \\frac{200}{41}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 2*a*m^2/(m^2 + a^2) = 200/41."
+      }
+    },
+    "unlim-M06-q220": {
+      "conceptSummary": "Substitute $ax = \\tan\\theta$ with $|\\theta| < \\pi/4$: $\\tan^{-1}\\!\\left(\\dfrac{2ax}{1 - a^2x^2}\\right) = 2\\tan^{-1}(ax)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Simplify via double-angle substitution",
+          "bodyLatex": "Since $|x| < 1$, $y = 2\\tan^{-1}(x)$, so $\\dfrac{dy}{dx} = \\dfrac{2}{1 + x^{2}}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate at $x = 1/5$",
+          "bodyLatex": "$\\dfrac{2}{1 + 1/25} = \\dfrac{50}{26} = \\frac{25}{13}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 2*a*m^2/(m^2 + a^2) = 25/13."
+      }
+    },
+    "unlim-M06-q221": {
+      "conceptSummary": "Leibniz rule: $(uv)^{(n)} = \\sum_{r=0}^{n}\\binom{n}{r} u^{(r)} v^{(n-r)}$; for $u(x) = px^2 + qx$, only $r = 1, 2$ are non-zero at $x = 0$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply Leibniz theorem at $x = 0$",
+          "bodyLatex": "With $u(x) = 3x^{2} - 3x$ and $v(x) = e^{-2x}$: $u(0) = 0$, $u'(0) = -3$, $u''(0) = 6$, and $v^{(k)}(0) = (-2)^k$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Sum the surviving terms ($r = 1, 2$)",
+          "bodyLatex": "$f^{(4)}(0) = \\binom{4}{1}\\cdot (-3)\\cdot (-2)^{3} + \\binom{4}{2}\\cdot 6\\cdot (-2)^{2} = 96 + 144 = 240$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: diff(f, x, 4) at 0 = 240."
+      }
+    },
+    "unlim-M06-q222": {
+      "conceptSummary": "Leibniz rule: $(uv)^{(n)} = \\sum_{r=0}^{n}\\binom{n}{r} u^{(r)} v^{(n-r)}$; for $u(x) = px^2 + qx$, only $r = 1, 2$ are non-zero at $x = 0$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply Leibniz theorem at $x = 0$",
+          "bodyLatex": "With $u(x) = 3x^{2} - 2x$ and $v(x) = e^{-2x}$: $u(0) = 0$, $u'(0) = -2$, $u''(0) = 6$, and $v^{(k)}(0) = (-2)^k$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Sum the surviving terms ($r = 1, 2$)",
+          "bodyLatex": "$f^{(4)}(0) = \\binom{4}{1}\\cdot (-2)\\cdot (-2)^{3} + \\binom{4}{2}\\cdot 6\\cdot (-2)^{2} = 64 + 144 = 208$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: diff(f, x, 4) at 0 = 208."
+      }
+    },
+    "unlim-M06-q223": {
+      "conceptSummary": "Leibniz rule: $(uv)^{(n)} = \\sum_{r=0}^{n}\\binom{n}{r} u^{(r)} v^{(n-r)}$; for $u(x) = px^2 + qx$, only $r = 1, 2$ are non-zero at $x = 0$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply Leibniz theorem at $x = 0$",
+          "bodyLatex": "With $u(x) = x^{2} + x$ and $v(x) = e^{2x}$: $u(0) = 0$, $u'(0) = 1$, $u''(0) = 2$, and $v^{(k)}(0) = 2^k$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Sum the surviving terms ($r = 1, 2$)",
+          "bodyLatex": "$f^{(5)}(0) = \\binom{5}{1}\\cdot 2^{4} + \\binom{5}{2}\\cdot 2\\cdot 2^{3} = 80 + 160 = 240$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: diff(f, x, 5) at 0 = 240."
+      }
+    },
+    "unlim-M06-q224": {
+      "conceptSummary": "Leibniz rule: $(uv)^{(n)} = \\sum_{r=0}^{n}\\binom{n}{r} u^{(r)} v^{(n-r)}$; for $u(x) = px^2 + qx$, only $r = 1, 2$ are non-zero at $x = 0$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply Leibniz theorem at $x = 0$",
+          "bodyLatex": "With $u(x) = x^{2} + x$ and $v(x) = e^{3x}$: $u(0) = 0$, $u'(0) = 1$, $u''(0) = 2$, and $v^{(k)}(0) = 3^k$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Sum the surviving terms ($r = 1, 2$)",
+          "bodyLatex": "$f^{(4)}(0) = \\binom{4}{1}\\cdot 3^{3} + \\binom{4}{2}\\cdot 2\\cdot 3^{2} = 108 + 108 = 216$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: diff(f, x, 4) at 0 = 216."
+      }
+    },
+    "unlim-M06-q225": {
+      "conceptSummary": "Standard $n$-th derivative shift: $\\dfrac{d^n}{dx^n}\\sin(kx) = k^n\\sin\\!\\left(kx + \\dfrac{n\\pi}{2}\\right)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the phase-shift formula at $x = 0$",
+          "bodyLatex": "Since $\\sin\\!\\left(\\dfrac{3\\pi}{2}\\right) = -1$, $y^{(3)}(0) = -\\bigl(2\\cdot 3^{3} + 3\\cdot 4^{3}\\bigr)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Compute the integer value",
+          "bodyLatex": "$y^{(3)}(0) = -(54 + 192) = -246$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: diff(y, x, 3) at 0 = -246."
+      }
+    },
+    "unlim-M06-q226": {
+      "conceptSummary": "Standard $n$-th derivative shift: $\\dfrac{d^n}{dx^n}\\sin(kx) = k^n\\sin\\!\\left(kx + \\dfrac{n\\pi}{2}\\right)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the phase-shift formula at $x = 0$",
+          "bodyLatex": "Since $\\sin\\!\\left(\\dfrac{3\\pi}{2}\\right) = -1$, $y^{(3)}(0) = -\\bigl((-3)\\cdot 4^{3} + (-3)\\cdot 3^{3}\\bigr)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Compute the integer value",
+          "bodyLatex": "$y^{(3)}(0) = -(-192 - 81) = 273$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: diff(y, x, 3) at 0 = 273."
+      }
+    },
+    "unlim-M06-q227": {
+      "conceptSummary": "Standard $n$-th derivative shift: $\\dfrac{d^n}{dx^n}\\sin(kx) = k^n\\sin\\!\\left(kx + \\dfrac{n\\pi}{2}\\right)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the phase-shift formula at $x = 0$",
+          "bodyLatex": "Since $\\sin\\!\\left(\\dfrac{3\\pi}{2}\\right) = -1$, $y^{(3)}(0) = -\\bigl(4\\cdot 2^{3} + 3\\cdot 1^{3}\\bigr)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Compute the integer value",
+          "bodyLatex": "$y^{(3)}(0) = -(32 + 3) = -35$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: diff(y, x, 3) at 0 = -35."
+      }
+    },
+    "unlim-M06-q228": {
+      "conceptSummary": "Standard $n$-th derivative shift: $\\dfrac{d^n}{dx^n}\\sin(kx) = k^n\\sin\\!\\left(kx + \\dfrac{n\\pi}{2}\\right)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the phase-shift formula at $x = 0$",
+          "bodyLatex": "Since $\\sin\\!\\left(\\dfrac{5\\pi}{2}\\right) = 1$, $y^{(5)}(0) = \\bigl((-3)\\cdot 2^{5} + (-3)\\cdot 1^{5}\\bigr)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Compute the integer value",
+          "bodyLatex": "$y^{(5)}(0) = (-96 - 3) = -99$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: diff(y, x, 5) at 0 = -99."
+      }
+    },
+    "unlim-M06-q229": {
+      "conceptSummary": "Rolle's Theorem on $[a, b]$ with $f(a)=f(b)=0$: $f'(x) = (x-a)^{m-1}(x-b)^{n-1}[m(x-b) + n(x-a)] = 0 \\implies c = \\dfrac{mb + na}{m + n}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Differentiate and factor out common powers",
+          "bodyLatex": "For $c \\in (-1, 3)$, $c \\neq -1$ and $c \\neq 3$, so $f'(c) = 0$ reduces to $4(c - 3) + 2(c - (-1)) = 0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve for $c$",
+          "bodyLatex": "$c = \\dfrac{4\\cdot 3 + 2\\cdot (-1)}{4 + 2} = \\frac{5}{3}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: Rolle c = (m*b + n*a)/(m + n) = 5/3."
+      }
+    },
+    "unlim-M06-q230": {
+      "conceptSummary": "Rolle's Theorem on $[a, b]$ with $f(a)=f(b)=0$: $f'(x) = (x-a)^{m-1}(x-b)^{n-1}[m(x-b) + n(x-a)] = 0 \\implies c = \\dfrac{mb + na}{m + n}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Differentiate and factor out common powers",
+          "bodyLatex": "For $c \\in (-2, 4)$, $c \\neq -2$ and $c \\neq 4$, so $f'(c) = 0$ reduces to $2(c - 4) + 4(c - (-2)) = 0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve for $c$",
+          "bodyLatex": "$c = \\dfrac{2\\cdot 4 + 4\\cdot (-2)}{2 + 4} = 0$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: Rolle c = (m*b + n*a)/(m + n) = 0."
+      }
+    },
+    "unlim-M06-q231": {
+      "conceptSummary": "Rolle's Theorem on $[a, b]$ with $f(a)=f(b)=0$: $f'(x) = (x-a)^{m-1}(x-b)^{n-1}[m(x-b) + n(x-a)] = 0 \\implies c = \\dfrac{mb + na}{m + n}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Differentiate and factor out common powers",
+          "bodyLatex": "For $c \\in (2, 5)$, $c \\neq 2$ and $c \\neq 5$, so $f'(c) = 0$ reduces to $4(c - 5) + 2(c - 2) = 0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve for $c$",
+          "bodyLatex": "$c = \\dfrac{4\\cdot 5 + 2\\cdot 2}{4 + 2} = 4$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: Rolle c = (m*b + n*a)/(m + n) = 4."
+      }
+    },
+    "unlim-M06-q232": {
+      "conceptSummary": "Rolle's Theorem on $[a, b]$ with $f(a)=f(b)=0$: $f'(x) = (x-a)^{m-1}(x-b)^{n-1}[m(x-b) + n(x-a)] = 0 \\implies c = \\dfrac{mb + na}{m + n}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Differentiate and factor out common powers",
+          "bodyLatex": "For $c \\in (1, 7)$, $c \\neq 1$ and $c \\neq 7$, so $f'(c) = 0$ reduces to $3(c - 7) + (c - 1) = 0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve for $c$",
+          "bodyLatex": "$c = \\dfrac{3\\cdot 7 + 1}{3 + 1} = \\frac{11}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: Rolle c = (m*b + n*a)/(m + n) = 11/2."
+      }
+    },
+    "unlim-M06-q233": {
+      "conceptSummary": "Since $f(-a) = f(0) = 0$ and $e^{-bx} > 0$, $f'(c) = 0$ yields a quadratic whose unique root inside $(-a, 0)$ is the Rolle point.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute $f'(x) = 0$",
+          "bodyLatex": "$f'(x) = e^{-\\frac{7}{8}x}\\left[(2x + 9) - \\dfrac{7}{8}(x^2 + 9x)\\right] = 0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Clear denominator and solve",
+          "bodyLatex": "$7x^2 + 47x - 72 = 0$ gives roots $x = -8$ and $x = \\frac{9}{7}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Select the root in $(-9, 0)$",
+          "bodyLatex": "Only $c = -8$ lies strictly inside $(-9, 0)$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: Rolle c in (-9, 0) is -8 (other root 9/7)."
+      }
+    },
+    "unlim-M06-q234": {
+      "conceptSummary": "Since $f(-a) = f(0) = 0$ and $e^{-bx} > 0$, $f'(c) = 0$ yields a quadratic whose unique root inside $(-a, 0)$ is the Rolle point.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute $f'(x) = 0$",
+          "bodyLatex": "$f'(x) = e^{-\\frac{8}{9}x}\\left[(2x + 10) - \\dfrac{8}{9}(x^2 + 10x)\\right] = 0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Clear denominator and solve",
+          "bodyLatex": "$8x^2 + 62x - 90 = 0$ gives roots $x = -9$ and $x = \\frac{5}{4}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Select the root in $(-10, 0)$",
+          "bodyLatex": "Only $c = -9$ lies strictly inside $(-10, 0)$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: Rolle c in (-10, 0) is -9 (other root 5/4)."
+      }
+    },
+    "unlim-M06-q235": {
+      "conceptSummary": "Since $f(-a) = f(0) = 0$ and $e^{-bx} > 0$, $f'(c) = 0$ yields a quadratic whose unique root inside $(-a, 0)$ is the Rolle point.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute $f'(x) = 0$",
+          "bodyLatex": "$f'(x) = e^{-\\frac{1}{3}x}\\left[(2x + 8) - \\dfrac{1}{3}(x^2 + 8x)\\right] = 0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Clear denominator and solve",
+          "bodyLatex": "$x^2 + 2x - 24 = 0$ gives roots $x = -6$ and $x = 4$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Select the root in $(-8, 0)$",
+          "bodyLatex": "Only $c = -6$ lies strictly inside $(-8, 0)$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: Rolle c in (-8, 0) is -6 (other root 4)."
+      }
+    },
+    "unlim-M06-q236": {
+      "conceptSummary": "Since $f(-a) = f(0) = 0$ and $e^{-bx} > 0$, $f'(c) = 0$ yields a quadratic whose unique root inside $(-a, 0)$ is the Rolle point.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute $f'(x) = 0$",
+          "bodyLatex": "$f'(x) = e^{-\\frac{1}{12}x}\\left[(2x + 7) - \\dfrac{1}{12}(x^2 + 7x)\\right] = 0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Clear denominator and solve",
+          "bodyLatex": "$x^2 - 17x - 84 = 0$ gives roots $x = -4$ and $x = 21$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Select the root in $(-7, 0)$",
+          "bodyLatex": "Only $c = -4$ lies strictly inside $(-7, 0)$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: Rolle c in (-7, 0) is -4 (other root 21)."
+      }
+    },
+    "unlim-M06-q237": {
+      "conceptSummary": "Lagrange's MVT equates the instantaneous slope $f'(c)$ to the secant slope $\\dfrac{f(b) - f(a)}{b - a}$ for some $c \\in (a, b)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute the secant slope",
+          "bodyLatex": "$f(1) = -5$, $f(4) = -32$, so $\\dfrac{f(4) - f(1)}{4 - 1} = -9$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve $f'(c) = -9$",
+          "bodyLatex": "$3c^2 - 12c = -9$ gives $c = 3$ and $c = 1$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Pick the root inside $(1, 4)$",
+          "bodyLatex": "Only $c = 3$ lies in $(1, 4)$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: LMVT c in (1, 4) is 3 (slope=-9)."
+      }
+    },
+    "unlim-M06-q238": {
+      "conceptSummary": "Lagrange's MVT equates the instantaneous slope $f'(c)$ to the secant slope $\\dfrac{f(b) - f(a)}{b - a}$ for some $c \\in (a, b)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute the secant slope",
+          "bodyLatex": "$f(0) = 0$, $f(3) = -27$, so $\\dfrac{f(3) - f(0)}{3 - 0} = -9$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve $f'(c) = -9$",
+          "bodyLatex": "$3c^2 - 12c = -9$ gives $c = 1$ and $c = 3$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Pick the root inside $(0, 3)$",
+          "bodyLatex": "Only $c = 1$ lies in $(0, 3)$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: LMVT c in (0, 3) is 1 (slope=-9)."
+      }
+    },
+    "unlim-M06-q239": {
+      "conceptSummary": "Lagrange's MVT equates the instantaneous slope $f'(c)$ to the secant slope $\\dfrac{f(b) - f(a)}{b - a}$ for some $c \\in (a, b)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute the secant slope",
+          "bodyLatex": "$f(0) = 0$, $f(5) = 75$, so $\\dfrac{f(5) - f(0)}{5 - 0} = 15$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve $f'(c) = 15$",
+          "bodyLatex": "$3c^2 - 4c = 15$ gives $c = 3$ and $c = - \\frac{5}{3}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Pick the root inside $(0, 5)$",
+          "bodyLatex": "Only $c = 3$ lies in $(0, 5)$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: LMVT c in (0, 5) is 3 (slope=15)."
+      }
+    },
+    "unlim-M06-q240": {
+      "conceptSummary": "Lagrange's MVT equates the instantaneous slope $f'(c)$ to the secant slope $\\dfrac{f(b) - f(a)}{b - a}$ for some $c \\in (a, b)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute the secant slope",
+          "bodyLatex": "$f(-3) = 9$, $f(5) = 425$, so $\\dfrac{f(5) - f(-3)}{5 - (-3)} = 52$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve $f'(c) = 52$",
+          "bodyLatex": "$6c^2 + 14c = 52$ gives $c = 2$ and $c = - \\frac{13}{3}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Pick the root inside $(-3, 5)$",
+          "bodyLatex": "Only $c = 2$ lies in $(-3, 5)$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: LMVT c in (-3, 5) is 2 (slope=52)."
+      }
+    },
+    "unlim-M06-q241": {
+      "conceptSummary": "Solve $f'(c) = \\dfrac{p}{2\\sqrt{pc+q}} = \\dfrac{f(b)-f(a)}{b-a}$ for $c \\in (a, b)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute the secant slope",
+          "bodyLatex": "$f(1) = 1$, $f(5) = 3$, so $\\dfrac{f(5) - f(1)}{5 - 1} = \\dfrac{2}{4} = \\frac{1}{2}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Equate to $f'(c)$ and solve for $c$",
+          "bodyLatex": "$\\dfrac{2}{2\\sqrt{2c - 1}} = \\frac{1}{2} \\implies \\sqrt{2c - 1} = 2 \\implies c = \\frac{5}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: LMVT c = 5/2 in (1, 5)."
+      }
+    },
+    "unlim-M06-q242": {
+      "conceptSummary": "Solve $f'(c) = \\dfrac{p}{2\\sqrt{pc+q}} = \\dfrac{f(b)-f(a)}{b-a}$ for $c \\in (a, b)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute the secant slope",
+          "bodyLatex": "$f(2) = 4$, $f(5) = 5$, so $\\dfrac{f(5) - f(2)}{5 - 2} = \\frac{1}{3}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Equate to $f'(c)$ and solve for $c$",
+          "bodyLatex": "$\\dfrac{3}{2\\sqrt{3c + 10}} = \\frac{1}{3} \\implies \\sqrt{3c + 10} = \\frac{9}{2} \\implies c = \\frac{41}{12}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: LMVT c = 41/12 in (2, 5)."
+      }
+    },
+    "unlim-M06-q243": {
+      "conceptSummary": "Solve $f'(c) = \\dfrac{p}{2\\sqrt{pc+q}} = \\dfrac{f(b)-f(a)}{b-a}$ for $c \\in (a, b)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute the secant slope",
+          "bodyLatex": "$f(1) = 1$, $f(13) = 5$, so $\\dfrac{f(13) - f(1)}{13 - 1} = \\dfrac{4}{12} = \\frac{1}{3}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Equate to $f'(c)$ and solve for $c$",
+          "bodyLatex": "$\\dfrac{2}{2\\sqrt{2c - 1}} = \\frac{1}{3} \\implies \\sqrt{2c - 1} = 3 \\implies c = 5$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: LMVT c = 5 in (1, 13)."
+      }
+    },
+    "unlim-M06-q244": {
+      "conceptSummary": "Solve $f'(c) = \\dfrac{p}{2\\sqrt{pc+q}} = \\dfrac{f(b)-f(a)}{b-a}$ for $c \\in (a, b)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute the secant slope",
+          "bodyLatex": "$f(3) = 2$, $f(6) = 4$, so $\\dfrac{f(6) - f(3)}{6 - 3} = \\frac{2}{3}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Equate to $f'(c)$ and solve for $c$",
+          "bodyLatex": "$\\dfrac{4}{2\\sqrt{4c - 8}} = \\frac{2}{3} \\implies \\sqrt{4c - 8} = 3 \\implies c = \\frac{17}{4}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: LMVT c = 17/4 in (3, 6)."
+      }
+    },
+    "unlim-M06-q245": {
+      "conceptSummary": "Apply Lagrange's MVT on $[x_0, x_1]$ to $g(x) = \\sqrt{f(x)}$: $g'(x) = \\dfrac{f'(x)}{2\\sqrt{f(x)}} \\ge \\dfrac{k}{2}$ yields $g(x_1) \\ge g(x_0) + \\dfrac{k}{2}(x_1 - x_0)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Define auxiliary function $g(x) = \\sqrt{f(x)}$",
+          "bodyLatex": "Since $f(x) > 0$ on $[2,\\infty)$, $g$ is differentiable on $[2,\\infty)$ with $g'(x) = \\dfrac{f'(x)}{2\\sqrt{f(x)}} \\ge \\dfrac{8}{2} = 4$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Apply Lagrange's MVT on $[2, 6]$",
+          "bodyLatex": "$g(6) - g(2) = g'(c)(6 - 2) \\ge 4\\cdot 4 = 16$. With $g(2) = \\sqrt{9} = 3$, $g(6) \\ge 19$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Square to recover $f(6)$",
+          "bodyLatex": "$f(6) = [g(6)]^2 \\ge 19^2 = 361$ (attained by $f(x) = (3 + 4(x - 2))^2 > 0$ for all $x \\ge 2$)."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (sqrt(f(x0)) + k*(x1-x0)/2)^2 = 361."
+      }
+    },
+    "unlim-M06-q246": {
+      "conceptSummary": "Apply Lagrange's MVT on $[x_0, x_1]$ to $g(x) = \\sqrt{f(x)}$: $g'(x) = \\dfrac{f'(x)}{2\\sqrt{f(x)}} \\ge \\dfrac{k}{2}$ yields $g(x_1) \\ge g(x_0) + \\dfrac{k}{2}(x_1 - x_0)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Define auxiliary function $g(x) = \\sqrt{f(x)}$",
+          "bodyLatex": "Since $f(x) > 0$ on $[1,\\infty)$, $g$ is differentiable on $[1,\\infty)$ with $g'(x) = \\dfrac{f'(x)}{2\\sqrt{f(x)}} \\ge \\dfrac{4}{2} = 2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Apply Lagrange's MVT on $[1, 3]$",
+          "bodyLatex": "$g(3) - g(1) = g'(c)(3 - 1) \\ge 2\\cdot 2 = 4$. With $g(1) = \\sqrt{1} = 1$, $g(3) \\ge 5$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Square to recover $f(3)$",
+          "bodyLatex": "$f(3) = [g(3)]^2 \\ge 5^2 = 25$ (attained by $f(x) = (1 + 2(x - 1))^2 > 0$ for all $x \\ge 1$)."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (sqrt(f(x0)) + k*(x1-x0)/2)^2 = 25."
+      }
+    },
+    "unlim-M06-q247": {
+      "conceptSummary": "Apply Lagrange's MVT on $[x_0, x_1]$ to $g(x) = \\sqrt{f(x)}$: $g'(x) = \\dfrac{f'(x)}{2\\sqrt{f(x)}} \\ge \\dfrac{k}{2}$ yields $g(x_1) \\ge g(x_0) + \\dfrac{k}{2}(x_1 - x_0)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Define auxiliary function $g(x) = \\sqrt{f(x)}$",
+          "bodyLatex": "Since $f(x) > 0$ on $[2,\\infty)$, $g$ is differentiable on $[2,\\infty)$ with $g'(x) = \\dfrac{f'(x)}{2\\sqrt{f(x)}} \\ge \\dfrac{8}{2} = 4$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Apply Lagrange's MVT on $[2, 5]$",
+          "bodyLatex": "$g(5) - g(2) = g'(c)(5 - 2) \\ge 4\\cdot 3 = 12$. With $g(2) = \\sqrt{1} = 1$, $g(5) \\ge 13$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Square to recover $f(5)$",
+          "bodyLatex": "$f(5) = [g(5)]^2 \\ge 13^2 = 169$ (attained by $f(x) = (1 + 4(x - 2))^2 > 0$ for all $x \\ge 2$)."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (sqrt(f(x0)) + k*(x1-x0)/2)^2 = 169."
+      }
+    },
+    "unlim-M06-q248": {
+      "conceptSummary": "Apply Lagrange's MVT on $[x_0, x_1]$ to $g(x) = \\sqrt{f(x)}$: $g'(x) = \\dfrac{f'(x)}{2\\sqrt{f(x)}} \\ge \\dfrac{k}{2}$ yields $g(x_1) \\ge g(x_0) + \\dfrac{k}{2}(x_1 - x_0)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Define auxiliary function $g(x) = \\sqrt{f(x)}$",
+          "bodyLatex": "Since $f(x) > 0$ on $[0,\\infty)$, $g$ is differentiable on $[0,\\infty)$ with $g'(x) = \\dfrac{f'(x)}{2\\sqrt{f(x)}} \\ge \\dfrac{4}{2} = 2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Apply Lagrange's MVT on $[0, 3]$",
+          "bodyLatex": "$g(3) - g(0) = g'(c)(3 - 0) \\ge 2\\cdot 3 = 6$. With $g(0) = \\sqrt{1} = 1$, $g(3) \\ge 7$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Square to recover $f(3)$",
+          "bodyLatex": "$f(3) = [g(3)]^2 \\ge 7^2 = 49$ (attained by $f(x) = (1 + 2x)^2 > 0$ for all $x \\ge 0$)."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (sqrt(f(x0)) + k*(x1-x0)/2)^2 = 49."
       }
     }
   }
