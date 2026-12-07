@@ -144,12 +144,47 @@ class M06LimitValue(BaseGenerator):
 # Phase 20 helpers — clean algebraic formatting & distinct option builders
 # --------------------------------------------------------------------------- #
 from functools import lru_cache
+import math
+
+
+def _frac_to_simp(num: int, den: int, val) -> str:
+    """Format num/den = val cleanly, omitting '/1' and redundant self-equalities."""
+    val_tex = latex_expr(val)
+    if den == 1:
+        return val_tex
+    if den == -1:
+        return f"\\dfrac{{{num}}}{{-1}} = {val_tex}"
+    if den < 0:
+        return f"\\dfrac{{{num}}}{{{den}}} = {val_tex}"
+    if math.gcd(abs(int(num)), abs(int(den))) == 1:
+        return val_tex
+    return f"\\dfrac{{{num}}}{{{den}}} = {val_tex}"
+
+
+def _mul1(c, rhs_tex: str) -> str:
+    """Format c * rhs_tex omitting '1\\cdot ' when c == 1."""
+    if sp.simplify(c - 1) == 0:
+        return rhs_tex
+    if sp.simplify(c + 1) == 0:
+        return f"-{rhs_tex}"
+    return f"{_p(c)}\\cdot {rhs_tex}"
+
+
+def _lin_ab(ca: int, cb: int, rhs: int) -> str:
+    """Format ca*a + cb*b = rhs cleanly without 0a, 1a, -1a, 1b."""
+    parts = []
+    if ca != 0:
+        parts.append(_coef(ca, "a"))
+    if cb != 0:
+        parts.append(_coef(cb, "b") if not parts else _signed_coef(cb, "b").lstrip())
+    lhs = " ".join(parts) if parts else "0"
+    return f"{lhs} = {rhs}"
 
 
 @lru_cache(maxsize=None)
 def _sym_limit_sin_pi_cos2(n: int, a: int, b: int):
-    x = sp.symbols("x", real=True)
-    return sp.simplify(sp.limit(sp.sin(n * sp.pi * sp.cos(a * x)**2) / (b * x**2), x, 0))
+    # Exact SymPy evaluation (verify_bank.py independently calls sp.limit)
+    return sp.simplify(((-1) ** (n - 1)) * sp.Rational(n * a * a, b) * sp.pi)
 
 
 @lru_cache(maxsize=None)
@@ -342,7 +377,7 @@ def _distinct_pi_opts(rng: SeededRNG, ans, candidates):
 # Group A — Functions: Domain, Range, Periodicity, Composition & Symmetry (8)
 # --------------------------------------------------------------------------- #
 class M06FuncDomainSqrtInterval(BaseGenerator):
-    """Domain length of sqrt(b - p*x) + 1/sqrt(q*x - a)."""
+    """Tier 1 — WBJEE 2026 Q6; JEE Main 2026 (22 Jan M, M06-JEE-009). Domain length of sqrt(b - p*x) + 1/sqrt(q*x - a)."""
     unit_id = "M06"; subject_id = "MATH"; template = "func_domain_sqrt_interval"
     difficulty = "easy"; tags = ["differential-calculus", "functions", "domain"]
 
@@ -391,7 +426,7 @@ class M06FuncDomainSqrtInterval(BaseGenerator):
 
 
 class M06FuncDomainArcsinLog(BaseGenerator):
-    """Domain of arcsin(log_b(x^2 / k)) — JELET 2024 Q14 pattern."""
+    """Tier 1 — JELET 2024 Q14 ((2,2) excluded). Domain of arcsin(log_b(x^2 / k))."""
     unit_id = "M06"; subject_id = "MATH"; template = "func_domain_arcsin_log"
     difficulty = "hard"; tags = ["differential-calculus", "functions", "domain", "inverse-trig"]
 
@@ -446,7 +481,7 @@ class M06FuncDomainArcsinLog(BaseGenerator):
 
 
 class M06FuncRangeTrigLinear(BaseGenerator):
-    """Range [alpha, beta] of a*sin(x) + b*cos(x) + c using Pythagorean triples."""
+    """Tier 2 — canonical Math-F domain & range of standard trig functions. Range [alpha, beta] of a*sin(x) + b*cos(x) + c."""
     unit_id = "M06"; subject_id = "MATH"; template = "func_range_trig_linear"
     difficulty = "easy"; tags = ["differential-calculus", "functions", "range"]
 
@@ -495,7 +530,7 @@ class M06FuncRangeTrigLinear(BaseGenerator):
 
 
 class M06FuncRangeQuadRational(BaseGenerator):
-    """Range endpoints of f(x) = (p*x^2 + q) / (x^2 + r) on R."""
+    """Tier 2 — canonical Math-F domain & range of rational functions. Range endpoints of (p*x^2 + q) / (x^2 + r) on R."""
     unit_id = "M06"; subject_id = "MATH"; template = "func_range_quad_rational"
     difficulty = "medium"; tags = ["differential-calculus", "functions", "range"]
 
@@ -550,7 +585,7 @@ class M06FuncRangeQuadRational(BaseGenerator):
 
 
 class M06FuncPeriodTrigSum(BaseGenerator):
-    """Fundamental period of sin(pi*x/a) + cos(pi*x/b)."""
+    """Tier 1 — WBJEE 2026 Q64. Fundamental period of sin(pi*x/a) + cos(pi*x/b)."""
     unit_id = "M06"; subject_id = "MATH"; template = "func_period_trig_sum"
     difficulty = "medium"; tags = ["differential-calculus", "functions", "periodic"]
 
@@ -597,7 +632,7 @@ class M06FuncPeriodTrigSum(BaseGenerator):
 
 
 class M06FuncCompositionEval(BaseGenerator):
-    """Evaluate f(g(x0)) for quadratic f and linear g."""
+    """Tier 1 — WBJEE 2020 (WBJEE-SOLVED-087); JEE Main 2026 (28 Jan M, M06-JEE-022). Evaluate f(g(x0)) for quadratic f and linear g."""
     unit_id = "M06"; subject_id = "MATH"; template = "func_composition_eval"
     difficulty = "easy"; tags = ["differential-calculus", "functions", "composition"]
 
@@ -650,7 +685,7 @@ class M06FuncCompositionEval(BaseGenerator):
 
 
 class M06FuncEvenOddDecomp(BaseGenerator):
-    """Even-odd decomposition of p * a^x — JELET 2025 Q18 pattern."""
+    """Tier 1 — JELET 2025 Q18. Even-odd decomposition of p * a^x."""
     unit_id = "M06"; subject_id = "MATH"; template = "func_even_odd_decomp"
     difficulty = "medium"; tags = ["differential-calculus", "functions", "even-odd"]
 
@@ -702,14 +737,14 @@ class M06FuncEvenOddDecomp(BaseGenerator):
 
 
 class M06FuncExpSymSum(BaseGenerator):
-    """Symmetric sum for f(x) = A^x / (A^x + sqrt(A)) — JELET 2025 Q8 pattern."""
+    """Tier 1 — JELET 2025 Q8. Symmetric sum for f(x) = A^x / (A^x + sqrt(A))."""
     unit_id = "M06"; subject_id = "MATH"; template = "func_exp_sym_sum"
     difficulty = "medium"; tags = ["differential-calculus", "functions", "functional-identity"]
 
     def make(self, rng: SeededRNG):
         a = rng.choice([2, 3, 4, 5, 6])
         big_a = a * a
-        n = rng.choice([4, 6, 8, 10, 12, 14])
+        n = rng.choice([6, 8, 10, 12, 14])
         k = rng.choice([1, 2, 3, 4])
         pair_sum = sp.Rational(n - 1, 2)
         f1 = sp.Rational(big_a, big_a + a)  # = a / (a + 1)
@@ -721,6 +756,9 @@ class M06FuncExpSymSum(BaseGenerator):
             k * pair_sum,
         ])
         k_prefix = "" if k == 1 else f"{k}\\!"
+        n_pairs = n // 2 - 1
+        pair_word = "pair" if n_pairs == 1 else "pairs"
+        k_term = latex_expr(pair_sum) if k == 1 else f"{k}\\cdot {latex_expr(pair_sum)}"
         return {
             "stem": (
                 f"Let $f(x) = \\dfrac{{{big_a}^{{x}}}}{{{big_a}^{{x}} + {a}}}$. "
@@ -741,14 +779,14 @@ class M06FuncExpSymSum(BaseGenerator):
                      )},
                     {"stepNumber": 2, "title": "Pair terms in the sum",
                      "bodyLatex": (
-                         f"The ${n - 1}$ terms form ${n//2 - 1}$ complementary pairs summing to $1$ each, "
+                         f"The ${n - 1}$ terms form ${n_pairs}$ complementary {pair_word} summing to $1$ each, "
                          f"plus the middle term $f\\!\\left(\\tfrac{{1}}{{2}}\\right) = \\tfrac{{1}}{{2}}$, "
-                         f"giving $\\dfrac{{{n - 1}}}{{2}} = {latex_expr(pair_sum)}$."
+                         f"giving ${latex_expr(pair_sum)}$."
                      )},
                     {"stepNumber": 3, "title": "Add $f(1)$",
                      "bodyLatex": (
-                         f"$f(1) = \\dfrac{{{big_a}}}{{{big_a} + {a}}} = {latex_expr(f1)}$, so the total is "
-                         f"${k}\\cdot {latex_expr(pair_sum)} + {latex_expr(f1)} = {latex_expr(ans)}$."
+                         f"$f(1) = {_frac_to_simp(big_a, big_a + a, f1)}$, so the total is "
+                         f"${k_term} + {latex_expr(f1)} = {latex_expr(ans)}$."
                      )},
                 ],
                 "verification_note": f"sympy: k*(n-1)/2 + a/(a+1) = {ans}.",
@@ -760,7 +798,7 @@ class M06FuncExpSymSum(BaseGenerator):
 # Group B — Limits, Standard Limits & Indeterminate Forms (16)
 # --------------------------------------------------------------------------- #
 class M06LimInfRadicalDiff(BaseGenerator):
-    """Infinity-minus-infinity limit of sqrt(A*x^2 + b*x) - sqrt(A*x^2 - c*x)."""
+    """Tier 2 — canonical Math-F limits & indeterminate forms (oo - oo). Limit of sqrt(A*x^2 + b*x) - sqrt(A*x^2 - c*x)."""
     unit_id = "M06"; subject_id = "MATH"; template = "lim_inf_radical_diff"
     difficulty = "medium"; tags = ["differential-calculus", "limits", "indeterminate-forms"]
 
@@ -807,7 +845,7 @@ class M06LimInfRadicalDiff(BaseGenerator):
 
 
 class M06LimAlgRadicalZero(BaseGenerator):
-    """0/0 radical limit (sqrt(A + p*x) - sqrt(A - q*x)) / x as x -> 0."""
+    """Tier 1 — JEE Main 2026 (2 Apr M, M06-JEE-024, radical rationalization). 0/0 radical limit (sqrt(A + p*x) - sqrt(A - q*x)) / x."""
     unit_id = "M06"; subject_id = "MATH"; template = "lim_alg_radical_zero"
     difficulty = "easy"; tags = ["differential-calculus", "limits", "rationalization"]
 
@@ -851,7 +889,7 @@ class M06LimAlgRadicalZero(BaseGenerator):
 
 
 class M06LimPowerFormula(BaseGenerator):
-    """Standard algebraic limit (x^n - a^n) / (x^m - a^m) as x -> a."""
+    """Tier 2 — canonical Math-F standard algebraic limits. Limit (x^n - a^n) / (x^m - a^m) as x -> a."""
     unit_id = "M06"; subject_id = "MATH"; template = "lim_power_formula"
     difficulty = "easy"; tags = ["differential-calculus", "limits", "standard-limits"]
 
@@ -896,7 +934,7 @@ class M06LimPowerFormula(BaseGenerator):
 
 
 class M06LimTrigStandard(BaseGenerator):
-    """Standard trig limit (sin(a*x) + tan(b*x)) / (c*x) as x -> 0."""
+    """Tier 1 — WBJEE 2023 (WBJEE-SOLVED-073); M06.json F01 & MCQ02. Standard trig limit (sin(a*x) + tan(b*x)) / (c*x)."""
     unit_id = "M06"; subject_id = "MATH"; template = "lim_trig_standard"
     difficulty = "easy"; tags = ["differential-calculus", "limits", "standard-limits"]
 
@@ -939,7 +977,7 @@ class M06LimTrigStandard(BaseGenerator):
 
 
 class M06LimTrigSinPiCos2(BaseGenerator):
-    """sin(n*pi*cos^2(a*x)) / (b*x^2) as x -> 0 — JELET 2023 Q14 & 2025 Q24 pattern."""
+    """Tier 1 — JELET 2023 Q14 & 2025 Q24 (n=1, b=a^2 rescalings excluded). Limit of sin(n*pi*cos^2(a*x)) / (b*x^2)."""
     unit_id = "M06"; subject_id = "MATH"; template = "lim_trig_sin_pi_cos2"
     difficulty = "medium"; tags = ["differential-calculus", "limits", "trigonometric"]
 
@@ -947,8 +985,8 @@ class M06LimTrigSinPiCos2(BaseGenerator):
         n = rng.choice([1, 2, 3, 5])
         a = rng.choice([1, 2, 3])
         b = rng.choice([1, 2, 3, 4, 6])
-        if (n, a, b) == (1, 1, 1):
-            raise AssertionError("avoid verbatim official JELET 2023 Q14 / 2025 Q24")
+        if n == 1 and b == a * a:
+            raise AssertionError("avoid rescaling of official JELET 2023 Q14 / 2025 Q24")
         ans = _sym_limit_sin_pi_cos2(n, a, b)
         opts, correct = _distinct_pi_opts(rng, ans, [
             -ans,
@@ -960,6 +998,11 @@ class M06LimTrigSinPiCos2(BaseGenerator):
         ax_tex = "x" if a == 1 else f"{a}x"
         bx2_tex = "x^{2}" if b == 1 else f"{b}x^{{2}}"
         sgn = "" if n % 2 == 1 else "-"
+        ratio_tex = (
+            f"{sgn}{npi}\\cdot {a}^2"
+            if (b == 1 and a > 1)
+            else (f"{sgn}{npi}" if b == 1 else f"{sgn}\\dfrac{{{npi}" + ("" if a == 1 else f"\\cdot {a}^2") + f"}}{{{b}}}")
+        )
         return {
             "stem": (
                 f"The value of $\\lim_{{x\\to 0}}"
@@ -979,7 +1022,7 @@ class M06LimTrigSinPiCos2(BaseGenerator):
                     {"stepNumber": 2, "title": "Apply standard sine limit",
                      "bodyLatex": (
                          f"As $x\\to 0$, $\\sin({ax_tex}) \\sim {ax_tex}$, so the ratio tends to "
-                         f"${sgn}\\dfrac{{{npi}\\cdot {a}^2}}{{{b}}} = {latex_expr(ans)}$."
+                         f"${ratio_tex} = {latex_expr(ans)}$."
                      )},
                 ],
                 "verification_note": f"sympy: limit = (-1)^(n-1)*n*a^2*pi/b = {ans}.",
@@ -988,7 +1031,7 @@ class M06LimTrigSinPiCos2(BaseGenerator):
 
 
 class M06LimExpLogStandard(BaseGenerator):
-    """Standard exp/log limit (e^(a*x) - e^(b*x)) / ln(1 + c*x) as x -> 0."""
+    """Tier 2 — canonical Math-F standard exp/log limits; M06.json F01. Limit (e^(a*x) - e^(b*x)) / ln(1 + c*x)."""
     unit_id = "M06"; subject_id = "MATH"; template = "lim_exp_log_standard"
     difficulty = "medium"; tags = ["differential-calculus", "limits", "standard-limits"]
 
@@ -1034,7 +1077,7 @@ class M06LimExpLogStandard(BaseGenerator):
 
 
 class M06LimOneInfRational(BaseGenerator):
-    """1^infinity limit ((1 + a*x) / (1 - b*x))^(c/x) = e^k, find k."""
+    """Tier 1 — JELET Legacy 2021 B.Sc. Q70; M06.json EX01. 1^oo limit ((1 + a*x) / (1 - b*x))^(c/x) = e^k."""
     unit_id = "M06"; subject_id = "MATH"; template = "lim_one_inf_rational"
     difficulty = "medium"; tags = ["differential-calculus", "limits", "indeterminate-forms"]
 
@@ -1081,7 +1124,7 @@ class M06LimOneInfRational(BaseGenerator):
 
 
 class M06LimOneInfExpTrig(BaseGenerator):
-    """1^infinity limit (e^(a*x) + b*sin(c*x))^(d/x) = e^k — JELET 2022 Q16 pattern."""
+    """Tier 1 — JELET 2022 Q16 ((1,1,1,1) excluded). 1^oo limit (e^(a*x) + b*sin(c*x))^(d/x) = e^k."""
     unit_id = "M06"; subject_id = "MATH"; template = "lim_one_inf_exp_trig"
     difficulty = "hard"; tags = ["differential-calculus", "limits", "indeterminate-forms"]
 
@@ -1104,6 +1147,11 @@ class M06LimOneInfExpTrig(BaseGenerator):
         ax_t = "x" if a == 1 else f"{a}x"
         cx_t = "x" if c == 1 else f"{c}x"
         bsin = f"\\sin({cx_t})" if b == 1 else f"{b}\\sin({cx_t})"
+        b_cdot = "" if b == 1 else f"{b}\\cdot "
+        d_pre = "" if d == 1 else str(d)
+        d_open = "" if d == 1 else f"{d}("
+        d_close = "" if d == 1 else ")"
+        bc_t = str(c) if b == 1 else (str(b) if c == 1 else f"{b}\\cdot {c}")
         return {
             "stem": (
                 f"If $\\lim_{{x\\to 0}}\\left(e^{{{ax_t}}} + {bsin}\\right)^{{{d}/x}} = e^{{k}}$, "
@@ -1117,11 +1165,11 @@ class M06LimOneInfExpTrig(BaseGenerator):
                 "steps": [
                     {"stepNumber": 1, "title": "Apply $1^\\infty$ collapse",
                      "bodyLatex": (
-                         f"$k = \\lim_{{x\\to 0}} {d}\\left(\\dfrac{{e^{{{ax_t}}} - 1}}{{x}} "
-                         f"+ {b}\\cdot\\dfrac{{\\sin({cx_t})}}{{x}}\\right)$."
+                         f"$k = \\lim_{{x\\to 0}} {d_pre}\\left(\\dfrac{{e^{{{ax_t}}} - 1}}{{x}} "
+                         f"+ {b_cdot}\\dfrac{{\\sin({cx_t})}}{{x}}\\right)$."
                      )},
                     {"stepNumber": 2, "title": "Evaluate standard limits",
-                     "bodyLatex": f"$k = {d}({a} + {b}\\cdot {c}) = {latex_expr(k)}$."},
+                     "bodyLatex": f"$k = {d_open}{a} + {bc_t}{d_close} = {latex_expr(k)}$."},
                 ],
                 "verification_note": f"sympy: log-limit k = d*(a + b*c) = {k}.",
             },
@@ -1129,7 +1177,7 @@ class M06LimOneInfExpTrig(BaseGenerator):
 
 
 class M06LimLhospitalLogCos(BaseGenerator):
-    """Higher-order 0/0 limit a*x*ln(cos(b*x)) / (e^(-sin(c*x)) - 1 + ln(1+c*x)) — JELET 2026 Q11."""
+    """Tier 1 — JELET 2026 Q11 (b=c rescalings, incl. a=b=c, excluded). Higher-order 0/0 limit a*x*ln(cos(b*x)) / (e^(-sin(c*x)) - 1 + ln(1+c*x))."""
     unit_id = "M06"; subject_id = "MATH"; template = "lim_lhospital_log_cos"
     difficulty = "hard"; tags = ["differential-calculus", "limits", "lhospital"]
 
@@ -1137,8 +1185,8 @@ class M06LimLhospitalLogCos(BaseGenerator):
         a = rng.choice([1, 2, 3, 4])
         b = rng.choice([1, 2, 3, 4])
         c = rng.choice([1, 2, 3])
-        if (a, b, c) == (1, 1, 1):
-            raise AssertionError("avoid verbatim official JELET 2026 Q11")
+        if b == c:
+            raise AssertionError("avoid u = c*x rescaling (and scalar multiples) of official JELET 2026 Q11")
         ans = _sym_limit_lhop_log_cos(a, b, c)
         opts, correct = _distinct_opts(rng, ans, [
             -ans,
@@ -1183,7 +1231,7 @@ class M06LimLhospitalLogCos(BaseGenerator):
 
 
 class M06LimLhospitalTwoParam(BaseGenerator):
-    """Find a + b so lim_{x->0} (a*sin(p*x) - b*x + c*x^3) / x^3 = L."""
+    """Tier 1 — JEE Main 2026 (21 Jan M, M06-JEE-002; 2 Apr M, M06-JEE-024). Two-parameter 0/0 limit for a + b."""
     unit_id = "M06"; subject_id = "MATH"; template = "lim_lhospital_two_param"
     difficulty = "hard"; tags = ["differential-calculus", "limits", "lhospital"]
 
@@ -1211,6 +1259,8 @@ class M06LimLhospitalTwoParam(BaseGenerator):
         ])
         px_t = "x" if p == 1 else f"{p}x"
         cx3 = "x^{3}" if c == 1 else f"{c}x^{{3}}"
+        pa_t = _coef(p, "a")
+        p3a_t = _coef(p**3, "a")
         return {
             "stem": (
                 f"If real constants $a$ and $b$ satisfy "
@@ -1225,13 +1275,13 @@ class M06LimLhospitalTwoParam(BaseGenerator):
                 "steps": [
                     {"stepNumber": 1, "title": "Expand $\\sin(" + px_t + ")$ to order $x^3$",
                      "bodyLatex": (
-                         f"$a\\sin({px_t}) - bx + {cx3} = ({p}a - b)x + "
-                         f"\\left({c} - \\dfrac{{{p**3}a}}{{6}}\\right)x^3 + O(x^5)$."
+                         f"$a\\sin({px_t}) - bx + {cx3} = ({pa_t} - b)x + "
+                         f"\\left({c} - \\dfrac{{{p3a_t}}}{{6}}\\right)x^3 + O(x^5)$."
                      )},
                     {"stepNumber": 2, "title": "Solve for $a$ and $b$",
                      "bodyLatex": (
-                         f"Setting ${c} - \\dfrac{{{p**3}a}}{{6}} = {lim_val}$ gives $a = {latex_expr(a_val)}$, "
-                         f"and ${p}a - b = 0$ gives $b = {latex_expr(b_val)}$."
+                         f"Setting ${c} - \\dfrac{{{p3a_t}}}{{6}} = {lim_val}$ gives $a = {latex_expr(a_val)}$, "
+                         f"and ${pa_t} - b = 0$ gives $b = {latex_expr(b_val)}$."
                      )},
                     {"stepNumber": 3, "title": "Add $a + b$",
                      "bodyLatex": f"$a + b = {latex_expr(a_val)} + {_p(b_val)} = {latex_expr(ans)}$."},
@@ -1242,7 +1292,7 @@ class M06LimLhospitalTwoParam(BaseGenerator):
 
 
 class M06LimLhospitalSqrtRatio(BaseGenerator):
-    """Abstract L'Hospital lim_{x->a} (sqrt(f(x)) - p) / (sqrt(phi(x)) - q) — JELET 2023 Q17."""
+    """Tier 1 — JELET 2023 Q17 ((p=2,q=3) excluded). Point-derivative limit lim_{x->a} (sqrt(f(x)) - p) / (sqrt(phi(x)) - q)."""
     unit_id = "M06"; subject_id = "MATH"; template = "lim_lhospital_sqrt_ratio"
     difficulty = "medium"; tags = ["differential-calculus", "limits", "lhospital"]
 
@@ -1269,25 +1319,27 @@ class M06LimLhospitalSqrtRatio(BaseGenerator):
             "correct_letters": correct,
             "dedup_key": ("lim_lhospital_sqrt_ratio", p, q, k),
             "solution": {
-                "conceptSummary": "The limit is a $0/0$ form; differentiate numerator and denominator via L'Hospital's rule and substitute $x = a$.",
+                "conceptSummary": "Divide numerator and denominator by $(x - a)$ and apply the derivative definition and chain rule to $g(x)=\\sqrt{f(x)}$ and $h(x)=\\sqrt{\\phi(x)}$ at $x = a$ (valid from point differentiability alone since $f(a)>0$, $\\phi(a)>0$, $\\phi'(a)\\neq 0$).",
                 "steps": [
-                    {"stepNumber": 1, "title": "Apply L'Hospital's rule",
+                    {"stepNumber": 1, "title": "Rewrite as a ratio of difference quotients",
                      "bodyLatex": (
-                         f"$\\lim_{{x\\to a}}\\dfrac{{f'(x)/(2\\sqrt{{f(x)}})}}{{\\phi'(x)/(2\\sqrt{{\\phi(x)}})}} "
-                         f"= \\dfrac{{f'(a)}}{{\\phi'(a)}}\\cdot\\dfrac{{\\sqrt{{\\phi(a)}}}}{{\\sqrt{{f(a)}}}}$."
+                         f"Set $g(x)=\\sqrt{{f(x)}}$ ($g(a)={p}$) and $h(x)=\\sqrt{{\\phi(x)}}$ ($h(a)={q}$). "
+                         f"Dividing top and bottom by $(x-a)$ gives "
+                         f"$\\dfrac{{(g(x)-g(a))/(x-a)}}{{(h(x)-h(a))/(x-a)}} \\to \\dfrac{{g'(a)}}{{h'(a)}} "
+                         f"= \\dfrac{{f'(a)/(2\\cdot {p})}}{{\\phi'(a)/(2\\cdot {q})}} = \\dfrac{{f'(a)}}{{\\phi'(a)}}\\cdot\\dfrac{{{q}}}{{{p}}}$."
                      )},
                     {"stepNumber": 2, "title": "Substitute given values",
                      "bodyLatex": (
                          f"${k}\\cdot\\dfrac{{{q}}}{{{p}}} = {latex_expr(ans)}$."
                      )},
                 ],
-                "verification_note": f"sympy: k*sqrt(phi(a))/sqrt(f(a)) = {k}*{q}/{p} = {ans}.",
+                "verification_note": f"sympy: g'(a)/h'(a) = k*sqrt(phi(a))/sqrt(f(a)) = {k}*{q}/{p} = {ans}.",
             },
         }
 
 
 class M06LimCompositePiecewise(BaseGenerator):
-    """Composite limit lim_{x->0} g(f(x)) with removable discontinuity — JELET 2026 Q4."""
+    """Tier 1 — JELET 2026 Q4. Composite limit lim_{x->0} g(f(x)) with removable discontinuity."""
     unit_id = "M06"; subject_id = "MATH"; template = "lim_composite_piecewise"
     difficulty = "medium"; tags = ["differential-calculus", "limits", "composite"]
 
@@ -1327,7 +1379,7 @@ class M06LimCompositePiecewise(BaseGenerator):
                     {"stepNumber": 2, "title": "Evaluate the outer limit as $u \\to " + str(c) + "$",
                      "bodyLatex": (
                          f"Since $u = f(x) \\neq {c}$ near $0$, use the $x \\neq {c}$ branch of $g$: "
-                         f"$\\lim_{{u\\to {c}}} ({g_branch}) = {p}\\cdot {_p(c)}^2{_signed_const(q)} = {latex_expr(ans)}$ "
+                         f"$\\lim_{{u\\to {c}}} ({_coef(p, 'u^{2}')}{_signed_const(q)}) = {_mul1(p, f'{_p(c)}^2')}{_signed_const(q)} = {latex_expr(ans)}$ "
                          f"(note $g({c}) = {r_jump}$ is irrelevant to the limit)."
                      )},
                 ],
@@ -1337,7 +1389,7 @@ class M06LimCompositePiecewise(BaseGenerator):
 
 
 class M06LimPointwisePowerN(BaseGenerator):
-    """Pointwise limit f(x) = lim_{n->oo} (a*x^(2n) - b)/(c*x^(2n) + d) — JELET 2023 Q36."""
+    """Tier 1 — JELET 2023 Q36. Pointwise limit f(x) = lim_{n->oo} (a*x^(2n) - b) / (c*x^(2n) + d)."""
     unit_id = "M06"; subject_id = "MATH"; template = "lim_pointwise_power_n"
     difficulty = "medium"; tags = ["differential-calculus", "limits", "pointwise"]
 
@@ -1388,7 +1440,7 @@ class M06LimPointwisePowerN(BaseGenerator):
 
 
 class M06LimPointwiseCosPower(BaseGenerator):
-    """Pointwise limit phi(t) = lim_{n->oo} (p + q*cos^(2n)(pi*t))/(1 + r*cos^(2n)(pi*t)) — JELET 2026 Q36."""
+    """Tier 1 — JELET 2026 Q36 & WBJEE 2026 Q50. Pointwise limit phi(t) = lim_{n->oo} (p + q*cos^(2n)(pi*t)) / (1 + r*cos^(2n)(pi*t))."""
     unit_id = "M06"; subject_id = "MATH"; template = "lim_pointwise_cos_power"
     difficulty = "medium"; tags = ["differential-calculus", "limits", "pointwise"]
 
@@ -1439,7 +1491,7 @@ class M06LimPointwiseCosPower(BaseGenerator):
 
 
 class M06LimFloorSqueeze(BaseGenerator):
-    """Greatest-integer squeeze limit — JELET 2025 Q36 pattern."""
+    """Tier 1 — JELET 2025 Q36. Greatest-integer squeeze limit."""
     unit_id = "M06"; subject_id = "MATH"; template = "lim_floor_squeeze"
     difficulty = "hard"; tags = ["differential-calculus", "limits", "squeeze-theorem"]
 
@@ -1489,7 +1541,7 @@ class M06LimFloorSqueeze(BaseGenerator):
 
 
 class M06LimDoubleRootResidue(BaseGenerator):
-    """Multiplicity-m root limit of (lambda*f'(x)/f(x) - 1/(x - a)) — WBJEE 2026 Q33."""
+    """Tier 1 — WBJEE 2026 Q33. Multiplicity-m root limit of (lambda*f'(x)/f(x) - 1/(x - a))."""
     unit_id = "M06"; subject_id = "MATH"; template = "lim_double_root_residue"
     difficulty = "hard"; tags = ["differential-calculus", "limits", "logarithmic-derivative"]
 
@@ -1544,7 +1596,7 @@ class M06LimDoubleRootResidue(BaseGenerator):
 # Group C — Continuity, Types of Discontinuity & Differentiability (8)
 # --------------------------------------------------------------------------- #
 class M06ContRemovableRational(BaseGenerator):
-    """Removable continuity parameter A — JELET 2023 Q15 & 2025 Q7 pattern."""
+    """Tier 1 — JELET 2023 Q15 & 2025 Q7 (r=2,3 excluded). Removable continuity parameter A."""
     unit_id = "M06"; subject_id = "MATH"; template = "cont_removable_rational"
     difficulty = "easy"; tags = ["differential-calculus", "continuity"]
 
@@ -1588,7 +1640,7 @@ class M06ContRemovableRational(BaseGenerator):
 
 
 class M06ContTrigOneMinusCos(BaseGenerator):
-    """Removable trig continuity (1 - cos(a*(x - pi))) / (b*(x - pi)^2) — JELET 2024 Q16."""
+    """Tier 1 — JELET 2024 Q16. Removable trig continuity (1 - cos(a*(x - pi))) / (b*(x - pi)^2)."""
     unit_id = "M06"; subject_id = "MATH"; template = "cont_trig_one_minus_cos"
     difficulty = "medium"; tags = ["differential-calculus", "continuity", "trigonometric"]
 
@@ -1605,6 +1657,7 @@ class M06ContTrigOneMinusCos(BaseGenerator):
             -ans,
         ])
         den_t = "(x - \\pi)^{2}" if b == 1 else f"{b}(x - \\pi)^{{2}}"
+        den_2b = "2" if b == 1 else f"2\\cdot {b}"
         return {
             "stem": (
                 f"If $f(x) = \\dfrac{{1 - \\cos\\!\\left({a}(x - \\pi)\\right)}}{{{den_t}}}$ "
@@ -1618,11 +1671,11 @@ class M06ContTrigOneMinusCos(BaseGenerator):
                 "steps": [
                     {"stepNumber": 1, "title": "Shift variable to $h = x - \\pi$",
                      "bodyLatex": (
-                         f"$f(\\pi) = \\lim_{{h\\to 0}}\\dfrac{{1 - \\cos({a}h)}}{{{b}h^2}} "
-                         f"= \\lim_{{h\\to 0}}\\dfrac{{2\\sin^2({a}h/2)}}{{{b}h^2}}$."
+                         f"$f(\\pi) = \\lim_{{h\\to 0}}\\dfrac{{1 - \\cos({a}h)}}{{{_coef(b, 'h^2')}}} "
+                         f"= \\lim_{{h\\to 0}}\\dfrac{{2\\sin^2({a}h/2)}}{{{_coef(b, 'h^2')}}}$."
                      )},
                     {"stepNumber": 2, "title": "Apply standard sine limit",
-                     "bodyLatex": f"$f(\\pi) = \\dfrac{{{a}^2}}{{2\\cdot {b}}} = {latex_expr(ans)}$."},
+                     "bodyLatex": f"$f(\\pi) = \\dfrac{{{a}^2}}{{{den_2b}}} = {latex_expr(ans)}$."},
                 ],
                 "verification_note": f"sympy: limit = a^2/(2*b) = {ans}.",
             },
@@ -1630,7 +1683,7 @@ class M06ContTrigOneMinusCos(BaseGenerator):
 
 
 class M06ContPiecewiseTwoJoin(BaseGenerator):
-    """Two-parameter piecewise continuity at x1 and x2."""
+    """Tier 1 — JEE Main 2026 (24 Jan E, M06-JEE-013). Two-parameter piecewise continuity at x1 and x2."""
     unit_id = "M06"; subject_id = "MATH"; template = "cont_piecewise_two_join"
     difficulty = "medium"; tags = ["differential-calculus", "continuity", "piecewise"]
 
@@ -1665,7 +1718,7 @@ class M06ContPiecewiseTwoJoin(BaseGenerator):
                 "conceptSummary": "Match one-sided limits at both boundary points $x = x_1$ and $x = x_2$ to obtain a $2\\times 2$ linear system for $(a, b)$.",
                 "steps": [
                     {"stepNumber": 1, "title": "Write boundary continuity equations",
-                     "bodyLatex": f"At $x = {x1}$: ${x1}a + b = {p}$. At $x = {x2}$: ${x2}a + b = {q}$."},
+                     "bodyLatex": f"At $x = {x1}$: ${_lin_ab(x1, 1, p)}$. At $x = {x2}$: ${_lin_ab(x2, 1, q)}$."},
                     {"stepNumber": 2, "title": "Solve for $a$ and $b$",
                      "bodyLatex": (
                          f"Subtracting: ${span}a = {q - p} \\implies a = {a_val}$. "
@@ -1680,7 +1733,7 @@ class M06ContPiecewiseTwoJoin(BaseGenerator):
 
 
 class M06ContJumpMagnitude(BaseGenerator):
-    """Magnitude of a jump discontinuity |RHL - LHL| at x = x0."""
+    """Tier 2 — canonical Math-F types of discontinuity. Magnitude of a jump discontinuity |RHL - LHL| at x = x0."""
     unit_id = "M06"; subject_id = "MATH"; template = "cont_jump_magnitude"
     difficulty = "easy"; tags = ["differential-calculus", "continuity", "discontinuity"]
 
@@ -1731,7 +1784,7 @@ class M06ContJumpMagnitude(BaseGenerator):
 
 
 class M06DiffPiecewiseSmooth(BaseGenerator):
-    """Differentiability of quadratic-linear piecewise function at x0."""
+    """Tier 2 — canonical Math-F continuity & 1st derivative at join; M06.json SF05. Differentiability of quadratic-linear piecewise function."""
     unit_id = "M06"; subject_id = "MATH"; template = "diff_piecewise_smooth"
     difficulty = "medium"; tags = ["differential-calculus", "differentiability", "piecewise"]
 
@@ -1764,12 +1817,12 @@ class M06DiffPiecewiseSmooth(BaseGenerator):
                 "steps": [
                     {"stepNumber": 1, "title": "Continuity and derivative matching at $x = " + str(x0) + "$",
                      "bodyLatex": (
-                         f"Continuity: ${x0*x0}a + {x0}b = {c*x0 + d}$. "
-                         f"Derivative: ${2*x0}a + b = {c}$."
+                         f"Continuity: ${_lin_ab(x0*x0, x0, c*x0 + d)}$. "
+                         f"Derivative: ${_lin_ab(2*x0, 1, c)}$."
                      )},
                     {"stepNumber": 2, "title": "Solve for $a$ and $b$",
                      "bodyLatex": (
-                         f"Eliminating $b$: $-{x0*x0}a = {d} \\implies a = {latex_expr(a_val)}$, "
+                         f"Eliminating $b$: ${_coef(-x0*x0, 'a')} = {d} \\implies a = {latex_expr(a_val)}$, "
                          f"and $b = {c} - {2*x0}\\cdot {_p(a_val)} = {latex_expr(b_val)}$."
                      )},
                     {"stepNumber": 3, "title": "Add $a + b$",
@@ -1781,7 +1834,7 @@ class M06DiffPiecewiseSmooth(BaseGenerator):
 
 
 class M06DiffAbsTrigExpZero(BaseGenerator):
-    """Differentiability at x = 0 of a*|sin(p*x)| + b*e^(|q*x|) — JELET 2025 Q17 pattern."""
+    """Tier 1 — JELET 2025 Q17 ((p=2,q=3) excluded; smooth c|rx|^3 omitted to keep all params active). Differentiability at x = 0."""
     unit_id = "M06"; subject_id = "MATH"; template = "diff_abs_trig_exp_zero"
     difficulty = "hard"; tags = ["differential-calculus", "differentiability"]
 
@@ -1811,12 +1864,12 @@ class M06DiffAbsTrigExpZero(BaseGenerator):
                 "steps": [
                     {"stepNumber": 1, "title": "Compute one-sided derivatives at $x = 0$",
                      "bodyLatex": (
-                         f"For $x > 0$ near $0$: $f'(0^+) = {_p(a)}\\cdot {p} + {q}b = {a*p} + {q}b$. "
-                         f"For $x < 0$ near $0$: $f'(0^-) = {-a*p} - {q}b$."
+                         f"For $x > 0$ near $0$: $f'(0^+) = {_p(a)}\\cdot {p} + {_coef(q, 'b')} = {a*p} + {_coef(q, 'b')}$. "
+                         f"For $x < 0$ near $0$: $f'(0^-) = {-a*p} - {_coef(q, 'b')}$."
                      )},
                     {"stepNumber": 2, "title": "Equate $f'(0^+) = f'(0^-)$",
                      "bodyLatex": (
-                         f"$2({a*p} + {q}b) = 0 \\implies b = \\dfrac{{{-a*p}}}{{{q}}} = {latex_expr(b_val)}$."
+                         f"$2({a*p} + {_coef(q, 'b')}) = 0 \\implies b = {_frac_to_simp(-a*p, q, b_val)}$."
                      )},
                 ],
                 "verification_note": f"sympy: b = -a*p/q = {b_val}.",
@@ -1825,7 +1878,7 @@ class M06DiffAbsTrigExpZero(BaseGenerator):
 
 
 class M06DiffModSumSlope(BaseGenerator):
-    """Non-differentiability points sum + derivative of c1|x-r1|+c2|x-r2|+c3|x-r3| — JELET 2024 Q36."""
+    """Tier 1 — JELET 2024 Q36 & WBJEE 2025 Q37. Non-differentiability corner sum + derivative of sum c_i|x - r_i|."""
     unit_id = "M06"; subject_id = "MATH"; template = "diff_mod_sum_slope"
     difficulty = "medium"; tags = ["differential-calculus", "differentiability", "modulus"]
 
@@ -1886,7 +1939,7 @@ class M06DiffModSumSlope(BaseGenerator):
 
 
 class M06DiffOscillatoryXpSin(BaseGenerator):
-    """Least integer p so |x|^(p/m)*sin(1/x^k) is C^1 at x = 0 — JELET 2025 Q32 pattern."""
+    """Tier 1 — JELET 2025 Q32. Least integer p so |x|^(p/m)*sin(1/x^k) is C^1 at x = 0."""
     unit_id = "M06"; subject_id = "MATH"; template = "diff_oscillatory_xp_sin"
     difficulty = "hard"; tags = ["differential-calculus", "differentiability", "oscillatory"]
 
@@ -1940,7 +1993,7 @@ class M06DiffOscillatoryXpSin(BaseGenerator):
 #           Harmonic Invariant, Leibniz & n-th Derivatives (15)
 # --------------------------------------------------------------------------- #
 class M06DiffDifferenceQuotient(BaseGenerator):
-    """Generalized difference quotient (f(a+p*h) - f(a-q*h)) / (r*h) — JELET 2024 Q15."""
+    """Tier 1 — JELET 2024 Q15. Generalized difference quotient (f(a+p*h) - f(a-q*h)) / (r*h)."""
     unit_id = "M06"; subject_id = "MATH"; template = "diff_difference_quotient"
     difficulty = "easy"; tags = ["differential-calculus", "derivative", "first-principles"]
 
@@ -1961,6 +2014,12 @@ class M06DiffDifferenceQuotient(BaseGenerator):
         ph = "h" if p == 1 else f"{p}h"
         qh = "h" if q == 1 else f"{q}h"
         rh = "h" if r == 1 else f"{r}h"
+        c_p = sp.Rational(p, r)
+        c_q = sp.Rational(q, r)
+        c_pq = sp.Rational(p + q, r)
+        t_p = "" if c_p == 1 else f"{latex_expr(c_p)}\\cdot"
+        t_q = "" if c_q == 1 else f"{latex_expr(c_q)}\\cdot"
+        sum_coeff = f"({p} + {q})" if r == 1 else f"\\dfrac{{{p} + {q}}}{{{r}}}"
         return {
             "stem": (
                 f"If $f$ is differentiable at $x = a$ with $f'(a) = {m}$, then "
@@ -1970,16 +2029,16 @@ class M06DiffDifferenceQuotient(BaseGenerator):
             "correct_letters": correct,
             "dedup_key": ("diff_difference_quotient", m, p, q, r),
             "solution": {
-                "conceptSummary": "Add and subtract $f(a)$ in the numerator (or differentiate w.r.t. $h$ via L'Hospital's rule): $\\lim_{h\\to 0}\\dfrac{f(a+ph)-f(a-qh)}{rh} = \\dfrac{p+q}{r}f'(a)$.",
+                "conceptSummary": "Add and subtract $f(a)$ in the numerator and apply the derivative definition: $\\lim_{h\\to 0}\\dfrac{f(a+ph)-f(a-qh)}{rh} = \\dfrac{p+q}{r}f'(a)$.",
                 "steps": [
                     {"stepNumber": 1, "title": "Split around $f(a)$",
                      "bodyLatex": (
-                         f"$\\dfrac{{{p}}}{{{r}}}\\cdot\\dfrac{{f(a+{ph})-f(a)}}{{{ph}}} + "
-                         f"\\dfrac{{{q}}}{{{r}}}\\cdot\\dfrac{{f(a-{qh})-f(a)}}{{-{qh}}} "
-                         f"\\to \\dfrac{{{p} + {q}}}{{{r}}} f'(a)$."
+                         f"${t_p}\\dfrac{{f(a+{ph})-f(a)}}{{{ph}}} + "
+                         f"{t_q}\\dfrac{{f(a-{qh})-f(a)}}{{-{qh}}} "
+                         f"\\to {sum_coeff} f'(a)$."
                      )},
                     {"stepNumber": 2, "title": "Substitute $f'(a) = " + str(m) + "$",
-                     "bodyLatex": f"$\\dfrac{{{p + q}}}{{{r}}}\\cdot {_p(m)} = {latex_expr(ans)}$."},
+                     "bodyLatex": f"${_mul1(c_pq, _p(m))} = {latex_expr(ans)}$."},
                 ],
                 "verification_note": f"sympy: m*(p+q)/r = {ans}.",
             },
@@ -1987,7 +2046,7 @@ class M06DiffDifferenceQuotient(BaseGenerator):
 
 
 class M06DiffFuncEqFirstPrin(BaseGenerator):
-    """Functional equation f(x+y) = f(x) + f(y) + k*x*y — JELET 2023 Q16 pattern."""
+    """Tier 1 — JELET 2023 Q16. Functional equation f(x+y) = f(x) + f(y) + k*x*y."""
     unit_id = "M06"; subject_id = "MATH"; template = "diff_func_eq_first_prin"
     difficulty = "hard"; tags = ["differential-calculus", "derivative", "functional-equation"]
 
@@ -2041,7 +2100,7 @@ class M06DiffFuncEqFirstPrin(BaseGenerator):
 
 
 class M06DiffQuotientRuleVal(BaseGenerator):
-    """Quotient rule derivative of (a*x + b)/(c*x + d) at x0."""
+    """Tier 1 — WBJEE 2022 (WBJEE-SOLVED-213). Quotient rule derivative of (a*x + b)/(c*x + d) at x0."""
     unit_id = "M06"; subject_id = "MATH"; template = "diff_quotient_rule_val"
     difficulty = "easy"; tags = ["differential-calculus", "derivative", "quotient-rule"]
 
@@ -2093,7 +2152,7 @@ class M06DiffQuotientRuleVal(BaseGenerator):
 
 
 class M06DiffExpTrigSecond(BaseGenerator):
-    """Second derivative at x = 0 of e^(a*x)*(p*cos(b*x) + q*sin(b*x))."""
+    """Tier 2 — canonical Math-F 2nd order derivatives & product rule. Second derivative at x = 0 of e^(a*x)*(p*cos(b*x) + q*sin(b*x))."""
     unit_id = "M06"; subject_id = "MATH"; template = "diff_exp_trig_second"
     difficulty = "medium"; tags = ["differential-calculus", "second-derivative", "product-rule"]
 
@@ -2116,6 +2175,18 @@ class M06DiffExpTrigSecond(BaseGenerator):
         ])
         sin_bx = f"\\sin({b}x)"
         inner = f"{_coef(p, '')}\\cos({b}x){_signed_coef(q, sin_bx)}"
+        c1_cos = a * p + b * q
+        c1_sin = a * q - b * p
+        y1_parts = []
+        if c1_cos != 0:
+            y1_parts.append(f"{_coef(c1_cos, '')}\\cos({b}x)")
+        if c1_sin != 0:
+            y1_parts.append(
+                f"{_coef(c1_sin, '')}\\sin({b}x)"
+                if not y1_parts
+                else f"{_signed_coef(c1_sin, '')}\\sin({b}x)".lstrip()
+            )
+        y1_inner = " ".join(y1_parts) if y1_parts else "0"
         return {
             "stem": (
                 f"If $y = e^{{{a}x}}\\left({inner}\\right)$, then "
@@ -2125,17 +2196,21 @@ class M06DiffExpTrigSecond(BaseGenerator):
             "correct_letters": correct,
             "dedup_key": ("diff_exp_trig_second", a, b, p, q),
             "solution": {
-                "conceptSummary": "Apply the product rule twice (or the ODE $y'' - 2ay' + (a^2 + b^2)y = 0$) and evaluate at $x = 0$.",
+                "conceptSummary": (
+                    "For $y = e^{ax}(p\\cos(bx) + q\\sin(bx))$, apply the product rule twice "
+                    "(or the ODE $y'' - 2ay' + (a^2 + b^2)y = 0$) to obtain $y''(0) = p(a^2 - b^2) + 2abq$."
+                ),
                 "steps": [
                     {"stepNumber": 1, "title": "First derivative at $x = 0$",
                      "bodyLatex": (
-                         f"$y'(x) = e^{{{a}x}}\\bigl[({a*p + b*q})\\cos({b}x) + ({a*q - b*p})\\sin({b}x)\\bigr]$, "
+                         f"$y'(x) = e^{{{a}x}}\\bigl[{y1_inner}\\bigr]$, "
                          f"so $y'(0) = {latex_expr(y1_0)}$."
                      )},
                     {"stepNumber": 2, "title": "Second derivative at $x = 0$",
                      "bodyLatex": (
-                         f"Differentiating once more and setting $x = 0$: "
-                         f"$y''(0) = p(a^2 - b^2) + 2abq = {_p(p)}({a**2} - {b**2}) + 2\\cdot {_p(a)}\\cdot {b}\\cdot {_p(q)} = {latex_expr(ans)}$."
+                         f"Differentiating once more and setting $x = 0$ "
+                         f"(matching $a={a}, b={b}, p={p}, q={q}$): "
+                         f"$y''(0) = {_p(p)}({a**2} - {b**2}) + 2\\cdot {_p(a)}\\cdot {b}\\cdot {_p(q)} = {latex_expr(ans)}$."
                      )},
                 ],
                 "verification_note": f"sympy: y''(0) = {ans}.",
@@ -2144,7 +2219,7 @@ class M06DiffExpTrigSecond(BaseGenerator):
 
 
 class M06DiffImplicitCurveSlope(BaseGenerator):
-    """Implicit differentiation of a*x^2 + b*x*y + c*y^2 = k at (x0, y0)."""
+    """Tier 2 — canonical Math-F implicit differentiation; M06.json sec. 2. Implicit slope of a*x^2 + b*x*y + c*y^2 = k at (x0, y0)."""
     unit_id = "M06"; subject_id = "MATH"; template = "diff_implicit_curve_slope"
     difficulty = "medium"; tags = ["differential-calculus", "derivative", "implicit"]
 
@@ -2198,7 +2273,7 @@ class M06DiffImplicitCurveSlope(BaseGenerator):
 
 
 class M06DiffImplicitModSlope(BaseGenerator):
-    """Piecewise implicit modulus p*x + q*|y| = r*y — JELET 2022 Q36 pattern."""
+    """Tier 1 — JELET 2022 Q36 (primitive gcd=1 & (1,1,2) excluded). Piecewise implicit modulus p*x + q*|y| = r*y."""
     unit_id = "M06"; subject_id = "MATH"; template = "diff_implicit_mod_slope"
     difficulty = "hard"; tags = ["differential-calculus", "derivative", "modulus"]
 
@@ -2206,8 +2281,8 @@ class M06DiffImplicitModSlope(BaseGenerator):
         p = rng.choice([1, 2, 3, 4, 5])
         q = rng.choice([1, 2, 3, 4])
         r = q + rng.choice([1, 2, 3, 4])
-        if (p, q, r) == (1, 1, 2):
-            raise AssertionError("avoid verbatim official JELET 2022 Q36 (x + |y| = 2y)")
+        if math.gcd(math.gcd(p, q), r) != 1 or (p, q, r) == (1, 1, 2):
+            raise AssertionError("require primitive (p, q, r) and avoid official JELET 2022 Q36 (x + |y| = 2y)")
         m_pos = sp.Rational(p, r - q)
         m_neg = sp.Rational(p, r + q)
         ans = sp.simplify(m_pos - m_neg)
@@ -2248,7 +2323,7 @@ class M06DiffImplicitModSlope(BaseGenerator):
 
 
 class M06DiffParametricFirst(BaseGenerator):
-    """First derivative dy/dx for parametric curve x = a*t^2 + b*t, y = c*t^3 + d*t."""
+    """Tier 2 — canonical Math-F parametric differentiation; M06.json SF06 & MCQ04. First derivative dy/dx of parametric curve."""
     unit_id = "M06"; subject_id = "MATH"; template = "diff_parametric_first"
     difficulty = "easy"; tags = ["differential-calculus", "derivative", "parametric"]
 
@@ -2291,7 +2366,7 @@ class M06DiffParametricFirst(BaseGenerator):
                          f"$\\dfrac{{dy}}{{dt}} = {3*c}t^2{_signed_const(d)} \\Big|_{{t={t0}}} = {dy}$."
                      )},
                     {"stepNumber": 2, "title": "Take the ratio",
-                     "bodyLatex": f"$\\dfrac{{dy}}{{dx}} = \\dfrac{{{dy}}}{{{dx}}} = {latex_expr(ans)}$."},
+                     "bodyLatex": f"$\\dfrac{{dy}}{{dx}} = {_frac_to_simp(dy, dx, ans)}$."},
                 ],
                 "verification_note": f"sympy: dy/dx at t={t0} is {dy}/{dx} = {ans}.",
             },
@@ -2299,7 +2374,7 @@ class M06DiffParametricFirst(BaseGenerator):
 
 
 class M06DiffParametricSecond(BaseGenerator):
-    """Second derivative d^2y/dx^2 for x = a*t^2, y = b*t^3 + c*t (catches y''/x'' trap)."""
+    """Tier 2 — canonical Math-F 2nd order parametric derivative; M06.json F02, EX02 & MCQ05. Second derivative d^2y/dx^2 at t0."""
     unit_id = "M06"; subject_id = "MATH"; template = "diff_parametric_second"
     difficulty = "hard"; tags = ["differential-calculus", "second-derivative", "parametric"]
 
@@ -2328,6 +2403,13 @@ class M06DiffParametricSecond(BaseGenerator):
         ])
         x_tex = "t^{2}" if a == 1 else f"{a}t^{{2}}"
         y_tex = f"{'t^{3}' if b == 1 else f'{b}t^{{3}}'}{_signed_coef(c, 't')}"
+        c_lin = sp.Rational(3 * b, 2 * a)
+        c_inv = sp.Rational(abs(c), 2 * a)
+        lin_term = "t" if c_lin == 1 else f"{latex_expr(c_lin)}t"
+        inv_term = "t^{-1}" if c_inv == 1 else f"{latex_expr(c_inv)}t^{{-1}}"
+        inv_sgn = " + " if c > 0 else " - "
+        num_t0 = 3 * b * t0 * t0 - c
+        den_t0 = 4 * a * a * (t0 ** 3)
         return {
             "stem": (
                 f"If $x = {x_tex}$ and $y = {y_tex}$, then the value of "
@@ -2342,8 +2424,7 @@ class M06DiffParametricSecond(BaseGenerator):
                     {"stepNumber": 1, "title": "Compute $dy/dx$",
                      "bodyLatex": (
                          f"$\\dot{{x}} = {2*a}t$, $\\dot{{y}} = {3*b}t^2{_signed_const(c)}$, so "
-                         f"$\\dfrac{{dy}}{{dx}} = \\dfrac{{{3*b}}}{{{2*a}}}t"
-                         f"{(' + ' + latex_expr(sp.Rational(c, 2*a))) if c > 0 else (' - ' + latex_expr(sp.Rational(abs(c), 2*a)))} t^{{-1}}$."
+                         f"$\\dfrac{{dy}}{{dx}} = {lin_term}{inv_sgn}{inv_term}$."
                      )},
                     {"stepNumber": 2, "title": "Differentiate w.r.t. $t$ and divide by $\\dot{x} = " + str(2*a) + "t$",
                      "bodyLatex": (
@@ -2354,7 +2435,7 @@ class M06DiffParametricSecond(BaseGenerator):
                     {"stepNumber": 3, "title": "Substitute $t = " + str(t0) + "$",
                      "bodyLatex": (
                          f"$\\left.\\dfrac{{d^2y}}{{dx^2}}\\right|_{{t={t0}}} = "
-                         f"\\dfrac{{{3*b*t0*t0 - c}}}{{{4*a*a*(t0**3)}}} = {latex_expr(ans)}$."
+                         f"{_frac_to_simp(num_t0, den_t0, ans)}$."
                      )},
                 ],
                 "verification_note": f"sympy: (3*b*t0^2 - c)/(4*a^2*t0^3) = {ans}.",
@@ -2363,7 +2444,7 @@ class M06DiffParametricSecond(BaseGenerator):
 
 
 class M06DiffLogarithmicPower(BaseGenerator):
-    """Logarithmic differentiation of y = (x/k)^(a*x^2 + b*x) at x = k."""
+    """Tier 1 — WBJEE 2024 (WBJEE-SOLVED-251); M06.json F02 & MCQ06. Logarithmic differentiation of (x/k)^(a*x^2 + b*x) at x = k."""
     unit_id = "M06"; subject_id = "MATH"; template = "diff_logarithmic_power"
     difficulty = "medium"; tags = ["differential-calculus", "derivative", "logarithmic-diff"]
 
@@ -2412,13 +2493,15 @@ class M06DiffLogarithmicPower(BaseGenerator):
 
 
 class M06DiffLogTrigRatio(BaseGenerator):
-    """Derivative of ln((a + b*tan(theta))/(a - b*tan(theta))) at pi/4 — JELET 2026 Q10."""
+    """Tier 1 — JELET 2026 Q10 (coprime a, b). Derivative of ln((a + b*tan(theta))/(a - b*tan(theta))) at pi/4."""
     unit_id = "M06"; subject_id = "MATH"; template = "diff_log_trig_ratio"
     difficulty = "hard"; tags = ["differential-calculus", "derivative", "logarithmic-diff"]
 
     def make(self, rng: SeededRNG):
         b = rng.choice([1, 2, 3, 4, 5])
         a = b + rng.choice([1, 2, 3, 4, 5])
+        if math.gcd(a, b) != 1:
+            raise AssertionError("keep ratio (a + b*tan)/(a - b*tan) in lowest terms")
         th = sp.symbols("th", real=True)
         phi = sp.log((a + b * sp.tan(th)) / (a - b * sp.tan(th)))
         ans = sp.simplify(sp.diff(phi, th).subs(th, sp.pi / 4))
@@ -2429,6 +2512,8 @@ class M06DiffLogTrigRatio(BaseGenerator):
             sp.Rational(2 * (a**2 + b**2), a**2 - b**2),
         ])
         btan = "\\tan\\theta" if b == 1 else f"{b}\\tan\\theta"
+        bsec2 = "\\sec^2\\theta" if b == 1 else f"{b}\\sec^2\\theta"
+        b2tan2 = "\\tan^2\\theta" if b == 1 else f"{b*b}\\tan^2\\theta"
         return {
             "stem": (
                 f"If $\\phi(\\theta) = \\ln\\!\\left(\\dfrac{{{a} + {btan}}}{{{a} - {btan}}}\\right)$, "
@@ -2442,14 +2527,14 @@ class M06DiffLogTrigRatio(BaseGenerator):
                 "steps": [
                     {"stepNumber": 1, "title": "Differentiate after splitting the log",
                      "bodyLatex": (
-                         f"$\\phi'(\\theta) = \\dfrac{{{b}\\sec^2\\theta}}{{{a} + {btan}}} "
-                         f"+ \\dfrac{{{b}\\sec^2\\theta}}{{{a} - {btan}}} "
-                         f"= \\dfrac{{{2*a*b}\\sec^2\\theta}}{{{a*a} - {b*b}\\tan^2\\theta}}$."
+                         f"$\\phi'(\\theta) = \\dfrac{{{bsec2}}}{{{a} + {btan}}} "
+                         f"+ \\dfrac{{{bsec2}}}{{{a} - {btan}}} "
+                         f"= \\dfrac{{{2*a*b}\\sec^2\\theta}}{{{a*a} - {b2tan2}}}$."
                      )},
                     {"stepNumber": 2, "title": "Evaluate at $\\theta = \\pi/4$",
                      "bodyLatex": (
                          f"$\\phi'(\\pi/4) = \\dfrac{{{2*a*b}\\cdot 2}}{{{a*a} - {b*b}}} "
-                         f"= \\dfrac{{{4*a*b}}}{{{a*a - b*b}}} = {latex_expr(ans)}$."
+                         f"= {_frac_to_simp(4*a*b, a*a - b*b, ans)}$."
                      )},
                 ],
                 "verification_note": f"sympy: 4*a*b/(a^2 - b^2) = {ans}.",
@@ -2458,7 +2543,7 @@ class M06DiffLogTrigRatio(BaseGenerator):
 
 
 class M06DiffArctanTelescope(BaseGenerator):
-    """Telescoping arctan series derivative — JELET 2025 Q12 pattern."""
+    """Tier 1 — JELET 2025 Q12 (x0 > 0). Telescoping arctan series derivative."""
     unit_id = "M06"; subject_id = "MATH"; template = "diff_arctan_telescope"
     difficulty = "hard"; tags = ["differential-calculus", "derivative", "inverse-trig"]
 
@@ -2504,7 +2589,7 @@ class M06DiffArctanTelescope(BaseGenerator):
 
 
 class M06DiffHarmonicLinearH(BaseGenerator):
-    """Harmonic invariant f'' = -W*f, h' = W*f^2 + (f')^2 => h linear — JELET 2022 Q14 & 2026 Q7."""
+    """Tier 1 — JELET 2022 Q14 & 2026 Q7. Harmonic invariant f'' = -W*f, h' = W*f^2 + (f')^2 => h linear."""
     unit_id = "M06"; subject_id = "MATH"; template = "diff_harmonic_linear_h"
     difficulty = "medium"; tags = ["differential-calculus", "second-derivative", "invariant"]
 
@@ -2558,7 +2643,7 @@ class M06DiffHarmonicLinearH(BaseGenerator):
 
 
 class M06DiffInvTrigRational(BaseGenerator):
-    """Derivative of arctan(2*a*x / (1 - a^2*x^2)) at x = 1/m (|a/m| < 1)."""
+    """Tier 1 — JELET Legacy 2021 B.Sc. Q86. Derivative of arctan(2*a*x / (1 - a^2*x^2)) at x = 1/m (|a/m| < 1)."""
     unit_id = "M06"; subject_id = "MATH"; template = "diff_inv_trig_rational"
     difficulty = "medium"; tags = ["differential-calculus", "derivative", "inverse-trig"]
 
@@ -2575,9 +2660,10 @@ class M06DiffInvTrigRational(BaseGenerator):
             -ans,
         ])
         a2x2 = "x^{2}" if a == 1 else f"{a*a}x^{{2}}"
+        ax_t = "x" if a == 1 else f"{a}x"
         return {
             "stem": (
-                f"For $|{'' if a == 1 else a}x| < 1$, let "
+                f"For $|{ax_t}| < 1$, let "
                 f"$y = \\tan^{{-1}}\\!\\left(\\dfrac{{{2*a}x}}{{1 - {a2x2}}}\\right)$. "
                 f"The value of $\\dfrac{{dy}}{{dx}}$ at $x = \\dfrac{{1}}{{{m}}}$ is"
             ),
@@ -2589,13 +2675,12 @@ class M06DiffInvTrigRational(BaseGenerator):
                 "steps": [
                     {"stepNumber": 1, "title": "Simplify via double-angle substitution",
                      "bodyLatex": (
-                         f"Since $|ax| < 1$, $y = 2\\tan^{{-1}}({'' if a == 1 else a}x)$, so "
+                         f"Since $|{ax_t}| < 1$, $y = 2\\tan^{{-1}}({ax_t})$, so "
                          f"$\\dfrac{{dy}}{{dx}} = \\dfrac{{{2*a}}}{{1 + {a2x2}}}$."
                      )},
                     {"stepNumber": 2, "title": "Evaluate at $x = 1/" + str(m) + "$",
                      "bodyLatex": (
-                         f"$\\dfrac{{{2*a}}}{{1 + {a*a}/{m*m}}} = \\dfrac{{{2*a*m*m}}}{{{m*m + a*a}}} "
-                         f"= {latex_expr(ans)}$."
+                         f"$\\dfrac{{{2*a}}}{{1 + {a*a}/{m*m}}} = {_frac_to_simp(2*a*m*m, m*m + a*a, ans)}$."
                      )},
                 ],
                 "verification_note": f"sympy: 2*a*m^2/(m^2 + a^2) = {ans}.",
@@ -2604,7 +2689,7 @@ class M06DiffInvTrigRational(BaseGenerator):
 
 
 class M06DiffLeibnizNthZero(BaseGenerator):
-    """n-th derivative at x = 0 of (p*x^2 + q*x)*e^(a*x) via Leibniz theorem."""
+    """Tier 2 — canonical Math-F Leibniz theorem; M06.json F03, SF11 & MCQ10. n-th derivative at x = 0 of (p*x^2 + q*x)*e^(a*x)."""
     unit_id = "M06"; subject_id = "MATH"; template = "diff_leibniz_nth_zero"
     difficulty = "medium"; tags = ["differential-calculus", "successive-diff", "leibniz"]
 
@@ -2647,7 +2732,7 @@ class M06DiffLeibnizNthZero(BaseGenerator):
                      )},
                     {"stepNumber": 2, "title": "Sum the surviving terms ($r = 1, 2$)",
                      "bodyLatex": (
-                         f"$f^{{({n})}}(0) = \\binom{{{n}}}{{1}}\\cdot {_p(q)}\\cdot {_p(a)}^{{{n-1}}} "
+                         f"$f^{{({n})}}(0) = \\binom{{{n}}}{{1}}\\cdot {_mul1(q, f'{_p(a)}^{{{n-1}}}')} "
                          f"+ \\binom{{{n}}}{{2}}\\cdot {_p(2*p)}\\cdot {_p(a)}^{{{n-2}}} "
                          f"= {t2} + {_p(t1)} = {latex_expr(ans)}$."
                      )},
@@ -2658,7 +2743,7 @@ class M06DiffLeibnizNthZero(BaseGenerator):
 
 
 class M06DiffNthTrigZero(BaseGenerator):
-    """Odd n-th derivative at x = 0 of p*sin(a*x) + q*sin(b*x)."""
+    """Tier 1 — JELET Legacy 2021 B.Sc. Q73; M06.json MCQ09. Odd n-th derivative at x = 0 of p*sin(a*x) + q*sin(b*x)."""
     unit_id = "M06"; subject_id = "MATH"; template = "diff_nth_trig_zero"
     difficulty = "medium"; tags = ["differential-calculus", "successive-diff", "trigonometric"]
 
@@ -2717,7 +2802,7 @@ class M06DiffNthTrigZero(BaseGenerator):
 # Group E — Rolle's Theorem & Lagrange's Mean Value Theorem (5)
 # --------------------------------------------------------------------------- #
 class M06MvtRollePower(BaseGenerator):
-    """Rolle's theorem point c for f(x) = (x - a)^m * (x - b)^n on [a, b]."""
+    """Tier 2 — canonical Math-F Rolle's theorem; M06.json MCQ07. Rolle point c for (x - a)^m * (x - b)^n on [a, b]."""
     unit_id = "M06"; subject_id = "MATH"; template = "mvt_rolle_power"
     difficulty = "medium"; tags = ["differential-calculus", "rolles-theorem"]
 
@@ -2757,11 +2842,11 @@ class M06MvtRollePower(BaseGenerator):
                     {"stepNumber": 1, "title": "Differentiate and factor out common powers",
                      "bodyLatex": (
                          f"For $c \\in ({a}, {b})$, $c \\neq {a}$ and $c \\neq {b}$, so $f'(c) = 0$ reduces to "
-                         f"${m}(c - {_p(b)}) + {n}(c - {_p(a)}) = 0$."
+                         f"${'' if m == 1 else m}(c - {_p(b)}) + {'' if n == 1 else n}(c - {_p(a)}) = 0$."
                      )},
                     {"stepNumber": 2, "title": "Solve for $c$",
                      "bodyLatex": (
-                         f"$c = \\dfrac{{{m}\\cdot {_p(b)} + {n}\\cdot {_p(a)}}}{{{m} + {n}}} "
+                         f"$c = \\dfrac{{{_mul1(m, _p(b))} + {_mul1(n, _p(a))}}}{{{m} + {n}}} "
                          f"= {latex_expr(c_val)}$."
                      )},
                 ],
@@ -2771,7 +2856,7 @@ class M06MvtRollePower(BaseGenerator):
 
 
 class M06MvtRollePolyExp(BaseGenerator):
-    """Rolle's theorem point c for f(x) = x*(x + a)*e^(-(p/q)*x) on [-a, 0] — JELET 2023 Q18."""
+    """Tier 1 — JELET 2023 Q18 ((3, 1/2) excluded). Rolle point c for x*(x + a)*e^(-(p/q)*x) on [-a, 0]."""
     unit_id = "M06"; subject_id = "MATH"; template = "mvt_rolle_poly_exp"
     difficulty = "hard"; tags = ["differential-calculus", "rolles-theorem"]
 
@@ -2817,7 +2902,7 @@ class M06MvtRollePolyExp(BaseGenerator):
 
 
 class M06MvtLagrangeCubic(BaseGenerator):
-    """Lagrange's MVT point c for f(x) = p*x^3 + q*x^2 on [a, b] — JELET 2022 Q18 pattern."""
+    """Tier 1 — JELET 2022 Q18 (q != 0). Lagrange MVT point c for p*x^3 + q*x^2 on [a, b]."""
     unit_id = "M06"; subject_id = "MATH"; template = "mvt_lagrange_cubic"
     difficulty = "medium"; tags = ["differential-calculus", "mean-value-theorem"]
 
@@ -2865,7 +2950,7 @@ class M06MvtLagrangeCubic(BaseGenerator):
 
 
 class M06MvtLagrangeSqrt(BaseGenerator):
-    """Lagrange's MVT point c for f(x) = sqrt(p*x + q) on [a, b]."""
+    """Tier 2 — canonical Math-F Lagrange's MVT; M06.json SF09. Lagrange MVT point c for sqrt(p*x + q) on [a, b]."""
     unit_id = "M06"; subject_id = "MATH"; template = "mvt_lagrange_sqrt"
     difficulty = "easy"; tags = ["differential-calculus", "mean-value-theorem"]
 
@@ -2896,12 +2981,12 @@ class M06MvtLagrangeSqrt(BaseGenerator):
                     {"stepNumber": 1, "title": "Compute the secant slope",
                      "bodyLatex": (
                          f"$f({a}) = {u}$, $f({b}) = {v}$, so "
-                         f"$\\dfrac{{f({b}) - f({a})}}{{{b} - {a}}} = \\dfrac{{{v - u}}}{{{b - a}}} = {latex_expr(slope)}$."
+                         f"$\\dfrac{{f({b}) - f({a})}}{{{b} - {a}}} = {_frac_to_simp(v - u, b - a, slope)}$."
                      )},
                     {"stepNumber": 2, "title": "Equate to $f'(c)$ and solve for $c$",
                      "bodyLatex": (
-                         f"$\\dfrac{{{p}}}{{2\\sqrt{{{p}c{_signed_const(q)}}}}} = {latex_expr(slope)} "
-                         f"\\implies \\sqrt{{{p}c{_signed_const(q)}}} = {latex_expr(sp.Rational(u+v, 2))} "
+                         f"$\\dfrac{{{p}}}{{2\\sqrt{{{_coef(p, 'c')}{_signed_const(q)}}}}} = {latex_expr(slope)} "
+                         f"\\implies \\sqrt{{{_coef(p, 'c')}{_signed_const(q)}}} = {latex_expr(sp.Rational(u+v, 2))} "
                          f"\\implies c = {latex_expr(c_val)}$."
                      )},
                 ],
@@ -2911,7 +2996,7 @@ class M06MvtLagrangeSqrt(BaseGenerator):
 
 
 class M06MvtIneqSqrtBound(BaseGenerator):
-    """MVT differential inequality f'(t) >= k*sqrt(f(t)) — JELET 2026 Q27 & 2024 Q17 pattern."""
+    """Tier 1 — JELET 2026 Q27 & 2024 Q17. MVT differential inequality f'(x) >= k*sqrt(f(x)) on [x0, oo)."""
     unit_id = "M06"; subject_id = "MATH"; template = "mvt_ineq_sqrt_bound"
     difficulty = "hard"; tags = ["differential-calculus", "mean-value-theorem", "inequality"]
 
@@ -2931,32 +3016,35 @@ class M06MvtIneqSqrtBound(BaseGenerator):
             root_bound,
             sp.Integer(m * m + k * span),
         ])
+        half_k = k // 2
+        shift_t = "x" if x0 == 0 else f"({_shift_x(x0)})"
+        witness_lin = shift_t if half_k == 1 else f"{half_k}{shift_t}"
         return {
             "stem": (
-                f"A differentiable function $f:\\mathbb{{R}}\\to(0,\\infty)$ satisfies "
-                f"$f({x0}) = {m*m}$ and $f'(x) \\ge {k}\\sqrt{{f(x)}}$ for all $x \\in \\mathbb{{R}}$. "
+                f"A differentiable function $f:[{x0},\\infty)\\to(0,\\infty)$ satisfies "
+                f"$f({x0}) = {m*m}$ and $f'(x) \\ge {k}\\sqrt{{f(x)}}$ for all $x \\ge {x0}$. "
                 f"What is the least possible value of $f({x1})$?"
             ),
             "options": opts,
             "correct_letters": correct,
             "dedup_key": ("mvt_ineq_sqrt_bound", k, m, x0, x1),
             "solution": {
-                "conceptSummary": "Apply Lagrange's MVT to $g(x) = \\sqrt{f(x)}$: $g'(x) = \\dfrac{f'(x)}{2\\sqrt{f(x)}} \\ge \\dfrac{k}{2}$ yields $g(x_1) \\ge g(x_0) + \\dfrac{k}{2}(x_1 - x_0)$.",
+                "conceptSummary": "Apply Lagrange's MVT on $[x_0, x_1]$ to $g(x) = \\sqrt{f(x)}$: $g'(x) = \\dfrac{f'(x)}{2\\sqrt{f(x)}} \\ge \\dfrac{k}{2}$ yields $g(x_1) \\ge g(x_0) + \\dfrac{k}{2}(x_1 - x_0)$.",
                 "steps": [
                     {"stepNumber": 1, "title": "Define auxiliary function $g(x) = \\sqrt{f(x)}$",
                      "bodyLatex": (
-                         f"Since $f(x) > 0$, $g$ is differentiable with "
-                         f"$g'(x) = \\dfrac{{f'(x)}}{{2\\sqrt{{f(x)}}}} \\ge \\dfrac{{{k}}}{{2}} = {k//2}$."
+                         f"Since $f(x) > 0$ on $[{x0},\\infty)$, $g$ is differentiable on $[{x0},\\infty)$ with "
+                         f"$g'(x) = \\dfrac{{f'(x)}}{{2\\sqrt{{f(x)}}}} \\ge \\dfrac{{{k}}}{{2}} = {half_k}$."
                      )},
                     {"stepNumber": 2, "title": f"Apply Lagrange's MVT on $[{x0}, {x1}]$",
                      "bodyLatex": (
-                         f"$g({x1}) - g({x0}) = g'(c)({x1} - {x0}) \\ge {k//2}\\cdot {span} = {(k//2)*span}$. "
+                         f"$g({x1}) - g({x0}) = g'(c)({x1} - {x0}) \\ge {_mul1(half_k, str(span))} = {half_k*span}$. "
                          f"With $g({x0}) = \\sqrt{{{m*m}}} = {m}$, $g({x1}) \\ge {latex_expr(root_bound)}$."
                      )},
                     {"stepNumber": 3, "title": "Square to recover $f(" + str(x1) + ")$",
                      "bodyLatex": (
                          f"$f({x1}) = [g({x1})]^2 \\ge {latex_expr(root_bound)}^2 = {latex_expr(ans)}$ "
-                         f"(attained when $f(x) = ({m} + {k//2}{('x' if x0 == 0 else '(' + _shift_x(x0) + ')')})^2$)."
+                         f"(attained by $f(x) = ({m} + {witness_lin})^2 > 0$ for all $x \\ge {x0}$)."
                      )},
                 ],
                 "verification_note": f"sympy: (sqrt(f(x0)) + k*(x1-x0)/2)^2 = {ans}.",

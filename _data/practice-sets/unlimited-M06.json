@@ -2123,34 +2123,34 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "Let $f(x) = \\dfrac{16^{x}}{16^{x} + 4}$. The value of $\\left[f\\!\\left(\\dfrac{1}{14}\\right) + f\\!\\left(\\dfrac{2}{14}\\right) + \\dots + f\\!\\left(\\dfrac{13}{14}\\right)\\right] + f(1)$ is",
+      "stemLatex": "Let $f(x) = \\dfrac{16^{x}}{16^{x} + 4}$. The value of $4\\!\\left[f\\!\\left(\\dfrac{1}{6}\\right) + f\\!\\left(\\dfrac{2}{6}\\right) + \\dots + f\\!\\left(\\dfrac{5}{6}\\right)\\right] + f(1)$ is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$\\frac{39}{5}$",
+          "latex": "$\\frac{104}{5}$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$\\frac{73}{10}$",
+          "latex": "$\\frac{64}{5}$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$\\frac{67}{10}$",
+          "latex": "$\\frac{51}{5}$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$\\frac{69}{5}$",
+          "latex": "$\\frac{54}{5}$",
           "figure": null
         }
       ],
       "key": {
         "status": "active",
         "correct": [
-          "B"
+          "D"
         ],
         "keyTier": "sympy-verified-original",
         "sourceRef": "Unlimited generator func_exp_sym_sum (seed=32000)"
@@ -2171,27 +2171,27 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "Let $f(x) = \\dfrac{36^{x}}{36^{x} + 6}$. The value of $4\\!\\left[f\\!\\left(\\dfrac{1}{4}\\right) + f\\!\\left(\\dfrac{2}{4}\\right) + \\dots + f\\!\\left(\\dfrac{3}{4}\\right)\\right] + f(1)$ is",
+      "stemLatex": "Let $f(x) = \\dfrac{36^{x}}{36^{x} + 6}$. The value of $4\\!\\left[f\\!\\left(\\dfrac{1}{6}\\right) + f\\!\\left(\\dfrac{2}{6}\\right) + \\dots + f\\!\\left(\\dfrac{5}{6}\\right)\\right] + f(1)$ is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$\\frac{48}{7}$",
+          "latex": "$\\frac{76}{7}$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$\\frac{43}{7}$",
+          "latex": "$\\frac{71}{7}$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$\\frac{62}{7}$",
+          "latex": "$\\frac{90}{7}$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$\\frac{90}{7}$",
+          "latex": "$\\frac{146}{7}$",
           "figure": null
         }
       ],
@@ -2219,27 +2219,27 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "Let $f(x) = \\dfrac{36^{x}}{36^{x} + 6}$. The value of $4\\!\\left[f\\!\\left(\\dfrac{1}{12}\\right) + f\\!\\left(\\dfrac{2}{12}\\right) + \\dots + f\\!\\left(\\dfrac{11}{12}\\right)\\right] + f(1)$ is",
+      "stemLatex": "Let $f(x) = \\dfrac{36^{x}}{36^{x} + 6}$. The value of $4\\!\\left[f\\!\\left(\\dfrac{1}{14}\\right) + f\\!\\left(\\dfrac{2}{14}\\right) + \\dots + f\\!\\left(\\dfrac{13}{14}\\right)\\right] + f(1)$ is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$\\frac{155}{7}$",
+          "latex": "$\\frac{183}{7}$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$\\frac{160}{7}$",
+          "latex": "$\\frac{188}{7}$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$\\frac{314}{7}$",
+          "latex": "$\\frac{370}{7}$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$\\frac{174}{7}$",
+          "latex": "$\\frac{202}{7}$",
           "figure": null
         }
       ],
@@ -3851,37 +3851,37 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "Evaluate $\\lim_{x\\to 0}\\dfrac{3x\\ln(\\cos 3x)}{e^{-\\sin(3x)} - 1 + \\ln(1 + 3x)}$.",
+      "stemLatex": "Evaluate $\\lim_{x\\to 0}\\dfrac{4x\\ln(\\cos 2x)}{e^{-\\sin(x)} - 1 + \\ln(1 + x)}$.",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$- \\frac{3}{2}$",
+          "latex": "$-12$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$-3$",
+          "latex": "$-8$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$\\frac{3}{2}$",
+          "latex": "$-24$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$- \\frac{1}{2}$",
+          "latex": "$24$",
           "figure": null
         }
       ],
       "key": {
         "status": "active",
         "correct": [
-          "A"
+          "C"
         ],
         "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator lim_lhospital_log_cos (seed=41000)"
+        "sourceRef": "Unlimited generator lim_lhospital_log_cos (seed=41003)"
       },
       "difficulty": "hard",
       "tags": [
@@ -3947,37 +3947,37 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "Evaluate $\\lim_{x\\to 0}\\dfrac{4x\\ln(\\cos 2x)}{e^{-\\sin(2x)} - 1 + \\ln(1 + 2x)}$.",
+      "stemLatex": "Evaluate $\\lim_{x\\to 0}\\dfrac{4x\\ln(\\cos 3x)}{e^{-\\sin(x)} - 1 + \\ln(1 + x)}$.",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$-1$",
+          "latex": "$-18$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$- \\frac{3}{2}$",
+          "latex": "$54$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$3$",
+          "latex": "$-54$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$-3$",
+          "latex": "$-108$",
           "figure": null
         }
       ],
       "key": {
         "status": "active",
         "correct": [
-          "D"
+          "C"
         ],
         "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator lim_lhospital_log_cos (seed=41200)"
+        "sourceRef": "Unlimited generator lim_lhospital_log_cos (seed=41201)"
       },
       "difficulty": "hard",
       "tags": [
@@ -8691,37 +8691,37 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "If $\\phi(\\theta) = \\ln\\!\\left(\\dfrac{4 + 2\\tan\\theta}{4 - 2\\tan\\theta}\\right)$, then $\\phi'\\!\\left(\\dfrac{\\pi}{4}\\right)$ equals",
+      "stemLatex": "If $\\phi(\\theta) = \\ln\\!\\left(\\dfrac{5 + 2\\tan\\theta}{5 - 2\\tan\\theta}\\right)$, then $\\phi'\\!\\left(\\dfrac{\\pi}{4}\\right)$ equals",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$\\frac{8}{5}$",
+          "latex": "$\\frac{20}{21}$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$- \\frac{8}{3}$",
+          "latex": "$\\frac{40}{21}$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$\\frac{4}{3}$",
+          "latex": "$\\frac{40}{29}$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$\\frac{8}{3}$",
+          "latex": "$- \\frac{40}{21}$",
           "figure": null
         }
       ],
       "key": {
         "status": "active",
         "correct": [
-          "D"
+          "B"
         ],
         "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator diff_log_trig_ratio (seed=66100)"
+        "sourceRef": "Unlimited generator diff_log_trig_ratio (seed=66101)"
       },
       "difficulty": "hard",
       "tags": [
@@ -10547,7 +10547,7 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "A differentiable function $f:\\mathbb{R}\\to(0,\\infty)$ satisfies $f(2) = 9$ and $f'(x) \\ge 8\\sqrt{f(x)}$ for all $x \\in \\mathbb{R}$. What is the least possible value of $f(6)$?",
+      "stemLatex": "A differentiable function $f:[2,\\infty)\\to(0,\\infty)$ satisfies $f(2) = 9$ and $f'(x) \\ge 8\\sqrt{f(x)}$ for all $x \\ge 2$. What is the least possible value of $f(6)$?",
       "stemFigure": null,
       "options": [
         {
@@ -10595,7 +10595,7 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "A differentiable function $f:\\mathbb{R}\\to(0,\\infty)$ satisfies $f(1) = 1$ and $f'(x) \\ge 4\\sqrt{f(x)}$ for all $x \\in \\mathbb{R}$. What is the least possible value of $f(3)$?",
+      "stemLatex": "A differentiable function $f:[1,\\infty)\\to(0,\\infty)$ satisfies $f(1) = 1$ and $f'(x) \\ge 4\\sqrt{f(x)}$ for all $x \\ge 1$. What is the least possible value of $f(3)$?",
       "stemFigure": null,
       "options": [
         {
@@ -10643,7 +10643,7 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "A differentiable function $f:\\mathbb{R}\\to(0,\\infty)$ satisfies $f(2) = 1$ and $f'(x) \\ge 8\\sqrt{f(x)}$ for all $x \\in \\mathbb{R}$. What is the least possible value of $f(5)$?",
+      "stemLatex": "A differentiable function $f:[2,\\infty)\\to(0,\\infty)$ satisfies $f(2) = 1$ and $f'(x) \\ge 8\\sqrt{f(x)}$ for all $x \\ge 2$. What is the least possible value of $f(5)$?",
       "stemFigure": null,
       "options": [
         {
@@ -10691,7 +10691,7 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "A differentiable function $f:\\mathbb{R}\\to(0,\\infty)$ satisfies $f(0) = 1$ and $f'(x) \\ge 4\\sqrt{f(x)}$ for all $x \\in \\mathbb{R}$. What is the least possible value of $f(3)$?",
+      "stemLatex": "A differentiable function $f:[0,\\infty)\\to(0,\\infty)$ satisfies $f(0) = 1$ and $f'(x) \\ge 4\\sqrt{f(x)}$ for all $x \\ge 0$. What is the least possible value of $f(3)$?",
       "stemFigure": null,
       "options": [
         {

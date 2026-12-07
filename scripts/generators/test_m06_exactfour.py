@@ -14,7 +14,9 @@ unlim-M06-q041..q248. Display qNumber is compacted 1..224.
 """
 from collections import Counter
 import hashlib
+import inspect
 import json
+import math
 from pathlib import Path
 import re
 import sys
@@ -224,19 +226,95 @@ class M06ExactFourRegression(unittest.TestCase):
         for q in bank["questions"][16:]:
             tpl = _tpl_of(q)
             s = q["stemLatex"]
+            p = _extract_params(SPECS[tpl], s)
+            self.assertIsNotNone(p, q["id"])
             if tpl == "func_domain_arcsin_log":
                 self.assertNotIn(r"\log_{2}\!\left(\dfrac{x^{2}}{2}\right)", s)
+            elif tpl == "func_exp_sym_sum":
+                self.assertGreaterEqual(int(p["n"]), 6, q["id"])
             elif tpl == "lim_trig_sin_pi_cos2":
-                self.assertNotIn(r"\dfrac{\sin\!\left(\pi\cos^{2}(x)\right)}{x^{2}}", s)
+                self.assertFalse(
+                    int(p["n"]) == 1 and int(p["b"]) == int(p["p"]) ** 2,
+                    f"Rescaling of JELET 2023 Q14 / 2025 Q24: {q['id']} {p}",
+                )
             elif tpl == "lim_lhospital_log_cos":
-                self.assertNotIn(r"\dfrac{x\ln(\cos x)}{e^{-\sin(x)} - 1 + \ln(1 + x)}", s)
+                self.assertNotEqual(
+                    int(p["b"]), int(p["c"]),
+                    f"Rescaling of JELET 2026 Q11 (b == c): {q['id']} {p}",
+                )
             elif tpl == "diff_implicit_mod_slope":
-                self.assertNotIn(r"$x + |y| = 2y$", s)
+                g = math.gcd(math.gcd(int(p["p"]), int(p["q"])), int(p["r"]))
+                self.assertEqual(g, 1, f"Non-primitive implicit modulus: {q['id']} {p}")
+                self.assertNotEqual((int(p["p"]), int(p["q"]), int(p["r"])), (1, 1, 2))
+            elif tpl == "diff_log_trig_ratio":
+                self.assertEqual(
+                    math.gcd(int(p["p"]), int(p["b"])), 1,
+                    f"Unreduced log-trig ratio: {q['id']} {p}",
+                )
             elif tpl == "mvt_rolle_poly_exp":
                 self.assertNotIn(r"x(x + 3)e^{-\frac{1}{2}x}", s)
             elif tpl == "cont_removable_rational":
                 self.assertNotIn(r"x = 2", s)
                 self.assertNotIn(r"x = 3", s)
+            elif tpl == "mvt_ineq_sqrt_bound":
+                self.assertNotIn(r"\mathbb{R}", s)
+                self.assertIn(f"$f:[{int(p['x0'])},\\infty)\\to(0,\\infty)$", s)
+                self.assertIn(f"for all $x \\ge {int(p['x0'])}$.", s)
+
+    def test_docstring_tier_tags_and_exam_years(self):
+        t1, t2 = 0, 0
+        for cls, tpl in unit_classes("M06")[4:]:
+            doc = inspect.getdoc(cls) or ""
+            if doc.startswith("Tier 1 — "):
+                self.assertRegex(doc, r"\b20\d{2}\b", f"Tier-1 class {tpl} lacks 4-digit year: {doc}")
+                t1 += 1
+            elif doc.startswith("Tier 2 — "):
+                t2 += 1
+            else:
+                self.fail(f"{cls.__name__} ({tpl}) missing 'Tier 1 — ' / 'Tier 2 — ' docstring tag")
+        self.assertEqual((t1, t2), (38, 14))
+
+    def test_verify_bank_rejects_tampered_repeated_tokens(self):
+        bank = json.loads((ROOT / "_data/practice-sets/unlimited-M06.json").read_text())
+        first_stem = {}
+        for q in bank["questions"][16:]:
+            first_stem.setdefault(_tpl_of(q), q["stemLatex"])
+
+        def _check_rejected(tpl: str, bad_stem: str):
+            self.assertNotEqual(bad_stem, first_stem[tpl], f"Mutation was no-op for {tpl}")
+            self.assertIsNone(
+                _extract_params(SPECS[tpl], bad_stem),
+                f"verify_bank failed to reject tampered {tpl}: {bad_stem}",
+            )
+
+        # 1. func_exp_sym_sum: tamper denominator sqrt(A) and tail numerator
+        s = first_stem["func_exp_sym_sum"]
+        _check_rejected("func_exp_sym_sum", re.sub(r"(\^\{x\}\s*\+\s*)(\d+)", lambda m: m.group(1) + str(int(m.group(2)) + 1), s, count=1))
+        _check_rejected("func_exp_sym_sum", s.replace("+ f(1)$", "+ f(2)$"))
+        # 2. lim_lhospital_log_cos: tamper -sin(c*x) frequency leaving ln(1+c*x) intact
+        s = first_stem["lim_lhospital_log_cos"]
+        _check_rejected("lim_lhospital_log_cos", re.sub(r"e\^\{-\\sin\([^)]+\)\}", r"e^{-\\sin(9x)}", s, count=1))
+        # 3. cont_removable_rational: tamper numerator constant r*A
+        s = first_stem["cont_removable_rational"]
+        _check_rejected("cont_removable_rational", re.sub(r"\+\s*\d+A", "+ 99A", s, count=1))
+        # 4. diff_exp_trig_second: tamper sin(b*x) frequency leaving cos(b*x) intact
+        s = first_stem["diff_exp_trig_second"]
+        _check_rejected("diff_exp_trig_second", re.sub(r"\\sin\(\d+x\)", r"\\sin(9x)", s, count=1))
+        # 5. diff_implicit_curve_slope: tamper literal RHS k so (x0, y0) leaves the curve
+        s = first_stem["diff_implicit_curve_slope"]
+        _check_rejected("diff_implicit_curve_slope", re.sub(r"=\s*(-?\d+)\$", lambda m: f"= {int(m.group(1)) + 1}$", s, count=1))
+        # 6. diff_log_trig_ratio: tamper denominator a
+        s = first_stem["diff_log_trig_ratio"]
+        _check_rejected("diff_log_trig_ratio", re.sub(r"\}\{(\d+)\s*-", lambda m: f"}}{{{int(m.group(1)) + 2} -", s, count=1))
+        # 7. diff_inv_trig_rational: tamper numerator 2*a*x
+        s = first_stem["diff_inv_trig_rational"]
+        _check_rejected("diff_inv_trig_rational", re.sub(r"\\dfrac\{\d+x\}", r"\\dfrac{99x}", s, count=1))
+        # 8. mvt_rolle_power: tamper first factor root without changing interval [lo, hi]
+        s = first_stem["mvt_rolle_power"]
+        _check_rejected("mvt_rolle_power", re.sub(r"f\(x\) = \(x [+-] \d+\)", "f(x) = (x - 99)", s, count=1))
+        # 9. mvt_ineq_sqrt_bound: reject vacuous global R domain
+        s = first_stem["mvt_ineq_sqrt_bound"]
+        _check_rejected("mvt_ineq_sqrt_bound", re.sub(r"\[(\d+),\\infty\)", r"\\mathbb{R}", s, count=1))
 
 
 if __name__ == "__main__":

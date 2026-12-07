@@ -872,18 +872,18 @@
         {
           "stepNumber": 2,
           "title": "Pair terms in the sum",
-          "bodyLatex": "The $13$ terms form $6$ complementary pairs summing to $1$ each, plus the middle term $f\\!\\left(\\tfrac{1}{2}\\right) = \\tfrac{1}{2}$, giving $\\dfrac{13}{2} = \\frac{13}{2}$."
+          "bodyLatex": "The $5$ terms form $2$ complementary pairs summing to $1$ each, plus the middle term $f\\!\\left(\\tfrac{1}{2}\\right) = \\tfrac{1}{2}$, giving $\\frac{5}{2}$."
         },
         {
           "stepNumber": 3,
           "title": "Add $f(1)$",
-          "bodyLatex": "$f(1) = \\dfrac{16}{16 + 4} = \\frac{4}{5}$, so the total is $1\\cdot \\frac{13}{2} + \\frac{4}{5} = \\frac{73}{10}$."
+          "bodyLatex": "$f(1) = \\dfrac{16}{20} = \\frac{4}{5}$, so the total is $4\\cdot \\frac{5}{2} + \\frac{4}{5} = \\frac{54}{5}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: k*(n-1)/2 + a/(a+1) = 73/10."
+        "note": "sympy: k*(n-1)/2 + a/(a+1) = 54/5."
       }
     },
     "unlim-M06-q070": {
@@ -897,18 +897,18 @@
         {
           "stepNumber": 2,
           "title": "Pair terms in the sum",
-          "bodyLatex": "The $3$ terms form $1$ complementary pairs summing to $1$ each, plus the middle term $f\\!\\left(\\tfrac{1}{2}\\right) = \\tfrac{1}{2}$, giving $\\dfrac{3}{2} = \\frac{3}{2}$."
+          "bodyLatex": "The $5$ terms form $2$ complementary pairs summing to $1$ each, plus the middle term $f\\!\\left(\\tfrac{1}{2}\\right) = \\tfrac{1}{2}$, giving $\\frac{5}{2}$."
         },
         {
           "stepNumber": 3,
           "title": "Add $f(1)$",
-          "bodyLatex": "$f(1) = \\dfrac{36}{36 + 6} = \\frac{6}{7}$, so the total is $4\\cdot \\frac{3}{2} + \\frac{6}{7} = \\frac{48}{7}$."
+          "bodyLatex": "$f(1) = \\dfrac{36}{42} = \\frac{6}{7}$, so the total is $4\\cdot \\frac{5}{2} + \\frac{6}{7} = \\frac{76}{7}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: k*(n-1)/2 + a/(a+1) = 48/7."
+        "note": "sympy: k*(n-1)/2 + a/(a+1) = 76/7."
       }
     },
     "unlim-M06-q071": {
@@ -922,18 +922,18 @@
         {
           "stepNumber": 2,
           "title": "Pair terms in the sum",
-          "bodyLatex": "The $11$ terms form $5$ complementary pairs summing to $1$ each, plus the middle term $f\\!\\left(\\tfrac{1}{2}\\right) = \\tfrac{1}{2}$, giving $\\dfrac{11}{2} = \\frac{11}{2}$."
+          "bodyLatex": "The $13$ terms form $6$ complementary pairs summing to $1$ each, plus the middle term $f\\!\\left(\\tfrac{1}{2}\\right) = \\tfrac{1}{2}$, giving $\\frac{13}{2}$."
         },
         {
           "stepNumber": 3,
           "title": "Add $f(1)$",
-          "bodyLatex": "$f(1) = \\dfrac{36}{36 + 6} = \\frac{6}{7}$, so the total is $4\\cdot \\frac{11}{2} + \\frac{6}{7} = \\frac{160}{7}$."
+          "bodyLatex": "$f(1) = \\dfrac{36}{42} = \\frac{6}{7}$, so the total is $4\\cdot \\frac{13}{2} + \\frac{6}{7} = \\frac{188}{7}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: k*(n-1)/2 + a/(a+1) = 160/7."
+        "note": "sympy: k*(n-1)/2 + a/(a+1) = 188/7."
       }
     },
     "unlim-M06-q072": {
@@ -947,12 +947,12 @@
         {
           "stepNumber": 2,
           "title": "Pair terms in the sum",
-          "bodyLatex": "The $13$ terms form $6$ complementary pairs summing to $1$ each, plus the middle term $f\\!\\left(\\tfrac{1}{2}\\right) = \\tfrac{1}{2}$, giving $\\dfrac{13}{2} = \\frac{13}{2}$."
+          "bodyLatex": "The $13$ terms form $6$ complementary pairs summing to $1$ each, plus the middle term $f\\!\\left(\\tfrac{1}{2}\\right) = \\tfrac{1}{2}$, giving $\\frac{13}{2}$."
         },
         {
           "stepNumber": 3,
           "title": "Add $f(1)$",
-          "bodyLatex": "$f(1) = \\dfrac{4}{4 + 2} = \\frac{2}{3}$, so the total is $1\\cdot \\frac{13}{2} + \\frac{2}{3} = \\frac{43}{6}$."
+          "bodyLatex": "$f(1) = \\dfrac{4}{6} = \\frac{2}{3}$, so the total is $\\frac{13}{2} + \\frac{2}{3} = \\frac{43}{6}$."
         }
       ],
       "verification": {
@@ -1332,7 +1332,7 @@
         {
           "stepNumber": 2,
           "title": "Apply standard sine limit",
-          "bodyLatex": "As $x\\to 0$, $\\sin(2x) \\sim 2x$, so the ratio tends to $-\\dfrac{2\\pi\\cdot 2^2}{1} = - 8 \\cdot \\pi$."
+          "bodyLatex": "As $x\\to 0$, $\\sin(2x) \\sim 2x$, so the ratio tends to $-2\\pi\\cdot 2^2 = - 8 \\cdot \\pi$."
         }
       ],
       "verification": {
@@ -1527,12 +1527,12 @@
         {
           "stepNumber": 1,
           "title": "Apply $1^\\infty$ collapse",
-          "bodyLatex": "$k = \\lim_{x\\to 0} 1\\left(\\dfrac{e^{4x} - 1}{x} + 2\\cdot\\dfrac{\\sin(2x)}{x}\\right)$."
+          "bodyLatex": "$k = \\lim_{x\\to 0} \\left(\\dfrac{e^{4x} - 1}{x} + 2\\cdot \\dfrac{\\sin(2x)}{x}\\right)$."
         },
         {
           "stepNumber": 2,
           "title": "Evaluate standard limits",
-          "bodyLatex": "$k = 1(4 + 2\\cdot 2) = 8$."
+          "bodyLatex": "$k = 4 + 2\\cdot 2 = 8$."
         }
       ],
       "verification": {
@@ -1547,12 +1547,12 @@
         {
           "stepNumber": 1,
           "title": "Apply $1^\\infty$ collapse",
-          "bodyLatex": "$k = \\lim_{x\\to 0} 1\\left(\\dfrac{e^{3x} - 1}{x} + 1\\cdot\\dfrac{\\sin(x)}{x}\\right)$."
+          "bodyLatex": "$k = \\lim_{x\\to 0} \\left(\\dfrac{e^{3x} - 1}{x} + \\dfrac{\\sin(x)}{x}\\right)$."
         },
         {
           "stepNumber": 2,
           "title": "Evaluate standard limits",
-          "bodyLatex": "$k = 1(3 + 1\\cdot 1) = 4$."
+          "bodyLatex": "$k = 3 + 1 = 4$."
         }
       ],
       "verification": {
@@ -1567,12 +1567,12 @@
         {
           "stepNumber": 1,
           "title": "Apply $1^\\infty$ collapse",
-          "bodyLatex": "$k = \\lim_{x\\to 0} 2\\left(\\dfrac{e^{4x} - 1}{x} + 1\\cdot\\dfrac{\\sin(3x)}{x}\\right)$."
+          "bodyLatex": "$k = \\lim_{x\\to 0} 2\\left(\\dfrac{e^{4x} - 1}{x} + \\dfrac{\\sin(3x)}{x}\\right)$."
         },
         {
           "stepNumber": 2,
           "title": "Evaluate standard limits",
-          "bodyLatex": "$k = 2(4 + 1\\cdot 3) = 14$."
+          "bodyLatex": "$k = 2(4 + 3) = 14$."
         }
       ],
       "verification": {
@@ -1587,7 +1587,7 @@
         {
           "stepNumber": 1,
           "title": "Apply $1^\\infty$ collapse",
-          "bodyLatex": "$k = \\lim_{x\\to 0} 2\\left(\\dfrac{e^{4x} - 1}{x} + 3\\cdot\\dfrac{\\sin(2x)}{x}\\right)$."
+          "bodyLatex": "$k = \\lim_{x\\to 0} 2\\left(\\dfrac{e^{4x} - 1}{x} + 3\\cdot \\dfrac{\\sin(2x)}{x}\\right)$."
         },
         {
           "stepNumber": 2,
@@ -1607,23 +1607,23 @@
         {
           "stepNumber": 1,
           "title": "Leading term of the numerator",
-          "bodyLatex": "$\\ln(\\cos 3x) = -\\dfrac{3^2 x^2}{2} + O(x^4)$, so $3x\\ln(\\cos 3x) = - \\frac{27}{2} x^3 + O(x^5)$."
+          "bodyLatex": "$\\ln(\\cos 2x) = -\\dfrac{2^2 x^2}{2} + O(x^4)$, so $4x\\ln(\\cos 2x) = -8 x^3 + O(x^5)$."
         },
         {
           "stepNumber": 2,
           "title": "Leading term of the denominator",
-          "bodyLatex": "Setting $u = 3x$: $e^{-\\sin u} - 1 = -u + \\tfrac{u^2}{2} + O(u^4)$ and $\\ln(1+u) = u - \\tfrac{u^2}{2} + \\tfrac{u^3}{3} + O(u^4)$. Their sum is $\\tfrac{u^3}{3} + O(u^4) = 9 x^3 + O(x^4)$."
+          "bodyLatex": "Setting $u = x$: $e^{-\\sin u} - 1 = -u + \\tfrac{u^2}{2} + O(u^4)$ and $\\ln(1+u) = u - \\tfrac{u^2}{2} + \\tfrac{u^3}{3} + O(u^4)$. Their sum is $\\tfrac{u^3}{3} + O(u^4) = \\frac{1}{3} x^3 + O(x^4)$."
         },
         {
           "stepNumber": 3,
           "title": "Ratio of $x^3$ coefficients",
-          "bodyLatex": "Limit $= \\dfrac{- \\frac{27}{2}}{9} = - \\frac{3}{2}$."
+          "bodyLatex": "Limit $= \\dfrac{-8}{\\frac{1}{3}} = -24$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: limit = -3*a*b^2/(2*c^3) = -3/2."
+        "note": "sympy: limit = -3*a*b^2/(2*c^3) = -24."
       }
     },
     "unlim-M06-q106": {
@@ -1657,23 +1657,23 @@
         {
           "stepNumber": 1,
           "title": "Leading term of the numerator",
-          "bodyLatex": "$\\ln(\\cos 2x) = -\\dfrac{2^2 x^2}{2} + O(x^4)$, so $4x\\ln(\\cos 2x) = -8 x^3 + O(x^5)$."
+          "bodyLatex": "$\\ln(\\cos 3x) = -\\dfrac{3^2 x^2}{2} + O(x^4)$, so $4x\\ln(\\cos 3x) = -18 x^3 + O(x^5)$."
         },
         {
           "stepNumber": 2,
           "title": "Leading term of the denominator",
-          "bodyLatex": "Setting $u = 2x$: $e^{-\\sin u} - 1 = -u + \\tfrac{u^2}{2} + O(u^4)$ and $\\ln(1+u) = u - \\tfrac{u^2}{2} + \\tfrac{u^3}{3} + O(u^4)$. Their sum is $\\tfrac{u^3}{3} + O(u^4) = \\frac{8}{3} x^3 + O(x^4)$."
+          "bodyLatex": "Setting $u = x$: $e^{-\\sin u} - 1 = -u + \\tfrac{u^2}{2} + O(u^4)$ and $\\ln(1+u) = u - \\tfrac{u^2}{2} + \\tfrac{u^3}{3} + O(u^4)$. Their sum is $\\tfrac{u^3}{3} + O(u^4) = \\frac{1}{3} x^3 + O(x^4)$."
         },
         {
           "stepNumber": 3,
           "title": "Ratio of $x^3$ coefficients",
-          "bodyLatex": "Limit $= \\dfrac{-8}{\\frac{8}{3}} = -3$."
+          "bodyLatex": "Limit $= \\dfrac{-18}{\\frac{1}{3}} = -54$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: limit = -3*a*b^2/(2*c^3) = -3."
+        "note": "sympy: limit = -3*a*b^2/(2*c^3) = -54."
       }
     },
     "unlim-M06-q108": {
@@ -1732,12 +1732,12 @@
         {
           "stepNumber": 1,
           "title": "Expand $\\sin(x)$ to order $x^3$",
-          "bodyLatex": "$a\\sin(x) - bx + 3x^{3} = (1a - b)x + \\left(3 - \\dfrac{1a}{6}\\right)x^3 + O(x^5)$."
+          "bodyLatex": "$a\\sin(x) - bx + 3x^{3} = (a - b)x + \\left(3 - \\dfrac{a}{6}\\right)x^3 + O(x^5)$."
         },
         {
           "stepNumber": 2,
           "title": "Solve for $a$ and $b$",
-          "bodyLatex": "Setting $3 - \\dfrac{1a}{6} = 2$ gives $a = 6$, and $1a - b = 0$ gives $b = 6$."
+          "bodyLatex": "Setting $3 - \\dfrac{a}{6} = 2$ gives $a = 6$, and $a - b = 0$ gives $b = 6$."
         },
         {
           "stepNumber": 3,
@@ -1757,12 +1757,12 @@
         {
           "stepNumber": 1,
           "title": "Expand $\\sin(x)$ to order $x^3$",
-          "bodyLatex": "$a\\sin(x) - bx + 6x^{3} = (1a - b)x + \\left(6 - \\dfrac{1a}{6}\\right)x^3 + O(x^5)$."
+          "bodyLatex": "$a\\sin(x) - bx + 6x^{3} = (a - b)x + \\left(6 - \\dfrac{a}{6}\\right)x^3 + O(x^5)$."
         },
         {
           "stepNumber": 2,
           "title": "Solve for $a$ and $b$",
-          "bodyLatex": "Setting $6 - \\dfrac{1a}{6} = 4$ gives $a = 12$, and $1a - b = 0$ gives $b = 12$."
+          "bodyLatex": "Setting $6 - \\dfrac{a}{6} = 4$ gives $a = 12$, and $a - b = 0$ gives $b = 12$."
         },
         {
           "stepNumber": 3,
@@ -1782,12 +1782,12 @@
         {
           "stepNumber": 1,
           "title": "Expand $\\sin(x)$ to order $x^3$",
-          "bodyLatex": "$a\\sin(x) - bx + 4x^{3} = (1a - b)x + \\left(4 - \\dfrac{1a}{6}\\right)x^3 + O(x^5)$."
+          "bodyLatex": "$a\\sin(x) - bx + 4x^{3} = (a - b)x + \\left(4 - \\dfrac{a}{6}\\right)x^3 + O(x^5)$."
         },
         {
           "stepNumber": 2,
           "title": "Solve for $a$ and $b$",
-          "bodyLatex": "Setting $4 - \\dfrac{1a}{6} = 1$ gives $a = 18$, and $1a - b = 0$ gives $b = 18$."
+          "bodyLatex": "Setting $4 - \\dfrac{a}{6} = 1$ gives $a = 18$, and $a - b = 0$ gives $b = 18$."
         },
         {
           "stepNumber": 3,
@@ -1802,12 +1802,12 @@
       }
     },
     "unlim-M06-q113": {
-      "conceptSummary": "The limit is a $0/0$ form; differentiate numerator and denominator via L'Hospital's rule and substitute $x = a$.",
+      "conceptSummary": "Divide numerator and denominator by $(x - a)$ and apply the derivative definition and chain rule to $g(x)=\\sqrt{f(x)}$ and $h(x)=\\sqrt{\\phi(x)}$ at $x = a$ (valid from point differentiability alone since $f(a)>0$, $\\phi(a)>0$, $\\phi'(a)\\neq 0$).",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Apply L'Hospital's rule",
-          "bodyLatex": "$\\lim_{x\\to a}\\dfrac{f'(x)/(2\\sqrt{f(x)})}{\\phi'(x)/(2\\sqrt{\\phi(x)})} = \\dfrac{f'(a)}{\\phi'(a)}\\cdot\\dfrac{\\sqrt{\\phi(a)}}{\\sqrt{f(a)}}$."
+          "title": "Rewrite as a ratio of difference quotients",
+          "bodyLatex": "Set $g(x)=\\sqrt{f(x)}$ ($g(a)=2$) and $h(x)=\\sqrt{\\phi(x)}$ ($h(a)=7$). Dividing top and bottom by $(x-a)$ gives $\\dfrac{(g(x)-g(a))/(x-a)}{(h(x)-h(a))/(x-a)} \\to \\dfrac{g'(a)}{h'(a)} = \\dfrac{f'(a)/(2\\cdot 2)}{\\phi'(a)/(2\\cdot 7)} = \\dfrac{f'(a)}{\\phi'(a)}\\cdot\\dfrac{7}{2}$."
         },
         {
           "stepNumber": 2,
@@ -1818,16 +1818,16 @@
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: k*sqrt(phi(a))/sqrt(f(a)) = 3*7/2 = 21/2."
+        "note": "sympy: g'(a)/h'(a) = k*sqrt(phi(a))/sqrt(f(a)) = 3*7/2 = 21/2."
       }
     },
     "unlim-M06-q114": {
-      "conceptSummary": "The limit is a $0/0$ form; differentiate numerator and denominator via L'Hospital's rule and substitute $x = a$.",
+      "conceptSummary": "Divide numerator and denominator by $(x - a)$ and apply the derivative definition and chain rule to $g(x)=\\sqrt{f(x)}$ and $h(x)=\\sqrt{\\phi(x)}$ at $x = a$ (valid from point differentiability alone since $f(a)>0$, $\\phi(a)>0$, $\\phi'(a)\\neq 0$).",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Apply L'Hospital's rule",
-          "bodyLatex": "$\\lim_{x\\to a}\\dfrac{f'(x)/(2\\sqrt{f(x)})}{\\phi'(x)/(2\\sqrt{\\phi(x)})} = \\dfrac{f'(a)}{\\phi'(a)}\\cdot\\dfrac{\\sqrt{\\phi(a)}}{\\sqrt{f(a)}}$."
+          "title": "Rewrite as a ratio of difference quotients",
+          "bodyLatex": "Set $g(x)=\\sqrt{f(x)}$ ($g(a)=6$) and $h(x)=\\sqrt{\\phi(x)}$ ($h(a)=3$). Dividing top and bottom by $(x-a)$ gives $\\dfrac{(g(x)-g(a))/(x-a)}{(h(x)-h(a))/(x-a)} \\to \\dfrac{g'(a)}{h'(a)} = \\dfrac{f'(a)/(2\\cdot 6)}{\\phi'(a)/(2\\cdot 3)} = \\dfrac{f'(a)}{\\phi'(a)}\\cdot\\dfrac{3}{6}$."
         },
         {
           "stepNumber": 2,
@@ -1838,16 +1838,16 @@
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: k*sqrt(phi(a))/sqrt(f(a)) = 4*3/6 = 2."
+        "note": "sympy: g'(a)/h'(a) = k*sqrt(phi(a))/sqrt(f(a)) = 4*3/6 = 2."
       }
     },
     "unlim-M06-q115": {
-      "conceptSummary": "The limit is a $0/0$ form; differentiate numerator and denominator via L'Hospital's rule and substitute $x = a$.",
+      "conceptSummary": "Divide numerator and denominator by $(x - a)$ and apply the derivative definition and chain rule to $g(x)=\\sqrt{f(x)}$ and $h(x)=\\sqrt{\\phi(x)}$ at $x = a$ (valid from point differentiability alone since $f(a)>0$, $\\phi(a)>0$, $\\phi'(a)\\neq 0$).",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Apply L'Hospital's rule",
-          "bodyLatex": "$\\lim_{x\\to a}\\dfrac{f'(x)/(2\\sqrt{f(x)})}{\\phi'(x)/(2\\sqrt{\\phi(x)})} = \\dfrac{f'(a)}{\\phi'(a)}\\cdot\\dfrac{\\sqrt{\\phi(a)}}{\\sqrt{f(a)}}$."
+          "title": "Rewrite as a ratio of difference quotients",
+          "bodyLatex": "Set $g(x)=\\sqrt{f(x)}$ ($g(a)=5$) and $h(x)=\\sqrt{\\phi(x)}$ ($h(a)=2$). Dividing top and bottom by $(x-a)$ gives $\\dfrac{(g(x)-g(a))/(x-a)}{(h(x)-h(a))/(x-a)} \\to \\dfrac{g'(a)}{h'(a)} = \\dfrac{f'(a)/(2\\cdot 5)}{\\phi'(a)/(2\\cdot 2)} = \\dfrac{f'(a)}{\\phi'(a)}\\cdot\\dfrac{2}{5}$."
         },
         {
           "stepNumber": 2,
@@ -1858,16 +1858,16 @@
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: k*sqrt(phi(a))/sqrt(f(a)) = 2*2/5 = 4/5."
+        "note": "sympy: g'(a)/h'(a) = k*sqrt(phi(a))/sqrt(f(a)) = 2*2/5 = 4/5."
       }
     },
     "unlim-M06-q116": {
-      "conceptSummary": "The limit is a $0/0$ form; differentiate numerator and denominator via L'Hospital's rule and substitute $x = a$.",
+      "conceptSummary": "Divide numerator and denominator by $(x - a)$ and apply the derivative definition and chain rule to $g(x)=\\sqrt{f(x)}$ and $h(x)=\\sqrt{\\phi(x)}$ at $x = a$ (valid from point differentiability alone since $f(a)>0$, $\\phi(a)>0$, $\\phi'(a)\\neq 0$).",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Apply L'Hospital's rule",
-          "bodyLatex": "$\\lim_{x\\to a}\\dfrac{f'(x)/(2\\sqrt{f(x)})}{\\phi'(x)/(2\\sqrt{\\phi(x)})} = \\dfrac{f'(a)}{\\phi'(a)}\\cdot\\dfrac{\\sqrt{\\phi(a)}}{\\sqrt{f(a)}}$."
+          "title": "Rewrite as a ratio of difference quotients",
+          "bodyLatex": "Set $g(x)=\\sqrt{f(x)}$ ($g(a)=6$) and $h(x)=\\sqrt{\\phi(x)}$ ($h(a)=2$). Dividing top and bottom by $(x-a)$ gives $\\dfrac{(g(x)-g(a))/(x-a)}{(h(x)-h(a))/(x-a)} \\to \\dfrac{g'(a)}{h'(a)} = \\dfrac{f'(a)/(2\\cdot 6)}{\\phi'(a)/(2\\cdot 2)} = \\dfrac{f'(a)}{\\phi'(a)}\\cdot\\dfrac{2}{6}$."
         },
         {
           "stepNumber": 2,
@@ -1878,7 +1878,7 @@
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: k*sqrt(phi(a))/sqrt(f(a)) = 6*2/6 = 2."
+        "note": "sympy: g'(a)/h'(a) = k*sqrt(phi(a))/sqrt(f(a)) = 6*2/6 = 2."
       }
     },
     "unlim-M06-q117": {
@@ -1892,7 +1892,7 @@
         {
           "stepNumber": 2,
           "title": "Evaluate the outer limit as $u \\to 3$",
-          "bodyLatex": "Since $u = f(x) \\neq 3$ near $0$, use the $x \\neq 3$ branch of $g$: $\\lim_{u\\to 3} (5x^{2} + 4) = 5\\cdot 3^2 + 4 = 49$ (note $g(3) = 54$ is irrelevant to the limit)."
+          "bodyLatex": "Since $u = f(x) \\neq 3$ near $0$, use the $x \\neq 3$ branch of $g$: $\\lim_{u\\to 3} (5u^{2} + 4) = 5\\cdot 3^2 + 4 = 49$ (note $g(3) = 54$ is irrelevant to the limit)."
         }
       ],
       "verification": {
@@ -1912,7 +1912,7 @@
         {
           "stepNumber": 2,
           "title": "Evaluate the outer limit as $u \\to 3$",
-          "bodyLatex": "Since $u = f(x) \\neq 3$ near $0$, use the $x \\neq 3$ branch of $g$: $\\lim_{u\\to 3} (4x^{2} - 5) = 4\\cdot 3^2 - 5 = 31$ (note $g(3) = 36$ is irrelevant to the limit)."
+          "bodyLatex": "Since $u = f(x) \\neq 3$ near $0$, use the $x \\neq 3$ branch of $g$: $\\lim_{u\\to 3} (4u^{2} - 5) = 4\\cdot 3^2 - 5 = 31$ (note $g(3) = 36$ is irrelevant to the limit)."
         }
       ],
       "verification": {
@@ -1932,7 +1932,7 @@
         {
           "stepNumber": 2,
           "title": "Evaluate the outer limit as $u \\to -3$",
-          "bodyLatex": "Since $u = f(x) \\neq -3$ near $0$, use the $x \\neq -3$ branch of $g$: $\\lim_{u\\to -3} (4x^{2} - 1) = 4\\cdot (-3)^2 - 1 = 35$ (note $g(-3) = 40$ is irrelevant to the limit)."
+          "bodyLatex": "Since $u = f(x) \\neq -3$ near $0$, use the $x \\neq -3$ branch of $g$: $\\lim_{u\\to -3} (4u^{2} - 1) = 4\\cdot (-3)^2 - 1 = 35$ (note $g(-3) = 40$ is irrelevant to the limit)."
         }
       ],
       "verification": {
@@ -1952,7 +1952,7 @@
         {
           "stepNumber": 2,
           "title": "Evaluate the outer limit as $u \\to 1$",
-          "bodyLatex": "Since $u = f(x) \\neq 1$ near $0$, use the $x \\neq 1$ branch of $g$: $\\lim_{u\\to 1} (5x^{2} - 1) = 5\\cdot 1^2 - 1 = 4$ (note $g(1) = 9$ is irrelevant to the limit)."
+          "bodyLatex": "Since $u = f(x) \\neq 1$ near $0$, use the $x \\neq 1$ branch of $g$: $\\lim_{u\\to 1} (5u^{2} - 1) = 5\\cdot 1^2 - 1 = 4$ (note $g(1) = 9$ is irrelevant to the limit)."
         }
       ],
       "verification": {
@@ -2427,12 +2427,12 @@
         {
           "stepNumber": 1,
           "title": "Shift variable to $h = x - \\pi$",
-          "bodyLatex": "$f(\\pi) = \\lim_{h\\to 0}\\dfrac{1 - \\cos(5h)}{1h^2} = \\lim_{h\\to 0}\\dfrac{2\\sin^2(5h/2)}{1h^2}$."
+          "bodyLatex": "$f(\\pi) = \\lim_{h\\to 0}\\dfrac{1 - \\cos(5h)}{h^2} = \\lim_{h\\to 0}\\dfrac{2\\sin^2(5h/2)}{h^2}$."
         },
         {
           "stepNumber": 2,
           "title": "Apply standard sine limit",
-          "bodyLatex": "$f(\\pi) = \\dfrac{5^2}{2\\cdot 1} = \\frac{25}{2}$."
+          "bodyLatex": "$f(\\pi) = \\dfrac{5^2}{2} = \\frac{25}{2}$."
         }
       ],
       "verification": {
@@ -2532,7 +2532,7 @@
         {
           "stepNumber": 1,
           "title": "Write boundary continuity equations",
-          "bodyLatex": "At $x = 0$: $0a + b = 5$. At $x = 5$: $5a + b = -15$."
+          "bodyLatex": "At $x = 0$: $b = 5$. At $x = 5$: $5a + b = -15$."
         },
         {
           "stepNumber": 2,
@@ -2557,7 +2557,7 @@
         {
           "stepNumber": 1,
           "title": "Write boundary continuity equations",
-          "bodyLatex": "At $x = 0$: $0a + b = 5$. At $x = 5$: $5a + b = -10$."
+          "bodyLatex": "At $x = 0$: $b = 5$. At $x = 5$: $5a + b = -10$."
         },
         {
           "stepNumber": 2,
@@ -2832,7 +2832,7 @@
         {
           "stepNumber": 2,
           "title": "Equate $f'(0^+) = f'(0^-)$",
-          "bodyLatex": "$2(-20 + 3b) = 0 \\implies b = \\dfrac{20}{3} = \\frac{20}{3}$."
+          "bodyLatex": "$2(-20 + 3b) = 0 \\implies b = \\frac{20}{3}$."
         }
       ],
       "verification": {
@@ -2852,7 +2852,7 @@
         {
           "stepNumber": 2,
           "title": "Equate $f'(0^+) = f'(0^-)$",
-          "bodyLatex": "$2(15 + 4b) = 0 \\implies b = \\dfrac{-15}{4} = - \\frac{15}{4}$."
+          "bodyLatex": "$2(15 + 4b) = 0 \\implies b = - \\frac{15}{4}$."
         }
       ],
       "verification": {
@@ -3062,17 +3062,17 @@
       }
     },
     "unlim-M06-q169": {
-      "conceptSummary": "Add and subtract $f(a)$ in the numerator (or differentiate w.r.t. $h$ via L'Hospital's rule): $\\lim_{h\\to 0}\\dfrac{f(a+ph)-f(a-qh)}{rh} = \\dfrac{p+q}{r}f'(a)$.",
+      "conceptSummary": "Add and subtract $f(a)$ in the numerator and apply the derivative definition: $\\lim_{h\\to 0}\\dfrac{f(a+ph)-f(a-qh)}{rh} = \\dfrac{p+q}{r}f'(a)$.",
       "steps": [
         {
           "stepNumber": 1,
           "title": "Split around $f(a)$",
-          "bodyLatex": "$\\dfrac{1}{1}\\cdot\\dfrac{f(a+h)-f(a)}{h} + \\dfrac{2}{1}\\cdot\\dfrac{f(a-2h)-f(a)}{-2h} \\to \\dfrac{1 + 2}{1} f'(a)$."
+          "bodyLatex": "$\\dfrac{f(a+h)-f(a)}{h} + 2\\cdot\\dfrac{f(a-2h)-f(a)}{-2h} \\to (1 + 2) f'(a)$."
         },
         {
           "stepNumber": 2,
           "title": "Substitute $f'(a) = -2$",
-          "bodyLatex": "$\\dfrac{3}{1}\\cdot (-2) = -6$."
+          "bodyLatex": "$3\\cdot (-2) = -6$."
         }
       ],
       "verification": {
@@ -3082,17 +3082,17 @@
       }
     },
     "unlim-M06-q170": {
-      "conceptSummary": "Add and subtract $f(a)$ in the numerator (or differentiate w.r.t. $h$ via L'Hospital's rule): $\\lim_{h\\to 0}\\dfrac{f(a+ph)-f(a-qh)}{rh} = \\dfrac{p+q}{r}f'(a)$.",
+      "conceptSummary": "Add and subtract $f(a)$ in the numerator and apply the derivative definition: $\\lim_{h\\to 0}\\dfrac{f(a+ph)-f(a-qh)}{rh} = \\dfrac{p+q}{r}f'(a)$.",
       "steps": [
         {
           "stepNumber": 1,
           "title": "Split around $f(a)$",
-          "bodyLatex": "$\\dfrac{1}{1}\\cdot\\dfrac{f(a+h)-f(a)}{h} + \\dfrac{3}{1}\\cdot\\dfrac{f(a-3h)-f(a)}{-3h} \\to \\dfrac{1 + 3}{1} f'(a)$."
+          "bodyLatex": "$\\dfrac{f(a+h)-f(a)}{h} + 3\\cdot\\dfrac{f(a-3h)-f(a)}{-3h} \\to (1 + 3) f'(a)$."
         },
         {
           "stepNumber": 2,
           "title": "Substitute $f'(a) = -6$",
-          "bodyLatex": "$\\dfrac{4}{1}\\cdot (-6) = -24$."
+          "bodyLatex": "$4\\cdot (-6) = -24$."
         }
       ],
       "verification": {
@@ -3102,17 +3102,17 @@
       }
     },
     "unlim-M06-q171": {
-      "conceptSummary": "Add and subtract $f(a)$ in the numerator (or differentiate w.r.t. $h$ via L'Hospital's rule): $\\lim_{h\\to 0}\\dfrac{f(a+ph)-f(a-qh)}{rh} = \\dfrac{p+q}{r}f'(a)$.",
+      "conceptSummary": "Add and subtract $f(a)$ in the numerator and apply the derivative definition: $\\lim_{h\\to 0}\\dfrac{f(a+ph)-f(a-qh)}{rh} = \\dfrac{p+q}{r}f'(a)$.",
       "steps": [
         {
           "stepNumber": 1,
           "title": "Split around $f(a)$",
-          "bodyLatex": "$\\dfrac{4}{3}\\cdot\\dfrac{f(a+4h)-f(a)}{4h} + \\dfrac{4}{3}\\cdot\\dfrac{f(a-4h)-f(a)}{-4h} \\to \\dfrac{4 + 4}{3} f'(a)$."
+          "bodyLatex": "$\\frac{4}{3}\\cdot\\dfrac{f(a+4h)-f(a)}{4h} + \\frac{4}{3}\\cdot\\dfrac{f(a-4h)-f(a)}{-4h} \\to \\dfrac{4 + 4}{3} f'(a)$."
         },
         {
           "stepNumber": 2,
           "title": "Substitute $f'(a) = 6$",
-          "bodyLatex": "$\\dfrac{8}{3}\\cdot 6 = 16$."
+          "bodyLatex": "$\\frac{8}{3}\\cdot 6 = 16$."
         }
       ],
       "verification": {
@@ -3122,17 +3122,17 @@
       }
     },
     "unlim-M06-q172": {
-      "conceptSummary": "Add and subtract $f(a)$ in the numerator (or differentiate w.r.t. $h$ via L'Hospital's rule): $\\lim_{h\\to 0}\\dfrac{f(a+ph)-f(a-qh)}{rh} = \\dfrac{p+q}{r}f'(a)$.",
+      "conceptSummary": "Add and subtract $f(a)$ in the numerator and apply the derivative definition: $\\lim_{h\\to 0}\\dfrac{f(a+ph)-f(a-qh)}{rh} = \\dfrac{p+q}{r}f'(a)$.",
       "steps": [
         {
           "stepNumber": 1,
           "title": "Split around $f(a)$",
-          "bodyLatex": "$\\dfrac{3}{4}\\cdot\\dfrac{f(a+3h)-f(a)}{3h} + \\dfrac{4}{4}\\cdot\\dfrac{f(a-4h)-f(a)}{-4h} \\to \\dfrac{3 + 4}{4} f'(a)$."
+          "bodyLatex": "$\\frac{3}{4}\\cdot\\dfrac{f(a+3h)-f(a)}{3h} + \\dfrac{f(a-4h)-f(a)}{-4h} \\to \\dfrac{3 + 4}{4} f'(a)$."
         },
         {
           "stepNumber": 2,
           "title": "Substitute $f'(a) = -6$",
-          "bodyLatex": "$\\dfrac{7}{4}\\cdot (-6) = - \\frac{21}{2}$."
+          "bodyLatex": "$\\frac{7}{4}\\cdot (-6) = - \\frac{21}{2}$."
         }
       ],
       "verification": {
@@ -3322,17 +3322,17 @@
       }
     },
     "unlim-M06-q181": {
-      "conceptSummary": "Apply the product rule twice (or the ODE $y'' - 2ay' + (a^2 + b^2)y = 0$) and evaluate at $x = 0$.",
+      "conceptSummary": "For $y = e^{ax}(p\\cos(bx) + q\\sin(bx))$, apply the product rule twice (or the ODE $y'' - 2ay' + (a^2 + b^2)y = 0$) to obtain $y''(0) = p(a^2 - b^2) + 2abq$.",
       "steps": [
         {
           "stepNumber": 1,
           "title": "First derivative at $x = 0$",
-          "bodyLatex": "$y'(x) = e^{4x}\\bigl[(14)\\cos(3x) + (2)\\sin(3x)\\bigr]$, so $y'(0) = 14$."
+          "bodyLatex": "$y'(x) = e^{4x}\\bigl[14\\cos(3x) + 2\\sin(3x)\\bigr]$, so $y'(0) = 14$."
         },
         {
           "stepNumber": 2,
           "title": "Second derivative at $x = 0$",
-          "bodyLatex": "Differentiating once more and setting $x = 0$: $y''(0) = p(a^2 - b^2) + 2abq = 2(16 - 9) + 2\\cdot 4\\cdot 3\\cdot 2 = 62$."
+          "bodyLatex": "Differentiating once more and setting $x = 0$ (matching $a=4, b=3, p=2, q=2$): $y''(0) = 2(16 - 9) + 2\\cdot 4\\cdot 3\\cdot 2 = 62$."
         }
       ],
       "verification": {
@@ -3342,17 +3342,17 @@
       }
     },
     "unlim-M06-q182": {
-      "conceptSummary": "Apply the product rule twice (or the ODE $y'' - 2ay' + (a^2 + b^2)y = 0$) and evaluate at $x = 0$.",
+      "conceptSummary": "For $y = e^{ax}(p\\cos(bx) + q\\sin(bx))$, apply the product rule twice (or the ODE $y'' - 2ay' + (a^2 + b^2)y = 0$) to obtain $y''(0) = p(a^2 - b^2) + 2abq$.",
       "steps": [
         {
           "stepNumber": 1,
           "title": "First derivative at $x = 0$",
-          "bodyLatex": "$y'(x) = e^{-2x}\\bigl[(14)\\cos(5x) + (6)\\sin(5x)\\bigr]$, so $y'(0) = 14$."
+          "bodyLatex": "$y'(x) = e^{-2x}\\bigl[14\\cos(5x) + 6\\sin(5x)\\bigr]$, so $y'(0) = 14$."
         },
         {
           "stepNumber": 2,
           "title": "Second derivative at $x = 0$",
-          "bodyLatex": "Differentiating once more and setting $x = 0$: $y''(0) = p(a^2 - b^2) + 2abq = (-2)(4 - 25) + 2\\cdot (-2)\\cdot 5\\cdot 2 = 2$."
+          "bodyLatex": "Differentiating once more and setting $x = 0$ (matching $a=-2, b=5, p=-2, q=2$): $y''(0) = (-2)(4 - 25) + 2\\cdot (-2)\\cdot 5\\cdot 2 = 2$."
         }
       ],
       "verification": {
@@ -3362,17 +3362,17 @@
       }
     },
     "unlim-M06-q183": {
-      "conceptSummary": "Apply the product rule twice (or the ODE $y'' - 2ay' + (a^2 + b^2)y = 0$) and evaluate at $x = 0$.",
+      "conceptSummary": "For $y = e^{ax}(p\\cos(bx) + q\\sin(bx))$, apply the product rule twice (or the ODE $y'' - 2ay' + (a^2 + b^2)y = 0$) to obtain $y''(0) = p(a^2 - b^2) + 2abq$.",
       "steps": [
         {
           "stepNumber": 1,
           "title": "First derivative at $x = 0$",
-          "bodyLatex": "$y'(x) = e^{-3x}\\bigl[(3)\\cos(4x) + (-21)\\sin(4x)\\bigr]$, so $y'(0) = 3$."
+          "bodyLatex": "$y'(x) = e^{-3x}\\bigl[3\\cos(4x) - 21\\sin(4x)\\bigr]$, so $y'(0) = 3$."
         },
         {
           "stepNumber": 2,
           "title": "Second derivative at $x = 0$",
-          "bodyLatex": "Differentiating once more and setting $x = 0$: $y''(0) = p(a^2 - b^2) + 2abq = 3(9 - 16) + 2\\cdot (-3)\\cdot 4\\cdot 3 = -93$."
+          "bodyLatex": "Differentiating once more and setting $x = 0$ (matching $a=-3, b=4, p=3, q=3$): $y''(0) = 3(9 - 16) + 2\\cdot (-3)\\cdot 4\\cdot 3 = -93$."
         }
       ],
       "verification": {
@@ -3382,17 +3382,17 @@
       }
     },
     "unlim-M06-q184": {
-      "conceptSummary": "Apply the product rule twice (or the ODE $y'' - 2ay' + (a^2 + b^2)y = 0$) and evaluate at $x = 0$.",
+      "conceptSummary": "For $y = e^{ax}(p\\cos(bx) + q\\sin(bx))$, apply the product rule twice (or the ODE $y'' - 2ay' + (a^2 + b^2)y = 0$) to obtain $y''(0) = p(a^2 - b^2) + 2abq$.",
       "steps": [
         {
           "stepNumber": 1,
           "title": "First derivative at $x = 0$",
-          "bodyLatex": "$y'(x) = e^{4x}\\bigl[(20)\\cos(3x) + (10)\\sin(3x)\\bigr]$, so $y'(0) = 20$."
+          "bodyLatex": "$y'(x) = e^{4x}\\bigl[20\\cos(3x) + 10\\sin(3x)\\bigr]$, so $y'(0) = 20$."
         },
         {
           "stepNumber": 2,
           "title": "Second derivative at $x = 0$",
-          "bodyLatex": "Differentiating once more and setting $x = 0$: $y''(0) = p(a^2 - b^2) + 2abq = 2(16 - 9) + 2\\cdot 4\\cdot 3\\cdot 4 = 110$."
+          "bodyLatex": "Differentiating once more and setting $x = 0$ (matching $a=4, b=3, p=2, q=4$): $y''(0) = 2(16 - 9) + 2\\cdot 4\\cdot 3\\cdot 4 = 110$."
         }
       ],
       "verification": {
@@ -3592,7 +3592,7 @@
         {
           "stepNumber": 2,
           "title": "Take the ratio",
-          "bodyLatex": "$\\dfrac{dy}{dx} = \\dfrac{17}{16} = \\frac{17}{16}$."
+          "bodyLatex": "$\\dfrac{dy}{dx} = \\frac{17}{16}$."
         }
       ],
       "verification": {
@@ -3647,7 +3647,7 @@
         {
           "stepNumber": 1,
           "title": "Compute $dy/dx$",
-          "bodyLatex": "$\\dot{x} = 4t$, $\\dot{y} = 6t^2 - 6$, so $\\dfrac{dy}{dx} = \\dfrac{6}{4}t - \\frac{3}{2} t^{-1}$."
+          "bodyLatex": "$\\dot{x} = 4t$, $\\dot{y} = 6t^2 - 6$, so $\\dfrac{dy}{dx} = \\frac{3}{2}t - \\frac{3}{2}t^{-1}$."
         },
         {
           "stepNumber": 2,
@@ -3672,7 +3672,7 @@
         {
           "stepNumber": 1,
           "title": "Compute $dy/dx$",
-          "bodyLatex": "$\\dot{x} = 2t$, $\\dot{y} = 9t^2 + 2$, so $\\dfrac{dy}{dx} = \\dfrac{9}{2}t + 1 t^{-1}$."
+          "bodyLatex": "$\\dot{x} = 2t$, $\\dot{y} = 9t^2 + 2$, so $\\dfrac{dy}{dx} = \\frac{9}{2}t + t^{-1}$."
         },
         {
           "stepNumber": 2,
@@ -3697,7 +3697,7 @@
         {
           "stepNumber": 1,
           "title": "Compute $dy/dx$",
-          "bodyLatex": "$\\dot{x} = 6t$, $\\dot{y} = 3t^2 - 6$, so $\\dfrac{dy}{dx} = \\dfrac{3}{6}t - 1 t^{-1}$."
+          "bodyLatex": "$\\dot{x} = 6t$, $\\dot{y} = 3t^2 - 6$, so $\\dfrac{dy}{dx} = \\frac{1}{2}t - t^{-1}$."
         },
         {
           "stepNumber": 2,
@@ -3722,7 +3722,7 @@
         {
           "stepNumber": 1,
           "title": "Compute $dy/dx$",
-          "bodyLatex": "$\\dot{x} = 2t$, $\\dot{y} = 3t^2 - 2$, so $\\dfrac{dy}{dx} = \\dfrac{3}{2}t - 1 t^{-1}$."
+          "bodyLatex": "$\\dot{x} = 2t$, $\\dot{y} = 3t^2 - 2$, so $\\dfrac{dy}{dx} = \\frac{3}{2}t - t^{-1}$."
         },
         {
           "stepNumber": 2,
@@ -3827,12 +3827,12 @@
         {
           "stepNumber": 1,
           "title": "Differentiate after splitting the log",
-          "bodyLatex": "$\\phi'(\\theta) = \\dfrac{1\\sec^2\\theta}{6 + \\tan\\theta} + \\dfrac{1\\sec^2\\theta}{6 - \\tan\\theta} = \\dfrac{12\\sec^2\\theta}{36 - 1\\tan^2\\theta}$."
+          "bodyLatex": "$\\phi'(\\theta) = \\dfrac{\\sec^2\\theta}{6 + \\tan\\theta} + \\dfrac{\\sec^2\\theta}{6 - \\tan\\theta} = \\dfrac{12\\sec^2\\theta}{36 - \\tan^2\\theta}$."
         },
         {
           "stepNumber": 2,
           "title": "Evaluate at $\\theta = \\pi/4$",
-          "bodyLatex": "$\\phi'(\\pi/4) = \\dfrac{12\\cdot 2}{36 - 1} = \\dfrac{24}{35} = \\frac{24}{35}$."
+          "bodyLatex": "$\\phi'(\\pi/4) = \\dfrac{12\\cdot 2}{36 - 1} = \\frac{24}{35}$."
         }
       ],
       "verification": {
@@ -3847,18 +3847,18 @@
         {
           "stepNumber": 1,
           "title": "Differentiate after splitting the log",
-          "bodyLatex": "$\\phi'(\\theta) = \\dfrac{2\\sec^2\\theta}{4 + 2\\tan\\theta} + \\dfrac{2\\sec^2\\theta}{4 - 2\\tan\\theta} = \\dfrac{16\\sec^2\\theta}{16 - 4\\tan^2\\theta}$."
+          "bodyLatex": "$\\phi'(\\theta) = \\dfrac{2\\sec^2\\theta}{5 + 2\\tan\\theta} + \\dfrac{2\\sec^2\\theta}{5 - 2\\tan\\theta} = \\dfrac{20\\sec^2\\theta}{25 - 4\\tan^2\\theta}$."
         },
         {
           "stepNumber": 2,
           "title": "Evaluate at $\\theta = \\pi/4$",
-          "bodyLatex": "$\\phi'(\\pi/4) = \\dfrac{16\\cdot 2}{16 - 4} = \\dfrac{32}{12} = \\frac{8}{3}$."
+          "bodyLatex": "$\\phi'(\\pi/4) = \\dfrac{20\\cdot 2}{25 - 4} = \\frac{40}{21}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: 4*a*b/(a^2 - b^2) = 8/3."
+        "note": "sympy: 4*a*b/(a^2 - b^2) = 40/21."
       }
     },
     "unlim-M06-q207": {
@@ -3872,7 +3872,7 @@
         {
           "stepNumber": 2,
           "title": "Evaluate at $\\theta = \\pi/4$",
-          "bodyLatex": "$\\phi'(\\pi/4) = \\dfrac{40\\cdot 2}{25 - 16} = \\dfrac{80}{9} = \\frac{80}{9}$."
+          "bodyLatex": "$\\phi'(\\pi/4) = \\dfrac{40\\cdot 2}{25 - 16} = \\frac{80}{9}$."
         }
       ],
       "verification": {
@@ -3892,7 +3892,7 @@
         {
           "stepNumber": 2,
           "title": "Evaluate at $\\theta = \\pi/4$",
-          "bodyLatex": "$\\phi'(\\pi/4) = \\dfrac{12\\cdot 2}{9 - 4} = \\dfrac{24}{5} = \\frac{24}{5}$."
+          "bodyLatex": "$\\phi'(\\pi/4) = \\dfrac{12\\cdot 2}{9 - 4} = \\frac{24}{5}$."
         }
       ],
       "verification": {
@@ -4087,7 +4087,7 @@
         {
           "stepNumber": 1,
           "title": "Simplify via double-angle substitution",
-          "bodyLatex": "Since $|ax| < 1$, $y = 2\\tan^{-1}(2x)$, so $\\dfrac{dy}{dx} = \\dfrac{4}{1 + 4x^{2}}$."
+          "bodyLatex": "Since $|2x| < 1$, $y = 2\\tan^{-1}(2x)$, so $\\dfrac{dy}{dx} = \\dfrac{4}{1 + 4x^{2}}$."
         },
         {
           "stepNumber": 2,
@@ -4107,12 +4107,12 @@
         {
           "stepNumber": 1,
           "title": "Simplify via double-angle substitution",
-          "bodyLatex": "Since $|ax| < 1$, $y = 2\\tan^{-1}(2x)$, so $\\dfrac{dy}{dx} = \\dfrac{4}{1 + 4x^{2}}$."
+          "bodyLatex": "Since $|2x| < 1$, $y = 2\\tan^{-1}(2x)$, so $\\dfrac{dy}{dx} = \\dfrac{4}{1 + 4x^{2}}$."
         },
         {
           "stepNumber": 2,
           "title": "Evaluate at $x = 1/5$",
-          "bodyLatex": "$\\dfrac{4}{1 + 4/25} = \\dfrac{100}{29} = \\frac{100}{29}$."
+          "bodyLatex": "$\\dfrac{4}{1 + 4/25} = \\frac{100}{29}$."
         }
       ],
       "verification": {
@@ -4127,12 +4127,12 @@
         {
           "stepNumber": 1,
           "title": "Simplify via double-angle substitution",
-          "bodyLatex": "Since $|ax| < 1$, $y = 2\\tan^{-1}(4x)$, so $\\dfrac{dy}{dx} = \\dfrac{8}{1 + 16x^{2}}$."
+          "bodyLatex": "Since $|4x| < 1$, $y = 2\\tan^{-1}(4x)$, so $\\dfrac{dy}{dx} = \\dfrac{8}{1 + 16x^{2}}$."
         },
         {
           "stepNumber": 2,
           "title": "Evaluate at $x = 1/5$",
-          "bodyLatex": "$\\dfrac{8}{1 + 16/25} = \\dfrac{200}{41} = \\frac{200}{41}$."
+          "bodyLatex": "$\\dfrac{8}{1 + 16/25} = \\frac{200}{41}$."
         }
       ],
       "verification": {
@@ -4147,7 +4147,7 @@
         {
           "stepNumber": 1,
           "title": "Simplify via double-angle substitution",
-          "bodyLatex": "Since $|ax| < 1$, $y = 2\\tan^{-1}(x)$, so $\\dfrac{dy}{dx} = \\dfrac{2}{1 + x^{2}}$."
+          "bodyLatex": "Since $|x| < 1$, $y = 2\\tan^{-1}(x)$, so $\\dfrac{dy}{dx} = \\dfrac{2}{1 + x^{2}}$."
         },
         {
           "stepNumber": 2,
@@ -4212,7 +4212,7 @@
         {
           "stepNumber": 2,
           "title": "Sum the surviving terms ($r = 1, 2$)",
-          "bodyLatex": "$f^{(5)}(0) = \\binom{5}{1}\\cdot 1\\cdot 2^{4} + \\binom{5}{2}\\cdot 2\\cdot 2^{3} = 80 + 160 = 240$."
+          "bodyLatex": "$f^{(5)}(0) = \\binom{5}{1}\\cdot 2^{4} + \\binom{5}{2}\\cdot 2\\cdot 2^{3} = 80 + 160 = 240$."
         }
       ],
       "verification": {
@@ -4232,7 +4232,7 @@
         {
           "stepNumber": 2,
           "title": "Sum the surviving terms ($r = 1, 2$)",
-          "bodyLatex": "$f^{(4)}(0) = \\binom{4}{1}\\cdot 1\\cdot 3^{3} + \\binom{4}{2}\\cdot 2\\cdot 3^{2} = 108 + 108 = 216$."
+          "bodyLatex": "$f^{(4)}(0) = \\binom{4}{1}\\cdot 3^{3} + \\binom{4}{2}\\cdot 2\\cdot 3^{2} = 108 + 108 = 216$."
         }
       ],
       "verification": {
@@ -4387,12 +4387,12 @@
         {
           "stepNumber": 1,
           "title": "Differentiate and factor out common powers",
-          "bodyLatex": "For $c \\in (1, 7)$, $c \\neq 1$ and $c \\neq 7$, so $f'(c) = 0$ reduces to $3(c - 7) + 1(c - 1) = 0$."
+          "bodyLatex": "For $c \\in (1, 7)$, $c \\neq 1$ and $c \\neq 7$, so $f'(c) = 0$ reduces to $3(c - 7) + (c - 1) = 0$."
         },
         {
           "stepNumber": 2,
           "title": "Solve for $c$",
-          "bodyLatex": "$c = \\dfrac{3\\cdot 7 + 1\\cdot 1}{3 + 1} = \\frac{11}{2}$."
+          "bodyLatex": "$c = \\dfrac{3\\cdot 7 + 1}{3 + 1} = \\frac{11}{2}$."
         }
       ],
       "verification": {
@@ -4627,7 +4627,7 @@
         {
           "stepNumber": 1,
           "title": "Compute the secant slope",
-          "bodyLatex": "$f(2) = 4$, $f(5) = 5$, so $\\dfrac{f(5) - f(2)}{5 - 2} = \\dfrac{1}{3} = \\frac{1}{3}$."
+          "bodyLatex": "$f(2) = 4$, $f(5) = 5$, so $\\dfrac{f(5) - f(2)}{5 - 2} = \\frac{1}{3}$."
         },
         {
           "stepNumber": 2,
@@ -4667,7 +4667,7 @@
         {
           "stepNumber": 1,
           "title": "Compute the secant slope",
-          "bodyLatex": "$f(3) = 2$, $f(6) = 4$, so $\\dfrac{f(6) - f(3)}{6 - 3} = \\dfrac{2}{3} = \\frac{2}{3}$."
+          "bodyLatex": "$f(3) = 2$, $f(6) = 4$, so $\\dfrac{f(6) - f(3)}{6 - 3} = \\frac{2}{3}$."
         },
         {
           "stepNumber": 2,
@@ -4682,12 +4682,12 @@
       }
     },
     "unlim-M06-q245": {
-      "conceptSummary": "Apply Lagrange's MVT to $g(x) = \\sqrt{f(x)}$: $g'(x) = \\dfrac{f'(x)}{2\\sqrt{f(x)}} \\ge \\dfrac{k}{2}$ yields $g(x_1) \\ge g(x_0) + \\dfrac{k}{2}(x_1 - x_0)$.",
+      "conceptSummary": "Apply Lagrange's MVT on $[x_0, x_1]$ to $g(x) = \\sqrt{f(x)}$: $g'(x) = \\dfrac{f'(x)}{2\\sqrt{f(x)}} \\ge \\dfrac{k}{2}$ yields $g(x_1) \\ge g(x_0) + \\dfrac{k}{2}(x_1 - x_0)$.",
       "steps": [
         {
           "stepNumber": 1,
           "title": "Define auxiliary function $g(x) = \\sqrt{f(x)}$",
-          "bodyLatex": "Since $f(x) > 0$, $g$ is differentiable with $g'(x) = \\dfrac{f'(x)}{2\\sqrt{f(x)}} \\ge \\dfrac{8}{2} = 4$."
+          "bodyLatex": "Since $f(x) > 0$ on $[2,\\infty)$, $g$ is differentiable on $[2,\\infty)$ with $g'(x) = \\dfrac{f'(x)}{2\\sqrt{f(x)}} \\ge \\dfrac{8}{2} = 4$."
         },
         {
           "stepNumber": 2,
@@ -4697,7 +4697,7 @@
         {
           "stepNumber": 3,
           "title": "Square to recover $f(6)$",
-          "bodyLatex": "$f(6) = [g(6)]^2 \\ge 19^2 = 361$ (attained when $f(x) = (3 + 4(x - 2))^2$)."
+          "bodyLatex": "$f(6) = [g(6)]^2 \\ge 19^2 = 361$ (attained by $f(x) = (3 + 4(x - 2))^2 > 0$ for all $x \\ge 2$)."
         }
       ],
       "verification": {
@@ -4707,12 +4707,12 @@
       }
     },
     "unlim-M06-q246": {
-      "conceptSummary": "Apply Lagrange's MVT to $g(x) = \\sqrt{f(x)}$: $g'(x) = \\dfrac{f'(x)}{2\\sqrt{f(x)}} \\ge \\dfrac{k}{2}$ yields $g(x_1) \\ge g(x_0) + \\dfrac{k}{2}(x_1 - x_0)$.",
+      "conceptSummary": "Apply Lagrange's MVT on $[x_0, x_1]$ to $g(x) = \\sqrt{f(x)}$: $g'(x) = \\dfrac{f'(x)}{2\\sqrt{f(x)}} \\ge \\dfrac{k}{2}$ yields $g(x_1) \\ge g(x_0) + \\dfrac{k}{2}(x_1 - x_0)$.",
       "steps": [
         {
           "stepNumber": 1,
           "title": "Define auxiliary function $g(x) = \\sqrt{f(x)}$",
-          "bodyLatex": "Since $f(x) > 0$, $g$ is differentiable with $g'(x) = \\dfrac{f'(x)}{2\\sqrt{f(x)}} \\ge \\dfrac{4}{2} = 2$."
+          "bodyLatex": "Since $f(x) > 0$ on $[1,\\infty)$, $g$ is differentiable on $[1,\\infty)$ with $g'(x) = \\dfrac{f'(x)}{2\\sqrt{f(x)}} \\ge \\dfrac{4}{2} = 2$."
         },
         {
           "stepNumber": 2,
@@ -4722,7 +4722,7 @@
         {
           "stepNumber": 3,
           "title": "Square to recover $f(3)$",
-          "bodyLatex": "$f(3) = [g(3)]^2 \\ge 5^2 = 25$ (attained when $f(x) = (1 + 2(x - 1))^2$)."
+          "bodyLatex": "$f(3) = [g(3)]^2 \\ge 5^2 = 25$ (attained by $f(x) = (1 + 2(x - 1))^2 > 0$ for all $x \\ge 1$)."
         }
       ],
       "verification": {
@@ -4732,12 +4732,12 @@
       }
     },
     "unlim-M06-q247": {
-      "conceptSummary": "Apply Lagrange's MVT to $g(x) = \\sqrt{f(x)}$: $g'(x) = \\dfrac{f'(x)}{2\\sqrt{f(x)}} \\ge \\dfrac{k}{2}$ yields $g(x_1) \\ge g(x_0) + \\dfrac{k}{2}(x_1 - x_0)$.",
+      "conceptSummary": "Apply Lagrange's MVT on $[x_0, x_1]$ to $g(x) = \\sqrt{f(x)}$: $g'(x) = \\dfrac{f'(x)}{2\\sqrt{f(x)}} \\ge \\dfrac{k}{2}$ yields $g(x_1) \\ge g(x_0) + \\dfrac{k}{2}(x_1 - x_0)$.",
       "steps": [
         {
           "stepNumber": 1,
           "title": "Define auxiliary function $g(x) = \\sqrt{f(x)}$",
-          "bodyLatex": "Since $f(x) > 0$, $g$ is differentiable with $g'(x) = \\dfrac{f'(x)}{2\\sqrt{f(x)}} \\ge \\dfrac{8}{2} = 4$."
+          "bodyLatex": "Since $f(x) > 0$ on $[2,\\infty)$, $g$ is differentiable on $[2,\\infty)$ with $g'(x) = \\dfrac{f'(x)}{2\\sqrt{f(x)}} \\ge \\dfrac{8}{2} = 4$."
         },
         {
           "stepNumber": 2,
@@ -4747,7 +4747,7 @@
         {
           "stepNumber": 3,
           "title": "Square to recover $f(5)$",
-          "bodyLatex": "$f(5) = [g(5)]^2 \\ge 13^2 = 169$ (attained when $f(x) = (1 + 4(x - 2))^2$)."
+          "bodyLatex": "$f(5) = [g(5)]^2 \\ge 13^2 = 169$ (attained by $f(x) = (1 + 4(x - 2))^2 > 0$ for all $x \\ge 2$)."
         }
       ],
       "verification": {
@@ -4757,12 +4757,12 @@
       }
     },
     "unlim-M06-q248": {
-      "conceptSummary": "Apply Lagrange's MVT to $g(x) = \\sqrt{f(x)}$: $g'(x) = \\dfrac{f'(x)}{2\\sqrt{f(x)}} \\ge \\dfrac{k}{2}$ yields $g(x_1) \\ge g(x_0) + \\dfrac{k}{2}(x_1 - x_0)$.",
+      "conceptSummary": "Apply Lagrange's MVT on $[x_0, x_1]$ to $g(x) = \\sqrt{f(x)}$: $g'(x) = \\dfrac{f'(x)}{2\\sqrt{f(x)}} \\ge \\dfrac{k}{2}$ yields $g(x_1) \\ge g(x_0) + \\dfrac{k}{2}(x_1 - x_0)$.",
       "steps": [
         {
           "stepNumber": 1,
           "title": "Define auxiliary function $g(x) = \\sqrt{f(x)}$",
-          "bodyLatex": "Since $f(x) > 0$, $g$ is differentiable with $g'(x) = \\dfrac{f'(x)}{2\\sqrt{f(x)}} \\ge \\dfrac{4}{2} = 2$."
+          "bodyLatex": "Since $f(x) > 0$ on $[0,\\infty)$, $g$ is differentiable on $[0,\\infty)$ with $g'(x) = \\dfrac{f'(x)}{2\\sqrt{f(x)}} \\ge \\dfrac{4}{2} = 2$."
         },
         {
           "stepNumber": 2,
@@ -4772,7 +4772,7 @@
         {
           "stepNumber": 3,
           "title": "Square to recover $f(3)$",
-          "bodyLatex": "$f(3) = [g(3)]^2 \\ge 7^2 = 49$ (attained when $f(x) = (1 + 2x)^2$)."
+          "bodyLatex": "$f(3) = [g(3)]^2 \\ge 7^2 = 49$ (attained by $f(x) = (1 + 2x)^2 > 0$ for all $x \\ge 0$)."
         }
       ],
       "verification": {

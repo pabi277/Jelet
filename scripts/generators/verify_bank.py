@@ -1865,6 +1865,14 @@ SPECS = {
             "n": r"f\\!\\left\(\\dfrac\{1\}\{(\d+)\}",
             "k": r"value of \$(\d*)(?:\\!)?\\left\[f",
         },
+        "check_stem": lambda s, p: (
+            sp.sqrt(p["big_a"]).is_integer
+            and int(p["n"]) >= 4
+            and int(p["n"]) % 2 == 0
+            and f"\\dfrac{{{int(p['big_a'])}^{{x}}}}{{{int(p['big_a'])}^{{x}} + {int(sp.sqrt(p['big_a']))}}}" in s
+            and f"f\\!\\left(\\dfrac{{2}}{{{int(p['n'])}}}\\right)" in s
+            and f"f\\!\\left(\\dfrac{{{int(p['n']) - 1}}}{{{int(p['n'])}}}\\right)\\right] + f(1)$" in s
+        ),
         "compute": lambda p: (
             p["k"] * sum(
                 sp.simplify(
@@ -1992,6 +2000,11 @@ SPECS = {
             "b": r"\\cos\s*(\d*)x\)",
             "c": r"\\ln\(1\s*\+\s*(\d*)x\)",
         },
+        "check_stem": lambda s, p: (
+            (lambda cx: f"e^{{-\\sin({cx})}} - 1 + \\ln(1 + {cx})" in s)(
+                "x" if p["c"] == 1 else f"{int(p['c'])}x"
+            )
+        ),
         "compute": lambda p: (
             lambda x: sp.limit(
                 p["p"] * x * sp.log(sp.cos(p["b"] * x))
@@ -2096,6 +2109,11 @@ SPECS = {
             "r": r"x\s*-\s*(\d+)\},",
             "L": r"\\\\\s*(-?\d+),\s*&\s*x\s*=",
         },
+        "check_stem": lambda s, p: (
+            f"\\dfrac{{x^{{2}} - (A + {int(p['r'])})x + {int(p['r'])}A}}{{x - {int(p['r'])}}}, "
+            f"& x \\neq {int(p['r'])} \\\\ {int(p['L'])}, & x = {int(p['r'])} \\end{{cases}}$ "
+            f"is continuous at $x = {int(p['r'])}$."
+        ) in s,
         "compute": lambda p: p["r"] - p["L"],
     },
     "cont_trig_one_minus_cos": {
@@ -2224,6 +2242,7 @@ SPECS = {
             "b": r"\\cos\((\d+)x\)",
             "q": r"\\cos\(\d+x\)\s*([+-]\s*\d+)\\sin",
         },
+        "check_stem": lambda s, p: f"\\sin({int(p['b'])}x)\\right)" in s,
         "compute": lambda p: (
             lambda x: sp.diff(
                 sp.exp(p["ca"] * x) * (p["p"] * sp.cos(p["b"] * x) + p["q"] * sp.sin(p["b"] * x)),
@@ -2240,6 +2259,11 @@ SPECS = {
             "x0": r"point \$\((-?\d+),",
             "y0": r"point \$\(-?\d+,\s*(-?\d+)\)\$",
         },
+        "check_stem": lambda s, p: bool(
+            (m := re.search(r"y\^\{2\}\s*=\s*(-?\d+)\$", s))
+            and sp.Integer(m.group(1))
+            == p["ca"] * p["x0"]**2 + p["cb"] * p["x0"] * p["y0"] + p["cc"] * p["y0"]**2
+        ),
         "compute": lambda p: _m06_implicit_slope(
             p["ca"], p["cb"], p["cc"],
             p["ca"] * p["x0"]**2 + p["cb"] * p["x0"] * p["y0"] + p["cc"] * p["y0"]**2,
@@ -2307,6 +2331,12 @@ SPECS = {
             "p": r"\\dfrac\{(\d+)\s*\+",
             "b": r"\+\s*(\d*)\\tan\\theta",
         },
+        "check_stem": lambda s, p: (
+            (lambda bt: f"\\dfrac{{{int(p['p'])} + {bt}}}{{{int(p['p'])} - {bt}}}" in s)(
+                "\\tan\\theta" if p["b"] == 1 else f"{int(p['b'])}\\tan\\theta"
+            )
+            and r"\phi'\!\left(\dfrac{\pi}{4}\right)" in s
+        ),
         "compute": lambda p: (
             lambda th: sp.diff(
                 sp.log((p["p"] + p["b"] * sp.tan(th)) / (p["p"] - p["b"] * sp.tan(th))),
@@ -2343,6 +2373,12 @@ SPECS = {
             "p": r"For \$\|(\d*)x\|\s*<\s*1\$",
             "m": r"x\s*=\s*\\dfrac\{1\}\{(\d+)\}",
         },
+        "check_stem": lambda s, p: (
+            p["p"] < p["m"]
+            and (
+                lambda a, a2x2: f"\\dfrac{{{2 * a}x}}{{1 - {a2x2}}}" in s
+            )(int(p["p"]), "x^{2}" if p["p"] == 1 else f"{int(p['p'])**2}x^{{2}}")
+        ),
         "compute": lambda p: (
             lambda x: sp.diff(
                 sp.atan(2 * p["p"] * x / (1 - p["p"]**2 * x**2)), x
@@ -2388,6 +2424,16 @@ SPECS = {
             "m": r"f\(x\)\s*=\s*\(x\s*[+-]\s*\d+\)(?:\^\{(\d+)\})?\(",
             "n": r"f\(x\)\s*=\s*\(x\s*[+-]\s*\d+\)(?:\^\{\d+\})?\(x\s*[+-]\s*\d+\)(?:\^\{(\d+)\})?\$",
         },
+        "check_stem": lambda s, p: (
+            (lambda sx, lo, hi, m, n: (
+                f"f(x) = ({sx(lo)}){'' if m == 1 else f'^{{{m}}}'}"
+                f"({sx(hi)}){'' if n == 1 else f'^{{{n}}}'}$ on $[{lo}, {hi}]$" in s
+                and f"c \\in ({lo}, {hi})$" in s
+            ))(
+                lambda r: f"x - {r}" if r > 0 else (f"x + {-r}" if r < 0 else "x"),
+                int(p["lo"]), int(p["hi"]), int(p["m"]), int(p["n"]),
+            )
+        ),
         "compute": lambda p: (
             lambda x: _m06_unique_root_in(
                 sp.diff((x - p["lo"])**p["m"] * (x - p["hi"])**p["n"], x),
@@ -2449,6 +2495,12 @@ SPECS = {
             "k": r"\\ge\s*(\d+)\\sqrt\{f\(x\)\}",
             "x1": r"value of \$f\((\d+)\)\$",
         },
+        "check_stem": lambda s, p: (
+            p["y0"] > 0
+            and p["x1"] > p["x0"]
+            and f"$f:[{int(p['x0'])},\\infty)\\to(0,\\infty)$" in s
+            and f"for all $x \\ge {int(p['x0'])}$." in s
+        ),
         "compute": lambda p: (sp.sqrt(p["y0"]) + sp.Rational(p["k"], 2) * (p["x1"] - p["x0"]))**2,
     },
     # M07
@@ -3051,6 +3103,9 @@ def _extract_params(spec, stem):
         if num is None:
             return None
         params[name] = num
+    check_stem = spec.get("check_stem")
+    if check_stem and not check_stem(stem, params):
+        return None
     return params
 
 

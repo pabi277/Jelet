@@ -2236,25 +2236,25 @@ Retained legacy SHA-256 hashes (of `{"q": <question without qNumber>, "sol": <so
 
 | # | Template | Tier | Diff | IDs | Primary PYQ / Syllabus Trace |
 |:-:|:---------|:----:|:----:|:----|:-----------------------------|
-| 5 | `func_domain_sqrt_interval` | T1 | easy | `q041..q044` | WBJEE 2026 Q6; JEE Main `M06-JEE-009` |
+| 5 | `func_domain_sqrt_interval` | T1 | easy | `q041..q044` | WBJEE 2026 Q6; JEE Main 2026 (22 Jan M, `M06-JEE-009`) |
 | 6 | `func_domain_arcsin_log` | T1 | hard | `q045..q048` | JELET 2024 Q14 (`(2,2)` excluded) |
 | 7 | `func_range_trig_linear` | T2 | easy | `q049..q052` | `Math-F` *"domain & range, standard functions"* |
 | 8 | `func_range_quad_rational` | T2 | medium | `q053..q056` | `Math-F` *"domain & range"* |
 | 9 | `func_period_trig_sum` | T1 | medium | `q057..q060` | WBJEE 2026 Q64; `Math-F` *"periodic functions"* |
-| 10 | `func_composition_eval` | T1 | easy | `q061..q064` | WBJEE Solved `#087`; JEE Main `M06-JEE-022` |
+| 10 | `func_composition_eval` | T1 | easy | `q061..q064` | WBJEE 2020 (`WBJEE-SOLVED-087`); JEE Main 2026 (28 Jan M, `M06-JEE-022`) |
 | 11 | `func_even_odd_decomp` | T1 | medium | `q065..q068` | JELET 2025 Q18 |
-| 12 | `func_exp_sym_sum` | T1 | medium | `q069..q072` | JELET 2025 Q8 |
+| 12 | `func_exp_sym_sum` | T1 | medium | `q069..q072` | JELET 2025 Q8 (`n >= 6` so `\dots` always spans `>= 2` terms) |
 | 13 | `lim_inf_radical_diff` | T2 | medium | `q073..q076` | `Math-F` *"limits, indeterminate forms ($\infty-\infty$)"* |
-| 14 | `lim_alg_radical_zero` | T1 | easy | `q077..q080` | WBJEE Solved `#243`; JEE Main `M06-JEE-024` |
+| 14 | `lim_alg_radical_zero` | T1 | easy | `q077..q080` | JEE Main 2026 (2 Apr M, `M06-JEE-024`, radical rationalization); note WBJEE 2022 `WBJEE-SOLVED-243` is rational factoring covered by legacy `limit_value` |
 | 15 | `lim_power_formula` | T2 | easy | `q081..q084` | `Math-F` *"standard limits"* |
-| 16 | `lim_trig_standard` | T1 | easy | `q085..q088` | WBJEE Solved `#073`; `M06.json` F01 & MCQ02 |
-| 17 | `lim_trig_sin_pi_cos2` | T1 | medium | `q089..q092` | JELET 2023 Q14 & 2025 Q24 (`(1,1,1)` excluded) |
+| 16 | `lim_trig_standard` | T1 | easy | `q085..q088` | WBJEE 2023 (`WBJEE-SOLVED-073`); `M06.json` F01 & MCQ02 |
+| 17 | `lim_trig_sin_pi_cos2` | T1 | medium | `q089..q092` | JELET 2023 Q14 & 2025 Q24 (`n == 1 and b == a^2` rescalings excluded) |
 | 18 | `lim_exp_log_standard` | T2 | medium | `q093..q096` | `Math-F` *"standard limits"*; `M06.json` F01 |
 | 19 | `lim_one_inf_rational` | T1 | medium | `q097..q100` | JELET Legacy 2021 B.Sc. Q70; `M06.json` EX01 |
 | 20 | `lim_one_inf_exp_trig` | T1 | hard | `q101..q104` | JELET 2022 Q16 (`(1,1,1,1)` excluded) |
-| 21 | `lim_lhospital_log_cos` | T1 | hard | `q105..q108` | JELET 2026 Q11 (`(1,1,1)` excluded) |
-| 22 | `lim_lhospital_two_param` | T1 | hard | `q109..q112` | JEE Main `M06-JEE-002` & `024`; `Math-F` L'Hospital |
-| 23 | `lim_lhospital_sqrt_ratio` | T1 | medium | `q113..q116` | JELET 2023 Q17 (`(p=2,q=3)` excluded) |
+| 21 | `lim_lhospital_log_cos` | T1 | hard | `q105..q108` | JELET 2026 Q11 (`b == c` rescalings, incl. `a == b == c`, excluded) |
+| 22 | `lim_lhospital_two_param` | T1 | hard | `q109..q112` | JEE Main 2026 (21 Jan M, `M06-JEE-002`; 2 Apr M, `M06-JEE-024`); `Math-F` L'Hospital |
+| 23 | `lim_lhospital_sqrt_ratio` | T1 | medium | `q113..q116` | JELET 2023 Q17 (`(p=2,q=3)` excluded; proved via derivative definition + chain rule) |
 | 24 | `lim_composite_piecewise` | T1 | medium | `q117..q120` | JELET 2026 Q4 |
 | 25 | `lim_pointwise_power_n` | T1 | medium | `q121..q124` | JELET 2023 Q36 (Cat-II → numeric Cat-I) |
 | 26 | `lim_pointwise_cos_power` | T1 | medium | `q125..q128` | JELET 2026 Q36 & WBJEE 2026 Q50 |
@@ -2262,22 +2262,22 @@ Retained legacy SHA-256 hashes (of `{"q": <question without qNumber>, "sol": <so
 | 28 | `lim_double_root_residue` | T1 | hard | `q133..q136` | WBJEE 2026 Q33 (`a - b != -1` active guard) |
 | 29 | `cont_removable_rational` | T1 | easy | `q137..q140` | JELET 2023 Q15 & 2025 Q7 (`r=2,3` excluded) |
 | 30 | `cont_trig_one_minus_cos` | T1 | medium | `q141..q144` | JELET 2024 Q16 |
-| 31 | `cont_piecewise_two_join` | T1 | medium | `q145..q148` | JEE Main `M06-JEE-012` & `013` |
+| 31 | `cont_piecewise_two_join` | T1 | medium | `q145..q148` | JEE Main 2026 (24 Jan E, `M06-JEE-013`) |
 | 32 | `cont_jump_magnitude` | T2 | easy | `q149..q152` | `Math-F` *"types of discontinuity"* |
 | 33 | `diff_piecewise_smooth` | T2 | medium | `q153..q156` | `M06.json` SF05; `Math-F` continuity & 1st deriv |
-| 34 | `diff_abs_trig_exp_zero` | T1 | hard | `q157..q160` | JELET 2025 Q17 (`(p=2,q=3)` excluded) |
+| 34 | `diff_abs_trig_exp_zero` | T1 | hard | `q157..q160` | JELET 2025 Q17 (`(p=2,q=3)` excluded; smooth `c|rx|^3` term intentionally omitted to prevent inactive param) |
 | 35 | `diff_mod_sum_slope` | T1 | medium | `q161..q164` | JELET 2024 Q36 & WBJEE 2025 Q37 |
 | 36 | `diff_oscillatory_xp_sin` | T1 | hard | `q165..q168` | JELET 2025 Q32 (Cat-II → least-integer Cat-I) |
 | 37 | `diff_difference_quotient` | T1 | easy | `q169..q172` | JELET 2024 Q15 |
 | 38 | `diff_func_eq_first_prin` | T1 | hard | `q173..q176` | JELET 2023 Q16 |
-| 39 | `diff_quotient_rule_val` | T1 | easy | `q177..q180` | WBJEE Solved `#213` |
+| 39 | `diff_quotient_rule_val` | T1 | easy | `q177..q180` | WBJEE 2022 (`WBJEE-SOLVED-213`) |
 | 40 | `diff_exp_trig_second` | T2 | medium | `q181..q184` | `Math-F` *"2nd order derivatives"* |
 | 41 | `diff_implicit_curve_slope` | T2 | medium | `q185..q188` | `M06.json` §2 implicit differentiation |
-| 42 | `diff_implicit_mod_slope` | T1 | hard | `q189..q192` | JELET 2022 Q36 (`(1,1,2)` excluded) |
+| 42 | `diff_implicit_mod_slope` | T1 | hard | `q189..q192` | JELET 2022 Q36 (`gcd(p,q,r) == 1` & `(1,1,2)` excluded) |
 | 43 | `diff_parametric_first` | T2 | easy | `q193..q196` | `M06.json` SF06 & MCQ04 |
 | 44 | `diff_parametric_second` | T2 | hard | `q197..q200` | `M06.json` F02, EX02 & MCQ05 |
-| 45 | `diff_logarithmic_power` | T1 | medium | `q201..q204` | WBJEE Solved `#251`; `M06.json` F02 & MCQ06 |
-| 46 | `diff_log_trig_ratio` | T1 | hard | `q205..q208` | JELET 2026 Q10 |
+| 45 | `diff_logarithmic_power` | T1 | medium | `q201..q204` | WBJEE 2024 (`WBJEE-SOLVED-251`); `M06.json` F02 & MCQ06 |
+| 46 | `diff_log_trig_ratio` | T1 | hard | `q205..q208` | JELET 2026 Q10 (`gcd(a,b) == 1` reduced ratio) |
 | 47 | `diff_arctan_telescope` | T1 | hard | `q209..q212` | JELET 2025 Q12 (`x0 > 0` distinct from `0`) |
 | 48 | `diff_harmonic_linear_h` | T1 | medium | `q213..q216` | JELET 2022 Q14 & 2026 Q7 |
 | 49 | `diff_inv_trig_rational` | T1 | medium | `q217..q220` | JELET Legacy 2021 B.Sc. Q86 |
@@ -2287,7 +2287,7 @@ Retained legacy SHA-256 hashes (of `{"q": <question without qNumber>, "sol": <so
 | 53 | `mvt_rolle_poly_exp` | T1 | hard | `q233..q236` | JELET 2023 Q18 (`(3, 1/2)` excluded) |
 | 54 | `mvt_lagrange_cubic` | T1 | medium | `q237..q240` | JELET 2022 Q18 (`q != 0` cubic MVT) |
 | 55 | `mvt_lagrange_sqrt` | T2 | easy | `q241..q244` | `Math-F` *"Lagrange's MVT"*; `M06.json` SF09 |
-| 56 | `mvt_ineq_sqrt_bound` | T1 | hard | `q245..q248` | JELET 2026 Q27 & 2024 Q17 |
+| 56 | `mvt_ineq_sqrt_bound` | T1 | hard | `q245..q248` | JELET 2026 Q27 & 2024 Q17 (domain `[x_0, \infty)`, `x >= x_0`) |
 
 **Tier 3 — Explicitly Excluded Families (with valid reasons per `AGENTS.md` §5.7 & owner directive):**
 
@@ -2305,23 +2305,34 @@ Retained legacy SHA-256 hashes (of `{"q": <question without qNumber>, "sol": <so
 
 #### Steps 2–7 — Implementation & Automated Gate Evidence (`2026-12-07`)
 
-- **Files modified / added:** `scripts/generators/units/M06.py` (lines 1–140 legacy classes preserved byte-identical; 52 new classes + cached SymPy helpers appended), `scripts/generators/registry.py` (52 entries appended strictly at the end of M06's block), `scripts/generators/bank_builder.py` (`"M06"` enabled in `PER_TEMPLATE`, `PER_TEMPLATE_TPL`, `EXACT_FOUR_UNITS`, `LEGACY_ID_SLOTS`), `scripts/generators/verify_bank.py` (explicit per-spec `defaults` support for omitted unit coefficients in `_extract_params` + 3 M06 helpers + 52 independent SymPy `SPECS`), `scripts/generators/test_m06_exactfour.py` (new 7-test regression suite), `_data/practice-sets/unlimited-M06.json` (`224` Qs, `maxTwelfths = 2,688`), `_data/solutions/practice-unlimited-M06.solutions.json` (`224` companion solutions), `_data/manifest.json`, `docs/phases/phase-18/CALIBRATION_REPORT.md`, `tests/phase17-qa-harness.test.mjs` (count assertions updated `2260 → 2444` + `unlimited-M06` pass assertions), `docs/phases/phase-20/{record,units-tracker}.md`.
+- **Files modified / added:** `scripts/generators/units/M06.py` (lines 1–140 legacy classes preserved byte-identical; 52 new classes with `Tier 1 —` / `Tier 2 —` docstrings + cached SymPy & formatting helpers appended), `scripts/generators/registry.py` (52 entries appended strictly at the end of M06's block), `scripts/generators/bank_builder.py` (`"M06"` enabled in `PER_TEMPLATE`, `PER_TEMPLATE_TPL`, `EXACT_FOUR_UNITS`, `LEGACY_ID_SLOTS`), `scripts/generators/verify_bank.py` (explicit per-spec `defaults` & `check_stem` structural-consistency hooks in `_extract_params` + 3 M06 helpers + 52 independent SymPy `SPECS`), `scripts/generators/test_m06_exactfour.py` (new 9-test regression suite), `_data/practice-sets/unlimited-M06.json` (`224` Qs, `maxTwelfths = 2,688`), `_data/solutions/practice-unlimited-M06.solutions.json` (`224` companion solutions), `_data/manifest.json`, `docs/phases/phase-18/CALIBRATION_REPORT.md`, `tests/phase17-qa-harness.test.mjs` (count assertions updated `2260 → 2444` + `unlimited-M06` pass assertions), `docs/phases/phase-20/{record,units-tracker}.md`.
 - **Zero other unit banks modified:** confirmed via `git status --short _data/` (only `manifest.json`, `unlimited-M06.json`, `practice-unlimited-M06.solutions.json`).
-- **Bank diagnostics:** `56` templates × `4` = `224` Qs (`52` easy · `108` medium · `64` hard; `0` Cat-II); `max_retry_offset = 3` (at `unlim-M06-q110`, `lim_lhospital_two_param`, seed `42103`); sampled capacity `1,956` (`generator_capacity_total = 11,161`).
-- **Self-caught defects fixed before gates:**
+- **Bank diagnostics:** `56` templates × `4` = `224` Qs (`52` easy · `108` medium · `64` hard; `0` Cat-II; key distribution `A: 60, B: 55, C: 57, D: 52`); `max_retry_offset = 3` (tied at `unlim-M06-q105` `lim_lhospital_log_cos` `seed=41003` and `unlim-M06-q110` `lim_lhospital_two_param` `seed=42103`); sampled capacity `1,936` (`generator_capacity_total = 11,141`).
+- **Self-caught defects fixed before initial Step 8 review:**
   1. `lim_double_root_residue` (`q134`): perturbation testing revealed `a - b = -1` caused $\lambda + L = \frac{1}{m} + \frac{1}{m(-1)} \equiv 0$ (making `m` inactive); added `a - b != -1` guard.
   2. `\cdots` triggered `verify_bank.py`'s existing `\cdot<letter>` lint on 8 items (`q069..q072`, `q129..q132`); switched to AMS `\dots` without loosening the lint rule.
   3. Solution formatting scan fixed `--30` in `diff_abs_trig_exp_zero`, `1x` in `diff_implicit_mod_slope`, unformatted middle coefficient in `mvt_rolle_poly_exp`, `(x - 0)` in `mvt_ineq_sqrt_bound`, and missing `f`-prefixes on 4 step titles.
-- **Full automated gate outputs (zero skips; Python venv `/tmp/pyq_work/venv` with `sympy 1.14.0`, headless browser `/tmp/pwtool` `@sparticuz/chromium`):**
+- **Step 8 Review Round 1 Remediation (`9fdb1fe` → `CHANGES REQUIRED`, all 10 findings addressed `2026-12-07`):**
+  1. **`BLOCKER` — `M06MvtIneqSqrtBound` (`q245..q248`):** Restricted domain & quantifier from vacuous $f:\mathbb{R}\to(0,\infty)$, $x\in\mathbb{R}$ (where $g(x)=\sqrt{f(x)}\le 0$ for $x\le x_0-2m/k$) to $f:[x_0,\infty)\to(0,\infty)$, $x\ge x_0$, so the equality witness $f(x)=(m+\frac{k}{2}(x-x_0))^2 > 0$ holds everywhere on the domain.
+  2. **`MAJOR` — Rescaling near-copy guards:** Tightened `M06LimLhospitalLogCos` (`b == c` excluded, strictly ruling out `a == b == c` such as former `q105` `(3,3,3)` and constant multiples of JELET 2026 Q11), `M06LimTrigSinPiCos2` (`n == 1 and b == a * a` excluded), and `M06DiffImplicitModSlope` (`gcd(p, q, r) == 1` and `!= (1, 1, 2)`). All three guards mirrored in `test_m06_exactfour.py`.
+  3. **`MAJOR` — Tier docstring tags & verified 4-digit PYQ years:** Prefixed all 52 new class docstrings in `M06.py` with `Tier 1 — <exam + 4-digit year>` (`38` classes) or `Tier 2 — <scope justification>` (`14` classes), matching `M03..M05`, verified verbatim from Google Drive (`WBJEE 2020/2022/2023/2024`, `JEE Main 2026` shifts) and updated in the Step 1 table above. Also corrected `lim_alg_radical_zero` (dropped rational-factoring `WBJEE-SOLVED-243`, citing `JEE Main 2026, 2 Apr M, M06-JEE-024` radical rationalization) and dropped unverified heading `M06-JEE-012` in favor of verified `M06-JEE-013`.
+  4. **`MAJOR` — `M06LimLhospitalSqrtRatio` (`q113..q116`):** Replaced unjustified L'Hospital proof under point differentiability with direct difference-quotient + chain-rule proof dividing top and bottom by $(x - a)$ for $g(x)=\sqrt{f(x)}$, $h(x)=\sqrt{\phi(x)}$ (valid from differentiability at $x=a$ alone since $f(a)>0, \phi(a)>0, \phi'(a)\neq 0$). Also fixed `M06DiffDifferenceQuotient` `conceptSummary` parenthetical L'Hospital mention.
+  5. **`MAJOR` — `M06LimCompositePiecewise` (`q117..q120` Step 2):** Replaced bound variable $x$ with $u$ inside $\lim_{u\to c}(\dots)$.
+  6. **`MAJOR` — `verify_bank.py` full structural stem verification:** Added opt-in `check_stem` hook to `_extract_params` (keeping all `spec["params"]` strictly active with zero dead keys) across all 8 partial-parse `SPECS` (`func_exp_sym_sum`, `lim_lhospital_log_cos`, `cont_removable_rational`, `diff_exp_trig_second`, `diff_implicit_curve_slope` literal RHS `k` curve-membership check, `diff_log_trig_ratio`, `diff_inv_trig_rational`, `mvt_rolle_power`) plus `mvt_ineq_sqrt_bound` (`[x_0,\infty)` & `x\ge x_0`). Added negative mutation tests (`test_verify_bank_rejects_tampered_repeated_tokens`) confirming tampering with any repeated/derived token returns `None`.
+  7. **`MINOR` — Solution LaTeX hygiene:** Added `_frac_to_simp`, `_mul1`, `_lin_ab` helpers and cleared all raw `0`/`1` coefficients (`1a`, `0a`, `-1a`, `1h^2`, `1 t^{-1}`, `1\sec^2`, `1\tan^2`, `1\left(`, `1(`, `1\cdot`, unshipped `1a+1b`/`1c`/`1x`), unreduced `\dfrac{3}{6}t`, literal `/1` denominators (`q091, q169, q170`), unbound `|ax|<1` (`M06DiffInvTrigRational`), unbound `p(a^2-b^2)+2abq` + positive `(14)\cos` parens (`M06DiffExpTrigSecond`), and all redundant `\dfrac{p}{q} = \frac{p}{q}` equalities (`0` hits across all 208 new items).
+  8. **`MINOR` — `M06FuncExpSymSum` & `M06DiffLogTrigRatio`:** Started `n` at `6` in `M06FuncExpSymSum` (eliminating zero-term `\dots` in former `q070`) with singular/plural `pair`/`pairs`; enforced `gcd(a, b) == 1` in `M06DiffLogTrigRatio` (replacing unreduced `(4, 2)` in former `q206`).
+  9. **`MINOR` — Record & note accuracy:** Documented intentional omission of smooth `c|rx|^3` in `M06DiffAbsTrigExpZero`; noted `docs/phases/phase-18/CALIBRATION_REPORT.md:195` boilerplate (`"40 per unit, 44 for E08"`) is pre-existing text emitted by `calibration_report.py` outside M06 scope; explained `check_tokens_and_links.mjs` file-count variance (`walk()` omits `__pycache__` from `SKIP_DIRS`, so gitignored `.pyc` files are counted: `565` tracked files without `__pycache__`, `613` pre-`unittest`, `618` post-`unittest` here, `620` in the reviewer's run).
+  10. **`MINOR` — Env/timing:** Replaced slow uncached `sp.limit` in generator helper `_sym_limit_sin_pi_cos2` with exact rational closed form (`verify_bank.py` still runs full independent `sp.limit`); re-ran `check_practice_matrix.mjs` (`15/15 PASS`) using `/tmp/pwtool` `@sparticuz/chromium`.
+- **Full automated gate outputs (re-run post-remediation; zero skips; Python venv `/tmp/pyq_work/venv` with `sympy 1.14.0`, headless browser `/tmp/pwtool` `@sparticuz/chromium`):**
   - `verify_bank.py --all`: `Verified 42 practice-set files, 2444 questions, 0 failures.` (`unlimited-M06 224 questions ok`; `orphan SVGs: 0`; `42/42` canonical units).
   - `render_check.mjs`: `Render-checked 42 practice-set files, 2444 questions, 0 failures.`
-  - `calibration_report.py --check`: `[ok] /home/user/Jelet/docs/phases/phase-18/CALIBRATION_REPORT.md is in sync with calibration_report.py output` (`unlimited=2444`, `after_full=11,800`, `after_repo=2,844`, `generator_capacity_total=11,161`).
-  - `test_m06_exactfour.py`: `Ran 7 tests ... OK` (exact-four & IDs, 16 retained legacy SHA-256 byte-identity + seed traces, 24 retired legacy IDs absent, deterministic rebuild, 100% active-parameter perturbation across all 208 new Qs / 52 new `SPECS`, implicit curve point consistency, 52×12=624 multi-seed stress + LaTeX hygiene, no verbatim official PYQ tuples).
-  - Prior unit regressions: `test_m01_exactfour.py` (`3/3 OK`), `test_m02_domains.py` (`3/3 OK`), `test_m03_exactfour.py` (`4/4 OK`), `test_m04_exactfour.py` (`5/5 OK`), `test_m05_exactfour.py` (`5/5 OK`).
+  - `calibration_report.py --check`: `[ok] /home/user/Jelet/docs/phases/phase-18/CALIBRATION_REPORT.md is in sync with calibration_report.py output` (`unlimited=2444`, `after_full=11,800`, `after_repo=2,844`, `scarce_units=6`, `all_ge_40=True`, `generator_capacity_total=11,141`, M06 capacity `1,936`).
+  - `test_m06_exactfour.py`: `Ran 9 tests ... OK` (exact-four & IDs, 16 retained legacy SHA-256 byte-identity + seed traces, 24 retired legacy IDs absent, deterministic rebuild, 100% active-parameter perturbation across all 208 new Qs / 52 new `SPECS`, implicit curve point consistency, 52×12=624 multi-seed stress + LaTeX hygiene, PYQ & rescaling exclusion guards, 52 docstring tier tags + 4-digit years, negative mutation tests on all 9 tightened `verify_bank.py` specs).
+  - Prior unit regressions: `unittest discover test_m0[1-5]_*.py` (`20/20 OK`: `test_m01_exactfour` 3, `test_m02_domains` 3, `test_m03_exactfour` 4, `test_m04_exactfour` 5, `test_m05_exactfour` 5).
   - `node --test tests/*.test.mjs`: `271/271 pass, 0 fail, 0 skipped` (includes Phase 17 negative mutation harness & Phase 18 freshness + tamper tests).
   - `verify_corpus.py`: `PASSED` (`400` questions, `109` SVGs, `0` orphaned, `42` units).
   - `verify_solutions_sympy.py`: `PASSED` (`400/400` SymPy-verified).
-  - `check_tokens_and_links.mjs`: `PASSED` (`0` raw hex, `0` absolute root paths, `0` broken links, `0` copyrighted files; `613` files scanned).
+  - `check_tokens_and_links.mjs`: `PASSED` (`0` raw hex, `0` absolute root paths, `0` broken links, `0` copyrighted files; `618` files scanned including gitignored `__pycache__/*.pyc`, `613` prior to `unittest discover`, `565` without `__pycache__`).
   - `bump_version.mjs --check`: `PASSED` (`2026-11-29-57943ab`, SW `jelet-v3-sw-35` in sync).
   - `check_practice_matrix.mjs`: `PASSED` — `15/15 checks passed (12/12 mode×condition flows + 3/3 launcher-bounds checks)`.
 - **Current M06 status:** **`GATES GREEN — Step 8 re-review pending`** (awaiting fresh independent reviewer `APPROVE` and owner sign-off before marking `DONE`).
