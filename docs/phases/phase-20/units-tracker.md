@@ -57,7 +57,7 @@
 | M01 | MATH | Matrices up to Order 3 | 4 | 25 | 8 | 33 | 37 | 148 | DONE (exact-four) | Combined single-reply independent review APPROVE (2026-12-06); supersedes prior DONE at `059d1dd` |
 | M02 | MATH | Determinants up to Order 3 | 4 | 32 | 5 | 37 | 41 | 164 | DONE (exact-four) | Exact-four normalization at `b620f0d` (merged `639ce9a`); prior independent `APPROVE` at `b249b2c` + C9/C10 `PASS` at `c8ee12a`; closed DONE per explicit owner sign-off (2026-12-06) |
 | M03 | MATH | Complex Numbers | 4 | 33 | 5 | 38 | 42 | 168 | DONE (exact-four) | Combined single-reply independent review APPROVE (2026-12-06); owner no-cap directive: 2 waves, 38 new templates (33 tier-1, 5 tier-2) |
-| M04 | MATH | Co-ordinate Geometry (2D) | 4 | 77 | 5 | 82 | 86 | 344 | GATES GREEN — Step 8 re-review pending | M04 exact-four + 100% 2D-conic/polar expansion (86 × 4 = 344 Qs); Step 8 independent review pending |
+| M04 | MATH | Co-ordinate Geometry (2D) | 4 | 77 | 5 | 82 | 86 | 344 | DONE (exact-four) | Independent per-unit review `APPROVE` on `7982ecf` (2026-12-06); 82 new templates (77 tier-1, 5 tier-2), 86 × 4 = 344 Qs |
 | M05 | MATH | Vector Algebra | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
 | M06 | MATH | Differential Calculus | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
 | M07 | MATH | Application of Derivative | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
@@ -121,9 +121,10 @@
   q025..q030, q035..q040` retired forever) and adds 82 templates × 4 (`77`
   Tier-1 PYQ-backed + `5` Tier-2 canonical syllabus gaps across polar, lines,
   triangle centres, pair of lines, circles, parabola, ellipse, hyperbola &
-  general conics): 2,044 → **2,348** questions; 86 templates × 4 = 344. Status:
-  **GATES GREEN — Step 8 re-review pending**.
-- Units DONE: **3 / 42** under the exact-four rule:
+  general conics): 2,044 → **2,348** questions; 86 templates × 4 = 344.
+  Independent per-unit review (`33cc968..7982ecf`) returned **APPROVE** on
+  2026-12-06; **M04 is now DONE**.
+- Units DONE: **4 / 42** under the exact-four rule:
   - **M01** (`37 templates × 4 = 148`) and **M03** (`42 templates × 4 = 168`):
     combined single-reply independent review (`639ce9a..9bf37ea`) returned
     **APPROVE** on 2026-12-06 (findings 1–4 MINOR, author actions in `record.md`).
@@ -131,9 +132,13 @@
     (merged `639ce9a`, prior per-unit `APPROVE` at `b249b2c` and branch C9/C10
     `PASS` at `c8ee12a`), closed **DONE** on 2026-12-06 per explicit owner
     sign-off (`"Mark m02 done and start m04"`, recorded verbatim in `record.md`).
+  - **M04** (`86 templates × 4 = 344`): exact-four normalization + 82 new
+    templates at `7982ecf`; independent per-unit review (`33cc968..7982ecf`)
+    returned **APPROVE** on 2026-12-06 (findings 1–2 MINOR, recorded in
+    `record.md`).
 - **Merged to `main` (2026-12-06, `27b4f8f`) with explicit owner authorization** —
-  PR #26 shipped M01 + M03 DONE alongside M02's exact-four bank; M02 is now
-  closed DONE on `arena/41ff4166-jelet` and M04 is next in execution.
+  PR #26 shipped M01 + M03 DONE alongside M02's exact-four bank; M02 and M04
+  are now closed DONE on `arena/41ff4166-jelet`.
 - **M01 audit note (2026-11-29):** the initial survey was truncated by the Drive reader
   (middle of large files omitted), so tier-1 tags skewed to JEE-2026. A full-corpus audit
   (JEE 2019–2026 = 122 M01, JELET = 35, WBJEE = 6) found 14 additional value-computable

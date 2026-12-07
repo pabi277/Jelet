@@ -1753,6 +1753,37 @@ two review-approved units ahead of it on the owner's explicit authorization
   7. `node scripts/bump_version.mjs --check` $\to$ `PASSED`
   8. `node scripts/generators/check_practice_matrix.mjs` $\to$ `PASSED — 15/15 checks passed (360×800, 1440×900, 200% zoom, offline + 320px zoom launcher)`
   9. `node --test tests/*.test.mjs` $\to$ `271/271 pass, 0 fail, 0 skipped` (plus `test_m01_exactfour.py`, `test_m02_domains.py`, `test_m03_exactfour.py`, `test_m04_exactfour.py` all `OK`).
-- **Step 8 independent review status:** `GATES GREEN — Step 8 re-review pending` (full reviewer prompt emitted in chat per AGENTS §5.8).
+- **Step 8 independent review status:** **`APPROVE`** on `7982ecf` (`33cc968..7982ecf`; see Step 8–9 closure below).
 
+#### M04 Step 8 independent review approval and Step 9 closure (2026-12-06)
 
+- **Reviewer session:** independent read-only session (`arena/5ca14891-jelet`,
+  inspecting committed range `33cc968..7982ecf` at `7982ecf` in a temporary
+  archive without modifying the working tree).
+- **Checks reproduced by the reviewer:**
+  - `86` templates $\times$ `4` questions $= 344$ (`maxTwelfths = 4,128`);
+    retired surplus legacy IDs (`q005..q010, q015..q020, q025..q030,
+    q035..q040`) absent; retained legacy question content and solutions
+    unchanged apart from compacted display `qNumber`; all `41` other unit banks
+    and solution files byte-identical to `33cc968`.
+  - Schema checks passed; `verify_bank.py --all` and `render_check.mjs` passed
+    across all `42` banks / `2,348` questions; all Python verification gates
+    passed; `node --test tests/*.test.mjs` passed `271/271`; headless browser
+    matrix (`check_practice_matrix.mjs`) passed `15/15`.
+  - All `82` new templates verified Tier-1 (`77`) or Tier-2 (`5`) tagged with
+    recorded Tier-3 exclusion reasons and zero verbatim PYQ reuse.
+- **Verdict:** **`APPROVE`** on `7982ecf` (`0` blockers, `0` majors, `2`
+  cosmetic minor findings).
+- **Findings and author actions:**
+  1. `MINOR` (`docs/phases/phase-20/record.md` heading check): verified
+     `record.md` contains a single `#### M04 implementation and evidence
+     (Steps 1–7)` heading (line 1696).
+  2. `MINOR` (`git diff --check 33cc968..7982ecf` EOF blank lines in
+     `docs/phases/phase-20/record.md:1757` and
+     `scripts/generators/units/M04.py:3611`): removed the trailing EOF blank
+     lines in `docs/phases/phase-20/record.md`; kept
+     `scripts/generators/units/M04.py` byte-identical at `7982ecf` so `7982ecf`
+     remains M04's exact latest code commit matching the recorded `APPROVE`
+     verdict (pre-merge precondition P1).
+- **Status:** `M04` (`86` templates $\times 4 = 344$ questions) is now
+  **`DONE (exact-four)`** (**`4 / 42`** units DONE: `M01`, `M02`, `M03`, `M04`).
