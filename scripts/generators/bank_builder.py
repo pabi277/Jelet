@@ -74,7 +74,7 @@ UNITS = {
 UNITS_ORDER = ["E07", "P12", "C07", "M08", "C06", "P09", "P10", "M01", "M02", "M03", "M04", "M05", "M06", "M07", "M09", "M10", "M11", "P01", "P02", "P03", "P04", "P05", "P06", "P07", "P08", "P11", "P13", "P14", "P15", "C01", "C02", "C03", "C04", "C05", "C08", "E01", "E02", "E03", "E04", "E05", "E06", "E08"]
 # questions per template so each unit reaches >= 40 distinct items
 # (E07 has 5 templates -> 8 each = 40; the rest have 4 templates -> 10 each = 40)
-PER_TEMPLATE = {"E07": 8, "M01": 4, "M02": 4, "M03": 4}
+PER_TEMPLATE = {"E07": 8, "M01": 4, "M02": 4, "M03": 4, "M04": 4}
 DEFAULT_PER_TEMPLATE = 10
 # Phase 20 owner amendment (2026-12-06): every type/template — existing and new —
 # emits exactly 4 questions when its unit is processed or normalized. The old
@@ -159,6 +159,50 @@ PER_TEMPLATE_TPL = {
     "complex_rotation_image": 4, "complex_i_series": 4,
     "complex_circle_distance_max": 4, "complex_triangle_area_general": 4,
     "complex_collinear_param": 4, "complex_amp_power_ratio": 4,
+    # Phase 20 M04 — all 86 types (4 legacy + 82 new) emit exactly four.
+    "polar_to_cartesian_sum": 4, "cartesian_to_polar_angle": 4,
+    "polar_distance_points": 4, "polar_line_axes_area": 4,
+    "polar_circle_pole_radius": 4, "polar_conic_eccentricity": 4,
+    "polar_conic_min_radius": 4, "polar_focal_chords_perp": 4,
+    "line_section_formula": 4, "line_collinear_param": 4,
+    "line_triangle_area_vertex": 4, "coord_parallelogram_vertex": 4,
+    "line_acute_angle_tan": 4, "line_perp_bisector_intercept": 4,
+    "line_rotation_slope": 4, "line_point_distance": 4,
+    "line_parallel_distance": 4, "line_mirror_image_point": 4,
+    "line_ray_reflection_abscissa": 4, "line_concurrent_param": 4,
+    "line_family_max_distance": 4, "line_axes_min_area": 4,
+    "line_angle_bisector_intercept": 4, "triangle_orthocentre_sum": 4,
+    "triangle_circumcentre_sum": 4, "triangle_incentre_sum": 4,
+    "equilateral_triangle_line_area": 4, "pair_lines_homogeneous_angle": 4,
+    "pair_lines_general_param": 4,
+    "circle_general_radius": 4, "circle_axes_intercept_sum": 4,
+    "circle_touch_axis_intercept": 4, "circle_diameter_quadratic": 4,
+    "circle_concyclic_param": 4, "circle_secant_product_power": 4,
+    "circle_concentric_tangent_len": 4, "circle_line_chord_length": 4,
+    "circle_chord_midpoint_intercept": 4,
+    "circle_subtended_chord_midpoint_radius": 4,
+    "circle_chord_of_contact_area": 4, "circle_director_tangent_locus": 4,
+    "circle_orthogonal_param": 4, "circle_common_tangents_count": 4,
+    "circle_common_chord_length": 4, "circle_diameter_as_chord": 4,
+    "circle_mirror_image_line": 4, "circle_point_min_distance": 4,
+    "circle_pole_of_line": 4, "locus_section_point_circle": 4,
+    "parabola_shifted_focus_sum": 4, "parabola_oblique_latus_rectum": 4,
+    "parabola_focal_chord_segment": 4, "parabola_line_chord_length": 4,
+    "parabola_focal_triangle_area": 4, "parabola_vertex_right_angle_chord": 4,
+    "parabola_slope_tangent_contact": 4, "parabola_common_tangent_intercept": 4,
+    "parabola_two_tangents_angle_tan": 4, "parabola_normal_reintersect": 4,
+    "parabola_shortest_dist_line": 4,
+    "ellipse_eccentricity_major_y": 4, "ellipse_latus_foci_params": 4,
+    "ellipse_focal_radii_product": 4, "ellipse_minor_end_foci_cos": 4,
+    "ellipse_slope_tangent_c": 4, "ellipse_latus_tangents_area": 4,
+    "ellipse_normal_intercept": 4, "ellipse_chord_midpoint_intercept": 4,
+    "ellipse_director_circle_radius": 4, "ellipse_chord_right_angle_origin": 4,
+    "ellipse_perp_central_radii": 4, "locus_sliding_rod_latus": 4,
+    "hyperbola_focal_diff_eccentricity": 4, "hyperbola_parametric_focus_x": 4,
+    "hyperbola_confocal_ellipse_latus": 4, "hyperbola_conjugate_eccentricity": 4,
+    "hyperbola_slope_tangent_c": 4, "hyperbola_asymptotes_angle_tan": 4,
+    "hyperbola_normal_intercept": 4, "rect_hyperbola_chord_midpoint_area": 4,
+    "rect_hyperbola_normal_reintersect": 4, "conic_general_centre_sum": 4,
 }
 SEED_BASE = 9000
 SEED_STRIDE_TEMPLATE = 1000   # separate seed windows per template
@@ -167,7 +211,7 @@ MAX_RETRIES = 60
 
 # Units normalized to the owner's exact-four amendment: every type in these units
 # must emit exactly 4 questions and pool exhaustion below four is a hard failure.
-EXACT_FOUR_UNITS = {"M01", "M02", "M03"}
+EXACT_FOUR_UNITS = {"M01", "M02", "M03", "M04"}
 # Legacy types whose original 10-draw ID blocks are preserved when their unit is
 # normalized: only the first four draws keep their shipped IDs; the six surplus
 # slots per block become holes that are NEVER reassigned to different questions
@@ -178,6 +222,8 @@ LEGACY_ID_SLOTS = {
     "M02": {"det_3x3", "cofactor_minor", "cramers_x", "det_scale"},
     "M03": {"complex_modulus", "complex_multiply_real",
             "complex_divide_real", "complex_square_real"},
+    "M04": {"coord_distance", "coord_slope",
+            "coord_y_intercept", "coord_line_at_x"},
 }
 LEGACY_SLOT_WIDTH = 10
 

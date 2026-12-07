@@ -57,7 +57,7 @@
 | M01 | MATH | Matrices up to Order 3 | 4 | 25 | 8 | 33 | 37 | 148 | DONE (exact-four) | Combined single-reply independent review APPROVE (2026-12-06); supersedes prior DONE at `059d1dd` |
 | M02 | MATH | Determinants up to Order 3 | 4 | 32 | 5 | 37 | 41 | 164 | DONE (exact-four) | Exact-four normalization at `b620f0d` (merged `639ce9a`); prior independent `APPROVE` at `b249b2c` + C9/C10 `PASS` at `c8ee12a`; closed DONE per explicit owner sign-off (2026-12-06) |
 | M03 | MATH | Complex Numbers | 4 | 33 | 5 | 38 | 42 | 168 | DONE (exact-four) | Combined single-reply independent review APPROVE (2026-12-06); owner no-cap directive: 2 waves, 38 new templates (33 tier-1, 5 tier-2) |
-| M04 | MATH | Co-ordinate Geometry (2D) | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
+| M04 | MATH | Co-ordinate Geometry (2D) | 4 | 77 | 5 | 82 | 86 | 344 | GATES GREEN — Step 8 re-review pending | M04 exact-four + 100% 2D-conic/polar expansion (86 × 4 = 344 Qs); Step 8 independent review pending |
 | M05 | MATH | Vector Algebra | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
 | M06 | MATH | Differential Calculus | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
 | M07 | MATH | Application of Derivative | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
@@ -92,7 +92,7 @@
 
 ## Summary
 
-- Units: **42** · Current authored totals: **278 templates / 2,044 questions**.
+- Units: **42** · Current authored totals: **360 templates / 2,348 questions**.
   Owner amendment (2026-12-06): every type/template — existing and new — emits
   exactly 4 questions when its unit is processed or normalized; the legacy-count
   freeze is superseded.
@@ -116,6 +116,13 @@
   1,956 → **2,044** questions; 42 templates × 4 = 168 (17 further tier-1,
   4 tier-2, plus the 4 legacy types); several earlier tier-3 exclusions were
   redesigned into Cat-I value/count questions and included.
+- M04 normalization + 100% zero-gap expansion (2026-12-06, owner no-cap
+  directive) removes its 24 surplus legacy draws (`q005..q010, q015..q020,
+  q025..q030, q035..q040` retired forever) and adds 82 templates × 4 (`77`
+  Tier-1 PYQ-backed + `5` Tier-2 canonical syllabus gaps across polar, lines,
+  triangle centres, pair of lines, circles, parabola, ellipse, hyperbola &
+  general conics): 2,044 → **2,348** questions; 86 templates × 4 = 344. Status:
+  **GATES GREEN — Step 8 re-review pending**.
 - Units DONE: **3 / 42** under the exact-four rule:
   - **M01** (`37 templates × 4 = 148`) and **M03** (`42 templates × 4 = 168`):
     combined single-reply independent review (`639ce9a..9bf37ea`) returned

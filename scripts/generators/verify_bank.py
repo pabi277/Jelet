@@ -310,6 +310,93 @@ def _pi_wrap_spec(d):
     return sp.simplify(d - 2 * sp.pi * sp.ceiling((d - sp.pi) / (2 * sp.pi)))
 
 
+def _m04_family_max_dist(p):
+    """Independent intersection P of L1=0, L2=0 and Euclidean distance |PQ|."""
+    M = sp.Matrix([[p["p1"], p["q1"]], [p["p2"], p["q2"]]])
+    rhs = sp.Matrix([-p["c1"], -p["c2"]])
+    pt = M.LUsolve(rhs)
+    return sp.sqrt((p["u"] - pt[0]) ** 2 + (p["v"] - pt[1]) ** 2)
+
+
+def _m04_concurrent_param(p):
+    """Independent concurrency solve: -det([[p1,q1,c1],[p2,q2,c2],[p3,q3,0]]) / det2."""
+    M = sp.Matrix([[p["p1"], p["q1"]], [p["p2"], p["q2"]]])
+    pt = M.LUsolve(sp.Matrix([-p["c1"], -p["c2"]]))
+    return -(p["p3"] * pt[0] + p["q3"] * pt[1])
+
+
+def _m04_acute_bisector_yint(p):
+    """Independent y-intercept of acute-angle bisector of two lines."""
+    r1 = sp.sqrt(p["p1"] ** 2 + p["q1"] ** 2)
+    r2 = sp.sqrt(p["p2"] ** 2 + p["q2"] ** 2)
+    dot = p["p1"] * p["p2"] + p["q1"] * p["q2"]
+    sgn = sp.Integer(1) if dot > 0 else sp.Integer(-1)
+    return -(r2 * p["c1"] + sgn * r1 * p["c2"]) / (r2 * p["q1"] + sgn * r1 * p["q2"])
+
+
+def _m04_orthocentre_sum(p):
+    """Independent 2x2 linear solve for orthocentre (alpha, beta)."""
+    M = sp.Matrix([
+        [p["x3"] - p["x2"], p["y3"] - p["y2"]],
+        [p["x3"] - p["x1"], p["y3"] - p["y1"]],
+    ])
+    rhs = sp.Matrix([
+        (p["x3"] - p["x2"]) * p["x1"] + (p["y3"] - p["y2"]) * p["y1"],
+        (p["x3"] - p["x1"]) * p["x2"] + (p["y3"] - p["y1"]) * p["y2"],
+    ])
+    pt = M.LUsolve(rhs)
+    return sp.simplify(pt[0] + pt[1])
+
+
+def _m04_circumcentre_sum(p):
+    """Independent 2x2 perpendicular-bisector solve for circumcentre (alpha, beta)."""
+    M = sp.Matrix([
+        [2 * (p["x2"] - p["x1"]), 2 * (p["y2"] - p["y1"])],
+        [2 * (p["x3"] - p["x1"]), 2 * (p["y3"] - p["y1"])],
+    ])
+    rhs = sp.Matrix([
+        p["x2"] ** 2 + p["y2"] ** 2 - p["x1"] ** 2 - p["y1"] ** 2,
+        p["x3"] ** 2 + p["y3"] ** 2 - p["x1"] ** 2 - p["y1"] ** 2,
+    ])
+    pt = M.LUsolve(rhs)
+    return sp.simplify(pt[0] + pt[1])
+
+
+def _m04_incentre_sum(p):
+    """Independent incentre (u*A + v*B + w*C)/(u+v+w) coordinate sum."""
+    u = sp.sqrt((p["x3"] - p["x2"]) ** 2 + (p["y3"] - p["y2"]) ** 2)
+    v = sp.sqrt((p["x3"] - p["x1"]) ** 2 + (p["y3"] - p["y1"]) ** 2)
+    w = sp.sqrt((p["x2"] - p["x1"]) ** 2 + (p["y2"] - p["y1"]) ** 2)
+    return ((u * p["x1"] + v * p["x2"] + w * p["x3"]) +
+            (u * p["y1"] + v * p["y2"] + w * p["y3"])) / (u + v + w)
+
+
+def _m04_common_tangents(p):
+    """Independent count of common tangents to two circles."""
+    d = sp.sqrt((p["x2"] - p["x1"]) ** 2 + (p["y2"] - p["y1"]) ** 2)
+    rs = p["r1"] + p["r2"]
+    rd = sp.Abs(p["r1"] - p["r2"])
+    if d > rs:
+        return sp.Integer(4)
+    if sp.simplify(d - rs) == 0:
+        return sp.Integer(3)
+    if d > rd:
+        return sp.Integer(2)
+    if sp.simplify(d - rd) == 0:
+        return sp.Integer(1)
+    return sp.Integer(0)
+
+
+def _m04_mirror_circle_sum(p):
+    """Independent G + F + C of mirror-image circle across p*x + q*y + d = 0."""
+    x0, y0 = -p["g0"], -p["f0"]
+    r2 = p["g0"] ** 2 + p["f0"] ** 2 - p["c0"]
+    t = -2 * (p["p"] * x0 + p["q"] * y0 + p["d"]) / (p["p"] ** 2 + p["q"] ** 2)
+    xc = x0 + p["p"] * t
+    yc = y0 + p["q"] * t
+    return (-2 * xc) + (-2 * yc) + (xc ** 2 + yc ** 2 - r2)
+
+
 SPECS = {
     # E07
     "inverting_gain": {
@@ -1050,6 +1137,388 @@ SPECS = {
         "params": {"x1": r"\$x_1=(\d+)", "y1": r"\$y_1=(\d+)", "x2": r"\$x_2=(\d+)",
                    "y2": r"\$y_2=(\d+)", "x0": r"\$x_0=(\d+)"},
         "compute": lambda p: p["y1"] + ((p["y2"] - p["y1"]) / (p["x2"] - p["x1"])) * (p["x0"] - p["x1"]),
+    },
+    # Phase 20 M04 — 82 new templates (polar, lines, circles, parabola, ellipse, hyperbola, conics)
+    "polar_to_cartesian_sum": {
+        "params": {"r": r"\$r=([^$]+)\$", "theta": r"\$\\theta=([^$]+)\$"},
+        "compute": lambda p: p["r"] * (sp.cos(p["theta"]) + sp.sin(p["theta"])),
+    },
+    "cartesian_to_polar_angle": {
+        "params": {"x0": r"\$x_0=([^$]+)\$", "y0": r"\$y_0=([^$]+)\$"},
+        "compute": lambda p: sp.atan2(p["y0"], p["x0"]),
+    },
+    "polar_distance_points": {
+        "params": {"r1": r"\$r_1=([^$]+)\$", "t1": r"\$\\theta_1=([^$]+)\$",
+                   "r2": r"\$r_2=([^$]+)\$", "t2": r"\$\\theta_2=([^$]+)\$"},
+        "compute": lambda p: sp.sqrt(p["r1"] ** 2 + p["r2"] ** 2 - 2 * p["r1"] * p["r2"] * sp.cos(p["t1"] - p["t2"])),
+    },
+    "polar_line_axes_area": {
+        "params": {"p": r"\$p=([^$]+)\$", "alpha": r"\$\\alpha=([^$]+)\$"},
+        "compute": lambda p: p["p"] ** 2 / sp.sin(2 * p["alpha"]),
+    },
+    "polar_circle_pole_radius": {
+        "params": {"g": r"\$g=([^$]+)\$", "f": r"\$f=([^$]+)\$"},
+        "compute": lambda p: sp.sqrt(p["g"] ** 2 + p["f"] ** 2) / 2,
+    },
+    "polar_conic_eccentricity": {
+        "params": {"A": r"\$A=([^$]+)\$", "B": r"\$B=([^$]+)\$"},
+        "compute": lambda p: p["B"] / p["A"],
+    },
+    "polar_conic_min_radius": {
+        "params": {"L": r"\$L=([^$]+)\$", "A": r"\$A=([^$]+)\$", "B": r"\$B=([^$]+)\$"},
+        "compute": lambda p: p["L"] / (p["A"] + p["B"]),
+    },
+    "polar_focal_chords_perp": {
+        "params": {"l": r"\$l=([^$]+)\$", "e": r"\$e=([^$]+)\$"},
+        "compute": lambda p: (2 - p["e"] ** 2) / (2 * p["l"]),
+    },
+    "line_section_formula": {
+        "params": {"x1": r"\$x_1=([^$]+)\$", "y1": r"\$y_1=([^$]+)\$",
+                   "x2": r"\$x_2=([^$]+)\$", "y2": r"\$y_2=([^$]+)\$",
+                   "m": r"\$m=([^$]+)\$", "n": r"\$n=([^$]+)\$"},
+        "compute": lambda p: ((p["m"] * p["x2"] + p["n"] * p["x1"]) + (p["m"] * p["y2"] + p["n"] * p["y1"])) / (p["m"] + p["n"]),
+    },
+    "line_collinear_param": {
+        "params": {"x1": r"\$x_1=([^$]+)\$", "y1": r"\$y_1=([^$]+)\$",
+                   "x2": r"\$x_2=([^$]+)\$", "y2": r"\$y_2=([^$]+)\$",
+                   "x3": r"\$x_3=([^$]+)\$"},
+        "compute": lambda p: p["y1"] + (p["y2"] - p["y1"]) * (p["x3"] - p["x1"]) / (p["x2"] - p["x1"]),
+    },
+    "line_triangle_area_vertex": {
+        "params": {"x1": r"\$x_1=([^$]+)\$", "y1": r"\$y_1=([^$]+)\$",
+                   "x2": r"\$x_2=([^$]+)\$", "y2": r"\$y_2=([^$]+)\$",
+                   "m": r"\$m=([^$]+)\$", "c": r"\$c=([^$]+)\$", "t": r"\$t=([^$]+)\$"},
+        "compute": lambda p: sp.Abs(
+            p["x1"] * (p["y2"] - (p["m"] * p["t"] + p["c"])) +
+            p["x2"] * ((p["m"] * p["t"] + p["c"]) - p["y1"]) +
+            p["t"] * (p["y1"] - p["y2"])
+        ) / 2,
+    },
+    "coord_parallelogram_vertex": {
+        "params": {"x1": r"\$x_1=([^$]+)\$", "y1": r"\$y_1=([^$]+)\$",
+                   "x2": r"\$x_2=([^$]+)\$", "y2": r"\$y_2=([^$]+)\$",
+                   "x3": r"\$x_3=([^$]+)\$", "y3": r"\$y_3=([^$]+)\$"},
+        "compute": lambda p: (p["x1"] + p["x3"] - p["x2"]) + (p["y1"] + p["y3"] - p["y2"]),
+    },
+    "line_acute_angle_tan": {
+        "params": {"p1": r"\$p_1=([^$]+)\$", "q1": r"\$q_1=([^$]+)\$",
+                   "p2": r"\$p_2=([^$]+)\$", "q2": r"\$q_2=([^$]+)\$"},
+        "compute": lambda p: sp.Abs(p["p1"] * p["q2"] - p["p2"] * p["q1"]) / sp.Abs(p["p1"] * p["p2"] + p["q1"] * p["q2"]),
+    },
+    "line_perp_bisector_intercept": {
+        "params": {"x1": r"\$x_1=([^$]+)\$", "y1": r"\$y_1=([^$]+)\$",
+                   "x2": r"\$x_2=([^$]+)\$", "y2": r"\$y_2=([^$]+)\$"},
+        "compute": lambda p: (p["x2"] ** 2 - p["x1"] ** 2 + p["y2"] ** 2 - p["y1"] ** 2) / (2 * (p["x2"] - p["x1"])),
+    },
+    "line_rotation_slope": {
+        "params": {"m": r"\$m=([^$]+)\$", "alpha": r"\$\\alpha=([^$]+)\$"},
+        "compute": lambda p: (p["m"] + sp.tan(p["alpha"])) / (1 - p["m"] * sp.tan(p["alpha"])),
+    },
+    "line_point_distance": {
+        "params": {"p": r"\$p=([^$]+)\$", "q": r"\$q=([^$]+)\$", "c": r"\$c=([^$]+)\$",
+                   "x0": r"\$x_0=([^$]+)\$", "y0": r"\$y_0=([^$]+)\$"},
+        "compute": lambda p: sp.Abs(p["p"] * p["x0"] + p["q"] * p["y0"] + p["c"]) / sp.sqrt(p["p"] ** 2 + p["q"] ** 2),
+    },
+    "line_parallel_distance": {
+        "params": {"p1": r"\$p_1=([^$]+)\$", "q1": r"\$q_1=([^$]+)\$", "c1": r"\$c_1=([^$]+)\$",
+                   "p2": r"\$p_2=([^$]+)\$", "c2": r"\$c_2=([^$]+)\$"},
+        "compute": lambda p: sp.Abs(p["c1"] - p["c2"] * p["p1"] / p["p2"]) / sp.sqrt(p["p1"] ** 2 + p["q1"] ** 2),
+    },
+    "line_mirror_image_point": {
+        "params": {"p": r"\$p=([^$]+)\$", "q": r"\$q=([^$]+)\$", "c": r"\$c=([^$]+)\$",
+                   "x0": r"\$x_0=([^$]+)\$", "y0": r"\$y_0=([^$]+)\$"},
+        "compute": lambda p: p["x0"] + p["y0"] - 2 * (p["p"] + p["q"]) * (p["p"] * p["x0"] + p["q"] * p["y0"] + p["c"]) / (p["p"] ** 2 + p["q"] ** 2),
+    },
+    "line_ray_reflection_abscissa": {
+        "params": {"x1": r"\$x_1=([^$]+)\$", "y1": r"\$y_1=([^$]+)\$",
+                   "x2": r"\$x_2=([^$]+)\$", "y2": r"\$y_2=([^$]+)\$", "k": r"\$k=([^$]+)\$"},
+        "compute": lambda p: (p["x1"] * (p["y2"] - p["k"]) + p["x2"] * (p["y1"] - p["k"])) / ((p["y1"] - p["k"]) + (p["y2"] - p["k"])),
+    },
+    "line_concurrent_param": {
+        "params": {"p1": r"\$p_1=([^$]+)\$", "q1": r"\$q_1=([^$]+)\$", "c1": r"\$c_1=([^$]+)\$",
+                   "p2": r"\$p_2=([^$]+)\$", "q2": r"\$q_2=([^$]+)\$", "c2": r"\$c_2=([^$]+)\$",
+                   "p3": r"\$p_3=([^$]+)\$", "q3": r"\$q_3=([^$]+)\$"},
+        "compute": _m04_concurrent_param,
+    },
+    "line_family_max_distance": {
+        "params": {"p1": r"\$p_1=([^$]+)\$", "q1": r"\$q_1=([^$]+)\$", "c1": r"\$c_1=([^$]+)\$",
+                   "p2": r"\$p_2=([^$]+)\$", "q2": r"\$q_2=([^$]+)\$", "c2": r"\$c_2=([^$]+)\$",
+                   "u": r"\$u=([^$]+)\$", "v": r"\$v=([^$]+)\$"},
+        "compute": _m04_family_max_dist,
+    },
+    "line_axes_min_area": {
+        "params": {"h": r"\$h=([^$]+)\$", "k": r"\$k=([^$]+)\$"},
+        "compute": lambda p: 2 * p["h"] * p["k"],
+    },
+    "line_angle_bisector_intercept": {
+        "params": {"p1": r"\$p_1=([^$]+)\$", "q1": r"\$q_1=([^$]+)\$", "c1": r"\$c_1=([^$]+)\$",
+                   "p2": r"\$p_2=([^$]+)\$", "q2": r"\$q_2=([^$]+)\$", "c2": r"\$c_2=([^$]+)\$"},
+        "compute": _m04_acute_bisector_yint,
+    },
+    "triangle_orthocentre_sum": {
+        "params": {"x1": r"\$x_1=([^$]+)\$", "y1": r"\$y_1=([^$]+)\$",
+                   "x2": r"\$x_2=([^$]+)\$", "y2": r"\$y_2=([^$]+)\$",
+                   "x3": r"\$x_3=([^$]+)\$", "y3": r"\$y_3=([^$]+)\$"},
+        "compute": _m04_orthocentre_sum,
+    },
+    "triangle_circumcentre_sum": {
+        "params": {"x1": r"\$x_1=([^$]+)\$", "y1": r"\$y_1=([^$]+)\$",
+                   "x2": r"\$x_2=([^$]+)\$", "y2": r"\$y_2=([^$]+)\$",
+                   "x3": r"\$x_3=([^$]+)\$", "y3": r"\$y_3=([^$]+)\$"},
+        "compute": _m04_circumcentre_sum,
+    },
+    "triangle_incentre_sum": {
+        "params": {"x1": r"\$x_1=([^$]+)\$", "y1": r"\$y_1=([^$]+)\$",
+                   "x2": r"\$x_2=([^$]+)\$", "y2": r"\$y_2=([^$]+)\$",
+                   "x3": r"\$x_3=([^$]+)\$", "y3": r"\$y_3=([^$]+)\$"},
+        "compute": _m04_incentre_sum,
+    },
+    "equilateral_triangle_line_area": {
+        "params": {"p": r"\$p=([^$]+)\$", "q": r"\$q=([^$]+)\$", "c": r"\$c=([^$]+)\$",
+                   "x0": r"\$x_0=([^$]+)\$", "y0": r"\$y_0=([^$]+)\$"},
+        "compute": lambda p: (p["p"] * p["x0"] + p["q"] * p["y0"] + p["c"]) ** 2 / ((p["p"] ** 2 + p["q"] ** 2) * sp.sqrt(3)),
+    },
+    "pair_lines_homogeneous_angle": {
+        "params": {"p": r"\$p=([^$]+)\$", "h": r"\$h=([^$]+)\$", "q": r"\$q=([^$]+)\$"},
+        "compute": lambda p: 2 * sp.sqrt(p["h"] ** 2 - p["p"] * p["q"]) / sp.Abs(p["p"] + p["q"]),
+    },
+    "pair_lines_general_param": {
+        "params": {"p": r"\$p=([^$]+)\$", "h": r"\$h=([^$]+)\$", "q": r"\$q=([^$]+)\$",
+                   "g": r"\$g=([^$]+)\$", "f": r"\$f=([^$]+)\$"},
+        "compute": lambda p: (p["p"] * p["f"] ** 2 + p["q"] * p["g"] ** 2 - 2 * p["f"] * p["g"] * p["h"]) / (p["p"] * p["q"] - p["h"] ** 2),
+    },
+    "circle_general_radius": {
+        "params": {"k": r"\$k=([^$]+)\$", "D": r"\$D=([^$]+)\$", "E": r"\$E=([^$]+)\$", "F": r"\$F=([^$]+)\$"},
+        "compute": lambda p: sp.sqrt(p["D"] ** 2 + p["E"] ** 2 - 4 * p["k"] * p["F"]) / (2 * p["k"]),
+    },
+    "circle_axes_intercept_sum": {
+        "params": {"g": r"\$g=([^$]+)\$", "f": r"\$f=([^$]+)\$", "c": r"\$c=([^$]+)\$"},
+        "compute": lambda p: 2 * sp.sqrt(p["g"] ** 2 - p["c"]) + 2 * sp.sqrt(p["f"] ** 2 - p["c"]),
+    },
+    "circle_touch_axis_intercept": {
+        "params": {"u": r"\$u=([^$]+)\$", "v": r"\$v=([^$]+)\$"},
+        "compute": lambda p: sp.sqrt(p["u"] ** 2 + p["v"] ** 2),
+    },
+    "circle_diameter_quadratic": {
+        "params": {"p": r"\$p=([^$]+)\$", "q": r"\$q=([^$]+)\$", "r": r"\$r=([^$]+)\$", "s": r"\$s=([^$]+)\$"},
+        "compute": lambda p: (p["p"] ** 2 + p["r"] ** 2) / 4 - (p["q"] + p["s"]),
+    },
+    "circle_concyclic_param": {
+        "params": {"u": r"\$u=([^$]+)\$", "v": r"\$v=([^$]+)\$", "m": r"\$m=([^$]+)\$"},
+        "compute": lambda p: (p["u"] + p["m"] * p["v"]) / (1 + p["m"] ** 2),
+    },
+    "circle_secant_product_power": {
+        "params": {"g": r"\$g=([^$]+)\$", "f": r"\$f=([^$]+)\$", "c": r"\$c=([^$]+)\$",
+                   "x1": r"\$x_1=([^$]+)\$", "y1": r"\$y_1=([^$]+)\$"},
+        "compute": lambda p: p["x1"] ** 2 + p["y1"] ** 2 + 2 * p["g"] * p["x1"] + 2 * p["f"] * p["y1"] + p["c"],
+    },
+    "circle_concentric_tangent_len": {
+        "params": {"h": r"\$h=([^$]+)\$", "k": r"\$k=([^$]+)\$", "R": r"\$R=([^$]+)\$", "c": r"\$c=([^$]+)\$"},
+        "compute": lambda p: sp.sqrt(p["R"] ** 2 - (p["h"] ** 2 + p["k"] ** 2 - p["c"])),
+    },
+    "circle_line_chord_length": {
+        "params": {"h": r"\$h=([^$]+)\$", "k": r"\$k=([^$]+)\$", "R": r"\$R=([^$]+)\$",
+                   "p": r"\$p=([^$]+)\$", "q": r"\$q=([^$]+)\$", "c": r"\$c=([^$]+)\$"},
+        "compute": lambda p: 2 * sp.sqrt(p["R"] ** 2 - (p["p"] * p["h"] + p["q"] * p["k"] + p["c"]) ** 2 / (p["p"] ** 2 + p["q"] ** 2)),
+    },
+    "circle_chord_midpoint_intercept": {
+        "params": {"g": r"\$g=([^$]+)\$", "f": r"\$f=([^$]+)\$",
+                   "x1": r"\$x_1=([^$]+)\$", "y1": r"\$y_1=([^$]+)\$"},
+        "compute": lambda p: (p["x1"] ** 2 + p["y1"] ** 2 + p["g"] * p["x1"] + p["f"] * p["y1"]) / (p["y1"] + p["f"]),
+    },
+    "circle_subtended_chord_midpoint_radius": {
+        "params": {"g": r"\$g=([^$]+)\$", "f": r"\$f=([^$]+)\$", "c": r"\$c=([^$]+)\$", "theta": r"\$\\theta=([^$]+)\$"},
+        "compute": lambda p: sp.sqrt(p["g"] ** 2 + p["f"] ** 2 - p["c"]) * sp.cos(p["theta"] / 2),
+    },
+    "circle_chord_of_contact_area": {
+        "params": {"g": r"\$g=([^$]+)\$", "f": r"\$f=([^$]+)\$", "c": r"\$c=([^$]+)\$",
+                   "x1": r"\$x_1=([^$]+)\$", "y1": r"\$y_1=([^$]+)\$"},
+        "compute": lambda p: sp.sqrt(p["g"] ** 2 + p["f"] ** 2 - p["c"]) * sp.sqrt(
+            p["x1"] ** 2 + p["y1"] ** 2 + 2 * p["g"] * p["x1"] + 2 * p["f"] * p["y1"] + p["c"]),
+    },
+    "circle_director_tangent_locus": {
+        "params": {"g": r"\$g=([^$]+)\$", "f": r"\$f=([^$]+)\$", "c": r"\$c=([^$]+)\$", "theta": r"\$\\theta=([^$]+)\$"},
+        "compute": lambda p: sp.sqrt(p["g"] ** 2 + p["f"] ** 2 - p["c"]) / sp.sin(p["theta"] / 2),
+    },
+    "circle_orthogonal_param": {
+        "params": {"g1": r"\$g_1=([^$]+)\$", "f1": r"\$f_1=([^$]+)\$", "c1": r"\$c_1=([^$]+)\$",
+                   "g2": r"\$g_2=([^$]+)\$", "f2": r"\$f_2=([^$]+)\$"},
+        "compute": lambda p: 2 * p["g1"] * p["g2"] + 2 * p["f1"] * p["f2"] - p["c1"],
+    },
+    "circle_common_tangents_count": {
+        "params": {"x1": r"\$x_1=([^$]+)\$", "y1": r"\$y_1=([^$]+)\$", "r1": r"\$r_1=([^$]+)\$",
+                   "x2": r"\$x_2=([^$]+)\$", "y2": r"\$y_2=([^$]+)\$", "r2": r"\$r_2=([^$]+)\$"},
+        "compute": _m04_common_tangents,
+    },
+    "circle_common_chord_length": {
+        "params": {"x1": r"\$x_1=([^$]+)\$", "y1": r"\$y_1=([^$]+)\$", "r1": r"\$r_1=([^$]+)\$",
+                   "x2": r"\$x_2=([^$]+)\$", "y2": r"\$y_2=([^$]+)\$", "r2": r"\$r_2=([^$]+)\$"},
+        "compute": lambda p: (lambda D_: 2 * sp.sqrt(p["r1"] ** 2 - ((D_ ** 2 + p["r1"] ** 2 - p["r2"] ** 2) / (2 * D_)) ** 2))(
+            sp.sqrt((p["x2"] - p["x1"]) ** 2 + (p["y2"] - p["y1"]) ** 2)),
+    },
+    "circle_diameter_as_chord": {
+        "params": {"g": r"\$g=([^$]+)\$", "f": r"\$f=([^$]+)\$", "c": r"\$c=([^$]+)\$",
+                   "h": r"\$h=([^$]+)\$", "k": r"\$k=([^$]+)\$"},
+        "compute": lambda p: sp.sqrt((p["g"] ** 2 + p["f"] ** 2 - p["c"]) + (p["h"] + p["g"]) ** 2 + (p["k"] + p["f"]) ** 2),
+    },
+    "circle_mirror_image_line": {
+        "params": {"g0": r"\$g_0=([^$]+)\$", "f0": r"\$f_0=([^$]+)\$", "c0": r"\$c_0=([^$]+)\$",
+                   "p": r"\$p=([^$]+)\$", "q": r"\$q=([^$]+)\$", "d": r"\$d=([^$]+)\$"},
+        "compute": _m04_mirror_circle_sum,
+    },
+    "circle_point_min_distance": {
+        "params": {"g": r"\$g=([^$]+)\$", "f": r"\$f=([^$]+)\$", "c": r"\$c=([^$]+)\$",
+                   "x0": r"\$x_0=([^$]+)\$", "y0": r"\$y_0=([^$]+)\$"},
+        "compute": lambda p: sp.sqrt((p["x0"] + p["g"]) ** 2 + (p["y0"] + p["f"]) ** 2) - sp.sqrt(p["g"] ** 2 + p["f"] ** 2 - p["c"]),
+    },
+    "circle_pole_of_line": {
+        "params": {"l": r"\$l=([^$]+)\$", "m": r"\$m=([^$]+)\$", "n": r"\$n=([^$]+)\$", "r": r"\$r=([^$]+)\$"},
+        "compute": lambda p: -(p["l"] + p["m"]) * p["r"] ** 2 / p["n"],
+    },
+    "locus_section_point_circle": {
+        "params": {"x0": r"\$x_0=([^$]+)\$", "y0": r"\$y_0=([^$]+)\$",
+                   "h": r"\$h=([^$]+)\$", "k": r"\$k=([^$]+)\$", "R": r"\$R=([^$]+)\$",
+                   "m": r"\$m=([^$]+)\$", "n": r"\$n=([^$]+)\$"},
+        "compute": lambda p: (p["m"] * (p["h"] + p["k"] + p["R"]) + p["n"] * (p["x0"] + p["y0"])) / (p["m"] + p["n"]),
+    },
+    "parabola_shifted_focus_sum": {
+        "params": {"D": r"\$D=([^$]+)\$", "E": r"\$E=([^$]+)\$", "F": r"\$F=([^$]+)\$"},
+        "compute": lambda p: (p["E"] ** 2 - 4 * p["F"] - p["D"] ** 2) / (4 * p["D"]) - p["E"] / 2,
+    },
+    "parabola_oblique_latus_rectum": {
+        "params": {"x0": r"\$x_0=([^$]+)\$", "y0": r"\$y_0=([^$]+)\$",
+                   "p": r"\$p=([^$]+)\$", "q": r"\$q=([^$]+)\$", "r": r"\$r=([^$]+)\$"},
+        "compute": lambda p: 2 * sp.Abs(p["p"] * p["x0"] + p["q"] * p["y0"] + p["r"]) / sp.sqrt(p["p"] ** 2 + p["q"] ** 2),
+    },
+    "parabola_focal_chord_segment": {
+        "params": {"p": r"\$p=([^$]+)\$", "s": r"\$s=([^$]+)\$"},
+        "compute": lambda p: p["p"] * p["s"] / (p["s"] - p["p"]),
+    },
+    "parabola_line_chord_length": {
+        "params": {"p": r"\$p=([^$]+)\$", "m": r"\$m=([^$]+)\$", "c": r"\$c=([^$]+)\$"},
+        "compute": lambda p: 4 * sp.sqrt(p["p"] * (p["p"] - p["m"] * p["c"]) * (1 + p["m"] ** 2)) / p["m"] ** 2,
+    },
+    "parabola_focal_triangle_area": {
+        "params": {"p": r"\$p=([^$]+)\$", "t": r"\$t=([^$]+)\$"},
+        "compute": lambda p: p["p"] ** 2 * (p["t"] + 1 / p["t"]),
+    },
+    "parabola_vertex_right_angle_chord": {
+        "params": {"p": r"\$p=([^$]+)\$", "t1": r"\$t_1=([^$]+)\$"},
+        "compute": lambda p: 16 * p["p"] / p["t1"] ** 2 - 8 * p["p"] / p["t1"],
+    },
+    "parabola_slope_tangent_contact": {
+        "params": {"p": r"\$p=([^$]+)\$", "m": r"\$m=([^$]+)\$"},
+        "compute": lambda p: p["p"] / p["m"] ** 2 + 2 * p["p"] / p["m"],
+    },
+    "parabola_common_tangent_intercept": {
+        "params": {"p1": r"\$p_1=([^$]+)\$", "p2": r"\$p_2=([^$]+)\$"},
+        "compute": lambda p: -(p["p1"] ** sp.Rational(2, 3)) * (p["p2"] ** sp.Rational(1, 3)),
+    },
+    "parabola_two_tangents_angle_tan": {
+        "params": {"p": r"\$p=([^$]+)\$", "x0": r"\$x_0=([^$]+)\$", "y0": r"\$y_0=([^$]+)\$"},
+        "compute": lambda p: sp.sqrt(p["y0"] ** 2 - 4 * p["p"] * p["x0"]) / sp.Abs(p["x0"] + p["p"]),
+    },
+    "parabola_normal_reintersect": {
+        "params": {"p": r"\$p=([^$]+)\$", "t1": r"\$t_1=([^$]+)\$"},
+        "compute": lambda p: -2 * p["p"] * (p["t1"] + 2 / p["t1"]),
+    },
+    "parabola_shortest_dist_line": {
+        "params": {"p": r"\$p=([^$]+)\$", "m": r"\$m=([^$]+)\$", "c": r"\$c=([^$]+)\$"},
+        "compute": lambda p: sp.Abs(p["c"] - p["p"] / p["m"]) / sp.sqrt(1 + p["m"] ** 2),
+    },
+    "ellipse_eccentricity_major_y": {
+        "params": {"p": r"\$p=([^$]+)\$", "q": r"\$q=([^$]+)\$"},
+        "compute": lambda p: sp.sqrt(1 - p["p"] ** 2 / p["q"] ** 2),
+    },
+    "ellipse_latus_foci_params": {
+        "params": {"e": r"\$e=([^$]+)\$", "d": r"\$d=([^$]+)\$"},
+        "compute": lambda p: 2 * p["d"] * p["e"] * (1 - p["e"] ** 2),
+    },
+    "ellipse_focal_radii_product": {
+        "params": {"A": r"\$A=([^$]+)\$", "B": r"\$B=([^$]+)\$", "x0": r"\$x_0=([^$]+)\$"},
+        "compute": lambda p: p["A"] ** 2 - ((p["A"] ** 2 - p["B"] ** 2) / p["A"] ** 2) * p["x0"] ** 2,
+    },
+    "ellipse_minor_end_foci_cos": {
+        "params": {"A": r"\$A=([^$]+)\$", "B": r"\$B=([^$]+)\$"},
+        "compute": lambda p: (2 * p["B"] ** 2 - p["A"] ** 2) / p["A"] ** 2,
+    },
+    "ellipse_slope_tangent_c": {
+        "params": {"A": r"\$A=([^$]+)\$", "B": r"\$B=([^$]+)\$", "m": r"\$m=([^$]+)\$"},
+        "compute": lambda p: sp.sqrt(p["A"] ** 2 * p["m"] ** 2 + p["B"] ** 2),
+    },
+    "ellipse_latus_tangents_area": {
+        "params": {"A": r"\$A=([^$]+)\$", "B": r"\$B=([^$]+)\$"},
+        "compute": lambda p: 2 * p["A"] ** 3 / sp.sqrt(p["A"] ** 2 - p["B"] ** 2),
+    },
+    "ellipse_normal_intercept": {
+        "params": {"A": r"\$A=([^$]+)\$", "B": r"\$B=([^$]+)\$", "x1": r"\$x_1=([^$]+)\$"},
+        "compute": lambda p: (p["A"] ** 2 - p["B"] ** 2) * p["x1"] / p["A"] ** 2,
+    },
+    "ellipse_chord_midpoint_intercept": {
+        "params": {"A": r"\$A=([^$]+)\$", "B": r"\$B=([^$]+)\$",
+                   "x1": r"\$x_1=([^$]+)\$", "y1": r"\$y_1=([^$]+)\$"},
+        "compute": lambda p: p["x1"] + p["A"] ** 2 * p["y1"] ** 2 / (p["B"] ** 2 * p["x1"]),
+    },
+    "ellipse_director_circle_radius": {
+        "params": {"A": r"\$A=([^$]+)\$", "B": r"\$B=([^$]+)\$"},
+        "compute": lambda p: sp.sqrt(p["A"] ** 2 + p["B"] ** 2),
+    },
+    "ellipse_chord_right_angle_origin": {
+        "params": {"A": r"\$A=([^$]+)\$", "B": r"\$B=([^$]+)\$",
+                   "l": r"\$l=([^$]+)\$", "m": r"\$m=([^$]+)\$"},
+        "compute": lambda p: p["A"] ** 2 * p["B"] ** 2 * (p["l"] ** 2 + p["m"] ** 2) / (p["A"] ** 2 + p["B"] ** 2),
+    },
+    "ellipse_perp_central_radii": {
+        "params": {"A": r"\$A=([^$]+)\$", "B": r"\$B=([^$]+)\$"},
+        "compute": lambda p: 1 / p["A"] ** 2 + 1 / p["B"] ** 2,
+    },
+    "locus_sliding_rod_latus": {
+        "params": {"L": r"\$L=([^$]+)\$", "m": r"\$m=([^$]+)\$", "n": r"\$n=([^$]+)\$"},
+        "compute": lambda p: 2 * sp.Min(p["m"], p["n"]) ** 2 * p["L"] / (sp.Max(p["m"], p["n"]) * (p["m"] + p["n"])),
+    },
+    "hyperbola_focal_diff_eccentricity": {
+        "params": {"x1": r"\$x_1=([^$]+)\$", "y1": r"\$y_1=([^$]+)\$",
+                   "x2": r"\$x_2=([^$]+)\$", "y2": r"\$y_2=([^$]+)\$", "k": r"\$k=([^$]+)\$"},
+        "compute": lambda p: sp.sqrt((p["x2"] - p["x1"]) ** 2 + (p["y2"] - p["y1"]) ** 2) / p["k"],
+    },
+    "hyperbola_parametric_focus_x": {
+        "params": {"h": r"\$h=([^$]+)\$", "k": r"\$k=([^$]+)\$",
+                   "A": r"\$A=([^$]+)\$", "B": r"\$B=([^$]+)\$"},
+        "compute": lambda p: p["h"] + sp.sqrt(p["A"] ** 2 + p["B"] ** 2) + p["k"],
+    },
+    "hyperbola_confocal_ellipse_latus": {
+        "params": {"eH": r"\$e_H=([^$]+)\$", "A": r"\$A=([^$]+)\$", "B": r"\$B=([^$]+)\$"},
+        "compute": lambda p: 2 * sp.sqrt(p["A"] ** 2 - p["B"] ** 2) * (p["eH"] ** 2 - 1) / p["eH"],
+    },
+    "hyperbola_conjugate_eccentricity": {
+        "params": {"e1": r"\$e_1=([^$]+)\$"},
+        "compute": lambda p: p["e1"] / sp.sqrt(p["e1"] ** 2 - 1),
+    },
+    "hyperbola_slope_tangent_c": {
+        "params": {"A": r"\$A=([^$]+)\$", "B": r"\$B=([^$]+)\$",
+                   "p": r"\$p=([^$]+)\$", "q": r"\$q=([^$]+)\$"},
+        "compute": lambda p: sp.sqrt(p["A"] ** 2 * (p["q"] / p["p"]) ** 2 - p["B"] ** 2),
+    },
+    "hyperbola_asymptotes_angle_tan": {
+        "params": {"A": r"\$A=([^$]+)\$", "B": r"\$B=([^$]+)\$"},
+        "compute": lambda p: 2 * p["A"] * p["B"] / sp.Abs(p["A"] ** 2 - p["B"] ** 2),
+    },
+    "hyperbola_normal_intercept": {
+        "params": {"A": r"\$A=([^$]+)\$", "B": r"\$B=([^$]+)\$", "x1": r"\$x_1=([^$]+)\$"},
+        "compute": lambda p: (p["A"] ** 2 + p["B"] ** 2) * p["x1"] / p["A"] ** 2,
+    },
+    "rect_hyperbola_chord_midpoint_area": {
+        "params": {"c": r"\$c=([^$]+)\$", "x1": r"\$x_1=([^$]+)\$", "y1": r"\$y_1=([^$]+)\$"},
+        "compute": lambda p: 2 * sp.sqrt(p["x1"] * p["y1"] * (p["x1"] * p["y1"] - p["c"] ** 2)),
+    },
+    "rect_hyperbola_normal_reintersect": {
+        "params": {"c": r"\$c=([^$]+)\$", "t1": r"\$t_1=([^$]+)\$"},
+        "compute": lambda p: -p["c"] / p["t1"] ** 3,
+    },
+    "conic_general_centre_sum": {
+        "params": {"p": r"\$p=([^$]+)\$", "h": r"\$h=([^$]+)\$", "q": r"\$q=([^$]+)\$",
+                   "g": r"\$g=([^$]+)\$", "f": r"\$f=([^$]+)\$"},
+        "compute": lambda p: ((p["h"] * p["f"] - p["q"] * p["g"]) + (p["h"] * p["g"] - p["p"] * p["f"])) / (p["p"] * p["q"] - p["h"] ** 2),
     },
     # M05
     "vector_dot": {
