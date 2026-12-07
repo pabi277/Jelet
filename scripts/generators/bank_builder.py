@@ -74,7 +74,7 @@ UNITS = {
 UNITS_ORDER = ["E07", "P12", "C07", "M08", "C06", "P09", "P10", "M01", "M02", "M03", "M04", "M05", "M06", "M07", "M09", "M10", "M11", "P01", "P02", "P03", "P04", "P05", "P06", "P07", "P08", "P11", "P13", "P14", "P15", "C01", "C02", "C03", "C04", "C05", "C08", "E01", "E02", "E03", "E04", "E05", "E06", "E08"]
 # questions per template so each unit reaches >= 40 distinct items
 # (E07 has 5 templates -> 8 each = 40; the rest have 4 templates -> 10 each = 40)
-PER_TEMPLATE = {"E07": 8, "M01": 4, "M02": 4, "M03": 4, "M04": 4, "M05": 4}
+PER_TEMPLATE = {"E07": 8, "M01": 4, "M02": 4, "M03": 4, "M04": 4, "M05": 4, "M06": 4}
 DEFAULT_PER_TEMPLATE = 10
 # Phase 20 owner amendment (2026-12-06): every type/template — existing and new —
 # emits exactly 4 questions when its unit is processed or normalized. The old
@@ -194,6 +194,34 @@ PER_TEMPLATE_TPL = {
     "vec_parallelepiped_volume": 4, "vec_tetrahedron_fourth_vertex": 4,
     "vec_coplanar_param": 4, "vec_stp_linear_cycle": 4,
     "vec_vtp_baccab_dot": 4, "vec_linear_comb_3d_coeffs": 4,
+    # Phase 20 M06 — all 56 types (4 legacy + 52 new) emit exactly 4 questions.
+    "func_domain_sqrt_interval": 4, "func_domain_arcsin_log": 4,
+    "func_range_trig_linear": 4, "func_range_quad_rational": 4,
+    "func_period_trig_sum": 4, "func_composition_eval": 4,
+    "func_even_odd_decomp": 4, "func_exp_sym_sum": 4,
+    "lim_inf_radical_diff": 4, "lim_alg_radical_zero": 4,
+    "lim_power_formula": 4, "lim_trig_standard": 4,
+    "lim_trig_sin_pi_cos2": 4, "lim_exp_log_standard": 4,
+    "lim_one_inf_rational": 4, "lim_one_inf_exp_trig": 4,
+    "lim_lhospital_log_cos": 4, "lim_lhospital_two_param": 4,
+    "lim_lhospital_sqrt_ratio": 4, "lim_composite_piecewise": 4,
+    "lim_pointwise_power_n": 4, "lim_pointwise_cos_power": 4,
+    "lim_floor_squeeze": 4, "lim_double_root_residue": 4,
+    "cont_removable_rational": 4, "cont_trig_one_minus_cos": 4,
+    "cont_piecewise_two_join": 4, "cont_jump_magnitude": 4,
+    "diff_piecewise_smooth": 4, "diff_abs_trig_exp_zero": 4,
+    "diff_mod_sum_slope": 4, "diff_oscillatory_xp_sin": 4,
+    "diff_difference_quotient": 4, "diff_func_eq_first_prin": 4,
+    "diff_quotient_rule_val": 4, "diff_exp_trig_second": 4,
+    "diff_implicit_curve_slope": 4, "diff_implicit_mod_slope": 4,
+    "diff_parametric_first": 4, "diff_parametric_second": 4,
+    "diff_logarithmic_power": 4, "diff_log_trig_ratio": 4,
+    "diff_arctan_telescope": 4, "diff_harmonic_linear_h": 4,
+    "diff_inv_trig_rational": 4, "diff_leibniz_nth_zero": 4,
+    "diff_nth_trig_zero": 4,
+    "mvt_rolle_power": 4, "mvt_rolle_poly_exp": 4,
+    "mvt_lagrange_cubic": 4, "mvt_lagrange_sqrt": 4,
+    "mvt_ineq_sqrt_bound": 4,
 }
 SEED_BASE = 9000
 SEED_STRIDE_TEMPLATE = 1000   # separate seed windows per template
@@ -202,7 +230,7 @@ MAX_RETRIES = 60
 
 # Units normalized to the owner's exact-four amendment: every type in these units
 # must emit exactly 4 questions and pool exhaustion below four is a hard failure.
-EXACT_FOUR_UNITS = {"M01", "M02", "M03", "M04", "M05"}
+EXACT_FOUR_UNITS = {"M01", "M02", "M03", "M04", "M05", "M06"}
 # Legacy types whose original 10-draw ID blocks are preserved when their unit is
 # normalized: only the first four draws keep their shipped IDs; the six surplus
 # slots per block become holes that are NEVER reassigned to different questions
@@ -217,6 +245,8 @@ LEGACY_ID_SLOTS = {
             "coord_y_intercept", "coord_line_at_x"},
     "M05": {"vector_dot", "vector_cross_mag",
             "vector_magnitude", "vector_projection"},
+    "M06": {"derivative_value", "second_derivative",
+            "tangent_slope", "limit_value"},
 }
 LEGACY_SLOT_WIDTH = 10
 # Templates in M04 whose original (ci, id_offset) slots from 7982ecf are pinned
