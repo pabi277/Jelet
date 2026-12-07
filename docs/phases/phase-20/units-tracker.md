@@ -59,7 +59,7 @@
 | M03 | MATH | Complex Numbers | 4 | 33 | 5 | 38 | 42 | 168 | DONE (exact-four) | Combined single-reply independent review APPROVE (2026-12-06); owner no-cap directive: 2 waves, 38 new templates (33 tier-1, 5 tier-2) |
 | M04 | MATH | Co-ordinate Geometry (2D) | 4 | 37 | 5 | 42 | 46 | 184 | DONE (exact-four) | Pruned JELET-focused bank at `b13e8d7` (`86→46` tpls, `344→184` Qs from `7982ecf`; surviving IDs/seeds pinned); independent Step 8 `APPROVE` (2026-12-06) |
 | M05 | MATH | Vector Algebra | 4 | 23 | 1 | 24 | 28 | 112 | DONE (exact-four) | JELET-focused exact-four normalization + 24 new 3D templates at `2592322` (`23` Tier-1 + `1` Tier-2); independent Step 8 `APPROVE` (2026-12-06) |
-| M06 | MATH | Differential Calculus | 4 | 38 | 14 | 52 | 56 | 224 | GATES GREEN — Step 8 re-review pending | `arena/9fcfe827-jelet` (JELET-focused exact-four normalization + 52 new templates; `38` Tier-1 + `14` Tier-2; awaiting Step 8 reviewer `APPROVE`) |
+| M06 | MATH | Differential Calculus | 4 | 38 | 14 | 52 | 56 | 224 | DONE (exact-four) | JELET-focused exact-four normalization + 52 new templates at `d86201e` (`293ae71..d86201e`; `38` Tier-1 + `14` Tier-2); independent Step 8 Round-2 `APPROVE` (2026-12-07) |
 | M07 | MATH | Application of Derivative | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
 | M09 | MATH | Integral Calculus | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
 | M10 | MATH | Ordinary Differential Equations | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
@@ -93,8 +93,8 @@
 ## Summary
 
 - Units: **42** · Current authored totals: **396 templates / 2,444 questions**
-  (includes `M06` at `GATES GREEN — Step 8 re-review pending`; merged `main`
-  baseline `293ae71` holds `344` templates / `2,260` questions across `5` DONE units).
+  (`6` DONE units on `arena/9fcfe827-jelet`; merged `main` baseline `293ae71`
+  holds `344` templates / `2,260` questions across `5` DONE units).
   Owner amendment (2026-12-06): every type/template — existing and new — emits
   exactly 4 questions when its unit is processed or normalized; the legacy-count
   freeze is superseded.
@@ -133,14 +133,15 @@
   2,188 → **2,260** questions; **28 templates × 4 = 112 questions** (`4` legacy
   2D + `23` Tier-1 PYQ-backed + `1` Tier-2 canonical syllabus gap). Independent
   Step 8 review on `2592322` returned **APPROVE** on 2026-12-06 — closed **DONE**.
-- M06 normalization + JELET-focused expansion (2026-12-07, branch
+- M06 normalization + JELET-focused expansion (2026-12-07, `d86201e` on branch
   `arena/9fcfe827-jelet` off `293ae71`): removes its 24 surplus legacy draws and
   adds 52 Differential Calculus templates × 4 (`+184` net questions:
   2,260 → **2,444** questions; **56 templates × 4 = 224 questions**, `4` legacy +
   `38` Tier-1 PYQ-backed + `14` Tier-2 canonical syllabus/workbook gaps,
-  `maxTwelfths = 2,688`). Status: **`GATES GREEN — Step 8 re-review pending`**
-  (not yet counted as DONE until independent reviewer `APPROVE` and owner sign-off).
-- Units DONE: **5 / 42** under the exact-four rule:
+  `maxTwelfths = 2,688`). Independent Step 8 Round-2 review on `d86201e` returned
+  **APPROVE** on 2026-12-07 (`0` blockers, `0` majors; 6 minor notes documented
+  in `record.md`) — closed **DONE** (unmerged pending explicit owner sign-off).
+- Units DONE: **6 / 42** under the exact-four rule:
   - **M01** (`37 templates × 4 = 148`) and **M03** (`42 templates × 4 = 168`):
     combined single-reply independent review (`639ce9a..9bf37ea`) returned
     **APPROVE** on 2026-12-06 (findings 1–4 MINOR, author actions in `record.md`).
@@ -152,6 +153,10 @@
     = 112`, `2592322`): combined independent Step 8 review returned **APPROVE**
     on 2026-12-06 (`0` blockers, `0` majors; minor notes documented in
     `record.md`).
+  - **M06** (`56 templates × 4 = 224`, `d86201e`): independent Step 8 Round-2
+    review (`293ae71..d86201e`, remediating `9fdb1fe`) returned **APPROVE** on
+    2026-12-07 (`0` blockers, `0` majors; minor notes documented in
+    `record.md`; awaiting owner merge sign-off).
 - **Merged to `main` with explicit owner authorization (`AGENTS.md` §5.5):**
   - PR #26 (`27b4f8f`, 2026-12-06) shipped M01 + M03 DONE alongside M02's
     exact-four bank.
