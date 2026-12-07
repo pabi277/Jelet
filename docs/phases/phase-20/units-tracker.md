@@ -57,7 +57,7 @@
 | M01 | MATH | Matrices up to Order 3 | 4 | 25 | 8 | 33 | 37 | 148 | DONE (exact-four) | Combined single-reply independent review APPROVE (2026-12-06); supersedes prior DONE at `059d1dd` |
 | M02 | MATH | Determinants up to Order 3 | 4 | 32 | 5 | 37 | 41 | 164 | DONE (exact-four) | Exact-four normalization at `b620f0d` (merged `639ce9a`); prior independent `APPROVE` at `b249b2c` + C9/C10 `PASS` at `c8ee12a`; closed DONE per explicit owner sign-off (2026-12-06) |
 | M03 | MATH | Complex Numbers | 4 | 33 | 5 | 38 | 42 | 168 | DONE (exact-four) | Combined single-reply independent review APPROVE (2026-12-06); owner no-cap directive: 2 waves, 38 new templates (33 tier-1, 5 tier-2) |
-| M04 | MATH | Co-ordinate Geometry (2D) | 4 | 77 | 5 | 82 | 86 | 344 | DONE (exact-four) | Independent per-unit review `APPROVE` on `7982ecf` (2026-12-06); 82 new templates (77 tier-1, 5 tier-2), 86 × 4 = 344 Qs |
+| M04 | MATH | Co-ordinate Geometry (2D) | 4 | 37 | 5 | 42 | 46 | 184 | GATES GREEN — Step 8 re-review pending | Owner-directed JELET scope prune from `7982ecf` (`86→46` tpls, `344→184` Qs; 40 JEE/WBJEE overkill tpls retired to Tier 3, surviving IDs/seeds pinned); Step 8 re-review pending |
 | M05 | MATH | Vector Algebra | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
 | M06 | MATH | Differential Calculus | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
 | M07 | MATH | Application of Derivative | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
@@ -92,7 +92,7 @@
 
 ## Summary
 
-- Units: **42** · Current authored totals: **360 templates / 2,348 questions**.
+- Units: **42** · Current authored totals: **320 templates / 2,188 questions**.
   Owner amendment (2026-12-06): every type/template — existing and new — emits
   exactly 4 questions when its unit is processed or normalized; the legacy-count
   freeze is superseded.
@@ -116,15 +116,18 @@
   1,956 → **2,044** questions; 42 templates × 4 = 168 (17 further tier-1,
   4 tier-2, plus the 4 legacy types); several earlier tier-3 exclusions were
   redesigned into Cat-I value/count questions and included.
-- M04 normalization + 100% zero-gap expansion (2026-12-06, owner no-cap
-  directive) removes its 24 surplus legacy draws (`q005..q010, q015..q020,
-  q025..q030, q035..q040` retired forever) and adds 82 templates × 4 (`77`
-  Tier-1 PYQ-backed + `5` Tier-2 canonical syllabus gaps across polar, lines,
-  triangle centres, pair of lines, circles, parabola, ellipse, hyperbola &
-  general conics): 2,044 → **2,348** questions; 86 templates × 4 = 344.
-  Independent per-unit review (`33cc968..7982ecf`) returned **APPROVE** on
-  2026-12-06; **M04 is now DONE**.
-- Units DONE: **4 / 42** under the exact-four rule:
+- M04 normalization + JELET-focused expansion (2026-12-06): initial no-cap
+  build at `7982ecf` (`86` templates / `344` Qs, `APPROVE` recorded at
+  `f825bd4`) was pruned per explicit owner directive (`trim_m04_with_jelet_pyqs`)
+  to **46 templates × 4 = 184 questions** (`4` legacy + `37` Tier-1 PYQ-backed
+  + `5` Tier-2 canonical syllabus gaps; `2,348 → 2,188` repo questions),
+  reclassifying `40` JEE-Main / WBJEE-UG advanced geometry templates (`160` Qs)
+  to Tier 3 (out of JELET `Math-D` scope) and retiring their IDs via
+  `PINNED_TEMPLATE_SLOTS["M04"]` so every surviving `unlim-M04-qNNN` retains its
+  exact seed, stem, options, key, and solution. Reopened as `GATES GREEN — Step 8
+  re-review pending` until independent review approves the pruned M04 commit.
+- Units DONE: **3 / 42** under the exact-four rule (`M04` reopened for Step 8
+  re-review after owner-directed scope prune):
   - **M01** (`37 templates × 4 = 148`) and **M03** (`42 templates × 4 = 168`):
     combined single-reply independent review (`639ce9a..9bf37ea`) returned
     **APPROVE** on 2026-12-06 (findings 1–4 MINOR, author actions in `record.md`).
@@ -132,13 +135,9 @@
     (merged `639ce9a`, prior per-unit `APPROVE` at `b249b2c` and branch C9/C10
     `PASS` at `c8ee12a`), closed **DONE** on 2026-12-06 per explicit owner
     sign-off (`"Mark m02 done and start m04"`, recorded verbatim in `record.md`).
-  - **M04** (`86 templates × 4 = 344`): exact-four normalization + 82 new
-    templates at `7982ecf`; independent per-unit review (`33cc968..7982ecf`)
-    returned **APPROVE** on 2026-12-06 (findings 1–2 MINOR, recorded in
-    `record.md`).
 - **Merged to `main` (2026-12-06, `27b4f8f`) with explicit owner authorization** —
-  PR #26 shipped M01 + M03 DONE alongside M02's exact-four bank; M02 and M04
-  are now closed DONE on `arena/41ff4166-jelet`.
+  PR #26 shipped M01 + M03 DONE alongside M02's exact-four bank; M02 is closed
+  DONE on `arena/41ff4166-jelet`, and M04 (`184` Qs) awaits Step 8 re-review.
 - **M01 audit note (2026-11-29):** the initial survey was truncated by the Drive reader
   (middle of large files omitted), so tier-1 tags skewed to JEE-2026. A full-corpus audit
   (JEE 2019–2026 = 122 M01, JELET = 35, WBJEE = 6) found 14 additional value-computable

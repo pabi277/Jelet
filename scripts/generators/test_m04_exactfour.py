@@ -1,19 +1,19 @@
-"""Regression checks for the Phase-20 M04 expansion + exact-four normalization.
+"""Regression checks for the Phase-20 M04 JELET-focused bank + exact-four normalization.
 
 Run: python scripts/generators/test_m04_exactfour.py
 
-Every M04 template — the 4 legacy templates and all 82 added templates (77
-Tier-1 PYQ-backed + 5 Tier-2 canonical syllabus gaps) — emits exactly 4
-questions (86 * 4 = 344 questions, maxTwelfths = 4128). The first four seeded
+Every M04 template — the 4 legacy templates and all 42 JELET-focused templates
+(37 Tier-1 PYQ-backed + 5 Tier-2 canonical syllabus gaps) — emits exactly 4
+questions (46 * 4 = 184 questions, maxTwelfths = 2208). The first four seeded
 draws of each legacy template retain their shipped IDs, stems, options, keys,
 seed traces and solutions; the six surplus draws per legacy template
-(q005-q010, q015-q020, q025-q030, q035-q040) are removed and never reused.
-Display qNumber is compacted 1..344; new questions take unlim-M04-q041..q368.
+(q005-q010, q015-q020, q025-q030, q035-q040) plus the 160 IDs of the 40 pruned
+JEE-Main/WBJEE-UG overkill templates are permanently retired and never reused.
+Display qNumber is compacted 1..184.
 """
 from collections import Counter
 import json
 from pathlib import Path
-import re
 import sys
 import unittest
 
@@ -21,13 +21,13 @@ import sympy as sp
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from generators.base import SeededRNG
-from generators.bank_builder import build_unit, unit_classes
+from generators.bank_builder import PINNED_TEMPLATE_SLOTS, build_unit, unit_classes
 from generators.units.M04 import (
     M04PolarDistancePoints,
-    M04TriangleOrthocentreSum,
+    M04LineRotationSlope,
     M04CircleCommonTangentsCount,
     M04ParabolaCommonTangentIntercept,
-    M04EllipseChordMidpointIntercept,
+    M04EllipseNormalIntercept,
     M04ConicGeneralCentreSum,
 )
 from generators.verify_bank import SPECS, _extract_params, _latex_num
@@ -52,17 +52,26 @@ class M04ExactFourRegression(unittest.TestCase):
         counts = Counter(q["key"]["sourceRef"].split("generator ")[1].split(" (")[0]
                          for q in bank["questions"])
         self.assertEqual(counts, Counter({tpl: 4 for _, tpl in unit_classes("M04")}))
-        self.assertEqual(len(counts), 86)
-        self.assertEqual(bank["questionCount"], 344)
-        self.assertEqual(bank["maxTwelfths"], 4128)
-        self.assertEqual([q["qNumber"] for q in bank["questions"]], list(range(1, 345)))
-        expected_ids = (
-            [f"unlim-M04-q{i:03d}" for start in (1, 11, 21, 31) for i in range(start, start + 4)] +
-            [f"unlim-M04-q{i:03d}" for i in range(41, 369)]
-        )
+        self.assertEqual(len(counts), 46)
+        self.assertEqual(bank["questionCount"], 184)
+        self.assertEqual(bank["maxTwelfths"], 2208)
+        self.assertEqual([q["qNumber"] for q in bank["questions"]], list(range(1, 185)))
+        pinned = PINNED_TEMPLATE_SLOTS["M04"]
+        expected_ids = [
+            f"unlim-M04-q{pinned[tpl][1] + k + 1:03d}"
+            for _, tpl in unit_classes("M04")
+            for k in range(4)
+        ]
         actual_ids = [q["id"] for q in bank["questions"]]
         self.assertEqual(actual_ids, expected_ids)
         self.assertTrue(REMOVED_LEGACY_IDS.isdisjoint(actual_ids))
+        all_7982ecf_ids = (
+            {f"unlim-M04-q{i:03d}" for start in (1, 11, 21, 31) for i in range(start, start + 4)} |
+            {f"unlim-M04-q{i:03d}" for i in range(41, 369)}
+        )
+        retired_overkill_ids = all_7982ecf_ids - set(expected_ids)
+        self.assertEqual(len(retired_overkill_ids), 160)
+        self.assertTrue(retired_overkill_ids.isdisjoint(actual_ids))
 
     def test_retained_legacy_draws_keep_their_seed_traces(self):
         bank = json.loads((ROOT / "_data/practice-sets/unlimited-M04.json").read_text())
@@ -93,10 +102,10 @@ class M04ExactFourRegression(unittest.TestCase):
         """Independent Cartesian/algebraic checks on fresh draws across all 6 M04 blocks."""
         classes = (
             M04PolarDistancePoints,
-            M04TriangleOrthocentreSum,
+            M04LineRotationSlope,
             M04CircleCommonTangentsCount,
             M04ParabolaCommonTangentIntercept,
-            M04EllipseChordMidpointIntercept,
+            M04EllipseNormalIntercept,
             M04ConicGeneralCentreSum,
         )
         accepted = {cls.__name__: 0 for cls in classes}
@@ -110,32 +119,25 @@ class M04ExactFourRegression(unittest.TestCase):
                 p = _extract_params(spec, q["stem"])
                 self.assertIsNotNone(p, cls.template)
                 if cls is M04PolarDistancePoints:
-                    # Convert polar points to Cartesian and compute Euclidean distance
                     x1 = p["r1"] * sp.cos(p["t1"])
                     y1 = p["r1"] * sp.sin(p["t1"])
                     x2 = p["r2"] * sp.cos(p["t2"])
                     y2 = p["r2"] * sp.sin(p["t2"])
                     ans = sp.simplify(sp.sqrt((x2 - x1) ** 2 + (y2 - y1) ** 2))
-                elif cls is M04TriangleOrthocentreSum:
-                    # Altitude dot-product system (H - A).(C - B) = 0, (H - B).(C - A) = 0
-                    hx, hy = sp.symbols("hx hy")
-                    sol = sp.solve([
-                        (hx - p["x1"]) * (p["x3"] - p["x2"]) + (hy - p["y1"]) * (p["y3"] - p["y2"]),
-                        (hx - p["x2"]) * (p["x3"] - p["x1"]) + (hy - p["y2"]) * (p["y3"] - p["y1"]),
-                    ], [hx, hy])
-                    ans = sp.simplify(sol[hx] + sol[hy])
+                elif cls is M04LineRotationSlope:
+                    # Rotation of unit vector (1, m) by angle alpha
+                    ux = sp.cos(p["alpha"]) - p["m"] * sp.sin(p["alpha"])
+                    uy = sp.sin(p["alpha"]) + p["m"] * sp.cos(p["alpha"])
+                    ans = sp.simplify(uy / ux)
                 elif cls is M04CircleCommonTangentsCount:
                     ans = spec["compute"](p)
                     self.assertIn(int(ans), {0, 1, 2, 3, 4})
                 elif cls is M04ParabolaCommonTangentIntercept:
-                    # Common tangent y = m x + p1/m satisfies x^2 = 4*p2*(m*x + p1/m)
-                    # Discriminant in x is 16*p2^2*m^2 + 16*p2*p1/m = 0 => m^3 = -p1/p2
                     m_val = -(p["p1"] / p["p2"]) ** sp.Rational(1, 3)
                     ans = sp.simplify(p["p1"] / m_val)
-                elif cls is M04EllipseChordMidpointIntercept:
-                    # T = S_1 on x^2/A^2 + y^2/B^2 = 1 at y = 0
-                    ans = sp.simplify((p["x1"] ** 2 / p["A"] ** 2 + p["y1"] ** 2 / p["B"] ** 2) * p["A"] ** 2 / p["x1"])
-                else:  # M04ConicGeneralCentreSum
+                elif cls is M04EllipseNormalIntercept:
+                    ans = sp.simplify((p["A"] ** 2 - p["B"] ** 2) * p["x1"] / p["A"] ** 2)
+                else:
                     cx, cy = sp.symbols("cx cy")
                     F = (p["p"] * cx ** 2 + 2 * p["h"] * cx * cy + p["q"] * cy ** 2 +
                          2 * p["g"] * cx + 2 * p["f"] * cy)

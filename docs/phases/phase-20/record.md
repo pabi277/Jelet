@@ -1785,5 +1785,89 @@ two review-approved units ahead of it on the owner's explicit authorization
      `scripts/generators/units/M04.py` byte-identical at `7982ecf` so `7982ecf`
      remains M04's exact latest code commit matching the recorded `APPROVE`
      verdict (pre-merge precondition P1).
-- **Status:** `M04` (`86` templates $\times 4 = 344$ questions) is now
-  **`DONE (exact-four)`** (**`4 / 42`** units DONE: `M01`, `M02`, `M03`, `M04`).
+- **Status:** `M04` (`86` templates $\times 4 = 344$ questions) closed
+  `DONE (exact-four)` at `f825bd4`, then reopened below per explicit owner
+  scope-calibration directive (`2026-12-06`).
+
+#### M04 owner-directed JELET syllabus scope prune (2026-12-06)
+
+- **Owner directive (`2026-12-06`):** the owner reviewed the 86-template M04
+  bank against the official WBJEEB JELET `Math-D` syllabus (*"Polar coordinates
+  & relation to Cartesian; 2D conic sections (circle, parabola, ellipse,
+  hyperbola) — definitions, standard properties, tangents & normals"*) and
+  directed (`trim_m04_with_jelet_pyqs`):
+  1. Prune the `40` JEE-Main / WBJEE-(UG) / B.Sc.-only advanced geometry
+     templates (`160` questions) that go beyond JELET's `Math-D` syllabus,
+     reclassifying them to **Tier 3 (out of JELET `Math-D` syllabus depth)**.
+  2. Retain the `46` JELET-focused templates (`4` legacy + `42` new = `37`
+     Tier-1 PYQ-backed + `5` Tier-2 canonical syllabus gaps $\to$ `184`
+     questions, `maxTwelfths = 2,208`), covering 100% of Polar $\leftrightarrow$
+     Cartesian & polar conics (`6`), essential straight-line foundation +
+     official JELET 2023 Q5/Q9/Q34 line patterns (`8`), Circle (`10`), Parabola
+     (`8`), Ellipse (`5`), and Hyperbola + General Conic (`5`, including every
+     official JELET 2022–2026 Set A conic/polar question).
+  3. Enforce this calibrated JELET-syllabus scope bar (`jelet_focused_22_28`:
+     100% of JELET `Appendix-5` subtopics + official JELET PYQs + direct
+     foundation stretch, classifying heavy JEE-Main-only puzzles as Tier 3)
+     for `M05` and all remaining Phase 20 units.
+- **ID & seed preservation (`PINNED_TEMPLATE_SLOTS["M04"]`):**
+  - All `184` surviving M04 questions keep their **exact shipped ID, seed,
+    `stemLatex`, `options`, `key`, and `solution`** from `7982ecf` (`0` altered
+    items excluding compacted `qNumber` `1..184`, and `0` baseline items
+    altered vs `origin/main` `27b4f8f`).
+  - All `184` removed M04 IDs (`24` surplus legacy IDs `q005..q010, q015..q020,
+    q025..q030, q035..q040` + `160` pruned JEE/WBJEE-overkill IDs across the
+    `40` retired 4-ID blocks) are **permanently retired and never reassigned**.
+  - All `41` other unit banks and solution files remain **100% byte-identical**.
+- **40 templates reclassified to Tier 3 (out of JELET `Math-D` syllabus depth;
+  never tested on modern JELET 2022–2026 Engg Paper-I):**
+  - *Advanced polar & B.Sc.-only polar loci (2):* `polar_line_axes_area`
+    (`q053..q056`), `polar_focal_chords_perp` (`q069..q072`).
+  - *JEE-Main / WBJEE-UG advanced lines, families, triangle centres & pair of
+    straight lines (13):* `coord_parallelogram_vertex` (`q085..q088`),
+    `line_mirror_image_point` (`q109..q112`), `line_ray_reflection_abscissa`
+    (`q113..q116`), `line_concurrent_param` (`q117..q120`),
+    `line_family_max_distance` (`q121..q124`), `line_axes_min_area`
+    (`q125..q128`), `line_angle_bisector_intercept` (`q129..q132`),
+    `triangle_orthocentre_sum` (`q133..q136`), `triangle_circumcentre_sum`
+    (`q137..q140`), `triangle_incentre_sum` (`q141..q144`),
+    `equilateral_triangle_line_area` (`q145..q148`),
+    `pair_lines_homogeneous_angle` (`q149..q152`), `pair_lines_general_param`
+    (`q153..q156`).
+  - *JEE-Main / WBJEE-UG advanced circle loci, $T=S_1$ chord midpoints, chord
+    of contact & pole/polar (10):* `circle_concyclic_param` (`q173..q176`),
+    `circle_chord_midpoint_intercept` (`q189..q192`),
+    `circle_subtended_chord_midpoint_radius` (`q193..q196`),
+    `circle_chord_of_contact_area` (`q197..q200`),
+    `circle_director_tangent_locus` (`q201..q204`),
+    `circle_common_chord_length` (`q213..q216`), `circle_diameter_as_chord`
+    (`q217..q220`), `circle_mirror_image_line` (`q221..q224`),
+    `circle_pole_of_line` (`q229..q232`), `locus_section_point_circle`
+    (`q233..q236`).
+  - *JEE-Main rotated/advanced parabola chords (3):*
+    `parabola_oblique_latus_rectum` (`q241..q244`),
+    `parabola_vertex_right_angle_chord` (`q257..q260`),
+    `parabola_shortest_dist_line` (`q277..q280`).
+  - *JEE-Main / WBJEE-UG advanced ellipse loci, homogenization & director
+    circle (7):* `ellipse_minor_end_foci_cos` (`q293..q296`),
+    `ellipse_latus_tangents_area` (`q301..q304`),
+    `ellipse_chord_midpoint_intercept` (`q309..q312`),
+    `ellipse_director_circle_radius` (`q313..q316`),
+    `ellipse_chord_right_angle_origin` (`q317..q320`),
+    `ellipse_perp_central_radii` (`q321..q324`), `locus_sliding_rod_latus`
+    (`q325..q328`).
+  - *JEE-Main / WBJEE-UG / B.Sc. advanced hyperbola & rectangular-hyperbola
+    loci (5):* `hyperbola_confocal_ellipse_latus` (`q337..q340`),
+    `hyperbola_conjugate_eccentricity` (`q341..q344`),
+    `hyperbola_asymptotes_angle_tan` (`q349..q352`),
+    `rect_hyperbola_chord_midpoint_area` (`q357..q360`),
+    `rect_hyperbola_normal_reintersect` (`q361..q364`).
+- **Gates verified on pruned M04 (`320` repo templates / `2,188` repo Qs):**
+  - `verify_bank.py --all`: `Verified 42 practice-set files, 2188 questions, 0 failures.`
+  - `render_check.mjs`: `Render-checked 42 practice-set files, 2188 questions, 0 failures.`
+  - `calibration_report.py --check`: `[ok] CALIBRATION_REPORT.md is in sync`
+  - `test_m04_exactfour.py`: `Ran 5 tests ... OK` (`0` dead parameters, `160` pruned + `24` legacy surplus IDs verified absent, `184` surviving items verified byte-identical to `7982ecf` apart from `qNumber`).
+  - `verify_corpus.py` (`400/400`), `verify_solutions_sympy.py` (`400/400`), `check_tokens_and_links.mjs`, `bump_version.mjs --check`: all `PASSED`.
+- **Step 8 review status:** `GATES GREEN — Step 8 re-review pending` on the
+  pruned M04 commit (`f825bd4..<M04-prune-commit>`; prior `APPROVE` on
+  `7982ecf` is historical per `AGENTS.md` §5.6).
