@@ -61,96 +61,6 @@
         "note": "sympy: d = sqrt(dx^2+dy^2) = 17."
       }
     },
-    "unlim-M04-q005": {
-      "conceptSummary": "$d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Apply the distance formula",
-          "bodyLatex": "$d = \\sqrt{(9-1)^2+(17-2)^2} = \\sqrt{8^2+15^2} = 17$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: d = sqrt(dx^2+dy^2) = 17."
-      }
-    },
-    "unlim-M04-q006": {
-      "conceptSummary": "$d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Apply the distance formula",
-          "bodyLatex": "$d = \\sqrt{(5-2)^2+(6-2)^2} = \\sqrt{3^2+4^2} = 5$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: d = sqrt(dx^2+dy^2) = 5."
-      }
-    },
-    "unlim-M04-q007": {
-      "conceptSummary": "$d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Apply the distance formula",
-          "bodyLatex": "$d = \\sqrt{(7-2)^2+(14-2)^2} = \\sqrt{5^2+12^2} = 13$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: d = sqrt(dx^2+dy^2) = 13."
-      }
-    },
-    "unlim-M04-q008": {
-      "conceptSummary": "$d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Apply the distance formula",
-          "bodyLatex": "$d = \\sqrt{(5-0)^2+(12-0)^2} = \\sqrt{5^2+12^2} = 13$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: d = sqrt(dx^2+dy^2) = 13."
-      }
-    },
-    "unlim-M04-q009": {
-      "conceptSummary": "$d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Apply the distance formula",
-          "bodyLatex": "$d = \\sqrt{(7-2)^2+(12-0)^2} = \\sqrt{5^2+12^2} = 13$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: d = sqrt(dx^2+dy^2) = 13."
-      }
-    },
-    "unlim-M04-q010": {
-      "conceptSummary": "$d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Apply the distance formula",
-          "bodyLatex": "$d = \\sqrt{(10-1)^2+(14-2)^2} = \\sqrt{9^2+12^2} = 15$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: d = sqrt(dx^2+dy^2) = 15."
-      }
-    },
     "unlim-M04-q011": {
       "conceptSummary": "$m=\\dfrac{y_2-y_1}{x_2-x_1}$.",
       "steps": [
@@ -209,96 +119,6 @@
         "method": "sympy",
         "verifiedAt": "2026-11-28",
         "note": "sympy: m = dy/dx = 3/4."
-      }
-    },
-    "unlim-M04-q015": {
-      "conceptSummary": "$m=\\dfrac{y_2-y_1}{x_2-x_1}$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Rise over run",
-          "bodyLatex": "$m = \\frac{4-1}{3-0} = \\frac{3}{3} = 1$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: m = dy/dx = 1."
-      }
-    },
-    "unlim-M04-q016": {
-      "conceptSummary": "$m=\\dfrac{y_2-y_1}{x_2-x_1}$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Rise over run",
-          "bodyLatex": "$m = \\frac{4-1}{3-1} = \\frac{3}{2} = \\frac{3}{2}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: m = dy/dx = 3/2."
-      }
-    },
-    "unlim-M04-q017": {
-      "conceptSummary": "$m=\\dfrac{y_2-y_1}{x_2-x_1}$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Rise over run",
-          "bodyLatex": "$m = \\frac{5-1}{3-0} = \\frac{4}{3} = \\frac{4}{3}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: m = dy/dx = 4/3."
-      }
-    },
-    "unlim-M04-q018": {
-      "conceptSummary": "$m=\\dfrac{y_2-y_1}{x_2-x_1}$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Rise over run",
-          "bodyLatex": "$m = \\frac{4-1}{5-1} = \\frac{3}{4} = \\frac{3}{4}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: m = dy/dx = 3/4."
-      }
-    },
-    "unlim-M04-q019": {
-      "conceptSummary": "$m=\\dfrac{y_2-y_1}{x_2-x_1}$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Rise over run",
-          "bodyLatex": "$m = \\frac{7-1}{2-0} = \\frac{6}{2} = 3$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: m = dy/dx = 3."
-      }
-    },
-    "unlim-M04-q020": {
-      "conceptSummary": "$m=\\dfrac{y_2-y_1}{x_2-x_1}$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Rise over run",
-          "bodyLatex": "$m = \\frac{2-0}{3-1} = \\frac{2}{2} = 1$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: m = dy/dx = 1."
       }
     },
     "unlim-M04-q021": {
@@ -361,96 +181,6 @@
         "note": "sympy: c = y0 - m*x0 = -3."
       }
     },
-    "unlim-M04-q025": {
-      "conceptSummary": "For $y=mx+c$ through $(x_0,y_0)$: $c=y_0-mx_0$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Solve for c",
-          "bodyLatex": "$c = y_0 - m x_0 = 3 - 2\\cdot2 = -1$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: c = y0 - m*x0 = -1."
-      }
-    },
-    "unlim-M04-q026": {
-      "conceptSummary": "For $y=mx+c$ through $(x_0,y_0)$: $c=y_0-mx_0$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Solve for c",
-          "bodyLatex": "$c = y_0 - m x_0 = 5 - 4\\cdot1 = 1$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: c = y0 - m*x0 = 1."
-      }
-    },
-    "unlim-M04-q027": {
-      "conceptSummary": "For $y=mx+c$ through $(x_0,y_0)$: $c=y_0-mx_0$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Solve for c",
-          "bodyLatex": "$c = y_0 - m x_0 = 5 - 3\\cdot2 = -1$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: c = y0 - m*x0 = -1."
-      }
-    },
-    "unlim-M04-q028": {
-      "conceptSummary": "For $y=mx+c$ through $(x_0,y_0)$: $c=y_0-mx_0$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Solve for c",
-          "bodyLatex": "$c = y_0 - m x_0 = 5 - 3\\cdot1 = 2$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: c = y0 - m*x0 = 2."
-      }
-    },
-    "unlim-M04-q029": {
-      "conceptSummary": "For $y=mx+c$ through $(x_0,y_0)$: $c=y_0-mx_0$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Solve for c",
-          "bodyLatex": "$c = y_0 - m x_0 = 4 - 4\\cdot2 = -4$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: c = y0 - m*x0 = -4."
-      }
-    },
-    "unlim-M04-q030": {
-      "conceptSummary": "For $y=mx+c$ through $(x_0,y_0)$: $c=y_0-mx_0$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Solve for c",
-          "bodyLatex": "$c = y_0 - m x_0 = 4 - 3\\cdot2 = -2$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: c = y0 - m*x0 = -2."
-      }
-    },
     "unlim-M04-q031": {
       "conceptSummary": "Using point-slope form: $y=y_1+\\dfrac{y_2-y_1}{x_2-x_1}(x-x_1)$.",
       "steps": [
@@ -511,94 +241,3344 @@
         "note": "sympy: y(x0) = y1 + slope*(x0-x1) = 4."
       }
     },
-    "unlim-M04-q035": {
-      "conceptSummary": "Using point-slope form: $y=y_1+\\dfrac{y_2-y_1}{x_2-x_1}(x-x_1)$.",
+    "unlim-M04-q041": {
+      "conceptSummary": "$x=r\\cos\\theta$ and $y=r\\sin\\theta$.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Point-slope evaluation",
-          "bodyLatex": "$y = 3 + \\frac{6-3}{4-0}(2-0) = \\frac{9}{2}$."
+          "title": "Evaluate x and y",
+          "bodyLatex": "$x = 12\\cos\\left(\\frac{\\pi}{4}\\right) = 6 \\cdot \\sqrt{2}$ and $y = 12\\sin\\left(\\frac{\\pi}{4}\\right) = 6 \\cdot \\sqrt{2}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Add the Cartesian coordinates",
+          "bodyLatex": "$x+y = 6 \\cdot \\sqrt{2} + 6 \\cdot \\sqrt{2} = 12 \\cdot \\sqrt{2}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: y(x0) = y1 + slope*(x0-x1) = 9/2."
+        "note": "sympy: r*(cos(theta)+sin(theta)) = 12*sqrt(2)."
       }
     },
-    "unlim-M04-q036": {
-      "conceptSummary": "Using point-slope form: $y=y_1+\\dfrac{y_2-y_1}{x_2-x_1}(x-x_1)$.",
+    "unlim-M04-q042": {
+      "conceptSummary": "$x=r\\cos\\theta$ and $y=r\\sin\\theta$.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Point-slope evaluation",
-          "bodyLatex": "$y = 3 + \\frac{5-3}{3-0}(5-0) = \\frac{19}{3}$."
+          "title": "Evaluate x and y",
+          "bodyLatex": "$x = 2\\cos\\left(- \\frac{\\pi}{3}\\right) = 1$ and $y = 2\\sin\\left(- \\frac{\\pi}{3}\\right) = - \\sqrt{3}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Add the Cartesian coordinates",
+          "bodyLatex": "$x+y = 1 + (- \\sqrt{3}) = 1 - \\sqrt{3}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: y(x0) = y1 + slope*(x0-x1) = 19/3."
+        "note": "sympy: r*(cos(theta)+sin(theta)) = 1 - sqrt(3)."
       }
     },
-    "unlim-M04-q037": {
-      "conceptSummary": "Using point-slope form: $y=y_1+\\dfrac{y_2-y_1}{x_2-x_1}(x-x_1)$.",
+    "unlim-M04-q043": {
+      "conceptSummary": "$x=r\\cos\\theta$ and $y=r\\sin\\theta$.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Point-slope evaluation",
-          "bodyLatex": "$y = 2 + \\frac{5-2}{4-1}(2-1) = 3$."
+          "title": "Evaluate x and y",
+          "bodyLatex": "$x = 6\\cos\\left(\\frac{5 \\cdot \\pi}{6}\\right) = - 3 \\cdot \\sqrt{3}$ and $y = 6\\sin\\left(\\frac{5 \\cdot \\pi}{6}\\right) = 3$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Add the Cartesian coordinates",
+          "bodyLatex": "$x+y = - 3 \\cdot \\sqrt{3} + 3 = 3 - 3 \\cdot \\sqrt{3}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: y(x0) = y1 + slope*(x0-x1) = 3."
+        "note": "sympy: r*(cos(theta)+sin(theta)) = 3 - 3*sqrt(3)."
       }
     },
-    "unlim-M04-q038": {
-      "conceptSummary": "Using point-slope form: $y=y_1+\\dfrac{y_2-y_1}{x_2-x_1}(x-x_1)$.",
+    "unlim-M04-q044": {
+      "conceptSummary": "$x=r\\cos\\theta$ and $y=r\\sin\\theta$.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Point-slope evaluation",
-          "bodyLatex": "$y = 2 + \\frac{6-2}{3-1}(5-1) = 10$."
+          "title": "Evaluate x and y",
+          "bodyLatex": "$x = 6\\cos\\left(\\frac{2 \\cdot \\pi}{3}\\right) = -3$ and $y = 6\\sin\\left(\\frac{2 \\cdot \\pi}{3}\\right) = 3 \\cdot \\sqrt{3}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Add the Cartesian coordinates",
+          "bodyLatex": "$x+y = -3 + 3 \\cdot \\sqrt{3} = -3 + 3 \\cdot \\sqrt{3}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: y(x0) = y1 + slope*(x0-x1) = 10."
+        "note": "sympy: r*(cos(theta)+sin(theta)) = -3 + 3*sqrt(3)."
       }
     },
-    "unlim-M04-q039": {
-      "conceptSummary": "Using point-slope form: $y=y_1+\\dfrac{y_2-y_1}{x_2-x_1}(x-x_1)$.",
+    "unlim-M04-q045": {
+      "conceptSummary": "For $r>0$, $\\theta=\\operatorname{atan2}(y_0,x_0)\\in(-\\pi,\\pi]$ determined by the quadrant of $(x_0,y_0)$.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Point-slope evaluation",
-          "bodyLatex": "$y = 3 + \\frac{5-3}{4-1}(5-1) = \\frac{17}{3}$."
+          "title": "Find the acute reference angle",
+          "bodyLatex": "$\\left|\\dfrac{y_0}{x_0}\\right| = \\left|\\dfrac{-4}{- 4 \\cdot \\sqrt{3}}\\right| = \\frac{\\sqrt{3}}{3}$, giving reference angle $\\alpha = \\frac{\\pi}{6}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Place the angle in the quadrant of P",
+          "bodyLatex": "Using the signs of $x_0=- 4 \\cdot \\sqrt{3}$ and $y_0=-4$, $\\theta = - \\frac{5 \\cdot \\pi}{6}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: y(x0) = y1 + slope*(x0-x1) = 17/3."
+        "note": "sympy: atan2(y0, x0) = -5*pi/6."
       }
     },
-    "unlim-M04-q040": {
-      "conceptSummary": "Using point-slope form: $y=y_1+\\dfrac{y_2-y_1}{x_2-x_1}(x-x_1)$.",
+    "unlim-M04-q046": {
+      "conceptSummary": "For $r>0$, $\\theta=\\operatorname{atan2}(y_0,x_0)\\in(-\\pi,\\pi]$ determined by the quadrant of $(x_0,y_0)$.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Point-slope evaluation",
-          "bodyLatex": "$y = 3 + \\frac{7-3}{3-1}(2-1) = 5$."
+          "title": "Find the acute reference angle",
+          "bodyLatex": "$\\left|\\dfrac{y_0}{x_0}\\right| = \\left|\\dfrac{- 5 \\cdot \\sqrt{3}}{5}\\right| = \\sqrt{3}$, giving reference angle $\\alpha = \\frac{\\pi}{3}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Place the angle in the quadrant of P",
+          "bodyLatex": "Using the signs of $x_0=5$ and $y_0=- 5 \\cdot \\sqrt{3}$, $\\theta = - \\frac{\\pi}{3}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: y(x0) = y1 + slope*(x0-x1) = 5."
+        "note": "sympy: atan2(y0, x0) = -pi/3."
+      }
+    },
+    "unlim-M04-q047": {
+      "conceptSummary": "For $r>0$, $\\theta=\\operatorname{atan2}(y_0,x_0)\\in(-\\pi,\\pi]$ determined by the quadrant of $(x_0,y_0)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Find the acute reference angle",
+          "bodyLatex": "$\\left|\\dfrac{y_0}{x_0}\\right| = \\left|\\dfrac{3}{- 3 \\cdot \\sqrt{3}}\\right| = \\frac{\\sqrt{3}}{3}$, giving reference angle $\\alpha = \\frac{\\pi}{6}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Place the angle in the quadrant of P",
+          "bodyLatex": "Using the signs of $x_0=- 3 \\cdot \\sqrt{3}$ and $y_0=3$, $\\theta = \\frac{5 \\cdot \\pi}{6}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: atan2(y0, x0) = 5*pi/6."
+      }
+    },
+    "unlim-M04-q048": {
+      "conceptSummary": "For $r>0$, $\\theta=\\operatorname{atan2}(y_0,x_0)\\in(-\\pi,\\pi]$ determined by the quadrant of $(x_0,y_0)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Find the acute reference angle",
+          "bodyLatex": "$\\left|\\dfrac{y_0}{x_0}\\right| = \\left|\\dfrac{-5}{-5}\\right| = 1$, giving reference angle $\\alpha = \\frac{\\pi}{4}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Place the angle in the quadrant of P",
+          "bodyLatex": "Using the signs of $x_0=-5$ and $y_0=-5$, $\\theta = - \\frac{3 \\cdot \\pi}{4}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: atan2(y0, x0) = -3*pi/4."
+      }
+    },
+    "unlim-M04-q049": {
+      "conceptSummary": "$PQ = \\sqrt{r_1^2 + r_2^2 - 2r_1 r_2\\cos(\\theta_1-\\theta_2)}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute the included polar angle",
+          "bodyLatex": "$|\\theta_2 - \\theta_1| = \\frac{\\pi}{3}$, so $\\cos(\\theta_1-\\theta_2) = \\frac{1}{2}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Apply the polar distance formula",
+          "bodyLatex": "$PQ = \\sqrt{5^2 + 6^2 - 2\\cdot5\\cdot6\\cdot\\frac{1}{2}} = \\sqrt{31} = \\sqrt{31}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: sqrt(r1^2+r2^2-2*r1*r2*cos(t1-t2)) = sqrt(31)."
+      }
+    },
+    "unlim-M04-q050": {
+      "conceptSummary": "$PQ = \\sqrt{r_1^2 + r_2^2 - 2r_1 r_2\\cos(\\theta_1-\\theta_2)}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute the included polar angle",
+          "bodyLatex": "$|\\theta_2 - \\theta_1| = \\frac{2 \\cdot \\pi}{3}$, so $\\cos(\\theta_1-\\theta_2) = - \\frac{1}{2}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Apply the polar distance formula",
+          "bodyLatex": "$PQ = \\sqrt{5^2 + 6^2 - 2\\cdot5\\cdot6\\cdot(- \\frac{1}{2})} = \\sqrt{91} = \\sqrt{91}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: sqrt(r1^2+r2^2-2*r1*r2*cos(t1-t2)) = sqrt(91)."
+      }
+    },
+    "unlim-M04-q051": {
+      "conceptSummary": "$PQ = \\sqrt{r_1^2 + r_2^2 - 2r_1 r_2\\cos(\\theta_1-\\theta_2)}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute the included polar angle",
+          "bodyLatex": "$|\\theta_2 - \\theta_1| = \\frac{\\pi}{2}$, so $\\cos(\\theta_1-\\theta_2) = 0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Apply the polar distance formula",
+          "bodyLatex": "$PQ = \\sqrt{5^2 + 8^2 - 2\\cdot5\\cdot8\\cdot0} = \\sqrt{89} = \\sqrt{89}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: sqrt(r1^2+r2^2-2*r1*r2*cos(t1-t2)) = sqrt(89)."
+      }
+    },
+    "unlim-M04-q052": {
+      "conceptSummary": "$PQ = \\sqrt{r_1^2 + r_2^2 - 2r_1 r_2\\cos(\\theta_1-\\theta_2)}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute the included polar angle",
+          "bodyLatex": "$|\\theta_2 - \\theta_1| = \\frac{\\pi}{3}$, so $\\cos(\\theta_1-\\theta_2) = \\frac{1}{2}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Apply the polar distance formula",
+          "bodyLatex": "$PQ = \\sqrt{4^2 + 8^2 - 2\\cdot4\\cdot8\\cdot\\frac{1}{2}} = \\sqrt{48} = 4 \\cdot \\sqrt{3}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: sqrt(r1^2+r2^2-2*r1*r2*cos(t1-t2)) = 4*sqrt(3)."
+      }
+    },
+    "unlim-M04-q057": {
+      "conceptSummary": "Multiplying $r=g\\cos\\theta+f\\sin\\theta$ by $r$ gives $x^2+y^2-gx-fy=0$, with centre $(g/2,f/2)$ and radius $\\frac{1}{2}\\sqrt{g^2+f^2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Convert to Cartesian form",
+          "bodyLatex": "$r^2 = gx + fy \\iff x^2 + y^2 - (-8)x - (-15)y = 0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Read off the radius",
+          "bodyLatex": "$R = \\dfrac{1}{2}\\sqrt{(-8)^2 + (-15)^2} = \\dfrac{\\sqrt{289}}{2} = \\frac{17}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: sqrt(g^2+f^2)/2 = 17/2."
+      }
+    },
+    "unlim-M04-q058": {
+      "conceptSummary": "Multiplying $r=g\\cos\\theta+f\\sin\\theta$ by $r$ gives $x^2+y^2-gx-fy=0$, with centre $(g/2,f/2)$ and radius $\\frac{1}{2}\\sqrt{g^2+f^2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Convert to Cartesian form",
+          "bodyLatex": "$r^2 = gx + fy \\iff x^2 + y^2 - (-4)x - 3y = 0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Read off the radius",
+          "bodyLatex": "$R = \\dfrac{1}{2}\\sqrt{(-4)^2 + 3^2} = \\dfrac{\\sqrt{25}}{2} = \\frac{5}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: sqrt(g^2+f^2)/2 = 5/2."
+      }
+    },
+    "unlim-M04-q059": {
+      "conceptSummary": "Multiplying $r=g\\cos\\theta+f\\sin\\theta$ by $r$ gives $x^2+y^2-gx-fy=0$, with centre $(g/2,f/2)$ and radius $\\frac{1}{2}\\sqrt{g^2+f^2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Convert to Cartesian form",
+          "bodyLatex": "$r^2 = gx + fy \\iff x^2 + y^2 - (-24)x - (-7)y = 0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Read off the radius",
+          "bodyLatex": "$R = \\dfrac{1}{2}\\sqrt{(-24)^2 + (-7)^2} = \\dfrac{\\sqrt{625}}{2} = \\frac{25}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: sqrt(g^2+f^2)/2 = 25/2."
+      }
+    },
+    "unlim-M04-q060": {
+      "conceptSummary": "Multiplying $r=g\\cos\\theta+f\\sin\\theta$ by $r$ gives $x^2+y^2-gx-fy=0$, with centre $(g/2,f/2)$ and radius $\\frac{1}{2}\\sqrt{g^2+f^2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Convert to Cartesian form",
+          "bodyLatex": "$r^2 = gx + fy \\iff x^2 + y^2 - 20x - 21y = 0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Read off the radius",
+          "bodyLatex": "$R = \\dfrac{1}{2}\\sqrt{20^2 + 21^2} = \\dfrac{\\sqrt{841}}{2} = \\frac{29}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: sqrt(g^2+f^2)/2 = 29/2."
+      }
+    },
+    "unlim-M04-q061": {
+      "conceptSummary": "Standard polar conic $\\dfrac{l}{r}=1-e\\cos\\theta$: divide through by $A$ to get $l=\\dfrac{1}{A}$ and $e=\\dfrac{B}{A}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Normalise the constant term to 1",
+          "bodyLatex": "Dividing both sides by $3$ gives $\\dfrac{1/3}{r} = 1 - \\dfrac{5}{3}\\cos\\theta$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Identify the eccentricity",
+          "bodyLatex": "Comparing with $\\dfrac{l}{r} = 1 - e\\cos\\theta$, the eccentricity is $e = \\dfrac{5}{3} = \\frac{5}{3}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: e = B/A = 5/3."
+      }
+    },
+    "unlim-M04-q062": {
+      "conceptSummary": "Standard polar conic $\\dfrac{l}{r}=1-e\\cos\\theta$: divide through by $A$ to get $l=\\dfrac{1}{A}$ and $e=\\dfrac{B}{A}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Normalise the constant term to 1",
+          "bodyLatex": "Dividing both sides by $4$ gives $\\dfrac{1/4}{r} = 1 - \\dfrac{7}{4}\\cos\\theta$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Identify the eccentricity",
+          "bodyLatex": "Comparing with $\\dfrac{l}{r} = 1 - e\\cos\\theta$, the eccentricity is $e = \\dfrac{7}{4} = \\frac{7}{4}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: e = B/A = 7/4."
+      }
+    },
+    "unlim-M04-q063": {
+      "conceptSummary": "Standard polar conic $\\dfrac{l}{r}=1-e\\cos\\theta$: divide through by $A$ to get $l=\\dfrac{1}{A}$ and $e=\\dfrac{B}{A}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Normalise the constant term to 1",
+          "bodyLatex": "Dividing both sides by $5$ gives $\\dfrac{1/5}{r} = 1 - \\dfrac{8}{5}\\cos\\theta$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Identify the eccentricity",
+          "bodyLatex": "Comparing with $\\dfrac{l}{r} = 1 - e\\cos\\theta$, the eccentricity is $e = \\dfrac{8}{5} = \\frac{8}{5}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: e = B/A = 8/5."
+      }
+    },
+    "unlim-M04-q064": {
+      "conceptSummary": "Standard polar conic $\\dfrac{l}{r}=1-e\\cos\\theta$: divide through by $A$ to get $l=\\dfrac{1}{A}$ and $e=\\dfrac{B}{A}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Normalise the constant term to 1",
+          "bodyLatex": "Dividing both sides by $6$ gives $\\dfrac{1/6}{r} = 1 - \\dfrac{5}{6}\\cos\\theta$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Identify the eccentricity",
+          "bodyLatex": "Comparing with $\\dfrac{l}{r} = 1 - e\\cos\\theta$, the eccentricity is $e = \\dfrac{5}{6} = \\frac{5}{6}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: e = B/A = 5/6."
+      }
+    },
+    "unlim-M04-q065": {
+      "conceptSummary": "For $r(\\theta)=\\dfrac{L}{A-B\\cos\\theta}$ with $A>B>0$, $r$ is minimum when $A-B\\cos\\theta$ is maximum ($\\cos\\theta=-1$).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Maximise the denominator",
+          "bodyLatex": "Since $\\cos\\theta\\in[-1,1]$ and $B=4>0$, the maximum of $11-4\\cos\\theta$ occurs at $\\cos\\theta=-1$ and equals $11+4=15$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate the minimum radius vector",
+          "bodyLatex": "$r_{\\min} = \\dfrac{30}{11+4} = \\dfrac{30}{15} = 2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: r_min = L/(A+B) = 2."
+      }
+    },
+    "unlim-M04-q066": {
+      "conceptSummary": "For $r(\\theta)=\\dfrac{L}{A-B\\cos\\theta}$ with $A>B>0$, $r$ is minimum when $A-B\\cos\\theta$ is maximum ($\\cos\\theta=-1$).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Maximise the denominator",
+          "bodyLatex": "Since $\\cos\\theta\\in[-1,1]$ and $B=1>0$, the maximum of $6-1\\cos\\theta$ occurs at $\\cos\\theta=-1$ and equals $6+1=7$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate the minimum radius vector",
+          "bodyLatex": "$r_{\\min} = \\dfrac{21}{6+1} = \\dfrac{21}{7} = 3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: r_min = L/(A+B) = 3."
+      }
+    },
+    "unlim-M04-q067": {
+      "conceptSummary": "For $r(\\theta)=\\dfrac{L}{A-B\\cos\\theta}$ with $A>B>0$, $r$ is minimum when $A-B\\cos\\theta$ is maximum ($\\cos\\theta=-1$).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Maximise the denominator",
+          "bodyLatex": "Since $\\cos\\theta\\in[-1,1]$ and $B=4>0$, the maximum of $11-4\\cos\\theta$ occurs at $\\cos\\theta=-1$ and equals $11+4=15$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate the minimum radius vector",
+          "bodyLatex": "$r_{\\min} = \\dfrac{18}{11+4} = \\dfrac{18}{15} = \\frac{6}{5}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: r_min = L/(A+B) = 6/5."
+      }
+    },
+    "unlim-M04-q068": {
+      "conceptSummary": "For $r(\\theta)=\\dfrac{L}{A-B\\cos\\theta}$ with $A>B>0$, $r$ is minimum when $A-B\\cos\\theta$ is maximum ($\\cos\\theta=-1$).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Maximise the denominator",
+          "bodyLatex": "Since $\\cos\\theta\\in[-1,1]$ and $B=3>0$, the maximum of $7-3\\cos\\theta$ occurs at $\\cos\\theta=-1$ and equals $7+3=10$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate the minimum radius vector",
+          "bodyLatex": "$r_{\\min} = \\dfrac{15}{7+3} = \\dfrac{15}{10} = \\frac{3}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: r_min = L/(A+B) = 3/2."
+      }
+    },
+    "unlim-M04-q073": {
+      "conceptSummary": "Internal division in ratio $m:n$: $P=\\left(\\dfrac{mx_2+nx_1}{m+n},\\dfrac{my_2+ny_1}{m+n}\\right)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute each coordinate of P",
+          "bodyLatex": "$x_P = \\dfrac{1\\cdot8+3\\cdot1}{1+3} = \\frac{11}{4}$ and $y_P = \\dfrac{1\\cdot1+3\\cdot5}{1+3} = 4$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Sum the coordinates",
+          "bodyLatex": "$x_P + y_P = \\frac{11}{4} + 4 = \\frac{27}{4}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (m*(x2+y2)+n*(x1+y1))/(m+n) = 27/4."
+      }
+    },
+    "unlim-M04-q074": {
+      "conceptSummary": "Internal division in ratio $m:n$: $P=\\left(\\dfrac{mx_2+nx_1}{m+n},\\dfrac{my_2+ny_1}{m+n}\\right)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute each coordinate of P",
+          "bodyLatex": "$x_P = \\dfrac{2\\cdot5+5\\cdot2}{2+5} = \\frac{20}{7}$ and $y_P = \\dfrac{2\\cdot(-2)+5\\cdot5}{2+5} = 3$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Sum the coordinates",
+          "bodyLatex": "$x_P + y_P = \\frac{20}{7} + 3 = \\frac{41}{7}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (m*(x2+y2)+n*(x1+y1))/(m+n) = 41/7."
+      }
+    },
+    "unlim-M04-q075": {
+      "conceptSummary": "Internal division in ratio $m:n$: $P=\\left(\\dfrac{mx_2+nx_1}{m+n},\\dfrac{my_2+ny_1}{m+n}\\right)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute each coordinate of P",
+          "bodyLatex": "$x_P = \\dfrac{2\\cdot7+5\\cdot1}{2+5} = \\frac{19}{7}$ and $y_P = \\dfrac{2\\cdot1+5\\cdot5}{2+5} = \\frac{27}{7}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Sum the coordinates",
+          "bodyLatex": "$x_P + y_P = \\frac{19}{7} + \\frac{27}{7} = \\frac{46}{7}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (m*(x2+y2)+n*(x1+y1))/(m+n) = 46/7."
+      }
+    },
+    "unlim-M04-q076": {
+      "conceptSummary": "Internal division in ratio $m:n$: $P=\\left(\\dfrac{mx_2+nx_1}{m+n},\\dfrac{my_2+ny_1}{m+n}\\right)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute each coordinate of P",
+          "bodyLatex": "$x_P = \\dfrac{3\\cdot7+2\\cdot(-1)}{3+2} = \\frac{19}{5}$ and $y_P = \\dfrac{3\\cdot3+2\\cdot5}{3+2} = \\frac{19}{5}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Sum the coordinates",
+          "bodyLatex": "$x_P + y_P = \\frac{19}{5} + \\frac{19}{5} = \\frac{38}{5}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (m*(x2+y2)+n*(x1+y1))/(m+n) = 38/5."
+      }
+    },
+    "unlim-M04-q077": {
+      "conceptSummary": "Three points are collinear iff $\\dfrac{y_2-y_1}{x_2-x_1}=\\dfrac{k-y_1}{x_3-x_1}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Equate the slopes of AB and AC",
+          "bodyLatex": "$\\dfrac{1-(-2)}{4-(-1)} = \\dfrac{k-(-2)}{-4-(-1)}$, so $\\dfrac{3}{5} = \\dfrac{k-(-2)}{-3}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve for k",
+          "bodyLatex": "$k = -2 + \\dfrac{3\\cdot(-3)}{5} = - \\frac{19}{5}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: y1 + (y2-y1)*(x3-x1)/(x2-x1) = -19/5."
+      }
+    },
+    "unlim-M04-q078": {
+      "conceptSummary": "Three points are collinear iff $\\dfrac{y_2-y_1}{x_2-x_1}=\\dfrac{k-y_1}{x_3-x_1}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Equate the slopes of AB and AC",
+          "bodyLatex": "$\\dfrac{-4-(-2)}{7-2} = \\dfrac{k-(-2)}{5-2}$, so $\\dfrac{-2}{5} = \\dfrac{k-(-2)}{3}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve for k",
+          "bodyLatex": "$k = -2 + \\dfrac{-2\\cdot3}{5} = - \\frac{16}{5}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: y1 + (y2-y1)*(x3-x1)/(x2-x1) = -16/5."
+      }
+    },
+    "unlim-M04-q079": {
+      "conceptSummary": "Three points are collinear iff $\\dfrac{y_2-y_1}{x_2-x_1}=\\dfrac{k-y_1}{x_3-x_1}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Equate the slopes of AB and AC",
+          "bodyLatex": "$\\dfrac{0-3}{-1-(-3)} = \\dfrac{k-3}{5-(-3)}$, so $\\dfrac{-3}{2} = \\dfrac{k-3}{8}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve for k",
+          "bodyLatex": "$k = 3 + \\dfrac{-3\\cdot8}{2} = -9$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: y1 + (y2-y1)*(x3-x1)/(x2-x1) = -9."
+      }
+    },
+    "unlim-M04-q080": {
+      "conceptSummary": "Three points are collinear iff $\\dfrac{y_2-y_1}{x_2-x_1}=\\dfrac{k-y_1}{x_3-x_1}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Equate the slopes of AB and AC",
+          "bodyLatex": "$\\dfrac{3-(-2)}{1-(-3)} = \\dfrac{k-(-2)}{5-(-3)}$, so $\\dfrac{5}{4} = \\dfrac{k-(-2)}{8}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve for k",
+          "bodyLatex": "$k = -2 + \\dfrac{5\\cdot8}{4} = 8$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: y1 + (y2-y1)*(x3-x1)/(x2-x1) = 8."
+      }
+    },
+    "unlim-M04-q081": {
+      "conceptSummary": "Shoelace area: $\\Delta=\\frac{1}{2}|x_1(y_2-y_3)+x_2(y_3-y_1)+x_3(y_1-y_2)|$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Locate vertex C on y = mx + c",
+          "bodyLatex": "At $x_3=3$, $y_3 = 2\\cdot3+2 = 8$, so $C=(3,8)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Apply the shoelace determinant",
+          "bodyLatex": "$\\Delta = \\dfrac{1}{2}\\left|(-2)(-2-8) + 3(8-2) + 3(2-(-2))\\right| = \\dfrac{50}{2} = 25$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: |x1(y2-y3)+x2(y3-y1)+x3(y1-y2)|/2 = 25."
+      }
+    },
+    "unlim-M04-q082": {
+      "conceptSummary": "Shoelace area: $\\Delta=\\frac{1}{2}|x_1(y_2-y_3)+x_2(y_3-y_1)+x_3(y_1-y_2)|$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Locate vertex C on y = mx + c",
+          "bodyLatex": "At $x_3=4$, $y_3 = 3\\cdot4+1 = 13$, so $C=(4,13)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Apply the shoelace determinant",
+          "bodyLatex": "$\\Delta = \\dfrac{1}{2}\\left|(-2)(2-13) + 6(13-(-1)) + 4((-1)-2)\\right| = \\dfrac{94}{2} = 47$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: |x1(y2-y3)+x2(y3-y1)+x3(y1-y2)|/2 = 47."
+      }
+    },
+    "unlim-M04-q083": {
+      "conceptSummary": "Shoelace area: $\\Delta=\\frac{1}{2}|x_1(y_2-y_3)+x_2(y_3-y_1)+x_3(y_1-y_2)|$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Locate vertex C on y = mx + c",
+          "bodyLatex": "At $x_3=2$, $y_3 = 3\\cdot2+2 = 8$, so $C=(2,8)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Apply the shoelace determinant",
+          "bodyLatex": "$\\Delta = \\dfrac{1}{2}\\left|2(4-8) + 5(8-(-1)) + 2((-1)-4)\\right| = \\dfrac{27}{2} = \\frac{27}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: |x1(y2-y3)+x2(y3-y1)+x3(y1-y2)|/2 = 27/2."
+      }
+    },
+    "unlim-M04-q084": {
+      "conceptSummary": "Shoelace area: $\\Delta=\\frac{1}{2}|x_1(y_2-y_3)+x_2(y_3-y_1)+x_3(y_1-y_2)|$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Locate vertex C on y = mx + c",
+          "bodyLatex": "At $x_3=3$, $y_3 = 2\\cdot3+2 = 8$, so $C=(3,8)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Apply the shoelace determinant",
+          "bodyLatex": "$\\Delta = \\dfrac{1}{2}\\left|(-1)(4-8) + 4(8-1) + 3(1-4)\\right| = \\dfrac{23}{2} = \\frac{23}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: |x1(y2-y3)+x2(y3-y1)+x3(y1-y2)|/2 = 23/2."
+      }
+    },
+    "unlim-M04-q089": {
+      "conceptSummary": "For $p_1 x+q_1 y+c_1=0$ and $p_2 x+q_2 y+c_2=0$, $\\tan\\theta=\\dfrac{|p_1 q_2 - p_2 q_1|}{|p_1 p_2 + q_1 q_2|}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Evaluate cross and dot expressions",
+          "bodyLatex": "$|p_1 q_2 - p_2 q_1| = |2\\cdot4 - 3\\cdot2| = 2$ and $|p_1 p_2 + q_1 q_2| = |2\\cdot3 + 2\\cdot4| = 14$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Form the tangent ratio",
+          "bodyLatex": "$\\tan\\theta = \\dfrac{2}{14} = \\frac{1}{7}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: |p1*q2-p2*q1|/|p1*p2+q1*q2| = 1/7."
+      }
+    },
+    "unlim-M04-q090": {
+      "conceptSummary": "For $p_1 x+q_1 y+c_1=0$ and $p_2 x+q_2 y+c_2=0$, $\\tan\\theta=\\dfrac{|p_1 q_2 - p_2 q_1|}{|p_1 p_2 + q_1 q_2|}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Evaluate cross and dot expressions",
+          "bodyLatex": "$|p_1 q_2 - p_2 q_1| = |1\\cdot4 - 2\\cdot(-1)| = 6$ and $|p_1 p_2 + q_1 q_2| = |1\\cdot2 + (-1)\\cdot4| = 2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Form the tangent ratio",
+          "bodyLatex": "$\\tan\\theta = \\dfrac{6}{2} = 3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: |p1*q2-p2*q1|/|p1*p2+q1*q2| = 3."
+      }
+    },
+    "unlim-M04-q091": {
+      "conceptSummary": "For $p_1 x+q_1 y+c_1=0$ and $p_2 x+q_2 y+c_2=0$, $\\tan\\theta=\\dfrac{|p_1 q_2 - p_2 q_1|}{|p_1 p_2 + q_1 q_2|}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Evaluate cross and dot expressions",
+          "bodyLatex": "$|p_1 q_2 - p_2 q_1| = |5\\cdot1 - 4\\cdot2| = 3$ and $|p_1 p_2 + q_1 q_2| = |5\\cdot4 + 2\\cdot1| = 22$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Form the tangent ratio",
+          "bodyLatex": "$\\tan\\theta = \\dfrac{3}{22} = \\frac{3}{22}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: |p1*q2-p2*q1|/|p1*p2+q1*q2| = 3/22."
+      }
+    },
+    "unlim-M04-q092": {
+      "conceptSummary": "For $p_1 x+q_1 y+c_1=0$ and $p_2 x+q_2 y+c_2=0$, $\\tan\\theta=\\dfrac{|p_1 q_2 - p_2 q_1|}{|p_1 p_2 + q_1 q_2|}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Evaluate cross and dot expressions",
+          "bodyLatex": "$|p_1 q_2 - p_2 q_1| = |2\\cdot(-2) - 1\\cdot(-2)| = 2$ and $|p_1 p_2 + q_1 q_2| = |2\\cdot1 + (-2)\\cdot(-2)| = 6$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Form the tangent ratio",
+          "bodyLatex": "$\\tan\\theta = \\dfrac{2}{6} = \\frac{1}{3}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: |p1*q2-p2*q1|/|p1*p2+q1*q2| = 1/3."
+      }
+    },
+    "unlim-M04-q093": {
+      "conceptSummary": "Any point $(x_0,0)$ on the perpendicular bisector satisfies $PA^2 = PB^2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Equate squared distances to A and B",
+          "bodyLatex": "$(x_0 - (-1))^2 + 1^2 = (x_0 - 4)^2 + (-1)^2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve for the x-intercept",
+          "bodyLatex": "$2(4-(-1))x_0 = (16-1) + (1-1) = 15$, hence $x_0 = \\frac{3}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (x2^2-x1^2+y2^2-y1^2)/(2*(x2-x1)) = 3/2."
+      }
+    },
+    "unlim-M04-q094": {
+      "conceptSummary": "Any point $(x_0,0)$ on the perpendicular bisector satisfies $PA^2 = PB^2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Equate squared distances to A and B",
+          "bodyLatex": "$(x_0 - 2)^2 + 1^2 = (x_0 - 5)^2 + 4^2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve for the x-intercept",
+          "bodyLatex": "$2(5-2)x_0 = (25-4) + (16-1) = 36$, hence $x_0 = 6$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (x2^2-x1^2+y2^2-y1^2)/(2*(x2-x1)) = 6."
+      }
+    },
+    "unlim-M04-q095": {
+      "conceptSummary": "Any point $(x_0,0)$ on the perpendicular bisector satisfies $PA^2 = PB^2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Equate squared distances to A and B",
+          "bodyLatex": "$(x_0 - (-2))^2 + 3^2 = (x_0 - 6)^2 + 2^2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve for the x-intercept",
+          "bodyLatex": "$2(6-(-2))x_0 = (36-4) + (4-9) = 27$, hence $x_0 = \\frac{27}{16}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (x2^2-x1^2+y2^2-y1^2)/(2*(x2-x1)) = 27/16."
+      }
+    },
+    "unlim-M04-q096": {
+      "conceptSummary": "Any point $(x_0,0)$ on the perpendicular bisector satisfies $PA^2 = PB^2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Equate squared distances to A and B",
+          "bodyLatex": "$(x_0 - (-3))^2 + 3^2 = (x_0 - 4)^2 + 6^2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve for the x-intercept",
+          "bodyLatex": "$2(4-(-3))x_0 = (16-9) + (36-9) = 34$, hence $x_0 = \\frac{17}{7}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (x2^2-x1^2+y2^2-y1^2)/(2*(x2-x1)) = 17/7."
+      }
+    },
+    "unlim-M04-q097": {
+      "conceptSummary": "Rotating a line of slope $m=\\tan\\phi$ anticlockwise by $\\alpha$ gives new slope $\\tan(\\phi+\\alpha)=\\dfrac{m+\\tan\\alpha}{1-m\\tan\\alpha}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Evaluate tan(alpha)",
+          "bodyLatex": "$\\tan\\left(\\frac{\\pi}{3}\\right) = \\sqrt{3}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Apply the tangent addition formula",
+          "bodyLatex": "$m' = \\dfrac{\\frac{3}{4} + \\sqrt{3}}{1 - \\frac{3}{4}\\cdot\\sqrt{3}} = - \\frac{48}{11} - \\frac{25 \\cdot \\sqrt{3}}{11}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (m + tan(alpha))/(1 - m*tan(alpha)) = -48/11 - 25*sqrt(3)/11."
+      }
+    },
+    "unlim-M04-q098": {
+      "conceptSummary": "Rotating a line of slope $m=\\tan\\phi$ anticlockwise by $\\alpha$ gives new slope $\\tan(\\phi+\\alpha)=\\dfrac{m+\\tan\\alpha}{1-m\\tan\\alpha}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Evaluate tan(alpha)",
+          "bodyLatex": "$\\tan\\left(\\frac{\\pi}{4}\\right) = 1$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Apply the tangent addition formula",
+          "bodyLatex": "$m' = \\dfrac{-2 + 1}{1 - (-2)\\cdot1} = - \\frac{1}{3}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (m + tan(alpha))/(1 - m*tan(alpha)) = -1/3."
+      }
+    },
+    "unlim-M04-q099": {
+      "conceptSummary": "Rotating a line of slope $m=\\tan\\phi$ anticlockwise by $\\alpha$ gives new slope $\\tan(\\phi+\\alpha)=\\dfrac{m+\\tan\\alpha}{1-m\\tan\\alpha}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Evaluate tan(alpha)",
+          "bodyLatex": "$\\tan\\left(\\frac{\\pi}{6}\\right) = \\frac{\\sqrt{3}}{3}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Apply the tangent addition formula",
+          "bodyLatex": "$m' = \\dfrac{-2 + \\frac{\\sqrt{3}}{3}}{1 - (-2)\\cdot\\frac{\\sqrt{3}}{3}} = 8 - 5 \\cdot \\sqrt{3}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (m + tan(alpha))/(1 - m*tan(alpha)) = 8 - 5*sqrt(3)."
+      }
+    },
+    "unlim-M04-q100": {
+      "conceptSummary": "Rotating a line of slope $m=\\tan\\phi$ anticlockwise by $\\alpha$ gives new slope $\\tan(\\phi+\\alpha)=\\dfrac{m+\\tan\\alpha}{1-m\\tan\\alpha}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Evaluate tan(alpha)",
+          "bodyLatex": "$\\tan\\left(\\frac{\\pi}{12}\\right) = 2 - \\sqrt{3}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Apply the tangent addition formula",
+          "bodyLatex": "$m' = \\dfrac{2 + 2 - \\sqrt{3}}{1 - 2\\cdot2 - \\sqrt{3}} = 2 + \\frac{5 \\cdot \\sqrt{3}}{3}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (m + tan(alpha))/(1 - m*tan(alpha)) = 2 + 5*sqrt(3)/3."
+      }
+    },
+    "unlim-M04-q101": {
+      "conceptSummary": "$d = \\dfrac{|px_0 + qy_0 + c|}{\\sqrt{p^2 + q^2}}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Evaluate numerator and normaliser",
+          "bodyLatex": "$|px_0+qy_0+c| = |9\\cdot3 + (-12)\\cdot1 + 11| = 26$ and $\\sqrt{9^2+(-12)^2} = 15$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Divide to obtain the distance",
+          "bodyLatex": "$d = \\dfrac{26}{15} = \\frac{26}{15}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: |p*x0+q*y0+c|/sqrt(p^2+q^2) = 26/15."
+      }
+    },
+    "unlim-M04-q102": {
+      "conceptSummary": "$d = \\dfrac{|px_0 + qy_0 + c|}{\\sqrt{p^2 + q^2}}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Evaluate numerator and normaliser",
+          "bodyLatex": "$|px_0+qy_0+c| = |12\\cdot(-3) + 16\\cdot5 + 2| = 46$ and $\\sqrt{12^2+16^2} = 20$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Divide to obtain the distance",
+          "bodyLatex": "$d = \\dfrac{46}{20} = \\frac{23}{10}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: |p*x0+q*y0+c|/sqrt(p^2+q^2) = 23/10."
+      }
+    },
+    "unlim-M04-q103": {
+      "conceptSummary": "$d = \\dfrac{|px_0 + qy_0 + c|}{\\sqrt{p^2 + q^2}}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Evaluate numerator and normaliser",
+          "bodyLatex": "$|px_0+qy_0+c| = |24\\cdot2 + 7\\cdot(-4) + (-5)| = 15$ and $\\sqrt{24^2+7^2} = 25$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Divide to obtain the distance",
+          "bodyLatex": "$d = \\dfrac{15}{25} = \\frac{3}{5}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: |p*x0+q*y0+c|/sqrt(p^2+q^2) = 3/5."
+      }
+    },
+    "unlim-M04-q104": {
+      "conceptSummary": "$d = \\dfrac{|px_0 + qy_0 + c|}{\\sqrt{p^2 + q^2}}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Evaluate numerator and normaliser",
+          "bodyLatex": "$|px_0+qy_0+c| = |8\\cdot3 + 6\\cdot5 + (-5)| = 49$ and $\\sqrt{8^2+6^2} = 10$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Divide to obtain the distance",
+          "bodyLatex": "$d = \\dfrac{49}{10} = \\frac{49}{10}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: |p*x0+q*y0+c|/sqrt(p^2+q^2) = 49/10."
+      }
+    },
+    "unlim-M04-q105": {
+      "conceptSummary": "Parallelism fixes $k=p_2/p_1$ and $\\lambda=k q_1$; dividing the second line by $k$ gives $d=\\dfrac{|c_1 - c_2/k|}{\\sqrt{p_1^2+q_1^2}}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Use parallelism to normalise the second line",
+          "bodyLatex": "Scale ratio $k = \\dfrac{p_2}{p_1} = \\dfrac{24}{12} = 2$ gives $\\lambda=10$; dividing by $2$ yields $12x + 5y + \\frac{17}{2} = 0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Compute the perpendicular separation",
+          "bodyLatex": "$d = \\dfrac{\\left|-3 - \\frac{17}{2}\\right|}{\\sqrt{12^2+5^2}} = \\dfrac{\\frac{23}{2}}{13} = \\frac{23}{26}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: |c1 - c2*p1/p2|/sqrt(p1^2+q1^2) = 23/26."
+      }
+    },
+    "unlim-M04-q106": {
+      "conceptSummary": "Parallelism fixes $k=p_2/p_1$ and $\\lambda=k q_1$; dividing the second line by $k$ gives $d=\\dfrac{|c_1 - c_2/k|}{\\sqrt{p_1^2+q_1^2}}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Use parallelism to normalise the second line",
+          "bodyLatex": "Scale ratio $k = \\dfrac{p_2}{p_1} = \\dfrac{10}{5} = 2$ gives $\\lambda=24$; dividing by $2$ yields $5x + 12y + (- \\frac{11}{2}) = 0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Compute the perpendicular separation",
+          "bodyLatex": "$d = \\dfrac{\\left|9 - (- \\frac{11}{2})\\right|}{\\sqrt{5^2+12^2}} = \\dfrac{\\frac{29}{2}}{13} = \\frac{29}{26}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: |c1 - c2*p1/p2|/sqrt(p1^2+q1^2) = 29/26."
+      }
+    },
+    "unlim-M04-q107": {
+      "conceptSummary": "Parallelism fixes $k=p_2/p_1$ and $\\lambda=k q_1$; dividing the second line by $k$ gives $d=\\dfrac{|c_1 - c_2/k|}{\\sqrt{p_1^2+q_1^2}}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Use parallelism to normalise the second line",
+          "bodyLatex": "Scale ratio $k = \\dfrac{p_2}{p_1} = \\dfrac{45}{15} = 3$ gives $\\lambda=-24$; dividing by $3$ yields $15x + (-8)y + \\frac{17}{3} = 0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Compute the perpendicular separation",
+          "bodyLatex": "$d = \\dfrac{\\left|4 - \\frac{17}{3}\\right|}{\\sqrt{15^2+(-8)^2}} = \\dfrac{\\frac{5}{3}}{17} = \\frac{5}{51}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: |c1 - c2*p1/p2|/sqrt(p1^2+q1^2) = 5/51."
+      }
+    },
+    "unlim-M04-q108": {
+      "conceptSummary": "Parallelism fixes $k=p_2/p_1$ and $\\lambda=k q_1$; dividing the second line by $k$ gives $d=\\dfrac{|c_1 - c_2/k|}{\\sqrt{p_1^2+q_1^2}}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Use parallelism to normalise the second line",
+          "bodyLatex": "Scale ratio $k = \\dfrac{p_2}{p_1} = \\dfrac{32}{8} = 4$ gives $\\lambda=24$; dividing by $4$ yields $8x + 6y + \\frac{13}{4} = 0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Compute the perpendicular separation",
+          "bodyLatex": "$d = \\dfrac{\\left|-3 - \\frac{13}{4}\\right|}{\\sqrt{8^2+6^2}} = \\dfrac{\\frac{25}{4}}{10} = \\frac{5}{8}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: |c1 - c2*p1/p2|/sqrt(p1^2+q1^2) = 5/8."
+      }
+    },
+    "unlim-M04-q157": {
+      "conceptSummary": "Divide by $k$ first: $x^2+y^2+\\frac{D}{k}x+\\frac{E}{k}y+\\frac{F}{k}=0$ has radius $\\sqrt{\\left(\\frac{D}{2k}\\right)^2+\\left(\\frac{E}{2k}\\right)^2-\\frac{F}{k}}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Divide through by k",
+          "bodyLatex": "Dividing by $2$ gives $g=\\dfrac{4}{4}=1$, $f=\\dfrac{8}{4}=2$ and $c=\\dfrac{-152}{2}=-76$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Compute the radius",
+          "bodyLatex": "$R = \\sqrt{1^2 + 2^2 - (-76)} = 9$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: sqrt(D^2+E^2-4*k*F)/(2*k) = 9."
+      }
+    },
+    "unlim-M04-q158": {
+      "conceptSummary": "Divide by $k$ first: $x^2+y^2+\\frac{D}{k}x+\\frac{E}{k}y+\\frac{F}{k}=0$ has radius $\\sqrt{\\left(\\frac{D}{2k}\\right)^2+\\left(\\frac{E}{2k}\\right)^2-\\frac{F}{k}}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Divide through by k",
+          "bodyLatex": "Dividing by $2$ gives $g=\\dfrac{-4}{4}=-1$, $f=\\dfrac{-4}{4}=-1$ and $c=\\dfrac{-14}{2}=-7$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Compute the radius",
+          "bodyLatex": "$R = \\sqrt{(-1)^2 + (-1)^2 - (-7)} = 3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: sqrt(D^2+E^2-4*k*F)/(2*k) = 3."
+      }
+    },
+    "unlim-M04-q159": {
+      "conceptSummary": "Divide by $k$ first: $x^2+y^2+\\frac{D}{k}x+\\frac{E}{k}y+\\frac{F}{k}=0$ has radius $\\sqrt{\\left(\\frac{D}{2k}\\right)^2+\\left(\\frac{E}{2k}\\right)^2-\\frac{F}{k}}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Divide through by k",
+          "bodyLatex": "Dividing by $4$ gives $g=\\dfrac{-24}{8}=-3$, $f=\\dfrac{-16}{8}=-2$ and $c=\\dfrac{16}{4}=4$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Compute the radius",
+          "bodyLatex": "$R = \\sqrt{(-3)^2 + (-2)^2 - 4} = 3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: sqrt(D^2+E^2-4*k*F)/(2*k) = 3."
+      }
+    },
+    "unlim-M04-q160": {
+      "conceptSummary": "Divide by $k$ first: $x^2+y^2+\\frac{D}{k}x+\\frac{E}{k}y+\\frac{F}{k}=0$ has radius $\\sqrt{\\left(\\frac{D}{2k}\\right)^2+\\left(\\frac{E}{2k}\\right)^2-\\frac{F}{k}}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Divide through by k",
+          "bodyLatex": "Dividing by $4$ gives $g=\\dfrac{24}{8}=3$, $f=\\dfrac{24}{8}=3$ and $c=\\dfrac{-124}{4}=-31$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Compute the radius",
+          "bodyLatex": "$R = \\sqrt{3^2 + 3^2 - (-31)} = 7$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: sqrt(D^2+E^2-4*k*F)/(2*k) = 7."
+      }
+    },
+    "unlim-M04-q161": {
+      "conceptSummary": "Axis intercepts of $x^2+y^2+2gx+2fy+c=0$ have lengths $2\\sqrt{g^2-c}$ (on $x$-axis) and $2\\sqrt{f^2-c}$ (on $y$-axis).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute each axis intercept",
+          "bodyLatex": "$L_x = 2\\sqrt{3^2 - 1} = 4 \\cdot \\sqrt{2}$ and $L_y = 2\\sqrt{4^2 - 1} = 2 \\cdot \\sqrt{15}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Sum the two intercept lengths",
+          "bodyLatex": "$L_x + L_y = 4 \\cdot \\sqrt{2} + 2 \\cdot \\sqrt{15} = 4 \\cdot \\sqrt{2} + 2 \\cdot \\sqrt{15}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 2*sqrt(g^2-c) + 2*sqrt(f^2-c) = 4*sqrt(2) + 2*sqrt(15)."
+      }
+    },
+    "unlim-M04-q162": {
+      "conceptSummary": "Axis intercepts of $x^2+y^2+2gx+2fy+c=0$ have lengths $2\\sqrt{g^2-c}$ (on $x$-axis) and $2\\sqrt{f^2-c}$ (on $y$-axis).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute each axis intercept",
+          "bodyLatex": "$L_x = 2\\sqrt{5^2 - (-3)} = 4 \\cdot \\sqrt{7}$ and $L_y = 2\\sqrt{(-3)^2 - (-3)} = 4 \\cdot \\sqrt{3}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Sum the two intercept lengths",
+          "bodyLatex": "$L_x + L_y = 4 \\cdot \\sqrt{7} + 4 \\cdot \\sqrt{3} = 4 \\cdot \\sqrt{3} + 4 \\cdot \\sqrt{7}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 2*sqrt(g^2-c) + 2*sqrt(f^2-c) = 4*sqrt(3) + 4*sqrt(7)."
+      }
+    },
+    "unlim-M04-q163": {
+      "conceptSummary": "Axis intercepts of $x^2+y^2+2gx+2fy+c=0$ have lengths $2\\sqrt{g^2-c}$ (on $x$-axis) and $2\\sqrt{f^2-c}$ (on $y$-axis).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute each axis intercept",
+          "bodyLatex": "$L_x = 2\\sqrt{6^2 - 1} = 2 \\cdot \\sqrt{35}$ and $L_y = 2\\sqrt{(-7)^2 - 1} = 8 \\cdot \\sqrt{3}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Sum the two intercept lengths",
+          "bodyLatex": "$L_x + L_y = 2 \\cdot \\sqrt{35} + 8 \\cdot \\sqrt{3} = 2 \\cdot \\sqrt{35} + 8 \\cdot \\sqrt{3}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 2*sqrt(g^2-c) + 2*sqrt(f^2-c) = 2*sqrt(35) + 8*sqrt(3)."
+      }
+    },
+    "unlim-M04-q164": {
+      "conceptSummary": "Axis intercepts of $x^2+y^2+2gx+2fy+c=0$ have lengths $2\\sqrt{g^2-c}$ (on $x$-axis) and $2\\sqrt{f^2-c}$ (on $y$-axis).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute each axis intercept",
+          "bodyLatex": "$L_x = 2\\sqrt{(-4)^2 - (-3)} = 2 \\cdot \\sqrt{19}$ and $L_y = 2\\sqrt{5^2 - (-3)} = 4 \\cdot \\sqrt{7}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Sum the two intercept lengths",
+          "bodyLatex": "$L_x + L_y = 2 \\cdot \\sqrt{19} + 4 \\cdot \\sqrt{7} = 2 \\cdot \\sqrt{19} + 4 \\cdot \\sqrt{7}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 2*sqrt(g^2-c) + 2*sqrt(f^2-c) = 2*sqrt(19) + 4*sqrt(7)."
+      }
+    },
+    "unlim-M04-q165": {
+      "conceptSummary": "Touching the $x$-axis at $(u,0)$ sets the centre at $(u,\\pm R)$; distance $|u|$ to the $y$-axis and half-chord $v$ give $R=\\sqrt{u^2+v^2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Relate radius, centre abscissa, and half-chord",
+          "bodyLatex": "Perpendicular from centre $(u,\\pm R)$ to the $y$-axis has length $|u|=6$, and half the $y$-intercept is $v=4$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Apply Pythagoras' theorem",
+          "bodyLatex": "$R = \\sqrt{6^2 + 4^2} = \\sqrt{52} = 2 \\cdot \\sqrt{13}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: R = sqrt(u^2 + v^2) = 2*sqrt(13)."
+      }
+    },
+    "unlim-M04-q166": {
+      "conceptSummary": "Touching the $x$-axis at $(u,0)$ sets the centre at $(u,\\pm R)$; distance $|u|$ to the $y$-axis and half-chord $v$ give $R=\\sqrt{u^2+v^2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Relate radius, centre abscissa, and half-chord",
+          "bodyLatex": "Perpendicular from centre $(u,\\pm R)$ to the $y$-axis has length $|u|=4$, and half the $y$-intercept is $v=3$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Apply Pythagoras' theorem",
+          "bodyLatex": "$R = \\sqrt{4^2 + 3^2} = \\sqrt{25} = 5$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: R = sqrt(u^2 + v^2) = 5."
+      }
+    },
+    "unlim-M04-q167": {
+      "conceptSummary": "Touching the $x$-axis at $(u,0)$ sets the centre at $(u,\\pm R)$; distance $|u|$ to the $y$-axis and half-chord $v$ give $R=\\sqrt{u^2+v^2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Relate radius, centre abscissa, and half-chord",
+          "bodyLatex": "Perpendicular from centre $(u,\\pm R)$ to the $y$-axis has length $|u|=4$, and half the $y$-intercept is $v=6$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Apply Pythagoras' theorem",
+          "bodyLatex": "$R = \\sqrt{4^2 + 6^2} = \\sqrt{52} = 2 \\cdot \\sqrt{13}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: R = sqrt(u^2 + v^2) = 2*sqrt(13)."
+      }
+    },
+    "unlim-M04-q168": {
+      "conceptSummary": "Touching the $x$-axis at $(u,0)$ sets the centre at $(u,\\pm R)$; distance $|u|$ to the $y$-axis and half-chord $v$ give $R=\\sqrt{u^2+v^2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Relate radius, centre abscissa, and half-chord",
+          "bodyLatex": "Perpendicular from centre $(u,\\pm R)$ to the $y$-axis has length $|u|=5$, and half the $y$-intercept is $v=4$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Apply Pythagoras' theorem",
+          "bodyLatex": "$R = \\sqrt{5^2 + 4^2} = \\sqrt{41} = \\sqrt{41}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: R = sqrt(u^2 + v^2) = sqrt(41)."
+      }
+    },
+    "unlim-M04-q169": {
+      "conceptSummary": "Diameter form $(x-x_1)(x-x_2)+(y-y_1)(y-y_2)=0$ becomes $x^2+y^2+px+ry+(q+s)=0$, so $R^2=\\dfrac{p^2+r^2}{4}-(q+s)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Write the circle equation from the quadratics",
+          "bodyLatex": "Replacing $(x-x_1)(x-x_2)$ and $(y-y_1)(y-y_2)$ gives $x^2 + y^2 + 3x + 5y + (-5) = 0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate the squared radius",
+          "bodyLatex": "$R^2 = \\left(\\dfrac{3}{2}\\right)^2 + \\left(\\dfrac{5}{2}\\right)^2 - (-5) = \\frac{27}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (p^2+r^2)/4 - (q+s) = 27/2."
+      }
+    },
+    "unlim-M04-q170": {
+      "conceptSummary": "Diameter form $(x-x_1)(x-x_2)+(y-y_1)(y-y_2)=0$ becomes $x^2+y^2+px+ry+(q+s)=0$, so $R^2=\\dfrac{p^2+r^2}{4}-(q+s)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Write the circle equation from the quadratics",
+          "bodyLatex": "Replacing $(x-x_1)(x-x_2)$ and $(y-y_1)(y-y_2)$ gives $x^2 + y^2 + 3x + 2y + (-12) = 0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate the squared radius",
+          "bodyLatex": "$R^2 = \\left(\\dfrac{3}{2}\\right)^2 + \\left(\\dfrac{2}{2}\\right)^2 - (-12) = \\frac{61}{4}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (p^2+r^2)/4 - (q+s) = 61/4."
+      }
+    },
+    "unlim-M04-q171": {
+      "conceptSummary": "Diameter form $(x-x_1)(x-x_2)+(y-y_1)(y-y_2)=0$ becomes $x^2+y^2+px+ry+(q+s)=0$, so $R^2=\\dfrac{p^2+r^2}{4}-(q+s)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Write the circle equation from the quadratics",
+          "bodyLatex": "Replacing $(x-x_1)(x-x_2)$ and $(y-y_1)(y-y_2)$ gives $x^2 + y^2 + 3x + 5y + (-10) = 0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate the squared radius",
+          "bodyLatex": "$R^2 = \\left(\\dfrac{3}{2}\\right)^2 + \\left(\\dfrac{5}{2}\\right)^2 - (-10) = \\frac{37}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (p^2+r^2)/4 - (q+s) = 37/2."
+      }
+    },
+    "unlim-M04-q172": {
+      "conceptSummary": "Diameter form $(x-x_1)(x-x_2)+(y-y_1)(y-y_2)=0$ becomes $x^2+y^2+px+ry+(q+s)=0$, so $R^2=\\dfrac{p^2+r^2}{4}-(q+s)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Write the circle equation from the quadratics",
+          "bodyLatex": "Replacing $(x-x_1)(x-x_2)$ and $(y-y_1)(y-y_2)$ gives $x^2 + y^2 + (-4)x + 2y + (-5) = 0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate the squared radius",
+          "bodyLatex": "$R^2 = \\left(\\dfrac{-4}{2}\\right)^2 + \\left(\\dfrac{2}{2}\\right)^2 - (-5) = 10$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (p^2+r^2)/4 - (q+s) = 10."
+      }
+    },
+    "unlim-M04-q177": {
+      "conceptSummary": "Power-of-a-point theorem: for any secant through external $P(x_1,y_1)$, $PA\\cdot PB = S_1 = x_1^2+y_1^2+2gx_1+2fy_1+c$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Evaluate the power of the external point",
+          "bodyLatex": "$PA\\cdot PB = 3^2 + 3^2 + 2\\cdot3\\cdot3 + 2\\cdot3\\cdot3 + 1 = 55$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: S1 = x1^2+y1^2+2*g*x1+2*f*y1+c = 55."
+      }
+    },
+    "unlim-M04-q178": {
+      "conceptSummary": "Power-of-a-point theorem: for any secant through external $P(x_1,y_1)$, $PA\\cdot PB = S_1 = x_1^2+y_1^2+2gx_1+2fy_1+c$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Evaluate the power of the external point",
+          "bodyLatex": "$PA\\cdot PB = 3^2 + 3^2 + 2\\cdot(-2)\\cdot3 + 2\\cdot2\\cdot3 + 2 = 20$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: S1 = x1^2+y1^2+2*g*x1+2*f*y1+c = 20."
+      }
+    },
+    "unlim-M04-q179": {
+      "conceptSummary": "Power-of-a-point theorem: for any secant through external $P(x_1,y_1)$, $PA\\cdot PB = S_1 = x_1^2+y_1^2+2gx_1+2fy_1+c$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Evaluate the power of the external point",
+          "bodyLatex": "$PA\\cdot PB = 5^2 + 2^2 + 2\\cdot2\\cdot5 + 2\\cdot2\\cdot2 + 1 = 58$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: S1 = x1^2+y1^2+2*g*x1+2*f*y1+c = 58."
+      }
+    },
+    "unlim-M04-q180": {
+      "conceptSummary": "Power-of-a-point theorem: for any secant through external $P(x_1,y_1)$, $PA\\cdot PB = S_1 = x_1^2+y_1^2+2gx_1+2fy_1+c$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Evaluate the power of the external point",
+          "bodyLatex": "$PA\\cdot PB = 6^2 + 4^2 + 2\\cdot(-3)\\cdot6 + 2\\cdot1\\cdot4 + 1 = 25$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: S1 = x1^2+y1^2+2*g*x1+2*f*y1+c = 25."
+      }
+    },
+    "unlim-M04-q181": {
+      "conceptSummary": "The inner circle has $r_{\\text{in}}^2 = h^2+k^2-c$; by Pythagoras' theorem on the concentric radii, tangent length $=\\sqrt{R^2 - (h^2+k^2-c)}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Find the squared radius of the inner circle",
+          "bodyLatex": "$r_{\\text{in}}^2 = 4^2 + (-2)^2 - 16 = 4$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Apply Pythagoras' theorem to the concentric radii",
+          "bodyLatex": "$L = \\sqrt{9 - 4} = \\sqrt{5} = \\sqrt{5}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: sqrt(R^2 - (h^2 + k^2 - c)) = sqrt(5)."
+      }
+    },
+    "unlim-M04-q182": {
+      "conceptSummary": "The inner circle has $r_{\\text{in}}^2 = h^2+k^2-c$; by Pythagoras' theorem on the concentric radii, tangent length $=\\sqrt{R^2 - (h^2+k^2-c)}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Find the squared radius of the inner circle",
+          "bodyLatex": "$r_{\\text{in}}^2 = 1^2 + 2^2 - 0 = 5$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Apply Pythagoras' theorem to the concentric radii",
+          "bodyLatex": "$L = \\sqrt{17 - 5} = \\sqrt{12} = 2 \\cdot \\sqrt{3}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: sqrt(R^2 - (h^2 + k^2 - c)) = 2*sqrt(3)."
+      }
+    },
+    "unlim-M04-q183": {
+      "conceptSummary": "The inner circle has $r_{\\text{in}}^2 = h^2+k^2-c$; by Pythagoras' theorem on the concentric radii, tangent length $=\\sqrt{R^2 - (h^2+k^2-c)}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Find the squared radius of the inner circle",
+          "bodyLatex": "$r_{\\text{in}}^2 = (-3)^2 + (-2)^2 - 10 = 3$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Apply Pythagoras' theorem to the concentric radii",
+          "bodyLatex": "$L = \\sqrt{19 - 3} = \\sqrt{16} = 4$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: sqrt(R^2 - (h^2 + k^2 - c)) = 4."
+      }
+    },
+    "unlim-M04-q184": {
+      "conceptSummary": "The inner circle has $r_{\\text{in}}^2 = h^2+k^2-c$; by Pythagoras' theorem on the concentric radii, tangent length $=\\sqrt{R^2 - (h^2+k^2-c)}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Find the squared radius of the inner circle",
+          "bodyLatex": "$r_{\\text{in}}^2 = (-4)^2 + 4^2 - 27 = 5$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Apply Pythagoras' theorem to the concentric radii",
+          "bodyLatex": "$L = \\sqrt{12 - 5} = \\sqrt{7} = \\sqrt{7}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: sqrt(R^2 - (h^2 + k^2 - c)) = sqrt(7)."
+      }
+    },
+    "unlim-M04-q185": {
+      "conceptSummary": "Perpendicular distance from centre $(h,k)$ to the line is $d=\\dfrac{|ph+qk+c|}{\\sqrt{p^2+q^2}}$, and chord length $=2\\sqrt{R^2-d^2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Distance from centre to the line",
+          "bodyLatex": "$d = \\dfrac{|5\\cdot(-1) + (-12)\\cdot4 + 66|}{\\sqrt{5^2+(-12)^2}} = 1$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Compute the chord length",
+          "bodyLatex": "$\\text{Chord} = 2\\sqrt{8^2 - \\left(1\\right)^2} = 2\\sqrt{63} = 6 \\cdot \\sqrt{7}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 2*sqrt(R^2 - d^2) = 6*sqrt(7)."
+      }
+    },
+    "unlim-M04-q186": {
+      "conceptSummary": "Perpendicular distance from centre $(h,k)$ to the line is $d=\\dfrac{|ph+qk+c|}{\\sqrt{p^2+q^2}}$, and chord length $=2\\sqrt{R^2-d^2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Distance from centre to the line",
+          "bodyLatex": "$d = \\dfrac{|4\\cdot(-2) + 3\\cdot4 + 1|}{\\sqrt{4^2+3^2}} = 1$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Compute the chord length",
+          "bodyLatex": "$\\text{Chord} = 2\\sqrt{8^2 - \\left(1\\right)^2} = 2\\sqrt{63} = 6 \\cdot \\sqrt{7}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 2*sqrt(R^2 - d^2) = 6*sqrt(7)."
+      }
+    },
+    "unlim-M04-q187": {
+      "conceptSummary": "Perpendicular distance from centre $(h,k)$ to the line is $d=\\dfrac{|ph+qk+c|}{\\sqrt{p^2+q^2}}$, and chord length $=2\\sqrt{R^2-d^2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Distance from centre to the line",
+          "bodyLatex": "$d = \\dfrac{|7\\cdot1 + 24\\cdot2 + (-30)|}{\\sqrt{7^2+24^2}} = 1$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Compute the chord length",
+          "bodyLatex": "$\\text{Chord} = 2\\sqrt{6^2 - \\left(1\\right)^2} = 2\\sqrt{35} = 2 \\cdot \\sqrt{35}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 2*sqrt(R^2 - d^2) = 2*sqrt(35)."
+      }
+    },
+    "unlim-M04-q188": {
+      "conceptSummary": "Perpendicular distance from centre $(h,k)$ to the line is $d=\\dfrac{|ph+qk+c|}{\\sqrt{p^2+q^2}}$, and chord length $=2\\sqrt{R^2-d^2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Distance from centre to the line",
+          "bodyLatex": "$d = \\dfrac{|3\\cdot2 + (-4)\\cdot3 + 16|}{\\sqrt{3^2+(-4)^2}} = 2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Compute the chord length",
+          "bodyLatex": "$\\text{Chord} = 2\\sqrt{6^2 - \\left(2\\right)^2} = 2\\sqrt{32} = 8 \\cdot \\sqrt{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 2*sqrt(R^2 - d^2) = 8*sqrt(2)."
+      }
+    },
+    "unlim-M04-q205": {
+      "conceptSummary": "Two circles $x^2+y^2+2g_i x+2f_i y+c_i=0$ are orthogonal iff $2g_1 g_2 + 2f_1 f_2 = c_1 + c_2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the orthogonality condition",
+          "bodyLatex": "$2\\cdot(-2)\\cdot5 + 2\\cdot4\\cdot5 = 4 + k$, i.e. $20 = 4 + k$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve for k",
+          "bodyLatex": "$k = 20 - 4 = 16$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: k = 2*g1*g2 + 2*f1*f2 - c1 = 16."
+      }
+    },
+    "unlim-M04-q206": {
+      "conceptSummary": "Two circles $x^2+y^2+2g_i x+2f_i y+c_i=0$ are orthogonal iff $2g_1 g_2 + 2f_1 f_2 = c_1 + c_2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the orthogonality condition",
+          "bodyLatex": "$2\\cdot(-4)\\cdot3 + 2\\cdot3\\cdot2 = 2 + k$, i.e. $-12 = 2 + k$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve for k",
+          "bodyLatex": "$k = -12 - 2 = -14$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: k = 2*g1*g2 + 2*f1*f2 - c1 = -14."
+      }
+    },
+    "unlim-M04-q207": {
+      "conceptSummary": "Two circles $x^2+y^2+2g_i x+2f_i y+c_i=0$ are orthogonal iff $2g_1 g_2 + 2f_1 f_2 = c_1 + c_2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the orthogonality condition",
+          "bodyLatex": "$2\\cdot(-2)\\cdot(-3) + 2\\cdot2\\cdot5 = 4 + k$, i.e. $32 = 4 + k$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve for k",
+          "bodyLatex": "$k = 32 - 4 = 28$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: k = 2*g1*g2 + 2*f1*f2 - c1 = 28."
+      }
+    },
+    "unlim-M04-q208": {
+      "conceptSummary": "Two circles $x^2+y^2+2g_i x+2f_i y+c_i=0$ are orthogonal iff $2g_1 g_2 + 2f_1 f_2 = c_1 + c_2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the orthogonality condition",
+          "bodyLatex": "$2\\cdot(-4)\\cdot(-1) + 2\\cdot(-4)\\cdot5 = -3 + k$, i.e. $-32 = -3 + k$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve for k",
+          "bodyLatex": "$k = -32 - (-3) = -29$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: k = 2*g1*g2 + 2*f1*f2 - c1 = -29."
+      }
+    },
+    "unlim-M04-q209": {
+      "conceptSummary": "Compare $d=|C_1 C_2|$ with $|r_1-r_2|$ and $r_1+r_2$: $>r_1+r_2\\to 4$, $=r_1+r_2\\to 3$, $(|r_1-r_2|,r_1+r_2)\\to 2$, $=|r_1-r_2|\\to 1$, $<|r_1-r_2|\\to 0$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute centre distance and radius bounds",
+          "bodyLatex": "$d = \\sqrt{(9-1)^2+(4-(-2))^2} = 10$, while $|r_1-r_2|=1$ and $r_1+r_2=13$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Classify the relative position",
+          "bodyLatex": "Comparing $d=10$ against $1$ and $13$ gives exactly $2$ common tangent(s)."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: d=10, r1=6, r2=7 => common tangents = 2."
+      }
+    },
+    "unlim-M04-q210": {
+      "conceptSummary": "Compare $d=|C_1 C_2|$ with $|r_1-r_2|$ and $r_1+r_2$: $>r_1+r_2\\to 4$, $=r_1+r_2\\to 3$, $(|r_1-r_2|,r_1+r_2)\\to 2$, $=|r_1-r_2|\\to 1$, $<|r_1-r_2|\\to 0$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute centre distance and radius bounds",
+          "bodyLatex": "$d = \\sqrt{(3-0)^2+(4-0)^2} = 5$, while $|r_1-r_2|=0$ and $r_1+r_2=2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Classify the relative position",
+          "bodyLatex": "Comparing $d=5$ against $0$ and $2$ gives exactly $4$ common tangent(s)."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: d=5, r1=1, r2=1 => common tangents = 4."
+      }
+    },
+    "unlim-M04-q211": {
+      "conceptSummary": "Compare $d=|C_1 C_2|$ with $|r_1-r_2|$ and $r_1+r_2$: $>r_1+r_2\\to 4$, $=r_1+r_2\\to 3$, $(|r_1-r_2|,r_1+r_2)\\to 2$, $=|r_1-r_2|\\to 1$, $<|r_1-r_2|\\to 0$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute centre distance and radius bounds",
+          "bodyLatex": "$d = \\sqrt{(8-2)^2+(8-0)^2} = 10$, while $|r_1-r_2|=4$ and $r_1+r_2=10$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Classify the relative position",
+          "bodyLatex": "Comparing $d=10$ against $4$ and $10$ gives exactly $3$ common tangent(s)."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: d=10, r1=3, r2=7 => common tangents = 3."
+      }
+    },
+    "unlim-M04-q212": {
+      "conceptSummary": "Compare $d=|C_1 C_2|$ with $|r_1-r_2|$ and $r_1+r_2$: $>r_1+r_2\\to 4$, $=r_1+r_2\\to 3$, $(|r_1-r_2|,r_1+r_2)\\to 2$, $=|r_1-r_2|\\to 1$, $<|r_1-r_2|\\to 0$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute centre distance and radius bounds",
+          "bodyLatex": "$d = \\sqrt{(5-0)^2+(12-0)^2} = 13$, while $|r_1-r_2|=15$ and $r_1+r_2=19$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Classify the relative position",
+          "bodyLatex": "Comparing $d=13$ against $15$ and $19$ gives exactly $0$ common tangent(s)."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: d=13, r1=17, r2=2 => common tangents = 0."
+      }
+    },
+    "unlim-M04-q225": {
+      "conceptSummary": "For external $P(x_0,y_0)$ and circle of centre $C(-g,-f)$ and radius $R$, shortest distance $=|PC|-R$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute |PC| and radius R",
+          "bodyLatex": "$C=(-1,-3)$, $|PC|=\\sqrt{(4-(-1))^2+(9-(-3))^2}=13$, and $R=\\sqrt{1^2+3^2-6}=2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Subtract radius from centre distance",
+          "bodyLatex": "$d_{\\min} = |PC| - R = 13 - 2 = 11$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: sqrt((x0+g)^2+(y0+f)^2) - sqrt(g^2+f^2-c) = 11."
+      }
+    },
+    "unlim-M04-q226": {
+      "conceptSummary": "For external $P(x_0,y_0)$ and circle of centre $C(-g,-f)$ and radius $R$, shortest distance $=|PC|-R$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute |PC| and radius R",
+          "bodyLatex": "$C=(-3,1)$, $|PC|=\\sqrt{(-27-(-3))^2+(8-1)^2}=25$, and $R=\\sqrt{3^2+(-1)^2-(-6)}=4$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Subtract radius from centre distance",
+          "bodyLatex": "$d_{\\min} = |PC| - R = 25 - 4 = 21$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: sqrt((x0+g)^2+(y0+f)^2) - sqrt(g^2+f^2-c) = 21."
+      }
+    },
+    "unlim-M04-q227": {
+      "conceptSummary": "For external $P(x_0,y_0)$ and circle of centre $C(-g,-f)$ and radius $R$, shortest distance $=|PC|-R$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute |PC| and radius R",
+          "bodyLatex": "$C=(3,-3)$, $|PC|=\\sqrt{(-5-3)^2+(-9-(-3))^2}=10$, and $R=\\sqrt{(-3)^2+3^2-14}=2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Subtract radius from centre distance",
+          "bodyLatex": "$d_{\\min} = |PC| - R = 10 - 2 = 8$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: sqrt((x0+g)^2+(y0+f)^2) - sqrt(g^2+f^2-c) = 8."
+      }
+    },
+    "unlim-M04-q228": {
+      "conceptSummary": "For external $P(x_0,y_0)$ and circle of centre $C(-g,-f)$ and radius $R$, shortest distance $=|PC|-R$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute |PC| and radius R",
+          "bodyLatex": "$C=(3,-2)$, $|PC|=\\sqrt{(15-3)^2+(-11-(-2))^2}=15$, and $R=\\sqrt{(-3)^2+2^2-(-3)}=4$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Subtract radius from centre distance",
+          "bodyLatex": "$d_{\\min} = |PC| - R = 15 - 4 = 11$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: sqrt((x0+g)^2+(y0+f)^2) - sqrt(g^2+f^2-c) = 11."
+      }
+    },
+    "unlim-M04-q237": {
+      "conceptSummary": "Complete the square in $y$: $(y+E/2)^2 = -D\\left(x - \\dfrac{E^2-4F}{4D}\\right)$, so vertex is $\\left(\\dfrac{E^2-4F}{4D},-\\dfrac{E}{2}\\right)$ and focus adds $-\\dfrac{D}{4}$ to $x_V$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Complete the square",
+          "bodyLatex": "$(y - (-1))^2 = 16(x - 1)$, with vertex $(1,-1)$ and signed focal parameter $4$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Locate the focus and add coordinates",
+          "bodyLatex": "$F = (1+4, -1) = (5,-1)$, giving $x_F + y_F = 4$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (E^2 - 4*F - D^2)/(4*D) - E/2 = 4."
+      }
+    },
+    "unlim-M04-q238": {
+      "conceptSummary": "Complete the square in $y$: $(y+E/2)^2 = -D\\left(x - \\dfrac{E^2-4F}{4D}\\right)$, so vertex is $\\left(\\dfrac{E^2-4F}{4D},-\\dfrac{E}{2}\\right)$ and focus adds $-\\dfrac{D}{4}$ to $x_V$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Complete the square",
+          "bodyLatex": "$(y - 2)^2 = -4(x - (-1))$, with vertex $(-1,2)$ and signed focal parameter $-1$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Locate the focus and add coordinates",
+          "bodyLatex": "$F = (-1+(-1), 2) = (-2,2)$, giving $x_F + y_F = 0$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (E^2 - 4*F - D^2)/(4*D) - E/2 = 0."
+      }
+    },
+    "unlim-M04-q239": {
+      "conceptSummary": "Complete the square in $y$: $(y+E/2)^2 = -D\\left(x - \\dfrac{E^2-4F}{4D}\\right)$, so vertex is $\\left(\\dfrac{E^2-4F}{4D},-\\dfrac{E}{2}\\right)$ and focus adds $-\\dfrac{D}{4}$ to $x_V$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Complete the square",
+          "bodyLatex": "$(y - 3)^2 = -4(x - 3)$, with vertex $(3,3)$ and signed focal parameter $-1$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Locate the focus and add coordinates",
+          "bodyLatex": "$F = (3+(-1), 3) = (2,3)$, giving $x_F + y_F = 5$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (E^2 - 4*F - D^2)/(4*D) - E/2 = 5."
+      }
+    },
+    "unlim-M04-q240": {
+      "conceptSummary": "Complete the square in $y$: $(y+E/2)^2 = -D\\left(x - \\dfrac{E^2-4F}{4D}\\right)$, so vertex is $\\left(\\dfrac{E^2-4F}{4D},-\\dfrac{E}{2}\\right)$ and focus adds $-\\dfrac{D}{4}$ to $x_V$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Complete the square",
+          "bodyLatex": "$(y - 2)^2 = 8(x - 2)$, with vertex $(2,2)$ and signed focal parameter $2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Locate the focus and add coordinates",
+          "bodyLatex": "$F = (2+2, 2) = (4,2)$, giving $x_F + y_F = 6$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (E^2 - 4*F - D^2)/(4*D) - E/2 = 6."
+      }
+    },
+    "unlim-M04-q245": {
+      "conceptSummary": "Semi-latus rectum $p$ is the harmonic mean of focal chord segments $SP$ and $SQ$: $\\dfrac{1}{SP}+\\dfrac{1}{SQ}=\\dfrac{1}{p}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply 1/SP + 1/SQ = 1/p",
+          "bodyLatex": "$\\dfrac{1}{SQ} = \\dfrac{1}{3} - \\dfrac{1}{7} = \\dfrac{4}{21}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Invert to find SQ",
+          "bodyLatex": "$SQ = \\dfrac{3\\cdot7}{7-3} = \\frac{21}{4}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: SQ = p*s/(s - p) = 21/4."
+      }
+    },
+    "unlim-M04-q246": {
+      "conceptSummary": "Semi-latus rectum $p$ is the harmonic mean of focal chord segments $SP$ and $SQ$: $\\dfrac{1}{SP}+\\dfrac{1}{SQ}=\\dfrac{1}{p}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply 1/SP + 1/SQ = 1/p",
+          "bodyLatex": "$\\dfrac{1}{SQ} = \\dfrac{1}{6} - \\dfrac{1}{9} = \\dfrac{3}{54}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Invert to find SQ",
+          "bodyLatex": "$SQ = \\dfrac{6\\cdot9}{9-6} = 18$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: SQ = p*s/(s - p) = 18."
+      }
+    },
+    "unlim-M04-q247": {
+      "conceptSummary": "Semi-latus rectum $p$ is the harmonic mean of focal chord segments $SP$ and $SQ$: $\\dfrac{1}{SP}+\\dfrac{1}{SQ}=\\dfrac{1}{p}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply 1/SP + 1/SQ = 1/p",
+          "bodyLatex": "$\\dfrac{1}{SQ} = \\dfrac{1}{6} - \\dfrac{1}{11} = \\dfrac{5}{66}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Invert to find SQ",
+          "bodyLatex": "$SQ = \\dfrac{6\\cdot11}{11-6} = \\frac{66}{5}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: SQ = p*s/(s - p) = 66/5."
+      }
+    },
+    "unlim-M04-q248": {
+      "conceptSummary": "Semi-latus rectum $p$ is the harmonic mean of focal chord segments $SP$ and $SQ$: $\\dfrac{1}{SP}+\\dfrac{1}{SQ}=\\dfrac{1}{p}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply 1/SP + 1/SQ = 1/p",
+          "bodyLatex": "$\\dfrac{1}{SQ} = \\dfrac{1}{3} - \\dfrac{1}{5} = \\dfrac{2}{15}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Invert to find SQ",
+          "bodyLatex": "$SQ = \\dfrac{3\\cdot5}{5-3} = \\frac{15}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: SQ = p*s/(s - p) = 15/2."
+      }
+    },
+    "unlim-M04-q249": {
+      "conceptSummary": "Eliminating $y$ gives $m^2 x^2 + (2mc-4p)x + c^2 = 0$, so $|x_1-x_2|=\\dfrac{4\\sqrt{p(p-mc)}}{m^2}$ and chord $=\\sqrt{1+m^2}|x_1-x_2|$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Form the quadratic in x and its discriminant",
+          "bodyLatex": "Substituting $y=(-1)x+2$ into $y^2=8x$ gives $1x^2 + (-12)x + 4 = 0$, with $\\Delta = 16\\cdot2\\cdot(2-(-2)) = 128$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Scale the abscissa difference by the slope factor",
+          "bodyLatex": "$\\text{Chord} = \\sqrt{1+(-1)^2}\\cdot\\dfrac{\\sqrt{128}}{1} = 16$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 4*sqrt(p*(p-m*c)*(1+m^2))/m^2 = 16."
+      }
+    },
+    "unlim-M04-q250": {
+      "conceptSummary": "Eliminating $y$ gives $m^2 x^2 + (2mc-4p)x + c^2 = 0$, so $|x_1-x_2|=\\dfrac{4\\sqrt{p(p-mc)}}{m^2}$ and chord $=\\sqrt{1+m^2}|x_1-x_2|$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Form the quadratic in x and its discriminant",
+          "bodyLatex": "Substituting $y=2x+(-1)$ into $y^2=16x$ gives $4x^2 + (-20)x + 1 = 0$, with $\\Delta = 16\\cdot4\\cdot(4-(-2)) = 384$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Scale the abscissa difference by the slope factor",
+          "bodyLatex": "$\\text{Chord} = \\sqrt{1+2^2}\\cdot\\dfrac{\\sqrt{384}}{4} = 2 \\cdot \\sqrt{30}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 4*sqrt(p*(p-m*c)*(1+m^2))/m^2 = 2*sqrt(30)."
+      }
+    },
+    "unlim-M04-q251": {
+      "conceptSummary": "Eliminating $y$ gives $m^2 x^2 + (2mc-4p)x + c^2 = 0$, so $|x_1-x_2|=\\dfrac{4\\sqrt{p(p-mc)}}{m^2}$ and chord $=\\sqrt{1+m^2}|x_1-x_2|$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Form the quadratic in x and its discriminant",
+          "bodyLatex": "Substituting $y=2x+(-2)$ into $y^2=8x$ gives $4x^2 + (-16)x + 4 = 0$, with $\\Delta = 16\\cdot2\\cdot(2-(-4)) = 192$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Scale the abscissa difference by the slope factor",
+          "bodyLatex": "$\\text{Chord} = \\sqrt{1+2^2}\\cdot\\dfrac{\\sqrt{192}}{4} = 2 \\cdot \\sqrt{15}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 4*sqrt(p*(p-m*c)*(1+m^2))/m^2 = 2*sqrt(15)."
+      }
+    },
+    "unlim-M04-q252": {
+      "conceptSummary": "Eliminating $y$ gives $m^2 x^2 + (2mc-4p)x + c^2 = 0$, so $|x_1-x_2|=\\dfrac{4\\sqrt{p(p-mc)}}{m^2}$ and chord $=\\sqrt{1+m^2}|x_1-x_2|$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Form the quadratic in x and its discriminant",
+          "bodyLatex": "Substituting $y=(-2)x+(-2)$ into $y^2=20x$ gives $4x^2 + (-12)x + 4 = 0$, with $\\Delta = 16\\cdot5\\cdot(5-4) = 80$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Scale the abscissa difference by the slope factor",
+          "bodyLatex": "$\\text{Chord} = \\sqrt{1+(-2)^2}\\cdot\\dfrac{\\sqrt{80}}{4} = 5$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 4*sqrt(p*(p-m*c)*(1+m^2))/m^2 = 5."
+      }
+    },
+    "unlim-M04-q253": {
+      "conceptSummary": "For focal chord $PQ$ with $t_1=t$ and $t_2=-1/t$, chord $PQ$ passes through $(p,0)$ and $\\text{Area}(\\triangle OPQ)=\\frac{1}{2}p|y_P-y_Q|=p^2\\left(t+\\frac{1}{t}\\right)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Identify the other extremity Q",
+          "bodyLatex": "Since $PQ$ is a focal chord, $t_2=-1/t=-\\dfrac{1}{3}$, so $y_P=2pt$ and $y_Q=-\\dfrac{2p}{t}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Use base OS = p along the x-axis",
+          "bodyLatex": "$\\text{Area}(\\triangle OPQ) = \\dfrac{1}{2}\\cdot4\\cdot(|y_P|+|y_Q|) = 4^2\\left(3+\\dfrac{1}{3}\\right) = \\frac{160}{3}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: p^2*(t + 1/t) = 160/3."
+      }
+    },
+    "unlim-M04-q254": {
+      "conceptSummary": "For focal chord $PQ$ with $t_1=t$ and $t_2=-1/t$, chord $PQ$ passes through $(p,0)$ and $\\text{Area}(\\triangle OPQ)=\\frac{1}{2}p|y_P-y_Q|=p^2\\left(t+\\frac{1}{t}\\right)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Identify the other extremity Q",
+          "bodyLatex": "Since $PQ$ is a focal chord, $t_2=-1/t=-\\dfrac{1}{1}$, so $y_P=2pt$ and $y_Q=-\\dfrac{2p}{t}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Use base OS = p along the x-axis",
+          "bodyLatex": "$\\text{Area}(\\triangle OPQ) = \\dfrac{1}{2}\\cdot2\\cdot(|y_P|+|y_Q|) = 2^2\\left(1+\\dfrac{1}{1}\\right) = 8$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: p^2*(t + 1/t) = 8."
+      }
+    },
+    "unlim-M04-q255": {
+      "conceptSummary": "For focal chord $PQ$ with $t_1=t$ and $t_2=-1/t$, chord $PQ$ passes through $(p,0)$ and $\\text{Area}(\\triangle OPQ)=\\frac{1}{2}p|y_P-y_Q|=p^2\\left(t+\\frac{1}{t}\\right)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Identify the other extremity Q",
+          "bodyLatex": "Since $PQ$ is a focal chord, $t_2=-1/t=-\\dfrac{1}{4}$, so $y_P=2pt$ and $y_Q=-\\dfrac{2p}{t}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Use base OS = p along the x-axis",
+          "bodyLatex": "$\\text{Area}(\\triangle OPQ) = \\dfrac{1}{2}\\cdot5\\cdot(|y_P|+|y_Q|) = 5^2\\left(4+\\dfrac{1}{4}\\right) = \\frac{425}{4}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: p^2*(t + 1/t) = 425/4."
+      }
+    },
+    "unlim-M04-q256": {
+      "conceptSummary": "For focal chord $PQ$ with $t_1=t$ and $t_2=-1/t$, chord $PQ$ passes through $(p,0)$ and $\\text{Area}(\\triangle OPQ)=\\frac{1}{2}p|y_P-y_Q|=p^2\\left(t+\\frac{1}{t}\\right)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Identify the other extremity Q",
+          "bodyLatex": "Since $PQ$ is a focal chord, $t_2=-1/t=-\\dfrac{1}{\\frac{3}{2}}$, so $y_P=2pt$ and $y_Q=-\\dfrac{2p}{t}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Use base OS = p along the x-axis",
+          "bodyLatex": "$\\text{Area}(\\triangle OPQ) = \\dfrac{1}{2}\\cdot4\\cdot(|y_P|+|y_Q|) = 4^2\\left(\\frac{3}{2}+\\dfrac{1}{\\frac{3}{2}}\\right) = \\frac{104}{3}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: p^2*(t + 1/t) = 104/3."
+      }
+    },
+    "unlim-M04-q261": {
+      "conceptSummary": "Tangent of slope $m$ to $y^2=4px$ is $y=mx+\\dfrac{p}{m}$, touching at $T=\\left(\\dfrac{p}{m^2},\\dfrac{2p}{m}\\right)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute coordinates of the point of contact",
+          "bodyLatex": "$x_T = \\dfrac{5}{\\left(2\\right)^2} = \\frac{5}{4}$ and $y_T = \\dfrac{2\\cdot5}{2} = 5$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Sum the coordinates of the contact point",
+          "bodyLatex": "$x_T + y_T = \\frac{5}{4} + 5 = \\frac{25}{4}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: p/m^2 + 2*p/m = 25/4."
+      }
+    },
+    "unlim-M04-q262": {
+      "conceptSummary": "Tangent of slope $m$ to $y^2=4px$ is $y=mx+\\dfrac{p}{m}$, touching at $T=\\left(\\dfrac{p}{m^2},\\dfrac{2p}{m}\\right)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute coordinates of the point of contact",
+          "bodyLatex": "$x_T = \\dfrac{8}{\\left(\\frac{1}{2}\\right)^2} = 32$ and $y_T = \\dfrac{2\\cdot8}{\\frac{1}{2}} = 32$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Sum the coordinates of the contact point",
+          "bodyLatex": "$x_T + y_T = 32 + 32 = 64$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: p/m^2 + 2*p/m = 64."
+      }
+    },
+    "unlim-M04-q263": {
+      "conceptSummary": "Tangent of slope $m$ to $y^2=4px$ is $y=mx+\\dfrac{p}{m}$, touching at $T=\\left(\\dfrac{p}{m^2},\\dfrac{2p}{m}\\right)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute coordinates of the point of contact",
+          "bodyLatex": "$x_T = \\dfrac{4}{\\left(3\\right)^2} = \\frac{4}{9}$ and $y_T = \\dfrac{2\\cdot4}{3} = \\frac{8}{3}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Sum the coordinates of the contact point",
+          "bodyLatex": "$x_T + y_T = \\frac{4}{9} + \\frac{8}{3} = \\frac{28}{9}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: p/m^2 + 2*p/m = 28/9."
+      }
+    },
+    "unlim-M04-q264": {
+      "conceptSummary": "Tangent of slope $m$ to $y^2=4px$ is $y=mx+\\dfrac{p}{m}$, touching at $T=\\left(\\dfrac{p}{m^2},\\dfrac{2p}{m}\\right)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute coordinates of the point of contact",
+          "bodyLatex": "$x_T = \\dfrac{5}{\\left(\\frac{2}{3}\\right)^2} = \\frac{45}{4}$ and $y_T = \\dfrac{2\\cdot5}{\\frac{2}{3}} = 15$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Sum the coordinates of the contact point",
+          "bodyLatex": "$x_T + y_T = \\frac{45}{4} + 15 = \\frac{105}{4}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: p/m^2 + 2*p/m = 105/4."
+      }
+    },
+    "unlim-M04-q265": {
+      "conceptSummary": "Line $y=mx+\\dfrac{p_1}{m}$ touches $x^2=4p_2 y$ iff the quadratic $x^2-4p_2 mx-\\dfrac{4p_1 p_2}{m}=0$ has zero discriminant, giving $m=-\\left(\\dfrac{p_1}{p_2}\\right)^{1/3}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Impose zero discriminant on the second parabola",
+          "bodyLatex": "Putting $y=mx+\\dfrac{8}{m}$ into $x^2=4y$ gives $x^2 - 4mx - \\dfrac{32}{m} = 0$; tangency requires $16p_2^2 m^2 + \\dfrac{16p_1 p_2}{m} = 0 \\implies m = -\\left(\\dfrac{8}{1}\\right)^{1/3} = -\\dfrac{2}{1}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate the y-intercept",
+          "bodyLatex": "$c = \\dfrac{p_1}{m} = \\dfrac{8}{-2/1} = -(2^2\\cdot1) = -4$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: -p1^(2/3)*p2^(1/3) = -4."
+      }
+    },
+    "unlim-M04-q266": {
+      "conceptSummary": "Line $y=mx+\\dfrac{p_1}{m}$ touches $x^2=4p_2 y$ iff the quadratic $x^2-4p_2 mx-\\dfrac{4p_1 p_2}{m}=0$ has zero discriminant, giving $m=-\\left(\\dfrac{p_1}{p_2}\\right)^{1/3}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Impose zero discriminant on the second parabola",
+          "bodyLatex": "Putting $y=mx+\\dfrac{1}{m}$ into $x^2=108y$ gives $x^2 - 108mx - \\dfrac{108}{m} = 0$; tangency requires $16p_2^2 m^2 + \\dfrac{16p_1 p_2}{m} = 0 \\implies m = -\\left(\\dfrac{1}{27}\\right)^{1/3} = -\\dfrac{1}{3}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate the y-intercept",
+          "bodyLatex": "$c = \\dfrac{p_1}{m} = \\dfrac{1}{-1/3} = -(1^2\\cdot3) = -3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: -p1^(2/3)*p2^(1/3) = -3."
+      }
+    },
+    "unlim-M04-q267": {
+      "conceptSummary": "Line $y=mx+\\dfrac{p_1}{m}$ touches $x^2=4p_2 y$ iff the quadratic $x^2-4p_2 mx-\\dfrac{4p_1 p_2}{m}=0$ has zero discriminant, giving $m=-\\left(\\dfrac{p_1}{p_2}\\right)^{1/3}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Impose zero discriminant on the second parabola",
+          "bodyLatex": "Putting $y=mx+\\dfrac{8}{m}$ into $x^2=256y$ gives $x^2 - 256mx - \\dfrac{2048}{m} = 0$; tangency requires $16p_2^2 m^2 + \\dfrac{16p_1 p_2}{m} = 0 \\implies m = -\\left(\\dfrac{8}{64}\\right)^{1/3} = -\\dfrac{2}{4}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate the y-intercept",
+          "bodyLatex": "$c = \\dfrac{p_1}{m} = \\dfrac{8}{-2/4} = -(2^2\\cdot4) = -16$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: -p1^(2/3)*p2^(1/3) = -16."
+      }
+    },
+    "unlim-M04-q268": {
+      "conceptSummary": "Line $y=mx+\\dfrac{p_1}{m}$ touches $x^2=4p_2 y$ iff the quadratic $x^2-4p_2 mx-\\dfrac{4p_1 p_2}{m}=0$ has zero discriminant, giving $m=-\\left(\\dfrac{p_1}{p_2}\\right)^{1/3}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Impose zero discriminant on the second parabola",
+          "bodyLatex": "Putting $y=mx+\\dfrac{125}{m}$ into $x^2=4y$ gives $x^2 - 4mx - \\dfrac{500}{m} = 0$; tangency requires $16p_2^2 m^2 + \\dfrac{16p_1 p_2}{m} = 0 \\implies m = -\\left(\\dfrac{125}{1}\\right)^{1/3} = -\\dfrac{5}{1}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate the y-intercept",
+          "bodyLatex": "$c = \\dfrac{p_1}{m} = \\dfrac{125}{-5/1} = -(5^2\\cdot1) = -25$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: -p1^(2/3)*p2^(1/3) = -25."
+      }
+    },
+    "unlim-M04-q269": {
+      "conceptSummary": "Slopes of tangents from $(x_0,y_0)$ to $y^2=4px$ satisfy $x_0 m^2 - y_0 m + p = 0$, giving $\\tan\\theta = \\dfrac{|m_1-m_2|}{|1+m_1 m_2|} = \\dfrac{\\sqrt{y_0^2-4px_0}}{|x_0+p|}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Form the slope quadratic",
+          "bodyLatex": "Passing $y=mx+\\dfrac{2}{m}$ through $(-4,7)$ gives $(-4)m^2 - 7m + 2 = 0$, with $y_0^2-4px_0 = 81$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Compute tan(theta)",
+          "bodyLatex": "$\\tan\\theta = \\dfrac{\\sqrt{81}}{|-4+2|} = \\dfrac{\\sqrt{81}}{2} = \\frac{9}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: sqrt(y0^2 - 4*p*x0)/|x0 + p| = 9/2."
+      }
+    },
+    "unlim-M04-q270": {
+      "conceptSummary": "Slopes of tangents from $(x_0,y_0)$ to $y^2=4px$ satisfy $x_0 m^2 - y_0 m + p = 0$, giving $\\tan\\theta = \\dfrac{|m_1-m_2|}{|1+m_1 m_2|} = \\dfrac{\\sqrt{y_0^2-4px_0}}{|x_0+p|}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Form the slope quadratic",
+          "bodyLatex": "Passing $y=mx+\\dfrac{4}{m}$ through $(1,6)$ gives $1m^2 - 6m + 4 = 0$, with $y_0^2-4px_0 = 20$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Compute tan(theta)",
+          "bodyLatex": "$\\tan\\theta = \\dfrac{\\sqrt{20}}{|1+4|} = \\dfrac{\\sqrt{20}}{5} = \\frac{2 \\cdot \\sqrt{5}}{5}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: sqrt(y0^2 - 4*p*x0)/|x0 + p| = 2*sqrt(5)/5."
+      }
+    },
+    "unlim-M04-q271": {
+      "conceptSummary": "Slopes of tangents from $(x_0,y_0)$ to $y^2=4px$ satisfy $x_0 m^2 - y_0 m + p = 0$, giving $\\tan\\theta = \\dfrac{|m_1-m_2|}{|1+m_1 m_2|} = \\dfrac{\\sqrt{y_0^2-4px_0}}{|x_0+p|}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Form the slope quadratic",
+          "bodyLatex": "Passing $y=mx+\\dfrac{2}{m}$ through $(-3,7)$ gives $(-3)m^2 - 7m + 2 = 0$, with $y_0^2-4px_0 = 73$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Compute tan(theta)",
+          "bodyLatex": "$\\tan\\theta = \\dfrac{\\sqrt{73}}{|-3+2|} = \\dfrac{\\sqrt{73}}{1} = \\sqrt{73}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: sqrt(y0^2 - 4*p*x0)/|x0 + p| = sqrt(73)."
+      }
+    },
+    "unlim-M04-q272": {
+      "conceptSummary": "Slopes of tangents from $(x_0,y_0)$ to $y^2=4px$ satisfy $x_0 m^2 - y_0 m + p = 0$, giving $\\tan\\theta = \\dfrac{|m_1-m_2|}{|1+m_1 m_2|} = \\dfrac{\\sqrt{y_0^2-4px_0}}{|x_0+p|}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Form the slope quadratic",
+          "bodyLatex": "Passing $y=mx+\\dfrac{2}{m}$ through $(1,4)$ gives $1m^2 - 4m + 2 = 0$, with $y_0^2-4px_0 = 8$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Compute tan(theta)",
+          "bodyLatex": "$\\tan\\theta = \\dfrac{\\sqrt{8}}{|1+2|} = \\dfrac{\\sqrt{8}}{3} = \\frac{2 \\cdot \\sqrt{2}}{3}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: sqrt(y0^2 - 4*p*x0)/|x0 + p| = 2*sqrt(2)/3."
+      }
+    },
+    "unlim-M04-q273": {
+      "conceptSummary": "The normal to $y^2=4px$ at parameter $t_1\\neq 0$ re-intersects the parabola at $t_2 = -t_1 - \\dfrac{2}{t_1}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Find the parameter of the second intersection",
+          "bodyLatex": "$t_2 = -t_1 - \\dfrac{2}{t_1} = -3 - \\dfrac{2}{3} = - \\frac{11}{3}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Compute the ordinate of the second intersection",
+          "bodyLatex": "$y_2 = 2\\cdot4\\cdot(- \\frac{11}{3}) = - \\frac{88}{3}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: y2 = -2*p*(t1 + 2/t1) = -88/3."
+      }
+    },
+    "unlim-M04-q274": {
+      "conceptSummary": "The normal to $y^2=4px$ at parameter $t_1\\neq 0$ re-intersects the parabola at $t_2 = -t_1 - \\dfrac{2}{t_1}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Find the parameter of the second intersection",
+          "bodyLatex": "$t_2 = -t_1 - \\dfrac{2}{t_1} = -3 - \\dfrac{2}{3} = - \\frac{11}{3}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Compute the ordinate of the second intersection",
+          "bodyLatex": "$y_2 = 2\\cdot1\\cdot(- \\frac{11}{3}) = - \\frac{22}{3}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: y2 = -2*p*(t1 + 2/t1) = -22/3."
+      }
+    },
+    "unlim-M04-q275": {
+      "conceptSummary": "The normal to $y^2=4px$ at parameter $t_1\\neq 0$ re-intersects the parabola at $t_2 = -t_1 - \\dfrac{2}{t_1}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Find the parameter of the second intersection",
+          "bodyLatex": "$t_2 = -t_1 - \\dfrac{2}{t_1} = -\\frac{3}{2} - \\dfrac{2}{\\frac{3}{2}} = - \\frac{17}{6}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Compute the ordinate of the second intersection",
+          "bodyLatex": "$y_2 = 2\\cdot1\\cdot(- \\frac{17}{6}) = - \\frac{17}{3}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: y2 = -2*p*(t1 + 2/t1) = -17/3."
+      }
+    },
+    "unlim-M04-q276": {
+      "conceptSummary": "The normal to $y^2=4px$ at parameter $t_1\\neq 0$ re-intersects the parabola at $t_2 = -t_1 - \\dfrac{2}{t_1}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Find the parameter of the second intersection",
+          "bodyLatex": "$t_2 = -t_1 - \\dfrac{2}{t_1} = -3 - \\dfrac{2}{3} = - \\frac{11}{3}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Compute the ordinate of the second intersection",
+          "bodyLatex": "$y_2 = 2\\cdot5\\cdot(- \\frac{11}{3}) = - \\frac{110}{3}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: y2 = -2*p*(t1 + 2/t1) = -110/3."
+      }
+    },
+    "unlim-M04-q281": {
+      "conceptSummary": "Since $q>p$, the major axis lies along the $y$-axis and $e = \\sqrt{1 - \\dfrac{p^2}{q^2}}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Identify the larger semi-axis",
+          "bodyLatex": "Here $q=7 > p=4$, so semi-major axis is $q=7$ and semi-minor axis is $p=4$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate the eccentricity",
+          "bodyLatex": "$e = \\sqrt{1 - \\dfrac{4^2}{7^2}} = \\sqrt{\\dfrac{33}{49}} = \\frac{\\sqrt{33}}{7}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: sqrt(1 - p^2/q^2) = sqrt(33)/7."
+      }
+    },
+    "unlim-M04-q282": {
+      "conceptSummary": "Since $q>p$, the major axis lies along the $y$-axis and $e = \\sqrt{1 - \\dfrac{p^2}{q^2}}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Identify the larger semi-axis",
+          "bodyLatex": "Here $q=7 > p=3$, so semi-major axis is $q=7$ and semi-minor axis is $p=3$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate the eccentricity",
+          "bodyLatex": "$e = \\sqrt{1 - \\dfrac{3^2}{7^2}} = \\sqrt{\\dfrac{40}{49}} = \\frac{2 \\cdot \\sqrt{10}}{7}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: sqrt(1 - p^2/q^2) = 2*sqrt(10)/7."
+      }
+    },
+    "unlim-M04-q283": {
+      "conceptSummary": "Since $q>p$, the major axis lies along the $y$-axis and $e = \\sqrt{1 - \\dfrac{p^2}{q^2}}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Identify the larger semi-axis",
+          "bodyLatex": "Here $q=6 > p=5$, so semi-major axis is $q=6$ and semi-minor axis is $p=5$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate the eccentricity",
+          "bodyLatex": "$e = \\sqrt{1 - \\dfrac{5^2}{6^2}} = \\sqrt{\\dfrac{11}{36}} = \\frac{\\sqrt{11}}{6}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: sqrt(1 - p^2/q^2) = sqrt(11)/6."
+      }
+    },
+    "unlim-M04-q284": {
+      "conceptSummary": "Since $q>p$, the major axis lies along the $y$-axis and $e = \\sqrt{1 - \\dfrac{p^2}{q^2}}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Identify the larger semi-axis",
+          "bodyLatex": "Here $q=4 > p=3$, so semi-major axis is $q=4$ and semi-minor axis is $p=3$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate the eccentricity",
+          "bodyLatex": "$e = \\sqrt{1 - \\dfrac{3^2}{4^2}} = \\sqrt{\\dfrac{7}{16}} = \\frac{\\sqrt{7}}{4}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: sqrt(1 - p^2/q^2) = sqrt(7)/4."
+      }
+    },
+    "unlim-M04-q285": {
+      "conceptSummary": "Directrix $x=\\dfrac{A}{e}=d$ gives $A=de$, $B^2=A^2(1-e^2)$, and latus rectum $=\\dfrac{2B^2}{A}=2de(1-e^2)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Find the semi-axes of the ellipse",
+          "bodyLatex": "From $\\dfrac{A}{e}=15$, $A = 15\\cdot\\frac{1}{3} = 5$ and $B^2 = A^2(1-e^2) = \\frac{200}{9}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate the latus rectum length",
+          "bodyLatex": "$\\text{LR} = \\dfrac{2B^2}{A} = 2\\cdot5\\cdot\\left(1-\\left(\\frac{1}{3}\\right)^2\\right) = \\frac{80}{9}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 2*d*e*(1 - e^2) = 80/9."
+      }
+    },
+    "unlim-M04-q286": {
+      "conceptSummary": "Directrix $x=\\dfrac{A}{e}=d$ gives $A=de$, $B^2=A^2(1-e^2)$, and latus rectum $=\\dfrac{2B^2}{A}=2de(1-e^2)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Find the semi-axes of the ellipse",
+          "bodyLatex": "From $\\dfrac{A}{e}=8$, $A = 8\\cdot\\frac{1}{3} = \\frac{8}{3}$ and $B^2 = A^2(1-e^2) = \\frac{512}{81}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate the latus rectum length",
+          "bodyLatex": "$\\text{LR} = \\dfrac{2B^2}{A} = 2\\cdot\\frac{8}{3}\\cdot\\left(1-\\left(\\frac{1}{3}\\right)^2\\right) = \\frac{128}{27}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 2*d*e*(1 - e^2) = 128/27."
+      }
+    },
+    "unlim-M04-q287": {
+      "conceptSummary": "Directrix $x=\\dfrac{A}{e}=d$ gives $A=de$, $B^2=A^2(1-e^2)$, and latus rectum $=\\dfrac{2B^2}{A}=2de(1-e^2)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Find the semi-axes of the ellipse",
+          "bodyLatex": "From $\\dfrac{A}{e}=20$, $A = 20\\cdot\\frac{1}{2} = 10$ and $B^2 = A^2(1-e^2) = 75$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate the latus rectum length",
+          "bodyLatex": "$\\text{LR} = \\dfrac{2B^2}{A} = 2\\cdot10\\cdot\\left(1-\\left(\\frac{1}{2}\\right)^2\\right) = 15$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 2*d*e*(1 - e^2) = 15."
+      }
+    },
+    "unlim-M04-q288": {
+      "conceptSummary": "Directrix $x=\\dfrac{A}{e}=d$ gives $A=de$, $B^2=A^2(1-e^2)$, and latus rectum $=\\dfrac{2B^2}{A}=2de(1-e^2)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Find the semi-axes of the ellipse",
+          "bodyLatex": "From $\\dfrac{A}{e}=18$, $A = 18\\cdot\\frac{1}{2} = 9$ and $B^2 = A^2(1-e^2) = \\frac{243}{4}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate the latus rectum length",
+          "bodyLatex": "$\\text{LR} = \\dfrac{2B^2}{A} = 2\\cdot9\\cdot\\left(1-\\left(\\frac{1}{2}\\right)^2\\right) = \\frac{27}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 2*d*e*(1 - e^2) = 27/2."
+      }
+    },
+    "unlim-M04-q289": {
+      "conceptSummary": "Focal radii on $\\dfrac{x^2}{A^2}+\\dfrac{y^2}{B^2}=1$ ($A>B$) are $A-ex_0$ and $A+ex_0$, so $SP\\cdot S'P = A^2 - e^2 x_0^2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute the squared eccentricity",
+          "bodyLatex": "$e^2 = \\dfrac{A^2-B^2}{A^2} = \\dfrac{16-9}{16} = \\frac{7}{16}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Multiply the two focal radii",
+          "bodyLatex": "$SP\\cdot S'P = 4^2 - \\frac{7}{16}\\cdot2^2 = \\frac{57}{4}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: A^2 - ((A^2-B^2)/A^2)*x0^2 = 57/4."
+      }
+    },
+    "unlim-M04-q290": {
+      "conceptSummary": "Focal radii on $\\dfrac{x^2}{A^2}+\\dfrac{y^2}{B^2}=1$ ($A>B$) are $A-ex_0$ and $A+ex_0$, so $SP\\cdot S'P = A^2 - e^2 x_0^2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute the squared eccentricity",
+          "bodyLatex": "$e^2 = \\dfrac{A^2-B^2}{A^2} = \\dfrac{64-25}{64} = \\frac{39}{64}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Multiply the two focal radii",
+          "bodyLatex": "$SP\\cdot S'P = 8^2 - \\frac{39}{64}\\cdot2^2 = \\frac{985}{16}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: A^2 - ((A^2-B^2)/A^2)*x0^2 = 985/16."
+      }
+    },
+    "unlim-M04-q291": {
+      "conceptSummary": "Focal radii on $\\dfrac{x^2}{A^2}+\\dfrac{y^2}{B^2}=1$ ($A>B$) are $A-ex_0$ and $A+ex_0$, so $SP\\cdot S'P = A^2 - e^2 x_0^2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute the squared eccentricity",
+          "bodyLatex": "$e^2 = \\dfrac{A^2-B^2}{A^2} = \\dfrac{100-25}{100} = \\frac{3}{4}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Multiply the two focal radii",
+          "bodyLatex": "$SP\\cdot S'P = 10^2 - \\frac{3}{4}\\cdot3^2 = \\frac{373}{4}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: A^2 - ((A^2-B^2)/A^2)*x0^2 = 373/4."
+      }
+    },
+    "unlim-M04-q292": {
+      "conceptSummary": "Focal radii on $\\dfrac{x^2}{A^2}+\\dfrac{y^2}{B^2}=1$ ($A>B$) are $A-ex_0$ and $A+ex_0$, so $SP\\cdot S'P = A^2 - e^2 x_0^2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute the squared eccentricity",
+          "bodyLatex": "$e^2 = \\dfrac{A^2-B^2}{A^2} = \\dfrac{81-36}{81} = \\frac{5}{9}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Multiply the two focal radii",
+          "bodyLatex": "$SP\\cdot S'P = 9^2 - \\frac{5}{9}\\cdot2^2 = \\frac{709}{9}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: A^2 - ((A^2-B^2)/A^2)*x0^2 = 709/9."
+      }
+    },
+    "unlim-M04-q297": {
+      "conceptSummary": "Tangents of slope $m$ to $\\dfrac{x^2}{A^2}+\\dfrac{y^2}{B^2}=1$ are $y = mx \\pm \\sqrt{A^2 m^2 + B^2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Evaluate the tangent intercept expression",
+          "bodyLatex": "$A^2 m^2 + B^2 = 5^2\\cdot\\left(2\\right)^2 + 4^2 = 116$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Take the positive square root",
+          "bodyLatex": "Since $c>0$, $c = \\sqrt{116} = 2 \\cdot \\sqrt{29}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: sqrt(A^2*m^2 + B^2) = 2*sqrt(29)."
+      }
+    },
+    "unlim-M04-q298": {
+      "conceptSummary": "Tangents of slope $m$ to $\\dfrac{x^2}{A^2}+\\dfrac{y^2}{B^2}=1$ are $y = mx \\pm \\sqrt{A^2 m^2 + B^2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Evaluate the tangent intercept expression",
+          "bodyLatex": "$A^2 m^2 + B^2 = 4^2\\cdot\\left(\\frac{3}{2}\\right)^2 + 5^2 = 61$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Take the positive square root",
+          "bodyLatex": "Since $c>0$, $c = \\sqrt{61} = \\sqrt{61}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: sqrt(A^2*m^2 + B^2) = sqrt(61)."
+      }
+    },
+    "unlim-M04-q299": {
+      "conceptSummary": "Tangents of slope $m$ to $\\dfrac{x^2}{A^2}+\\dfrac{y^2}{B^2}=1$ are $y = mx \\pm \\sqrt{A^2 m^2 + B^2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Evaluate the tangent intercept expression",
+          "bodyLatex": "$A^2 m^2 + B^2 = 7^2\\cdot\\left(1\\right)^2 + 4^2 = 65$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Take the positive square root",
+          "bodyLatex": "Since $c>0$, $c = \\sqrt{65} = \\sqrt{65}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: sqrt(A^2*m^2 + B^2) = sqrt(65)."
+      }
+    },
+    "unlim-M04-q300": {
+      "conceptSummary": "Tangents of slope $m$ to $\\dfrac{x^2}{A^2}+\\dfrac{y^2}{B^2}=1$ are $y = mx \\pm \\sqrt{A^2 m^2 + B^2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Evaluate the tangent intercept expression",
+          "bodyLatex": "$A^2 m^2 + B^2 = 4^2\\cdot\\left(\\frac{1}{2}\\right)^2 + 2^2 = 8$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Take the positive square root",
+          "bodyLatex": "Since $c>0$, $c = \\sqrt{8} = 2 \\cdot \\sqrt{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: sqrt(A^2*m^2 + B^2) = 2*sqrt(2)."
+      }
+    },
+    "unlim-M04-q305": {
+      "conceptSummary": "Normal at $(x_1,y_1)$ on $\\dfrac{x^2}{A^2}+\\dfrac{y^2}{B^2}=1$ is $\\dfrac{A^2 x}{x_1}-\\dfrac{B^2 y}{y_1}=A^2-B^2$; setting $y=0$ gives $x_0=\\dfrac{(A^2-B^2)x_1}{A^2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Write the ellipse normal equation",
+          "bodyLatex": "$\\dfrac{36x}{4} - \\dfrac{16y}{y_1} = 36 - 16 = 20$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Set y = 0 to find the x-intercept",
+          "bodyLatex": "$x_0 = \\dfrac{(36-16)\\cdot4}{36} = \\frac{20}{9}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (A^2 - B^2)*x1/A^2 = 20/9."
+      }
+    },
+    "unlim-M04-q306": {
+      "conceptSummary": "Normal at $(x_1,y_1)$ on $\\dfrac{x^2}{A^2}+\\dfrac{y^2}{B^2}=1$ is $\\dfrac{A^2 x}{x_1}-\\dfrac{B^2 y}{y_1}=A^2-B^2$; setting $y=0$ gives $x_0=\\dfrac{(A^2-B^2)x_1}{A^2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Write the ellipse normal equation",
+          "bodyLatex": "$\\dfrac{81x}{3} - \\dfrac{16y}{y_1} = 81 - 16 = 65$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Set y = 0 to find the x-intercept",
+          "bodyLatex": "$x_0 = \\dfrac{(81-16)\\cdot3}{81} = \\frac{65}{27}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (A^2 - B^2)*x1/A^2 = 65/27."
+      }
+    },
+    "unlim-M04-q307": {
+      "conceptSummary": "Normal at $(x_1,y_1)$ on $\\dfrac{x^2}{A^2}+\\dfrac{y^2}{B^2}=1$ is $\\dfrac{A^2 x}{x_1}-\\dfrac{B^2 y}{y_1}=A^2-B^2$; setting $y=0$ gives $x_0=\\dfrac{(A^2-B^2)x_1}{A^2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Write the ellipse normal equation",
+          "bodyLatex": "$\\dfrac{25x}{3} - \\dfrac{9y}{y_1} = 25 - 9 = 16$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Set y = 0 to find the x-intercept",
+          "bodyLatex": "$x_0 = \\dfrac{(25-9)\\cdot3}{25} = \\frac{48}{25}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (A^2 - B^2)*x1/A^2 = 48/25."
+      }
+    },
+    "unlim-M04-q308": {
+      "conceptSummary": "Normal at $(x_1,y_1)$ on $\\dfrac{x^2}{A^2}+\\dfrac{y^2}{B^2}=1$ is $\\dfrac{A^2 x}{x_1}-\\dfrac{B^2 y}{y_1}=A^2-B^2$; setting $y=0$ gives $x_0=\\dfrac{(A^2-B^2)x_1}{A^2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Write the ellipse normal equation",
+          "bodyLatex": "$\\dfrac{81x}{1} - \\dfrac{36y}{y_1} = 81 - 36 = 45$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Set y = 0 to find the x-intercept",
+          "bodyLatex": "$x_0 = \\dfrac{(81-36)\\cdot1}{81} = \\frac{5}{9}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (A^2 - B^2)*x1/A^2 = 5/9."
+      }
+    },
+    "unlim-M04-q329": {
+      "conceptSummary": "For $|PF_1-PF_2|=k<|F_1 F_2|$, transverse axis length is $2A=k$ and focal separation is $2Ae=|F_1 F_2|$, so $e=\\dfrac{|F_1 F_2|}{k}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute the distance between the two foci",
+          "bodyLatex": "$2Ae = |F_1 F_2| = \\sqrt{(3-(-2))^2+(14-2)^2} = \\sqrt{5^2+12^2} = 13$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Divide by 2A = k",
+          "bodyLatex": "$e = \\dfrac{13}{3} = \\frac{13}{3}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: sqrt((x2-x1)^2+(y2-y1)^2)/k = 13/3."
+      }
+    },
+    "unlim-M04-q330": {
+      "conceptSummary": "For $|PF_1-PF_2|=k<|F_1 F_2|$, transverse axis length is $2A=k$ and focal separation is $2Ae=|F_1 F_2|$, so $e=\\dfrac{|F_1 F_2|}{k}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute the distance between the two foci",
+          "bodyLatex": "$2Ae = |F_1 F_2| = \\sqrt{(9-1)^2+(16-1)^2} = \\sqrt{8^2+15^2} = 17$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Divide by 2A = k",
+          "bodyLatex": "$e = \\dfrac{17}{4} = \\frac{17}{4}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: sqrt((x2-x1)^2+(y2-y1)^2)/k = 17/4."
+      }
+    },
+    "unlim-M04-q331": {
+      "conceptSummary": "For $|PF_1-PF_2|=k<|F_1 F_2|$, transverse axis length is $2A=k$ and focal separation is $2Ae=|F_1 F_2|$, so $e=\\dfrac{|F_1 F_2|}{k}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute the distance between the two foci",
+          "bodyLatex": "$2Ae = |F_1 F_2| = \\sqrt{(14-2)^2+(7-(-2))^2} = \\sqrt{12^2+9^2} = 15$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Divide by 2A = k",
+          "bodyLatex": "$e = \\dfrac{15}{6} = \\frac{5}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: sqrt((x2-x1)^2+(y2-y1)^2)/k = 5/2."
+      }
+    },
+    "unlim-M04-q332": {
+      "conceptSummary": "For $|PF_1-PF_2|=k<|F_1 F_2|$, transverse axis length is $2A=k$ and focal separation is $2Ae=|F_1 F_2|$, so $e=\\dfrac{|F_1 F_2|}{k}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute the distance between the two foci",
+          "bodyLatex": "$2Ae = |F_1 F_2| = \\sqrt{(6-(-3))^2+(12-0)^2} = \\sqrt{9^2+12^2} = 15$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Divide by 2A = k",
+          "bodyLatex": "$e = \\dfrac{15}{8} = \\frac{15}{8}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: sqrt((x2-x1)^2+(y2-y1)^2)/k = 15/8."
+      }
+    },
+    "unlim-M04-q333": {
+      "conceptSummary": "Eliminating $t$ via $\\sec^2 t-\\tan^2 t=1$ gives $\\dfrac{(x-h)^2}{A^2}-\\dfrac{(y-k)^2}{B^2}=1$, with foci $(h\\pm\\sqrt{A^2+B^2},k)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Identify centre and focal semi-distance",
+          "bodyLatex": "Centre is $(-2,2)$ and $c = \\sqrt{5^2+3^2} = \\sqrt{34}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Take the right focus and add coordinates",
+          "bodyLatex": "$F = \\left(-2+\\sqrt{34},\\;2\\right)$, so $x_F + y_F = \\sqrt{34}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: h + sqrt(A^2+B^2) + k = sqrt(34)."
+      }
+    },
+    "unlim-M04-q334": {
+      "conceptSummary": "Eliminating $t$ via $\\sec^2 t-\\tan^2 t=1$ gives $\\dfrac{(x-h)^2}{A^2}-\\dfrac{(y-k)^2}{B^2}=1$, with foci $(h\\pm\\sqrt{A^2+B^2},k)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Identify centre and focal semi-distance",
+          "bodyLatex": "Centre is $(1,3)$ and $c = \\sqrt{5^2+5^2} = 5 \\cdot \\sqrt{2}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Take the right focus and add coordinates",
+          "bodyLatex": "$F = \\left(1+5 \\cdot \\sqrt{2},\\;3\\right)$, so $x_F + y_F = 4 + 5 \\cdot \\sqrt{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: h + sqrt(A^2+B^2) + k = 4 + 5*sqrt(2)."
+      }
+    },
+    "unlim-M04-q335": {
+      "conceptSummary": "Eliminating $t$ via $\\sec^2 t-\\tan^2 t=1$ gives $\\dfrac{(x-h)^2}{A^2}-\\dfrac{(y-k)^2}{B^2}=1$, with foci $(h\\pm\\sqrt{A^2+B^2},k)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Identify centre and focal semi-distance",
+          "bodyLatex": "Centre is $(3,5)$ and $c = \\sqrt{1^2+4^2} = \\sqrt{17}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Take the right focus and add coordinates",
+          "bodyLatex": "$F = \\left(3+\\sqrt{17},\\;5\\right)$, so $x_F + y_F = \\sqrt{17} + 8$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: h + sqrt(A^2+B^2) + k = sqrt(17) + 8."
+      }
+    },
+    "unlim-M04-q336": {
+      "conceptSummary": "Eliminating $t$ via $\\sec^2 t-\\tan^2 t=1$ gives $\\dfrac{(x-h)^2}{A^2}-\\dfrac{(y-k)^2}{B^2}=1$, with foci $(h\\pm\\sqrt{A^2+B^2},k)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Identify centre and focal semi-distance",
+          "bodyLatex": "Centre is $(4,1)$ and $c = \\sqrt{2^2+5^2} = \\sqrt{29}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Take the right focus and add coordinates",
+          "bodyLatex": "$F = \\left(4+\\sqrt{29},\\;1\\right)$, so $x_F + y_F = 5 + \\sqrt{29}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: h + sqrt(A^2+B^2) + k = 5 + sqrt(29)."
+      }
+    },
+    "unlim-M04-q345": {
+      "conceptSummary": "Line perpendicular to $px+qy+1=0$ has slope $m=\\dfrac{q}{p}$, and tangents of slope $m$ to $\\dfrac{x^2}{A^2}-\\dfrac{y^2}{B^2}=1$ satisfy $c = \\pm\\sqrt{A^2 m^2 - B^2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Determine the tangent slope m",
+          "bodyLatex": "Slope of $px+qy+1=0$ is $-\\dfrac{2}{3}$, so the perpendicular tangent has slope $m = \\dfrac{3}{2} = \\frac{3}{2}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate the positive y-intercept",
+          "bodyLatex": "$c = \\sqrt{6^2\\cdot\\left(\\frac{3}{2}\\right)^2 - 4^2} = \\sqrt{65} = \\sqrt{65}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: sqrt(A^2*(q/p)^2 - B^2) = sqrt(65)."
+      }
+    },
+    "unlim-M04-q346": {
+      "conceptSummary": "Line perpendicular to $px+qy+1=0$ has slope $m=\\dfrac{q}{p}$, and tangents of slope $m$ to $\\dfrac{x^2}{A^2}-\\dfrac{y^2}{B^2}=1$ satisfy $c = \\pm\\sqrt{A^2 m^2 - B^2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Determine the tangent slope m",
+          "bodyLatex": "Slope of $px+qy+1=0$ is $-\\dfrac{1}{2}$, so the perpendicular tangent has slope $m = \\dfrac{2}{1} = 2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate the positive y-intercept",
+          "bodyLatex": "$c = \\sqrt{3^2\\cdot\\left(2\\right)^2 - 1^2} = \\sqrt{35} = \\sqrt{35}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: sqrt(A^2*(q/p)^2 - B^2) = sqrt(35)."
+      }
+    },
+    "unlim-M04-q347": {
+      "conceptSummary": "Line perpendicular to $px+qy+1=0$ has slope $m=\\dfrac{q}{p}$, and tangents of slope $m$ to $\\dfrac{x^2}{A^2}-\\dfrac{y^2}{B^2}=1$ satisfy $c = \\pm\\sqrt{A^2 m^2 - B^2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Determine the tangent slope m",
+          "bodyLatex": "Slope of $px+qy+1=0$ is $-\\dfrac{1}{4}$, so the perpendicular tangent has slope $m = \\dfrac{4}{1} = 4$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate the positive y-intercept",
+          "bodyLatex": "$c = \\sqrt{4^2\\cdot\\left(4\\right)^2 - 1^2} = \\sqrt{255} = \\sqrt{255}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: sqrt(A^2*(q/p)^2 - B^2) = sqrt(255)."
+      }
+    },
+    "unlim-M04-q348": {
+      "conceptSummary": "Line perpendicular to $px+qy+1=0$ has slope $m=\\dfrac{q}{p}$, and tangents of slope $m$ to $\\dfrac{x^2}{A^2}-\\dfrac{y^2}{B^2}=1$ satisfy $c = \\pm\\sqrt{A^2 m^2 - B^2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Determine the tangent slope m",
+          "bodyLatex": "Slope of $px+qy+1=0$ is $-\\dfrac{3}{4}$, so the perpendicular tangent has slope $m = \\dfrac{4}{3} = \\frac{4}{3}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate the positive y-intercept",
+          "bodyLatex": "$c = \\sqrt{3^2\\cdot\\left(\\frac{4}{3}\\right)^2 - 2^2} = \\sqrt{12} = 2 \\cdot \\sqrt{3}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: sqrt(A^2*(q/p)^2 - B^2) = 2*sqrt(3)."
+      }
+    },
+    "unlim-M04-q353": {
+      "conceptSummary": "Normal at $(x_1,y_1)$ on $\\dfrac{x^2}{A^2}-\\dfrac{y^2}{B^2}=1$ is $\\dfrac{A^2 x}{x_1}+\\dfrac{B^2 y}{y_1}=A^2+B^2$; setting $y=0$ yields $x_0=\\dfrac{(A^2+B^2)x_1}{A^2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Write the hyperbola normal equation",
+          "bodyLatex": "$\\dfrac{4x}{3} + \\dfrac{16y}{y_1} = 4 + 16 = 20$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Set y = 0 for the x-intercept",
+          "bodyLatex": "$x_0 = \\dfrac{20\\cdot3}{4} = 15$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (A^2 + B^2)*x1/A^2 = 15."
+      }
+    },
+    "unlim-M04-q354": {
+      "conceptSummary": "Normal at $(x_1,y_1)$ on $\\dfrac{x^2}{A^2}-\\dfrac{y^2}{B^2}=1$ is $\\dfrac{A^2 x}{x_1}+\\dfrac{B^2 y}{y_1}=A^2+B^2$; setting $y=0$ yields $x_0=\\dfrac{(A^2+B^2)x_1}{A^2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Write the hyperbola normal equation",
+          "bodyLatex": "$\\dfrac{25x}{10} + \\dfrac{16y}{y_1} = 25 + 16 = 41$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Set y = 0 for the x-intercept",
+          "bodyLatex": "$x_0 = \\dfrac{41\\cdot10}{25} = \\frac{82}{5}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (A^2 + B^2)*x1/A^2 = 82/5."
+      }
+    },
+    "unlim-M04-q355": {
+      "conceptSummary": "Normal at $(x_1,y_1)$ on $\\dfrac{x^2}{A^2}-\\dfrac{y^2}{B^2}=1$ is $\\dfrac{A^2 x}{x_1}+\\dfrac{B^2 y}{y_1}=A^2+B^2$; setting $y=0$ yields $x_0=\\dfrac{(A^2+B^2)x_1}{A^2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Write the hyperbola normal equation",
+          "bodyLatex": "$\\dfrac{36x}{9} + \\dfrac{16y}{y_1} = 36 + 16 = 52$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Set y = 0 for the x-intercept",
+          "bodyLatex": "$x_0 = \\dfrac{52\\cdot9}{36} = 13$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (A^2 + B^2)*x1/A^2 = 13."
+      }
+    },
+    "unlim-M04-q356": {
+      "conceptSummary": "Normal at $(x_1,y_1)$ on $\\dfrac{x^2}{A^2}-\\dfrac{y^2}{B^2}=1$ is $\\dfrac{A^2 x}{x_1}+\\dfrac{B^2 y}{y_1}=A^2+B^2$; setting $y=0$ yields $x_0=\\dfrac{(A^2+B^2)x_1}{A^2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Write the hyperbola normal equation",
+          "bodyLatex": "$\\dfrac{9x}{7} + \\dfrac{4y}{y_1} = 9 + 4 = 13$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Set y = 0 for the x-intercept",
+          "bodyLatex": "$x_0 = \\dfrac{13\\cdot7}{9} = \\frac{91}{9}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (A^2 + B^2)*x1/A^2 = 91/9."
+      }
+    },
+    "unlim-M04-q365": {
+      "conceptSummary": "The centre $(x_0,y_0)$ of $S(x,y)=0$ satisfies $\\dfrac{\\partial S}{\\partial x}=0$ and $\\dfrac{\\partial S}{\\partial y}=0$, i.e. $px_0+hy_0+g=0$ and $hx_0+qy_0+f=0$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Set partial derivatives to zero",
+          "bodyLatex": "$4x_0 + 5y_0 = -2$ and $5x_0 + 2y_0 = 4$, with $pq-h^2 = -17$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve the partial-derivative system and sum",
+          "bodyLatex": "$x_0 = \\frac{24}{17}$ and $y_0 = - \\frac{26}{17}$, giving $x_0 + y_0 = - \\frac{2}{17}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: ((h-q)*g + (h-p)*f)/(p*q - h^2) = -2/17."
+      }
+    },
+    "unlim-M04-q366": {
+      "conceptSummary": "The centre $(x_0,y_0)$ of $S(x,y)=0$ satisfies $\\dfrac{\\partial S}{\\partial x}=0$ and $\\dfrac{\\partial S}{\\partial y}=0$, i.e. $px_0+hy_0+g=0$ and $hx_0+qy_0+f=0$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Set partial derivatives to zero",
+          "bodyLatex": "$13x_0 + 5y_0 = 5$ and $5x_0 + 6y_0 = 4$, with $pq-h^2 = 53$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve the partial-derivative system and sum",
+          "bodyLatex": "$x_0 = \\frac{10}{53}$ and $y_0 = \\frac{27}{53}$, giving $x_0 + y_0 = \\frac{37}{53}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: ((h-q)*g + (h-p)*f)/(p*q - h^2) = 37/53."
+      }
+    },
+    "unlim-M04-q367": {
+      "conceptSummary": "The centre $(x_0,y_0)$ of $S(x,y)=0$ satisfies $\\dfrac{\\partial S}{\\partial x}=0$ and $\\dfrac{\\partial S}{\\partial y}=0$, i.e. $px_0+hy_0+g=0$ and $hx_0+qy_0+f=0$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Set partial derivatives to zero",
+          "bodyLatex": "$13x_0 + (-3)y_0 = -8$ and $(-3)x_0 + 3y_0 = 4$, with $pq-h^2 = 30$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve the partial-derivative system and sum",
+          "bodyLatex": "$x_0 = - \\frac{2}{5}$ and $y_0 = \\frac{14}{15}$, giving $x_0 + y_0 = \\frac{8}{15}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: ((h-q)*g + (h-p)*f)/(p*q - h^2) = 8/15."
+      }
+    },
+    "unlim-M04-q368": {
+      "conceptSummary": "The centre $(x_0,y_0)$ of $S(x,y)=0$ satisfies $\\dfrac{\\partial S}{\\partial x}=0$ and $\\dfrac{\\partial S}{\\partial y}=0$, i.e. $px_0+hy_0+g=0$ and $hx_0+qy_0+f=0$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Set partial derivatives to zero",
+          "bodyLatex": "$2x_0 + 1y_0 = 7$ and $1x_0 + 4y_0 = 2$, with $pq-h^2 = 7$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve the partial-derivative system and sum",
+          "bodyLatex": "$x_0 = \\frac{26}{7}$ and $y_0 = - \\frac{3}{7}$, giving $x_0 + y_0 = \\frac{23}{7}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: ((h-q)*g + (h-p)*f)/(p*q - h^2) = 23/7."
       }
     }
   }

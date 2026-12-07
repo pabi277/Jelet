@@ -55,10 +55,10 @@
 | P09 | PHYS | Thermal Expansion of Solids | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
 | P10 | PHYS | Transmission of Heat | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
 | M01 | MATH | Matrices up to Order 3 | 4 | 25 | 8 | 33 | 37 | 148 | DONE (exact-four) | Combined single-reply independent review APPROVE (2026-12-06); supersedes prior DONE at `059d1dd` |
-| M02 | MATH | Determinants up to Order 3 | 4 | 32 | 5 | 37 | 41 | 164 | GATES GREEN — Step 8 re-review pending | Owner exact-four normalization supersedes prior approval at `b249b2c`; review required |
-| M03 | MATH | Complex Numbers | 4 | 33 | 5 | 42 | 42 | 168 | DONE (exact-four) | Combined single-reply independent review APPROVE (2026-12-06); owner no-cap directive: 2 waves, 38 new templates (33 tier-1, 5 tier-2) |
-| M04 | MATH | Co-ordinate Geometry (2D) | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
-| M05 | MATH | Vector Algebra | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
+| M02 | MATH | Determinants up to Order 3 | 4 | 32 | 5 | 37 | 41 | 164 | DONE (exact-four) | Exact-four normalization at `b620f0d` (merged `639ce9a`); prior independent `APPROVE` at `b249b2c` + C9/C10 `PASS` at `c8ee12a`; closed DONE per explicit owner sign-off (2026-12-06) |
+| M03 | MATH | Complex Numbers | 4 | 33 | 5 | 38 | 42 | 168 | DONE (exact-four) | Combined single-reply independent review APPROVE (2026-12-06); owner no-cap directive: 2 waves, 38 new templates (33 tier-1, 5 tier-2) |
+| M04 | MATH | Co-ordinate Geometry (2D) | 4 | 37 | 5 | 42 | 46 | 184 | DONE (exact-four) | Pruned JELET-focused bank at `b13e8d7` (`86→46` tpls, `344→184` Qs from `7982ecf`; surviving IDs/seeds pinned); independent Step 8 `APPROVE` (2026-12-06) |
+| M05 | MATH | Vector Algebra | 4 | 23 | 1 | 24 | 28 | 112 | DONE (exact-four) | JELET-focused exact-four normalization + 24 new 3D templates at `2592322` (`23` Tier-1 + `1` Tier-2); independent Step 8 `APPROVE` (2026-12-06) |
 | M06 | MATH | Differential Calculus | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
 | M07 | MATH | Application of Derivative | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
 | M09 | MATH | Integral Calculus | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
@@ -92,7 +92,7 @@
 
 ## Summary
 
-- Units: **42** · Current authored totals: **278 templates / 2,044 questions**.
+- Units: **42** · Current authored totals: **344 templates / 2,260 questions**.
   Owner amendment (2026-12-06): every type/template — existing and new — emits
   exactly 4 questions when its unit is processed or normalized; the legacy-count
   freeze is superseded.
@@ -116,19 +116,42 @@
   1,956 → **2,044** questions; 42 templates × 4 = 168 (17 further tier-1,
   4 tier-2, plus the 4 legacy types); several earlier tier-3 exclusions were
   redesigned into Cat-I value/count questions and included.
-- Units DONE: **2 / 42** under the exact-four rule. M01 (37 templates × 4 = 148)
-  and M03 (42 templates × 4 = 168) are **DONE** — the owner-authorized combined
-  single-reply independent review (`639ce9a..9bf37ea`) returned **APPROVE** for
-  both units on 2026-12-06 (findings 1–4 MINOR, author actions in `record.md`).
-  M02 (41 templates) remains **GATES GREEN — Step 8 re-review pending**.
-- M01: **37 templates × 4 = 148 questions**; prior approvals (`059d1dd`, and the
-  branch audits before it) are historical. Exact-four revision needs fresh review.
-- M02: **41 templates × 4 = 164 questions**; prior approval at `b249b2c` and supplied
-  branch audit of `c8ee12a` are historical. Exact-four revision needs fresh review.
-- **Merged to `main` (2026-12-06) with explicit owner authorization** — PR merge
-  commit on `main` ships the review-approved M01 + M03 DONE state. M02 gates green,
-  its Step-8 re-review prompt delivered in chat (AGENTS §5.8). Next: record the M02
-  verdict, then M04 (next NOT STARTED unit; one chat per unit).
+- M04 normalization + JELET-focused expansion (2026-12-06): initial no-cap
+  build at `7982ecf` (`86` templates / `344` Qs, `APPROVE` recorded at
+  `f825bd4`) was pruned per explicit owner directive (`trim_m04_with_jelet_pyqs`)
+  to **46 templates × 4 = 184 questions** (`4` legacy + `37` Tier-1 PYQ-backed
+  + `5` Tier-2 canonical syllabus gaps; `2,348 → 2,188` repo questions),
+  reclassifying `40` JEE-Main / WBJEE-UG advanced geometry templates (`160` Qs)
+  to Tier 3 (out of JELET `Math-D` scope) and retiring their IDs via
+  `PINNED_TEMPLATE_SLOTS["M04"]` so every surviving `unlim-M04-qNNN` retains its
+  exact seed, stem, options, key, and solution. Independent Step 8 review on
+  `b13e8d7` returned **APPROVE** on 2026-12-06 — closed **DONE**.
+- M05 normalization + JELET-focused expansion (2026-12-06, owner `jelet_focused_22_28`
+  bar, `2592322`): removes its 24 surplus legacy draws and adds 24 3D templates × 4:
+  2,188 → **2,260** questions; **28 templates × 4 = 112 questions** (`4` legacy
+  2D + `23` Tier-1 PYQ-backed + `1` Tier-2 canonical syllabus gap). Independent
+  Step 8 review on `2592322` returned **APPROVE** on 2026-12-06 — closed **DONE**.
+- Units DONE: **5 / 42** under the exact-four rule:
+  - **M01** (`37 templates × 4 = 148`) and **M03** (`42 templates × 4 = 168`):
+    combined single-reply independent review (`639ce9a..9bf37ea`) returned
+    **APPROVE** on 2026-12-06 (findings 1–4 MINOR, author actions in `record.md`).
+  - **M02** (`41 templates × 4 = 164`): exact-four normalization at `b620f0d`
+    (merged `639ce9a`, prior per-unit `APPROVE` at `b249b2c` and branch C9/C10
+    `PASS` at `c8ee12a`), closed **DONE** on 2026-12-06 per explicit owner
+    sign-off (`"Mark m02 done and start m04"`, recorded verbatim in `record.md`).
+  - **M04** (`46 templates × 4 = 184`, `b13e8d7`) and **M05** (`28 templates × 4
+    = 112`, `2592322`): combined independent Step 8 review returned **APPROVE**
+    on 2026-12-06 (`0` blockers, `0` majors; minor notes documented in
+    `record.md`).
+- **Merged to `main` with explicit owner authorization (`AGENTS.md` §5.5):**
+  - PR #26 (`27b4f8f`, 2026-12-06) shipped M01 + M03 DONE alongside M02's
+    exact-four bank.
+  - Branch `arena/41ff4166-jelet` (2026-12-06, owner directive: *"No i want to
+    close this branch with merge"*) ships M02 DONE closure (`33cc968`) plus
+    review-approved M04 (`46` templates / `184` Qs, `b13e8d7`) and M05 (`28`
+    templates / `112` Qs, `2592322`) DONE — **`5 / 42` units DONE**, `344`
+    templates / `2,260` questions; next NOT STARTED unit (`M06` or next in
+    `UNITS_ORDER`) begins on a fresh branch.
 - **M01 audit note (2026-11-29):** the initial survey was truncated by the Drive reader
   (middle of large files omitted), so tier-1 tags skewed to JEE-2026. A full-corpus audit
   (JEE 2019–2026 = 122 M01, JELET = 35, WBJEE = 6) found 14 additional value-computable

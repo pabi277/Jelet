@@ -74,7 +74,7 @@ UNITS = {
 UNITS_ORDER = ["E07", "P12", "C07", "M08", "C06", "P09", "P10", "M01", "M02", "M03", "M04", "M05", "M06", "M07", "M09", "M10", "M11", "P01", "P02", "P03", "P04", "P05", "P06", "P07", "P08", "P11", "P13", "P14", "P15", "C01", "C02", "C03", "C04", "C05", "C08", "E01", "E02", "E03", "E04", "E05", "E06", "E08"]
 # questions per template so each unit reaches >= 40 distinct items
 # (E07 has 5 templates -> 8 each = 40; the rest have 4 templates -> 10 each = 40)
-PER_TEMPLATE = {"E07": 8, "M01": 4, "M02": 4, "M03": 4}
+PER_TEMPLATE = {"E07": 8, "M01": 4, "M02": 4, "M03": 4, "M04": 4, "M05": 4}
 DEFAULT_PER_TEMPLATE = 10
 # Phase 20 owner amendment (2026-12-06): every type/template — existing and new —
 # emits exactly 4 questions when its unit is processed or normalized. The old
@@ -159,6 +159,41 @@ PER_TEMPLATE_TPL = {
     "complex_rotation_image": 4, "complex_i_series": 4,
     "complex_circle_distance_max": 4, "complex_triangle_area_general": 4,
     "complex_collinear_param": 4, "complex_amp_power_ratio": 4,
+    # Phase 20 M04 — all 46 JELET-focused types (4 legacy + 42 new) emit exactly four.
+    "polar_to_cartesian_sum": 4, "cartesian_to_polar_angle": 4,
+    "polar_distance_points": 4, "polar_circle_pole_radius": 4,
+    "polar_conic_eccentricity": 4, "polar_conic_min_radius": 4,
+    "line_section_formula": 4, "line_collinear_param": 4,
+    "line_triangle_area_vertex": 4, "line_acute_angle_tan": 4,
+    "line_perp_bisector_intercept": 4, "line_rotation_slope": 4,
+    "line_point_distance": 4, "line_parallel_distance": 4,
+    "circle_general_radius": 4, "circle_axes_intercept_sum": 4,
+    "circle_touch_axis_intercept": 4, "circle_diameter_quadratic": 4,
+    "circle_secant_product_power": 4, "circle_concentric_tangent_len": 4,
+    "circle_line_chord_length": 4, "circle_orthogonal_param": 4,
+    "circle_common_tangents_count": 4, "circle_point_min_distance": 4,
+    "parabola_shifted_focus_sum": 4, "parabola_focal_chord_segment": 4,
+    "parabola_line_chord_length": 4, "parabola_focal_triangle_area": 4,
+    "parabola_slope_tangent_contact": 4, "parabola_common_tangent_intercept": 4,
+    "parabola_two_tangents_angle_tan": 4, "parabola_normal_reintersect": 4,
+    "ellipse_eccentricity_major_y": 4, "ellipse_latus_foci_params": 4,
+    "ellipse_focal_radii_product": 4, "ellipse_slope_tangent_c": 4,
+    "ellipse_normal_intercept": 4, "hyperbola_focal_diff_eccentricity": 4,
+    "hyperbola_parametric_focus_x": 4, "hyperbola_slope_tangent_c": 4,
+    "hyperbola_normal_intercept": 4, "conic_general_centre_sum": 4,
+    # Phase 20 — 24 JELET-focused M05 (Vector Algebra) templates
+    "vec_section_internal_sum": 4, "vec_section_external_mag_sq": 4,
+    "vec_collinear_points_param": 4, "vec_direction_cosines_comp": 4,
+    "vec_unit_xy_perp_weighted": 4, "vec_decomp_perp_mag_sq": 4,
+    "vec_zero_sum_pairwise_dot": 4, "vec_zero_sum_angle_cos": 4,
+    "vec_linear_comb_modulus_sq": 4, "vec_angle_cos_3d": 4,
+    "vec_orthogonal_param": 4, "vec_work_done_resultant": 4,
+    "vec_projection_3d_on_sum": 4, "vec_perp_both_scaled": 4,
+    "vec_lagrange_identity": 4, "vec_triangle_area_3d": 4,
+    "vec_parallelogram_diag_area": 4, "vec_moment_of_force_dir": 4,
+    "vec_parallelepiped_volume": 4, "vec_tetrahedron_fourth_vertex": 4,
+    "vec_coplanar_param": 4, "vec_stp_linear_cycle": 4,
+    "vec_vtp_baccab_dot": 4, "vec_linear_comb_3d_coeffs": 4,
 }
 SEED_BASE = 9000
 SEED_STRIDE_TEMPLATE = 1000   # separate seed windows per template
@@ -167,7 +202,7 @@ MAX_RETRIES = 60
 
 # Units normalized to the owner's exact-four amendment: every type in these units
 # must emit exactly 4 questions and pool exhaustion below four is a hard failure.
-EXACT_FOUR_UNITS = {"M01", "M02", "M03"}
+EXACT_FOUR_UNITS = {"M01", "M02", "M03", "M04", "M05"}
 # Legacy types whose original 10-draw ID blocks are preserved when their unit is
 # normalized: only the first four draws keep their shipped IDs; the six surplus
 # slots per block become holes that are NEVER reassigned to different questions
@@ -178,8 +213,66 @@ LEGACY_ID_SLOTS = {
     "M02": {"det_3x3", "cofactor_minor", "cramers_x", "det_scale"},
     "M03": {"complex_modulus", "complex_multiply_real",
             "complex_divide_real", "complex_square_real"},
+    "M04": {"coord_distance", "coord_slope",
+            "coord_y_intercept", "coord_line_at_x"},
+    "M05": {"vector_dot", "vector_cross_mag",
+            "vector_magnitude", "vector_projection"},
 }
 LEGACY_SLOT_WIDTH = 10
+# Templates in M04 whose original (ci, id_offset) slots from 7982ecf are pinned
+# after the owner-directed scope prune (40 JEE-Main/WBJEE-UG overkill templates
+# retired), so every surviving unlim-M04-qNNN keeps its exact seed, stem,
+# options, key and solution and no retired ID is ever reassigned.
+PINNED_TEMPLATE_SLOTS = {
+    "M04": {
+        "coord_distance": (0, 0),
+        "coord_slope": (1, 10),
+        "coord_y_intercept": (2, 20),
+        "coord_line_at_x": (3, 30),
+        "polar_to_cartesian_sum": (4, 40),
+        "cartesian_to_polar_angle": (5, 44),
+        "polar_distance_points": (6, 48),
+        "polar_circle_pole_radius": (8, 56),
+        "polar_conic_eccentricity": (9, 60),
+        "polar_conic_min_radius": (10, 64),
+        "line_section_formula": (12, 72),
+        "line_collinear_param": (13, 76),
+        "line_triangle_area_vertex": (14, 80),
+        "line_acute_angle_tan": (16, 88),
+        "line_perp_bisector_intercept": (17, 92),
+        "line_rotation_slope": (18, 96),
+        "line_point_distance": (19, 100),
+        "line_parallel_distance": (20, 104),
+        "circle_general_radius": (33, 156),
+        "circle_axes_intercept_sum": (34, 160),
+        "circle_touch_axis_intercept": (35, 164),
+        "circle_diameter_quadratic": (36, 168),
+        "circle_secant_product_power": (38, 176),
+        "circle_concentric_tangent_len": (39, 180),
+        "circle_line_chord_length": (40, 184),
+        "circle_orthogonal_param": (45, 204),
+        "circle_common_tangents_count": (46, 208),
+        "circle_point_min_distance": (50, 224),
+        "parabola_shifted_focus_sum": (53, 236),
+        "parabola_focal_chord_segment": (55, 244),
+        "parabola_line_chord_length": (56, 248),
+        "parabola_focal_triangle_area": (57, 252),
+        "parabola_slope_tangent_contact": (59, 260),
+        "parabola_common_tangent_intercept": (60, 264),
+        "parabola_two_tangents_angle_tan": (61, 268),
+        "parabola_normal_reintersect": (62, 272),
+        "ellipse_eccentricity_major_y": (64, 280),
+        "ellipse_latus_foci_params": (65, 284),
+        "ellipse_focal_radii_product": (66, 288),
+        "ellipse_slope_tangent_c": (68, 296),
+        "ellipse_normal_intercept": (70, 304),
+        "hyperbola_focal_diff_eccentricity": (76, 328),
+        "hyperbola_parametric_focus_x": (77, 332),
+        "hyperbola_slope_tangent_c": (80, 344),
+        "hyperbola_normal_intercept": (82, 352),
+        "conic_general_centre_sum": (85, 364),
+    },
+}
 
 
 def unit_classes(unit_id: str):
@@ -205,13 +298,15 @@ def build_unit(unit_id: str):
     # surplus draws of each legacy type. IDs must never be reassigned to different
     # questions in local study history.
     legacy_slots = LEGACY_ID_SLOTS.get(unit_id, set())
+    pinned_slots = PINNED_TEMPLATE_SLOTS.get(unit_id, {})
     preserve_ids = unit_id in LEGACY_ID_SLOTS
     id_offset = 0
     for ci, (cls, tpl) in enumerate(entries):
         per_tpl = PER_TEMPLATE_TPL.get(tpl, PER_TEMPLATE.get(unit_id, DEFAULT_PER_TEMPLATE))
         if unit_id in EXACT_FOUR_UNITS and per_tpl != 4:
             raise ValueError(f"{unit_id} {tpl}: exactly four questions required")
-        base = seed_offset + ci * SEED_STRIDE_TEMPLATE
+        slot_ci, slot_id_offset = pinned_slots.get(tpl, (ci, id_offset))
+        base = seed_offset + slot_ci * SEED_STRIDE_TEMPLATE
         for k in range(per_tpl):
             seed = base + k * SEED_STRIDE_INDEX
             q = None
@@ -241,7 +336,7 @@ def build_unit(unit_id: str):
             if q.get("dedup_key") is not None:
                 seen_keys.add((tpl, q["dedup_key"]))
             seq += 1
-            id_number = id_offset + k + 1 if preserve_ids else seq
+            id_number = (slot_id_offset + k + 1) if preserve_ids else seq
             qid = f"unlim-{unit_id}-q{id_number:03d}"
             question = {
                 "id": qid,
@@ -267,7 +362,7 @@ def build_unit(unit_id: str):
             questions.append(question)
             solutions[qid] = q["solution"]
         if preserve_ids:
-            id_offset += LEGACY_SLOT_WIDTH if tpl in legacy_slots else per_tpl
+            id_offset = slot_id_offset + (LEGACY_SLOT_WIDTH if tpl in legacy_slots else per_tpl)
 
     max_twelfths = sum(q["fullTwelfths"] for q in questions)
     set_id = f"unlimited-{unit_id}"

@@ -841,6 +841,7 @@ M02 is **GATES GREEN — Step 8 re-review pending**, not DONE. PR #25 must be up
 and re-reviewed before merge; no merge authorization has been given. M03 stays paused.
 The two nonblocking JELET reference-number corrections mentioned in the supplied
 audit have not been guessed or fabricated; their exact replacements were not supplied.
+*(Superseded 2026-12-06 by the owner's M02 closure sign-off recorded below — M02 is now DONE under the exact-four rule.)*
 
 ---
 
@@ -1302,3 +1303,868 @@ reviewer pass stays scheduled for when the phase's units are DONE (its trigger
 — the last unit on the branch — has not occurred yet); this merge ships the
 two review-approved units ahead of it on the owner's explicit authorization
 (AGENTS §5.5).
+
+#### M02 — exact-four closure per owner sign-off (2026-12-06)
+
+- **Owner directive (verbatim, opening of branch `arena/41ff4166-jelet` from
+  `27b4f8f`):** `"Mark m02 done and start m04"`
+- **Disposition:** following delivery of M02's Step-8 exact-four re-review
+  prompt in chat (for exact-four normalization commit `b620f0d`, merged via
+  PR #25 `639ce9a` and unchanged on `main` at `27b4f8f`), the repository owner
+  closed M02 directly with the verbatim directive above (no separate reviewer
+  report body was pasted; recorded transparently as explicit owner sign-off
+  under `AGENTS.md`). Prior independent review evidence on the underlying 41
+  templates / 148 added questions remains on record (`APPROVE` at `b249b2c`,
+  branch C9/C10 `PASS` at `c8ee12a`, and full 9-gate + `test_m02_domains.py`
+  3/3 verification reproduced by the independent reviewer at `9bf37ea`).
+- **Status:** M02 (`41 templates × 4 = 164 questions`, `maxTwelfths = 1,968`)
+  is now **DONE (exact-four)** (**3 / 42** units DONE: M01, M02, M03).
+
+---
+
+### M04 — Co-ordinate Geometry (2D) (2026-12-06)
+
+- **Owner directive (verbatim):** `"Mark m02 done and start m04"` and
+  `"Complete m04 100% ok no gap remains must"` — under AGENTS §5.6 (exact-four)
+  and §5.7 (100% coverage of in-scope type space, no template count cap).
+- **Baseline (captured before authoring, at `33cc968`):**
+  - `UNITS_ORDER.index("M04") == 10` (`seed_offset = 19000`).
+  - 4 legacy templates × 10 = **40 questions**, IDs `unlim-M04-q001`–`q040`
+    contiguous, `maxTwelfths = 480`, `questionCount = 40`:
+    - `coord_distance`: retain `unlim-M04-q001`–`q004` (seeds `19000, 19100,
+      19200, 19300`); remove surplus `q005`–`q010` (never reused).
+    - `coord_slope`: retain `unlim-M04-q011`–`q014` (seeds `20000, 20100,
+      20200, 20300`); remove surplus `q015`–`q020` (never reused).
+    - `coord_y_intercept`: retain `unlim-M04-q021`–`q024` (seeds `21000,
+      21100, 21200, 21300`); remove surplus `q025`–`q030` (never reused).
+    - `coord_line_at_x`: retain `unlim-M04-q031`–`q034` (seeds `22000, 22100,
+      22200, 22300`); remove surplus `q035`–`q040` (never reused).
+- **Step 0 corpus survey (completed across all 11 Drive files in `/tmp/pyq/`
+  + repo `_data/papers/2022.json`–`2025.json` + `_data/units/M04.json` +
+  `docs/01-PRODUCT-AND-EXAM-SPEC.md` before authoring any generator code):**
+  - **JEE Main 2019–2026 mapped corpus (`JEE_Main_2019_2026_All_Subjects_Mapped_to_42_Units.json`
+    + `JEE_Main_2019_2026_Vol1_Mathematics_M01_M11.md`):** **431 M04 items**
+    across 41 `(jeeChapter, topic)` buckets (`2019:44, 2020:25, 2021:51,
+    2022:56, 2023:36, 2024:75, 2025:73, 2026:71`; plus 28 curated items in
+    Vol-1 MD): `straight-lines-and-pair-of-straight-lines` (**132**: triangle
+    centres 36, line forms/rotation/ray-reflection/parallelogram 27,
+    point-to-line distance 15, triangle area & collinearity 13, angle between
+    lines 12, locus 11, point position/image 5, angle bisector 4, concurrency
+    3, section formula 3, distance 2, family of lines 1), `circle` (**95**:
+    basic theorems/reflections/concyclic/extremal distance 27, chord with
+    given midpoint 18, axes intercepts 17, point position 9, common tangents &
+    two circles 5, chord of contact & tangent quadrilateral 5, director circle
+    3, radical axis & common chord 3, family of circles 2, parametric circle
+    2, tangent & normal 2, orthogonality 2), `parabola` (**75**: focal &
+    line chords 25, definition/shifted/shortest-distance 20, locus 14, tangent
+    9, normal 4, pair of tangents 2, point position 1), `ellipse` (**69**:
+    eccentricity/foci/directrix/latus-rectum 43, chord & midpoint 11, locus 6,
+    point & perpendicular central radii 5, tangent 4), `hyperbola` (**60**:
+    eccentricity/confocal/conjugate/parametric 39, chord & rectangular
+    hyperbola midpoint 8, locus 6, tangent 5, rectangular hyperbola 2). Note:
+    `JEE-M04-0248` (2023) is a 100-person Venn-diagram set-theory problem
+    miscategorized in the corpus.
+  - **WBJEE 2015–2026 (`WBJEE_2015_2024_Solved_Topicwise_300_PYQs.md`,
+    `WBJEE_2017_2024_Official_Papers_and_Keys.md`,
+    `WBJEE_2025_2026_Official_Papers_and_Keys.md`):** **72 M04-tagged items**
+    (`11 + 53 + 8`) plus **5** genuine 2D coordinate-geometry items tagged
+    under `M06`/`M11` (`Solved` #217, #233, #247, #295; `2026` Q26), covering
+    polar normal-form lines (`2020 Q8`), circle reflection in a line (`2026
+    Q1`), diameter of one circle as chord of another (`2017 Q52, 2018 Q19`),
+    common chord & radical axis (`2017 Q5, 2022 Q13`), tangent quadrilateral
+    area (`2018 Q51`), angle-between-tangents circle locus (`2018 Q16`),
+    chord-midpoint circle locus (`2017 Q6`), perpendicular bisector /
+    reflection circumcentre (`2017 Q3, 2018 Q17`), incentre (`2019 Q14`),
+    shifted & oblique parabolas (`2017 Q75, 2020 Q17`), normal chord midpoint
+    on parabola (`2026 Q40`), ellipse $y$-major eccentricity (`Solved #084`),
+    tangents at ends of latera recta (`2017 Q58`), auxiliary-circle ordinate
+    ratio locus (`2018 Q24`), perpendicular central radii $\frac{1}{OA^2}+
+    \frac{1}{OB^2}$ (`2022 Q20`), confocal hyperbola/ellipse (`2018 Q68`),
+    conjugate hyperbola eccentricities (`2018 Q21`), focus-to-asymptote
+    perpendicular (`2017 Q7`), and parametric secant distance (`2026 Q59`).
+  - **JELET Legacy 2017–2021 (`JELET_Legacy_2017_2021_Engg_and_BSc_800_PYQs.json`):**
+    **34 M04-tagged items** (+ 2 in M06), prominently featuring **polar
+    coordinates & polar conics** ($\frac{l}{r}=1\pm e\cos\theta$ eccentricity
+    `BSc 2018 Q35` & perpendicular focal chords $\frac{1}{PQ}+\frac{1}{RS}$
+    `BSc 2021 Q47`; polar circles $r=g\cos\theta+f\sin\theta$ `BSc 2018 Q33,
+    BSc 2021 Q50`; polar line `BSc 2021 Q79`; polar rectangular hyperbola
+    $r^2\sin 2\theta=2a^2$ `BSc 2019 Q49`), **pair of straight lines**
+    ($\Delta=0$ `Engg 2018 Q7, BSc 2019 Q43`; homogeneous angle `BSc 2021
+    Q43`), **pole & polar** w.r.t. circle (`BSc 2019 Q47–Q48, BSc 2021
+    Q45–Q46`), chord subtending $90^\circ$ at origin (`BSc 2021 Q37`),
+    rectangular hyperbola $xy=c^2$ normal re-intersection $t_1^3 t_2=-1$
+    (`BSc 2017 Q76`), director circle / sliding ellipse (`BSc 2019 Q50`), and
+    general second-degree conic centre (`BSc 2021 Q40`).
+  - **JELET Official Set-A 2022–2026 (`JELET_2022/2023/2024/2025` PDFs via
+    `pypdf` + `pypdfium2`@2.2×/`RapidOCR`, cross-checked against
+    `_data/papers/2022.json`–`2025.json` Q1–Q40, plus
+    `JELET_2026_Paper1_SetA_Verified.json`):** **24 M04-tagged items** (`18`
+    in 2022–2025 + `6` in 2026):
+    - `2022` (6): Q9 focal-difference hyperbola eccentricity, Q10 $\triangle$
+      inscribed in $y^2=4ax$ on focal chord, Q11 shifted hyperbola focus/LR,
+      Q20 tangent-directrix focal angle, Q34 hyperbola LR Cat-II, Q37 ellipse
+      slope tangents.
+    - `2023` (5): Q5 three-point collinearity, Q9 line rotation about a point
+      by $15^\circ$, Q10 chord length of $y^2=8x$ on $x+y=1$, Q11 parametric
+      hyperbola $x=-1+\sec t, y=2+3\tan t$ foci, Q34 triangle area with third
+      vertex on a line.
+    - `2024` (2): Q10 tangent length between concentric circles
+      $x^2+y^2+2gx+2fy+c_1=0$ and $+c_2=0$ (+ Q9 normal to $xy=c^2$), Q34
+      rectangular hyperbola Cat-II.
+    - `2025` (5): Q14 number of common tangents to two circles, Q16 secant
+      power $PA\cdot PB$ from external point, Q20 concentric circle tangent
+      length $\sqrt{c_2-c_1}$, Q27 hyperbola tangents perpendicular to a line,
+      Q38 circle-line intersection Cat-II.
+    - `2026` (6 tagged: 4 genuine M04 + 2 miscategorized calculus/ODE): Q5
+      smallest radius vector on $\frac{21}{r}=5-2\cos\theta$, Q6 common
+      tangent of $y^2=4ax$ and $x^2=4by$, Q21 angle between two tangents to
+      $y^2=4ax$, Q32 general second-degree conic $13x^2+10xy+by^2+\dots=0$
+      centre (Q30 related rates $\to$ M07; Q40 isogonal trajectories $\to$
+      M10).
+
+- **Type inventory (recorded before authoring — 4 retained legacy + 82 new =
+  86 templates / 344 questions):**
+
+  **Retained existing types (4 legacy templates, normalized 10 → 4 each):**
+  1. `coord_distance` — Euclidean distance between $(x_1,y_1)$ and $(x_2,y_2)$.
+  2. `coord_slope` — slope of line through $(x_1,y_1)$ and $(x_2,y_2)$.
+  3. `coord_y_intercept` — $y$-intercept $y_0 - mx_0$ from slope and point.
+  4. `coord_line_at_x` — ordinate at $x=x_0$ on line through two points.
+
+  **Tier 1 — PYQ-backed, mandatory (77 new templates; design references):**
+  - *Polar equations of lines, circles & conics (5):*
+    1. `polar_line_axes_area` — area $\frac{p^2}{\sin 2\alpha}$ of triangle
+       formed with positive axes by $r\cos(\theta-\alpha)=p$ (WBJEE 2020 Q8;
+       JELET Legacy BSc 2021 Q79).
+    2. `polar_circle_pole_radius` — radius $\frac{1}{2}\sqrt{g^2+f^2}$ of
+       polar circle $r=g\cos\theta+f\sin\theta$ (JELET Legacy BSc 2018 Q33,
+       BSc 2021 Q50).
+    3. `polar_conic_eccentricity` — eccentricity $e=\frac{B}{A}$ of polar
+       conic $\frac{1}{r}=A-B\cos\theta$ (JELET Legacy BSc 2018 Q35).
+    4. `polar_conic_min_radius` — smallest radius vector $\frac{L}{A+B}$ on
+       $\frac{L}{r}=A-B\cos\theta$ (JELET 2026 Set A Q5).
+    5. `polar_focal_chords_perp` — $\frac{1}{PQ}+\frac{1}{RS}=\frac{2-e^2}{2l}$
+       for perpendicular focal chords of $\frac{l}{r}=1+e\cos\theta$ (JELET
+       Legacy BSc 2021 Q47).
+  - *Straight lines, triangle centres & pair of straight lines (21):*
+    6. `line_section_formula` — internal division of $AB$ in ratio $m:n$,
+       $x_P+y_P$ (JEE 2022-0309, 2024-0204, 2025-0117).
+    7. `line_collinear_param` — $k$ for collinearity of three points (JELET
+       2023 Set A Q5; JEE 2022-0256).
+    8. `line_triangle_area_vertex` — shoelace area / parameter of $\triangle
+       ABC$ with vertex on a line (JELET 2023 Set A Q34; JEE 2024-0194).
+    9. `coord_parallelogram_vertex` — fourth vertex $D=A+C-B$ of parallelogram
+       $ABCD$, $x_D+y_D$ (JEE 2023-0251, 2024-0188, 2024-0213, 2026-0051).
+    10. `line_acute_angle_tan` — $\tan\theta=\frac{|a_1b_2-a_2b_1|}{|a_1a_2+b_1b_2|}$
+        between two lines (JEE 2021-0317, 2024-0182, 2025-0114; M04 notes SF01).
+    11. `line_perp_bisector_intercept` — $x$-intercept of perpendicular
+        bisector of segment $AB$ (WBJEE Solved #247; JEE 2019-0400, 2026-0035).
+    12. `line_rotation_slope` — slope of line $AB$ after anticlockwise
+        rotation about $A$ through $\alpha$ (JELET 2023 Set A Q9; JEE
+        2024-0186, 2025-0135).
+    13. `line_point_distance` — perpendicular distance from $(x_0,y_0)$ to
+        $px+qy+c=0$ (JEE 2024-0151, 2026-0053; M04 notes SF03).
+    14. `line_parallel_distance` — distance between $px+qy+c_1=0$ and
+        $(kp)x+(kq)y+c_2=0$ with scale normalization $k\ge 2$ (JEE 2020-0376,
+        2025-0099, 2026-0046; M04 notes SF04).
+    15. `line_mirror_image_point` — mirror image $(\alpha,\beta)$ of a point
+        in a line, $\alpha+\beta$ (JEE 2020-0370, 2021-0319, 2025-0073; WBJEE
+        2017 Q3, 2018 Q17).
+    16. `line_ray_reflection_abscissa` — reflection point abscissa $\alpha$ of
+        light ray from $P(x_1,y_1)$ off $y=k$ to $Q(x_2,y_2)$ (JEE 2021-0359,
+        2022-0309, 2023-0247, 2024-0207, 2026-0041).
+    17. `line_concurrent_param` — parameter $\lambda$ for concurrency of three
+        lines (JEE 2021-0325, 2024-0169, 2025-0111).
+    18. `line_family_max_distance` — maximum perpendicular distance from $Q$
+        to family $L_1+\lambda L_2=0$ (JEE 2025-0125; WBJEE 2022 Q9).
+    19. `line_axes_min_area` — minimum area $2hk$ of first-quadrant triangle
+        formed with axes by a line through $(h,k)$ (JEE 2024-0206, 2025-0122).
+    20. `line_angle_bisector_intercept` — $y$-intercept of acute-angle
+        bisector of two lines (JEE 2024-0183, 2026-0020, 2026-0055).
+    21. `triangle_orthocentre_sum` — orthocentre $(\alpha,\beta)$ of $\triangle
+        ABC$, $\alpha+\beta$ (JEE 2023-0242, 2023-0243, 2025-0076, 2026-0049).
+    22. `triangle_circumcentre_sum` — circumcentre $(\alpha,\beta)$ of
+        $\triangle ABC$, $\alpha+\beta$ (JEE 2022-0267, 2023-0250, 2026-0021;
+        WBJEE 2017 Q3, 2018 Q17).
+    23. `triangle_incentre_sum` — incentre $(h,k)$ of $\triangle ABC$ with
+        integer side lengths, $h+k$ (JEE 2026-0017; WBJEE 2019 Q14).
+    24. `equilateral_triangle_line_area` — area $\frac{d^2}{\sqrt{3}}$ of
+        equilateral $\triangle PQR$ with vertex $P$ and base on a line (JEE
+        2022-0294, 2023-0224, 2026-0028, 2026-0062).
+    25. `pair_lines_homogeneous_angle` — $\tan\theta=\frac{2\sqrt{h^2-pq}}{|p+q|}$
+        for homogeneous pair $px^2+2hxy+qy^2=0$ (JELET Legacy BSc 2021 Q43).
+    26. `pair_lines_general_param` — parameter $\lambda$ for
+        $px^2+2hxy+qy^2+2gx+2fy+\lambda=0$ to represent a pair of lines
+        ($\Delta=0$; JELET Legacy Engg 2018 Q7, BSc 2019 Q43).
+  - *Circles & circle loci (20):*
+    27. `circle_general_radius` — radius of $kx^2+ky^2+Dx+Ey+F=0$ ($k\ge 2$;
+        WBJEE Solved #074; M04 notes EX01).
+    28. `circle_axes_intercept_sum` — sum $2\sqrt{g^2-c}+2\sqrt{f^2-c}$ of $x$-
+        and $y$-axis intercepts (JEE 2021-0312, 2022-0268, 2026-0070).
+    29. `circle_touch_axis_intercept` — radius $\sqrt{u^2+v^2}$ of circle
+        touching $x$-axis at $(u,0)$ with $y$-intercept $2v$ (JEE 2021-0351,
+        2025-0116, 2026-0065).
+    30. `circle_diameter_quadratic` — $R^2$ when diameter abscissae and
+        ordinates are roots of two quadratics (JEE 2022-0263, 2022-0283).
+    31. `circle_concyclic_param` — non-zero $k$ for $(0,0),(u,0),(0,v),(k,mk)$
+        to be concyclic (JEE 2024-0181, 2025-0126).
+    32. `circle_secant_product_power` — secant product $PA\cdot PB=S_1$ from
+        external point to general circle (JELET 2025 Set A Q16).
+    33. `circle_concentric_tangent_len` — tangent length
+        $\sqrt{R^2-(h^2+k^2-c)}$ from outer circle $(x-h)^2+(y-k)^2=R^2$ to
+        concentric inner circle $x^2+y^2-2hx-2ky+c=0$ (JELET 2024 Set A Q10;
+        JELET 2025 Set A Q20).
+    34. `circle_line_chord_length` — chord length $2\sqrt{R^2-d^2}$ cut by a
+        circle on a line (JEE 2022-0307, 2025-0119, 2025-0137).
+    35. `circle_chord_midpoint_intercept` — $y$-intercept of chord of circle
+        through origin bisected at interior point $M(x_1,y_1)$ via $T=S_1$
+        (JEE 2024-0145, 2025-0119).
+    36. `circle_subtended_chord_midpoint_radius` — radius $R\cos(\theta/2)$ of
+        midpoint locus for chords subtending $\theta$ at centre (JELET Legacy
+        BSc 2021 Q38; WBJEE 2017 Q6; JEE 2023-0244).
+    37. `circle_chord_of_contact_area` — area $R\sqrt{S_1}$ of tangent
+        quadrilateral $PACB$ from external point (WBJEE 2018 Q51; JEE
+        2022-0310, 2023-0246).
+    38. `circle_director_tangent_locus` — radius $R\csc\alpha$ of locus of
+        points whose tangents include angle $2\alpha$ (JEE 2022-0273,
+        2026-0047; WBJEE 2018 Q16).
+    39. `circle_orthogonal_param` — parameter $k$ for two general circles to
+        cut orthogonally (M04 notes SF06/MCQ03; JEE 2024-0211).
+    40. `circle_common_tangents_count` — number of common tangents
+        $\in\{0,1,2,3,4\}$ to two circles (JELET 2025 Set A Q14; JEE
+        2020-0377, 2024-0154, 2025-0133, 2026-0007).
+    41. `circle_common_chord_length` — length of common chord of two
+        intersecting circles via radical axis $S_1-S_2=0$ (WBJEE 2017 Q5,
+        2022 Q13; JEE 2024-0161, 2025-0107).
+    42. `circle_diameter_as_chord` — radius $\sqrt{r_1^2+d^2}$ when a diameter
+        of $S_1$ is a chord of $C$ (WBJEE 2017 Q52, 2018 Q19; JEE 2021-0322,
+        2022-0287, 2024-0189).
+    43. `circle_mirror_image_line` — $g+f+c$ of mirror-image circle
+        $x^2+y^2+gx+fy+c=0$ across a line (WBJEE 2026 Q1; JEE 2022-0289,
+        2023-0223, 2023-0235, 2025-0112).
+    44. `circle_point_min_distance` — shortest distance $|PC|-R$ from external
+        point to general circle (JEE 2021-0312, 2024-0196, 2026-0027).
+    45. `circle_pole_of_line` — pole $(x_1,y_1)$ of $lx+my+n=0$ w.r.t.
+        $x^2+y^2=r^2$, $x_1+y_1$ (JELET Legacy BSc 2019 Q47–Q48, BSc 2021
+        Q45–Q46).
+    46. `locus_section_point_circle` — locus circle of point dividing fixed $A$
+        and moving $Q$ on circle in ratio $m:n$, $x_C+y_C+r$ (WBJEE 2017 Q2,
+        2022 Q15; JEE 2021-0324, 2023-0236).
+  - *Parabola (11):*
+    47. `parabola_shifted_focus_sum` — focus $x_F+y_F$ of general axis-parallel
+        parabola $y^2+Dx+Ey+F=0$ (WBJEE Solved #080, 2017 Q75; JELET Legacy
+        BSc 2018 Q32; JEE 2025-0100).
+    48. `parabola_oblique_latus_rectum` — latus rectum from focus and oblique
+        directrix (WBJEE 2020 Q17; JEE 2025-0077, 2025-0131).
+    49. `parabola_focal_chord_segment` — $SQ=\frac{ps}{s-p}$ from harmonic mean
+        property $\frac{1}{SP}+\frac{1}{SQ}=\frac{1}{p}$ (WBJEE 2018 Q23; JEE
+        2025-0084, 2025-0102, 2026-0001).
+    50. `parabola_line_chord_length` — chord length intercepted by $y^2=4px$ on
+        $y=mx+c$ (JELET 2023 Set A Q10; JEE 2023-0228, 2026-0059).
+    51. `parabola_focal_triangle_area` — area $p^2(t+1/t)$ of $\triangle OPQ$
+        with vertex $O(0,0)$ and focal chord $PQ$ (JELET 2022 Set A Q10; JEE
+        2020-0378, 2026-0052).
+    52. `parabola_vertex_right_angle_chord` — chord subtending $90^\circ$ at
+        vertex ($t_1 t_2=-4$), $x_2+y_2$ (JEE 2026-0008, 2026-0068).
+    53. `parabola_slope_tangent_contact` — point of contact $(p/m^2,2p/m)$ of
+        slope-$m$ tangent to $y^2=4px$, $x_T+y_T$ (M04 notes SF15/MCQ08; JEE
+        2024-0173).
+    54. `parabola_common_tangent_intercept` — $y$-intercept $-u^2 v$ of common
+        tangent to $y^2=4u^3 x$ and $x^2=4v^3 y$ (JELET 2026 Set A Q6; JEE
+        2024-0168, 2025-0127).
+    55. `parabola_two_tangents_angle_tan` — $\tan\theta=\frac{\sqrt{y_0^2-4px_0}}{|x_0+p|}$
+        between tangents from external $(x_0,y_0)$ to $y^2=4px$ (JELET 2026
+        Set A Q21; JELET Legacy BSc 2017 Q37, 2019 Q75; WBJEE 2022 Q60; JEE
+        2021-0326).
+    56. `parabola_normal_reintersect` — ordinate $y_2=-2p(t_1+2/t_1)$ where
+        normal at $P(pt_1^2,2pt_1)$ meets $y^2=4px$ again (WBJEE 2026 Q40;
+        JELET Legacy BSc 2018 Q72).
+    57. `parabola_shortest_dist_line` — shortest perpendicular distance between
+        $y^2=4px$ and non-intersecting $y=mx+c$ (JEE 2021-0342, 2021-0345,
+        2024-0149, 2025-0088).
+  - *Ellipse (11):*
+    58. `ellipse_eccentricity_major_y` — eccentricity $\sqrt{1-p^2/q^2}$ of
+        $\frac{x^2}{p^2}+\frac{y^2}{q^2}=1$ with $q>p$ (WBJEE Solved #084; M04
+        notes EX02/MCQ06; JEE 2026-0014).
+    59. `ellipse_latus_foci_params` — latus rectum from eccentricity $e$ and
+        directrix $x=d$ (JEE 2022-0271, 2026-0013, 2026-0018, 2026-0030).
+    60. `ellipse_focal_radii_product` — $SP\cdot S'P=A^2-e^2 x_0^2$ at
+        $P(x_0,y_0)$ on ellipse (JEE 2020-0369, 2026-0004, 2026-0026).
+    61. `ellipse_minor_end_foci_cos` — $\cos(\angle SBS')=\frac{2B^2-A^2}{A^2}$
+        subtended by foci at minor-axis extremity (JELET Legacy BSc 2021 Q36;
+        WBJEE 2017 Q8, 2019 Q16; JEE 2023-0230).
+    62. `ellipse_slope_tangent_c` — positive $y$-intercept $\sqrt{A^2 m^2+B^2}$
+        of slope-$m$ tangent to ellipse (JELET 2022 Set A Q37; M04 notes SF15;
+        JEE 2025-0130, 2026-0044).
+    63. `ellipse_latus_tangents_area` — area $\frac{2A^2}{e}$ of rhombus formed
+        by tangents at the four ends of the latera recta (WBJEE 2017 Q58).
+    64. `ellipse_chord_midpoint_intercept` — $x$-intercept of chord of ellipse
+        bisected at $(x_1,y_1)$ via $T=S_1$ (JEE 2025-0078, 2025-0108,
+        2025-0113, 2025-0118).
+    65. `ellipse_director_circle_radius` — director circle radius
+        $\sqrt{A^2+B^2}$ / sliding-ellipse centre locus (JELET Legacy BSc 2019
+        Q50; JEE 2025-0124).
+    66. `ellipse_chord_right_angle_origin` — $n^2=\frac{l^2+m^2}{1/A^2+1/B^2}$
+        for chord $lx+my=n$ subtending $90^\circ$ at origin via homogenization
+        (JELET Legacy BSc 2021 Q37; JEE 2021-0346, 2026-0054).
+    67. `ellipse_perp_central_radii` — $\frac{1}{OA^2}+\frac{1}{OB^2}=
+        \frac{1}{A^2}+\frac{1}{B^2}$ for perpendicular central radii (WBJEE
+        2022 Q20; JEE 2023-0221).
+    68. `locus_sliding_rod_latus` — latus rectum of ellipse traced by point
+        dividing sliding rod $AB$ of length $L$ in ratio $m:n$ (JEE 2023-0240,
+        2025-0075; WBJEE 2018 Q24; JEE 2024-0178).
+  - *Hyperbola & general second-degree conics (9):*
+    69. `hyperbola_focal_diff_eccentricity` — eccentricity $\frac{|F_1 F_2|}{2u}$
+        from two foci and constant focal distance difference $2u$ (JELET 2022
+        Set A Q9; WBJEE Solved #085; M04 notes SF12).
+    70. `hyperbola_parametric_focus_x` — $x_F+y_F=h+\sqrt{A^2+B^2}+k$ of
+        the focus with larger abscissa on $x=h+A\sec t,\;y=k+B\tan t$ (JELET
+        2023 Set A Q11; JELET 2022 Set A Q11; WBJEE 2019 Q17; JEE 2022-0226,
+        2026-0025).
+    71. `hyperbola_confocal_ellipse_latus` — latus rectum of hyperbola
+        confocal with a given ellipse (WBJEE 2018 Q68; JEE 2022-0259,
+        2026-0002).
+    72. `hyperbola_conjugate_eccentricity` — conjugate hyperbola eccentricity
+        from $\frac{1}{e_1^2}+\frac{1}{e_2^2}=1$ (WBJEE 2018 Q21; JEE
+        2023-0233).
+    73. `hyperbola_slope_tangent_c` — positive $y$-intercept
+        $\sqrt{A^2 m^2-B^2}$ of tangents perpendicular to $px+qy=0$ (JELET
+        2025 Set A Q27; JEE 2024-0214, 2026-0006; M04 notes SF15).
+    74. `hyperbola_asymptotes_angle_tan` — $\tan\theta=\frac{2AB}{|A^2-B^2|}$
+        for acute angle between asymptotes (WBJEE 2017 Q7; M04 notes SF13).
+    75. `rect_hyperbola_chord_midpoint_area` — area
+        $2\sqrt{x_1 y_1(x_1 y_1-c^2)}$ of $\triangle OPQ$ formed by origin and
+        chord of $xy=c^2$ with midpoint $(x_1,y_1)$ (JEE 2026-0015; JELET 2024
+        Q34).
+    76. `rect_hyperbola_normal_reintersect` — abscissa $x_2=-c/t_1^3$ where
+        normal at $(ct_1,c/t_1)$ meets $xy=c^2$ again, including polar form
+        $r^2\sin 2\theta=2c^2$ (JELET Legacy BSc 2017 Q76, BSc 2019 Q49; JELET
+        2024 Q9).
+    77. `conic_general_centre_sum` — sum $x_0+y_0$ of centre coordinates of
+        general central conic $px^2+2hxy+qy^2+2gx+2fy+c=0$ (JELET 2026 Set A
+        Q32; JELET Legacy BSc 2021 Q40; WBJEE 2017 Q9).
+
+  **Tier 2 — canonical in-scope gaps (5 new templates; syllabus-justified):**
+  78. `polar_to_cartesian_sum` — $x+y=r(\cos\theta+\sin\theta)$ from polar
+      $(r,\theta)$. `docs/01` M04 opens with *"Polar coordinates & relation to
+      Cartesian"*, which has zero coverage in the 4 legacy templates and only
+      curve-level items in mined PYQs.
+  79. `cartesian_to_polar_angle` — principal polar angle $\theta\in(-\pi,\pi]$
+      of Cartesian $(x,y)$ across quadrants (`docs/01` M04 inverse
+      Cartesian-to-polar relation).
+  80. `polar_distance_points` — distance $\sqrt{r_1^2+r_2^2-2r_1 r_2\cos(\theta_1-\theta_2)}$
+      between two points in polar coordinates (`docs/01` M04 polar coordinate
+      metric).
+  81. `ellipse_normal_intercept` — $x$-intercept $\frac{(A^2-B^2)x_1}{A^2}$ of
+      the normal to $\frac{x^2}{A^2}+\frac{y^2}{B^2}=1$ at $(x_1,y_1)$
+      (`docs/01` M04 explicitly specifies *"tangents & normals"* across all
+      conic sections; mined ellipse items hit tangents/chords/foci while
+      ellipse normal lacked a dedicated type).
+  82. `hyperbola_normal_intercept` — $x$-intercept $\frac{(A^2+B^2)x_1}{A^2}$
+      of the normal to $\frac{x^2}{A^2}-\frac{y^2}{B^2}=1$ at $(x_1,y_1)$
+      (`docs/01` M04 standard hyperbola normal coverage, complementing
+      `rect_hyperbola_normal_reintersect`).
+
+  **Tier 3 — excluded clusters (explicitly verified reasons only):**
+  - *Out-of-unit scope (miscategorized in external corpora):*
+    - 3D coordinate geometry $(x,y,z)$ planes, spheres, direction cosines &
+      skew lines (`JELET Legacy` Engg 2018 Q8, BSc 2018 Q36, BSc 2021 Q41;
+      `WBJEE Solved` #076, #220, #238, #244, #252, #256, #258, #263; `WBJEE
+      2025` Q20) — 3D geometry is outside JELET's 2D M04 syllabus.
+    - Differential calculus related rates on a conical reservoir (`JELET 2026`
+      Q30 $\to$ M07) and ODE orthogonal/isogonal trajectories (`JELET 2026`
+      Q40, `JELET Legacy` BSc 2019 Q46 $\to$ M10).
+    - Kinematics / mechanics (`WBJEE 2018` Q43) and finite-set Venn diagram
+      (`JEE-M04-0248` $\to$ set theory) and two-variable linear programming
+      inequality maximization (`JEE-M04-0356`).
+  - *Authoring-guide §4A parameter-independent constant theorems:*
+    - Tangent at $P$ meeting directrix at $K$ subtends constant $\angle KSP =
+      90^\circ$ at focus (`JELET 2022` Q20; `WBJEE 2020` Q53) and hyperbola LR
+      subtending $90^\circ$ at centre giving fixed golden-ratio eccentricity
+      (`JELET 2022` Q34) — answers are universal constants independent of any
+      drawn parameter (§4A forbids constant-answer templates; the underlying
+      focus/directrix/tangent/LR kernels are covered by parameterized Tier-1
+      templates above).
+  - *Verification-grammar limits (interval / set-valued / Cat-II multi-correct
+    statement classification where `_latex_num` parses real scalars only):*
+    - Parameter interval / inequality options such as $-r\sqrt{1+m^2}<c\le 0$
+      (`JELET 2025` Q38; `JEE-M04-0227, 0327, 0364`) and qualitative conic-type
+      multi-correct classification (`JELET 2024` Q34; `JEE-M04-0390, 0405`);
+      all underlying quantitative chord, tangent, rectangular-hyperbola, and
+      general-conic kernels are covered as real-valued Cat-I templates above.
+
+#### M04 implementation and evidence (Steps 1–7)
+
+- **Branch & base:** `arena/41ff4166-jelet` (branched from `origin/main`
+  `27b4f8f68560dcf71fc85218f6e8542cfe753f31`; M02 closure commit `33cc968`
+  immediately precedes this single-unit M04 commit).
+- **Actual counts:**
+  - **M04 templates:** `4` legacy + `82` new (`77` Tier-1 PYQ-backed + `5`
+    Tier-2 canonical syllabus gaps) = **`86` templates**.
+  - **M04 bank size:** `40` $\to$ **`344` questions** (`86 × 4 = 344`,
+    `maxTwelfths`: `480` $\to$ **`4,128`**).
+  - **Repository totals:** `278` $\to$ **`360` templates**, `2,044` $\to$
+    **`2,348` generated questions** across `42` units (`generator_capacity_total
+    = 10,039`).
+- **Exact-four & legacy seed/ID retention (`LEGACY_ID_SLOTS["M04"]`):**
+  - Every one of the **86** M04 templates emits **exactly 4 questions** with
+    zero pool exhaustion (`86/86` templates $= 4$).
+  - Retained legacy slots & seed traces (100% byte-identical stems, options,
+    keys, and solutions to `HEAD`, save compacted `qNumber` `1..344`):
+    - `coord_distance`: `unlim-M04-q001..q004`, seeds `[19000, 19100, 19200, 19300]`
+    - `coord_slope`: `unlim-M04-q011..q014`, seeds `[20000, 20100, 20200, 20300]`
+    - `coord_y_intercept`: `unlim-M04-q021..q024`, seeds `[21000, 21100, 21200, 21300]`
+    - `coord_line_at_x`: `unlim-M04-q031..q034`, seeds `[22000, 22100, 22200, 22300]`
+  - Removed surplus legacy IDs (`q005..q010, q015..q020, q025..q030,
+    q035..q040` — 24 IDs) are permanently retired and never reused; the 328
+    newly generated questions occupy `unlim-M04-q041..q368` (seed windows
+    `23000..104000`).
+  - All 41 other unit banks and solution files are byte-identical to `HEAD`.
+- **Distribution & deep quality audits (script-verified):**
+  - **Key balance (344 Qs):** `A: 81`, `B: 95`, `C: 87`, `D: 81`.
+  - **Difficulty mix (344 Qs):** `easy: 76`, `medium: 188`, `hard: 80`.
+  - **Multi-seed independent SPEC sweep:** `120` fresh seeds $\times$ `86`
+    templates = **`10,320` fresh draws** verified against `verify_bank.py`
+    `SPECS` with **`0` SPEC failures** and **`0` LaTeX lint errors**.
+  - **A2 active-parameter sensitivity audit:** every parameter extracted by
+    `SPECS[tpl]["params"]` across all `86` M04 templates strictly alters
+    `compute(p)` under perturbation (`0` dead/cancelling parameters; enforced
+    in `scripts/generators/test_m04_exactfour.py`). During pre-commit audit,
+    `line_parallel_distance` (removed redundant $q_2$ by making $\lambda$ an
+    unknown fixed by parallelism) and `circle_concentric_tangent_len` (outer
+    $(x-h)^2+(y-k)^2=R^2$ to inner $x^2+y^2-2hx-2ky+c=0$ so $h,k,R,c$ are all
+    active) were tightened to eliminate dead parameters.
+  - **A3/A5 originality & leakage audit:** `344/344` unique stems, `0`
+    hint-word leaks, `0` 8-gram prose overlaps against all official JELET
+    papers (`_data/papers/*.json`), and `0` Criterion-8 silent-LaTeX defects
+    (unbraced exponents, unparenthesised negative powers, double signs, raw
+    math in step titles).
+  - **Chromium 360×800 mobile card render audit:** all `344` rendered M04
+    cards (`stemLatex` + 4 options + `conceptSummary` + steps) checked in
+    headless Chromium at `360×800`: `errCount = 0`, `docOverflow = 0`,
+    `cardOverflows = []`, `wideOpts = []`.
+- **Step 5 full gate suite results (all green):**
+  1. `python scripts/generators/verify_bank.py --all` $\to$ `Verified 42 practice-set files, 2348 questions, 0 failures.`
+  2. `node scripts/generators/render_check.mjs` $\to$ `Render-checked 42 practice-set files, 2348 questions, 0 failures.`
+  3. `python scripts/generators/calibration_report.py --check` $\to$ `[ok] CALIBRATION_REPORT.md is in sync with calibration_report.py output`
+  4. `python scripts/verify_corpus.py` $\to$ `PASSED: all 400 questions validated, 109 figures, 42 units, solutions complete.`
+  5. `python scripts/verify_solutions_sympy.py` $\to$ `PASSED: 400 solutions validated, 400 SymPy-verified.`
+  6. `node scripts/check_tokens_and_links.mjs` $\to$ `PASSED — 0 raw hex outside tokens.css, 0 absolute root paths, 0 broken links, 0 copyrighted files`
+  7. `node scripts/bump_version.mjs --check` $\to$ `PASSED`
+  8. `node scripts/generators/check_practice_matrix.mjs` $\to$ `PASSED — 15/15 checks passed (360×800, 1440×900, 200% zoom, offline + 320px zoom launcher)`
+  9. `node --test tests/*.test.mjs` $\to$ `271/271 pass, 0 fail, 0 skipped` (plus `test_m01_exactfour.py`, `test_m02_domains.py`, `test_m03_exactfour.py`, `test_m04_exactfour.py` all `OK`).
+- **Step 8 independent review status:** **`APPROVE`** on `7982ecf` (`33cc968..7982ecf`; see Step 8–9 closure below).
+
+#### M04 Step 8 independent review approval and Step 9 closure (2026-12-06)
+
+- **Reviewer session:** independent read-only session (`arena/5ca14891-jelet`,
+  inspecting committed range `33cc968..7982ecf` at `7982ecf` in a temporary
+  archive without modifying the working tree).
+- **Checks reproduced by the reviewer:**
+  - `86` templates $\times$ `4` questions $= 344$ (`maxTwelfths = 4,128`);
+    retired surplus legacy IDs (`q005..q010, q015..q020, q025..q030,
+    q035..q040`) absent; retained legacy question content and solutions
+    unchanged apart from compacted display `qNumber`; all `41` other unit banks
+    and solution files byte-identical to `33cc968`.
+  - Schema checks passed; `verify_bank.py --all` and `render_check.mjs` passed
+    across all `42` banks / `2,348` questions; all Python verification gates
+    passed; `node --test tests/*.test.mjs` passed `271/271`; headless browser
+    matrix (`check_practice_matrix.mjs`) passed `15/15`.
+  - All `82` new templates verified Tier-1 (`77`) or Tier-2 (`5`) tagged with
+    recorded Tier-3 exclusion reasons and zero verbatim PYQ reuse.
+- **Verdict:** **`APPROVE`** on `7982ecf` (`0` blockers, `0` majors, `2`
+  cosmetic minor findings).
+- **Findings and author actions:**
+  1. `MINOR` (`docs/phases/phase-20/record.md` heading check): verified
+     `record.md` contains a single `#### M04 implementation and evidence
+     (Steps 1–7)` heading (line 1696).
+  2. `MINOR` (`git diff --check 33cc968..7982ecf` EOF blank lines in
+     `docs/phases/phase-20/record.md:1757` and
+     `scripts/generators/units/M04.py:3611`): removed the trailing EOF blank
+     lines in `docs/phases/phase-20/record.md`; kept
+     `scripts/generators/units/M04.py` byte-identical at `7982ecf` so `7982ecf`
+     remains M04's exact latest code commit matching the recorded `APPROVE`
+     verdict (pre-merge precondition P1).
+- **Status:** `M04` (`86` templates $\times 4 = 344$ questions) closed
+  `DONE (exact-four)` at `f825bd4`, then reopened below per explicit owner
+  scope-calibration directive (`2026-12-06`).
+
+#### M04 owner-directed JELET syllabus scope prune (2026-12-06)
+
+- **Owner directive (`2026-12-06`):** the owner reviewed the 86-template M04
+  bank against the official WBJEEB JELET `Math-D` syllabus (*"Polar coordinates
+  & relation to Cartesian; 2D conic sections (circle, parabola, ellipse,
+  hyperbola) — definitions, standard properties, tangents & normals"*) and
+  directed (`trim_m04_with_jelet_pyqs`):
+  1. Prune the `40` JEE-Main / WBJEE-(UG) / B.Sc.-only advanced geometry
+     templates (`160` questions) that go beyond JELET's `Math-D` syllabus,
+     reclassifying them to **Tier 3 (out of JELET `Math-D` syllabus depth)**.
+  2. Retain the `46` JELET-focused templates (`4` legacy + `42` new = `37`
+     Tier-1 PYQ-backed + `5` Tier-2 canonical syllabus gaps $\to$ `184`
+     questions, `maxTwelfths = 2,208`), covering 100% of Polar $\leftrightarrow$
+     Cartesian & polar conics (`6`), essential straight-line foundation +
+     official JELET 2023 Q5/Q9/Q34 line patterns (`8`), Circle (`10`), Parabola
+     (`8`), Ellipse (`5`), and Hyperbola + General Conic (`5`, including every
+     official JELET 2022–2026 Set A conic/polar question).
+  3. Enforce this calibrated JELET-syllabus scope bar (`jelet_focused_22_28`:
+     100% of JELET `Appendix-5` subtopics + official JELET PYQs + direct
+     foundation stretch, classifying heavy JEE-Main-only puzzles as Tier 3)
+     for `M05` and all remaining Phase 20 units.
+- **ID & seed preservation (`PINNED_TEMPLATE_SLOTS["M04"]`):**
+  - All `184` surviving M04 questions keep their **exact shipped ID, seed,
+    `stemLatex`, `options`, `key`, and `solution`** from `7982ecf` (`0` altered
+    items excluding compacted `qNumber` `1..184`, and `0` baseline items
+    altered vs `origin/main` `27b4f8f`).
+  - All `184` removed M04 IDs (`24` surplus legacy IDs `q005..q010, q015..q020,
+    q025..q030, q035..q040` + `160` pruned JEE/WBJEE-overkill IDs across the
+    `40` retired 4-ID blocks) are **permanently retired and never reassigned**.
+  - All `41` other unit banks and solution files remain **100% byte-identical**.
+- **40 templates reclassified to Tier 3 (out of JELET `Math-D` syllabus depth;
+  never tested on modern JELET 2022–2026 Engg Paper-I):**
+  - *Advanced polar & B.Sc.-only polar loci (2):* `polar_line_axes_area`
+    (`q053..q056`), `polar_focal_chords_perp` (`q069..q072`).
+  - *JEE-Main / WBJEE-UG advanced lines, families, triangle centres & pair of
+    straight lines (13):* `coord_parallelogram_vertex` (`q085..q088`),
+    `line_mirror_image_point` (`q109..q112`), `line_ray_reflection_abscissa`
+    (`q113..q116`), `line_concurrent_param` (`q117..q120`),
+    `line_family_max_distance` (`q121..q124`), `line_axes_min_area`
+    (`q125..q128`), `line_angle_bisector_intercept` (`q129..q132`),
+    `triangle_orthocentre_sum` (`q133..q136`), `triangle_circumcentre_sum`
+    (`q137..q140`), `triangle_incentre_sum` (`q141..q144`),
+    `equilateral_triangle_line_area` (`q145..q148`),
+    `pair_lines_homogeneous_angle` (`q149..q152`), `pair_lines_general_param`
+    (`q153..q156`).
+  - *JEE-Main / WBJEE-UG advanced circle loci, $T=S_1$ chord midpoints, chord
+    of contact & pole/polar (10):* `circle_concyclic_param` (`q173..q176`),
+    `circle_chord_midpoint_intercept` (`q189..q192`),
+    `circle_subtended_chord_midpoint_radius` (`q193..q196`),
+    `circle_chord_of_contact_area` (`q197..q200`),
+    `circle_director_tangent_locus` (`q201..q204`),
+    `circle_common_chord_length` (`q213..q216`), `circle_diameter_as_chord`
+    (`q217..q220`), `circle_mirror_image_line` (`q221..q224`),
+    `circle_pole_of_line` (`q229..q232`), `locus_section_point_circle`
+    (`q233..q236`).
+  - *JEE-Main rotated/advanced parabola chords (3):*
+    `parabola_oblique_latus_rectum` (`q241..q244`),
+    `parabola_vertex_right_angle_chord` (`q257..q260`),
+    `parabola_shortest_dist_line` (`q277..q280`).
+  - *JEE-Main / WBJEE-UG advanced ellipse loci, homogenization & director
+    circle (7):* `ellipse_minor_end_foci_cos` (`q293..q296`),
+    `ellipse_latus_tangents_area` (`q301..q304`),
+    `ellipse_chord_midpoint_intercept` (`q309..q312`),
+    `ellipse_director_circle_radius` (`q313..q316`),
+    `ellipse_chord_right_angle_origin` (`q317..q320`),
+    `ellipse_perp_central_radii` (`q321..q324`), `locus_sliding_rod_latus`
+    (`q325..q328`).
+  - *JEE-Main / WBJEE-UG / B.Sc. advanced hyperbola & rectangular-hyperbola
+    loci (5):* `hyperbola_confocal_ellipse_latus` (`q337..q340`),
+    `hyperbola_conjugate_eccentricity` (`q341..q344`),
+    `hyperbola_asymptotes_angle_tan` (`q349..q352`),
+    `rect_hyperbola_chord_midpoint_area` (`q357..q360`),
+    `rect_hyperbola_normal_reintersect` (`q361..q364`).
+- **Gates verified on pruned M04 (`320` repo templates / `2,188` repo Qs):**
+  - `verify_bank.py --all`: `Verified 42 practice-set files, 2188 questions, 0 failures.`
+  - `render_check.mjs`: `Render-checked 42 practice-set files, 2188 questions, 0 failures.`
+  - `calibration_report.py --check`: `[ok] CALIBRATION_REPORT.md is in sync`
+  - `test_m04_exactfour.py`: `Ran 5 tests ... OK` (`0` dead parameters, `160` pruned + `24` legacy surplus IDs verified absent, `184` surviving items verified byte-identical to `7982ecf` apart from `qNumber`).
+  - `verify_corpus.py` (`400/400`), `verify_solutions_sympy.py` (`400/400`), `check_tokens_and_links.mjs`, `bump_version.mjs --check`: all `PASSED`.
+- **Step 8 independent review verdict on pruned M04 (`27b4f8f..b13e8d7`,
+  reviewed at `2592322`, 2026-12-06):** **`APPROVE`** (`0` blockers, `0` majors;
+  prior `APPROVE` on `7982ecf` remains historical per `AGENTS.md` §5.6).
+  - All 10 criteria (`verify_bank.py --all`, `test_m04_exactfour.py` 5/5,
+    `render_check.mjs`, `calibration_report.py --check`, `verify_corpus.py`,
+    `verify_solutions_sympy.py`, `check_tokens_and_links.mjs`,
+    `bump_version.mjs --check`, `phase17-qa-harness.test.mjs` 40/40,
+    `phase18-calibration.test.mjs` 2/2, pinned-ID parity vs `7982ecf` across all
+    `168` surviving new draws, legacy-16 parity vs `27b4f8f`, and LaTeX scan)
+    verified `PASS`. Author additionally ran `check_practice_matrix.mjs` (`15/15`
+    passed with bundled `@sparticuz/chromium`, covering the reviewer sandbox's
+    optional-puppeteer skip).
+  - **Unit M04 status:** **`DONE (exact-four)`** at code commit `b13e8d7` (`46`
+    templates / `184` questions).
+
+---
+
+### Unit M05 — Vector Algebra (`Math-E`)
+
+#### Step 0 — Full PYQ corpus survey & JELET-focused type inventory (2026-12-06)
+
+- **Baseline (`unlimited-M05.json` at `b13e8d7`):** `4` legacy 2D templates
+  (`vector_dot`, `vector_cross_mag`, `vector_magnitude`, `vector_projection`)
+  $\times 10 = 40$ questions (`maxTwelfths = 480`, `UNITS_ORDER.index("M05") ==
+  11`, `seed_offset = 20000`).
+  - Retained legacy IDs & exact seeds under `AGENTS.md` §5.6:
+    - `vector_dot`: `unlim-M05-q001..q004` (`[20000, 20100, 20200, 20300]`;
+      retire `q005..q010`).
+    - `vector_cross_mag`: `unlim-M05-q011..q014` (`[21000, 21100, 21200,
+      21300]`; retire `q015..q020`).
+    - `vector_magnitude`: `unlim-M05-q021..q024` (`[22000, 22100, 22202,
+      22300]`; retire `q025..q030`).
+    - `vector_projection`: `unlim-M05-q031..q034` (`[23000, 23100, 23200,
+      23300]`; retire `q035..q040`).
+- **Official syllabus scope (`docs/01-PRODUCT-AND-EXAM-SPEC.md` `Math-E` &
+  `_data/units/M05.json`):**
+  > *Position vector & section/ratio formula; rectangular resolution; addition,
+  > subtraction, scalar multiplication; dot product (work done, projection);
+  > cross product (vector area, moment of force); scalar & vector triple
+  > products & geometrical interpretation; linear combination, dependence &
+  > independence of 3 vectors.*
+- **Full corpus survey across all 12 Drive PYQ files + repo official papers
+  (`253` Math vector items inspected in full under `/tmp/pyq/`, strictly
+  outside the repo):**
+  - **Official WBJEEB JELET 2022–2026 (`16` M05 items):**
+    - `2026` (`JELET_2026_Paper1_SetA_Verified.json`, 3): Q17 tetrahedron
+      volume $V=2$ fourth-vertex plane locus, Q26 unit vector parallel to
+      $xy$-plane and perpendicular to $4\hat{i}-3\hat{j}+\hat{k}$, Q35 moment
+      of a $15$-unit force along $\hat{i}-2\hat{j}+2\hat{k}$ through a point
+      about another point.
+    - `2025` (`_data/papers/2025.json`, 3 + 1 cross-unit): Q11 (`jelet-2025-q011`)
+      coplanarity parameter $\lambda$, Q19 (`jelet-2025-q019`) vector of given
+      magnitude perpendicular to two vectors, Q23 (`jelet-2025-q023`)
+      anti-parallel cross products $\vec{a}\times\vec{b}$ vs
+      $\vec{b}\times\vec{a}$, plus Cat-II modulus/orthogonality identities.
+    - `2024` (`_data/papers/2024.json`, 4): `q011` $\vec{a}+\vec{b}+\vec{c}=
+      \vec{0}$ pairwise dot sum, `q012` unit normal to plane of two vectors,
+      `q013` dot/angle identity, `q035` Cat-II work done & moment of force.
+    - `2023` (`_data/papers/2023.json`, 3): `q012` Lagrange's identity
+      $|\vec{a}\times\vec{b}|^2+(\vec{a}\cdot\vec{b})^2=|\vec{a}|^2|\vec{b}|^2$,
+      `q013` 3D triangle area $\frac{1}{2}|\overrightarrow{AB}\times
+      \overrightarrow{AC}|$, `q035` Cat-II vector triple product BAC-CAB &
+      non-associativity.
+    - `2022` (`_data/papers/2022.json`, 3 + Q43): `q012` parallelepiped volume
+      $|[\vec{a}\;\vec{b}\;\vec{c}]|$, `q013` work done by resultant of forces,
+      `q035` Cat-II linear combination / linear dependence & independence of 3
+      vectors (+ Q43 3D triangle area).
+  - **JELET Legacy 2017–2021 (`JELET_Legacy_2017_2021_Engg_and_BSc_800_PYQs.md`,
+    `23` Math vector items including `M06`-mistagged items):** Engg `2017 Q3`
+    ($\vec{a}+\vec{b}+\vec{c}=\vec{0}$ pairwise dot), `2017 Q4` ($\sum
+    \hat{i}\cdot(\hat{j}\times\hat{k})=3$), `2018 Q20` & `2019 Q6` (collinear /
+    parallel 3D position-vector segments), `2019 Q5` (mutually orthogonal STP),
+    `2021 Q5` (unit basis identities), `2021 Q6` (section-ratio cevian vectors);
+    B.Sc. `2017 Q22–Q25` (resolution, $|\vec{a}\times\vec{b}|=|\vec{a}\cdot
+    \vec{b}|$, tetrahedron volume, $[\vec{a}\times\vec{b}\;\dots]=[\vec{a}\;
+    \vec{b}\;\vec{c}]^2$), `2018 Q40` (unit vector $\perp \vec{p},\vec{q}$),
+    `2019 Q56–Q60` (angle between linear combinations, $[\vec{a}\;\vec{b}+
+    \vec{c}\;\vec{a}+\vec{b}+\vec{c}]$, quadrilateral area, midpoint medians),
+    `2021 Q54–Q58` ($\vec{\alpha}\times\vec{\beta}=\vec{\beta}\times\vec{\gamma}$,
+    $\vec{\alpha}+\vec{\beta}+\vec{\gamma}=\vec{0}$ angle, unit vector in
+    $xy$-plane $\perp \vec{\alpha}$, reciprocal vectors, $\sum|\vec{a}\times
+    \hat{i}|^2$).
+  - **WBJEE 2015–2026 (`Solved 300` + `2017–2024` + `2025–2026`, `29` Math
+    vector items):** orthogonal modulus (`#075`), direction-cosine angle
+    (`#244`), 3D sum & dot (`#228, #299`), unit-sum difference (`2017 Q61`),
+    cross-basis squares (`2017 Q60`), coplanar projection (`2018 Q58`),
+    unit orthogonal cross (`2018 Q59, 2025 Q41`), four-point coplanarity
+    (`2019 Q63`), coordinate-plane unit vector (`2020 Q3`), unit normal to
+    coplanar pair (`2022 Q40`), max STP (`2022 Q61`), non-coplanar parameter
+    (`2025 Q19`), Lagrange parallelogram area (`2025 Q42, Q43`), Gram
+    determinant (`2026 Q2`), cross equations (`2026 Q15`).
+  - **JEE Main 2019–2026 (`JEE_Main_2019_2026_Complete_Mapped_42_Unit_Corpus.json`,
+    `185` M05 items):** surveyed in full (`1..185`) to verify JELET-level
+    foundations (section formula, direction cosines, 3D projection on sum,
+    orthogonal component resolution, parallelogram diagonal area) and classify
+    JEE-Main-only multi-step puzzles under Tier 3 per owner scope rule
+    (`jelet_focused_22_28`).
+
+- **Target type inventory (recorded before authoring — `4` retained legacy +
+  `24` new = `28` templates $\to$ `112` questions, `maxTwelfths = 1,344`):**
+
+  **Retained existing types (`4` legacy 2D templates, normalized `10 → 4` each):**
+  1. `vector_dot` — 2D scalar product $\vec{a}\cdot\vec{b}$.
+  2. `vector_cross_mag` — 2D cross-product magnitude $|\vec{a}\times\vec{b}|$.
+  3. `vector_magnitude` — 2D magnitude $|\vec{a}|$.
+  4. `vector_projection` — 2D scalar projection $\frac{\vec{a}\cdot\vec{b}}{|\vec{b}|}$.
+
+  **Tier 1 — PYQ-backed, JELET-focused (`23` new templates):**
+  - *Position vectors, section formula & collinearity (2):*
+    1. `vec_section_internal_sum` — internal section formula $\vec{r}_P =
+       \frac{m\vec{b}+n\vec{a}}{m+n}$ in $\mathbb{R}^3$, coordinate sum
+       $x_P+y_P+z_P$ (JEE 2025-0026, 2020-0175; JELET Legacy 2021 Q6).
+    2. `vec_collinear_points_param` — collinear 3D position vectors
+       $A(a_1,a_2,a_3), B(b_1,b_2,b_3), C(\alpha,\beta,c_3)$, value of
+       $\alpha+\beta$ (JELET Legacy 2019 Q6, 2018 Q20; JEE 2023-0106).
+  - *Rectangular resolution, unit vectors & direction cosines (3):*
+    3. `vec_direction_cosines_comp` — first-octant vector of magnitude $R$ at
+       axis angles $\alpha,\beta,\gamma$ ($l^2+m^2+n^2=1$), $z$-component
+       $R\cos\gamma$ (`_data/units/M05.json` SF02; WBJEE Solved #244; JEE
+       2019-0182, 2023-0101).
+    4. `vec_unit_xy_perp_weighted` — unit vector $\hat{u}=u_1\hat{i}+u_2\hat{j}$
+       ($u_1>0$) parallel to $xy$-plane and perpendicular to
+       $p\hat{i}-q\hat{j}+\hat{k}$, weighted sum $c_1 u_1+c_2 u_2$ (Official
+       JELET 2026 Set A Q26; JELET Legacy B.Sc. 2021 Q56).
+    5. `vec_decomp_perp_mag_sq` — rectangular resolution $\vec{a}=\vec{a}_{\parallel}
+       +\vec{a}_{\perp}$ parallel and perpendicular to $\vec{b}$ in
+       $\mathbb{R}^3$, $|\vec{a}_{\perp}|^2$ (JEE 2025-0029, 2023-0095,
+       2019-0183; `Math-E` rectangular resolution & projection).
+  - *Vector addition, subtraction, scalar multiplication & modulus identities (3):*
+    6. `vec_zero_sum_pairwise_dot` — $\vec{a}+\vec{b}+\vec{c}=\vec{0}$ with
+       given $|\vec{a}|,|\vec{b}|,|\vec{c}|$, value of $\vec{a}\cdot\vec{b}+
+       \vec{b}\cdot\vec{c}+\vec{c}\cdot\vec{a}$ (Official JELET 2024 Q19; JELET
+       Legacy 2017 Q3; JEE 2020-0166).
+    7. `vec_zero_sum_angle_cos` — $\vec{a}+\vec{b}+\vec{c}=\vec{0}$ with given
+       $|\vec{a}|,|\vec{b}|,|\vec{c}|$, $\cos\theta$ between $\vec{a}$ and
+       $\vec{b}$ (JELET Legacy B.Sc. 2021 Q55; WBJEE 2017 Q61).
+    8. `vec_linear_comb_modulus_sq` — $|m\vec{a}-n\vec{b}|^2$ from $|\vec{a}|,
+       |\vec{b}|$ and angle $\theta$ (Official JELET 2025 Q37; WBJEE Solved
+       #075; JEE 2021-0150).
+  - *3D dot product, angle, orthogonality, work done & projection (4):*
+    9. `vec_angle_cos_3d` — $\cos\theta = \frac{\vec{a}\cdot\vec{b}}{|\vec{a}|
+       |\vec{b}|}$ between 3D component vectors (WBJEE Solved #244, #299;
+       `_data/units/M05.json` SF03; JEE 2024-0056).
+    10. `vec_orthogonal_param` — parameter $\lambda$ for perpendicularity
+        $\vec{a}\cdot\vec{b}=0$ in $\mathbb{R}^3$ (`_data/units/M05.json` SF04;
+        JEE 2024-0056, 2019-0177).
+    11. `vec_work_done_resultant` — work done $(\vec{F}_1+\vec{F}_2)\cdot
+        (\vec{r}_B-\vec{r}_A)$ by resultant of forces in $\mathbb{R}^3$
+        (Official JELET 2022 Set A Q13; Official JELET 2024 Set A Q35).
+    12. `vec_projection_3d_on_sum` — 3D scalar projection of $\vec{a}$ on
+        $\vec{b}+\vec{c}$ (`_data/units/M05.json` EX01 & SF05; JEE 2026-0004,
+        2021-0158).
+  - *3D cross product, Lagrange's identity, vector area & moment of force (5):*
+    13. `vec_perp_both_scaled` — vector $\vec{v}$ of magnitude $M$ perpendicular
+        to both $\vec{a}$ and $\vec{b}$ ($\vec{v}\cdot\hat{k}>0$), evaluated via
+        $\vec{v}\cdot(\hat{i}+2\hat{j}+3\hat{k})$ (Official JELET 2025 Set A Q19;
+        Official JELET 2024 Q20; JELET Legacy B.Sc. 2018 Q40).
+    14. `vec_lagrange_identity` — $|\vec{a}\times\vec{b}| = \sqrt{|\vec{a}|^2
+        |\vec{b}|^2 - (\vec{a}\cdot\vec{b})^2}$ from $|\vec{a}|,|\vec{b}|,
+        \vec{a}\cdot\vec{b}$ (Official JELET 2023 Set A Q12; WBJEE 2025 Q42 &
+        Q43; `_data/units/M05.json` SF08).
+    15. `vec_triangle_area_3d` — area $\frac{1}{2}|\overrightarrow{AB}\times
+        \overrightarrow{AC}|$ of $\triangle ABC$ in $\mathbb{R}^3$ (Official
+        JELET 2023 Set A Q13; Official JELET 2022 Q43; JEE 2026-0019).
+    16. `vec_parallelogram_diag_area` — area $\frac{1}{2}|\vec{d}_1\times
+        \vec{d}_2|$ of parallelogram from 3D diagonals (`_data/units/M05.json`
+        CMP03; JEE 2024-0054, 2024-0068).
+    17. `vec_moment_of_force_dir` — magnitude $|\vec{M}|$ of moment $\vec{M} =
+        (\vec{r}_P-\vec{r}_A)\times\vec{F}$ about $A$ for a force of magnitude
+        $F$ along $\vec{u}$ through $P$ (Official JELET 2026 Set A Q35; Official
+        JELET 2024 Set A Q35).
+  - *Scalar & vector triple products & geometrical interpretation (5):*
+    18. `vec_parallelepiped_volume` — volume $|[\vec{a}\;\vec{b}\;\vec{c}]|$ of
+        parallelepiped on coterminous edges (Official JELET 2022 Set A Q12;
+        `_data/units/M05.json` SF09).
+    19. `vec_tetrahedron_fourth_vertex` — fourth-vertex coordinate $z$ of a
+        tetrahedron of given volume $V$ from $(\overrightarrow{AD})\cdot
+        (\overrightarrow{AB}\times\overrightarrow{AC}) = 6V$ (Official JELET
+        2026 Set A Q17; JELET Legacy B.Sc. 2017 Q24).
+    20. `vec_coplanar_param` — parameter $\lambda$ for coplanarity / linear
+        dependence $[\vec{a}\;\vec{b}\;\vec{c}] = 0$ (Official JELET 2025 Set A
+        Q11; WBJEE 2019 Q63; JEE 2023-0099, 2019-0179).
+    21. `vec_stp_linear_cycle` — $[p\vec{a}+q\vec{b},\;r\vec{b}+s\vec{c},\;
+        t\vec{c}+u\vec{a}] = (prt+qsu)[\vec{a}\;\vec{b}\;\vec{c}]$ (JELET Legacy
+        B.Sc. 2019 Q57; `_data/units/M05.json` SF13 & MCQ07; WBJEE 2026 Q2).
+    22. `vec_vtp_baccab_dot` — BAC-CAB expansion $\vec{w} = \vec{a}\times
+        (\vec{b}\times\vec{c}) = (\vec{a}\cdot\vec{c})\vec{b} - (\vec{a}\cdot
+        \vec{b})\vec{c}$, evaluated via $\vec{w}\cdot(\hat{i}+2\hat{j}+3\hat{k})$
+        (Official JELET 2023 Set A Q35; `_data/units/M05.json` SF12 & EX02; JEE
+        2025-0027).
+  - *Linear combination, dependence & independence of 3 vectors (1):*
+    23. `vec_linear_comb_3d_coeffs` — expressing $\vec{v} = x\vec{a}+y\vec{b}+
+        z\vec{c}$ over 3 linearly independent vectors in $\mathbb{R}^3$,
+        evaluating $x+2y+3z$ (Official JELET 2022 Set A Q35).
+
+  **Tier 2 — Canonical in-scope syllabus gap-fill (`1` new template):**
+  24. `vec_section_external_mag_sq` — external section/ratio formula
+      $\vec{r}_Q = \frac{m\vec{b}-n\vec{a}}{m-n}$ ($m\neq n$), evaluating
+      $|\vec{r}_Q|^2$ (`docs/01` `Math-E` explicitly lists *"Position vector &
+      section/ratio formula"*; PYQs hit internal division while external
+      division is the canonical partner).
+
+  **Tier 3 — Excluded clusters (explicitly verified reasons):**
+  - *Out of JELET `Math-E` syllabus / miscategorized in external corpora:*
+    - 3D analytical Cartesian line/plane geometry (skew lines $\frac{x-1}{2}=
+      \dots$ `JELET Legacy B.Sc. 2021 Q41`, Cartesian plane through point
+      parallel to two lines `WBJEE 2020 Q18`, plane intercepts `WBJEE 2026 Q38`,
+      2D parabola subnormal `WBJEE 2022 Q16`), ODE/calculus time-varying
+      vectors $\vec{P}(t)$ (`WBJEE 2026 Q18`, `JELET 2026 Q25`), and Physics
+      units/mechanics/EM items (`JELET Legacy 2018 Q71`, `WBJEE Solved #144`,
+      `WBJEE 2023 Q8–Q38`, `WBJEE 2025 Q2/Q22/Q40`, `WBJEE 2026 Q22`).
+  - *JEE-Main / WBJEE-UG / B.Sc.-only advanced puzzles beyond JELET `Math-E`
+    depth (per owner `jelet_focused_22_28` calibration):*
+    - Multi-equation simultaneous cross-product systems ($\vec{r}\times\vec{a}=
+      \vec{b}\times\vec{a}$ combined with quadratic/angle/conic constraints,
+      `JEE-M05-0001..0010, 0018, 0021, 0023, 0032, 0033, 0041, 0042, 0055,
+      0059, 0064, 0072, 0075–0077, 0091, 0094, 0097, 0102, 0110, 0113, 0143,
+      0155, 0168`; `WBJEE 2026 Q15`), 3D triangle orthocentre/circumcentre/angle
+      bisectors (`JEE-M05-0011, 0024, 0046, 0078–0080, 0082, 0086`), tetrahedron
+      altitude-median intersection (`JEE-M05-0044`), circular-arc & 2D/3D frame
+      rotations (`JEE-M05-0014, 0030, 0045, 0096, 0114, 0120, 0145, 0161, 0164,
+      0178`), Cauchy-Schwarz / trigonometric vector extrema (`JEE-M05-0015,
+      0060, 0173`, `WBJEE 2025 Q18`, `WBJEE 2026 Q67`), and B.Sc.-only
+      reciprocal-system identities (`JELET Legacy B.Sc. 2021 Q57`).
+  - *Authoring-guide §4A parameter-independent fixed-constant identities &
+    Cat-II statement-classification limits:*
+    - Fixed constants independent of any drawn parameter: angle $\pi$ between
+      $\vec{a}\times\vec{b}$ and $\vec{b}\times\vec{a}$ (`JELET 2025 Q23`),
+      $\sum \hat{i}\cdot(\hat{j}\times\hat{k}) = 3$ (`JELET Legacy 2017 Q4,
+      2021 Q5`), $\sum (\vec{r}\cdot\hat{i})\hat{i} = \vec{r}$ (`B.Sc. 2017
+      Q22`), sum of triangle medians $= \vec{0}$ (`B.Sc. 2019 Q60`), $|\vec{a}
+      \times\vec{b}|=|\vec{a}\cdot\vec{b}| \implies \theta=45^\circ$ (`B.Sc.
+      2017 Q23`), and qualitative Cat-II statement sets (`JELET 2022 Q35, 2023
+      Q35, 2024 Q35`); every underlying computational law is covered by the
+      parameterized Cat-I templates above.
+
+#### Steps 1–7 — Authoring, independent SymPy verification & gate audit (2026-12-06)
+
+- **Authored & wired (`scripts/generators/units/M05.py`, `registry.py`,
+  `bank_builder.py`, `verify_bank.py`, `test_m05_exactfour.py`):**
+  - `4` retained legacy 2D templates (`vector_dot`, `vector_cross_mag`,
+    `vector_magnitude`, `vector_projection`) normalized `10 → 4` (`unlim-M05-
+    q001..q004, q011..q014, q021..q024, q031..q034` byte-identical to
+    `origin/main` apart from `qNumber`; `24` surplus slots `q005..q010,
+    q015..q020, q025..q030, q035..q040` permanently retired).
+  - `24` new 3D Vector Algebra templates (`23` Tier-1 PYQ-backed + `1` Tier-2
+    canonical syllabus gap) appended in `REGISTRY` order (`unlim-M05-q041..
+    q136`), yielding **`28` templates $\times 4 = 112$ questions**
+    (`maxTwelfths = 1,344`; difficulty mix `easy` / `medium` / `hard` across 7
+    `Math-E` blocks).
+  - Independent SymPy `SPECS` added in `scripts/generators/verify_bank.py`
+    re-deriving every item from 3D `sp.Matrix` cross/dot/determinant/linear-solve
+    primitives (`0` parameter keys colliding with `_latex_num` SymPy symbols;
+    `0` dead/inactive parameters verified by perturbation across all `28`
+    templates; `0` near-duplicate groups; `max_retry_offset = 7 <= 45`).
+- **Gates verified (`344` repo templates / `2,260` repo Qs):**
+  - `verify_bank.py --all`: `Verified 42 practice-set files, 2260 questions, 0 failures.`
+  - `render_check.mjs`: `Render-checked 42 practice-set files, 2260 questions, 0 failures.`
+  - `calibration_report.py --check`: `[ok] CALIBRATION_REPORT.md is in sync`
+  - `test_m05_exactfour.py`: `Ran 5 tests ... OK` (`0` dead parameters, `0` near-duplicates, `24` retired legacy IDs absent, `16` retained legacy draws verified against `origin/main`).
+  - `node --test tests/*.test.mjs`, `verify_corpus.py` (`400/400`), `verify_solutions_sympy.py` (`400/400`), `check_tokens_and_links.mjs`, `check_practice_matrix.mjs` (`15/15`), `bump_version.mjs --check`: all `PASSED`.
+
+#### Step 8–9 — Independent review verdict & DONE closure (2026-12-06)
+
+- **Reviewer verdict on `b13e8d7..2592322` (`origin/arena/41ff4166-jelet` at
+  `2592322`, 2026-12-06):** **`APPROVE`** (`0` blockers, `0` majors; all 10
+  criteria `PASS`).
+- **Author disposition on minor observational notes (no code/bank edit so
+  `2592322` remains the approved code commit per `P1`):**
+  1. *Cosmetic `1\hat{i}` coefficient when $p=1$ in `vec_unit_xy_perp_weighted`
+     (`qNumber` 33 / `unlim-M05-q057..q060` subset):* retained intentionally to
+     keep the approved seeded bank & `SPEC` regex `r"\\vec\{v\}\s*=\s*(\d+)\\hat\{i\}"`
+     frozen at `2592322` without reopening Step 8 review; renders cleanly in
+     KaTeX.
+  2. *In-repo WBJEEB `Appendix-5` syllabus source reference:* confirmed present
+     in-repo at `docs/01-PRODUCT-AND-EXAM-SPEC.md` (`Math-D` & `Math-E`) and
+     `_data/units/{M04,M05}.json`, matching the 100% subtopic coverage logged
+     in Step 0.
+  3. *Untiered 4 legacy templates per unit:* expected per Phase 15 legacy
+     baseline (`4 legacy + 23 Tier-1 + 1 Tier-2 = 28`).
+  4. *Optional `check_practice_matrix.mjs` skip in reviewer sandbox:* executed
+     in author sandbox with bundled `@sparticuz/chromium` on `2592322` —
+     `Practice matrix — 15/15 checks passed (12/12 mode×condition flows + 3/3
+     launcher-bounds checks)`.
+- **Unit M05 status:** **`DONE (exact-four)`** at code commit `2592322` (`28`
+  templates / `112` questions).
+
+#### Owner merge authorization for `arena/41ff4166-jelet` (2026-12-06)
+
+Following the combined independent Step 8 **`APPROVE`** covering `M04`
+(`b13e8d7`, `46` templates / `184` Qs) and `M05` (`2592322`, `28` templates /
+`112` Qs) alongside the earlier owner-signed-off `M02` `DONE` closure
+(`33cc968`), the owner explicitly authorized closing and merging branch
+`arena/41ff4166-jelet` into `main` with: **"No i want to close this branch with
+merge"** (`AGENTS.md` §5.5). Branch `arena/41ff4166-jelet` merges to `main` via
+PR at the tip below with **`5 / 42` units `DONE` (`M01, M02, M03, M04, M05`)**
+and **`344` templates / `2,260` questions** (`37` units `NOT STARTED`). As on PR
+#26 (`c7fbe15` / `27b4f8f`), the phase-wide pre-merge pass remains scheduled for
+when the final Phase 20 unit is `DONE`; this PR ships the review-approved
+`M02`+`M04`+`M05` `DONE` state on explicit owner authorization.

@@ -9,10 +9,10 @@
   "unitIds": [
     "M05"
   ],
-  "questionCount": 40,
-  "maxTwelfths": 480,
-  "recommendedMinutes": 80,
-  "authoringNote": "Procedurally generated, 100% originally authored, SymPy-verified (40 questions).",
+  "questionCount": 112,
+  "maxTwelfths": 1344,
+  "recommendedMinutes": 224,
+  "authoringNote": "Procedurally generated, 100% originally authored, SymPy-verified (112 questions).",
   "questions": [
     {
       "id": "unlim-M05-q001",
@@ -203,290 +203,8 @@
       ]
     },
     {
-      "id": "unlim-M05-q005",
-      "qNumber": 5,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M05",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "For vectors $\\vec{a}=(2,1)$ and $\\vec{b}=(1,2)$ with $a_1=2$, $a_2=1$, $b_1=1$, $b_2=2$, the dot product $\\vec{a}\\cdot\\vec{b}$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$-4$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$0$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$5$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$4$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "D"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator vector_dot (seed=20401)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "vector-algebra",
-        "dot-product"
-      ]
-    },
-    {
-      "id": "unlim-M05-q006",
-      "qNumber": 6,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M05",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "For vectors $\\vec{a}=(1,1)$ and $\\vec{b}=(2,3)$ with $a_1=1$, $a_2=1$, $b_1=2$, $b_2=3$, the dot product $\\vec{a}\\cdot\\vec{b}$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$6$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$5$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$4$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$7$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "B"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator vector_dot (seed=20500)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "vector-algebra",
-        "dot-product"
-      ]
-    },
-    {
-      "id": "unlim-M05-q007",
-      "qNumber": 7,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M05",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "For vectors $\\vec{a}=(2,3)$ and $\\vec{b}=(2,1)$ with $a_1=2$, $a_2=3$, $b_1=2$, $b_2=1$, the dot product $\\vec{a}\\cdot\\vec{b}$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$8$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$1$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$7$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$-7$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "C"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator vector_dot (seed=20600)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "vector-algebra",
-        "dot-product"
-      ]
-    },
-    {
-      "id": "unlim-M05-q008",
-      "qNumber": 8,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M05",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "For vectors $\\vec{a}=(3,1)$ and $\\vec{b}=(2,2)$ with $a_1=3$, $a_2=1$, $b_1=2$, $b_2=2$, the dot product $\\vec{a}\\cdot\\vec{b}$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$8$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$10$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$7$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$9$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "A"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator vector_dot (seed=20700)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "vector-algebra",
-        "dot-product"
-      ]
-    },
-    {
-      "id": "unlim-M05-q009",
-      "qNumber": 9,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M05",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "For vectors $\\vec{a}=(1,2)$ and $\\vec{b}=(1,3)$ with $a_1=1$, $a_2=2$, $b_1=1$, $b_2=3$, the dot product $\\vec{a}\\cdot\\vec{b}$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$5$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$7$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$-5$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$-7$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "B"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator vector_dot (seed=20800)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "vector-algebra",
-        "dot-product"
-      ]
-    },
-    {
-      "id": "unlim-M05-q010",
-      "qNumber": 10,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M05",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "For vectors $\\vec{a}=(1,1)$ and $\\vec{b}=(2,1)$ with $a_1=1$, $a_2=1$, $b_1=2$, $b_2=1$, the dot product $\\vec{a}\\cdot\\vec{b}$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$5$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$3$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$4$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$2$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "B"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator vector_dot (seed=20900)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "vector-algebra",
-        "dot-product"
-      ]
-    },
-    {
       "id": "unlim-M05-q011",
-      "qNumber": 11,
+      "qNumber": 5,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M05",
@@ -533,7 +251,7 @@
     },
     {
       "id": "unlim-M05-q012",
-      "qNumber": 12,
+      "qNumber": 6,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M05",
@@ -580,7 +298,7 @@
     },
     {
       "id": "unlim-M05-q013",
-      "qNumber": 13,
+      "qNumber": 7,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M05",
@@ -627,7 +345,7 @@
     },
     {
       "id": "unlim-M05-q014",
-      "qNumber": 14,
+      "qNumber": 8,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M05",
@@ -673,290 +391,8 @@
       ]
     },
     {
-      "id": "unlim-M05-q015",
-      "qNumber": 15,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M05",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "For vectors $\\vec{a}=(1,2)$ and $\\vec{b}=(1,2)$ with $a_1=1$, $a_2=2$, $b_1=1$, $b_2=2$, the magnitude $|\\vec{a}\\times\\vec{b}|$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$0$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$-1$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$2$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$1$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "A"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator vector_cross_mag (seed=21400)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "vector-algebra",
-        "cross-product"
-      ]
-    },
-    {
-      "id": "unlim-M05-q016",
-      "qNumber": 16,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M05",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "For vectors $\\vec{a}=(2,2)$ and $\\vec{b}=(2,3)$ with $a_1=2$, $a_2=2$, $b_1=2$, $b_2=3$, the magnitude $|\\vec{a}\\times\\vec{b}|$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$4$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$2$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$3$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$1$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "B"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator vector_cross_mag (seed=21501)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "vector-algebra",
-        "cross-product"
-      ]
-    },
-    {
-      "id": "unlim-M05-q017",
-      "qNumber": 17,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M05",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "For vectors $\\vec{a}=(2,1)$ and $\\vec{b}=(1,3)$ with $a_1=2$, $a_2=1$, $b_1=1$, $b_2=3$, the magnitude $|\\vec{a}\\times\\vec{b}|$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$6$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$7$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$5$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$4$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "C"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator vector_cross_mag (seed=21601)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "vector-algebra",
-        "cross-product"
-      ]
-    },
-    {
-      "id": "unlim-M05-q018",
-      "qNumber": 18,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M05",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "For vectors $\\vec{a}=(1,1)$ and $\\vec{b}=(1,4)$ with $a_1=1$, $a_2=1$, $b_1=1$, $b_2=4$, the magnitude $|\\vec{a}\\times\\vec{b}|$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$4$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$2$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$3$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$5$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "C"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator vector_cross_mag (seed=21700)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "vector-algebra",
-        "cross-product"
-      ]
-    },
-    {
-      "id": "unlim-M05-q019",
-      "qNumber": 19,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M05",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "For vectors $\\vec{a}=(3,2)$ and $\\vec{b}=(2,2)$ with $a_1=3$, $a_2=2$, $b_1=2$, $b_2=2$, the magnitude $|\\vec{a}\\times\\vec{b}|$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$4$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$3$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$1$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$2$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "D"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator vector_cross_mag (seed=21800)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "vector-algebra",
-        "cross-product"
-      ]
-    },
-    {
-      "id": "unlim-M05-q020",
-      "qNumber": 20,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M05",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "For vectors $\\vec{a}=(2,2)$ and $\\vec{b}=(2,4)$ with $a_1=2$, $a_2=2$, $b_1=2$, $b_2=4$, the magnitude $|\\vec{a}\\times\\vec{b}|$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$3$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$5$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$6$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$4$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "D"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator vector_cross_mag (seed=21900)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "vector-algebra",
-        "cross-product"
-      ]
-    },
-    {
       "id": "unlim-M05-q021",
-      "qNumber": 21,
+      "qNumber": 9,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M05",
@@ -1003,7 +439,7 @@
     },
     {
       "id": "unlim-M05-q022",
-      "qNumber": 22,
+      "qNumber": 10,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M05",
@@ -1050,7 +486,7 @@
     },
     {
       "id": "unlim-M05-q023",
-      "qNumber": 23,
+      "qNumber": 11,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M05",
@@ -1097,7 +533,7 @@
     },
     {
       "id": "unlim-M05-q024",
-      "qNumber": 24,
+      "qNumber": 12,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M05",
@@ -1143,290 +579,8 @@
       ]
     },
     {
-      "id": "unlim-M05-q025",
-      "qNumber": 25,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M05",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "The magnitude of the vector $\\vec{a}=(6,8)$ with $a_1=6$, $a_2=8$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$10$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$8$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$6$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$11$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "A"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator vector_magnitude (seed=22401)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "vector-algebra",
-        "magnitude"
-      ]
-    },
-    {
-      "id": "unlim-M05-q026",
-      "qNumber": 26,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M05",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "The magnitude of the vector $\\vec{a}=(10,24)$ with $a_1=10$, $a_2=24$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$27$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$10$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$24$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$26$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "D"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator vector_magnitude (seed=22500)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "vector-algebra",
-        "magnitude"
-      ]
-    },
-    {
-      "id": "unlim-M05-q027",
-      "qNumber": 27,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M05",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "The magnitude of the vector $\\vec{a}=(3,4)$ with $a_1=3$, $a_2=4$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$5$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$3$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$4$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$6$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "A"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator vector_magnitude (seed=22601)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "vector-algebra",
-        "magnitude"
-      ]
-    },
-    {
-      "id": "unlim-M05-q028",
-      "qNumber": 28,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M05",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "The magnitude of the vector $\\vec{a}=(9,12)$ with $a_1=9$, $a_2=12$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$9$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$12$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$15$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$16$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "C"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator vector_magnitude (seed=22703)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "vector-algebra",
-        "magnitude"
-      ]
-    },
-    {
-      "id": "unlim-M05-q029",
-      "qNumber": 29,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M05",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "The magnitude of the vector $\\vec{a}=(8,15)$ with $a_1=8$, $a_2=15$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$17$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$15$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$18$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$8$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "A"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator vector_magnitude (seed=22805)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "vector-algebra",
-        "magnitude"
-      ]
-    },
-    {
-      "id": "unlim-M05-q030",
-      "qNumber": 30,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M05",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "The magnitude of the vector $\\vec{a}=(7,24)$ with $a_1=7$, $a_2=24$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$7$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$24$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$25$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$26$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "C"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator vector_magnitude (seed=22900)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "vector-algebra",
-        "magnitude"
-      ]
-    },
-    {
       "id": "unlim-M05-q031",
-      "qNumber": 31,
+      "qNumber": 13,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M05",
@@ -1473,7 +627,7 @@
     },
     {
       "id": "unlim-M05-q032",
-      "qNumber": 32,
+      "qNumber": 14,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M05",
@@ -1520,7 +674,7 @@
     },
     {
       "id": "unlim-M05-q033",
-      "qNumber": 33,
+      "qNumber": 15,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M05",
@@ -1567,7 +721,7 @@
     },
     {
       "id": "unlim-M05-q034",
-      "qNumber": 34,
+      "qNumber": 16,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M05",
@@ -1613,35 +767,227 @@
       ]
     },
     {
-      "id": "unlim-M05-q035",
-      "qNumber": 35,
+      "id": "unlim-M05-q041",
+      "qNumber": 17,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M05",
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "The scalar projection of $\\vec{a}=(1,1)$ on $\\vec{b}=(9,12)$ with $a_1=1$, $a_2=1$, $b_1=9$, $b_2=12$ is",
+      "stemLatex": "Point $P$ divides the line segment joining $A(4, 1, -4)$ and $B(5, -4, 2)$ internally in the ratio $1:3$. If $\\vec{r}_P$ is the position vector of $P$, then $\\vec{r}_P\\cdot(\\hat{i}+\\hat{j}+\\hat{k})$ equals",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$1$",
+          "latex": "$\\frac{5}{2}$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$- \\frac{7}{5}$",
+          "latex": "$0$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$21$",
+          "latex": "$\\frac{3}{2}$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$\\frac{7}{5}$",
+          "latex": "$2$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_section_internal_sum (seed=24000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "vector-algebra",
+        "section-formula",
+        "position-vector"
+      ]
+    },
+    {
+      "id": "unlim-M05-q042",
+      "qNumber": 18,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Point $P$ divides the line segment joining $A(1, -2, 5)$ and $B(1, 2, 1)$ internally in the ratio $2:5$. If $\\vec{r}_P$ is the position vector of $P$, then $\\vec{r}_P\\cdot(\\hat{i}+\\hat{j}+\\hat{k})$ equals",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$5$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_section_internal_sum (seed=24100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "vector-algebra",
+        "section-formula",
+        "position-vector"
+      ]
+    },
+    {
+      "id": "unlim-M05-q043",
+      "qNumber": 19,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Point $P$ divides the line segment joining $A(2, -2, 5)$ and $B(2, 3, 6)$ internally in the ratio $2:5$. If $\\vec{r}_P$ is the position vector of $P$, then $\\vec{r}_P\\cdot(\\hat{i}+\\hat{j}+\\hat{k})$ equals",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{65}{7}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{47}{7}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$8$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_section_internal_sum (seed=24200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "vector-algebra",
+        "section-formula",
+        "position-vector"
+      ]
+    },
+    {
+      "id": "unlim-M05-q044",
+      "qNumber": 20,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Point $P$ divides the line segment joining $A(-3, -2, -4)$ and $B(-1, -4, 4)$ internally in the ratio $2:3$. If $\\vec{r}_P$ is the position vector of $P$, then $\\vec{r}_P\\cdot(\\hat{i}+\\hat{j}+\\hat{k})$ equals",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-5$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$- \\frac{21}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$- \\frac{29}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-25$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_section_internal_sum (seed=24300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "vector-algebra",
+        "section-formula",
+        "position-vector"
+      ]
+    },
+    {
+      "id": "unlim-M05-q045",
+      "qNumber": 21,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Point $Q$ divides the segment joining $A(1, 4, 2)$ and $B(-2, -3, 3)$ externally in the ratio $3:1$. If $\\vec{r}_Q$ is the position vector of $Q$, then $|\\vec{r}_Q|^{2}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{171}{16}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{259}{4}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{267}{16}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{267}{4}$",
           "figure": null
         }
       ],
@@ -1651,44 +997,141 @@
           "D"
         ],
         "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator vector_projection (seed=23400)"
+        "sourceRef": "Unlimited generator vec_section_external_mag_sq (seed=25000)"
       },
       "difficulty": "medium",
       "tags": [
         "vector-algebra",
-        "projection"
+        "section-formula",
+        "magnitude"
       ]
     },
     {
-      "id": "unlim-M05-q036",
-      "qNumber": 36,
+      "id": "unlim-M05-q046",
+      "qNumber": 22,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M05",
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "The scalar projection of $\\vec{a}=(3,1)$ on $\\vec{b}=(8,15)$ with $a_1=3$, $a_2=1$, $b_1=8$, $b_2=15$ is",
+      "stemLatex": "Point $Q$ divides the segment joining $A(1, 2, 4)$ and $B(1, 3, 4)$ externally in the ratio $3:2$. If $\\vec{r}_Q$ is the position vector of $Q$, then $|\\vec{r}_Q|^{2}$ is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$\\frac{39}{17}$",
+          "latex": "$\\frac{42}{25}$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$39$",
+          "latex": "$17$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$- \\frac{39}{17}$",
+          "latex": "$42$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$\\frac{39}{23}$",
+          "latex": "$\\frac{594}{25}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_section_external_mag_sq (seed=25100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "vector-algebra",
+        "section-formula",
+        "magnitude"
+      ]
+    },
+    {
+      "id": "unlim-M05-q047",
+      "qNumber": 23,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Point $Q$ divides the segment joining $A(2, -2, 1)$ and $B(1, 3, -2)$ externally in the ratio $3:1$. If $\\vec{r}_Q$ is the position vector of $Q$, then $|\\vec{r}_Q|^{2}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{131}{4}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{171}{4}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{99}{16}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{171}{16}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_section_external_mag_sq (seed=25201)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "vector-algebra",
+        "section-formula",
+        "magnitude"
+      ]
+    },
+    {
+      "id": "unlim-M05-q048",
+      "qNumber": 24,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Point $Q$ divides the segment joining $A(-1, 3, -3)$ and $B(2, -3, -2)$ externally in the ratio $3:1$. If $\\vec{r}_Q$ is the position vector of $Q$, then $|\\vec{r}_Q|^{2}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{101}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{101}{8}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{71}{8}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{109}{2}$",
           "figure": null
         }
       ],
@@ -1698,34 +1141,179 @@
           "A"
         ],
         "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator vector_projection (seed=23501)"
+        "sourceRef": "Unlimited generator vec_section_external_mag_sq (seed=25300)"
       },
       "difficulty": "medium",
       "tags": [
         "vector-algebra",
-        "projection"
+        "section-formula",
+        "magnitude"
       ]
     },
     {
-      "id": "unlim-M05-q037",
-      "qNumber": 37,
+      "id": "unlim-M05-q049",
+      "qNumber": 25,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M05",
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "The scalar projection of $\\vec{a}=(3,2)$ on $\\vec{b}=(5,12)$ with $a_1=3$, $a_2=2$, $b_1=5$, $b_2=12$ is",
+      "stemLatex": "If the points with position vectors $A(-2, -4, -3)$, $B(-1, 0, 0)$, and $C(\\alpha, \\beta, 3)$ are collinear, then $\\alpha + \\beta$ is equal to",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$\\frac{39}{17}$",
+          "latex": "$-16$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$-3$",
+          "latex": "$9$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_collinear_points_param (seed=26000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "vector-algebra",
+        "collinearity",
+        "position-vector"
+      ]
+    },
+    {
+      "id": "unlim-M05-q050",
+      "qNumber": 26,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If the points with position vectors $A(3, 2, -3)$, $B(0, 6, -1)$, and $C(\\alpha, \\beta, -9)$ are collinear, then $\\alpha + \\beta$ is equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$22$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$3$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_collinear_points_param (seed=26100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "vector-algebra",
+        "collinearity",
+        "position-vector"
+      ]
+    },
+    {
+      "id": "unlim-M05-q051",
+      "qNumber": 27,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If the points with position vectors $A(3, 2, -3)$, $B(4, 6, -5)$, and $C(\\alpha, \\beta, 1)$ are collinear, then $\\alpha + \\beta$ is equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$15$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$0$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-5$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$7$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_collinear_points_param (seed=26201)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "vector-algebra",
+        "collinearity",
+        "position-vector"
+      ]
+    },
+    {
+      "id": "unlim-M05-q052",
+      "qNumber": 28,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If the points with position vectors $A(-2, 1, -1)$, $B(-1, -2, -3)$, and $C(\\alpha, \\beta, 3)$ are collinear, then $\\alpha + \\beta$ is equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-5$",
           "figure": null
         },
         {
@@ -1735,7 +1323,7 @@
         },
         {
           "id": "D",
-          "latex": "$39$",
+          "latex": "$-11$",
           "figure": null
         }
       ],
@@ -1745,29 +1333,30 @@
           "C"
         ],
         "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator vector_projection (seed=23600)"
+        "sourceRef": "Unlimited generator vec_collinear_points_param (seed=26300)"
       },
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": [
         "vector-algebra",
-        "projection"
+        "collinearity",
+        "position-vector"
       ]
     },
     {
-      "id": "unlim-M05-q038",
-      "qNumber": 38,
+      "id": "unlim-M05-q053",
+      "qNumber": 29,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M05",
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "The scalar projection of $\\vec{a}=(2,1)$ on $\\vec{b}=(9,12)$ with $a_1=2$, $a_2=1$, $b_1=9$, $b_2=12$ is",
+      "stemLatex": "A vector $\\vec{r}$ of magnitude $R=8$ lies in the first octant and makes angles $\\alpha=60^{\\circ}$ with the positive $x$-axis and $\\beta=45^{\\circ}$ with the positive $y$-axis. Its $z$-component $\\vec{r}\\cdot\\hat{k}$ is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$-2$",
+          "latex": "$4$",
           "figure": null
         },
         {
@@ -1777,59 +1366,60 @@
         },
         {
           "id": "C",
-          "latex": "$30$",
+          "latex": "$4 \\cdot \\sqrt{5}$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$\\frac{10}{7}$",
+          "latex": "$4 - 4 \\cdot \\sqrt{2}$",
           "figure": null
         }
       ],
       "key": {
         "status": "active",
         "correct": [
-          "B"
+          "A"
         ],
         "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator vector_projection (seed=23700)"
+        "sourceRef": "Unlimited generator vec_direction_cosines_comp (seed=27000)"
       },
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": [
         "vector-algebra",
-        "projection"
+        "direction-cosines",
+        "resolution"
       ]
     },
     {
-      "id": "unlim-M05-q039",
-      "qNumber": 39,
+      "id": "unlim-M05-q054",
+      "qNumber": 30,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M05",
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "The scalar projection of $\\vec{a}=(1,2)$ on $\\vec{b}=(9,12)$ with $a_1=1$, $a_2=2$, $b_1=9$, $b_2=12$ is",
+      "stemLatex": "A vector $\\vec{r}$ of magnitude $R=12$ lies in the first octant and makes angles $\\alpha=60^{\\circ}$ with the positive $x$-axis and $\\beta=45^{\\circ}$ with the positive $y$-axis. Its $z$-component $\\vec{r}\\cdot\\hat{k}$ is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$- \\frac{11}{5}$",
+          "latex": "$6 \\cdot \\sqrt{5}$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$\\frac{11}{7}$",
+          "latex": "$3$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$\\frac{11}{5}$",
+          "latex": "$6$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$33$",
+          "latex": "$6 - 6 \\cdot \\sqrt{2}$",
           "figure": null
         }
       ],
@@ -1839,44 +1429,189 @@
           "C"
         ],
         "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator vector_projection (seed=23801)"
+        "sourceRef": "Unlimited generator vec_direction_cosines_comp (seed=27100)"
       },
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": [
         "vector-algebra",
-        "projection"
+        "direction-cosines",
+        "resolution"
       ]
     },
     {
-      "id": "unlim-M05-q040",
-      "qNumber": 40,
+      "id": "unlim-M05-q055",
+      "qNumber": 31,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M05",
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "The scalar projection of $\\vec{a}=(3,1)$ on $\\vec{b}=(9,12)$ with $a_1=3$, $a_2=1$, $b_1=9$, $b_2=12$ is",
+      "stemLatex": "A vector $\\vec{r}$ of magnitude $R=14$ lies in the first octant and makes angles $\\alpha=45^{\\circ}$ with the positive $x$-axis and $\\beta=60^{\\circ}$ with the positive $y$-axis. Its $z$-component $\\vec{r}\\cdot\\hat{k}$ is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$39$",
+          "latex": "$7$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$\\frac{13}{5}$",
+          "latex": "$7 \\cdot \\sqrt{5}$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$\\frac{13}{7}$",
+          "latex": "$\\frac{7}{2}$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$- \\frac{13}{5}$",
+          "latex": "$7 - 7 \\cdot \\sqrt{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_direction_cosines_comp (seed=27200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "vector-algebra",
+        "direction-cosines",
+        "resolution"
+      ]
+    },
+    {
+      "id": "unlim-M05-q056",
+      "qNumber": 32,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A vector $\\vec{r}$ of magnitude $R=14$ lies in the first octant and makes angles $\\alpha=60^{\\circ}$ with the positive $x$-axis and $\\beta=60^{\\circ}$ with the positive $y$-axis. Its $z$-component $\\vec{r}\\cdot\\hat{k}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$7$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$0$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$7 \\cdot \\sqrt{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$7 \\cdot \\sqrt{6}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_direction_cosines_comp (seed=27300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "vector-algebra",
+        "direction-cosines",
+        "resolution"
+      ]
+    },
+    {
+      "id": "unlim-M05-q057",
+      "qNumber": 33,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Let $\\hat{u} = u_{1}\\hat{i} + u_{2}\\hat{j}$ with $u_{1} > 0$ be the unit vector parallel to the $xy$-plane and perpendicular to $\\vec{v} = 1\\hat{i} - 2\\hat{j} + \\hat{k}$. With weights $w_{1}=3$ and $w_{2}=1$, the value of $3u_{1} + u_{2}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{7 \\cdot \\sqrt{5}}{5}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{7 \\cdot \\sqrt{6}}{6}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\sqrt{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$1 + \\frac{7 \\cdot \\sqrt{5}}{5}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_unit_xy_perp_weighted (seed=28000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "vector-algebra",
+        "unit-vector",
+        "orthogonality"
+      ]
+    },
+    {
+      "id": "unlim-M05-q058",
+      "qNumber": 34,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Let $\\hat{u} = u_{1}\\hat{i} + u_{2}\\hat{j}$ with $u_{1} > 0$ be the unit vector parallel to the $xy$-plane and perpendicular to $\\vec{v} = 8\\hat{i} - 15\\hat{j} + \\hat{k}$. With weights $w_{1}=1$ and $w_{2}=2$, the value of $u_{1} + 2u_{2}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{38}{17}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{31}{17}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{31 \\cdot \\sqrt{290}}{290}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$- \\frac{1}{17}$",
           "figure": null
         }
       ],
@@ -1886,12 +1621,3757 @@
           "B"
         ],
         "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator vector_projection (seed=23900)"
+        "sourceRef": "Unlimited generator vec_unit_xy_perp_weighted (seed=28100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "vector-algebra",
+        "unit-vector",
+        "orthogonality"
+      ]
+    },
+    {
+      "id": "unlim-M05-q059",
+      "qNumber": 35,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Let $\\hat{u} = u_{1}\\hat{i} + u_{2}\\hat{j}$ with $u_{1} > 0$ be the unit vector parallel to the $xy$-plane and perpendicular to $\\vec{v} = 7\\hat{i} - 24\\hat{j} + \\hat{k}$. With weights $w_{1}=3$ and $w_{2}=1$, the value of $3u_{1} + u_{2}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{79}{25}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{9}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{13}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{79 \\cdot \\sqrt{626}}{626}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_unit_xy_perp_weighted (seed=28201)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "vector-algebra",
+        "unit-vector",
+        "orthogonality"
+      ]
+    },
+    {
+      "id": "unlim-M05-q060",
+      "qNumber": 36,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Let $\\hat{u} = u_{1}\\hat{i} + u_{2}\\hat{j}$ with $u_{1} > 0$ be the unit vector parallel to the $xy$-plane and perpendicular to $\\vec{v} = 12\\hat{i} - 5\\hat{j} + \\hat{k}$. With weights $w_{1}=1$ and $w_{2}=2$, the value of $u_{1} + 2u_{2}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{29}{13}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{22}{13}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$- \\frac{19}{13}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{29 \\cdot \\sqrt{170}}{170}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_unit_xy_perp_weighted (seed=28301)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "vector-algebra",
+        "unit-vector",
+        "orthogonality"
+      ]
+    },
+    {
+      "id": "unlim-M05-q061",
+      "qNumber": 37,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Let $\\vec{a} = 3\\hat{i} + 2\\hat{j} + 4\\hat{k}$ be resolved as $\\vec{a} = \\vec{a}_{\\parallel} + \\vec{a}_{\\perp}$, where $\\vec{a}_{\\parallel}$ is parallel to $\\vec{b} = 3\\hat{i} + 4\\hat{j} + 3\\hat{k}$ and $\\vec{a}_{\\perp}$ is perpendicular to $\\vec{b}$. Then $|\\vec{a}_{\\perp}|^{2}$ equals",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{841}{34}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{145}{34}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{957}{34}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_decomp_perp_mag_sq (seed=29000)"
       },
       "difficulty": "medium",
       "tags": [
         "vector-algebra",
+        "resolution",
         "projection"
+      ]
+    },
+    {
+      "id": "unlim-M05-q062",
+      "qNumber": 38,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Let $\\vec{a} = 3\\hat{i} + 3\\hat{j} + 2\\hat{k}$ be resolved as $\\vec{a} = \\vec{a}_{\\parallel} + \\vec{a}_{\\perp}$, where $\\vec{a}_{\\parallel}$ is parallel to $\\vec{b} = 4\\hat{i} - 2\\hat{j} - 4\\hat{k}$ and $\\vec{a}_{\\perp}$ is perpendicular to $\\vec{b}$. Then $|\\vec{a}_{\\perp}|^{2}$ equals",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{9}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{197}{9}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{395}{18}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{394}{11}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_decomp_perp_mag_sq (seed=29100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "vector-algebra",
+        "resolution",
+        "projection"
+      ]
+    },
+    {
+      "id": "unlim-M05-q063",
+      "qNumber": 39,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Let $\\vec{a} = 2\\hat{i} - 3\\hat{j} + 2\\hat{k}$ be resolved as $\\vec{a} = \\vec{a}_{\\parallel} + \\vec{a}_{\\perp}$, where $\\vec{a}_{\\parallel}$ is parallel to $\\vec{b} = -2\\hat{i} + 2\\hat{j} - 3\\hat{k}$ and $\\vec{a}_{\\perp}$ is perpendicular to $\\vec{b}$. Then $|\\vec{a}_{\\perp}|^{2}$ equals",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{33}{17}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{273}{17}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{50}{17}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{256}{17}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_decomp_perp_mag_sq (seed=29200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "vector-algebra",
+        "resolution",
+        "projection"
+      ]
+    },
+    {
+      "id": "unlim-M05-q064",
+      "qNumber": 40,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Let $\\vec{a} = -3\\hat{i} + 4\\hat{j} + 3\\hat{k}$ be resolved as $\\vec{a} = \\vec{a}_{\\parallel} + \\vec{a}_{\\perp}$, where $\\vec{a}_{\\parallel}$ is parallel to $\\vec{b} = -3\\hat{i} - 3\\hat{j} - 2\\hat{k}$ and $\\vec{a}_{\\perp}$ is perpendicular to $\\vec{b}$. Then $|\\vec{a}_{\\perp}|^{2}$ equals",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{81}{22}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{667}{34}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{667}{22}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{739}{22}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_decomp_perp_mag_sq (seed=29300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "vector-algebra",
+        "resolution",
+        "projection"
+      ]
+    },
+    {
+      "id": "unlim-M05-q065",
+      "qNumber": 41,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Three vectors $\\vec{a}, \\vec{b}, \\vec{c}$ satisfy $\\vec{a} + \\vec{b} + \\vec{c} = \\vec{0}$ with $|\\vec{a}|=4$, $|\\vec{b}|=5$, and $|\\vec{c}|=6$. The value of $\\vec{a}\\cdot\\vec{b} + \\vec{b}\\cdot\\vec{c} + \\vec{c}\\cdot\\vec{a}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-77$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$77$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{77}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$- \\frac{77}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_zero_sum_pairwise_dot (seed=30000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "vector-algebra",
+        "dot-product",
+        "modulus-identity"
+      ]
+    },
+    {
+      "id": "unlim-M05-q066",
+      "qNumber": 42,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Three vectors $\\vec{a}, \\vec{b}, \\vec{c}$ satisfy $\\vec{a} + \\vec{b} + \\vec{c} = \\vec{0}$ with $|\\vec{a}|=5$, $|\\vec{b}|=6$, and $|\\vec{c}|=7$. The value of $\\vec{a}\\cdot\\vec{b} + \\vec{b}\\cdot\\vec{c} + \\vec{c}\\cdot\\vec{a}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$110$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-55$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$55$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-110$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_zero_sum_pairwise_dot (seed=30100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "vector-algebra",
+        "dot-product",
+        "modulus-identity"
+      ]
+    },
+    {
+      "id": "unlim-M05-q067",
+      "qNumber": 43,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Three vectors $\\vec{a}, \\vec{b}, \\vec{c}$ satisfy $\\vec{a} + \\vec{b} + \\vec{c} = \\vec{0}$ with $|\\vec{a}|=4$, $|\\vec{b}|=7$, and $|\\vec{c}|=9$. The value of $\\vec{a}\\cdot\\vec{b} + \\vec{b}\\cdot\\vec{c} + \\vec{c}\\cdot\\vec{a}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$146$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-73$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$73$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-146$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_zero_sum_pairwise_dot (seed=30200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "vector-algebra",
+        "dot-product",
+        "modulus-identity"
+      ]
+    },
+    {
+      "id": "unlim-M05-q068",
+      "qNumber": 44,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Three vectors $\\vec{a}, \\vec{b}, \\vec{c}$ satisfy $\\vec{a} + \\vec{b} + \\vec{c} = \\vec{0}$ with $|\\vec{a}|=2$, $|\\vec{b}|=3$, and $|\\vec{c}|=4$. The value of $\\vec{a}\\cdot\\vec{b} + \\vec{b}\\cdot\\vec{c} + \\vec{c}\\cdot\\vec{a}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$- \\frac{29}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-29$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$29$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{29}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_zero_sum_pairwise_dot (seed=30300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "vector-algebra",
+        "dot-product",
+        "modulus-identity"
+      ]
+    },
+    {
+      "id": "unlim-M05-q069",
+      "qNumber": 45,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If three vectors $\\vec{a}, \\vec{b}, \\vec{c}$ satisfy $\\vec{a} + \\vec{b} + \\vec{c} = \\vec{0}$ and $|\\vec{a}|=3$, $|\\vec{b}|=6$, $|\\vec{c}|=8$, then $\\cos\\theta$, where $\\theta$ is the angle between $\\vec{a}$ and $\\vec{b}$, equals",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{19}{36}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$- \\frac{19}{36}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$- \\frac{91}{96}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{19}{18}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_zero_sum_angle_cos (seed=31000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "vector-algebra",
+        "dot-product",
+        "angle"
+      ]
+    },
+    {
+      "id": "unlim-M05-q070",
+      "qNumber": 46,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If three vectors $\\vec{a}, \\vec{b}, \\vec{c}$ satisfy $\\vec{a} + \\vec{b} + \\vec{c} = \\vec{0}$ and $|\\vec{a}|=5$, $|\\vec{b}|=8$, $|\\vec{c}|=7$, then $\\cos\\theta$, where $\\theta$ is the angle between $\\vec{a}$ and $\\vec{b}$, equals",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-1$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$- \\frac{11}{14}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$- \\frac{1}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_zero_sum_angle_cos (seed=31100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "vector-algebra",
+        "dot-product",
+        "angle"
+      ]
+    },
+    {
+      "id": "unlim-M05-q071",
+      "qNumber": 47,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If three vectors $\\vec{a}, \\vec{b}, \\vec{c}$ satisfy $\\vec{a} + \\vec{b} + \\vec{c} = \\vec{0}$ and $|\\vec{a}|=4$, $|\\vec{b}|=6$, $|\\vec{c}|=7$, then $\\cos\\theta$, where $\\theta$ is the angle between $\\vec{a}$ and $\\vec{b}$, equals",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$- \\frac{1}{16}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$- \\frac{23}{28}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$- \\frac{1}{8}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{16}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_zero_sum_angle_cos (seed=31201)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "vector-algebra",
+        "dot-product",
+        "angle"
+      ]
+    },
+    {
+      "id": "unlim-M05-q072",
+      "qNumber": 48,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If three vectors $\\vec{a}, \\vec{b}, \\vec{c}$ satisfy $\\vec{a} + \\vec{b} + \\vec{c} = \\vec{0}$ and $|\\vec{a}|=5$, $|\\vec{b}|=6$, $|\\vec{c}|=9$, then $\\cos\\theta$, where $\\theta$ is the angle between $\\vec{a}$ and $\\vec{b}$, equals",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{2}{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{3}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$- \\frac{1}{3}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$- \\frac{23}{27}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_zero_sum_angle_cos (seed=31300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "vector-algebra",
+        "dot-product",
+        "angle"
+      ]
+    },
+    {
+      "id": "unlim-M05-q073",
+      "qNumber": 49,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Two vectors $\\vec{a}$ and $\\vec{b}$ have magnitudes $|\\vec{a}|=4$ and $|\\vec{b}|=2$, and the angle between them is $\\theta=60^{\\circ}$. With coefficients $m=3$ and $n=3$, the value of $|3\\vec{a} - 3\\vec{b}|^{2}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$252$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$144$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$108$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$180$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_linear_comb_modulus_sq (seed=32000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "vector-algebra",
+        "scalar-multiplication",
+        "modulus-identity"
+      ]
+    },
+    {
+      "id": "unlim-M05-q074",
+      "qNumber": 50,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Two vectors $\\vec{a}$ and $\\vec{b}$ have magnitudes $|\\vec{a}|=2$ and $|\\vec{b}|=6$, and the angle between them is $\\theta=120^{\\circ}$. With coefficients $m=4$ and $n=2$, the value of $|4\\vec{a} - 2\\vec{b}|^{2}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$112$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$208$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$304$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$256$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_linear_comb_modulus_sq (seed=32100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "vector-algebra",
+        "scalar-multiplication",
+        "modulus-identity"
+      ]
+    },
+    {
+      "id": "unlim-M05-q075",
+      "qNumber": 51,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Two vectors $\\vec{a}$ and $\\vec{b}$ have magnitudes $|\\vec{a}|=5$ and $|\\vec{b}|=3$, and the angle between them is $\\theta=120^{\\circ}$. With coefficients $m=3$ and $n=1$, the value of $|3\\vec{a} - \\vec{b}|^{2}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$279$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$234$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$189$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{513}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_linear_comb_modulus_sq (seed=32200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "vector-algebra",
+        "scalar-multiplication",
+        "modulus-identity"
+      ]
+    },
+    {
+      "id": "unlim-M05-q076",
+      "qNumber": 52,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Two vectors $\\vec{a}$ and $\\vec{b}$ have magnitudes $|\\vec{a}|=2$ and $|\\vec{b}|=2$, and the angle between them is $\\theta=120^{\\circ}$. With coefficients $m=4$ and $n=3$, the value of $|4\\vec{a} - 3\\vec{b}|^{2}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$124$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$100$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$148$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$52$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_linear_comb_modulus_sq (seed=32300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "vector-algebra",
+        "scalar-multiplication",
+        "modulus-identity"
+      ]
+    },
+    {
+      "id": "unlim-M05-q077",
+      "qNumber": 53,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $\\theta$ is the angle between $\\vec{a} = 2\\hat{i} - 3\\hat{j} + 6\\hat{k}$ and $\\vec{b} = -4\\hat{i} + 4\\hat{j} + 2\\hat{k}$, then $\\cos\\theta$ is equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$- \\frac{4}{21}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$- \\frac{8}{13}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$- \\frac{8}{49}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{4}{21}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_angle_cos_3d (seed=33001)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "vector-algebra",
+        "dot-product",
+        "angle"
+      ]
+    },
+    {
+      "id": "unlim-M05-q078",
+      "qNumber": 54,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $\\theta$ is the angle between $\\vec{a} = 2\\hat{i} + 3\\hat{j} + 6\\hat{k}$ and $\\vec{b} = 2\\hat{i} - 2\\hat{j} + 4\\hat{k}$, then $\\cos\\theta$ is equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{22}{49}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{11 \\cdot \\sqrt{6}}{42}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$- \\frac{11 \\cdot \\sqrt{6}}{42}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{154}{25} - \\frac{44 \\cdot \\sqrt{6}}{25}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_angle_cos_3d (seed=33100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "vector-algebra",
+        "dot-product",
+        "angle"
+      ]
+    },
+    {
+      "id": "unlim-M05-q079",
+      "qNumber": 55,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $\\theta$ is the angle between $\\vec{a} = 4\\hat{i} + 4\\hat{j} + 2\\hat{k}$ and $\\vec{b} = 2\\hat{i} - 2\\hat{j} + 4\\hat{k}$, then $\\cos\\theta$ is equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4 - \\frac{4 \\cdot \\sqrt{6}}{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{\\sqrt{6}}{9}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$- \\frac{\\sqrt{6}}{9}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{2}{9}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_angle_cos_3d (seed=33200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "vector-algebra",
+        "dot-product",
+        "angle"
+      ]
+    },
+    {
+      "id": "unlim-M05-q080",
+      "qNumber": 56,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $\\theta$ is the angle between $\\vec{a} = 2\\hat{i} + 3\\hat{j} + 6\\hat{k}$ and $\\vec{b} = 4\\hat{i} + 2\\hat{j} - 4\\hat{k}$, then $\\cos\\theta$ is equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$- \\frac{5}{21}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$- \\frac{10}{49}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{5}{21}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$- \\frac{10}{13}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_angle_cos_3d (seed=33301)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "vector-algebra",
+        "dot-product",
+        "angle"
+      ]
+    },
+    {
+      "id": "unlim-M05-q081",
+      "qNumber": 57,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The value of $\\lambda$ for which the vectors $\\vec{a} = 4\\hat{i} + \\lambda\\hat{j} - 3\\hat{k}$ and $\\vec{b} = -2\\hat{i} + 2\\hat{j} + 5\\hat{k}$ are mutually perpendicular is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{7}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{25}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$- \\frac{23}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{23}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_orthogonal_param (seed=34000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "vector-algebra",
+        "dot-product",
+        "orthogonality"
+      ]
+    },
+    {
+      "id": "unlim-M05-q082",
+      "qNumber": 58,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The value of $\\lambda$ for which the vectors $\\vec{a} = 3\\hat{i} + \\lambda\\hat{j} - 5\\hat{k}$ and $\\vec{b} = 5\\hat{i} - 2\\hat{j} + 4\\hat{k}$ are mutually perpendicular is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$- \\frac{5}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{5}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$- \\frac{35}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_orthogonal_param (seed=34100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "vector-algebra",
+        "dot-product",
+        "orthogonality"
+      ]
+    },
+    {
+      "id": "unlim-M05-q083",
+      "qNumber": 59,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The value of $\\lambda$ for which the vectors $\\vec{a} = 3\\hat{i} + \\lambda\\hat{j} - 3\\hat{k}$ and $\\vec{b} = 3\\hat{i} - 4\\hat{j} - 3\\hat{k}$ are mutually perpendicular is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$0$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-6$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$- \\frac{9}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{9}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_orthogonal_param (seed=34200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "vector-algebra",
+        "dot-product",
+        "orthogonality"
+      ]
+    },
+    {
+      "id": "unlim-M05-q084",
+      "qNumber": 60,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The value of $\\lambda$ for which the vectors $\\vec{a} = -4\\hat{i} + \\lambda\\hat{j} + 4\\hat{k}$ and $\\vec{b} = -5\\hat{i} + 2\\hat{j} + 4\\hat{k}$ are mutually perpendicular is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-18$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$18$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{36}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$2$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_orthogonal_param (seed=34300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "vector-algebra",
+        "dot-product",
+        "orthogonality"
+      ]
+    },
+    {
+      "id": "unlim-M05-q085",
+      "qNumber": 61,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Constant forces $\\vec{F}_1 = 4\\hat{i} + 2\\hat{j} - 4\\hat{k}$ and $\\vec{F}_2 = -3\\hat{i} + 2\\hat{j} + 2\\hat{k}$ act together on a particle displaced from $A(3, 2, 3)$ to $B(-1, 5, 5)$. The total work done by the resultant force is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-18$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-4$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$14$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_work_done_resultant (seed=35005)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "vector-algebra",
+        "dot-product",
+        "work-done"
+      ]
+    },
+    {
+      "id": "unlim-M05-q086",
+      "qNumber": 62,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Constant forces $\\vec{F}_1 = -4\\hat{i} + 2\\hat{j} + 3\\hat{k}$ and $\\vec{F}_2 = -3\\hat{i} + 3\\hat{j} + 2\\hat{k}$ act together on a particle displaced from $A(3, 2, 1)$ to $B(-1, 5, 5)$. The total work done by the resultant force is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$63$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-63$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$34$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$51$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_work_done_resultant (seed=35100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "vector-algebra",
+        "dot-product",
+        "work-done"
+      ]
+    },
+    {
+      "id": "unlim-M05-q087",
+      "qNumber": 63,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Constant forces $\\vec{F}_1 = -3\\hat{i} + 4\\hat{j} + 3\\hat{k}$ and $\\vec{F}_2 = -3\\hat{i} - 3\\hat{j} - 4\\hat{k}$ act together on a particle displaced from $A(3, 2, -2)$ to $B(1, 5, 4)$. The total work done by the resultant force is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-19$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$36$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$9$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-9$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_work_done_resultant (seed=35207)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "vector-algebra",
+        "dot-product",
+        "work-done"
+      ]
+    },
+    {
+      "id": "unlim-M05-q088",
+      "qNumber": 64,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Constant forces $\\vec{F}_1 = -4\\hat{i} + 2\\hat{j} + 2\\hat{k}$ and $\\vec{F}_2 = 3\\hat{i} + 4\\hat{j} - 3\\hat{k}$ act together on a particle displaced from $A(3, -3, -1)$ to $B(-1, 5, 4)$. The total work done by the resultant force is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$7$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$47$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-47$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$42$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_work_done_resultant (seed=35301)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "vector-algebra",
+        "dot-product",
+        "work-done"
+      ]
+    },
+    {
+      "id": "unlim-M05-q089",
+      "qNumber": 65,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $\\vec{a} = -2\\hat{i} - 2\\hat{j} + 4\\hat{k}$, $\\vec{b} = -3\\hat{i} - 3\\hat{j} - 2\\hat{k}$, and $\\vec{c} = -3\\hat{i} - 4\\hat{j} - 2\\hat{k}$, the scalar projection of $\\vec{a}$ onto $\\vec{b} + \\vec{c}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{10 \\cdot \\sqrt{101}}{101}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{10}{101}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{5 \\cdot \\sqrt{6}}{6}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$- \\frac{10 \\cdot \\sqrt{101}}{101}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_projection_3d_on_sum (seed=36000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "vector-algebra",
+        "projection",
+        "dot-product"
+      ]
+    },
+    {
+      "id": "unlim-M05-q090",
+      "qNumber": 66,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $\\vec{a} = 3\\hat{i} + 3\\hat{j} + 3\\hat{k}$, $\\vec{b} = 4\\hat{i} + 3\\hat{j} - 3\\hat{k}$, and $\\vec{c} = 4\\hat{i} + 3\\hat{j} - 4\\hat{k}$, the scalar projection of $\\vec{a}$ onto $\\vec{b} + \\vec{c}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$- \\frac{21 \\cdot \\sqrt{149}}{149}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{21 \\cdot \\sqrt{149}}{149}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{7 \\cdot \\sqrt{3}}{3}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{21}{149}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_projection_3d_on_sum (seed=36101)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "vector-algebra",
+        "projection",
+        "dot-product"
+      ]
+    },
+    {
+      "id": "unlim-M05-q091",
+      "qNumber": 67,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $\\vec{a} = -3\\hat{i} + 3\\hat{j} + 2\\hat{k}$, $\\vec{b} = -2\\hat{i} - 3\\hat{j} + 3\\hat{k}$, and $\\vec{c} = -3\\hat{i} + 4\\hat{j} + 4\\hat{k}$, the scalar projection of $\\vec{a}$ onto $\\vec{b} + \\vec{c}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{32 \\cdot \\sqrt{3}}{15}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{16 \\cdot \\sqrt{22}}{11}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$- \\frac{32 \\cdot \\sqrt{3}}{15}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{32}{75}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_projection_3d_on_sum (seed=36200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "vector-algebra",
+        "projection",
+        "dot-product"
+      ]
+    },
+    {
+      "id": "unlim-M05-q092",
+      "qNumber": 68,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $\\vec{a} = -4\\hat{i} - 4\\hat{j} + 4\\hat{k}$, $\\vec{b} = 2\\hat{i} - 4\\hat{j} + 3\\hat{k}$, and $\\vec{c} = -4\\hat{i} - 3\\hat{j} - 4\\hat{k}$, the scalar projection of $\\vec{a}$ onto $\\vec{b} + \\vec{c}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$- \\frac{16 \\cdot \\sqrt{6}}{9}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{16}{27}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{16 \\cdot \\sqrt{6}}{9}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{8 \\cdot \\sqrt{3}}{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_projection_3d_on_sum (seed=36302)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "vector-algebra",
+        "projection",
+        "dot-product"
+      ]
+    },
+    {
+      "id": "unlim-M05-q093",
+      "qNumber": 69,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Let $\\vec{v}$ be the vector of magnitude $M=9$ perpendicular to both $\\vec{a} = 2\\hat{i} - 4\\hat{j} - 3\\hat{k}$ and $\\vec{b} = -2\\hat{i} + 3\\hat{j} + 2\\hat{k}$ such that $\\vec{v}\\cdot\\hat{k} > 0$. Then $\\vec{v}\\cdot(\\hat{i}+2\\hat{j}+3\\hat{k})$ equals",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-3$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$27$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$9$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_perp_both_scaled (seed=37002)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "vector-algebra",
+        "cross-product",
+        "unit-vector"
+      ]
+    },
+    {
+      "id": "unlim-M05-q094",
+      "qNumber": 70,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Let $\\vec{v}$ be the vector of magnitude $M=15$ perpendicular to both $\\vec{a} = 2\\hat{i} + 4\\hat{j} + 4\\hat{k}$ and $\\vec{b} = 3\\hat{i} + 4\\hat{j} - 4\\hat{k}$ such that $\\vec{v}\\cdot\\hat{k} > 0$. Then $\\vec{v}\\cdot(\\hat{i}+2\\hat{j}+3\\hat{k})$ equals",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$- \\frac{\\sqrt{10}}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$60$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{\\sqrt{10}}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{21 \\cdot \\sqrt{10}}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_perp_both_scaled (seed=37101)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "vector-algebra",
+        "cross-product",
+        "unit-vector"
+      ]
+    },
+    {
+      "id": "unlim-M05-q095",
+      "qNumber": 71,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Let $\\vec{v}$ be the vector of magnitude $M=3$ perpendicular to both $\\vec{a} = 4\\hat{i} + 4\\hat{j} + 4\\hat{k}$ and $\\vec{b} = 4\\hat{i} - 3\\hat{j} + 2\\hat{k}$ such that $\\vec{v}\\cdot\\hat{k} > 0$. Then $\\vec{v}\\cdot(\\hat{i}+2\\hat{j}+3\\hat{k})$ equals",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{6 \\cdot \\sqrt{78}}{13}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{10 \\cdot \\sqrt{78}}{13}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$- \\frac{6 \\cdot \\sqrt{78}}{13}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$144$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_perp_both_scaled (seed=37200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "vector-algebra",
+        "cross-product",
+        "unit-vector"
+      ]
+    },
+    {
+      "id": "unlim-M05-q096",
+      "qNumber": 72,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Let $\\vec{v}$ be the vector of magnitude $M=15$ perpendicular to both $\\vec{a} = 3\\hat{i} + 3\\hat{j} + 3\\hat{k}$ and $\\vec{b} = 2\\hat{i} + 3\\hat{j} - 2\\hat{k}$ such that $\\vec{v}\\cdot\\hat{k} > 0$. Then $\\vec{v}\\cdot(\\hat{i}+2\\hat{j}+3\\hat{k})$ equals",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{15 \\cdot \\sqrt{42}}{7}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$270$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$- \\frac{15 \\cdot \\sqrt{42}}{7}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$- \\frac{25 \\cdot \\sqrt{42}}{7}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_perp_both_scaled (seed=37300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "vector-algebra",
+        "cross-product",
+        "unit-vector"
+      ]
+    },
+    {
+      "id": "unlim-M05-q097",
+      "qNumber": 73,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If two vectors $\\vec{a}$ and $\\vec{b}$ satisfy $|\\vec{a}|=5$, $|\\vec{b}|=5$, and $\\vec{a}\\cdot\\vec{b}=15$, then $|\\vec{a}\\times\\vec{b}|$ is equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$400$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$5 \\cdot \\sqrt{34}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$10$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_lagrange_identity (seed=38000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "vector-algebra",
+        "cross-product",
+        "lagrange-identity"
+      ]
+    },
+    {
+      "id": "unlim-M05-q098",
+      "qNumber": 74,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If two vectors $\\vec{a}$ and $\\vec{b}$ satisfy $|\\vec{a}|=4$, $|\\vec{b}|=5$, and $\\vec{a}\\cdot\\vec{b}=-16$, then $|\\vec{a}\\times\\vec{b}|$ is equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4 \\cdot \\sqrt{41}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$144$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$12$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_lagrange_identity (seed=38100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "vector-algebra",
+        "cross-product",
+        "lagrange-identity"
+      ]
+    },
+    {
+      "id": "unlim-M05-q099",
+      "qNumber": 75,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If two vectors $\\vec{a}$ and $\\vec{b}$ satisfy $|\\vec{a}|=3$, $|\\vec{b}|=4$, and $\\vec{a}\\cdot\\vec{b}=6$, then $|\\vec{a}\\times\\vec{b}|$ is equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$108$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$3 \\cdot \\sqrt{3}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$6 \\cdot \\sqrt{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$6 \\cdot \\sqrt{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_lagrange_identity (seed=38200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "vector-algebra",
+        "cross-product",
+        "lagrange-identity"
+      ]
+    },
+    {
+      "id": "unlim-M05-q100",
+      "qNumber": 76,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If two vectors $\\vec{a}$ and $\\vec{b}$ satisfy $|\\vec{a}|=5$, $|\\vec{b}|=4$, and $\\vec{a}\\cdot\\vec{b}=-12$, then $|\\vec{a}\\times\\vec{b}|$ is equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$16$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$4 \\cdot \\sqrt{34}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$256$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_lagrange_identity (seed=38300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "vector-algebra",
+        "cross-product",
+        "lagrange-identity"
+      ]
+    },
+    {
+      "id": "unlim-M05-q101",
+      "qNumber": 77,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The area of $\\triangle ABC$ in space with vertices $A(-1, -1, 3)$, $B(-2, -3, 5)$, and $C(2, 2, 4)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\sqrt{122}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{\\sqrt{122}}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$61$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{\\sqrt{122}}{4}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_triangle_area_3d (seed=39001)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "vector-algebra",
+        "cross-product",
+        "area"
+      ]
+    },
+    {
+      "id": "unlim-M05-q102",
+      "qNumber": 78,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The area of $\\triangle ABC$ in space with vertices $A(-1, 3, -2)$, $B(-3, 4, -1)$, and $C(2, 5, -1)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{5 \\cdot \\sqrt{3}}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{75}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{5 \\cdot \\sqrt{3}}{4}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$5 \\cdot \\sqrt{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_triangle_area_3d (seed=39102)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "vector-algebra",
+        "cross-product",
+        "area"
+      ]
+    },
+    {
+      "id": "unlim-M05-q103",
+      "qNumber": 79,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The area of $\\triangle ABC$ in space with vertices $A(1, 3, 3)$, $B(4, 2, 4)$, and $C(3, 0, 5)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$33$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{\\sqrt{66}}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\sqrt{66}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{\\sqrt{66}}{4}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_triangle_area_3d (seed=39200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "vector-algebra",
+        "cross-product",
+        "area"
+      ]
+    },
+    {
+      "id": "unlim-M05-q104",
+      "qNumber": 80,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The area of $\\triangle ABC$ in space with vertices $A(2, -2, 3)$, $B(1, 1, 1)$, and $C(3, -1, 4)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$21$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\sqrt{42}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{\\sqrt{42}}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{\\sqrt{42}}{4}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_triangle_area_3d (seed=39300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "vector-algebra",
+        "cross-product",
+        "area"
+      ]
+    },
+    {
+      "id": "unlim-M05-q105",
+      "qNumber": 81,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The diagonals of a parallelogram are represented by the vectors $\\vec{d}_1 = -2\\hat{i} + 4\\hat{j} + 3\\hat{k}$ and $\\vec{d}_2 = 4\\hat{i} - 2\\hat{j} + 3\\hat{k}$. The area of the parallelogram is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$3 \\cdot \\sqrt{22}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$6 \\cdot \\sqrt{22}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$12 \\cdot \\sqrt{22}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$396$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_parallelogram_diag_area (seed=40002)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "vector-algebra",
+        "cross-product",
+        "area"
+      ]
+    },
+    {
+      "id": "unlim-M05-q106",
+      "qNumber": 82,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The diagonals of a parallelogram are represented by the vectors $\\vec{d}_1 = -4\\hat{i} + 2\\hat{j} + 2\\hat{k}$ and $\\vec{d}_2 = -2\\hat{i} + 4\\hat{j} - 4\\hat{k}$. The area of the parallelogram is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$400$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$20 \\cdot \\sqrt{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$40 \\cdot \\sqrt{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$10 \\cdot \\sqrt{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_parallelogram_diag_area (seed=40101)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "vector-algebra",
+        "cross-product",
+        "area"
+      ]
+    },
+    {
+      "id": "unlim-M05-q107",
+      "qNumber": 83,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The diagonals of a parallelogram are represented by the vectors $\\vec{d}_1 = 2\\hat{i} + 4\\hat{j} + 4\\hat{k}$ and $\\vec{d}_2 = 4\\hat{i} + 4\\hat{j} - 4\\hat{k}$. The area of the parallelogram is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$16 \\cdot \\sqrt{26}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$4 \\cdot \\sqrt{26}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$832$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$8 \\cdot \\sqrt{26}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_parallelogram_diag_area (seed=40200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "vector-algebra",
+        "cross-product",
+        "area"
+      ]
+    },
+    {
+      "id": "unlim-M05-q108",
+      "qNumber": 84,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The diagonals of a parallelogram are represented by the vectors $\\vec{d}_1 = 2\\hat{i} - 2\\hat{j} + 2\\hat{k}$ and $\\vec{d}_2 = -3\\hat{i} - 4\\hat{j} - 4\\hat{k}$. The area of the parallelogram is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$2 \\cdot \\sqrt{114}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\sqrt{114}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$4 \\cdot \\sqrt{114}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$228$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_parallelogram_diag_area (seed=40300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "vector-algebra",
+        "cross-product",
+        "area"
+      ]
+    },
+    {
+      "id": "unlim-M05-q109",
+      "qNumber": 85,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A force of magnitude $F=21$ acts in the direction of $\\vec{u} = 2\\hat{i} - 3\\hat{j} + 6\\hat{k}$ and passes through the point $P(2, 2, 4)$. If $\\vec{M}$ is the moment of this force about $A(-3, 3, -1)$, then $\\vec{M}\\cdot(\\hat{i}+2\\hat{j}+3\\hat{k})$ equals",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-210$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$126$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-1470$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$210$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_moment_of_force_dir (seed=41001)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "vector-algebra",
+        "cross-product",
+        "moment-of-force"
+      ]
+    },
+    {
+      "id": "unlim-M05-q110",
+      "qNumber": 86,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A force of magnitude $F=12$ acts in the direction of $\\vec{u} = 2\\hat{i} + 4\\hat{j} - 4\\hat{k}$ and passes through the point $P(-2, 3, 4)$. If $\\vec{M}$ is the moment of this force about $A(3, 1, -3)$, then $\\vec{M}\\cdot(\\hat{i}+2\\hat{j}+3\\hat{k})$ equals",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$240$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-1440$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-40$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-240$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_moment_of_force_dir (seed=41101)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "vector-algebra",
+        "cross-product",
+        "moment-of-force"
+      ]
+    },
+    {
+      "id": "unlim-M05-q111",
+      "qNumber": 87,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A force of magnitude $F=24$ acts in the direction of $\\vec{u} = 4\\hat{i} - 4\\hat{j} + 2\\hat{k}$ and passes through the point $P(-2, 2, -2)$. If $\\vec{M}$ is the moment of this force about $A(2, 1, 1)$, then $\\vec{M}\\cdot(\\hat{i}+2\\hat{j}+3\\hat{k})$ equals",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-72$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$432$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-168$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$72$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_moment_of_force_dir (seed=41201)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "vector-algebra",
+        "cross-product",
+        "moment-of-force"
+      ]
+    },
+    {
+      "id": "unlim-M05-q112",
+      "qNumber": 88,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A force of magnitude $F=28$ acts in the direction of $\\vec{u} = 3\\hat{i} - 6\\hat{j} + 2\\hat{k}$ and passes through the point $P(1, 4, 4)$. If $\\vec{M}$ is the moment of this force about $A(-3, -1, 3)$, then $\\vec{M}\\cdot(\\hat{i}+2\\hat{j}+3\\hat{k})$ equals",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$444$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-3108$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$428$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-444$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_moment_of_force_dir (seed=41300)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "vector-algebra",
+        "cross-product",
+        "moment-of-force"
+      ]
+    },
+    {
+      "id": "unlim-M05-q113",
+      "qNumber": 89,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The volume of the parallelepiped whose coterminous edges are $\\vec{a} = 2\\hat{i} + 4\\hat{j} + 3\\hat{k}$, $\\vec{b} = 4\\hat{i} + 4\\hat{j} + 2\\hat{k}$, and $\\vec{c} = 4\\hat{i} + 2\\hat{j} - 3\\hat{k}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-24$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$12$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$24$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_parallelepiped_volume (seed=42000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "vector-algebra",
+        "scalar-triple-product",
+        "volume"
+      ]
+    },
+    {
+      "id": "unlim-M05-q114",
+      "qNumber": 90,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The volume of the parallelepiped whose coterminous edges are $\\vec{a} = 3\\hat{i} + 4\\hat{j} + 2\\hat{k}$, $\\vec{b} = 4\\hat{i} + 4\\hat{j} - 4\\hat{k}$, and $\\vec{c} = 3\\hat{i} - 3\\hat{j} - 4\\hat{k}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$116$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-116$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$58$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{58}{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_parallelepiped_volume (seed=42101)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "vector-algebra",
+        "scalar-triple-product",
+        "volume"
+      ]
+    },
+    {
+      "id": "unlim-M05-q115",
+      "qNumber": 91,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The volume of the parallelepiped whose coterminous edges are $\\vec{a} = 4\\hat{i} - 4\\hat{j} - 3\\hat{k}$, $\\vec{b} = 4\\hat{i} + 4\\hat{j} + 2\\hat{k}$, and $\\vec{c} = 3\\hat{i} + 4\\hat{j} + 4\\hat{k}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-60$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$30$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$60$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$10$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_parallelepiped_volume (seed=42207)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "vector-algebra",
+        "scalar-triple-product",
+        "volume"
+      ]
+    },
+    {
+      "id": "unlim-M05-q116",
+      "qNumber": 92,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The volume of the parallelepiped whose coterminous edges are $\\vec{a} = -4\\hat{i} + 2\\hat{j} + 4\\hat{k}$, $\\vec{b} = -2\\hat{i} + 4\\hat{j} - 4\\hat{k}$, and $\\vec{c} = -4\\hat{i} + 4\\hat{j} - 2\\hat{k}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$24$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-24$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$12$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_parallelepiped_volume (seed=42301)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "vector-algebra",
+        "scalar-triple-product",
+        "volume"
+      ]
+    },
+    {
+      "id": "unlim-M05-q117",
+      "qNumber": 93,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Three vertices of a tetrahedron $ABCD$ of volume $V=5$ are $A(-2, -1, -2)$, $B(-3, 2, -3)$, and $C(0, -3, 1)$. If the fourth vertex $D(-1, 1, z)$ satisfies $[\\overrightarrow{AB}\\;\\overrightarrow{AC}\\;\\overrightarrow{AD}] > 0$, then $z$ equals",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$- \\frac{29}{4}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{31}{4}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-1$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$- \\frac{7}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_tetrahedron_fourth_vertex (seed=43000)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "vector-algebra",
+        "scalar-triple-product",
+        "tetrahedron"
+      ]
+    },
+    {
+      "id": "unlim-M05-q118",
+      "qNumber": 94,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Three vertices of a tetrahedron $ABCD$ of volume $V=6$ are $A(-2, 1, 2)$, $B(0, 0, 0)$, and $C(0, 4, -1)$. If the fourth vertex $D(1, -3, z)$ satisfies $[\\overrightarrow{AB}\\;\\overrightarrow{AC}\\;\\overrightarrow{AD}] > 0$, then $z$ equals",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{15}{8}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$- \\frac{39}{8}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{33}{8}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{3}{8}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_tetrahedron_fourth_vertex (seed=43101)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "vector-algebra",
+        "scalar-triple-product",
+        "tetrahedron"
+      ]
+    },
+    {
+      "id": "unlim-M05-q119",
+      "qNumber": 95,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Three vertices of a tetrahedron $ABCD$ of volume $V=6$ are $A(2, -2, -2)$, $B(1, -3, -1)$, and $C(5, -4, -4)$. If the fourth vertex $D(-1, 1, z)$ satisfies $[\\overrightarrow{AB}\\;\\overrightarrow{AC}\\;\\overrightarrow{AD}] > 0$, then $z$ equals",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$7$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$- \\frac{37}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{17}{5}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_tetrahedron_fourth_vertex (seed=43200)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "vector-algebra",
+        "scalar-triple-product",
+        "tetrahedron"
+      ]
+    },
+    {
+      "id": "unlim-M05-q120",
+      "qNumber": 96,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Three vertices of a tetrahedron $ABCD$ of volume $V=2$ are $A(-1, 2, 1)$, $B(0, 5, 3)$, and $C(-4, 5, -2)$. If the fourth vertex $D(1, 3, z)$ satisfies $[\\overrightarrow{AB}\\;\\overrightarrow{AC}\\;\\overrightarrow{AD}] > 0$, then $z$ equals",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{47}{12}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{17}{4}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{11}{4}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{19}{4}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_tetrahedron_fourth_vertex (seed=43303)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "vector-algebra",
+        "scalar-triple-product",
+        "tetrahedron"
+      ]
+    },
+    {
+      "id": "unlim-M05-q121",
+      "qNumber": 97,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The value of $\\lambda$ for which the three vectors $\\vec{a} = -2\\hat{i} + 4\\hat{j} - 3\\hat{k}$, $\\vec{b} = -2\\hat{i} - 3\\hat{j} + 2\\hat{k}$, and $\\vec{c} = \\lambda\\hat{i} + 2\\hat{j} + 4\\hat{k}$ are coplanar is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$- \\frac{38}{5}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$36$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$76$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-76$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_coplanar_param (seed=44001)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "vector-algebra",
+        "coplanarity",
+        "scalar-triple-product"
+      ]
+    },
+    {
+      "id": "unlim-M05-q122",
+      "qNumber": 98,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The value of $\\lambda$ for which the three vectors $\\vec{a} = 4\\hat{i} - 2\\hat{j} - 4\\hat{k}$, $\\vec{b} = -2\\hat{i} - 3\\hat{j} + 4\\hat{k}$, and $\\vec{c} = \\lambda\\hat{i} + 4\\hat{j} + 4\\hat{k}$ are coplanar is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{24}{5}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$- \\frac{8}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$- \\frac{24}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-12$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_coplanar_param (seed=44100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "vector-algebra",
+        "coplanarity",
+        "scalar-triple-product"
+      ]
+    },
+    {
+      "id": "unlim-M05-q123",
+      "qNumber": 99,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The value of $\\lambda$ for which the three vectors $\\vec{a} = -4\\hat{i} + 3\\hat{j} + 4\\hat{k}$, $\\vec{b} = -2\\hat{i} - 2\\hat{j} - 4\\hat{k}$, and $\\vec{c} = \\lambda\\hat{i} - 4\\hat{j} + 3\\hat{k}$ are coplanar is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{69}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{23}{4}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$- \\frac{69}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$- \\frac{27}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_coplanar_param (seed=44200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "vector-algebra",
+        "coplanarity",
+        "scalar-triple-product"
+      ]
+    },
+    {
+      "id": "unlim-M05-q124",
+      "qNumber": 100,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The value of $\\lambda$ for which the three vectors $\\vec{a} = 4\\hat{i} - 4\\hat{j} + 4\\hat{k}$, $\\vec{b} = 2\\hat{i} + 3\\hat{j} + 3\\hat{k}$, and $\\vec{c} = \\lambda\\hat{i} - 2\\hat{j} + 3\\hat{k}$ are coplanar is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$- \\frac{17}{6}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{17}{6}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$17$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{13}{6}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_coplanar_param (seed=44301)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "vector-algebra",
+        "coplanarity",
+        "scalar-triple-product"
+      ]
+    },
+    {
+      "id": "unlim-M05-q125",
+      "qNumber": 101,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $[\\vec{a}\\;\\vec{b}\\;\\vec{c}] = 5$, then the scalar triple product $[3\\vec{a} - 3\\vec{b},\\; -3\\vec{b} + 4\\vec{c},\\; -2\\vec{c} - 2\\vec{a}]$ equals",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$210$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-30$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$42$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-15$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_stp_linear_cycle (seed=45000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "vector-algebra",
+        "scalar-triple-product",
+        "identities"
+      ]
+    },
+    {
+      "id": "unlim-M05-q126",
+      "qNumber": 102,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $[\\vec{a}\\;\\vec{b}\\;\\vec{c}] = 4$, then the scalar triple product $[2\\vec{a} - 2\\vec{b},\\; -2\\vec{b} + 4\\vec{c},\\; 3\\vec{c} + 4\\vec{a}]$ equals",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-44$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$80$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-176$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$36$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_stp_linear_cycle (seed=45100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "vector-algebra",
+        "scalar-triple-product",
+        "identities"
+      ]
+    },
+    {
+      "id": "unlim-M05-q127",
+      "qNumber": 103,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $[\\vec{a}\\;\\vec{b}\\;\\vec{c}] = 6$, then the scalar triple product $[-2\\vec{a} - 2\\vec{b},\\; -3\\vec{b} + 2\\vec{c},\\; 4\\vec{c} + 3\\vec{a}]$ equals",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-72$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$72$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$12$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$216$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_stp_linear_cycle (seed=45200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "vector-algebra",
+        "scalar-triple-product",
+        "identities"
+      ]
+    },
+    {
+      "id": "unlim-M05-q128",
+      "qNumber": 104,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $[\\vec{a}\\;\\vec{b}\\;\\vec{c}] = 3$, then the scalar triple product $[2\\vec{a} + 4\\vec{b},\\; 4\\vec{b} - 2\\vec{c},\\; 2\\vec{c} + 4\\vec{a}]$ equals",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-48$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$144$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$42$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-16$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_stp_linear_cycle (seed=45300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "vector-algebra",
+        "scalar-triple-product",
+        "identities"
+      ]
+    },
+    {
+      "id": "unlim-M05-q129",
+      "qNumber": 105,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $\\vec{a} = 2\\hat{i} + 4\\hat{j} + 2\\hat{k}$, $\\vec{b} = -2\\hat{i} - 3\\hat{j} - 3\\hat{k}$, and $\\vec{c} = 2\\hat{i} - 2\\hat{j} - 3\\hat{k}$, let $\\vec{w} = \\vec{a}\\times(\\vec{b}\\times\\vec{c})$. The value of $\\vec{w}\\cdot(\\hat{i}+2\\hat{j}+3\\hat{k})$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-6$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$412$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-72$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$72$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_vtp_baccab_dot (seed=46000)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "vector-algebra",
+        "vector-triple-product",
+        "bac-cab"
+      ]
+    },
+    {
+      "id": "unlim-M05-q130",
+      "qNumber": 106,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $\\vec{a} = -3\\hat{i} - 4\\hat{j} + 4\\hat{k}$, $\\vec{b} = -3\\hat{i} - 2\\hat{j} + 4\\hat{k}$, and $\\vec{c} = -3\\hat{i} + 3\\hat{j} + 4\\hat{k}$, let $\\vec{w} = \\vec{a}\\times(\\vec{b}\\times\\vec{c})$. The value of $\\vec{w}\\cdot(\\hat{i}+2\\hat{j}+3\\hat{k})$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$46$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-430$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$430$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$560$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_vtp_baccab_dot (seed=46100)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "vector-algebra",
+        "vector-triple-product",
+        "bac-cab"
+      ]
+    },
+    {
+      "id": "unlim-M05-q131",
+      "qNumber": 107,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $\\vec{a} = 4\\hat{i} + 4\\hat{j} - 2\\hat{k}$, $\\vec{b} = 2\\hat{i} + 3\\hat{j} - 3\\hat{k}$, and $\\vec{c} = -3\\hat{i} + 4\\hat{j} - 4\\hat{k}$, let $\\vec{w} = \\vec{a}\\times(\\vec{b}\\times\\vec{c})$. The value of $\\vec{w}\\cdot(\\hat{i}+2\\hat{j}+3\\hat{k})$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-194$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-120$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$170$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-170$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_vtp_baccab_dot (seed=46200)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "vector-algebra",
+        "vector-triple-product",
+        "bac-cab"
+      ]
+    },
+    {
+      "id": "unlim-M05-q132",
+      "qNumber": 108,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $\\vec{a} = -4\\hat{i} + 3\\hat{j} - 2\\hat{k}$, $\\vec{b} = 4\\hat{i} - 3\\hat{j} + 4\\hat{k}$, and $\\vec{c} = 3\\hat{i} - 3\\hat{j} + 3\\hat{k}$, let $\\vec{w} = \\vec{a}\\times(\\vec{b}\\times\\vec{c})$. The value of $\\vec{w}\\cdot(\\hat{i}+2\\hat{j}+3\\hat{k})$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$72$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-468$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-138$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-72$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_vtp_baccab_dot (seed=46300)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "vector-algebra",
+        "vector-triple-product",
+        "bac-cab"
+      ]
+    },
+    {
+      "id": "unlim-M05-q133",
+      "qNumber": 109,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Let $\\vec{a} = -2\\hat{i} - 3\\hat{j} - 2\\hat{k}$, $\\vec{b} = 3\\hat{i} - 2\\hat{j} - 2\\hat{k}$, and $\\vec{c} = 2\\hat{i} - 3\\hat{j} + 2\\hat{k}$ be three linearly independent vectors. If $\\vec{v} = -2\\hat{i} + 4\\hat{j} + 8\\hat{k} = x\\vec{a} + y\\vec{b} + z\\vec{c}$, then $x + 2y + 3z$ equals",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-2$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-6$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-1$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_linear_comb_3d_coeffs (seed=47000)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "vector-algebra",
+        "linear-combination",
+        "linear-independence"
+      ]
+    },
+    {
+      "id": "unlim-M05-q134",
+      "qNumber": 110,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Let $\\vec{a} = 3\\hat{i} - 3\\hat{j} + 3\\hat{k}$, $\\vec{b} = -2\\hat{i} + 2\\hat{j} + 3\\hat{k}$, and $\\vec{c} = -3\\hat{i} - 3\\hat{j} + 3\\hat{k}$ be three linearly independent vectors. If $\\vec{v} = 10\\hat{i} - 4\\hat{j} - 6\\hat{k} = x\\vec{a} + y\\vec{b} + z\\vec{c}$, then $x + 2y + 3z$ equals",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-2$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-5$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-6$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_linear_comb_3d_coeffs (seed=47101)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "vector-algebra",
+        "linear-combination",
+        "linear-independence"
+      ]
+    },
+    {
+      "id": "unlim-M05-q135",
+      "qNumber": 111,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Let $\\vec{a} = 3\\hat{i} + 3\\hat{j} - 3\\hat{k}$, $\\vec{b} = 3\\hat{i} + 2\\hat{j} - 2\\hat{k}$, and $\\vec{c} = 3\\hat{i} + 3\\hat{j} + 2\\hat{k}$ be three linearly independent vectors. If $\\vec{v} = -9\\hat{i} - 8\\hat{j} + 3\\hat{k} = x\\vec{a} + y\\vec{b} + z\\vec{c}$, then $x + 2y + 3z$ equals",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-6$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-3$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-5$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$6$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_linear_comb_3d_coeffs (seed=47200)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "vector-algebra",
+        "linear-combination",
+        "linear-independence"
+      ]
+    },
+    {
+      "id": "unlim-M05-q136",
+      "qNumber": 112,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M05",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Let $\\vec{a} = -2\\hat{i} - 2\\hat{j} - 2\\hat{k}$, $\\vec{b} = 2\\hat{i} + 2\\hat{j} + 3\\hat{k}$, and $\\vec{c} = -3\\hat{i} - 2\\hat{j} + 2\\hat{k}$ be three linearly independent vectors. If $\\vec{v} = 3\\hat{i} + 2\\hat{j} - 4\\hat{k} = x\\vec{a} + y\\vec{b} + z\\vec{c}$, then $x + 2y + 3z$ equals",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-5$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$9$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-9$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-11$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vec_linear_comb_3d_coeffs (seed=47302)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "vector-algebra",
+        "linear-combination",
+        "linear-independence"
       ]
     }
   ]
