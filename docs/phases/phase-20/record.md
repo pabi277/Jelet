@@ -1868,9 +1868,20 @@ two review-approved units ahead of it on the owner's explicit authorization
   - `calibration_report.py --check`: `[ok] CALIBRATION_REPORT.md is in sync`
   - `test_m04_exactfour.py`: `Ran 5 tests ... OK` (`0` dead parameters, `160` pruned + `24` legacy surplus IDs verified absent, `184` surviving items verified byte-identical to `7982ecf` apart from `qNumber`).
   - `verify_corpus.py` (`400/400`), `verify_solutions_sympy.py` (`400/400`), `check_tokens_and_links.mjs`, `bump_version.mjs --check`: all `PASSED`.
-- **Step 8 review status:** `GATES GREEN — Step 8 re-review pending` on the
-  pruned M04 commit (`f825bd4..b13e8d7`; prior `APPROVE` on `7982ecf` is
-  historical per `AGENTS.md` §5.6).
+- **Step 8 independent review verdict on pruned M04 (`27b4f8f..b13e8d7`,
+  reviewed at `2592322`, 2026-12-06):** **`APPROVE`** (`0` blockers, `0` majors;
+  prior `APPROVE` on `7982ecf` remains historical per `AGENTS.md` §5.6).
+  - All 10 criteria (`verify_bank.py --all`, `test_m04_exactfour.py` 5/5,
+    `render_check.mjs`, `calibration_report.py --check`, `verify_corpus.py`,
+    `verify_solutions_sympy.py`, `check_tokens_and_links.mjs`,
+    `bump_version.mjs --check`, `phase17-qa-harness.test.mjs` 40/40,
+    `phase18-calibration.test.mjs` 2/2, pinned-ID parity vs `7982ecf` across all
+    `168` surviving new draws, legacy-16 parity vs `27b4f8f`, and LaTeX scan)
+    verified `PASS`. Author additionally ran `check_practice_matrix.mjs` (`15/15`
+    passed with bundled `@sparticuz/chromium`, covering the reviewer sandbox's
+    optional-puppeteer skip).
+  - **Unit M04 status:** **`DONE (exact-four)`** at code commit `b13e8d7` (`46`
+    templates / `184` questions).
 
 ---
 
@@ -2117,6 +2128,29 @@ two review-approved units ahead of it on the owner's explicit authorization
   - `render_check.mjs`: `Render-checked 42 practice-set files, 2260 questions, 0 failures.`
   - `calibration_report.py --check`: `[ok] CALIBRATION_REPORT.md is in sync`
   - `test_m05_exactfour.py`: `Ran 5 tests ... OK` (`0` dead parameters, `0` near-duplicates, `24` retired legacy IDs absent, `16` retained legacy draws verified against `origin/main`).
-  - `npm test`, `verify_corpus.py` (`400/400`), `verify_solutions_sympy.py` (`400/400`), `check_tokens_and_links.mjs`, `bump_version.mjs --check`: all `PASSED`.
-- **Step 8 review status:** `GATES GREEN — Step 8 re-review pending` (awaiting
-  independent Step 8 review `APPROVE`).
+  - `node --test tests/*.test.mjs`, `verify_corpus.py` (`400/400`), `verify_solutions_sympy.py` (`400/400`), `check_tokens_and_links.mjs`, `check_practice_matrix.mjs` (`15/15`), `bump_version.mjs --check`: all `PASSED`.
+
+#### Step 8–9 — Independent review verdict & DONE closure (2026-12-06)
+
+- **Reviewer verdict on `b13e8d7..2592322` (`origin/arena/41ff4166-jelet` at
+  `2592322`, 2026-12-06):** **`APPROVE`** (`0` blockers, `0` majors; all 10
+  criteria `PASS`).
+- **Author disposition on minor observational notes (no code/bank edit so
+  `2592322` remains the approved code commit per `P1`):**
+  1. *Cosmetic `1\hat{i}` coefficient when $p=1$ in `vec_unit_xy_perp_weighted`
+     (`qNumber` 33 / `unlim-M05-q057..q060` subset):* retained intentionally to
+     keep the approved seeded bank & `SPEC` regex `r"\\vec\{v\}\s*=\s*(\d+)\\hat\{i\}"`
+     frozen at `2592322` without reopening Step 8 review; renders cleanly in
+     KaTeX.
+  2. *In-repo WBJEEB `Appendix-5` syllabus source reference:* confirmed present
+     in-repo at `docs/01-PRODUCT-AND-EXAM-SPEC.md` (`Math-D` & `Math-E`) and
+     `_data/units/{M04,M05}.json`, matching the 100% subtopic coverage logged
+     in Step 0.
+  3. *Untiered 4 legacy templates per unit:* expected per Phase 15 legacy
+     baseline (`4 legacy + 23 Tier-1 + 1 Tier-2 = 28`).
+  4. *Optional `check_practice_matrix.mjs` skip in reviewer sandbox:* executed
+     in author sandbox with bundled `@sparticuz/chromium` on `2592322` —
+     `Practice matrix — 15/15 checks passed (12/12 mode×condition flows + 3/3
+     launcher-bounds checks)`.
+- **Unit M05 status:** **`DONE (exact-four)`** at code commit `2592322` (`28`
+  templates / `112` questions).
