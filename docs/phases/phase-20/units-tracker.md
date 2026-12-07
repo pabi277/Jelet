@@ -93,8 +93,8 @@
 ## Summary
 
 - Units: **42** · Current authored totals: **396 templates / 2,444 questions**
-  (`6` DONE units on `arena/9fcfe827-jelet`; merged `main` baseline `293ae71`
-  holds `344` templates / `2,260` questions across `5` DONE units).
+  (`6` DONE units merged to `main` on explicit owner authorization:
+  `M01, M02, M03, M04, M05, M06`; `36` units `NOT STARTED`).
   Owner amendment (2026-12-06): every type/template — existing and new — emits
   exactly 4 questions when its unit is processed or normalized; the legacy-count
   freeze is superseded.
@@ -140,7 +140,8 @@
   `38` Tier-1 PYQ-backed + `14` Tier-2 canonical syllabus/workbook gaps,
   `maxTwelfths = 2,688`). Independent Step 8 Round-2 review on `d86201e` returned
   **APPROVE** on 2026-12-07 (`0` blockers, `0` majors; 6 minor notes documented
-  in `record.md`) — closed **DONE** (unmerged pending explicit owner sign-off).
+  in `record.md`) — closed **DONE** and merged to `main` on explicit owner
+  authorization.
 - Units DONE: **6 / 42** under the exact-four rule:
   - **M01** (`37 templates × 4 = 148`) and **M03** (`42 templates × 4 = 168`):
     combined single-reply independent review (`639ce9a..9bf37ea`) returned
@@ -156,16 +157,20 @@
   - **M06** (`56 templates × 4 = 224`, `d86201e`): independent Step 8 Round-2
     review (`293ae71..d86201e`, remediating `9fdb1fe`) returned **APPROVE** on
     2026-12-07 (`0` blockers, `0` majors; minor notes documented in
-    `record.md`; awaiting owner merge sign-off).
+    `record.md`).
 - **Merged to `main` with explicit owner authorization (`AGENTS.md` §5.5):**
   - PR #26 (`27b4f8f`, 2026-12-06) shipped M01 + M03 DONE alongside M02's
     exact-four bank.
-  - Branch `arena/41ff4166-jelet` (2026-12-06, owner directive: *"No i want to
-    close this branch with merge"*) ships M02 DONE closure (`33cc968`) plus
-    review-approved M04 (`46` templates / `184` Qs, `b13e8d7`) and M05 (`28`
-    templates / `112` Qs, `2592322`) DONE — **`5 / 42` units DONE**, `344`
-    templates / `2,260` questions; next NOT STARTED unit (`M06` or next in
-    `UNITS_ORDER`) begins on a fresh branch.
+  - PR #27 (`293ae71`, `arena/41ff4166-jelet`, 2026-12-06, owner directive:
+    *"No i want to close this branch with merge"*) shipped M02 DONE closure
+    (`33cc968`) plus review-approved M04 (`46` templates / `184` Qs, `b13e8d7`)
+    and M05 (`28` templates / `112` Qs, `2592322`) DONE — **`5 / 42` units DONE**,
+    `344` templates / `2,260` questions.
+  - Branch `arena/9fcfe827-jelet` (2026-12-07, owner directive: *"Merge and next
+    new chat prompt"*) ships review-approved M06 (`56` templates / `224` Qs,
+    `d86201e`) DONE — **`6 / 42` units DONE**, `396` templates / `2,444`
+    questions; next NOT STARTED unit (`M07` or next in `UNITS_ORDER`) begins on
+    a fresh branch.
 - **M01 audit note (2026-11-29):** the initial survey was truncated by the Drive reader
   (middle of large files omitted), so tier-1 tags skewed to JEE-2026. A full-corpus audit
   (JEE 2019–2026 = 122 M01, JELET = 35, WBJEE = 6) found 14 additional value-computable

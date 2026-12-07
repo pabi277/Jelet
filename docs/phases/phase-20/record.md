@@ -2348,4 +2348,16 @@ Retained legacy SHA-256 hashes (of `{"q": <question without qNumber>, "sol": <so
   4. *Finding #4 (unshipped cosmetic solution tautologies):* `M06MvtIneqSqrtBound` (`k == 2` → `\ge span = span`) and `M06DiffDifferenceQuotient` (`c_pq == 1` → `(-m) = -m`) do not occur in any of the 224 shipped questions (`0` hygiene hits); deferred to avoid editing code after `APPROVE`.
   5. *Finding #5 (reviewer sandbox verification limits):* In the author sandbox on `d86201e`, `check_practice_matrix.mjs` executed with bundled `@sparticuz/chromium` (`/tmp/pwtool`) and passed **`15/15`**, and the full `node --test tests/*.test.mjs` suite (including `tests/phase18-calibration.test.mjs`) passed **`271/271` (`0` fail, `0` skipped)**. Truncated Google Drive tail-window reads remain noted verbatim under Step 0 above.
   6. *Finding #6 (2 un-squashed M06-only code commits `9fdb1fe` + `d86201e`):* Plus this docs-only Step 9 closure commit, all touching only M06 allowed paths (`12` files cumulative vs `293ae71`). Squash-vs-preserve on merge to `main` is left to explicit owner authorization (`AGENTS.md` §5.5).
-- **Unit M06 status:** **`DONE (exact-four)`** at approved code commit `d86201e` (`56` templates / `224` questions; `maxTwelfths = 2,688`). Branch `arena/9fcfe827-jelet` remains unmerged pending explicit owner sign-off (`AGENTS.md` §5.5).
+- **Unit M06 status:** **`DONE (exact-four)`** at approved code commit `d86201e` (`56` templates / `224` questions; `maxTwelfths = 2,688`).
+
+#### Owner merge authorization for `arena/9fcfe827-jelet` (2026-12-07)
+
+Following the independent Step 8 Round-2 **`APPROVE`** covering `M06` (`d86201e`,
+`293ae71..d86201e`, `56` templates / `224` Qs, `0` blockers, `0` majors), the
+owner explicitly authorized merging branch `arena/9fcfe827-jelet` into `main`
+with: **"Merge and next new chat prompt"** (`AGENTS.md` §5.5). Branch
+`arena/9fcfe827-jelet` merges to `main` via PR with **`6 / 42` units `DONE`
+(`M01, M02, M03, M04, M05, M06`)** and **`396` templates / `2,444` questions**
+(`36` units `NOT STARTED`). As on PR #26 and PR #27, the phase-wide pre-merge
+pass remains scheduled for when the final Phase 20 unit is `DONE`; this PR ships
+the review-approved `M06` `DONE` state on explicit owner authorization.
