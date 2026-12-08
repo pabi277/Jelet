@@ -93,9 +93,9 @@
 ## Summary
 
 - Units: **42** · Current authored totals: **450 templates / 2,612 questions**
-  (`8` DONE units: `M01, M02, M03, M04, M05, M06, M07, M08`; the first six are
-  merged to `main` on explicit owner authorization, while M07 and M08 are
-  review-approved on their arena branches; `34` units `NOT STARTED`).
+  (`8` DONE units: `M01, M02, M03, M04, M05, M06, M07, M08`; all merged to
+  `main` on explicit owner authorization via PRs #26, #27, #29, #30;
+  `34` units `NOT STARTED`).
   Owner amendment (2026-12-06): every type/template — existing and new — emits
   exactly 4 questions when its unit is processed or normalized; the legacy-count
   freeze is superseded.
@@ -199,6 +199,14 @@
     `d86201e`) DONE — **`6 / 42` units DONE**, `396` templates / `2,444`
     questions; next NOT STARTED unit (`M07` or next in `UNITS_ORDER`) begins on
     a fresh branch.
+  - PR #29 (`arena/1f13e7ca-jelet`, merged at `c65b3ef`, 2026-12-08) shipped
+    review-approved M07 (`40` templates / `160` Qs, `cbe0586`) DONE —
+    **`7 / 42` units DONE**, `432` templates / `2,564` questions.
+  - PR #30 (`arena/0aaa3a14-jelet`, 2026-12-08, owner directive: *"Merge and
+    next chat prompt"*) ships review-approved M08 (`22` templates / `88` Qs,
+    `071e474`, closure `578a06d`) DONE — **`8 / 42` units DONE**, `450`
+    templates / `2,612` questions; next NOT STARTED unit (`M09` or next in
+    `UNITS_ORDER`) begins on a fresh branch.
 - **M01 audit note (2026-11-29):** the initial survey was truncated by the Drive reader
   (middle of large files omitted), so tier-1 tags skewed to JEE-2026. A full-corpus audit
   (JEE 2019–2026 = 122 M01, JELET = 35, WBJEE = 6) found 14 additional value-computable

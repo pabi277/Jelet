@@ -2734,3 +2734,5 @@ M07 is **awaiting the mandatory independent Step 8 review** and is not marked DO
   totals: **450 templates / 2,612 questions**. This closure does not
   authorize merging to `main`; owner sign-off remains required by
   `AGENTS.md` §5.5.
+- **Merge:** owner sign-off received (`"Merge and next chat prompt"`,
+  2026-12-08); shipped to `main` via **PR #30** (`arena/0aaa3a14-jelet`).
