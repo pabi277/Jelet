@@ -19,6 +19,12 @@ from .units.C07 import (
 )
 from .units.M08 import (
     M08Euler, M08FirstPartial, M08Implicit, M08TotalDifferential,
+    M08WrappedEulerLog, M08WrappedEulerArctanPoint, M08WrappedEulerArcsinPoint,
+    M08SecondOrderEulerWrap, M08PdeExponentMatch, M08DirectionalCancellation,
+    M08EqualityOfPartials, M08ThreeVarLogPartialSum, M08PiecewisePartialOrigin,
+    M08LogWeightedPartialValue, M08WeightedTrigLogSum, M08LogPowerImplicitPartial,
+    M08SecondPartialValue, M08HarmonicLaplacianValue, M08EulerSecondOrderValue,
+    M08ChainRuleTotalDerivative, M08TotalDifferentialGeneral, M08ImplicitSurfacePartial,
 )
 from .units.M01 import (
     M01Determinant, M01ProductEntry, M01InverseElement, M01AdjugateElement,
@@ -268,6 +274,25 @@ REGISTRY = [
     (M08FirstPartial, "first_partial"),
     (M08Implicit, "implicit_diff"),
     (M08TotalDifferential, "total_differential"),
+    # Phase 20 M08 — 18 new exact-four templates (appended after the legacy block)
+    (M08WrappedEulerLog, "wrapped_euler_log_degree"),
+    (M08WrappedEulerArctanPoint, "wrapped_euler_arctan_point"),
+    (M08WrappedEulerArcsinPoint, "wrapped_euler_arcsin_point"),
+    (M08SecondOrderEulerWrap, "second_order_euler_wrap"),
+    (M08PdeExponentMatch, "pde_exponent_match"),
+    (M08DirectionalCancellation, "directional_cancellation"),
+    (M08EqualityOfPartials, "equality_of_partials"),
+    (M08ThreeVarLogPartialSum, "three_var_log_partial_sum"),
+    (M08PiecewisePartialOrigin, "piecewise_partial_origin"),
+    (M08LogWeightedPartialValue, "log_weighted_partial_value"),
+    (M08WeightedTrigLogSum, "weighted_trig_log_sum"),
+    (M08LogPowerImplicitPartial, "log_power_implicit_partial"),
+    (M08SecondPartialValue, "second_partial_value"),
+    (M08HarmonicLaplacianValue, "harmonic_laplacian_value"),
+    (M08EulerSecondOrderValue, "euler_second_order_value"),
+    (M08ChainRuleTotalDerivative, "chain_rule_total_derivative"),
+    (M08TotalDifferentialGeneral, "total_differential_general"),
+    (M08ImplicitSurfacePartial, "implicit_surface_partial"),
     # M01 · Matrices
     (M01Determinant, "matrix_determinant"),
     (M01ProductEntry, "matrix_product_entry"),

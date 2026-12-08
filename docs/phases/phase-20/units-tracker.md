@@ -50,7 +50,7 @@
 | E07 | FEEE | Analog Circuits (OP-AMP) | 5 | — | — | — | 5 | 40 | NOT STARTED | — |
 | P12 | PHYS | Reflection of Light | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
 | C07 | CHEM | Water | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
-| M08 | MATH | Partial Differentiation | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
+| M08 | MATH | Partial Differentiation | 4 | 12 | 6 | 18 | 22 | 88 | GATES GREEN — Step 8 review pending (AWAITING REVIEW) | Exact-four expansion from base `c65b3ef` (2026-12-08); gates green per `record.md`; awaiting independent Step 8 `APPROVE` |
 | C06 | CHEM | Metallurgy | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
 | P09 | PHYS | Thermal Expansion of Solids | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
 | P10 | PHYS | Transmission of Heat | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
@@ -92,10 +92,11 @@
 
 ## Summary
 
-- Units: **42** · Current authored totals: **432 templates / 2,564 questions**
+- Units: **42** · Current authored totals: **450 templates / 2,612 questions**
   (`7` DONE units: `M01, M02, M03, M04, M05, M06, M07`; the first six are
   merged to `main` on explicit owner authorization, while M07 is review-approved
-  on `arena/1f13e7ca-jelet`; `35` units `NOT STARTED`).
+  on `arena/1f13e7ca-jelet`; `M08` is GATES GREEN / AWAITING Step 8 review on
+  `arena/0aaa3a14-jelet`; `34` units `NOT STARTED`).
   Owner amendment (2026-12-06): every type/template — existing and new — emits
   exactly 4 questions when its unit is processed or normalized; the legacy-count
   freeze is superseded.
@@ -150,6 +151,13 @@
   `17` Tier-1 PYQ-backed + `19` Tier-2 canonical syllabus/study-pack gaps,
   `maxTwelfths = 1,920`). Independent Step 8 Round-2 review returned **APPROVE**
   with no findings on 2026-12-07 — closed **DONE**.
+- M08 normalization + JELET-focused expansion (2026-12-08, base `c65b3ef` on
+  `arena/0aaa3a14-jelet`): removes its 24 surplus legacy draws and adds 18
+  Partial-Differentiation templates × 4 (`+48` net questions: 2,564 →
+  **2,612** questions; **22 templates × 4 = 88 questions**, `4` legacy + `12`
+  Tier-1 PYQ-backed + `6` Tier-2 canonical study-pack gaps,
+  `maxTwelfths = 1,056`). All gates green — **AWAITING independent Step 8
+  review** (not DONE).
 - Units DONE: **7 / 42** under the exact-four rule:
   - **M01** (`37 templates × 4 = 148`) and **M03** (`42 templates × 4 = 168`):
     combined single-reply independent review (`639ce9a..9bf37ea`) returned

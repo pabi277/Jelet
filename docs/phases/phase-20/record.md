@@ -2517,3 +2517,165 @@ M07 is **awaiting the mandatory independent Step 8 review** and is not marked DO
   Phase 20 progress is now **7 / 42 units DONE**, **432 templates / 2,564
   questions**. This docs-only closure does not authorize merging to `main`;
   owner sign-off remains required by `AGENTS.md` §5.5.
+
+---
+
+### Unit M08 — Partial Differentiation (`Math-H`) — Steps 0–7 (`2026-12-08`)
+
+#### Step 0 — inventory and scope decision
+
+- **Baseline:** 4 legacy templates / 40 questions (`euler_homogeneous`,
+  `first_partial`, `implicit_diff`, `total_differential`). The first four draws
+  of each template remain byte-identical (seeds `12000/12100/12200/12301`,
+  `13000/13100/13200/13300`, `14000/14100/14200/14300`,
+  `15001/15100/15201/15300`); legacy IDs `q005..q010`, `q015..q020`,
+  `q025..q030`, `q035..q040` are retired and never reassigned.
+- **Sources surveyed:** the `Math-H` scope row (`docs/01` line 131: partial
+  derivatives definition/evaluation, homogeneous functions of 2 variables,
+  Euler's 1st-order theorem and problems); the M08 study pack
+  (`_data/units/M08.json`: 9 `pyqIds`, 3 sections, 12 formulas, 8 MCQ
+  self-tests, 3 WBJEE traps); all **9 in-repo official JELET 2022–2025 M08
+  PYQs read in full** (2022 q022/q023/q038, 2023 q022/q023/q038, 2024
+  q020/q021, 2025 q005) with a regex re-scan of every paper confirming **0
+  corpus mistags**; **JELET 2026 Set A** via the Drive connector (M08 = Q18
+  PDE exponent, Q28 second-order Euler form on an arcsin wrap; Q29/Q30
+  re-checked as M11/M04); the Drive **index coverage matrix** (Repo 9 /
+  JELET 2026 2 / Legacy 17–21 20 / WBJEE 15–26 1 / JEE 19–26 0 = 32 combined);
+  windowed reads of the legacy 2017–2021 corpus (JELET-2021 Engg Q11/Q12/Q13
+  read in full); and fullText probes of the WBJEE official corpus.
+- **Corpus corrections:** the WBJEE official corpus's single index-tagged M08
+  item is a **partial-fractions** question — fullText probes return
+  `partial fractions` but no `Euler`/`homogeneous` in
+  `WBJEE_2017_2024_Official_Papers_and_Keys.md` — i.e. a **mistag**: partial
+  fractions belong to M09 integral calculus, so WBJEE contributes **0 genuine
+  M08 items**. JEE Main Vol. 1 records **0 M08 items** (matrix row; not in the
+  JEE syllabus).
+- **Connector truncation limitation (honest):** the Drive `read_file_text`
+  tool returns head-only windows (~14 KB shown of a chosen `max_chars`), so
+  the 275 KB legacy md's middle (≈ chars 14K–141K and 145K–275K) could not be
+  read item-by-item; **17 of the 20 legacy items were not read verbatim**.
+  fullText probes confirm `Euler`, `homogeneous` and `total differential`
+  all occur in the unretrieved region — every confirmed legacy family is
+  covered by the templates below. This is recorded as a survey limitation,
+  not as an assertion that no further M08 items exist.
+- **Tier 1 (12 new templates):** parameterized analogues of every read PYQ
+  family: ln-wrapped Euler degree (2023 Q22), arctan-wrapped Euler value at a
+  point (2024 Q20, 2025 Q5), arcsin-wrapped Euler value at a point (2022 Q23),
+  second-order Euler form on an arcsin wrap (2026 Q28), radial-PDE exponent
+  match (2026 Q18), directional cancellation `a·u_x + b·u_y` with an arbitrary
+  `f` (2022 Q22, legacy 2021 Q13), equality-of-partials coefficient ratio
+  (2023 Q23), three-variable log partial sum (2024 Q21), piecewise partial at
+  the origin by definition (2022 Q38), weighted Euler sum on a non-homogeneous
+  log (2023 Q38), sin2x-weighted tan-log partial collapse (legacy 2021 Q11),
+  and logarithmic implicit partial of `x^x z = cy` (legacy 2021 Q12).
+- **Tier 2 (6 new templates):** canonical study-pack/syllabus gaps: mixed
+  second partial at a point (PRD01/SF01), Laplacian value (MCQ02/SF02),
+  second-order Euler form on a polynomial (SF05/MCQ07), chain-rule `dz/dt`
+  along parametric paths (SF10/MCQ05), total-differential error for a general
+  quadratic (MCQ06/SF06), and implicit surface partial `∂z/∂x` in three
+  variables (SF12/PRD06).
+- **Tier 3 / excluded (valid reasons, AGENTS §5.7):** (a) Cat-II statement
+  bundles (2022 Q38 existence set, 2023 Q38 identity set, study-pack MCQ08
+  Clairaut statement) — the Cat-II verification grammar evaluates boolean
+  circuits at input triples, not arbitrary symbolic statement bundles, so
+  single-correct quantitative analogues were authored instead; (b) degree-0
+  Euler instances — both Euler relations vanish identically (answer `0`
+  regardless of the drawn parameters → inactive parameter); (c) homogeneity
+  classification `f(tx,ty)=t^n f` — the same degree computation already
+  exercised by `wrapped_euler_log_degree` and legacy `euler_homogeneous`
+  (redundant); (d) Euler's theorem on rational homogeneous `f` — same theorem
+  and procedure as legacy `euler_homogeneous` (redundant); (e) a 3-variable
+  single partial at a point — procedure identical to legacy `first_partial`
+  (redundant); (f) the WBJEE partial-fractions mistag above (→ M09); (g) JEE
+  Main has no M08 content.
+
+#### Steps 1–4 — implementation and exact-four bank
+
+| # | Template | Tier | IDs | Basis |
+|---:|:---------|:----:|:----|:------|
+| 1–4 | `euler_homogeneous`, `first_partial`, `implicit_diff`, `total_differential` | legacy | `q001..q004`, `q011..q014`, `q021..q024`, `q031..q034` | frozen baseline |
+| 5 | `wrapped_euler_log_degree` | T1 | `q041..q044` | JELET 2023 Q22 |
+| 6 | `wrapped_euler_arctan_point` | T1 | `q045..q048` | JELET 2024 Q20, 2025 Q5 |
+| 7 | `wrapped_euler_arcsin_point` | T1 | `q049..q052` | JELET 2022 Q23 |
+| 8 | `second_order_euler_wrap` | T1 | `q053..q056` | JELET 2026 Q28 |
+| 9 | `pde_exponent_match` | T1 | `q057..q060` | JELET 2026 Q18 |
+| 10 | `directional_cancellation` | T1 | `q061..q064` | JELET 2022 Q22, legacy 2021 Q13 |
+| 11 | `equality_of_partials` | T1 | `q065..q068` | JELET 2023 Q23 |
+| 12 | `three_var_log_partial_sum` | T1 | `q069..q072` | JELET 2024 Q21 |
+| 13 | `piecewise_partial_origin` | T1 | `q073..q076` | JELET 2022 Q38, Cat-II → value |
+| 14 | `log_weighted_partial_value` | T1 | `q077..q080` | JELET 2023 Q38, Cat-II → value |
+| 15 | `weighted_trig_log_sum` | T1 | `q081..q084` | legacy JELET 2021 Q11 (`k ≥ 2` for originality) |
+| 16 | `log_power_implicit_partial` | T1 | `q085..q088` | legacy JELET 2021 Q12 |
+| 17 | `second_partial_value` | T2 | `q089..q092` | study-pack PRD01/SF01 |
+| 18 | `harmonic_laplacian_value` | T2 | `q093..q096` | study-pack MCQ02/SF02 |
+| 19 | `euler_second_order_value` | T2 | `q097..q100` | study-pack SF05/MCQ07 |
+| 20 | `chain_rule_total_derivative` | T2 | `q101..q104` | study-pack SF10/MCQ05 |
+| 21 | `total_differential_general` | T2 | `q105..q108` | study-pack MCQ06/SF06 (beyond legacy `z=xy`) |
+| 22 | `implicit_surface_partial` | T2 | `q109..q112` | study-pack SF12/PRD06 (3-var surface) |
+
+- **Design notes:** all 18 new templates are single-correct (Cat-I), emit
+  numeric SymPy-derived answers, and keep every displayed parameter active
+  (SPEC perturbation-tested). The 2026 Q28 operator is written as the explicit
+  second-order sum `x²u_xx + 2xy u_xy + y²u_yy` (the exam's `(x∂x+y∂y)²`
+  shorthand omits first-order terms; the ambiguity is avoided by construction).
+  Wrapped-Euler values are asked **at a point** so the answer is numeric and
+  the official expression-form PYQs are used as design references only — no
+  stem, parameter tuple or answer is transcribed (Drive material never enters
+  the repo, AGENTS §5.2).
+- **Files:** appended 18 classes + `_distinct_opts` helper to `units/M08.py`;
+  registered all templates after the legacy M08 block (append-only order);
+  added exact-four builder wiring (`PER_TEMPLATE["M08"]=4`,
+  `EXACT_FOUR_UNITS`, `LEGACY_ID_SLOTS["M08"]`); added 18 independent M08
+  `SPECS` with `check_stem` guards; added `test_m08_exactfour.py`; rebuilt the
+  M08 bank + companion solutions; updated manifest, calibration report and
+  Phase-17 count assertions.
+- **Result:** 22 templates × exactly 4 = **88 questions** (`12` easy, `36`
+  medium, `40` hard; `0` Cat-II), `maxTwelfths = 1,056`; net repository change
+  **2,564 → 2,612 questions**. New IDs run `q041..q112` while all 16 retained
+  legacy payloads and seed traces are preserved byte-for-byte (SHA-256 pinned).
+- **Diagnostics:** answer distribution `A:18, B:19, C:29, D:22` (new items
+  `A:14, B:16, C:23, D:19`); maximum retry offset `2`
+  (`pde_exponent_match`, `q059`, seed `20202`); sampled M08 generator capacity
+  `479`; global `generator_capacity_total = 12,084`.
+- **Defects caught before review:** f-string brace syntax errors in the
+  equality-of-partials stem/solution; cosmetic `1y`, `1xyz` and `r^{1}` renders
+  (parameter pools restricted to `c ∈ {2,3}` for the arctan/log-power draws,
+  `k ∈ {2,3}` for the implicit-surface draw, and `p ∈ {2,3,4,5}` for the PDE
+  exponent);
+  the weighted-trig spec `check_stem` initially searched for a rendered
+  `tan^{k}` exponent although the stem is symbolic (spec and test fixed);
+  full-builder reruns stripped the committed trailing newlines from
+  M06/M07/manifest (restored, so unrelated files stay byte-identical); the
+  legacy `first_partial` (`b`) and `implicit_diff` (`coeff` at `(1,1)`) SPECs
+  contain pre-existing inactive parameters — frozen legacy payloads cannot be
+  changed, and like M07 the activity test slices `questions[16:]`.
+
+#### Step 5 — automated gate evidence
+
+- `verify_bank.py --all`: **2,612 questions, 0 failures**; M08 `88 questions
+  ok`; manifest, 42/42 unit coverage, and orphan-SVG checks pass.
+- `render_check.mjs`: **2,612 questions, 0 failures**.
+- `test_m08_exactfour.py`: **8/8 pass** (exact-four/IDs, 16 legacy SHA-256
+  payload pins and seed traces, deterministic rebuild, active parameters and
+  exact derivation, 18×12 stress/hygiene, originality guards vs every read
+  official stem, tier/year tags, negative tamper checks). Prior exact-four
+  suites M01, M03–M07: **35/35 pass** (no M02 suite exists).
+- `calibration_report.py --check`: in sync (`unlimited=2,612`,
+  `after_full=11,968`, `after_repo=3,012`, `all_ge_40=True`; M08 sampled
+  capacity `479`, global `12,084`).
+- `verify_corpus.py`: **PASS** (400 PYQs, 109 SVGs, 42 units).
+- `verify_solutions_sympy.py`: **PASS** (400/400).
+- `check_tokens_and_links.mjs`: **PASS** (0 raw hex/root paths/broken links/
+  copyrighted files; 615 files scanned).
+- `bump_version.mjs --check`: **PASS** (build `2026-11-29-57943ab`).
+- `node --test tests/*.test.mjs`: **271/271 pass** (`JELET_PYTHON` pointed at
+  a sympy-capable interpreter; the first run's only 2 failures were the
+  Phase-18 freshness tests reporting the missing default venv path, not code).
+- `check_practice_matrix.mjs`: **15/15 pass** (tooling installed to `/tmp/pwtool`
+  outside the repo; 3 modes × 4 conditions + 3 launcher-bounds checks).
+- `git diff --check` and Python `compileall`: **PASS**.
+
+**Step 7 state:** implementation and gates are complete on branch
+`arena/0aaa3a14-jelet` from base `c65b3ef636d4adf24adc07426ddc0e9c4eae1d5d`.
+M08 is **awaiting the mandatory independent Step 8 review** and is not marked
+DONE.
