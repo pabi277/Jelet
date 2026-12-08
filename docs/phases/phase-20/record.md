@@ -2500,3 +2500,20 @@ M07 is **awaiting the mandatory independent Step 8 review** and is not marked DO
   **PASS**; official solutions SymPy **400/400 PASS**; tokens/links **PASS**;
   version **PASS**; practice matrix **15/15**; `git diff --check` and Python
   compilation **PASS**. M07 remains **AWAITING REVIEW** pending Round 2.
+
+#### Step 8 Round 2 and Step 9 — `APPROVE` / DONE (`2026-12-07`)
+
+- **Independent reviewer verdict on `6ae839c..cbe0586` (focused remediation
+  `2c644cb..cbe0586`): `APPROVE` — no findings.** The reviewer independently
+  confirmed that `r` is absent from both the draw and emitted cubic; `q181..q184`
+  use `f(x)=x^3+px^2+qx`; the adjusted pool yields valid zero/two-extrema cases;
+  the `p,q` SPEC re-derives each key; and the targeted no-constant regression
+  prevents recurrence. They independently ran M07 **9/9 PASS** and
+  `verify_bank.py --all` **2,564 / 0 failures**, including deterministic rebuild,
+  exact-four counts, and retained legacy SHA-256 pins.
+- **Step 9 closure:** M07 is **DONE (exact-four)** at approved code commit
+  `cbe0586962b8f947823e6f9969562ec8045228c9` (`40` templates / `160`
+  questions; `17` Tier-1 + `19` Tier-2 new templates; `maxTwelfths = 1,920`).
+  Phase 20 progress is now **7 / 42 units DONE**, **432 templates / 2,564
+  questions**. This docs-only closure does not authorize merging to `main`;
+  owner sign-off remains required by `AGENTS.md` §5.5.
