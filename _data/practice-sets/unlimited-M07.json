@@ -9,10 +9,10 @@
   "unitIds": [
     "M07"
   ],
-  "questionCount": 40,
-  "maxTwelfths": 480,
-  "recommendedMinutes": 80,
-  "authoringNote": "Procedurally generated, 100% originally authored, SymPy-verified (40 questions).",
+  "questionCount": 160,
+  "maxTwelfths": 1920,
+  "recommendedMinutes": 320,
+  "authoringNote": "Procedurally generated, 100% originally authored, SymPy-verified (160 questions).",
   "questions": [
     {
       "id": "unlim-M07-q001",
@@ -203,290 +203,8 @@
       ]
     },
     {
-      "id": "unlim-M07-q005",
-      "qNumber": 5,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M07",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "For $f(x)=-4x^{2}+2x$ with $a=4$, $b=2$, the maximum value of $f(x)$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$\\frac{1}{4}$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$\\frac{1}{2}$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$- \\frac{1}{4}$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$1$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "A"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator max_value (seed=22400)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "application-of-derivative",
-        "maxima"
-      ]
-    },
-    {
-      "id": "unlim-M07-q006",
-      "qNumber": 6,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M07",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "For $f(x)=-2x^{2}+4x$ with $a=2$, $b=4$, the maximum value of $f(x)$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$-2$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$8$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$2$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$4$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "C"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator max_value (seed=22502)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "application-of-derivative",
-        "maxima"
-      ]
-    },
-    {
-      "id": "unlim-M07-q007",
-      "qNumber": 7,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M07",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "For $f(x)=-2x^{2}+6x$ with $a=2$, $b=6$, the maximum value of $f(x)$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$9$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$18$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$\\frac{9}{2}$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$- \\frac{9}{2}$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "C"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator max_value (seed=22601)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "application-of-derivative",
-        "maxima"
-      ]
-    },
-    {
-      "id": "unlim-M07-q008",
-      "qNumber": 8,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M07",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "For $f(x)=-4x^{2}+4x$ with $a=4$, $b=4$, the maximum value of $f(x)$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$-1$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$2$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$4$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$1$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "D"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator max_value (seed=22700)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "application-of-derivative",
-        "maxima"
-      ]
-    },
-    {
-      "id": "unlim-M07-q009",
-      "qNumber": 9,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M07",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "For $f(x)=-3x^{2}+4x$ with $a=3$, $b=4$, the maximum value of $f(x)$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$\\frac{16}{3}$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$\\frac{8}{3}$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$\\frac{4}{3}$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$- \\frac{4}{3}$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "C"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator max_value (seed=22800)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "application-of-derivative",
-        "maxima"
-      ]
-    },
-    {
-      "id": "unlim-M07-q010",
-      "qNumber": 10,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M07",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "For $f(x)=-2x^{2}+2x$ with $a=2$, $b=2$, the maximum value of $f(x)$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$1$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$\\frac{1}{2}$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$2$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$- \\frac{1}{2}$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "B"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator max_value (seed=22904)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "application-of-derivative",
-        "maxima"
-      ]
-    },
-    {
       "id": "unlim-M07-q011",
-      "qNumber": 11,
+      "qNumber": 5,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M07",
@@ -533,7 +251,7 @@
     },
     {
       "id": "unlim-M07-q012",
-      "qNumber": 12,
+      "qNumber": 6,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M07",
@@ -580,7 +298,7 @@
     },
     {
       "id": "unlim-M07-q013",
-      "qNumber": 13,
+      "qNumber": 7,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M07",
@@ -627,7 +345,7 @@
     },
     {
       "id": "unlim-M07-q014",
-      "qNumber": 14,
+      "qNumber": 8,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M07",
@@ -673,290 +391,8 @@
       ]
     },
     {
-      "id": "unlim-M07-q015",
-      "qNumber": 15,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M07",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "The rate of change of $f(x)=2x^{2}+2x$ at $x=x_0$ with $a=2$, $b=2$, $x_0=2$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$11$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$6$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$10$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$-10$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "C"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator rate_of_change (seed=23401)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "application-of-derivative",
-        "rate-of-change"
-      ]
-    },
-    {
-      "id": "unlim-M07-q016",
-      "qNumber": 16,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M07",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "The rate of change of $f(x)=3x^{2}+1x$ at $x=x_0$ with $a=3$, $b=1$, $x_0=1$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$-7$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$7$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$4$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$8$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "B"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator rate_of_change (seed=23501)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "application-of-derivative",
-        "rate-of-change"
-      ]
-    },
-    {
-      "id": "unlim-M07-q017",
-      "qNumber": 17,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M07",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "The rate of change of $f(x)=3x^{2}+1x$ at $x=x_0$ with $a=3$, $b=1$, $x_0=3$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$10$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$19$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$-19$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$20$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "B"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator rate_of_change (seed=23603)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "application-of-derivative",
-        "rate-of-change"
-      ]
-    },
-    {
-      "id": "unlim-M07-q018",
-      "qNumber": 18,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M07",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "The rate of change of $f(x)=2x^{2}+1x$ at $x=x_0$ with $a=2$, $b=1$, $x_0=3$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$14$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$7$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$-13$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$13$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "D"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator rate_of_change (seed=23701)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "application-of-derivative",
-        "rate-of-change"
-      ]
-    },
-    {
-      "id": "unlim-M07-q019",
-      "qNumber": 19,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M07",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "The rate of change of $f(x)=3x^{2}+1x$ at $x=x_0$ with $a=3$, $b=1$, $x_0=2$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$13$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$-13$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$14$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$7$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "A"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator rate_of_change (seed=23800)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "application-of-derivative",
-        "rate-of-change"
-      ]
-    },
-    {
-      "id": "unlim-M07-q020",
-      "qNumber": 20,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M07",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "The rate of change of $f(x)=2x^{2}+1x$ at $x=x_0$ with $a=2$, $b=1$, $x_0=2$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$10$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$9$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$-9$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$5$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "B"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator rate_of_change (seed=23909)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "application-of-derivative",
-        "rate-of-change"
-      ]
-    },
-    {
       "id": "unlim-M07-q021",
-      "qNumber": 21,
+      "qNumber": 9,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M07",
@@ -1003,7 +439,7 @@
     },
     {
       "id": "unlim-M07-q022",
-      "qNumber": 22,
+      "qNumber": 10,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M07",
@@ -1050,7 +486,7 @@
     },
     {
       "id": "unlim-M07-q023",
-      "qNumber": 23,
+      "qNumber": 11,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M07",
@@ -1097,7 +533,7 @@
     },
     {
       "id": "unlim-M07-q024",
-      "qNumber": 24,
+      "qNumber": 12,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M07",
@@ -1143,290 +579,8 @@
       ]
     },
     {
-      "id": "unlim-M07-q025",
-      "qNumber": 25,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M07",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "For $f(x)=2x^{2}+8x$ with $a=2$, $b=8$, the $x$-coordinate at which $f(x)$ is minimum is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$-2$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$-3$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$-1$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$0$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "A"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator minimizer_x (seed=24400)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "application-of-derivative",
-        "minima"
-      ]
-    },
-    {
-      "id": "unlim-M07-q026",
-      "qNumber": 26,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M07",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "For $f(x)=3x^{2}+4x$ with $a=3$, $b=4$, the $x$-coordinate at which $f(x)$ is minimum is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$- \\frac{5}{3}$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$\\frac{4}{3}$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$\\frac{1}{3}$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$- \\frac{2}{3}$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "D"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator minimizer_x (seed=24501)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "application-of-derivative",
-        "minima"
-      ]
-    },
-    {
-      "id": "unlim-M07-q027",
-      "qNumber": 27,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M07",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "For $f(x)=2x^{2}+2x$ with $a=2$, $b=2$, the $x$-coordinate at which $f(x)$ is minimum is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$- \\frac{1}{2}$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$\\frac{1}{2}$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$- \\frac{3}{2}$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$\\frac{3}{2}$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "A"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator minimizer_x (seed=24600)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "application-of-derivative",
-        "minima"
-      ]
-    },
-    {
-      "id": "unlim-M07-q028",
-      "qNumber": 28,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M07",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "For $f(x)=3x^{2}+6x$ with $a=3$, $b=6$, the $x$-coordinate at which $f(x)$ is minimum is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$1$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$-1$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$-2$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$0$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "B"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator minimizer_x (seed=24701)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "application-of-derivative",
-        "minima"
-      ]
-    },
-    {
-      "id": "unlim-M07-q029",
-      "qNumber": 29,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M07",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "For $f(x)=5x^{2}+10x$ with $a=5$, $b=10$, the $x$-coordinate at which $f(x)$ is minimum is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$-2$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$1$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$-1$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$0$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "C"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator minimizer_x (seed=24800)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "application-of-derivative",
-        "minima"
-      ]
-    },
-    {
-      "id": "unlim-M07-q030",
-      "qNumber": 30,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M07",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "For $f(x)=5x^{2}+6x$ with $a=5$, $b=6$, the $x$-coordinate at which $f(x)$ is minimum is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$- \\frac{8}{5}$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$\\frac{7}{5}$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$\\frac{2}{5}$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$- \\frac{3}{5}$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "D"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator minimizer_x (seed=24900)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "application-of-derivative",
-        "minima"
-      ]
-    },
-    {
       "id": "unlim-M07-q031",
-      "qNumber": 31,
+      "qNumber": 13,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M07",
@@ -1473,7 +627,7 @@
     },
     {
       "id": "unlim-M07-q032",
-      "qNumber": 32,
+      "qNumber": 14,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M07",
@@ -1520,7 +674,7 @@
     },
     {
       "id": "unlim-M07-q033",
-      "qNumber": 33,
+      "qNumber": 15,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M07",
@@ -1567,7 +721,7 @@
     },
     {
       "id": "unlim-M07-q034",
-      "qNumber": 34,
+      "qNumber": 16,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M07",
@@ -1613,35 +767,131 @@
       ]
     },
     {
-      "id": "unlim-M07-q035",
-      "qNumber": 35,
+      "id": "unlim-M07-q041",
+      "qNumber": 17,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M07",
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "The slope of the normal to $y=2x^{2}+3x$ at $x=x_0$ with $a=2$, $b=3$, $x_0=1$ is",
+      "stemLatex": "The slope of the tangent to the curve $x = 1t^{2} + 1t$, $y = 1t^{2} + 4t$ at $t = 3$ is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$\\frac{1}{7}$",
+          "latex": "$\\frac{11}{7}$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$7$",
+          "latex": "$\\frac{7}{10}$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$-7$",
+          "latex": "$\\frac{10}{7}$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$- \\frac{1}{7}$",
+          "latex": "$\\frac{5}{4}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tangent_slope_parametric (seed=26000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "tangent",
+        "parametric"
+      ]
+    },
+    {
+      "id": "unlim-M07-q042",
+      "qNumber": 18,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The slope of the tangent to the curve $x = 3t^{2} + 1t$, $y = 1t^{2} + 3t$ at $t = 2$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{8}{13}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{13}{7}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{7}{13}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tangent_slope_parametric (seed=26100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "tangent",
+        "parametric"
+      ]
+    },
+    {
+      "id": "unlim-M07-q043",
+      "qNumber": 19,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The slope of the tangent to the curve $x = 3t^{2} + 4t$, $y = 2t^{2} + 3t$ at $t = 2$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{3}{4}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{11}{17}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{16}{11}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{11}{16}$",
           "figure": null
         }
       ],
@@ -1651,16 +901,781 @@
           "D"
         ],
         "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator normal_slope (seed=25400)"
+        "sourceRef": "Unlimited generator tangent_slope_parametric (seed=26200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "tangent",
+        "parametric"
+      ]
+    },
+    {
+      "id": "unlim-M07-q044",
+      "qNumber": 20,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The slope of the tangent to the curve $x = 2t^{2} + 3t$, $y = 2t^{2} + 2t$ at $t = 1$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{7}{6}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{3}{4}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{6}{7}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tangent_slope_parametric (seed=26301)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "tangent",
+        "parametric"
+      ]
+    },
+    {
+      "id": "unlim-M07-q045",
+      "qNumber": 21,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The slope of the tangent to the curve $x = 3\\cos t$, $y = 4\\sin t$ at $t = \\dfrac{\\pi}{4}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$- \\frac{4}{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{4}{3}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-1$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$- \\frac{3}{4}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tangent_slope_trig_param (seed=27000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "tangent",
+        "parametric"
+      ]
+    },
+    {
+      "id": "unlim-M07-q046",
+      "qNumber": 22,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The slope of the tangent to the curve $x = 2\\cos t$, $y = 6\\sin t$ at $t = \\dfrac{\\pi}{4}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-2$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-3$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$- \\frac{1}{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tangent_slope_trig_param (seed=27100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "tangent",
+        "parametric"
+      ]
+    },
+    {
+      "id": "unlim-M07-q047",
+      "qNumber": 23,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The slope of the tangent to the curve $x = 4\\cos t$, $y = 4\\sin t$ at $t = \\dfrac{\\pi}{4}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-1$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$- \\frac{4}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$2$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tangent_slope_trig_param (seed=27200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "tangent",
+        "parametric"
+      ]
+    },
+    {
+      "id": "unlim-M07-q048",
+      "qNumber": 24,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The slope of the tangent to the curve $x = 5\\cos t$, $y = 2\\sin t$ at $t = \\dfrac{\\pi}{4}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$- \\frac{5}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$- \\frac{2}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$- \\frac{1}{3}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{2}{5}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tangent_slope_trig_param (seed=27300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "tangent",
+        "parametric"
+      ]
+    },
+    {
+      "id": "unlim-M07-q049",
+      "qNumber": 25,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A man of height $3$ m walks away from a lamp post of height $8$ m at a uniform speed of $4$ km/h. The rate at which the length of his shadow increases is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{12}{5}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{3}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{32}{5}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator shadow_related_rate (seed=28000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "related-rates"
+      ]
+    },
+    {
+      "id": "unlim-M07-q050",
+      "qNumber": 26,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A man of height $2$ m walks away from a lamp post of height $4$ m at a uniform speed of $5$ km/h. The rate at which the length of his shadow increases is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{5}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{5}{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator shadow_related_rate (seed=28100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "related-rates"
+      ]
+    },
+    {
+      "id": "unlim-M07-q051",
+      "qNumber": 27,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A man of height $2$ m walks away from a lamp post of height $6$ m at a uniform speed of $6$ km/h. The rate at which the length of his shadow increases is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$9$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$2$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator shadow_related_rate (seed=28201)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "related-rates"
+      ]
+    },
+    {
+      "id": "unlim-M07-q052",
+      "qNumber": 28,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A man of height $2$ m walks away from a lamp post of height $6$ m at a uniform speed of $4$ km/h. The rate at which the length of his shadow increases is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{4}{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator shadow_related_rate (seed=28300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "related-rates"
+      ]
+    },
+    {
+      "id": "unlim-M07-q053",
+      "qNumber": 29,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Water is running into a conical reservoir, $12$ cm deep and $6$ cm in radius at the top, at the rate of $4$ cc/min. The rate at which the wetted surface of the reservoir is increasing when the water is $11$ cm deep is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{16 \\cdot \\sqrt{5}}{11}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{4 \\cdot \\sqrt{5}}{11}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{8 \\cdot \\sqrt{5}}{11}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$1 + \\frac{8 \\cdot \\sqrt{5}}{11}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator cone_wetted_rate (seed=29000)"
       },
       "difficulty": "hard",
       "tags": [
         "application-of-derivative",
-        "normal"
+        "related-rates",
+        "cone"
       ]
     },
     {
-      "id": "unlim-M07-q036",
+      "id": "unlim-M07-q054",
+      "qNumber": 30,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Water is running into a conical reservoir, $12$ cm deep and $6$ cm in radius at the top, at the rate of $2$ cc/min. The rate at which the wetted surface of the reservoir is increasing when the water is $7$ cm deep is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{8 \\cdot \\sqrt{5}}{7}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{4 \\cdot \\sqrt{5}}{7}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$1 + \\frac{4 \\cdot \\sqrt{5}}{7}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{2 \\cdot \\sqrt{5}}{7}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator cone_wetted_rate (seed=29100)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "application-of-derivative",
+        "related-rates",
+        "cone"
+      ]
+    },
+    {
+      "id": "unlim-M07-q055",
+      "qNumber": 31,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Water is running into a conical reservoir, $12$ cm deep and $6$ cm in radius at the top, at the rate of $3$ cc/min. The rate at which the wetted surface of the reservoir is increasing when the water is $5$ cm deep is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1 + \\frac{6 \\cdot \\sqrt{5}}{5}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{6 \\cdot \\sqrt{5}}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{12 \\cdot \\sqrt{5}}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{3 \\cdot \\sqrt{5}}{5}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator cone_wetted_rate (seed=29200)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "application-of-derivative",
+        "related-rates",
+        "cone"
+      ]
+    },
+    {
+      "id": "unlim-M07-q056",
+      "qNumber": 32,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Water is running into a conical reservoir, $8$ cm deep and $4$ cm in radius at the top, at the rate of $4$ cc/min. The rate at which the wetted surface of the reservoir is increasing when the water is $7$ cm deep is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{4 \\cdot \\sqrt{5}}{7}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$1 + \\frac{8 \\cdot \\sqrt{5}}{7}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{8 \\cdot \\sqrt{5}}{7}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{16 \\cdot \\sqrt{5}}{7}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator cone_wetted_rate (seed=29300)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "application-of-derivative",
+        "related-rates",
+        "cone"
+      ]
+    },
+    {
+      "id": "unlim-M07-q057",
+      "qNumber": 33,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A closed cylinder has volume $V = 54\\pi$. If its surface area is least, the radius of its circular base is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$3$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator cylinder_min_surface (seed=30000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "optimisation",
+        "cylinder"
+      ]
+    },
+    {
+      "id": "unlim-M07-q058",
+      "qNumber": 34,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A closed cylinder has volume $V = 128\\pi$. If its surface area is least, the radius of its circular base is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$5$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator cylinder_min_surface (seed=30100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "optimisation",
+        "cylinder"
+      ]
+    },
+    {
+      "id": "unlim-M07-q059",
+      "qNumber": 35,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A closed cylinder has volume $V = 250\\pi$. If its surface area is least, the radius of its circular base is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$6$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator cylinder_min_surface (seed=30200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "optimisation",
+        "cylinder"
+      ]
+    },
+    {
+      "id": "unlim-M07-q060",
       "qNumber": 36,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
@@ -1668,12 +1683,1640 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "The slope of the normal to $y=2x^{2}+1x$ at $x=x_0$ with $a=2$, $b=1$, $x_0=2$ is",
+      "stemLatex": "A closed cylinder has volume $V = 16\\pi$. If its surface area is least, the radius of its circular base is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator cylinder_min_surface (seed=30303)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "optimisation",
+        "cylinder"
+      ]
+    },
+    {
+      "id": "unlim-M07-q061",
+      "qNumber": 37,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A right circular cone has base radius $6$ and height $12$. The volume of the largest right circular cylinder that can be inscribed in the cone is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$64 \\cdot \\pi$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$144 \\cdot \\pi$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$128 \\cdot \\pi$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{32 \\cdot \\pi}{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator cone_cylinder_volume_ratio (seed=31000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "optimisation",
+        "cone"
+      ]
+    },
+    {
+      "id": "unlim-M07-q062",
+      "qNumber": 38,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A right circular cone has base radius $3$ and height $6$. The volume of the largest right circular cylinder that can be inscribed in the cone is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$18 \\cdot \\pi$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{8 \\cdot \\pi}{3}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$8 \\cdot \\pi$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$16 \\cdot \\pi$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator cone_cylinder_volume_ratio (seed=31100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "optimisation",
+        "cone"
+      ]
+    },
+    {
+      "id": "unlim-M07-q063",
+      "qNumber": 39,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A right circular cone has base radius $6$ and height $9$. The volume of the largest right circular cylinder that can be inscribed in the cone is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$8 \\cdot \\pi$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$96 \\cdot \\pi$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$48 \\cdot \\pi$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$108 \\cdot \\pi$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator cone_cylinder_volume_ratio (seed=31202)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "optimisation",
+        "cone"
+      ]
+    },
+    {
+      "id": "unlim-M07-q064",
+      "qNumber": 40,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A right circular cone has base radius $6$ and height $6$. The volume of the largest right circular cylinder that can be inscribed in the cone is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$72 \\cdot \\pi$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$32 \\cdot \\pi$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$64 \\cdot \\pi$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{16 \\cdot \\pi}{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator cone_cylinder_volume_ratio (seed=31301)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "optimisation",
+        "cone"
+      ]
+    },
+    {
+      "id": "unlim-M07-q065",
+      "qNumber": 41,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The maximum value of $xy$ subject to the condition $2x + 4y = 4$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{8}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator max_product_linear_constraint (seed=32000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "optimisation",
+        "am-gm"
+      ]
+    },
+    {
+      "id": "unlim-M07-q066",
+      "qNumber": 42,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The maximum value of $xy$ subject to the condition $3x + 2y = 5$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{25}{24}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{5}{24}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{25}{12}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{25}{6}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator max_product_linear_constraint (seed=32100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "optimisation",
+        "am-gm"
+      ]
+    },
+    {
+      "id": "unlim-M07-q067",
+      "qNumber": 43,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The maximum value of $xy$ subject to the condition $3x + 4y = 6$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{3}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{3}{4}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{8}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator max_product_linear_constraint (seed=32200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "optimisation",
+        "am-gm"
+      ]
+    },
+    {
+      "id": "unlim-M07-q068",
+      "qNumber": 44,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The maximum value of $xy$ subject to the condition $1x + 4y = 6$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{3}{8}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{9}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$9$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{9}{4}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator max_product_linear_constraint (seed=32300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "optimisation",
+        "am-gm"
+      ]
+    },
+    {
+      "id": "unlim-M07-q069",
+      "qNumber": 45,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $f(x) = x^{2} + 2x + 18$ and $g(x) = -x^{2} - 6x + 1$, then $\\min f(x) - \\max g(x)$ equals",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$17$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$11$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$7$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator min_max_quadratic_relation (seed=33000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "maxima",
+        "minima"
+      ]
+    },
+    {
+      "id": "unlim-M07-q070",
+      "qNumber": 46,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $f(x) = x^{2} + 2x + 8$ and $g(x) = -x^{2} - 4x + 1$, then $\\min f(x) - \\max g(x)$ equals",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$7$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$6$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator min_max_quadratic_relation (seed=33100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "maxima",
+        "minima"
+      ]
+    },
+    {
+      "id": "unlim-M07-q071",
+      "qNumber": 47,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $f(x) = x^{2} + 6x + 8$ and $g(x) = -x^{2} - 4x + 9$, then $\\min f(x) - \\max g(x)$ equals",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$22$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-14$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-1$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$13$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator min_max_quadratic_relation (seed=33200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "maxima",
+        "minima"
+      ]
+    },
+    {
+      "id": "unlim-M07-q072",
+      "qNumber": 48,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $f(x) = x^{2} + 4x + 8$ and $g(x) = -x^{2} - 4x + 4$, then $\\min f(x) - \\max g(x)$ equals",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$12$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-4$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$8$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator min_max_quadratic_relation (seed=33302)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "maxima",
+        "minima"
+      ]
+    },
+    {
+      "id": "unlim-M07-q073",
+      "qNumber": 49,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If the normal to the curve $xy = 9$ at the point $(3t_1, \\dfrac{3}{t_1})$ meets the curve again at the point $(3t_2, \\dfrac{3}{t_2})$, where $t_1 = 2$, then $t_2$ equals",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$- \\frac{1}{8}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$- \\frac{1}{4}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-8$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{8}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator normal_hyperbola_chord (seed=34000)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "application-of-derivative",
+        "normal",
+        "hyperbola"
+      ]
+    },
+    {
+      "id": "unlim-M07-q074",
+      "qNumber": 50,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If the normal to the curve $xy = 4$ at the point $(2t_1, \\dfrac{2}{t_1})$ meets the curve again at the point $(2t_2, \\dfrac{2}{t_2})$, where $t_1 = 2$, then $t_2$ equals",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$- \\frac{1}{8}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$- \\frac{1}{4}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-8$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{8}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator normal_hyperbola_chord (seed=34101)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "application-of-derivative",
+        "normal",
+        "hyperbola"
+      ]
+    },
+    {
+      "id": "unlim-M07-q075",
+      "qNumber": 51,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If the normal to the curve $xy = 9$ at the point $(3t_1, \\dfrac{3}{t_1})$ meets the curve again at the point $(3t_2, \\dfrac{3}{t_2})$, where $t_1 = 3$, then $t_2$ equals",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{27}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$- \\frac{1}{27}$",
+          "figure": null
+        },
+        {
+          "id": "C",
           "latex": "$- \\frac{1}{9}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-27$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator normal_hyperbola_chord (seed=34202)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "application-of-derivative",
+        "normal",
+        "hyperbola"
+      ]
+    },
+    {
+      "id": "unlim-M07-q076",
+      "qNumber": 52,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If the normal to the curve $xy = 4$ at the point $(2t_1, \\dfrac{2}{t_1})$ meets the curve again at the point $(2t_2, \\dfrac{2}{t_2})$, where $t_1 = 3$, then $t_2$ equals",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-27$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$- \\frac{1}{9}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{27}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$- \\frac{1}{27}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator normal_hyperbola_chord (seed=34300)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "application-of-derivative",
+        "normal",
+        "hyperbola"
+      ]
+    },
+    {
+      "id": "unlim-M07-q077",
+      "qNumber": 53,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The function $f(x) = 2\\log_e(x - 3) - x^{2} + 6x + 1$ increases in the interval",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$3$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator increasing_interval_log_quad (seed=35000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "monotonicity"
+      ]
+    },
+    {
+      "id": "unlim-M07-q078",
+      "qNumber": 54,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The function $f(x) = 2\\log_e(x - 2) - x^{2} + 4x + 1$ increases in the interval",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator increasing_interval_log_quad (seed=35100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "monotonicity"
+      ]
+    },
+    {
+      "id": "unlim-M07-q079",
+      "qNumber": 55,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The function $f(x) = 18\\log_e(x - 3) - x^{2} + 6x + 1$ increases in the interval",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$7$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$3$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator increasing_interval_log_quad (seed=35200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "monotonicity"
+      ]
+    },
+    {
+      "id": "unlim-M07-q080",
+      "qNumber": 56,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The function $f(x) = 8\\log_e(x - 3) - x^{2} + 6x + 1$ increases in the interval",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator increasing_interval_log_quad (seed=35300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "monotonicity"
+      ]
+    },
+    {
+      "id": "unlim-M07-q081",
+      "qNumber": 57,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For the function $f(x) = x^{3} + 2x^{2} + 4x + 5$ with $4 < 12$, the minimum value of $f'(x)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$0$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{16}{3}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{8}{3}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator cubic_derivative_min (seed=36000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "monotonicity",
+        "cubic"
+      ]
+    },
+    {
+      "id": "unlim-M07-q082",
+      "qNumber": 58,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For the function $f(x) = x^{3} + 4x^{2} + 6x + 5$ with $16 < 18$, the minimum value of $f'(x)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{2}{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$- \\frac{10}{3}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$6$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator cubic_derivative_min (seed=36100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "monotonicity",
+        "cubic"
+      ]
+    },
+    {
+      "id": "unlim-M07-q083",
+      "qNumber": 59,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For the function $f(x) = x^{3} + 0x^{2} + 6x + 2$ with $0 < 18$, the minimum value of $f'(x)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$9$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$7$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$2$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator cubic_derivative_min (seed=36200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "monotonicity",
+        "cubic"
+      ]
+    },
+    {
+      "id": "unlim-M07-q084",
+      "qNumber": 60,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For the function $f(x) = x^{3} + 0x^{2} + 6x + 1$ with $0 < 18$, the minimum value of $f'(x)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$7$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$9$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$6$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator cubic_derivative_min (seed=36300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "monotonicity",
+        "cubic"
+      ]
+    },
+    {
+      "id": "unlim-M07-q085",
+      "qNumber": 61,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $y = 3x + \\cot^{-1} x + \\log\\left(\\sqrt{1 + x^{2}} - x\\right)$, then $\\dfrac{dy}{dx}$ at $x = \\sqrt{15}$ equals",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{47}{16}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{59}{16}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{43}{16}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{11}{4}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator monotonicity_inverse_trig_log (seed=37000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "monotonicity",
+        "inverse-trig"
+      ]
+    },
+    {
+      "id": "unlim-M07-q086",
+      "qNumber": 62,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $y = 2x + \\cot^{-1} x + \\log\\left(\\sqrt{1 + x^{2}} - x\\right)$, then $\\dfrac{dy}{dx}$ at $x = \\sqrt{15}$ equals",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{7}{4}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{31}{16}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{27}{16}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{43}{16}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator monotonicity_inverse_trig_log (seed=37100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "monotonicity",
+        "inverse-trig"
+      ]
+    },
+    {
+      "id": "unlim-M07-q087",
+      "qNumber": 63,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $y = 2x + \\cot^{-1} x + \\log\\left(\\sqrt{1 + x^{2}} - x\\right)$, then $\\dfrac{dy}{dx}$ at $x = \\sqrt{8}$ equals",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{23}{9}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{5}{3}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{17}{9}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{14}{9}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator monotonicity_inverse_trig_log (seed=37200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "monotonicity",
+        "inverse-trig"
+      ]
+    },
+    {
+      "id": "unlim-M07-q088",
+      "qNumber": 64,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $y = 2x + \\cot^{-1} x + \\log\\left(\\sqrt{1 + x^{2}} - x\\right)$, then $\\dfrac{dy}{dx}$ at $x = \\sqrt{3}$ equals",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{5}{4}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{9}{4}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{3}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{7}{4}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator monotonicity_inverse_trig_log (seed=37302)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "monotonicity",
+        "inverse-trig"
+      ]
+    },
+    {
+      "id": "unlim-M07-q089",
+      "qNumber": 65,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Let $f(x) = \\begin{cases} 2x^{2} + 7x + 5, & -1 \\le x \\le 2 \\\\ 29 - x, & 2 < x \\le 3 \\end{cases}$. The maximum value of $f(x)$ on $[-1, 3]$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$27$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$14$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$28$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$26$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator piecewise_max_value (seed=38000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "piecewise",
+        "maxima"
+      ]
+    },
+    {
+      "id": "unlim-M07-q090",
+      "qNumber": 66,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Let $f(x) = \\begin{cases} 2x^{2} + 5x + 1, & -1 \\le x \\le 2 \\\\ 21 - x, & 2 < x \\le 3 \\end{cases}$. The maximum value of $f(x)$ on $[-1, 3]$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$18$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$19$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$8$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator piecewise_max_value (seed=38100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "piecewise",
+        "maxima"
+      ]
+    },
+    {
+      "id": "unlim-M07-q091",
+      "qNumber": 67,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Let $f(x) = \\begin{cases} 3x^{2} + 9x + 1, & -1 \\le x \\le 2 \\\\ 33 - x, & 2 < x \\le 3 \\end{cases}$. The maximum value of $f(x)$ on $[-1, 3]$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$30$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$32$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$13$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$31$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator piecewise_max_value (seed=38200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "piecewise",
+        "maxima"
+      ]
+    },
+    {
+      "id": "unlim-M07-q092",
+      "qNumber": 68,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Let $f(x) = \\begin{cases} 1x^{2} + 3x + 2, & -1 \\le x \\le 2 \\\\ 14 - x, & 2 < x \\le 3 \\end{cases}$. The maximum value of $f(x)$ on $[-1, 3]$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$11$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$12$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$13$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$6$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator piecewise_max_value (seed=38300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "piecewise",
+        "maxima"
+      ]
+    },
+    {
+      "id": "unlim-M07-q093",
+      "qNumber": 69,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A rectangle is inscribed in a right-angled triangle with legs $6$ and $4$, so as to have one corner coincident with the right angle. The maximum area of the rectangle is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$12$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$6$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator rectangle_triangle_max_area (seed=39000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "optimisation",
+        "area"
+      ]
+    },
+    {
+      "id": "unlim-M07-q094",
+      "qNumber": 70,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A rectangle is inscribed in a right-angled triangle with legs $6$ and $3$, so as to have one corner coincident with the right angle. The maximum area of the rectangle is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{9}{4}$",
           "figure": null
         },
         {
@@ -1683,7 +3326,963 @@
         },
         {
           "id": "C",
-          "latex": "$-9$",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{9}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator rectangle_triangle_max_area (seed=39100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "optimisation",
+        "area"
+      ]
+    },
+    {
+      "id": "unlim-M07-q095",
+      "qNumber": 71,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A rectangle is inscribed in a right-angled triangle with legs $8$ and $6$, so as to have one corner coincident with the right angle. The maximum area of the rectangle is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$24$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$12$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$7$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator rectangle_triangle_max_area (seed=39200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "optimisation",
+        "area"
+      ]
+    },
+    {
+      "id": "unlim-M07-q096",
+      "qNumber": 72,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A rectangle is inscribed in a right-angled triangle with legs $10$ and $3$, so as to have one corner coincident with the right angle. The maximum area of the rectangle is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$15$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{15}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{13}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{15}{4}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator rectangle_triangle_max_area (seed=39300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "optimisation",
+        "area"
+      ]
+    },
+    {
+      "id": "unlim-M07-q097",
+      "qNumber": 73,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For the function $f(x) = \\dfrac{x^{2}}{2}$, the maximum error in linear interpolation over an interval of length $h = \\dfrac{1}{10}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{80}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{800}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{200}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{400}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator interp_error_bound (seed=40000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "approximation",
+        "error"
+      ]
+    },
+    {
+      "id": "unlim-M07-q098",
+      "qNumber": 74,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For the function $f(x) = \\dfrac{x^{2}}{2}$, the maximum error in linear interpolation over an interval of length $h = \\dfrac{1}{8}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{256}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{64}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{128}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{512}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator interp_error_bound (seed=40100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "approximation",
+        "error"
+      ]
+    },
+    {
+      "id": "unlim-M07-q099",
+      "qNumber": 75,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For the function $f(x) = \\dfrac{x^{2}}{2}$, the maximum error in linear interpolation over an interval of length $h = \\dfrac{1}{5}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{50}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{200}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{40}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{100}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator interp_error_bound (seed=40205)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "approximation",
+        "error"
+      ]
+    },
+    {
+      "id": "unlim-M07-q100",
+      "qNumber": 76,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For the function $f(x) = \\dfrac{x^{2}}{2}$, the maximum error in linear interpolation over an interval of length $h = \\dfrac{1}{4}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{16}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{128}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{64}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{32}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator interp_error_bound (seed=40305)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "approximation",
+        "error"
+      ]
+    },
+    {
+      "id": "unlim-M07-q101",
+      "qNumber": 77,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The slope of the normal to the curve $xy = 3$ at the point $(2, \\dfrac{3}{2})$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{4}{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{2}{3}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$- \\frac{4}{3}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{3}{4}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator normal_hyperbola_slope (seed=41000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "normal",
+        "hyperbola"
+      ]
+    },
+    {
+      "id": "unlim-M07-q102",
+      "qNumber": 78,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The slope of the normal to the curve $xy = 4$ at the point $(1, \\dfrac{4}{1})$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{5}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$- \\frac{1}{4}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{4}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator normal_hyperbola_slope (seed=41101)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "normal",
+        "hyperbola"
+      ]
+    },
+    {
+      "id": "unlim-M07-q103",
+      "qNumber": 79,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The slope of the normal to the curve $xy = 3$ at the point $(1, \\dfrac{3}{1})$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$- \\frac{1}{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{3}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{4}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$3$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator normal_hyperbola_slope (seed=41200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "normal",
+        "hyperbola"
+      ]
+    },
+    {
+      "id": "unlim-M07-q104",
+      "qNumber": 80,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The slope of the normal to the curve $xy = 2$ at the point $(3, \\dfrac{2}{3})$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{3}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{9}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$- \\frac{9}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{2}{9}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator normal_hyperbola_slope (seed=41300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "normal",
+        "hyperbola"
+      ]
+    },
+    {
+      "id": "unlim-M07-q105",
+      "qNumber": 81,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The minimum value of $f(x) = 2x^{2} - 4x + 9$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$11$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$9$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$7$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$8$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator parabola_min_value (seed=42000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "application-of-derivative",
+        "minima",
+        "parabola"
+      ]
+    },
+    {
+      "id": "unlim-M07-q106",
+      "qNumber": 82,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The minimum value of $f(x) = 3x^{2} - 6x + 7$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$7$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator parabola_min_value (seed=42100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "application-of-derivative",
+        "minima",
+        "parabola"
+      ]
+    },
+    {
+      "id": "unlim-M07-q107",
+      "qNumber": 83,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The minimum value of $f(x) = 1x^{2} - 12x + 7$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-28$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-29$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$7$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$43$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator parabola_min_value (seed=42200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "application-of-derivative",
+        "minima",
+        "parabola"
+      ]
+    },
+    {
+      "id": "unlim-M07-q108",
+      "qNumber": 84,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The minimum value of $f(x) = 1x^{2} - 6x + 5$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-3$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$14$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$5$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator parabola_min_value (seed=42300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "application-of-derivative",
+        "minima",
+        "parabola"
+      ]
+    },
+    {
+      "id": "unlim-M07-q109",
+      "qNumber": 85,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A ladder slides down a wall. When its foot is $3$ m from the wall and its top is $6$ m above the ground, the foot slides away from the wall at $3$ m/s. The rate at which the top of the ladder is descending is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-6$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$- \\frac{9}{7}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$- \\frac{3}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{3}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ladder_sliding_rate (seed=43000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "related-rates"
+      ]
+    },
+    {
+      "id": "unlim-M07-q110",
+      "qNumber": 86,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A ladder slides down a wall. When its foot is $5$ m from the wall and its top is $3$ m above the ground, the foot slides away from the wall at $2$ m/s. The rate at which the top of the ladder is descending is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$- \\frac{6}{5}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$- \\frac{10}{3}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$- \\frac{5}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{10}{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ladder_sliding_rate (seed=43100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "related-rates"
+      ]
+    },
+    {
+      "id": "unlim-M07-q111",
+      "qNumber": 87,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A ladder slides down a wall. When its foot is $5$ m from the wall and its top is $4$ m above the ground, the foot slides away from the wall at $1$ m/s. The rate at which the top of the ladder is descending is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-1$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$- \\frac{4}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{5}{4}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$- \\frac{5}{4}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ladder_sliding_rate (seed=43200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "related-rates"
+      ]
+    },
+    {
+      "id": "unlim-M07-q112",
+      "qNumber": 88,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A ladder slides down a wall. When its foot is $5$ m from the wall and its top is $6$ m above the ground, the foot slides away from the wall at $3$ m/s. The rate at which the top of the ladder is descending is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$- \\frac{18}{5}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$- \\frac{15}{7}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$- \\frac{5}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{5}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ladder_sliding_rate (seed=43300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "related-rates"
+      ]
+    },
+    {
+      "id": "unlim-M07-q113",
+      "qNumber": 89,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A spherical balloon has radius $4$ cm and its volume is increasing at $4\\pi k$ cm$^3$/s with $k = 4$. The rate of increase of its radius is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{16}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{4}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator sphere_volume_rate (seed=44000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "application-of-derivative",
+        "related-rates",
+        "sphere"
+      ]
+    },
+    {
+      "id": "unlim-M07-q114",
+      "qNumber": 90,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A spherical balloon has radius $3$ cm and its volume is increasing at $4\\pi k$ cm$^3$/s with $k = 4$. The rate of increase of its radius is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{4}{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{16}{9}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{4}{9}$",
           "figure": null
         },
         {
@@ -1695,94 +4294,48 @@
       "key": {
         "status": "active",
         "correct": [
-          "A"
+          "C"
         ],
         "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator normal_slope (seed=25501)"
+        "sourceRef": "Unlimited generator sphere_volume_rate (seed=44101)"
       },
-      "difficulty": "hard",
+      "difficulty": "easy",
       "tags": [
         "application-of-derivative",
-        "normal"
+        "related-rates",
+        "sphere"
       ]
     },
     {
-      "id": "unlim-M07-q037",
-      "qNumber": 37,
+      "id": "unlim-M07-q115",
+      "qNumber": 91,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M07",
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "The slope of the normal to $y=2x^{2}+1x$ at $x=x_0$ with $a=2$, $b=1$, $x_0=3$ is",
+      "stemLatex": "A spherical balloon has radius $2$ cm and its volume is increasing at $4\\pi k$ cm$^3$/s with $k = 8$. The rate of increase of its radius is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$13$",
+          "latex": "$\\frac{1}{2}$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$\\frac{1}{13}$",
+          "latex": "$2$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$-13$",
+          "latex": "$4$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$- \\frac{1}{13}$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "D"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator normal_slope (seed=25600)"
-      },
-      "difficulty": "hard",
-      "tags": [
-        "application-of-derivative",
-        "normal"
-      ]
-    },
-    {
-      "id": "unlim-M07-q038",
-      "qNumber": 38,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M07",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "The slope of the normal to $y=2x^{2}+1x$ at $x=x_0$ with $a=2$, $b=1$, $x_0=1$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$-5$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$- \\frac{1}{5}$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$5$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$\\frac{1}{5}$",
+          "latex": "$8$",
           "figure": null
         }
       ],
@@ -1792,44 +4345,93 @@
           "B"
         ],
         "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator normal_slope (seed=25701)"
+        "sourceRef": "Unlimited generator sphere_volume_rate (seed=44200)"
       },
-      "difficulty": "hard",
+      "difficulty": "easy",
       "tags": [
         "application-of-derivative",
-        "normal"
+        "related-rates",
+        "sphere"
       ]
     },
     {
-      "id": "unlim-M07-q039",
-      "qNumber": 39,
+      "id": "unlim-M07-q116",
+      "qNumber": 92,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M07",
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "The slope of the normal to $y=3x^{2}+2x$ at $x=x_0$ with $a=3$, $b=2$, $x_0=2$ is",
+      "stemLatex": "A spherical balloon has radius $4$ cm and its volume is increasing at $4\\pi k$ cm$^3$/s with $k = 2$. The rate of increase of its radius is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$14$",
+          "latex": "$\\frac{1}{8}$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$\\frac{1}{14}$",
+          "latex": "$\\frac{1}{2}$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$- \\frac{1}{14}$",
+          "latex": "$\\frac{1}{32}$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$-14$",
+          "latex": "$8$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator sphere_volume_rate (seed=44301)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "application-of-derivative",
+        "related-rates",
+        "sphere"
+      ]
+    },
+    {
+      "id": "unlim-M07-q117",
+      "qNumber": 93,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Using linear approximation, the approximate change in $f(x) = 2x^{2} + 1x$ when $x$ increases from $1$ by $\\Delta x = \\dfrac{1}{20}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{3}{20}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{8}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{4}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{5}{21}$",
           "figure": null
         }
       ],
@@ -1839,44 +4441,233 @@
           "C"
         ],
         "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator normal_slope (seed=25800)"
+        "sourceRef": "Unlimited generator approx_delta_y (seed=45000)"
       },
-      "difficulty": "hard",
+      "difficulty": "easy",
       "tags": [
         "application-of-derivative",
-        "normal"
+        "approximation"
       ]
     },
     {
-      "id": "unlim-M07-q040",
-      "qNumber": 40,
+      "id": "unlim-M07-q118",
+      "qNumber": 94,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M07",
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "The slope of the normal to $y=3x^{2}+1x$ at $x=x_0$ with $a=3$, $b=1$, $x_0=1$ is",
+      "stemLatex": "Using linear approximation, the approximate change in $f(x) = 2x^{2} + 3x$ when $x$ increases from $3$ by $\\Delta x = \\dfrac{1}{5}$ is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$7$",
+          "latex": "$3$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$- \\frac{1}{7}$",
+          "latex": "$\\frac{3}{2}$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$-7$",
+          "latex": "$\\frac{9}{5}$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$\\frac{1}{7}$",
+          "latex": "$\\frac{5}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator approx_delta_y (seed=45100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "application-of-derivative",
+        "approximation"
+      ]
+    },
+    {
+      "id": "unlim-M07-q119",
+      "qNumber": 95,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Using linear approximation, the approximate change in $f(x) = 1x^{2} + 3x$ when $x$ increases from $1$ by $\\Delta x = \\dfrac{1}{5}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{5}{6}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{4}{5}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator approx_delta_y (seed=45200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "application-of-derivative",
+        "approximation"
+      ]
+    },
+    {
+      "id": "unlim-M07-q120",
+      "qNumber": 96,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Using linear approximation, the approximate change in $f(x) = 2x^{2} + 2x$ when $x$ increases from $2$ by $\\Delta x = \\dfrac{1}{10}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{10}{11}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{3}{5}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator approx_delta_y (seed=45301)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "application-of-derivative",
+        "approximation"
+      ]
+    },
+    {
+      "id": "unlim-M07-q121",
+      "qNumber": 97,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The tangent to $y = 2x^{2} + 3x$ at $x = 2$ meets the $x$-axis at $x$ equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{7}{11}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{14}{11}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{2}{11}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tangent_intercept_x (seed=46000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "tangent",
+        "intercept"
+      ]
+    },
+    {
+      "id": "unlim-M07-q122",
+      "qNumber": 98,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The tangent to $y = 1x^{2} + 1x$ at $x = 3$ meets the $x$-axis at $x$ equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{3}{7}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{12}{7}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{4}{7}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$3$",
           "figure": null
         }
       ],
@@ -1886,12 +4677,2977 @@
           "B"
         ],
         "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator normal_slope (seed=25901)"
+        "sourceRef": "Unlimited generator tangent_intercept_x (seed=46100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "tangent",
+        "intercept"
+      ]
+    },
+    {
+      "id": "unlim-M07-q123",
+      "qNumber": 99,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The tangent to $y = 3x^{2} + 3x$ at $x = 2$ meets the $x$-axis at $x$ equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{6}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{2}{15}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{3}{5}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tangent_intercept_x (seed=46200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "tangent",
+        "intercept"
+      ]
+    },
+    {
+      "id": "unlim-M07-q124",
+      "qNumber": 100,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The tangent to $y = 1x^{2} + 3x$ at $x = 2$ meets the $x$-axis at $x$ equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{5}{7}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{10}{7}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{2}{7}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$2$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tangent_intercept_x (seed=46300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "tangent",
+        "intercept"
+      ]
+    },
+    {
+      "id": "unlim-M07-q125",
+      "qNumber": 101,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The normal to $y = 1x^{2} + 2x$ at $x = 1$ meets the $x$-axis at $x$ equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$12$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$13$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-11$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator normal_intercept_x (seed=47000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "normal",
+        "intercept"
+      ]
+    },
+    {
+      "id": "unlim-M07-q126",
+      "qNumber": 102,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The normal to $y = 1x^{2} + 2x$ at $x = 2$ meets the $x$-axis at $x$ equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$50$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-46$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$48$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator normal_intercept_x (seed=47100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "normal",
+        "intercept"
+      ]
+    },
+    {
+      "id": "unlim-M07-q127",
+      "qNumber": 103,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The normal to $y = 2x^{2} + 3x$ at $x = 1$ meets the $x$-axis at $x$ equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$35$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$36$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-34$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator normal_intercept_x (seed=47200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "normal",
+        "intercept"
+      ]
+    },
+    {
+      "id": "unlim-M07-q128",
+      "qNumber": 104,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The normal to $y = 1x^{2} + 3x$ at $x = 2$ meets the $x$-axis at $x$ equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$12$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-68$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$70$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$72$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator normal_intercept_x (seed=47301)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "normal",
+        "intercept"
+      ]
+    },
+    {
+      "id": "unlim-M07-q129",
+      "qNumber": 105,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The tangent to $y = 1x^{2} + 3x$ is parallel to the line of slope $7$. The $x$-coordinate of the point of contact is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{7}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tangent_parallel_line (seed=48000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "application-of-derivative",
+        "tangent"
+      ]
+    },
+    {
+      "id": "unlim-M07-q130",
+      "qNumber": 106,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The tangent to $y = 1x^{2} + 2x$ is parallel to the line of slope $8$. The $x$-coordinate of the point of contact is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$6$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tangent_parallel_line (seed=48100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "application-of-derivative",
+        "tangent"
+      ]
+    },
+    {
+      "id": "unlim-M07-q131",
+      "qNumber": 107,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The tangent to $y = 2x^{2} + 3x$ is parallel to the line of slope $13$. The $x$-coordinate of the point of contact is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{13}{4}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{5}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tangent_parallel_line (seed=48200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "application-of-derivative",
+        "tangent"
+      ]
+    },
+    {
+      "id": "unlim-M07-q132",
+      "qNumber": 108,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The tangent to $y = 2x^{2} + 2x$ is parallel to the line of slope $12$. The $x$-coordinate of the point of contact is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{5}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{7}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$3$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tangent_parallel_line (seed=48300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "application-of-derivative",
+        "tangent"
+      ]
+    },
+    {
+      "id": "unlim-M07-q133",
+      "qNumber": 109,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The length of the subtangent to $y = 1x^{2} + 1x$ at $x = 3$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{4}{7}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{12}{7}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{7}{12}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator subtangent_length (seed=49000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "subtangent"
+      ]
+    },
+    {
+      "id": "unlim-M07-q134",
+      "qNumber": 110,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The length of the subtangent to $y = 3x^{2} + 2x$ at $x = 3$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{20}{33}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{11}{20}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{33}{20}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator subtangent_length (seed=49100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "subtangent"
+      ]
+    },
+    {
+      "id": "unlim-M07-q135",
+      "qNumber": 111,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The length of the subtangent to $y = 1x^{2} + 3x$ at $x = 3$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{2}{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$3$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator subtangent_length (seed=49200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "subtangent"
+      ]
+    },
+    {
+      "id": "unlim-M07-q136",
+      "qNumber": 112,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The length of the subtangent to $y = 2x^{2} + 3x$ at $x = 3$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{5}{9}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{3}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{9}{5}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator subtangent_length (seed=49300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "subtangent"
+      ]
+    },
+    {
+      "id": "unlim-M07-q137",
+      "qNumber": 113,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The length of the subnormal to $y = 2x^{2} + 1x$ at $x = 1$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$15$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$9$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$5$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator subnormal_length (seed=50000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "subnormal"
+      ]
+    },
+    {
+      "id": "unlim-M07-q138",
+      "qNumber": 114,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The length of the subnormal to $y = 1x^{2} + 2x$ at $x = 2$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$32$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$48$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$6$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator subnormal_length (seed=50100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "subnormal"
+      ]
+    },
+    {
+      "id": "unlim-M07-q139",
+      "qNumber": 115,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The length of the subnormal to $y = 1x^{2} + 1x$ at $x = 2$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$30$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$18$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator subnormal_length (seed=50200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "subnormal"
+      ]
+    },
+    {
+      "id": "unlim-M07-q140",
+      "qNumber": 116,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The length of the subnormal to $y = 2x^{2} + 2x$ at $x = 2$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$12$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$72$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$120$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$10$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator subnormal_length (seed=50300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "subnormal"
+      ]
+    },
+    {
+      "id": "unlim-M07-q141",
+      "qNumber": 117,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The function $f(x) = x^{3} + 4x^{2} + 4x + 1$ is increasing on $(-\\infty, x_1]$ for some $x_1$. The value of $x_1$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$- \\frac{4}{3}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$- \\frac{2}{3}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-2$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator increasing_interval_cubic (seed=51000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "monotonicity",
+        "cubic"
+      ]
+    },
+    {
+      "id": "unlim-M07-q142",
+      "qNumber": 118,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The function $f(x) = x^{3} + 7x^{2} + 11x + 2$ is increasing on $(-\\infty, x_1]$ for some $x_1$. The value of $x_1$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-1$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$- \\frac{7}{3}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$- \\frac{11}{3}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{11}{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator increasing_interval_cubic (seed=51100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "monotonicity",
+        "cubic"
+      ]
+    },
+    {
+      "id": "unlim-M07-q143",
+      "qNumber": 119,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The function $f(x) = x^{3} + 7x^{2} + 15x + 2$ is increasing on $(-\\infty, x_1]$ for some $x_1$. The value of $x_1$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-3$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$- \\frac{7}{3}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$- \\frac{5}{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator increasing_interval_cubic (seed=51200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "monotonicity",
+        "cubic"
+      ]
+    },
+    {
+      "id": "unlim-M07-q144",
+      "qNumber": 120,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The function $f(x) = x^{3} + 5x^{2} + 7x + 1$ is increasing on $(-\\infty, x_1]$ for some $x_1$. The value of $x_1$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{7}{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$- \\frac{5}{3}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$- \\frac{7}{3}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-1$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator increasing_interval_cubic (seed=51300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "monotonicity",
+        "cubic"
+      ]
+    },
+    {
+      "id": "unlim-M07-q145",
+      "qNumber": 121,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The local maximum value of $f(x) = x^{3} + 5x^{2} + 7x + 2$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$- \\frac{22}{27}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{5}{27}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{32}{27}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-1$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator local_max_min_values_cubic (seed=52000)"
       },
       "difficulty": "hard",
       "tags": [
         "application-of-derivative",
-        "normal"
+        "maxima",
+        "cubic"
+      ]
+    },
+    {
+      "id": "unlim-M07-q146",
+      "qNumber": 122,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The local maximum value of $f(x) = x^{3} + 4x^{2} + 4x + 2$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{22}{27}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$3$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator local_max_min_values_cubic (seed=52100)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "application-of-derivative",
+        "maxima",
+        "cubic"
+      ]
+    },
+    {
+      "id": "unlim-M07-q147",
+      "qNumber": 123,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The local maximum value of $f(x) = x^{3} + 7x^{2} + 8x + 3$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{13}{27}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$19$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$18$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator local_max_min_values_cubic (seed=52200)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "application-of-derivative",
+        "maxima",
+        "cubic"
+      ]
+    },
+    {
+      "id": "unlim-M07-q148",
+      "qNumber": 124,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The local maximum value of $f(x) = x^{3} + 5x^{2} + 7x + 3$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{32}{27}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$0$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{59}{27}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{5}{27}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator local_max_min_values_cubic (seed=52300)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "application-of-derivative",
+        "maxima",
+        "cubic"
+      ]
+    },
+    {
+      "id": "unlim-M07-q149",
+      "qNumber": 125,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The maximum value of $f(x) = -2x^{2} + 2x + 15$ on the interval $[3, 6]$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$15$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$3$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator global_max_endpoint (seed=53000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "maxima",
+        "interval"
+      ]
+    },
+    {
+      "id": "unlim-M07-q150",
+      "qNumber": 126,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The maximum value of $f(x) = -1x^{2} + 2x + 10$ on the interval $[4, 7]$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$2$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator global_max_endpoint (seed=53100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "maxima",
+        "interval"
+      ]
+    },
+    {
+      "id": "unlim-M07-q151",
+      "qNumber": 127,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The maximum value of $f(x) = -2x^{2} + 2x + 20$ on the interval $[4, 7]$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-5$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-3$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-4$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$20$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator global_max_endpoint (seed=53200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "maxima",
+        "interval"
+      ]
+    },
+    {
+      "id": "unlim-M07-q152",
+      "qNumber": 128,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The maximum value of $f(x) = -2x^{2} + 4x + 20$ on the interval $[4, 7]$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$3$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator global_max_endpoint (seed=53300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "maxima",
+        "interval"
+      ]
+    },
+    {
+      "id": "unlim-M07-q153",
+      "qNumber": 129,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The $x$-coordinate of the point of inflection of $f(x) = x^{3} + 9x^{2} + 3x + 4$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-3$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-6$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$- \\frac{9}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator inflection_point_x (seed=54000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "application-of-derivative",
+        "inflection",
+        "cubic"
+      ]
+    },
+    {
+      "id": "unlim-M07-q154",
+      "qNumber": 130,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The $x$-coordinate of the point of inflection of $f(x) = x^{3} + 6x^{2} + 2x + 1$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-2$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-3$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator inflection_point_x (seed=54100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "application-of-derivative",
+        "inflection",
+        "cubic"
+      ]
+    },
+    {
+      "id": "unlim-M07-q155",
+      "qNumber": 131,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The $x$-coordinate of the point of inflection of $f(x) = x^{3} + 9x^{2} + 3x + 1$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-6$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$- \\frac{9}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-3$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator inflection_point_x (seed=54200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "application-of-derivative",
+        "inflection",
+        "cubic"
+      ]
+    },
+    {
+      "id": "unlim-M07-q156",
+      "qNumber": 132,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The $x$-coordinate of the point of inflection of $f(x) = x^{3} + 6x^{2} + 3x + 4$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-2$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-3$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator inflection_point_x (seed=54300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "application-of-derivative",
+        "inflection",
+        "cubic"
+      ]
+    },
+    {
+      "id": "unlim-M07-q157",
+      "qNumber": 133,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Square corners are cut from a square sheet of side $12$ to form an open box. The maximum volume of the box is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$128$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$64$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$384$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$256$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator open_box_max_volume (seed=55000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "optimisation",
+        "volume"
+      ]
+    },
+    {
+      "id": "unlim-M07-q158",
+      "qNumber": 134,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Square corners are cut from a square sheet of side $9$ to form an open box. The maximum volume of the box is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$162$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$27$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$108$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$54$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator open_box_max_volume (seed=55101)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "optimisation",
+        "volume"
+      ]
+    },
+    {
+      "id": "unlim-M07-q159",
+      "qNumber": 135,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Square corners are cut from a square sheet of side $15$ to form an open box. The maximum volume of the box is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$500$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$125$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$750$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$250$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator open_box_max_volume (seed=55202)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "optimisation",
+        "volume"
+      ]
+    },
+    {
+      "id": "unlim-M07-q160",
+      "qNumber": 136,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Square corners are cut from a square sheet of side $6$ to form an open box. The maximum volume of the box is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$48$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$32$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$16$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator open_box_max_volume (seed=55304)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "optimisation",
+        "volume"
+      ]
+    },
+    {
+      "id": "unlim-M07-q161",
+      "qNumber": 137,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A fence of length $12$ m is used to enclose a rectangular area against a straight wall (three sides fenced). The maximum area enclosed is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$18$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$9$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$36$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$72$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator fence_max_area (seed=56000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "application-of-derivative",
+        "optimisation",
+        "area"
+      ]
+    },
+    {
+      "id": "unlim-M07-q162",
+      "qNumber": 138,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A fence of length $16$ m is used to enclose a rectangular area against a straight wall (three sides fenced). The maximum area enclosed is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$16$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$64$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$32$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$128$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator fence_max_area (seed=56100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "application-of-derivative",
+        "optimisation",
+        "area"
+      ]
+    },
+    {
+      "id": "unlim-M07-q163",
+      "qNumber": 139,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A fence of length $8$ m is used to enclose a rectangular area against a straight wall (three sides fenced). The maximum area enclosed is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$32$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$16$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator fence_max_area (seed=56201)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "application-of-derivative",
+        "optimisation",
+        "area"
+      ]
+    },
+    {
+      "id": "unlim-M07-q164",
+      "qNumber": 140,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A fence of length $20$ m is used to enclose a rectangular area against a straight wall (three sides fenced). The maximum area enclosed is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$50$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$200$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$25$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$100$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator fence_max_area (seed=56300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "application-of-derivative",
+        "optimisation",
+        "area"
+      ]
+    },
+    {
+      "id": "unlim-M07-q165",
+      "qNumber": 141,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The minimum distance from the point $(0, \\dfrac{37}{4})$ to the parabola $y = x^{2}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{3}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$3$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator min_distance_point_curve (seed=57000)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "application-of-derivative",
+        "optimisation",
+        "distance"
+      ]
+    },
+    {
+      "id": "unlim-M07-q166",
+      "qNumber": 142,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The minimum distance from the point $(0, \\dfrac{5}{4})$ to the parabola $y = x^{2}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$1$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator min_distance_point_curve (seed=57100)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "application-of-derivative",
+        "optimisation",
+        "distance"
+      ]
+    },
+    {
+      "id": "unlim-M07-q167",
+      "qNumber": 143,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The minimum distance from the point $(0, \\dfrac{65}{4})$ to the parabola $y = x^{2}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$2$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator min_distance_point_curve (seed=57200)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "application-of-derivative",
+        "optimisation",
+        "distance"
+      ]
+    },
+    {
+      "id": "unlim-M07-q168",
+      "qNumber": 144,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The minimum distance from the point $(0, \\dfrac{17}{4})$ to the parabola $y = x^{2}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$3$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator min_distance_point_curve (seed=57301)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "application-of-derivative",
+        "optimisation",
+        "distance"
+      ]
+    },
+    {
+      "id": "unlim-M07-q169",
+      "qNumber": 145,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An open-top cylinder has volume $V = \\pi n^{3}$ with $n = 3$. Its least surface area (base plus curved surface) is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$9 \\cdot \\pi$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$18 \\cdot \\pi$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$27 \\cdot \\pi$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$54 \\cdot \\pi$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator open_cylinder_min_surface (seed=58000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "optimisation",
+        "cylinder"
+      ]
+    },
+    {
+      "id": "unlim-M07-q170",
+      "qNumber": 146,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An open-top cylinder has volume $V = \\pi n^{3}$ with $n = 5$. Its least surface area (base plus curved surface) is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$75 \\cdot \\pi$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$150 \\cdot \\pi$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$50 \\cdot \\pi$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$15 \\cdot \\pi$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator open_cylinder_min_surface (seed=58100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "optimisation",
+        "cylinder"
+      ]
+    },
+    {
+      "id": "unlim-M07-q171",
+      "qNumber": 147,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An open-top cylinder has volume $V = \\pi n^{3}$ with $n = 4$. Its least surface area (base plus curved surface) is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$12 \\cdot \\pi$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$96 \\cdot \\pi$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$32 \\cdot \\pi$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$48 \\cdot \\pi$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator open_cylinder_min_surface (seed=58201)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "optimisation",
+        "cylinder"
+      ]
+    },
+    {
+      "id": "unlim-M07-q172",
+      "qNumber": 148,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An open-top cylinder has volume $V = \\pi n^{3}$ with $n = 2$. Its least surface area (base plus curved surface) is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$24 \\cdot \\pi$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$8 \\cdot \\pi$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$12 \\cdot \\pi$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$6 \\cdot \\pi$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator open_cylinder_min_surface (seed=58300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "optimisation",
+        "cylinder"
+      ]
+    },
+    {
+      "id": "unlim-M07-q173",
+      "qNumber": 149,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The normal to $y = 1x^{2} + 2x$ at $x = 1$ meets the $y$-axis at $y$ equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{17}{4}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{10}{3}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{13}{4}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator normal_line_y_intercept (seed=59000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "normal",
+        "intercept"
+      ]
+    },
+    {
+      "id": "unlim-M07-q174",
+      "qNumber": 150,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The normal to $y = 1x^{2} + 1x$ at $x = 1$ meets the $y$-axis at $y$ equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{5}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{10}{3}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{7}{3}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$2$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator normal_line_y_intercept (seed=59100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "normal",
+        "intercept"
+      ]
+    },
+    {
+      "id": "unlim-M07-q175",
+      "qNumber": 151,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The normal to $y = 1x^{2} + 2x$ at $x = 2$ meets the $y$-axis at $y$ equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{28}{3}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{25}{3}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{17}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator normal_line_y_intercept (seed=59200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "normal",
+        "intercept"
+      ]
+    },
+    {
+      "id": "unlim-M07-q176",
+      "qNumber": 152,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The normal to $y = 1x^{2} + 1x$ at $x = 2$ meets the $y$-axis at $y$ equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{37}{5}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{32}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{20}{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator normal_line_y_intercept (seed=59301)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "normal",
+        "intercept"
+      ]
+    },
+    {
+      "id": "unlim-M07-q177",
+      "qNumber": 153,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The tangent to $y = 3x^{2} + 3x$ at $x = 2$ meets the $y$-axis at $y$ equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-6$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$18$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-12$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$12$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tangent_line_y_intercept (seed=60000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "application-of-derivative",
+        "tangent",
+        "intercept"
+      ]
+    },
+    {
+      "id": "unlim-M07-q178",
+      "qNumber": 154,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The tangent to $y = 1x^{2} + 3x$ at $x = 3$ meets the $y$-axis at $y$ equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$18$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-3$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-9$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$9$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tangent_line_y_intercept (seed=60100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "application-of-derivative",
+        "tangent",
+        "intercept"
+      ]
+    },
+    {
+      "id": "unlim-M07-q179",
+      "qNumber": 155,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The tangent to $y = 2x^{2} + 3x$ at $x = 3$ meets the $y$-axis at $y$ equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$18$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-6$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-18$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$27$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tangent_line_y_intercept (seed=60202)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "application-of-derivative",
+        "tangent",
+        "intercept"
+      ]
+    },
+    {
+      "id": "unlim-M07-q180",
+      "qNumber": 156,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The tangent to $y = 3x^{2} + 1x$ at $x = 2$ meets the $y$-axis at $y$ equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-6$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$12$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$14$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-12$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tangent_line_y_intercept (seed=60300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "application-of-derivative",
+        "tangent",
+        "intercept"
+      ]
+    },
+    {
+      "id": "unlim-M07-q181",
+      "qNumber": 157,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The number of local extrema of $f(x) = x^{3} + 5x^{2} + 10x$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$0$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$1$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator cubic_extrema_count (seed=61000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "extrema",
+        "cubic"
+      ]
+    },
+    {
+      "id": "unlim-M07-q182",
+      "qNumber": 158,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The number of local extrema of $f(x) = x^{3} + 7x^{2} + 15x$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$1$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator cubic_extrema_count (seed=61100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "extrema",
+        "cubic"
+      ]
+    },
+    {
+      "id": "unlim-M07-q183",
+      "qNumber": 159,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The number of local extrema of $f(x) = x^{3} + 5x^{2} + 7x$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator cubic_extrema_count (seed=61201)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "extrema",
+        "cubic"
+      ]
+    },
+    {
+      "id": "unlim-M07-q184",
+      "qNumber": 160,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The number of local extrema of $f(x) = x^{3} + 4x^{2} + 4x$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$3$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator cubic_extrema_count (seed=61301)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "application-of-derivative",
+        "extrema",
+        "cubic"
       ]
     }
   ]

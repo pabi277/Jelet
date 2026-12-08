@@ -61,96 +61,6 @@
         "note": "sympy: max = b^2/(4a) = 3."
       }
     },
-    "unlim-M07-q005": {
-      "conceptSummary": "For a downward parabola $-ax^2+bx$, the maximum is $\\dfrac{b^2}{4a}$ at $x=\\dfrac{b}{2a}$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Vertex maximum",
-          "bodyLatex": "Max $= \\frac{b^2}{4a} = \\frac{4}{4\\cdot4} = \\frac{1}{4}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: max = b^2/(4a) = 1/4."
-      }
-    },
-    "unlim-M07-q006": {
-      "conceptSummary": "For a downward parabola $-ax^2+bx$, the maximum is $\\dfrac{b^2}{4a}$ at $x=\\dfrac{b}{2a}$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Vertex maximum",
-          "bodyLatex": "Max $= \\frac{b^2}{4a} = \\frac{16}{4\\cdot2} = 2$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: max = b^2/(4a) = 2."
-      }
-    },
-    "unlim-M07-q007": {
-      "conceptSummary": "For a downward parabola $-ax^2+bx$, the maximum is $\\dfrac{b^2}{4a}$ at $x=\\dfrac{b}{2a}$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Vertex maximum",
-          "bodyLatex": "Max $= \\frac{b^2}{4a} = \\frac{36}{4\\cdot2} = \\frac{9}{2}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: max = b^2/(4a) = 9/2."
-      }
-    },
-    "unlim-M07-q008": {
-      "conceptSummary": "For a downward parabola $-ax^2+bx$, the maximum is $\\dfrac{b^2}{4a}$ at $x=\\dfrac{b}{2a}$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Vertex maximum",
-          "bodyLatex": "Max $= \\frac{b^2}{4a} = \\frac{16}{4\\cdot4} = 1$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: max = b^2/(4a) = 1."
-      }
-    },
-    "unlim-M07-q009": {
-      "conceptSummary": "For a downward parabola $-ax^2+bx$, the maximum is $\\dfrac{b^2}{4a}$ at $x=\\dfrac{b}{2a}$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Vertex maximum",
-          "bodyLatex": "Max $= \\frac{b^2}{4a} = \\frac{16}{4\\cdot3} = \\frac{4}{3}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: max = b^2/(4a) = 4/3."
-      }
-    },
-    "unlim-M07-q010": {
-      "conceptSummary": "For a downward parabola $-ax^2+bx$, the maximum is $\\dfrac{b^2}{4a}$ at $x=\\dfrac{b}{2a}$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Vertex maximum",
-          "bodyLatex": "Max $= \\frac{b^2}{4a} = \\frac{4}{4\\cdot2} = \\frac{1}{2}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: max = b^2/(4a) = 1/2."
-      }
-    },
     "unlim-M07-q011": {
       "conceptSummary": "Rate of change $=f'(x_0)=2ax_0+b$.",
       "steps": [
@@ -209,96 +119,6 @@
         "method": "sympy",
         "verifiedAt": "2026-11-28",
         "note": "sympy: rate = 2*a*x0 + b = 20."
-      }
-    },
-    "unlim-M07-q015": {
-      "conceptSummary": "Rate of change $=f'(x_0)=2ax_0+b$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Evaluate the derivative",
-          "bodyLatex": "$f'(x_0) = 2\\cdot2\\cdot2 + 2 = 10$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: rate = 2*a*x0 + b = 10."
-      }
-    },
-    "unlim-M07-q016": {
-      "conceptSummary": "Rate of change $=f'(x_0)=2ax_0+b$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Evaluate the derivative",
-          "bodyLatex": "$f'(x_0) = 2\\cdot3\\cdot1 + 1 = 7$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: rate = 2*a*x0 + b = 7."
-      }
-    },
-    "unlim-M07-q017": {
-      "conceptSummary": "Rate of change $=f'(x_0)=2ax_0+b$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Evaluate the derivative",
-          "bodyLatex": "$f'(x_0) = 2\\cdot3\\cdot3 + 1 = 19$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: rate = 2*a*x0 + b = 19."
-      }
-    },
-    "unlim-M07-q018": {
-      "conceptSummary": "Rate of change $=f'(x_0)=2ax_0+b$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Evaluate the derivative",
-          "bodyLatex": "$f'(x_0) = 2\\cdot2\\cdot3 + 1 = 13$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: rate = 2*a*x0 + b = 13."
-      }
-    },
-    "unlim-M07-q019": {
-      "conceptSummary": "Rate of change $=f'(x_0)=2ax_0+b$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Evaluate the derivative",
-          "bodyLatex": "$f'(x_0) = 2\\cdot3\\cdot2 + 1 = 13$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: rate = 2*a*x0 + b = 13."
-      }
-    },
-    "unlim-M07-q020": {
-      "conceptSummary": "Rate of change $=f'(x_0)=2ax_0+b$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Evaluate the derivative",
-          "bodyLatex": "$f'(x_0) = 2\\cdot2\\cdot2 + 1 = 9$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: rate = 2*a*x0 + b = 9."
       }
     },
     "unlim-M07-q021": {
@@ -361,96 +181,6 @@
         "note": "sympy: x* = -b/(2a) = -1."
       }
     },
-    "unlim-M07-q025": {
-      "conceptSummary": "Minimiser of $ax^2+bx$ is at $x=-\\dfrac{b}{2a}$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Set derivative to zero",
-          "bodyLatex": "$f'(x)=2ax+b=0 \\Rightarrow x = -\\frac{b}{2a} = -\\frac{8}{2\\cdot2} = -2$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: x* = -b/(2a) = -2."
-      }
-    },
-    "unlim-M07-q026": {
-      "conceptSummary": "Minimiser of $ax^2+bx$ is at $x=-\\dfrac{b}{2a}$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Set derivative to zero",
-          "bodyLatex": "$f'(x)=2ax+b=0 \\Rightarrow x = -\\frac{b}{2a} = -\\frac{4}{2\\cdot3} = - \\frac{2}{3}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: x* = -b/(2a) = -2/3."
-      }
-    },
-    "unlim-M07-q027": {
-      "conceptSummary": "Minimiser of $ax^2+bx$ is at $x=-\\dfrac{b}{2a}$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Set derivative to zero",
-          "bodyLatex": "$f'(x)=2ax+b=0 \\Rightarrow x = -\\frac{b}{2a} = -\\frac{2}{2\\cdot2} = - \\frac{1}{2}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: x* = -b/(2a) = -1/2."
-      }
-    },
-    "unlim-M07-q028": {
-      "conceptSummary": "Minimiser of $ax^2+bx$ is at $x=-\\dfrac{b}{2a}$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Set derivative to zero",
-          "bodyLatex": "$f'(x)=2ax+b=0 \\Rightarrow x = -\\frac{b}{2a} = -\\frac{6}{2\\cdot3} = -1$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: x* = -b/(2a) = -1."
-      }
-    },
-    "unlim-M07-q029": {
-      "conceptSummary": "Minimiser of $ax^2+bx$ is at $x=-\\dfrac{b}{2a}$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Set derivative to zero",
-          "bodyLatex": "$f'(x)=2ax+b=0 \\Rightarrow x = -\\frac{b}{2a} = -\\frac{10}{2\\cdot5} = -1$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: x* = -b/(2a) = -1."
-      }
-    },
-    "unlim-M07-q030": {
-      "conceptSummary": "Minimiser of $ax^2+bx$ is at $x=-\\dfrac{b}{2a}$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Set derivative to zero",
-          "bodyLatex": "$f'(x)=2ax+b=0 \\Rightarrow x = -\\frac{b}{2a} = -\\frac{6}{2\\cdot5} = - \\frac{3}{5}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: x* = -b/(2a) = -3/5."
-      }
-    },
     "unlim-M07-q031": {
       "conceptSummary": "Normal slope $=-\\dfrac{1}{f'(x_0)}$.",
       "steps": [
@@ -511,94 +241,2904 @@
         "note": "sympy: normal slope = -1/f'(x0) = -1/9."
       }
     },
-    "unlim-M07-q035": {
-      "conceptSummary": "Normal slope $=-\\dfrac{1}{f'(x_0)}$.",
+    "unlim-M07-q041": {
+      "conceptSummary": "For a parametric curve, $\\dfrac{dy}{dx} = \\dfrac{dy/dt}{dx/dt}$.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Tangent then normal",
-          "bodyLatex": "$f'(1) = 2\\cdot2\\cdot1 + 3 = 7$; normal slope $= -\\frac{1}{7} = - \\frac{1}{7}$."
+          "title": "Differentiate each coordinate",
+          "bodyLatex": "$\\dfrac{dx}{dt} = 2\\cdot1t + 1$, $\\dfrac{dy}{dt} = 2\\cdot1t + 4$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate at t0",
+          "bodyLatex": "$\\dfrac{dy}{dx}\\Big|_{t=3} = \\dfrac{10}{7} = \\frac{10}{7}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: normal slope = -1/f'(x0) = -1/7."
+        "note": "sympy: dy/dx = (2*d*t0+e)/(2*a*t0+b) = 10/7."
       }
     },
-    "unlim-M07-q036": {
-      "conceptSummary": "Normal slope $=-\\dfrac{1}{f'(x_0)}$.",
+    "unlim-M07-q042": {
+      "conceptSummary": "For a parametric curve, $\\dfrac{dy}{dx} = \\dfrac{dy/dt}{dx/dt}$.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Tangent then normal",
-          "bodyLatex": "$f'(2) = 2\\cdot2\\cdot2 + 1 = 9$; normal slope $= -\\frac{1}{9} = - \\frac{1}{9}$."
+          "title": "Differentiate each coordinate",
+          "bodyLatex": "$\\dfrac{dx}{dt} = 2\\cdot3t + 1$, $\\dfrac{dy}{dt} = 2\\cdot1t + 3$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate at t0",
+          "bodyLatex": "$\\dfrac{dy}{dx}\\Big|_{t=2} = \\dfrac{7}{13} = \\frac{7}{13}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: normal slope = -1/f'(x0) = -1/9."
+        "note": "sympy: dy/dx = (2*d*t0+e)/(2*a*t0+b) = 7/13."
       }
     },
-    "unlim-M07-q037": {
-      "conceptSummary": "Normal slope $=-\\dfrac{1}{f'(x_0)}$.",
+    "unlim-M07-q043": {
+      "conceptSummary": "For a parametric curve, $\\dfrac{dy}{dx} = \\dfrac{dy/dt}{dx/dt}$.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Tangent then normal",
-          "bodyLatex": "$f'(3) = 2\\cdot2\\cdot3 + 1 = 13$; normal slope $= -\\frac{1}{13} = - \\frac{1}{13}$."
+          "title": "Differentiate each coordinate",
+          "bodyLatex": "$\\dfrac{dx}{dt} = 2\\cdot3t + 4$, $\\dfrac{dy}{dt} = 2\\cdot2t + 3$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate at t0",
+          "bodyLatex": "$\\dfrac{dy}{dx}\\Big|_{t=2} = \\dfrac{11}{16} = \\frac{11}{16}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: normal slope = -1/f'(x0) = -1/13."
+        "note": "sympy: dy/dx = (2*d*t0+e)/(2*a*t0+b) = 11/16."
       }
     },
-    "unlim-M07-q038": {
-      "conceptSummary": "Normal slope $=-\\dfrac{1}{f'(x_0)}$.",
+    "unlim-M07-q044": {
+      "conceptSummary": "For a parametric curve, $\\dfrac{dy}{dx} = \\dfrac{dy/dt}{dx/dt}$.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Tangent then normal",
-          "bodyLatex": "$f'(1) = 2\\cdot2\\cdot1 + 1 = 5$; normal slope $= -\\frac{1}{5} = - \\frac{1}{5}$."
+          "title": "Differentiate each coordinate",
+          "bodyLatex": "$\\dfrac{dx}{dt} = 2\\cdot2t + 3$, $\\dfrac{dy}{dt} = 2\\cdot2t + 2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate at t0",
+          "bodyLatex": "$\\dfrac{dy}{dx}\\Big|_{t=1} = \\dfrac{6}{7} = \\frac{6}{7}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: normal slope = -1/f'(x0) = -1/5."
+        "note": "sympy: dy/dx = (2*d*t0+e)/(2*a*t0+b) = 6/7."
       }
     },
-    "unlim-M07-q039": {
-      "conceptSummary": "Normal slope $=-\\dfrac{1}{f'(x_0)}$.",
+    "unlim-M07-q045": {
+      "conceptSummary": "$\\dfrac{dy}{dx} = \\dfrac{b\\cos t}{-a\\sin t} = -\\dfrac{b}{a}\\cot t$; at $t=\\pi/4$, $\\cot t = 1$.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Tangent then normal",
-          "bodyLatex": "$f'(2) = 2\\cdot3\\cdot2 + 2 = 14$; normal slope $= -\\frac{1}{14} = - \\frac{1}{14}$."
+          "title": "Parametric derivative",
+          "bodyLatex": "$\\dfrac{dy}{dx} = -\\dfrac{4}{3}\\cot t$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate at pi/4",
+          "bodyLatex": "$\\dfrac{dy}{dx}\\Big|_{t=\\pi/4} = -\\dfrac{4}{3} = - \\frac{4}{3}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: normal slope = -1/f'(x0) = -1/14."
+        "note": "sympy: slope = -(b/a)*cot(pi/4) = -4/3."
       }
     },
-    "unlim-M07-q040": {
-      "conceptSummary": "Normal slope $=-\\dfrac{1}{f'(x_0)}$.",
+    "unlim-M07-q046": {
+      "conceptSummary": "$\\dfrac{dy}{dx} = \\dfrac{b\\cos t}{-a\\sin t} = -\\dfrac{b}{a}\\cot t$; at $t=\\pi/4$, $\\cot t = 1$.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Tangent then normal",
-          "bodyLatex": "$f'(1) = 2\\cdot3\\cdot1 + 1 = 7$; normal slope $= -\\frac{1}{7} = - \\frac{1}{7}$."
+          "title": "Parametric derivative",
+          "bodyLatex": "$\\dfrac{dy}{dx} = -\\dfrac{6}{2}\\cot t$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate at pi/4",
+          "bodyLatex": "$\\dfrac{dy}{dx}\\Big|_{t=\\pi/4} = -\\dfrac{6}{2} = -3$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: normal slope = -1/f'(x0) = -1/7."
+        "note": "sympy: slope = -(b/a)*cot(pi/4) = -3."
+      }
+    },
+    "unlim-M07-q047": {
+      "conceptSummary": "$\\dfrac{dy}{dx} = \\dfrac{b\\cos t}{-a\\sin t} = -\\dfrac{b}{a}\\cot t$; at $t=\\pi/4$, $\\cot t = 1$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Parametric derivative",
+          "bodyLatex": "$\\dfrac{dy}{dx} = -\\dfrac{4}{4}\\cot t$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate at pi/4",
+          "bodyLatex": "$\\dfrac{dy}{dx}\\Big|_{t=\\pi/4} = -\\dfrac{4}{4} = -1$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: slope = -(b/a)*cot(pi/4) = -1."
+      }
+    },
+    "unlim-M07-q048": {
+      "conceptSummary": "$\\dfrac{dy}{dx} = \\dfrac{b\\cos t}{-a\\sin t} = -\\dfrac{b}{a}\\cot t$; at $t=\\pi/4$, $\\cot t = 1$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Parametric derivative",
+          "bodyLatex": "$\\dfrac{dy}{dx} = -\\dfrac{2}{5}\\cot t$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate at pi/4",
+          "bodyLatex": "$\\dfrac{dy}{dx}\\Big|_{t=\\pi/4} = -\\dfrac{2}{5} = - \\frac{2}{5}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: slope = -(b/a)*cot(pi/4) = -2/5."
+      }
+    },
+    "unlim-M07-q049": {
+      "conceptSummary": "Similar triangles give shadow length $s = \\dfrac{hx}{H-h}$, so $\\dfrac{ds}{dt} = \\dfrac{h}{H-h}\\dfrac{dx}{dt}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Similar triangles",
+          "bodyLatex": "$\\dfrac{s}{3} = \\dfrac{x}{8 - 3}$ gives $s = \\dfrac{3x}{5}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Differentiate",
+          "bodyLatex": "$\\dfrac{ds}{dt} = \\dfrac{3}{5}\\cdot4 = \\frac{12}{5}$ km/h."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: ds/dt = h*v/(H-h) = 12/5."
+      }
+    },
+    "unlim-M07-q050": {
+      "conceptSummary": "Similar triangles give shadow length $s = \\dfrac{hx}{H-h}$, so $\\dfrac{ds}{dt} = \\dfrac{h}{H-h}\\dfrac{dx}{dt}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Similar triangles",
+          "bodyLatex": "$\\dfrac{s}{2} = \\dfrac{x}{4 - 2}$ gives $s = \\dfrac{2x}{2}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Differentiate",
+          "bodyLatex": "$\\dfrac{ds}{dt} = \\dfrac{2}{2}\\cdot5 = 5$ km/h."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: ds/dt = h*v/(H-h) = 5."
+      }
+    },
+    "unlim-M07-q051": {
+      "conceptSummary": "Similar triangles give shadow length $s = \\dfrac{hx}{H-h}$, so $\\dfrac{ds}{dt} = \\dfrac{h}{H-h}\\dfrac{dx}{dt}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Similar triangles",
+          "bodyLatex": "$\\dfrac{s}{2} = \\dfrac{x}{6 - 2}$ gives $s = \\dfrac{2x}{4}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Differentiate",
+          "bodyLatex": "$\\dfrac{ds}{dt} = \\dfrac{2}{4}\\cdot6 = 3$ km/h."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: ds/dt = h*v/(H-h) = 3."
+      }
+    },
+    "unlim-M07-q052": {
+      "conceptSummary": "Similar triangles give shadow length $s = \\dfrac{hx}{H-h}$, so $\\dfrac{ds}{dt} = \\dfrac{h}{H-h}\\dfrac{dx}{dt}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Similar triangles",
+          "bodyLatex": "$\\dfrac{s}{2} = \\dfrac{x}{6 - 2}$ gives $s = \\dfrac{2x}{4}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Differentiate",
+          "bodyLatex": "$\\dfrac{ds}{dt} = \\dfrac{2}{4}\\cdot4 = 2$ km/h."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: ds/dt = h*v/(H-h) = 2."
+      }
+    },
+    "unlim-M07-q053": {
+      "conceptSummary": "With water depth $d$, radius $r = \\frac{R}{D}d$; lateral area $L = \\pi r\\sqrt{r^2+d^2}$ and $\\frac{dL}{dt} = \\frac{2Q\\sqrt{D^2+R^2}}{Rd}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Similar triangles",
+          "bodyLatex": "$r = \\dfrac{6}{12}d$, slant $l = \\sqrt{r^2 + d^2} = \\dfrac{d\\sqrt{180}}{12}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Differentiate the area",
+          "bodyLatex": "$L = \\pi r l$, $\\dfrac{dV}{dt} = \\pi r^2\\dfrac{dd}{dt} = 4$ gives $\\dfrac{dd}{dt} = \\dfrac{4}{\\pi r^2}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Rate of wetted surface",
+          "bodyLatex": "$\\dfrac{dL}{dt} = \\dfrac{2\\cdot4\\sqrt{180}}{6\\cdot11} = \\frac{8 \\cdot \\sqrt{5}}{11}$ cm$^2$/min."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dL/dt = 2*Q*sqrt(D^2+R^2)/(R*d) = 8*sqrt(5)/11."
+      }
+    },
+    "unlim-M07-q054": {
+      "conceptSummary": "With water depth $d$, radius $r = \\frac{R}{D}d$; lateral area $L = \\pi r\\sqrt{r^2+d^2}$ and $\\frac{dL}{dt} = \\frac{2Q\\sqrt{D^2+R^2}}{Rd}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Similar triangles",
+          "bodyLatex": "$r = \\dfrac{6}{12}d$, slant $l = \\sqrt{r^2 + d^2} = \\dfrac{d\\sqrt{180}}{12}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Differentiate the area",
+          "bodyLatex": "$L = \\pi r l$, $\\dfrac{dV}{dt} = \\pi r^2\\dfrac{dd}{dt} = 2$ gives $\\dfrac{dd}{dt} = \\dfrac{2}{\\pi r^2}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Rate of wetted surface",
+          "bodyLatex": "$\\dfrac{dL}{dt} = \\dfrac{2\\cdot2\\sqrt{180}}{6\\cdot7} = \\frac{4 \\cdot \\sqrt{5}}{7}$ cm$^2$/min."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dL/dt = 2*Q*sqrt(D^2+R^2)/(R*d) = 4*sqrt(5)/7."
+      }
+    },
+    "unlim-M07-q055": {
+      "conceptSummary": "With water depth $d$, radius $r = \\frac{R}{D}d$; lateral area $L = \\pi r\\sqrt{r^2+d^2}$ and $\\frac{dL}{dt} = \\frac{2Q\\sqrt{D^2+R^2}}{Rd}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Similar triangles",
+          "bodyLatex": "$r = \\dfrac{6}{12}d$, slant $l = \\sqrt{r^2 + d^2} = \\dfrac{d\\sqrt{180}}{12}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Differentiate the area",
+          "bodyLatex": "$L = \\pi r l$, $\\dfrac{dV}{dt} = \\pi r^2\\dfrac{dd}{dt} = 3$ gives $\\dfrac{dd}{dt} = \\dfrac{3}{\\pi r^2}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Rate of wetted surface",
+          "bodyLatex": "$\\dfrac{dL}{dt} = \\dfrac{2\\cdot3\\sqrt{180}}{6\\cdot5} = \\frac{6 \\cdot \\sqrt{5}}{5}$ cm$^2$/min."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dL/dt = 2*Q*sqrt(D^2+R^2)/(R*d) = 6*sqrt(5)/5."
+      }
+    },
+    "unlim-M07-q056": {
+      "conceptSummary": "With water depth $d$, radius $r = \\frac{R}{D}d$; lateral area $L = \\pi r\\sqrt{r^2+d^2}$ and $\\frac{dL}{dt} = \\frac{2Q\\sqrt{D^2+R^2}}{Rd}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Similar triangles",
+          "bodyLatex": "$r = \\dfrac{4}{8}d$, slant $l = \\sqrt{r^2 + d^2} = \\dfrac{d\\sqrt{80}}{8}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Differentiate the area",
+          "bodyLatex": "$L = \\pi r l$, $\\dfrac{dV}{dt} = \\pi r^2\\dfrac{dd}{dt} = 4$ gives $\\dfrac{dd}{dt} = \\dfrac{4}{\\pi r^2}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Rate of wetted surface",
+          "bodyLatex": "$\\dfrac{dL}{dt} = \\dfrac{2\\cdot4\\sqrt{80}}{4\\cdot7} = \\frac{8 \\cdot \\sqrt{5}}{7}$ cm$^2$/min."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dL/dt = 2*Q*sqrt(D^2+R^2)/(R*d) = 8*sqrt(5)/7."
+      }
+    },
+    "unlim-M07-q057": {
+      "conceptSummary": "With $V = \\pi r^2 h$, surface $S = 2\\pi r^2 + \\frac{2V}{r}$; $S' = 0$ gives $r^3 = \\frac{V}{2\\pi}$ (and $h = 2r$).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Eliminate h",
+          "bodyLatex": "$h = \\dfrac{V}{\\pi r^2}$, so $S = 2\\pi r^2 + \\dfrac{2V}{r}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Minimise",
+          "bodyLatex": "$S' = 4\\pi r - \\dfrac{2V}{r^2} = 0 \\Rightarrow r^3 = \\dfrac{V}{2\\pi} = 27$, so $r = 3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: r = (V/(2*pi))^(1/3) = 3."
+      }
+    },
+    "unlim-M07-q058": {
+      "conceptSummary": "With $V = \\pi r^2 h$, surface $S = 2\\pi r^2 + \\frac{2V}{r}$; $S' = 0$ gives $r^3 = \\frac{V}{2\\pi}$ (and $h = 2r$).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Eliminate h",
+          "bodyLatex": "$h = \\dfrac{V}{\\pi r^2}$, so $S = 2\\pi r^2 + \\dfrac{2V}{r}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Minimise",
+          "bodyLatex": "$S' = 4\\pi r - \\dfrac{2V}{r^2} = 0 \\Rightarrow r^3 = \\dfrac{V}{2\\pi} = 64$, so $r = 4$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: r = (V/(2*pi))^(1/3) = 4."
+      }
+    },
+    "unlim-M07-q059": {
+      "conceptSummary": "With $V = \\pi r^2 h$, surface $S = 2\\pi r^2 + \\frac{2V}{r}$; $S' = 0$ gives $r^3 = \\frac{V}{2\\pi}$ (and $h = 2r$).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Eliminate h",
+          "bodyLatex": "$h = \\dfrac{V}{\\pi r^2}$, so $S = 2\\pi r^2 + \\dfrac{2V}{r}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Minimise",
+          "bodyLatex": "$S' = 4\\pi r - \\dfrac{2V}{r^2} = 0 \\Rightarrow r^3 = \\dfrac{V}{2\\pi} = 125$, so $r = 5$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: r = (V/(2*pi))^(1/3) = 5."
+      }
+    },
+    "unlim-M07-q060": {
+      "conceptSummary": "With $V = \\pi r^2 h$, surface $S = 2\\pi r^2 + \\frac{2V}{r}$; $S' = 0$ gives $r^3 = \\frac{V}{2\\pi}$ (and $h = 2r$).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Eliminate h",
+          "bodyLatex": "$h = \\dfrac{V}{\\pi r^2}$, so $S = 2\\pi r^2 + \\dfrac{2V}{r}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Minimise",
+          "bodyLatex": "$S' = 4\\pi r - \\dfrac{2V}{r^2} = 0 \\Rightarrow r^3 = \\dfrac{V}{2\\pi} = 8$, so $r = 2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: r = (V/(2*pi))^(1/3) = 2."
+      }
+    },
+    "unlim-M07-q061": {
+      "conceptSummary": "For an inscribed cylinder of radius $r$, height $h = H(1 - r/R)$; volume is maximised at $r = 2R/3$, $h = H/3$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Relate r and h",
+          "bodyLatex": "$\\dfrac{r}{6} + \\dfrac{h}{12} = 1$, so $h = 12\\left(1 - \\dfrac{r}{6}\\right)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Maximise the volume",
+          "bodyLatex": "$q = \\pi r^2 h$ is max at $r = \\dfrac{2R}{3}$, $h = \\dfrac{H}{3}$, giving $q = \\dfrac{4}{27}\\pi R^2 H = 64 \\cdot \\pi$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: q = (4/27)*pi*R^2*H = 64*pi."
+      }
+    },
+    "unlim-M07-q062": {
+      "conceptSummary": "For an inscribed cylinder of radius $r$, height $h = H(1 - r/R)$; volume is maximised at $r = 2R/3$, $h = H/3$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Relate r and h",
+          "bodyLatex": "$\\dfrac{r}{3} + \\dfrac{h}{6} = 1$, so $h = 6\\left(1 - \\dfrac{r}{3}\\right)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Maximise the volume",
+          "bodyLatex": "$q = \\pi r^2 h$ is max at $r = \\dfrac{2R}{3}$, $h = \\dfrac{H}{3}$, giving $q = \\dfrac{4}{27}\\pi R^2 H = 8 \\cdot \\pi$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: q = (4/27)*pi*R^2*H = 8*pi."
+      }
+    },
+    "unlim-M07-q063": {
+      "conceptSummary": "For an inscribed cylinder of radius $r$, height $h = H(1 - r/R)$; volume is maximised at $r = 2R/3$, $h = H/3$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Relate r and h",
+          "bodyLatex": "$\\dfrac{r}{6} + \\dfrac{h}{9} = 1$, so $h = 9\\left(1 - \\dfrac{r}{6}\\right)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Maximise the volume",
+          "bodyLatex": "$q = \\pi r^2 h$ is max at $r = \\dfrac{2R}{3}$, $h = \\dfrac{H}{3}$, giving $q = \\dfrac{4}{27}\\pi R^2 H = 48 \\cdot \\pi$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: q = (4/27)*pi*R^2*H = 48*pi."
+      }
+    },
+    "unlim-M07-q064": {
+      "conceptSummary": "For an inscribed cylinder of radius $r$, height $h = H(1 - r/R)$; volume is maximised at $r = 2R/3$, $h = H/3$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Relate r and h",
+          "bodyLatex": "$\\dfrac{r}{6} + \\dfrac{h}{6} = 1$, so $h = 6\\left(1 - \\dfrac{r}{6}\\right)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Maximise the volume",
+          "bodyLatex": "$q = \\pi r^2 h$ is max at $r = \\dfrac{2R}{3}$, $h = \\dfrac{H}{3}$, giving $q = \\dfrac{4}{27}\\pi R^2 H = 32 \\cdot \\pi$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: q = (4/27)*pi*R^2*H = 32*pi."
+      }
+    },
+    "unlim-M07-q065": {
+      "conceptSummary": "By AM-GM, $ax + by \\ge 2\\sqrt{abxy}$, so $xy \\le \\dfrac{c^2}{4ab}$ with equality at $ax = by = c/2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "AM-GM bound",
+          "bodyLatex": "$4 = 2x + 4y \\ge 2\\sqrt{8xy}$, so $xy \\le \\dfrac{16}{4\\cdot2\\cdot4}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Maximum",
+          "bodyLatex": "$\\max xy = \\frac{1}{2}$, attained at $x = \\dfrac{4}{2\\cdot2}$, $y = \\dfrac{4}{2\\cdot4}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: max xy = c^2/(4ab) = 1/2."
+      }
+    },
+    "unlim-M07-q066": {
+      "conceptSummary": "By AM-GM, $ax + by \\ge 2\\sqrt{abxy}$, so $xy \\le \\dfrac{c^2}{4ab}$ with equality at $ax = by = c/2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "AM-GM bound",
+          "bodyLatex": "$5 = 3x + 2y \\ge 2\\sqrt{6xy}$, so $xy \\le \\dfrac{25}{4\\cdot3\\cdot2}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Maximum",
+          "bodyLatex": "$\\max xy = \\frac{25}{24}$, attained at $x = \\dfrac{5}{2\\cdot3}$, $y = \\dfrac{5}{2\\cdot2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: max xy = c^2/(4ab) = 25/24."
+      }
+    },
+    "unlim-M07-q067": {
+      "conceptSummary": "By AM-GM, $ax + by \\ge 2\\sqrt{abxy}$, so $xy \\le \\dfrac{c^2}{4ab}$ with equality at $ax = by = c/2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "AM-GM bound",
+          "bodyLatex": "$6 = 3x + 4y \\ge 2\\sqrt{12xy}$, so $xy \\le \\dfrac{36}{4\\cdot3\\cdot4}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Maximum",
+          "bodyLatex": "$\\max xy = \\frac{3}{4}$, attained at $x = \\dfrac{6}{2\\cdot3}$, $y = \\dfrac{6}{2\\cdot4}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: max xy = c^2/(4ab) = 3/4."
+      }
+    },
+    "unlim-M07-q068": {
+      "conceptSummary": "By AM-GM, $ax + by \\ge 2\\sqrt{abxy}$, so $xy \\le \\dfrac{c^2}{4ab}$ with equality at $ax = by = c/2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "AM-GM bound",
+          "bodyLatex": "$6 = 1x + 4y \\ge 2\\sqrt{4xy}$, so $xy \\le \\dfrac{36}{4\\cdot1\\cdot4}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Maximum",
+          "bodyLatex": "$\\max xy = \\frac{9}{4}$, attained at $x = \\dfrac{6}{2\\cdot1}$, $y = \\dfrac{6}{2\\cdot4}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: max xy = c^2/(4ab) = 9/4."
+      }
+    },
+    "unlim-M07-q069": {
+      "conceptSummary": "$\\min f = 2c^2 - b^2$ at $x = -b$ and $\\max g = b^2 + c^2$ at $x = -c$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Vertex values",
+          "bodyLatex": "$f'(x) = 2x + 2 = 0 \\Rightarrow x = -1$, $\\min f = 17$; $g'(x) = -2x - 6 = 0 \\Rightarrow x = -3$, $\\max g = 10$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Difference",
+          "bodyLatex": "$(2c^2 - b^2) - (b^2 + c^2) = c^2 - 2b^2 = 7$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: min f - max g = c^2 - 2b^2 = 7."
+      }
+    },
+    "unlim-M07-q070": {
+      "conceptSummary": "$\\min f = 2c^2 - b^2$ at $x = -b$ and $\\max g = b^2 + c^2$ at $x = -c$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Vertex values",
+          "bodyLatex": "$f'(x) = 2x + 2 = 0 \\Rightarrow x = -1$, $\\min f = 7$; $g'(x) = -2x - 4 = 0 \\Rightarrow x = -2$, $\\max g = 5$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Difference",
+          "bodyLatex": "$(2c^2 - b^2) - (b^2 + c^2) = c^2 - 2b^2 = 2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: min f - max g = c^2 - 2b^2 = 2."
+      }
+    },
+    "unlim-M07-q071": {
+      "conceptSummary": "$\\min f = 2c^2 - b^2$ at $x = -b$ and $\\max g = b^2 + c^2$ at $x = -c$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Vertex values",
+          "bodyLatex": "$f'(x) = 2x + 6 = 0 \\Rightarrow x = -3$, $\\min f = -1$; $g'(x) = -2x - 4 = 0 \\Rightarrow x = -2$, $\\max g = 13$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Difference",
+          "bodyLatex": "$(2c^2 - b^2) - (b^2 + c^2) = c^2 - 2b^2 = -14$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: min f - max g = c^2 - 2b^2 = -14."
+      }
+    },
+    "unlim-M07-q072": {
+      "conceptSummary": "$\\min f = 2c^2 - b^2$ at $x = -b$ and $\\max g = b^2 + c^2$ at $x = -c$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Vertex values",
+          "bodyLatex": "$f'(x) = 2x + 4 = 0 \\Rightarrow x = -2$, $\\min f = 4$; $g'(x) = -2x - 4 = 0 \\Rightarrow x = -2$, $\\max g = 8$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Difference",
+          "bodyLatex": "$(2c^2 - b^2) - (b^2 + c^2) = c^2 - 2b^2 = -4$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: min f - max g = c^2 - 2b^2 = -4."
+      }
+    },
+    "unlim-M07-q073": {
+      "conceptSummary": "The normal at $(kt_1, k/t_1)$ has slope $t_1^2$; imposing the second point gives $t_1^3 t_2 = -1$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Normal slope",
+          "bodyLatex": "$\\dfrac{dy}{dx} = -\\dfrac{y}{x} = -\\dfrac{1}{t_1^2}$, so the normal slope is $t_1^2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Second intersection",
+          "bodyLatex": "$\\dfrac{k}{t_2} - \\dfrac{k}{t_1} = t_1^2(k t_2 - k t_1)$ simplifies to $t_1^3 t_2 = -1$, so $t_2 = -\\dfrac{1}{t_1^3} = - \\frac{1}{8}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: t2 = -1/t1^3 = -1/8."
+      }
+    },
+    "unlim-M07-q074": {
+      "conceptSummary": "The normal at $(kt_1, k/t_1)$ has slope $t_1^2$; imposing the second point gives $t_1^3 t_2 = -1$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Normal slope",
+          "bodyLatex": "$\\dfrac{dy}{dx} = -\\dfrac{y}{x} = -\\dfrac{1}{t_1^2}$, so the normal slope is $t_1^2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Second intersection",
+          "bodyLatex": "$\\dfrac{k}{t_2} - \\dfrac{k}{t_1} = t_1^2(k t_2 - k t_1)$ simplifies to $t_1^3 t_2 = -1$, so $t_2 = -\\dfrac{1}{t_1^3} = - \\frac{1}{8}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: t2 = -1/t1^3 = -1/8."
+      }
+    },
+    "unlim-M07-q075": {
+      "conceptSummary": "The normal at $(kt_1, k/t_1)$ has slope $t_1^2$; imposing the second point gives $t_1^3 t_2 = -1$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Normal slope",
+          "bodyLatex": "$\\dfrac{dy}{dx} = -\\dfrac{y}{x} = -\\dfrac{1}{t_1^2}$, so the normal slope is $t_1^2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Second intersection",
+          "bodyLatex": "$\\dfrac{k}{t_2} - \\dfrac{k}{t_1} = t_1^2(k t_2 - k t_1)$ simplifies to $t_1^3 t_2 = -1$, so $t_2 = -\\dfrac{1}{t_1^3} = - \\frac{1}{27}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: t2 = -1/t1^3 = -1/27."
+      }
+    },
+    "unlim-M07-q076": {
+      "conceptSummary": "The normal at $(kt_1, k/t_1)$ has slope $t_1^2$; imposing the second point gives $t_1^3 t_2 = -1$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Normal slope",
+          "bodyLatex": "$\\dfrac{dy}{dx} = -\\dfrac{y}{x} = -\\dfrac{1}{t_1^2}$, so the normal slope is $t_1^2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Second intersection",
+          "bodyLatex": "$\\dfrac{k}{t_2} - \\dfrac{k}{t_1} = t_1^2(k t_2 - k t_1)$ simplifies to $t_1^3 t_2 = -1$, so $t_2 = -\\dfrac{1}{t_1^3} = - \\frac{1}{27}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: t2 = -1/t1^3 = -1/27."
+      }
+    },
+    "unlim-M07-q077": {
+      "conceptSummary": "$f'(x) = \\dfrac{a}{x-h} - 2(x-h)$; with $u = x - h$, $f' > 0 \\iff u^2 < a/2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Derivative",
+          "bodyLatex": "$f'(x) = \\dfrac{2}{x - 3} - 2x + 6 = \\dfrac{2 - 2(x - 3)^2}{x - 3}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Sign",
+          "bodyLatex": "For $x > 3$, $f' > 0 \\iff (x - 3)^2 < 1$, i.e. $x < 3 + 1$. The interval is $(3, 4)$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: right endpoint = h + sqrt(a/2) = 4."
+      }
+    },
+    "unlim-M07-q078": {
+      "conceptSummary": "$f'(x) = \\dfrac{a}{x-h} - 2(x-h)$; with $u = x - h$, $f' > 0 \\iff u^2 < a/2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Derivative",
+          "bodyLatex": "$f'(x) = \\dfrac{2}{x - 2} - 2x + 4 = \\dfrac{2 - 2(x - 2)^2}{x - 2}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Sign",
+          "bodyLatex": "For $x > 2$, $f' > 0 \\iff (x - 2)^2 < 1$, i.e. $x < 2 + 1$. The interval is $(2, 3)$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: right endpoint = h + sqrt(a/2) = 3."
+      }
+    },
+    "unlim-M07-q079": {
+      "conceptSummary": "$f'(x) = \\dfrac{a}{x-h} - 2(x-h)$; with $u = x - h$, $f' > 0 \\iff u^2 < a/2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Derivative",
+          "bodyLatex": "$f'(x) = \\dfrac{18}{x - 3} - 2x + 6 = \\dfrac{18 - 2(x - 3)^2}{x - 3}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Sign",
+          "bodyLatex": "For $x > 3$, $f' > 0 \\iff (x - 3)^2 < 9$, i.e. $x < 3 + 3$. The interval is $(3, 6)$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: right endpoint = h + sqrt(a/2) = 6."
+      }
+    },
+    "unlim-M07-q080": {
+      "conceptSummary": "$f'(x) = \\dfrac{a}{x-h} - 2(x-h)$; with $u = x - h$, $f' > 0 \\iff u^2 < a/2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Derivative",
+          "bodyLatex": "$f'(x) = \\dfrac{8}{x - 3} - 2x + 6 = \\dfrac{8 - 2(x - 3)^2}{x - 3}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Sign",
+          "bodyLatex": "For $x > 3$, $f' > 0 \\iff (x - 3)^2 < 4$, i.e. $x < 3 + 2$. The interval is $(3, 5)$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: right endpoint = h + sqrt(a/2) = 5."
+      }
+    },
+    "unlim-M07-q081": {
+      "conceptSummary": "$f'(x) = 3x^2 + 2px + q$ is an upward parabola with minimum $q - p^2/3$; since $p^2 < 3q$ this is positive, so $f$ has no local extremum.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Derivative",
+          "bodyLatex": "$f'(x) = 3x^2 + 4x + 4$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Minimum of f'",
+          "bodyLatex": "$\\min f' = q - \\dfrac{p^2}{3} = \\dfrac{8}{3} = \\frac{8}{3}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: min f' = (3q-p^2)/3 = 8/3."
+      }
+    },
+    "unlim-M07-q082": {
+      "conceptSummary": "$f'(x) = 3x^2 + 2px + q$ is an upward parabola with minimum $q - p^2/3$; since $p^2 < 3q$ this is positive, so $f$ has no local extremum.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Derivative",
+          "bodyLatex": "$f'(x) = 3x^2 + 8x + 6$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Minimum of f'",
+          "bodyLatex": "$\\min f' = q - \\dfrac{p^2}{3} = \\dfrac{2}{3} = \\frac{2}{3}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: min f' = (3q-p^2)/3 = 2/3."
+      }
+    },
+    "unlim-M07-q083": {
+      "conceptSummary": "$f'(x) = 3x^2 + 2px + q$ is an upward parabola with minimum $q - p^2/3$; since $p^2 < 3q$ this is positive, so $f$ has no local extremum.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Derivative",
+          "bodyLatex": "$f'(x) = 3x^2 + 0x + 6$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Minimum of f'",
+          "bodyLatex": "$\\min f' = q - \\dfrac{p^2}{3} = \\dfrac{18}{3} = 6$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: min f' = (3q-p^2)/3 = 6."
+      }
+    },
+    "unlim-M07-q084": {
+      "conceptSummary": "$f'(x) = 3x^2 + 2px + q$ is an upward parabola with minimum $q - p^2/3$; since $p^2 < 3q$ this is positive, so $f$ has no local extremum.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Derivative",
+          "bodyLatex": "$f'(x) = 3x^2 + 0x + 6$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Minimum of f'",
+          "bodyLatex": "$\\min f' = q - \\dfrac{p^2}{3} = \\dfrac{18}{3} = 6$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: min f' = (3q-p^2)/3 = 6."
+      }
+    },
+    "unlim-M07-q085": {
+      "conceptSummary": "$\\dfrac{d}{dx}\\cot^{-1}x = -\\dfrac{1}{1+x^2}$ and $\\dfrac{d}{dx}\\log(\\sqrt{1+x^2}-x) = -\\dfrac{1}{\\sqrt{1+x^2}}$, so $y' = a - \\dfrac{1}{1+x^2} - \\dfrac{1}{\\sqrt{1+x^2}} \\ge 0$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Differentiate",
+          "bodyLatex": "$y' = 3 - \\dfrac{1}{1 + x^2} - \\dfrac{1}{\\sqrt{1 + x^2}}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate at sqrt(m)",
+          "bodyLatex": "At $x = \\sqrt{15}$, $1 + x^2 = 16$, so $y' = 3 - \\dfrac{1}{16} - \\dfrac{1}{4} = \\frac{43}{16}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: y'(sqrt(m)) = a - 1/(1+m) - 1/sqrt(1+m) = 43/16."
+      }
+    },
+    "unlim-M07-q086": {
+      "conceptSummary": "$\\dfrac{d}{dx}\\cot^{-1}x = -\\dfrac{1}{1+x^2}$ and $\\dfrac{d}{dx}\\log(\\sqrt{1+x^2}-x) = -\\dfrac{1}{\\sqrt{1+x^2}}$, so $y' = a - \\dfrac{1}{1+x^2} - \\dfrac{1}{\\sqrt{1+x^2}} \\ge 0$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Differentiate",
+          "bodyLatex": "$y' = 2 - \\dfrac{1}{1 + x^2} - \\dfrac{1}{\\sqrt{1 + x^2}}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate at sqrt(m)",
+          "bodyLatex": "At $x = \\sqrt{15}$, $1 + x^2 = 16$, so $y' = 2 - \\dfrac{1}{16} - \\dfrac{1}{4} = \\frac{27}{16}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: y'(sqrt(m)) = a - 1/(1+m) - 1/sqrt(1+m) = 27/16."
+      }
+    },
+    "unlim-M07-q087": {
+      "conceptSummary": "$\\dfrac{d}{dx}\\cot^{-1}x = -\\dfrac{1}{1+x^2}$ and $\\dfrac{d}{dx}\\log(\\sqrt{1+x^2}-x) = -\\dfrac{1}{\\sqrt{1+x^2}}$, so $y' = a - \\dfrac{1}{1+x^2} - \\dfrac{1}{\\sqrt{1+x^2}} \\ge 0$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Differentiate",
+          "bodyLatex": "$y' = 2 - \\dfrac{1}{1 + x^2} - \\dfrac{1}{\\sqrt{1 + x^2}}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate at sqrt(m)",
+          "bodyLatex": "At $x = \\sqrt{8}$, $1 + x^2 = 9$, so $y' = 2 - \\dfrac{1}{9} - \\dfrac{1}{3} = \\frac{14}{9}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: y'(sqrt(m)) = a - 1/(1+m) - 1/sqrt(1+m) = 14/9."
+      }
+    },
+    "unlim-M07-q088": {
+      "conceptSummary": "$\\dfrac{d}{dx}\\cot^{-1}x = -\\dfrac{1}{1+x^2}$ and $\\dfrac{d}{dx}\\log(\\sqrt{1+x^2}-x) = -\\dfrac{1}{\\sqrt{1+x^2}}$, so $y' = a - \\dfrac{1}{1+x^2} - \\dfrac{1}{\\sqrt{1+x^2}} \\ge 0$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Differentiate",
+          "bodyLatex": "$y' = 2 - \\dfrac{1}{1 + x^2} - \\dfrac{1}{\\sqrt{1 + x^2}}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate at sqrt(m)",
+          "bodyLatex": "At $x = \\sqrt{3}$, $1 + x^2 = 4$, so $y' = 2 - \\dfrac{1}{4} - \\dfrac{1}{2} = \\frac{5}{4}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: y'(sqrt(m)) = a - 1/(1+m) - 1/sqrt(1+m) = 5/4."
+      }
+    },
+    "unlim-M07-q089": {
+      "conceptSummary": "On $[-1,2]$, $f'(x) = 2ax + b > 0$ (as $b > 2a$), so $f$ increases to $f(2)$; on $(2,3]$ it decreases from $f(2)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Monotonicity on [-1,2]",
+          "bodyLatex": "$f'(x) = 4x + 7 \\ge -4 + 7 > 0$ on $[-1, 2]$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Maximum at the junction",
+          "bodyLatex": "$f(2) = 4\\cdot2 + 2\\cdot7 + 5 = 27$, and $f$ decreases on $(2, 3]$, so $\\max f = 27$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: max f = f(2) = 4a+2b+c = 27."
+      }
+    },
+    "unlim-M07-q090": {
+      "conceptSummary": "On $[-1,2]$, $f'(x) = 2ax + b > 0$ (as $b > 2a$), so $f$ increases to $f(2)$; on $(2,3]$ it decreases from $f(2)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Monotonicity on [-1,2]",
+          "bodyLatex": "$f'(x) = 4x + 5 \\ge -4 + 5 > 0$ on $[-1, 2]$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Maximum at the junction",
+          "bodyLatex": "$f(2) = 4\\cdot2 + 2\\cdot5 + 1 = 19$, and $f$ decreases on $(2, 3]$, so $\\max f = 19$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: max f = f(2) = 4a+2b+c = 19."
+      }
+    },
+    "unlim-M07-q091": {
+      "conceptSummary": "On $[-1,2]$, $f'(x) = 2ax + b > 0$ (as $b > 2a$), so $f$ increases to $f(2)$; on $(2,3]$ it decreases from $f(2)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Monotonicity on [-1,2]",
+          "bodyLatex": "$f'(x) = 6x + 9 \\ge -6 + 9 > 0$ on $[-1, 2]$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Maximum at the junction",
+          "bodyLatex": "$f(2) = 4\\cdot3 + 2\\cdot9 + 1 = 31$, and $f$ decreases on $(2, 3]$, so $\\max f = 31$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: max f = f(2) = 4a+2b+c = 31."
+      }
+    },
+    "unlim-M07-q092": {
+      "conceptSummary": "On $[-1,2]$, $f'(x) = 2ax + b > 0$ (as $b > 2a$), so $f$ increases to $f(2)$; on $(2,3]$ it decreases from $f(2)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Monotonicity on [-1,2]",
+          "bodyLatex": "$f'(x) = 2x + 3 \\ge -2 + 3 > 0$ on $[-1, 2]$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Maximum at the junction",
+          "bodyLatex": "$f(2) = 4\\cdot1 + 2\\cdot3 + 2 = 12$, and $f$ decreases on $(2, 3]$, so $\\max f = 12$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: max f = f(2) = 4a+2b+c = 12."
+      }
+    },
+    "unlim-M07-q093": {
+      "conceptSummary": "If the rectangle has sides $x, y$ then $\\frac{x}{p} + \\frac{y}{q} = 1$; the area $xy$ is maximal when $x = p/2$, $y = q/2$ (the far corner bisects the hypotenuse).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Constraint",
+          "bodyLatex": "$y = q\\left(1 - \\dfrac{x}{6}\\right)$, so $A = xy = 4x - \\dfrac{4}{6}x^2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Maximise",
+          "bodyLatex": "$A' = 0 \\Rightarrow x = \\dfrac{6}{2}$, $A_{\\max} = \\dfrac{pq}{4} = 6$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: max area = p*q/4 = 6."
+      }
+    },
+    "unlim-M07-q094": {
+      "conceptSummary": "If the rectangle has sides $x, y$ then $\\frac{x}{p} + \\frac{y}{q} = 1$; the area $xy$ is maximal when $x = p/2$, $y = q/2$ (the far corner bisects the hypotenuse).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Constraint",
+          "bodyLatex": "$y = q\\left(1 - \\dfrac{x}{6}\\right)$, so $A = xy = 3x - \\dfrac{3}{6}x^2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Maximise",
+          "bodyLatex": "$A' = 0 \\Rightarrow x = \\dfrac{6}{2}$, $A_{\\max} = \\dfrac{pq}{4} = \\frac{9}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: max area = p*q/4 = 9/2."
+      }
+    },
+    "unlim-M07-q095": {
+      "conceptSummary": "If the rectangle has sides $x, y$ then $\\frac{x}{p} + \\frac{y}{q} = 1$; the area $xy$ is maximal when $x = p/2$, $y = q/2$ (the far corner bisects the hypotenuse).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Constraint",
+          "bodyLatex": "$y = q\\left(1 - \\dfrac{x}{8}\\right)$, so $A = xy = 6x - \\dfrac{6}{8}x^2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Maximise",
+          "bodyLatex": "$A' = 0 \\Rightarrow x = \\dfrac{8}{2}$, $A_{\\max} = \\dfrac{pq}{4} = 12$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: max area = p*q/4 = 12."
+      }
+    },
+    "unlim-M07-q096": {
+      "conceptSummary": "If the rectangle has sides $x, y$ then $\\frac{x}{p} + \\frac{y}{q} = 1$; the area $xy$ is maximal when $x = p/2$, $y = q/2$ (the far corner bisects the hypotenuse).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Constraint",
+          "bodyLatex": "$y = q\\left(1 - \\dfrac{x}{10}\\right)$, so $A = xy = 3x - \\dfrac{3}{10}x^2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Maximise",
+          "bodyLatex": "$A' = 0 \\Rightarrow x = \\dfrac{10}{2}$, $A_{\\max} = \\dfrac{pq}{4} = \\frac{15}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: max area = p*q/4 = 15/2."
+      }
+    },
+    "unlim-M07-q097": {
+      "conceptSummary": "The interpolation error is $\\frac{f''(\\xi)}{2}(x-x_0)(x-x_1)$; its maximum on an interval of length $h$ is $\\frac{h^2}{8}\\max|f''|$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Error formula",
+          "bodyLatex": "$f(x) - P_1(x) = \\dfrac{f''(\\xi)}{2}(x - x_0)(x - x_1)$, and $\\max|(x-x_0)(x-x_1)| = \\dfrac{h^2}{4}$ at the midpoint."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Maximum error",
+          "bodyLatex": "$f'' = 1$, so $\\max|\\text{error}| = \\dfrac{h^2}{8} = \\dfrac{1}{8\\cdot10^2} = \\frac{1}{800}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: max error = h^2/8 = 1/(8 n^2) = 1/800."
+      }
+    },
+    "unlim-M07-q098": {
+      "conceptSummary": "The interpolation error is $\\frac{f''(\\xi)}{2}(x-x_0)(x-x_1)$; its maximum on an interval of length $h$ is $\\frac{h^2}{8}\\max|f''|$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Error formula",
+          "bodyLatex": "$f(x) - P_1(x) = \\dfrac{f''(\\xi)}{2}(x - x_0)(x - x_1)$, and $\\max|(x-x_0)(x-x_1)| = \\dfrac{h^2}{4}$ at the midpoint."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Maximum error",
+          "bodyLatex": "$f'' = 1$, so $\\max|\\text{error}| = \\dfrac{h^2}{8} = \\dfrac{1}{8\\cdot8^2} = \\frac{1}{512}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: max error = h^2/8 = 1/(8 n^2) = 1/512."
+      }
+    },
+    "unlim-M07-q099": {
+      "conceptSummary": "The interpolation error is $\\frac{f''(\\xi)}{2}(x-x_0)(x-x_1)$; its maximum on an interval of length $h$ is $\\frac{h^2}{8}\\max|f''|$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Error formula",
+          "bodyLatex": "$f(x) - P_1(x) = \\dfrac{f''(\\xi)}{2}(x - x_0)(x - x_1)$, and $\\max|(x-x_0)(x-x_1)| = \\dfrac{h^2}{4}$ at the midpoint."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Maximum error",
+          "bodyLatex": "$f'' = 1$, so $\\max|\\text{error}| = \\dfrac{h^2}{8} = \\dfrac{1}{8\\cdot5^2} = \\frac{1}{200}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: max error = h^2/8 = 1/(8 n^2) = 1/200."
+      }
+    },
+    "unlim-M07-q100": {
+      "conceptSummary": "The interpolation error is $\\frac{f''(\\xi)}{2}(x-x_0)(x-x_1)$; its maximum on an interval of length $h$ is $\\frac{h^2}{8}\\max|f''|$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Error formula",
+          "bodyLatex": "$f(x) - P_1(x) = \\dfrac{f''(\\xi)}{2}(x - x_0)(x - x_1)$, and $\\max|(x-x_0)(x-x_1)| = \\dfrac{h^2}{4}$ at the midpoint."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Maximum error",
+          "bodyLatex": "$f'' = 1$, so $\\max|\\text{error}| = \\dfrac{h^2}{8} = \\dfrac{1}{8\\cdot4^2} = \\frac{1}{128}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: max error = h^2/8 = 1/(8 n^2) = 1/128."
+      }
+    },
+    "unlim-M07-q101": {
+      "conceptSummary": "Differentiating $xy = k$ gives $y + x\\frac{dy}{dx} = 0$, so the tangent slope is $-y/x$ and the normal slope is $x/y$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Tangent slope",
+          "bodyLatex": "$\\dfrac{dy}{dx} = -\\dfrac{y}{x} = -\\dfrac{3}{4}$ at the point."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Normal slope",
+          "bodyLatex": "Normal slope $= \\dfrac{x_0^2}{k} = \\dfrac{4}{3} = \\frac{4}{3}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: normal slope = x0^2/k = 4/3."
+      }
+    },
+    "unlim-M07-q102": {
+      "conceptSummary": "Differentiating $xy = k$ gives $y + x\\frac{dy}{dx} = 0$, so the tangent slope is $-y/x$ and the normal slope is $x/y$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Tangent slope",
+          "bodyLatex": "$\\dfrac{dy}{dx} = -\\dfrac{y}{x} = -\\dfrac{4}{1}$ at the point."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Normal slope",
+          "bodyLatex": "Normal slope $= \\dfrac{x_0^2}{k} = \\dfrac{1}{4} = \\frac{1}{4}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: normal slope = x0^2/k = 1/4."
+      }
+    },
+    "unlim-M07-q103": {
+      "conceptSummary": "Differentiating $xy = k$ gives $y + x\\frac{dy}{dx} = 0$, so the tangent slope is $-y/x$ and the normal slope is $x/y$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Tangent slope",
+          "bodyLatex": "$\\dfrac{dy}{dx} = -\\dfrac{y}{x} = -\\dfrac{3}{1}$ at the point."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Normal slope",
+          "bodyLatex": "Normal slope $= \\dfrac{x_0^2}{k} = \\dfrac{1}{3} = \\frac{1}{3}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: normal slope = x0^2/k = 1/3."
+      }
+    },
+    "unlim-M07-q104": {
+      "conceptSummary": "Differentiating $xy = k$ gives $y + x\\frac{dy}{dx} = 0$, so the tangent slope is $-y/x$ and the normal slope is $x/y$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Tangent slope",
+          "bodyLatex": "$\\dfrac{dy}{dx} = -\\dfrac{y}{x} = -\\dfrac{2}{9}$ at the point."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Normal slope",
+          "bodyLatex": "Normal slope $= \\dfrac{x_0^2}{k} = \\dfrac{9}{2} = \\frac{9}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: normal slope = x0^2/k = 9/2."
+      }
+    },
+    "unlim-M07-q105": {
+      "conceptSummary": "An upward parabola has no maximum; its minimum is $c - \\frac{b^2}{4a}$ at $x = -\\frac{b}{2a}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Vertex",
+          "bodyLatex": "$f'(x) = 4x - 4 = 0 \\Rightarrow x = 1$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Minimum value",
+          "bodyLatex": "$f_{\\min} = 9 - \\dfrac{16}{4\\cdot2} = 7$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: min value = c - b^2/(4a) = 7."
+      }
+    },
+    "unlim-M07-q106": {
+      "conceptSummary": "An upward parabola has no maximum; its minimum is $c - \\frac{b^2}{4a}$ at $x = -\\frac{b}{2a}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Vertex",
+          "bodyLatex": "$f'(x) = 6x - 6 = 0 \\Rightarrow x = 1$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Minimum value",
+          "bodyLatex": "$f_{\\min} = 7 - \\dfrac{36}{4\\cdot3} = 4$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: min value = c - b^2/(4a) = 4."
+      }
+    },
+    "unlim-M07-q107": {
+      "conceptSummary": "An upward parabola has no maximum; its minimum is $c - \\frac{b^2}{4a}$ at $x = -\\frac{b}{2a}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Vertex",
+          "bodyLatex": "$f'(x) = 2x - 12 = 0 \\Rightarrow x = 6$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Minimum value",
+          "bodyLatex": "$f_{\\min} = 7 - \\dfrac{144}{4\\cdot1} = -29$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: min value = c - b^2/(4a) = -29."
+      }
+    },
+    "unlim-M07-q108": {
+      "conceptSummary": "An upward parabola has no maximum; its minimum is $c - \\frac{b^2}{4a}$ at $x = -\\frac{b}{2a}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Vertex",
+          "bodyLatex": "$f'(x) = 2x - 6 = 0 \\Rightarrow x = 3$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Minimum value",
+          "bodyLatex": "$f_{\\min} = 5 - \\dfrac{36}{4\\cdot1} = -4$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: min value = c - b^2/(4a) = -4."
+      }
+    },
+    "unlim-M07-q109": {
+      "conceptSummary": "With $x^2 + y^2 = L^2$, differentiating gives $x\\frac{dx}{dt} + y\\frac{dy}{dt} = 0$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Differentiate the constraint",
+          "bodyLatex": "$3\\cdot3 + 6\\dfrac{dy}{dt} = 0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Rate of descent",
+          "bodyLatex": "$\\dfrac{dy}{dt} = -\\dfrac{3\\cdot3}{6} = - \\frac{3}{2}$ m/s (negative: descending)."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dy/dt = -(x/y)*v = -3/2."
+      }
+    },
+    "unlim-M07-q110": {
+      "conceptSummary": "With $x^2 + y^2 = L^2$, differentiating gives $x\\frac{dx}{dt} + y\\frac{dy}{dt} = 0$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Differentiate the constraint",
+          "bodyLatex": "$5\\cdot2 + 3\\dfrac{dy}{dt} = 0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Rate of descent",
+          "bodyLatex": "$\\dfrac{dy}{dt} = -\\dfrac{5\\cdot2}{3} = - \\frac{10}{3}$ m/s (negative: descending)."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dy/dt = -(x/y)*v = -10/3."
+      }
+    },
+    "unlim-M07-q111": {
+      "conceptSummary": "With $x^2 + y^2 = L^2$, differentiating gives $x\\frac{dx}{dt} + y\\frac{dy}{dt} = 0$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Differentiate the constraint",
+          "bodyLatex": "$5\\cdot1 + 4\\dfrac{dy}{dt} = 0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Rate of descent",
+          "bodyLatex": "$\\dfrac{dy}{dt} = -\\dfrac{5\\cdot1}{4} = - \\frac{5}{4}$ m/s (negative: descending)."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dy/dt = -(x/y)*v = -5/4."
+      }
+    },
+    "unlim-M07-q112": {
+      "conceptSummary": "With $x^2 + y^2 = L^2$, differentiating gives $x\\frac{dx}{dt} + y\\frac{dy}{dt} = 0$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Differentiate the constraint",
+          "bodyLatex": "$5\\cdot3 + 6\\dfrac{dy}{dt} = 0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Rate of descent",
+          "bodyLatex": "$\\dfrac{dy}{dt} = -\\dfrac{5\\cdot3}{6} = - \\frac{5}{2}$ m/s (negative: descending)."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dy/dt = -(x/y)*v = -5/2."
+      }
+    },
+    "unlim-M07-q113": {
+      "conceptSummary": "$V = \\frac{4}{3}\\pi r^3$ gives $\\frac{dV}{dt} = 4\\pi r^2\\frac{dr}{dt}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Differentiate",
+          "bodyLatex": "$4\\pi\\cdot16\\dfrac{dr}{dt} = 4\\pi\\cdot4$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Radius rate",
+          "bodyLatex": "$\\dfrac{dr}{dt} = \\dfrac{4}{16} = \\frac{1}{4}$ cm/s."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dr/dt = k/r^2 = 1/4."
+      }
+    },
+    "unlim-M07-q114": {
+      "conceptSummary": "$V = \\frac{4}{3}\\pi r^3$ gives $\\frac{dV}{dt} = 4\\pi r^2\\frac{dr}{dt}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Differentiate",
+          "bodyLatex": "$4\\pi\\cdot9\\dfrac{dr}{dt} = 4\\pi\\cdot4$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Radius rate",
+          "bodyLatex": "$\\dfrac{dr}{dt} = \\dfrac{4}{9} = \\frac{4}{9}$ cm/s."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dr/dt = k/r^2 = 4/9."
+      }
+    },
+    "unlim-M07-q115": {
+      "conceptSummary": "$V = \\frac{4}{3}\\pi r^3$ gives $\\frac{dV}{dt} = 4\\pi r^2\\frac{dr}{dt}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Differentiate",
+          "bodyLatex": "$4\\pi\\cdot4\\dfrac{dr}{dt} = 4\\pi\\cdot8$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Radius rate",
+          "bodyLatex": "$\\dfrac{dr}{dt} = \\dfrac{8}{4} = 2$ cm/s."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dr/dt = k/r^2 = 2."
+      }
+    },
+    "unlim-M07-q116": {
+      "conceptSummary": "$V = \\frac{4}{3}\\pi r^3$ gives $\\frac{dV}{dt} = 4\\pi r^2\\frac{dr}{dt}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Differentiate",
+          "bodyLatex": "$4\\pi\\cdot16\\dfrac{dr}{dt} = 4\\pi\\cdot2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Radius rate",
+          "bodyLatex": "$\\dfrac{dr}{dt} = \\dfrac{2}{16} = \\frac{1}{8}$ cm/s."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dr/dt = k/r^2 = 1/8."
+      }
+    },
+    "unlim-M07-q117": {
+      "conceptSummary": "$\\Delta y \\approx f'(x_0)\\Delta x$ with $f'(x) = 2ax + b$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Derivative at x0",
+          "bodyLatex": "$f'(1) = 2\\cdot2\\cdot1 + 1 = 5$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Approximate change",
+          "bodyLatex": "$\\Delta y \\approx 5\\cdot\\dfrac{1}{20} = \\frac{1}{4}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: Delta y = (2 a x0 + b)/n = 1/4."
+      }
+    },
+    "unlim-M07-q118": {
+      "conceptSummary": "$\\Delta y \\approx f'(x_0)\\Delta x$ with $f'(x) = 2ax + b$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Derivative at x0",
+          "bodyLatex": "$f'(3) = 2\\cdot2\\cdot3 + 3 = 15$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Approximate change",
+          "bodyLatex": "$\\Delta y \\approx 15\\cdot\\dfrac{1}{5} = 3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: Delta y = (2 a x0 + b)/n = 3."
+      }
+    },
+    "unlim-M07-q119": {
+      "conceptSummary": "$\\Delta y \\approx f'(x_0)\\Delta x$ with $f'(x) = 2ax + b$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Derivative at x0",
+          "bodyLatex": "$f'(1) = 2\\cdot1\\cdot1 + 3 = 5$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Approximate change",
+          "bodyLatex": "$\\Delta y \\approx 5\\cdot\\dfrac{1}{5} = 1$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: Delta y = (2 a x0 + b)/n = 1."
+      }
+    },
+    "unlim-M07-q120": {
+      "conceptSummary": "$\\Delta y \\approx f'(x_0)\\Delta x$ with $f'(x) = 2ax + b$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Derivative at x0",
+          "bodyLatex": "$f'(2) = 2\\cdot2\\cdot2 + 2 = 10$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Approximate change",
+          "bodyLatex": "$\\Delta y \\approx 10\\cdot\\dfrac{1}{10} = 1$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: Delta y = (2 a x0 + b)/n = 1."
+      }
+    },
+    "unlim-M07-q121": {
+      "conceptSummary": "The tangent is $y - y_0 = f'(x_0)(x - x_0)$; setting $y = 0$ gives $x = x_0 - \\frac{y_0}{f'(x_0)}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Point and slope",
+          "bodyLatex": "$y_0 = 2\\cdot4 + 3\\cdot2 = 14$, $f'(2) = 11$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "x-intercept",
+          "bodyLatex": "$x = 2 - \\dfrac{14}{11} = \\frac{14}{11}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: x_int = x0*(a x0+b)/(2 a x0+b) = 14/11."
+      }
+    },
+    "unlim-M07-q122": {
+      "conceptSummary": "The tangent is $y - y_0 = f'(x_0)(x - x_0)$; setting $y = 0$ gives $x = x_0 - \\frac{y_0}{f'(x_0)}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Point and slope",
+          "bodyLatex": "$y_0 = 1\\cdot9 + 1\\cdot3 = 12$, $f'(3) = 7$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "x-intercept",
+          "bodyLatex": "$x = 3 - \\dfrac{12}{7} = \\frac{12}{7}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: x_int = x0*(a x0+b)/(2 a x0+b) = 12/7."
+      }
+    },
+    "unlim-M07-q123": {
+      "conceptSummary": "The tangent is $y - y_0 = f'(x_0)(x - x_0)$; setting $y = 0$ gives $x = x_0 - \\frac{y_0}{f'(x_0)}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Point and slope",
+          "bodyLatex": "$y_0 = 3\\cdot4 + 3\\cdot2 = 18$, $f'(2) = 15$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "x-intercept",
+          "bodyLatex": "$x = 2 - \\dfrac{18}{15} = \\frac{6}{5}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: x_int = x0*(a x0+b)/(2 a x0+b) = 6/5."
+      }
+    },
+    "unlim-M07-q124": {
+      "conceptSummary": "The tangent is $y - y_0 = f'(x_0)(x - x_0)$; setting $y = 0$ gives $x = x_0 - \\frac{y_0}{f'(x_0)}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Point and slope",
+          "bodyLatex": "$y_0 = 1\\cdot4 + 3\\cdot2 = 10$, $f'(2) = 7$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "x-intercept",
+          "bodyLatex": "$x = 2 - \\dfrac{10}{7} = \\frac{10}{7}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: x_int = x0*(a x0+b)/(2 a x0+b) = 10/7."
+      }
+    },
+    "unlim-M07-q125": {
+      "conceptSummary": "The normal is $y - y_0 = -\\frac{1}{f'(x_0)}(x - x_0)$; setting $y = 0$ gives $x = x_0 + y_0 f'(x_0)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Point and slope",
+          "bodyLatex": "$y_0 = 3$, $f'(1) = 4$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "x-intercept",
+          "bodyLatex": "$x = 1 + 3\\cdot4 = 13$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: x_int = x0 + y0 f'(x0) = 13."
+      }
+    },
+    "unlim-M07-q126": {
+      "conceptSummary": "The normal is $y - y_0 = -\\frac{1}{f'(x_0)}(x - x_0)$; setting $y = 0$ gives $x = x_0 + y_0 f'(x_0)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Point and slope",
+          "bodyLatex": "$y_0 = 8$, $f'(2) = 6$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "x-intercept",
+          "bodyLatex": "$x = 2 + 8\\cdot6 = 50$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: x_int = x0 + y0 f'(x0) = 50."
+      }
+    },
+    "unlim-M07-q127": {
+      "conceptSummary": "The normal is $y - y_0 = -\\frac{1}{f'(x_0)}(x - x_0)$; setting $y = 0$ gives $x = x_0 + y_0 f'(x_0)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Point and slope",
+          "bodyLatex": "$y_0 = 5$, $f'(1) = 7$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "x-intercept",
+          "bodyLatex": "$x = 1 + 5\\cdot7 = 36$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: x_int = x0 + y0 f'(x0) = 36."
+      }
+    },
+    "unlim-M07-q128": {
+      "conceptSummary": "The normal is $y - y_0 = -\\frac{1}{f'(x_0)}(x - x_0)$; setting $y = 0$ gives $x = x_0 + y_0 f'(x_0)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Point and slope",
+          "bodyLatex": "$y_0 = 10$, $f'(2) = 7$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "x-intercept",
+          "bodyLatex": "$x = 2 + 10\\cdot7 = 72$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: x_int = x0 + y0 f'(x0) = 72."
+      }
+    },
+    "unlim-M07-q129": {
+      "conceptSummary": "Parallel tangents have equal slopes: $f'(x) = m$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Set slopes equal",
+          "bodyLatex": "$f'(x) = 2x + 3 = 7$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve",
+          "bodyLatex": "$x = \\dfrac{7 - 3}{2} = 2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: x = (m-b)/(2a) = 2."
+      }
+    },
+    "unlim-M07-q130": {
+      "conceptSummary": "Parallel tangents have equal slopes: $f'(x) = m$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Set slopes equal",
+          "bodyLatex": "$f'(x) = 2x + 2 = 8$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve",
+          "bodyLatex": "$x = \\dfrac{8 - 2}{2} = 3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: x = (m-b)/(2a) = 3."
+      }
+    },
+    "unlim-M07-q131": {
+      "conceptSummary": "Parallel tangents have equal slopes: $f'(x) = m$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Set slopes equal",
+          "bodyLatex": "$f'(x) = 4x + 3 = 13$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve",
+          "bodyLatex": "$x = \\dfrac{13 - 3}{4} = \\frac{5}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: x = (m-b)/(2a) = 5/2."
+      }
+    },
+    "unlim-M07-q132": {
+      "conceptSummary": "Parallel tangents have equal slopes: $f'(x) = m$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Set slopes equal",
+          "bodyLatex": "$f'(x) = 4x + 2 = 12$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve",
+          "bodyLatex": "$x = \\dfrac{12 - 2}{4} = \\frac{5}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: x = (m-b)/(2a) = 5/2."
+      }
+    },
+    "unlim-M07-q133": {
+      "conceptSummary": "The subtangent length is $\\left|\\dfrac{y_0}{f'(x_0)}\\right|$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Point and slope",
+          "bodyLatex": "$y_0 = 12$, $f'(3) = 7$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Subtangent",
+          "bodyLatex": "$\\left|\\dfrac{y_0}{f'(x_0)}\\right| = \\dfrac{12}{7} = \\frac{12}{7}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: subtangent = (a x0^2+b x0)/(2 a x0+b) = 12/7."
+      }
+    },
+    "unlim-M07-q134": {
+      "conceptSummary": "The subtangent length is $\\left|\\dfrac{y_0}{f'(x_0)}\\right|$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Point and slope",
+          "bodyLatex": "$y_0 = 33$, $f'(3) = 20$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Subtangent",
+          "bodyLatex": "$\\left|\\dfrac{y_0}{f'(x_0)}\\right| = \\dfrac{33}{20} = \\frac{33}{20}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: subtangent = (a x0^2+b x0)/(2 a x0+b) = 33/20."
+      }
+    },
+    "unlim-M07-q135": {
+      "conceptSummary": "The subtangent length is $\\left|\\dfrac{y_0}{f'(x_0)}\\right|$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Point and slope",
+          "bodyLatex": "$y_0 = 18$, $f'(3) = 9$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Subtangent",
+          "bodyLatex": "$\\left|\\dfrac{y_0}{f'(x_0)}\\right| = \\dfrac{18}{9} = 2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: subtangent = (a x0^2+b x0)/(2 a x0+b) = 2."
+      }
+    },
+    "unlim-M07-q136": {
+      "conceptSummary": "The subtangent length is $\\left|\\dfrac{y_0}{f'(x_0)}\\right|$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Point and slope",
+          "bodyLatex": "$y_0 = 27$, $f'(3) = 15$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Subtangent",
+          "bodyLatex": "$\\left|\\dfrac{y_0}{f'(x_0)}\\right| = \\dfrac{27}{15} = \\frac{9}{5}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: subtangent = (a x0^2+b x0)/(2 a x0+b) = 9/5."
+      }
+    },
+    "unlim-M07-q137": {
+      "conceptSummary": "The subnormal length is $|y_0 f'(x_0)|$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Point and slope",
+          "bodyLatex": "$y_0 = 3$, $f'(1) = 5$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Subnormal",
+          "bodyLatex": "$|y_0 f'(x_0)| = 3\\cdot5 = 15$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: subnormal = (a x0^2+b x0)(2 a x0+b) = 15."
+      }
+    },
+    "unlim-M07-q138": {
+      "conceptSummary": "The subnormal length is $|y_0 f'(x_0)|$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Point and slope",
+          "bodyLatex": "$y_0 = 8$, $f'(2) = 6$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Subnormal",
+          "bodyLatex": "$|y_0 f'(x_0)| = 8\\cdot6 = 48$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: subnormal = (a x0^2+b x0)(2 a x0+b) = 48."
+      }
+    },
+    "unlim-M07-q139": {
+      "conceptSummary": "The subnormal length is $|y_0 f'(x_0)|$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Point and slope",
+          "bodyLatex": "$y_0 = 6$, $f'(2) = 5$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Subnormal",
+          "bodyLatex": "$|y_0 f'(x_0)| = 6\\cdot5 = 30$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: subnormal = (a x0^2+b x0)(2 a x0+b) = 30."
+      }
+    },
+    "unlim-M07-q140": {
+      "conceptSummary": "The subnormal length is $|y_0 f'(x_0)|$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Point and slope",
+          "bodyLatex": "$y_0 = 12$, $f'(2) = 10$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Subnormal",
+          "bodyLatex": "$|y_0 f'(x_0)| = 12\\cdot10 = 120$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: subnormal = (a x0^2+b x0)(2 a x0+b) = 120."
+      }
+    },
+    "unlim-M07-q141": {
+      "conceptSummary": "$f'(x) = 3x^2 + 2px + q$; its roots are $\\frac{-p \\pm \\sqrt{p^2-3q}}{3}$ and $f$ increases outside them.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Critical points",
+          "bodyLatex": "$f'(x) = 3x^2 + 8x + 4 = 0 \\Rightarrow x = \\dfrac{-4 \\pm 2}{3}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Left critical point",
+          "bodyLatex": "$x = \\dfrac{-4 - 2}{3} = -2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: left critical point = (-p-sqrt(p^2-3q))/3 = -2."
+      }
+    },
+    "unlim-M07-q142": {
+      "conceptSummary": "$f'(x) = 3x^2 + 2px + q$; its roots are $\\frac{-p \\pm \\sqrt{p^2-3q}}{3}$ and $f$ increases outside them.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Critical points",
+          "bodyLatex": "$f'(x) = 3x^2 + 14x + 11 = 0 \\Rightarrow x = \\dfrac{-7 \\pm 4}{3}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Left critical point",
+          "bodyLatex": "$x = \\dfrac{-7 - 4}{3} = - \\frac{11}{3}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: left critical point = (-p-sqrt(p^2-3q))/3 = -11/3."
+      }
+    },
+    "unlim-M07-q143": {
+      "conceptSummary": "$f'(x) = 3x^2 + 2px + q$; its roots are $\\frac{-p \\pm \\sqrt{p^2-3q}}{3}$ and $f$ increases outside them.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Critical points",
+          "bodyLatex": "$f'(x) = 3x^2 + 14x + 15 = 0 \\Rightarrow x = \\dfrac{-7 \\pm 2}{3}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Left critical point",
+          "bodyLatex": "$x = \\dfrac{-7 - 2}{3} = -3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: left critical point = (-p-sqrt(p^2-3q))/3 = -3."
+      }
+    },
+    "unlim-M07-q144": {
+      "conceptSummary": "$f'(x) = 3x^2 + 2px + q$; its roots are $\\frac{-p \\pm \\sqrt{p^2-3q}}{3}$ and $f$ increases outside them.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Critical points",
+          "bodyLatex": "$f'(x) = 3x^2 + 10x + 7 = 0 \\Rightarrow x = \\dfrac{-5 \\pm 2}{3}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Left critical point",
+          "bodyLatex": "$x = \\dfrac{-5 - 2}{3} = - \\frac{7}{3}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: left critical point = (-p-sqrt(p^2-3q))/3 = -7/3."
+      }
+    },
+    "unlim-M07-q145": {
+      "conceptSummary": "The local maximum occurs at the left critical point $x_1 = \\frac{-p - \\sqrt{p^2-3q}}{3}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Critical point",
+          "bodyLatex": "$f'(x) = 3x^2 + 10x + 7 = 0 \\Rightarrow x_1 = \\dfrac{-5 - 2}{3} = - \\frac{7}{3}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Local maximum value",
+          "bodyLatex": "$f(x_1) = \\frac{5}{27}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: f(x1) = 5/27."
+      }
+    },
+    "unlim-M07-q146": {
+      "conceptSummary": "The local maximum occurs at the left critical point $x_1 = \\frac{-p - \\sqrt{p^2-3q}}{3}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Critical point",
+          "bodyLatex": "$f'(x) = 3x^2 + 8x + 4 = 0 \\Rightarrow x_1 = \\dfrac{-4 - 2}{3} = -2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Local maximum value",
+          "bodyLatex": "$f(x_1) = 2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: f(x1) = 2."
+      }
+    },
+    "unlim-M07-q147": {
+      "conceptSummary": "The local maximum occurs at the left critical point $x_1 = \\frac{-p - \\sqrt{p^2-3q}}{3}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Critical point",
+          "bodyLatex": "$f'(x) = 3x^2 + 14x + 8 = 0 \\Rightarrow x_1 = \\dfrac{-7 - 5}{3} = -4$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Local maximum value",
+          "bodyLatex": "$f(x_1) = 19$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: f(x1) = 19."
+      }
+    },
+    "unlim-M07-q148": {
+      "conceptSummary": "The local maximum occurs at the left critical point $x_1 = \\frac{-p - \\sqrt{p^2-3q}}{3}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Critical point",
+          "bodyLatex": "$f'(x) = 3x^2 + 10x + 7 = 0 \\Rightarrow x_1 = \\dfrac{-5 - 2}{3} = - \\frac{7}{3}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Local maximum value",
+          "bodyLatex": "$f(x_1) = \\frac{32}{27}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: f(x1) = 32/27."
+      }
+    },
+    "unlim-M07-q149": {
+      "conceptSummary": "The vertex $x^* = -\\frac{b}{2a}$ lies left of the interval, so $f$ is decreasing on it and the maximum is at the left endpoint.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Locate the vertex",
+          "bodyLatex": "$x^* = -\\dfrac{2}{2\\cdot-2} = \\frac{1}{2} < 3$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Maximum at endpoint",
+          "bodyLatex": "$f(3) = -2\\cdot9 + 2\\cdot3 + 15 = 3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: max = f(l) = 3."
+      }
+    },
+    "unlim-M07-q150": {
+      "conceptSummary": "The vertex $x^* = -\\frac{b}{2a}$ lies left of the interval, so $f$ is decreasing on it and the maximum is at the left endpoint.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Locate the vertex",
+          "bodyLatex": "$x^* = -\\dfrac{2}{2\\cdot-1} = 1 < 4$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Maximum at endpoint",
+          "bodyLatex": "$f(4) = -1\\cdot16 + 2\\cdot4 + 10 = 2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: max = f(l) = 2."
+      }
+    },
+    "unlim-M07-q151": {
+      "conceptSummary": "The vertex $x^* = -\\frac{b}{2a}$ lies left of the interval, so $f$ is decreasing on it and the maximum is at the left endpoint.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Locate the vertex",
+          "bodyLatex": "$x^* = -\\dfrac{2}{2\\cdot-2} = \\frac{1}{2} < 4$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Maximum at endpoint",
+          "bodyLatex": "$f(4) = -2\\cdot16 + 2\\cdot4 + 20 = -4$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: max = f(l) = -4."
+      }
+    },
+    "unlim-M07-q152": {
+      "conceptSummary": "The vertex $x^* = -\\frac{b}{2a}$ lies left of the interval, so $f$ is decreasing on it and the maximum is at the left endpoint.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Locate the vertex",
+          "bodyLatex": "$x^* = -\\dfrac{4}{2\\cdot-2} = 1 < 4$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Maximum at endpoint",
+          "bodyLatex": "$f(4) = -2\\cdot16 + 4\\cdot4 + 20 = 4$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: max = f(l) = 4."
+      }
+    },
+    "unlim-M07-q153": {
+      "conceptSummary": "Inflection points satisfy $f''(x) = 0$ with a sign change; $f''(x) = 6x + 2p$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Second derivative",
+          "bodyLatex": "$f''(x) = 6x + 18$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Inflection point",
+          "bodyLatex": "$6x + 18 = 0 \\Rightarrow x = -\\dfrac{p}{3} = -3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: inflection x = -p/3 = -3."
+      }
+    },
+    "unlim-M07-q154": {
+      "conceptSummary": "Inflection points satisfy $f''(x) = 0$ with a sign change; $f''(x) = 6x + 2p$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Second derivative",
+          "bodyLatex": "$f''(x) = 6x + 12$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Inflection point",
+          "bodyLatex": "$6x + 12 = 0 \\Rightarrow x = -\\dfrac{p}{3} = -2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: inflection x = -p/3 = -2."
+      }
+    },
+    "unlim-M07-q155": {
+      "conceptSummary": "Inflection points satisfy $f''(x) = 0$ with a sign change; $f''(x) = 6x + 2p$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Second derivative",
+          "bodyLatex": "$f''(x) = 6x + 18$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Inflection point",
+          "bodyLatex": "$6x + 18 = 0 \\Rightarrow x = -\\dfrac{p}{3} = -3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: inflection x = -p/3 = -3."
+      }
+    },
+    "unlim-M07-q156": {
+      "conceptSummary": "Inflection points satisfy $f''(x) = 0$ with a sign change; $f''(x) = 6x + 2p$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Second derivative",
+          "bodyLatex": "$f''(x) = 6x + 12$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Inflection point",
+          "bodyLatex": "$6x + 12 = 0 \\Rightarrow x = -\\dfrac{p}{3} = -2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: inflection x = -p/3 = -2."
+      }
+    },
+    "unlim-M07-q157": {
+      "conceptSummary": "With cut size $x$, $V = x(W-2x)^2$; $V' = 0$ gives $x = W/6$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Volume function",
+          "bodyLatex": "$V = x(12 - 2x)^2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Maximise",
+          "bodyLatex": "$V' = 0 \\Rightarrow x = \\dfrac{W}{6}$, $V_{\\max} = \\dfrac{2W^3}{27} = 128$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: Vmax = 2 W^3/27 = 128."
+      }
+    },
+    "unlim-M07-q158": {
+      "conceptSummary": "With cut size $x$, $V = x(W-2x)^2$; $V' = 0$ gives $x = W/6$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Volume function",
+          "bodyLatex": "$V = x(9 - 2x)^2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Maximise",
+          "bodyLatex": "$V' = 0 \\Rightarrow x = \\dfrac{W}{6}$, $V_{\\max} = \\dfrac{2W^3}{27} = 54$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: Vmax = 2 W^3/27 = 54."
+      }
+    },
+    "unlim-M07-q159": {
+      "conceptSummary": "With cut size $x$, $V = x(W-2x)^2$; $V' = 0$ gives $x = W/6$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Volume function",
+          "bodyLatex": "$V = x(15 - 2x)^2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Maximise",
+          "bodyLatex": "$V' = 0 \\Rightarrow x = \\dfrac{W}{6}$, $V_{\\max} = \\dfrac{2W^3}{27} = 250$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: Vmax = 2 W^3/27 = 250."
+      }
+    },
+    "unlim-M07-q160": {
+      "conceptSummary": "With cut size $x$, $V = x(W-2x)^2$; $V' = 0$ gives $x = W/6$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Volume function",
+          "bodyLatex": "$V = x(6 - 2x)^2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Maximise",
+          "bodyLatex": "$V' = 0 \\Rightarrow x = \\dfrac{W}{6}$, $V_{\\max} = \\dfrac{2W^3}{27} = 16$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: Vmax = 2 W^3/27 = 16."
+      }
+    },
+    "unlim-M07-q161": {
+      "conceptSummary": "If the two perpendicular sides have length $x$, the parallel side is $F - 2x$ and $A = x(F-2x)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Area function",
+          "bodyLatex": "$A = x(12 - 2x) = 12x - 2x^2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Maximise",
+          "bodyLatex": "$A' = 0 \\Rightarrow x = \\dfrac{F}{4}$, $A_{\\max} = \\dfrac{F^2}{8} = 18$ m$^2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: Amax = F^2/8 = 18."
+      }
+    },
+    "unlim-M07-q162": {
+      "conceptSummary": "If the two perpendicular sides have length $x$, the parallel side is $F - 2x$ and $A = x(F-2x)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Area function",
+          "bodyLatex": "$A = x(16 - 2x) = 16x - 2x^2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Maximise",
+          "bodyLatex": "$A' = 0 \\Rightarrow x = \\dfrac{F}{4}$, $A_{\\max} = \\dfrac{F^2}{8} = 32$ m$^2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: Amax = F^2/8 = 32."
+      }
+    },
+    "unlim-M07-q163": {
+      "conceptSummary": "If the two perpendicular sides have length $x$, the parallel side is $F - 2x$ and $A = x(F-2x)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Area function",
+          "bodyLatex": "$A = x(8 - 2x) = 8x - 2x^2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Maximise",
+          "bodyLatex": "$A' = 0 \\Rightarrow x = \\dfrac{F}{4}$, $A_{\\max} = \\dfrac{F^2}{8} = 8$ m$^2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: Amax = F^2/8 = 8."
+      }
+    },
+    "unlim-M07-q164": {
+      "conceptSummary": "If the two perpendicular sides have length $x$, the parallel side is $F - 2x$ and $A = x(F-2x)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Area function",
+          "bodyLatex": "$A = x(20 - 2x) = 20x - 2x^2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Maximise",
+          "bodyLatex": "$A' = 0 \\Rightarrow x = \\dfrac{F}{4}$, $A_{\\max} = \\dfrac{F^2}{8} = 50$ m$^2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: Amax = F^2/8 = 50."
+      }
+    },
+    "unlim-M07-q165": {
+      "conceptSummary": "Minimising $D^2 = x^2 + (x^2-k)^2$ gives $x^2 = k - \\frac{1}{2}$ and $D^2 = k - \\frac{1}{4}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Distance squared",
+          "bodyLatex": "$D^2 = x^2 + (x^2 - \\dfrac{37}{4})^2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Minimise",
+          "bodyLatex": "$\\dfrac{dD^2}{dx} = 0 \\Rightarrow x^2 = \\dfrac{37}{4} - \\dfrac{1}{2}$, $D^2 = \\dfrac{37}{4} - \\dfrac{1}{4} = 9$, so $D = 3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: min distance = sqrt(k-1/4) = 3."
+      }
+    },
+    "unlim-M07-q166": {
+      "conceptSummary": "Minimising $D^2 = x^2 + (x^2-k)^2$ gives $x^2 = k - \\frac{1}{2}$ and $D^2 = k - \\frac{1}{4}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Distance squared",
+          "bodyLatex": "$D^2 = x^2 + (x^2 - \\dfrac{5}{4})^2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Minimise",
+          "bodyLatex": "$\\dfrac{dD^2}{dx} = 0 \\Rightarrow x^2 = \\dfrac{5}{4} - \\dfrac{1}{2}$, $D^2 = \\dfrac{5}{4} - \\dfrac{1}{4} = 1$, so $D = 1$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: min distance = sqrt(k-1/4) = 1."
+      }
+    },
+    "unlim-M07-q167": {
+      "conceptSummary": "Minimising $D^2 = x^2 + (x^2-k)^2$ gives $x^2 = k - \\frac{1}{2}$ and $D^2 = k - \\frac{1}{4}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Distance squared",
+          "bodyLatex": "$D^2 = x^2 + (x^2 - \\dfrac{65}{4})^2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Minimise",
+          "bodyLatex": "$\\dfrac{dD^2}{dx} = 0 \\Rightarrow x^2 = \\dfrac{65}{4} - \\dfrac{1}{2}$, $D^2 = \\dfrac{65}{4} - \\dfrac{1}{4} = 16$, so $D = 4$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: min distance = sqrt(k-1/4) = 4."
+      }
+    },
+    "unlim-M07-q168": {
+      "conceptSummary": "Minimising $D^2 = x^2 + (x^2-k)^2$ gives $x^2 = k - \\frac{1}{2}$ and $D^2 = k - \\frac{1}{4}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Distance squared",
+          "bodyLatex": "$D^2 = x^2 + (x^2 - \\dfrac{17}{4})^2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Minimise",
+          "bodyLatex": "$\\dfrac{dD^2}{dx} = 0 \\Rightarrow x^2 = \\dfrac{17}{4} - \\dfrac{1}{2}$, $D^2 = \\dfrac{17}{4} - \\dfrac{1}{4} = 4$, so $D = 2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: min distance = sqrt(k-1/4) = 2."
+      }
+    },
+    "unlim-M07-q169": {
+      "conceptSummary": "With $V = \\pi r^2 h$, $S = \\pi r^2 + \\frac{2V}{r}$; $S' = 0$ gives $r^3 = \\frac{V}{\\pi}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Eliminate h",
+          "bodyLatex": "$S = \\pi r^2 + \\dfrac{2V}{r}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Minimise",
+          "bodyLatex": "$S' = 2\\pi r - \\dfrac{2V}{r^2} = 0 \\Rightarrow r^3 = \\dfrac{V}{\\pi} = 27$, $S_{\\min} = 3\\pi n^2 = 27 \\cdot \\pi$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: Smin = 3 pi n^2 = 27*pi."
+      }
+    },
+    "unlim-M07-q170": {
+      "conceptSummary": "With $V = \\pi r^2 h$, $S = \\pi r^2 + \\frac{2V}{r}$; $S' = 0$ gives $r^3 = \\frac{V}{\\pi}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Eliminate h",
+          "bodyLatex": "$S = \\pi r^2 + \\dfrac{2V}{r}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Minimise",
+          "bodyLatex": "$S' = 2\\pi r - \\dfrac{2V}{r^2} = 0 \\Rightarrow r^3 = \\dfrac{V}{\\pi} = 125$, $S_{\\min} = 3\\pi n^2 = 75 \\cdot \\pi$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: Smin = 3 pi n^2 = 75*pi."
+      }
+    },
+    "unlim-M07-q171": {
+      "conceptSummary": "With $V = \\pi r^2 h$, $S = \\pi r^2 + \\frac{2V}{r}$; $S' = 0$ gives $r^3 = \\frac{V}{\\pi}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Eliminate h",
+          "bodyLatex": "$S = \\pi r^2 + \\dfrac{2V}{r}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Minimise",
+          "bodyLatex": "$S' = 2\\pi r - \\dfrac{2V}{r^2} = 0 \\Rightarrow r^3 = \\dfrac{V}{\\pi} = 64$, $S_{\\min} = 3\\pi n^2 = 48 \\cdot \\pi$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: Smin = 3 pi n^2 = 48*pi."
+      }
+    },
+    "unlim-M07-q172": {
+      "conceptSummary": "With $V = \\pi r^2 h$, $S = \\pi r^2 + \\frac{2V}{r}$; $S' = 0$ gives $r^3 = \\frac{V}{\\pi}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Eliminate h",
+          "bodyLatex": "$S = \\pi r^2 + \\dfrac{2V}{r}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Minimise",
+          "bodyLatex": "$S' = 2\\pi r - \\dfrac{2V}{r^2} = 0 \\Rightarrow r^3 = \\dfrac{V}{\\pi} = 8$, $S_{\\min} = 3\\pi n^2 = 12 \\cdot \\pi$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: Smin = 3 pi n^2 = 12*pi."
+      }
+    },
+    "unlim-M07-q173": {
+      "conceptSummary": "The normal is $y - y_0 = -\\frac{1}{f'(x_0)}(x - x_0)$; at $x = 0$, $y = y_0 + \\frac{x_0}{f'(x_0)}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Point and slope",
+          "bodyLatex": "$y_0 = 3$, $f'(1) = 4$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "y-intercept",
+          "bodyLatex": "$y = 3 + \\dfrac{1}{4} = \\frac{13}{4}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: y_int = y0 + x0/f'(x0) = 13/4."
+      }
+    },
+    "unlim-M07-q174": {
+      "conceptSummary": "The normal is $y - y_0 = -\\frac{1}{f'(x_0)}(x - x_0)$; at $x = 0$, $y = y_0 + \\frac{x_0}{f'(x_0)}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Point and slope",
+          "bodyLatex": "$y_0 = 2$, $f'(1) = 3$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "y-intercept",
+          "bodyLatex": "$y = 2 + \\dfrac{1}{3} = \\frac{7}{3}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: y_int = y0 + x0/f'(x0) = 7/3."
+      }
+    },
+    "unlim-M07-q175": {
+      "conceptSummary": "The normal is $y - y_0 = -\\frac{1}{f'(x_0)}(x - x_0)$; at $x = 0$, $y = y_0 + \\frac{x_0}{f'(x_0)}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Point and slope",
+          "bodyLatex": "$y_0 = 8$, $f'(2) = 6$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "y-intercept",
+          "bodyLatex": "$y = 8 + \\dfrac{2}{6} = \\frac{25}{3}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: y_int = y0 + x0/f'(x0) = 25/3."
+      }
+    },
+    "unlim-M07-q176": {
+      "conceptSummary": "The normal is $y - y_0 = -\\frac{1}{f'(x_0)}(x - x_0)$; at $x = 0$, $y = y_0 + \\frac{x_0}{f'(x_0)}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Point and slope",
+          "bodyLatex": "$y_0 = 6$, $f'(2) = 5$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "y-intercept",
+          "bodyLatex": "$y = 6 + \\dfrac{2}{5} = \\frac{32}{5}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: y_int = y0 + x0/f'(x0) = 32/5."
+      }
+    },
+    "unlim-M07-q177": {
+      "conceptSummary": "The tangent is $y - y_0 = f'(x_0)(x - x_0)$; at $x = 0$, $y = y_0 - x_0 f'(x_0) = -a x_0^2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Point and slope",
+          "bodyLatex": "$y_0 = 18$, $f'(2) = 15$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "y-intercept",
+          "bodyLatex": "$y = 18 - 2\\cdot15 = -12$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: y_int = -a x0^2 = -12."
+      }
+    },
+    "unlim-M07-q178": {
+      "conceptSummary": "The tangent is $y - y_0 = f'(x_0)(x - x_0)$; at $x = 0$, $y = y_0 - x_0 f'(x_0) = -a x_0^2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Point and slope",
+          "bodyLatex": "$y_0 = 18$, $f'(3) = 9$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "y-intercept",
+          "bodyLatex": "$y = 18 - 3\\cdot9 = -9$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: y_int = -a x0^2 = -9."
+      }
+    },
+    "unlim-M07-q179": {
+      "conceptSummary": "The tangent is $y - y_0 = f'(x_0)(x - x_0)$; at $x = 0$, $y = y_0 - x_0 f'(x_0) = -a x_0^2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Point and slope",
+          "bodyLatex": "$y_0 = 27$, $f'(3) = 15$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "y-intercept",
+          "bodyLatex": "$y = 27 - 3\\cdot15 = -18$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: y_int = -a x0^2 = -18."
+      }
+    },
+    "unlim-M07-q180": {
+      "conceptSummary": "The tangent is $y - y_0 = f'(x_0)(x - x_0)$; at $x = 0$, $y = y_0 - x_0 f'(x_0) = -a x_0^2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Point and slope",
+          "bodyLatex": "$y_0 = 14$, $f'(2) = 13$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "y-intercept",
+          "bodyLatex": "$y = 14 - 2\\cdot13 = -12$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: y_int = -a x0^2 = -12."
+      }
+    },
+    "unlim-M07-q181": {
+      "conceptSummary": "Local extrema are the real roots of $f'(x) = 3x^2 + 2px + q$, governed by the discriminant $4p^2 - 12q = 4(p^2 - 3q)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Discriminant",
+          "bodyLatex": "$\\Delta = 4(25 - 3\\cdot10) = -20$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Count",
+          "bodyLatex": "$\\Delta < 0$, so $f'$ has no real roots and $f$ has 0 local extrema."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: extrema count = 0 (p^2-3q = -5)."
+      }
+    },
+    "unlim-M07-q182": {
+      "conceptSummary": "Local extrema are the real roots of $f'(x) = 3x^2 + 2px + q$, governed by the discriminant $4p^2 - 12q = 4(p^2 - 3q)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Discriminant",
+          "bodyLatex": "$\\Delta = 4(49 - 3\\cdot15) = 16$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Count",
+          "bodyLatex": "$\\Delta > 0$, so $f'$ has two real roots and $f$ has 2 local extrema."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: extrema count = 2 (p^2-3q = 4)."
+      }
+    },
+    "unlim-M07-q183": {
+      "conceptSummary": "Local extrema are the real roots of $f'(x) = 3x^2 + 2px + q$, governed by the discriminant $4p^2 - 12q = 4(p^2 - 3q)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Discriminant",
+          "bodyLatex": "$\\Delta = 4(25 - 3\\cdot7) = 16$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Count",
+          "bodyLatex": "$\\Delta > 0$, so $f'$ has two real roots and $f$ has 2 local extrema."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: extrema count = 2 (p^2-3q = 4)."
+      }
+    },
+    "unlim-M07-q184": {
+      "conceptSummary": "Local extrema are the real roots of $f'(x) = 3x^2 + 2px + q$, governed by the discriminant $4p^2 - 12q = 4(p^2 - 3q)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Discriminant",
+          "bodyLatex": "$\\Delta = 4(16 - 3\\cdot4) = 16$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Count",
+          "bodyLatex": "$\\Delta > 0$, so $f'$ has two real roots and $f$ has 2 local extrema."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: extrema count = 2 (p^2-3q = 4)."
       }
     }
   }

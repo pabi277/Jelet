@@ -2361,3 +2361,159 @@ with: **"Merge and next new chat prompt"** (`AGENTS.md` §5.5). Branch
 (`36` units `NOT STARTED`). As on PR #26 and PR #27, the phase-wide pre-merge
 pass remains scheduled for when the final Phase 20 unit is `DONE`; this PR ships
 the review-approved `M06` `DONE` state on explicit owner authorization.
+### Unit M07 — Application of Derivative (`Math-G`) — Steps 0–7 (`2026-12-07`)
+
+#### Step 0 — inventory and scope decision
+
+- **Baseline:** 4 legacy templates / 40 questions (`max_value`, `rate_of_change`,
+  `minimizer_x`, `normal_slope`). The first four draws of each template remain
+  byte-identical; legacy IDs `q005..q010`, `q015..q020`, `q025..q030`, and
+  `q035..q040` are retired and never reassigned.
+- **Sources surveyed:** `Math-G` Appendix-5 scope; all M07 material in the study
+  pack (`_data/units/M07.json`); all 13 mapped JELET 2022–2025 PYQs; JELET 2026
+  Set A (Q14, Q27, Q30); the available Drive windows for JELET legacy 2017–2021,
+  WBJEE official/solved 2015–2026, and JEE Main Vol. 1. Drive's text connector
+  exposed only head/tail windows for several long corpora, so the unretrieved
+  middle portions (legacy 2017–2020, portions of WBJEE/JEE Main, and WBJEE 2025)
+  are an explicit survey limitation rather than an assertion that no further M07
+  questions exist.
+- **Tier 1 (17 new templates):** direct parameterized analogues of JELET/WBJEE
+  types: parametric tangent slopes (polynomial/trigonometric), shadow and conical
+  related rates, closed-cylinder optimisation, cone/cylinder volume relation,
+  constrained-product and quadratic extrema, normal/hyperbola intersection and
+  slope, increasing intervals, derivative minimum/no-extrema criterion,
+  inverse-trig/log monotonicity, piecewise maximum, rectangle-in-triangle area,
+  interpolation error bound, and parabola minimum.
+- **Tier 2 (19 new templates):** direct `Math-G` / study-pack gaps: ladder and
+  sphere rates, differential approximation, tangent/normal intercepts and
+  parallelism, subtangent/subnormal, cubic intervals/extrema/count, endpoint
+  maximum, inflection, open-box/fence/minimum-distance/open-cylinder
+  optimisation, and tangent/normal y-intercepts.
+- **Tier 3 / excluded:** Cat-II symbolic statement bundles were represented by
+  independently verifiable single-correct quantitative analogues; Rolle/MVT and
+  foundational differentiation remain M06; partial derivatives remain M08;
+  integral/ODE material remains M09/M10; B.Sc.-only curvature, envelopes,
+  asymptotes, Taylor-remainder and heavy JEE-only multi-stage puzzles are outside
+  the owner-directed `jelet_focused_22_28` bar. No M07 `category=2` generator was
+  introduced because the current Cat-II verification grammar supports boolean
+  logic circuits, not arbitrary symbolic calculus statements.
+
+#### Steps 1–4 — implementation and exact-four bank
+
+| # | Template | Tier | IDs | Basis |
+|---:|:---------|:----:|:----|:------|
+| 1–4 | `max_value`, `rate_of_change`, `minimizer_x`, `normal_slope` | legacy | `q001..q004`, `q011..q014`, `q021..q024`, `q031..q034` | frozen baseline |
+| 5 | `tangent_slope_parametric` | T1 | `q041..q044` | JELET 2023 Q19 |
+| 6 | `tangent_slope_trig_param` | T1 | `q045..q048` | JELET 2023 Q20 |
+| 7 | `shadow_related_rate` | T1 | `q049..q052` | JELET 2022 Q21 |
+| 8 | `cone_wetted_rate` | T1 | `q053..q056` | JELET 2026 Q30 |
+| 9 | `cylinder_min_surface` | T1 | `q057..q060` | JELET 2026 Q14 |
+| 10 | `cone_cylinder_volume_ratio` | T1 | `q061..q064` | JELET 2025 Q26 |
+| 11 | `max_product_linear_constraint` | T1 | `q065..q068` | JELET 2024 Q19 |
+| 12 | `min_max_quadratic_relation` | T1 | `q069..q072` | JELET 2023 Q21 |
+| 13 | `normal_hyperbola_chord` | T1 | `q073..q076` | JELET 2024 Q9 |
+| 14 | `increasing_interval_log_quad` | T1 | `q077..q080` | JELET 2024 Q18 |
+| 15 | `cubic_derivative_min` | T1 | `q081..q084` | JELET 2024 Q37 |
+| 16 | `monotonicity_inverse_trig_log` | T1 | `q085..q088` | JELET 2025 Q25 |
+| 17 | `piecewise_max_value` | T1 | `q089..q092` | JELET 2025 Q35, Cat-II → value |
+| 18 | `rectangle_triangle_max_area` | T1 | `q093..q096` | JELET 2022 Q19 |
+| 19 | `interp_error_bound` | T1 | `q097..q100` | JELET legacy 2021 Q7 |
+| 20 | `normal_hyperbola_slope` | T1 | `q101..q104` | JELET 2023 Q37, Cat-II → slope |
+| 21 | `parabola_min_value` | T1 | `q105..q108` | WBJEE 2019 |
+| 22–29 | `ladder_sliding_rate`, `sphere_volume_rate`, `approx_delta_y`, `tangent_intercept_x`, `normal_intercept_x`, `tangent_parallel_line`, `subtangent_length`, `subnormal_length` | T2 | `q109..q140` | `Math-G` rates/tangent-normal/SF formulas |
+| 30–33 | `increasing_interval_cubic`, `local_max_min_values_cubic`, `global_max_endpoint`, `inflection_point_x` | T2 | `q141..q156` | monotonicity/extrema/concavity gaps |
+| 34–37 | `open_box_max_volume`, `fence_max_area`, `min_distance_point_curve`, `open_cylinder_min_surface` | T2 | `q157..q172` | canonical optimisation gaps |
+| 38–40 | `normal_line_y_intercept`, `tangent_line_y_intercept`, `cubic_extrema_count` | T2 | `q173..q184` | tangent/normal and cubic gaps |
+
+- **Files:** appended 36 classes and local helpers to `units/M07.py`; registered all
+  templates; added exact-four builder wiring; added 36 independent M07 `SPECS`;
+  added `test_m07_exactfour.py`; rebuilt the bank and companion solutions; updated
+  manifest/calibration/count assertions.
+- **Result:** 40 templates × exactly 4 = **160 questions** (`32` easy, `108`
+  medium, `20` hard; `0` Cat-II), `maxTwelfths = 1,920`; net repository change
+  **2,444 → 2,564 questions**. New IDs start at `q041` and end at `q184` while
+  preserving all 16 retained legacy payloads and seed traces.
+- **Diagnostics:** answer distribution `A:38, B:38, C:50, D:34` (new items
+  `A:33, B:34, C:46, D:31`); maximum retry offset `5`
+  (`interp_error_bound`, `q100`, seed `40305`); sampled M07 generator capacity
+  `609`; global `generator_capacity_total = 11,691` after Round-1 remediation.
+- **Defects caught before review:** completed missing registry imports and builder
+  wiring; repaired SPEC captures for normal/tangent coefficients and `\\dfrac`;
+  made cubic discriminant pools exact squares; rejected proportional parametric
+  coordinates (inactive `t_0`); expanded four three-value pools to satisfy the
+  four-distinct-stem rule; fixed doubled-sign solution LaTeX; added numeric `t_1`
+  to the normal/hyperbola stem; removed an answer leak from the cubic interval
+  stem; and corrected the quadratic-relation stem's accidental `bx/cx` literals.
+
+#### Step 5 — automated gate evidence
+
+- `verify_bank.py --all`: **2,564 questions, 0 failures**; M07 `160 questions ok`;
+  manifest, 42/42 unit coverage, and orphan-SVG checks pass.
+- `render_check.mjs`: **2,564 questions, 0 failures**.
+- `test_m07_exactfour.py`: **8/8 pass** (exact-four/IDs, 16 legacy SHA-256
+  payload pins and seed traces, deterministic rebuild, active parameters and
+  exact derivation, 36×12 stress/hygiene, originality guards, tier/year tags,
+  negative tamper checks). Prior M01–M06 discovery: **29/29 pass**.
+- `calibration_report.py --check`: in sync (`unlimited=2,564`,
+  `after_full=11,920`, `after_repo=2,964`, `all_ge_40=True`; regenerated after
+  Round-1 remediation with capacity `11,691`).
+- `verify_corpus.py`: **PASS** (400 PYQs, 109 SVGs, 42 units).
+- `verify_solutions_sympy.py`: **PASS** (400/400).
+- `check_tokens_and_links.mjs`: **PASS** (0 raw hex/root paths/broken links/
+  copyrighted files).
+- `bump_version.mjs --check`: **PASS**.
+- `node --test tests/*.test.mjs`: initial full run passed 269 and identified only
+  the two stale Phase-17 total assertions (`2,444`); both were updated to `2,564`.
+  The affected harness passed **40/40**, then the final full suite passed
+  **271/271** (`0` fail, `0` skipped).
+- `check_practice_matrix.mjs`: first randomized 200%-zoom twist draw exposed an
+  unrelated long-question overflow (`14/15`); immediate rerun sampled a different
+  question and passed the required **15/15**. No M07 bank/schema/browser errors.
+
+**Step 7 state:** implementation and gates are complete on branch
+`arena/1f13e7ca-jelet` from base `6ae839c1123329fdacab5a1df1e078f4117670c7`.
+M07 is **awaiting the mandatory independent Step 8 review** and is not marked DONE.
+
+#### Step 8 Round 1 — `CHANGES REQUIRED` and remediation (`2026-12-07`)
+
+- **Reviewer verdict on `6ae839c..2c644cb`: `CHANGES REQUIRED`** (`1 MAJOR`,
+  no blocker). Finding: `M07CubicExtremaCount` drew and displayed a random
+  constant term `r`, but the number of local extrema depends only on the
+  discriminant of `f'(x)` and therefore cannot depend on a vertical translation;
+  because the SPEC correctly extracted only `p,q`, the generic active-parameter
+  test could not see this unparsed cosmetic parameter.
+- **Remediation:** removed `r` from both the generator draw and emitted cubic,
+  leaving the stem as `f(x)=x^3+px^2+qx`; changed the `p` pool from `{2,4,5}` to
+  `{4,5,7}` so every emitted positive linear coefficient renders canonically
+  (no `1x`); rebuilt only M07's bank and solutions. Added
+  `test_cubic_extrema_count_has_no_inactive_constant_term` to pin all four stems
+  to the exact no-constant structure, preventing recurrence outside SPEC
+  extraction.
+- **Post-fix targeted evidence:** `test_m07_exactfour.py` now runs **9/9 PASS**;
+  deterministic rebuild, all 16 legacy SHA-256 pins, exact-four IDs/counts, and
+  all 36 new SPEC derivations remain green. Full affected gates are rerun below
+  before the remediation commit is submitted for Round 2 review.
+- **Post-remediation full gates:** `verify_bank.py --all` **2,564 / 0 failures**;
+  `render_check.mjs` **2,564 / 0 failures**; M07 regression **9/9**;
+  prior M01–M06 discovery **29/29**; calibration regenerated and `--check` green
+  (`M07 sampled capacity 609`, global `11,691`); Node **271/271**; corpus
+  **PASS**; official solutions SymPy **400/400 PASS**; tokens/links **PASS**;
+  version **PASS**; practice matrix **15/15**; `git diff --check` and Python
+  compilation **PASS**. M07 remains **AWAITING REVIEW** pending Round 2.
+
+#### Step 8 Round 2 and Step 9 — `APPROVE` / DONE (`2026-12-07`)
+
+- **Independent reviewer verdict on `6ae839c..cbe0586` (focused remediation
+  `2c644cb..cbe0586`): `APPROVE` — no findings.** The reviewer independently
+  confirmed that `r` is absent from both the draw and emitted cubic; `q181..q184`
+  use `f(x)=x^3+px^2+qx`; the adjusted pool yields valid zero/two-extrema cases;
+  the `p,q` SPEC re-derives each key; and the targeted no-constant regression
+  prevents recurrence. They independently ran M07 **9/9 PASS** and
+  `verify_bank.py --all` **2,564 / 0 failures**, including deterministic rebuild,
+  exact-four counts, and retained legacy SHA-256 pins.
+- **Step 9 closure:** M07 is **DONE (exact-four)** at approved code commit
+  `cbe0586962b8f947823e6f9969562ec8045228c9` (`40` templates / `160`
+  questions; `17` Tier-1 + `19` Tier-2 new templates; `maxTwelfths = 1,920`).
+  Phase 20 progress is now **7 / 42 units DONE**, **432 templates / 2,564
+  questions**. This docs-only closure does not authorize merging to `main`;
+  owner sign-off remains required by `AGENTS.md` §5.5.
