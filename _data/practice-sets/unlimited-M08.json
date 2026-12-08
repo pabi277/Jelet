@@ -9,10 +9,10 @@
   "unitIds": [
     "M08"
   ],
-  "questionCount": 40,
-  "maxTwelfths": 480,
-  "recommendedMinutes": 80,
-  "authoringNote": "Procedurally generated, 100% originally authored, SymPy-verified (40 questions).",
+  "questionCount": 88,
+  "maxTwelfths": 1056,
+  "recommendedMinutes": 176,
+  "authoringNote": "Procedurally generated, 100% originally authored, SymPy-verified (88 questions).",
   "questions": [
     {
       "id": "unlim-M08-q001",
@@ -207,296 +207,8 @@
       ]
     },
     {
-      "id": "unlim-M08-q005",
-      "qNumber": 5,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M08",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "Let $f(x,y)=x^{2} + 2 \\cdot x \\cdot y + y^{2}$. By Euler's theorem for this degree-2 homogeneous function, the value of $x\\dfrac{\\partial f}{\\partial x}+y\\dfrac{\\partial f}{\\partial y}$ at $(x,y)=(1,2)$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$9$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$18$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$0$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$27$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "B"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator euler_homogeneous (seed=12400)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "partial-differentiation",
-        "euler-theorem",
-        "homogeneous"
-      ]
-    },
-    {
-      "id": "unlim-M08-q006",
-      "qNumber": 6,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M08",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "Let $f(x,y)=x^{2} + x \\cdot y + y^{2}$. By Euler's theorem for this degree-2 homogeneous function, the value of $x\\dfrac{\\partial f}{\\partial x}+y\\dfrac{\\partial f}{\\partial y}$ at $(x,y)=(2,1)$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$21$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$14$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$0$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$7$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "B"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator euler_homogeneous (seed=12500)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "partial-differentiation",
-        "euler-theorem",
-        "homogeneous"
-      ]
-    },
-    {
-      "id": "unlim-M08-q007",
-      "qNumber": 7,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M08",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "Let $f(x,y)=x^{2} + 2 \\cdot x \\cdot y + y^{2}$. By Euler's theorem for this degree-2 homogeneous function, the value of $x\\dfrac{\\partial f}{\\partial x}+y\\dfrac{\\partial f}{\\partial y}$ at $(x,y)=(1,1)$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$8$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$12$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$4$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$0$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "A"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator euler_homogeneous (seed=12600)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "partial-differentiation",
-        "euler-theorem",
-        "homogeneous"
-      ]
-    },
-    {
-      "id": "unlim-M08-q008",
-      "qNumber": 8,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M08",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "Let $f(x,y)=x^{2} + 3 \\cdot x \\cdot y + y^{2}$. By Euler's theorem for this degree-2 homogeneous function, the value of $x\\dfrac{\\partial f}{\\partial x}+y\\dfrac{\\partial f}{\\partial y}$ at $(x,y)=(2,1)$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$0$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$22$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$33$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$11$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "B"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator euler_homogeneous (seed=12704)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "partial-differentiation",
-        "euler-theorem",
-        "homogeneous"
-      ]
-    },
-    {
-      "id": "unlim-M08-q009",
-      "qNumber": 9,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M08",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "Let $f(x,y)=x^{2} + 2 \\cdot x \\cdot y + y^{2}$. By Euler's theorem for this degree-2 homogeneous function, the value of $x\\dfrac{\\partial f}{\\partial x}+y\\dfrac{\\partial f}{\\partial y}$ at $(x,y)=(2,1)$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$27$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$9$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$18$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$0$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "C"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator euler_homogeneous (seed=12804)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "partial-differentiation",
-        "euler-theorem",
-        "homogeneous"
-      ]
-    },
-    {
-      "id": "unlim-M08-q010",
-      "qNumber": 10,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M08",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "Let $f(x,y)=x^{2} + 3 \\cdot x \\cdot y + y^{2}$. By Euler's theorem for this degree-2 homogeneous function, the value of $x\\dfrac{\\partial f}{\\partial x}+y\\dfrac{\\partial f}{\\partial y}$ at $(x,y)=(1,2)$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$33$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$22$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$11$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$0$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "B"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator euler_homogeneous (seed=12901)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "partial-differentiation",
-        "euler-theorem",
-        "homogeneous"
-      ]
-    },
-    {
       "id": "unlim-M08-q011",
-      "qNumber": 11,
+      "qNumber": 5,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M08",
@@ -543,7 +255,7 @@
     },
     {
       "id": "unlim-M08-q012",
-      "qNumber": 12,
+      "qNumber": 6,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M08",
@@ -590,7 +302,7 @@
     },
     {
       "id": "unlim-M08-q013",
-      "qNumber": 13,
+      "qNumber": 7,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M08",
@@ -637,7 +349,7 @@
     },
     {
       "id": "unlim-M08-q014",
-      "qNumber": 14,
+      "qNumber": 8,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M08",
@@ -683,290 +395,8 @@
       ]
     },
     {
-      "id": "unlim-M08-q015",
-      "qNumber": 15,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M08",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "For $f(x,y)=x^{3} \\cdot y^{2} + 4 \\cdot x \\cdot y + 3$, the value of $\\dfrac{\\partial f}{\\partial x}$ at $(3,2)$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$135$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$116$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$-116$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$62$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "B"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator first_partial (seed=13400)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "partial-differentiation",
-        "first-partial"
-      ]
-    },
-    {
-      "id": "unlim-M08-q016",
-      "qNumber": 16,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M08",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "For $f(x,y)=x^{3} \\cdot y^{2} + 4 \\cdot x \\cdot y + 3$, the value of $\\dfrac{\\partial f}{\\partial x}$ at $(1,3)$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$39$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$21$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$24$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$-39$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "A"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator first_partial (seed=13500)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "partial-differentiation",
-        "first-partial"
-      ]
-    },
-    {
-      "id": "unlim-M08-q017",
-      "qNumber": 17,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M08",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "For $f(x,y)=x^{3} \\cdot y^{2} + x \\cdot y + 1$, the value of $\\dfrac{\\partial f}{\\partial x}$ at $(2,4)$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$-196$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$52$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$137$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$196$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "D"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator first_partial (seed=13600)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "partial-differentiation",
-        "first-partial"
-      ]
-    },
-    {
-      "id": "unlim-M08-q018",
-      "qNumber": 18,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M08",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "For $f(x,y)=x^{3} \\cdot y^{2} + 3 \\cdot x \\cdot y + 3$, the value of $\\dfrac{\\partial f}{\\partial x}$ at $(1,3)$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$-36$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$21$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$18$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$36$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "D"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator first_partial (seed=13700)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "partial-differentiation",
-        "first-partial"
-      ]
-    },
-    {
-      "id": "unlim-M08-q019",
-      "qNumber": 19,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M08",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "For $f(x,y)=x^{3} \\cdot y^{2} + 3 \\cdot x \\cdot y + 2$, the value of $\\dfrac{\\partial f}{\\partial x}$ at $(3,4)$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$444$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$-444$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$120$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$470$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "A"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator first_partial (seed=13800)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "partial-differentiation",
-        "first-partial"
-      ]
-    },
-    {
-      "id": "unlim-M08-q020",
-      "qNumber": 20,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M08",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "For $f(x,y)=x^{3} \\cdot y^{2} + 4 \\cdot x \\cdot y + 2$, the value of $\\dfrac{\\partial f}{\\partial x}$ at $(3,2)$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$-116$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$134$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$116$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$62$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "C"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator first_partial (seed=13900)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "partial-differentiation",
-        "first-partial"
-      ]
-    },
-    {
       "id": "unlim-M08-q021",
-      "qNumber": 21,
+      "qNumber": 9,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M08",
@@ -1013,7 +443,7 @@
     },
     {
       "id": "unlim-M08-q022",
-      "qNumber": 22,
+      "qNumber": 10,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M08",
@@ -1060,7 +490,7 @@
     },
     {
       "id": "unlim-M08-q023",
-      "qNumber": 23,
+      "qNumber": 11,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M08",
@@ -1107,7 +537,7 @@
     },
     {
       "id": "unlim-M08-q024",
-      "qNumber": 24,
+      "qNumber": 12,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M08",
@@ -1153,290 +583,8 @@
       ]
     },
     {
-      "id": "unlim-M08-q025",
-      "qNumber": 25,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M08",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "Given $F(x,y)=x^{2} + 4 \\cdot x \\cdot y + y^{2} = k$ defines $y$ implicitly as a function of $x$, the value of $\\dfrac{dy}{dx}$ at $(2,3)$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$- \\frac{16}{7}$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$\\frac{8}{7}$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$- \\frac{8}{7}$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$- \\frac{4}{7}$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "C"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator implicit_diff (seed=14400)"
-      },
-      "difficulty": "hard",
-      "tags": [
-        "partial-differentiation",
-        "implicit-differentiation"
-      ]
-    },
-    {
-      "id": "unlim-M08-q026",
-      "qNumber": 26,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M08",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "Given $F(x,y)=x^{2} + 6 \\cdot x \\cdot y + y^{2} = k$ defines $y$ implicitly as a function of $x$, the value of $\\dfrac{dy}{dx}$ at $(1,1)$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$1$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$-2$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$- \\frac{1}{2}$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$-1$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "D"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator implicit_diff (seed=14500)"
-      },
-      "difficulty": "hard",
-      "tags": [
-        "partial-differentiation",
-        "implicit-differentiation"
-      ]
-    },
-    {
-      "id": "unlim-M08-q027",
-      "qNumber": 27,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M08",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "Given $F(x,y)=x^{2} + 8 \\cdot x \\cdot y + y^{2} = k$ defines $y$ implicitly as a function of $x$, the value of $\\dfrac{dy}{dx}$ at $(1,3)$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$\\frac{13}{7}$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$- \\frac{26}{7}$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$- \\frac{13}{7}$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$- \\frac{13}{14}$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "C"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator implicit_diff (seed=14600)"
-      },
-      "difficulty": "hard",
-      "tags": [
-        "partial-differentiation",
-        "implicit-differentiation"
-      ]
-    },
-    {
-      "id": "unlim-M08-q028",
-      "qNumber": 28,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M08",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "Given $F(x,y)=x^{2} + 4 \\cdot x \\cdot y + y^{2} = k$ defines $y$ implicitly as a function of $x$, the value of $\\dfrac{dy}{dx}$ at $(2,2)$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$1$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$- \\frac{1}{2}$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$-1$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$-2$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "C"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator implicit_diff (seed=14702)"
-      },
-      "difficulty": "hard",
-      "tags": [
-        "partial-differentiation",
-        "implicit-differentiation"
-      ]
-    },
-    {
-      "id": "unlim-M08-q029",
-      "qNumber": 29,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M08",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "Given $F(x,y)=x^{2} + 8 \\cdot x \\cdot y + y^{2} = k$ defines $y$ implicitly as a function of $x$, the value of $\\dfrac{dy}{dx}$ at $(2,2)$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$-1$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$-2$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$1$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$- \\frac{1}{2}$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "A"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator implicit_diff (seed=14800)"
-      },
-      "difficulty": "hard",
-      "tags": [
-        "partial-differentiation",
-        "implicit-differentiation"
-      ]
-    },
-    {
-      "id": "unlim-M08-q030",
-      "qNumber": 30,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M08",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "Given $F(x,y)=x^{2} + 8 \\cdot x \\cdot y + y^{2} = k$ defines $y$ implicitly as a function of $x$, the value of $\\dfrac{dy}{dx}$ at $(1,2)$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$- \\frac{3}{2}$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$-3$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$- \\frac{3}{4}$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$\\frac{3}{2}$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "A"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator implicit_diff (seed=14902)"
-      },
-      "difficulty": "hard",
-      "tags": [
-        "partial-differentiation",
-        "implicit-differentiation"
-      ]
-    },
-    {
       "id": "unlim-M08-q031",
-      "qNumber": 31,
+      "qNumber": 13,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M08",
@@ -1484,7 +632,7 @@
     },
     {
       "id": "unlim-M08-q032",
-      "qNumber": 32,
+      "qNumber": 14,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M08",
@@ -1532,7 +680,7 @@
     },
     {
       "id": "unlim-M08-q033",
-      "qNumber": 33,
+      "qNumber": 15,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M08",
@@ -1580,7 +728,7 @@
     },
     {
       "id": "unlim-M08-q034",
-      "qNumber": 34,
+      "qNumber": 16,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M08",
@@ -1627,35 +775,131 @@
       ]
     },
     {
-      "id": "unlim-M08-q035",
-      "qNumber": 35,
+      "id": "unlim-M08-q041",
+      "qNumber": 17,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M08",
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "For $z = xy$, the total differential $\\Delta z \\approx y\\,\\Delta x + x\\,\\Delta y$ with $x=30$, $y=5$, $\\Delta x=\\frac{1}{10}$, $\\Delta y=\\frac{1}{5}$ gives",
+      "stemLatex": "For $u = \\ln\\left(\\dfrac{x^{a} - y^{a}}{x^{b} - y^{b}}\\right)$ with $a = 4$, $b = 2$, the value of $x\\dfrac{\\partial u}{\\partial x} + y\\dfrac{\\partial u}{\\partial y}$ is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$\\frac{21}{2}$",
-          "figure": null
-        },
-        {
-          "id": "B",
           "latex": "$4$",
           "figure": null
         },
         {
+          "id": "B",
+          "latex": "$-2$",
+          "figure": null
+        },
+        {
           "id": "C",
-          "latex": "$\\frac{13}{2}$",
+          "latex": "$6$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$\\frac{1}{50}$",
+          "latex": "$2$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator wrapped_euler_log_degree (seed=16000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "partial-differentiation",
+        "euler",
+        "wrapped-function"
+      ]
+    },
+    {
+      "id": "unlim-M08-q042",
+      "qNumber": 18,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $u = \\ln\\left(\\dfrac{x^{a} - y^{a}}{x^{b} - y^{b}}\\right)$ with $a = 5$, $b = 2$, the value of $x\\dfrac{\\partial u}{\\partial x} + y\\dfrac{\\partial u}{\\partial y}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-3$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$7$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator wrapped_euler_log_degree (seed=16100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "partial-differentiation",
+        "euler",
+        "wrapped-function"
+      ]
+    },
+    {
+      "id": "unlim-M08-q043",
+      "qNumber": 19,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $u = \\ln\\left(\\dfrac{x^{a} - y^{a}}{x^{b} - y^{b}}\\right)$ with $a = 6$, $b = 2$, the value of $x\\dfrac{\\partial u}{\\partial x} + y\\dfrac{\\partial u}{\\partial y}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-4$",
           "figure": null
         }
       ],
@@ -1665,17 +909,785 @@
           "C"
         ],
         "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator total_differential (seed=15400)"
+        "sourceRef": "Unlimited generator wrapped_euler_log_degree (seed=16200)"
       },
       "difficulty": "medium",
       "tags": [
         "partial-differentiation",
-        "total-differential",
-        "error-propagation"
+        "euler",
+        "wrapped-function"
       ]
     },
     {
-      "id": "unlim-M08-q036",
+      "id": "unlim-M08-q044",
+      "qNumber": 20,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $u = \\ln\\left(\\dfrac{x^{a} - y^{a}}{x^{b} - y^{b}}\\right)$ with $a = 5$, $b = 3$, the value of $x\\dfrac{\\partial u}{\\partial x} + y\\dfrac{\\partial u}{\\partial y}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-2$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$8$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator wrapped_euler_log_degree (seed=16301)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "partial-differentiation",
+        "euler",
+        "wrapped-function"
+      ]
+    },
+    {
+      "id": "unlim-M08-q045",
+      "qNumber": 21,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $u = \\tan^{-1}\\left(x^{2} - 3\\cdot xy + y^{2}\\right)$, the value of $x\\dfrac{\\partial u}{\\partial x} + y\\dfrac{\\partial u}{\\partial y}$ at the point $(x_0, y_0) = (1, 4)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{18}{13}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$- \\frac{8}{13}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{13}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{5}{13}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator wrapped_euler_arctan_point (seed=17000)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "partial-differentiation",
+        "euler",
+        "wrapped-function"
+      ]
+    },
+    {
+      "id": "unlim-M08-q046",
+      "qNumber": 22,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $u = \\tan^{-1}\\left(x^{2} - 2\\cdot xy + y^{2}\\right)$, the value of $x\\dfrac{\\partial u}{\\partial x} + y\\dfrac{\\partial u}{\\partial y}$ at the point $(x_0, y_0) = (4, 1)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$- \\frac{32}{41}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{41}{9}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{9}{41}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{50}{41}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator wrapped_euler_arctan_point (seed=17100)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "partial-differentiation",
+        "euler",
+        "wrapped-function"
+      ]
+    },
+    {
+      "id": "unlim-M08-q047",
+      "qNumber": 23,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $u = \\tan^{-1}\\left(x^{2} - 3\\cdot xy + y^{2}\\right)$, the value of $x\\dfrac{\\partial u}{\\partial x} + y\\dfrac{\\partial u}{\\partial y}$ at the point $(x_0, y_0) = (3, 1)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$0$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-1$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$2$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator wrapped_euler_arctan_point (seed=17200)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "partial-differentiation",
+        "euler",
+        "wrapped-function"
+      ]
+    },
+    {
+      "id": "unlim-M08-q048",
+      "qNumber": 24,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $u = \\tan^{-1}\\left(x^{2} - 3\\cdot xy + y^{2}\\right)$, the value of $x\\dfrac{\\partial u}{\\partial x} + y\\dfrac{\\partial u}{\\partial y}$ at the point $(x_0, y_0) = (4, 1)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$- \\frac{8}{13}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{18}{13}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{5}{13}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{13}{5}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator wrapped_euler_arctan_point (seed=17300)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "partial-differentiation",
+        "euler",
+        "wrapped-function"
+      ]
+    },
+    {
+      "id": "unlim-M08-q049",
+      "qNumber": 25,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $u = \\sin^{-1}\\left(\\dfrac{5x + 12y}{169}\\right)$, the value of $x\\dfrac{\\partial u}{\\partial x} + y\\dfrac{\\partial u}{\\partial y}$ at the point $(x_0, y_0) = (1, 5)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{17}{12}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{12}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$- \\frac{7}{12}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{5}{12}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator wrapped_euler_arcsin_point (seed=18000)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "partial-differentiation",
+        "euler",
+        "wrapped-function"
+      ]
+    },
+    {
+      "id": "unlim-M08-q050",
+      "qNumber": 26,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $u = \\sin^{-1}\\left(\\dfrac{5x + 12y}{169}\\right)$, the value of $x\\dfrac{\\partial u}{\\partial x} + y\\dfrac{\\partial u}{\\partial y}$ at the point $(x_0, y_0) = (12, 8)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{5}{12}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{12}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{17}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{7}{5}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator wrapped_euler_arcsin_point (seed=18100)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "partial-differentiation",
+        "euler",
+        "wrapped-function"
+      ]
+    },
+    {
+      "id": "unlim-M08-q051",
+      "qNumber": 27,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $u = \\sin^{-1}\\left(\\dfrac{5x + 12y}{169}\\right)$, the value of $x\\dfrac{\\partial u}{\\partial x} + y\\dfrac{\\partial u}{\\partial y}$ at the point $(x_0, y_0) = (12, 5)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{119}{120}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{119}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{120}{119}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{239}{119}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator wrapped_euler_arcsin_point (seed=18200)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "partial-differentiation",
+        "euler",
+        "wrapped-function"
+      ]
+    },
+    {
+      "id": "unlim-M08-q052",
+      "qNumber": 28,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $u = \\sin^{-1}\\left(\\dfrac{3x + 4y}{25}\\right)$, the value of $x\\dfrac{\\partial u}{\\partial x} + y\\dfrac{\\partial u}{\\partial y}$ at the point $(x_0, y_0) = (1, 1)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{31}{24}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{24}{7}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{7}{24}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$- \\frac{17}{24}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator wrapped_euler_arcsin_point (seed=18300)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "partial-differentiation",
+        "euler",
+        "wrapped-function"
+      ]
+    },
+    {
+      "id": "unlim-M08-q053",
+      "qNumber": 29,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $u = \\sin^{-1}\\left(\\dfrac{7x + 24y}{625}\\right)$, the value of $x^{2}\\dfrac{\\partial^{2}u}{\\partial x^{2}} + 2xy\\dfrac{\\partial^{2}u}{\\partial x\\partial y} + y^{2}\\dfrac{\\partial^{2}u}{\\partial y^{2}}$ at the point $(x_0, y_0) = (72, 4)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{14167}{343}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$- \\frac{13824}{343}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{13481}{343}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{13824}{343}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator second_order_euler_wrap (seed=19000)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "partial-differentiation",
+        "euler",
+        "second-order"
+      ]
+    },
+    {
+      "id": "unlim-M08-q054",
+      "qNumber": 30,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $u = \\sin^{-1}\\left(\\dfrac{7x + 24y}{625}\\right)$, the value of $x^{2}\\dfrac{\\partial^{2}u}{\\partial x^{2}} + 2xy\\dfrac{\\partial^{2}u}{\\partial x\\partial y} + y^{2}\\dfrac{\\partial^{2}u}{\\partial y^{2}}$ at the point $(x_0, y_0) = (9, 13)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$- \\frac{37}{64}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$- \\frac{27}{64}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{91}{64}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{27}{64}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator second_order_euler_wrap (seed=19100)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "partial-differentiation",
+        "euler",
+        "second-order"
+      ]
+    },
+    {
+      "id": "unlim-M08-q055",
+      "qNumber": 31,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $u = \\sin^{-1}\\left(\\dfrac{7x + 24y}{625}\\right)$, the value of $x^{2}\\dfrac{\\partial^{2}u}{\\partial x^{2}} + 2xy\\dfrac{\\partial^{2}u}{\\partial x\\partial y} + y^{2}\\dfrac{\\partial^{2}u}{\\partial y^{2}}$ at the point $(x_0, y_0) = (44, 8)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{64}{27}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{91}{27}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{37}{27}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$- \\frac{64}{27}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator second_order_euler_wrap (seed=19200)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "partial-differentiation",
+        "euler",
+        "second-order"
+      ]
+    },
+    {
+      "id": "unlim-M08-q056",
+      "qNumber": 32,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $u = \\sin^{-1}\\left(\\dfrac{8x + 15y}{289}\\right)$, the value of $x^{2}\\dfrac{\\partial^{2}u}{\\partial x^{2}} + 2xy\\dfrac{\\partial^{2}u}{\\partial x\\partial y} + y^{2}\\dfrac{\\partial^{2}u}{\\partial y^{2}}$ at the point $(x_0, y_0) = (30, 1)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$- \\frac{3375}{512}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{2863}{512}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{3375}{512}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{3887}{512}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator second_order_euler_wrap (seed=19300)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "partial-differentiation",
+        "euler",
+        "second-order"
+      ]
+    },
+    {
+      "id": "unlim-M08-q057",
+      "qNumber": 33,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $\\theta(r,t) = t^{n}e^{-r^{2}/(4t)}$ the identity $\\dfrac{1}{r^{5}}\\dfrac{\\partial}{\\partial r}\\left(r^{5}\\dfrac{\\partial \\theta}{\\partial r}\\right) = \\dfrac{\\partial \\theta}{\\partial t}$ holds for every $r > 0$, $t > 0$. The value of $n$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-3$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-4$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-2$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator pde_exponent_match (seed=20000)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "partial-differentiation",
+        "pde",
+        "exponent"
+      ]
+    },
+    {
+      "id": "unlim-M08-q058",
+      "qNumber": 34,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $\\theta(r,t) = t^{n}e^{-r^{2}/(4t)}$ the identity $\\dfrac{1}{r^{2}}\\dfrac{\\partial}{\\partial r}\\left(r^{2}\\dfrac{\\partial \\theta}{\\partial r}\\right) = \\dfrac{\\partial \\theta}{\\partial t}$ holds for every $r > 0$, $t > 0$. The value of $n$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$- \\frac{3}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$- \\frac{5}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{3}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$- \\frac{1}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator pde_exponent_match (seed=20100)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "partial-differentiation",
+        "pde",
+        "exponent"
+      ]
+    },
+    {
+      "id": "unlim-M08-q059",
+      "qNumber": 35,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $\\theta(r,t) = t^{n}e^{-r^{2}/(4t)}$ the identity $\\dfrac{1}{r^{4}}\\dfrac{\\partial}{\\partial r}\\left(r^{4}\\dfrac{\\partial \\theta}{\\partial r}\\right) = \\dfrac{\\partial \\theta}{\\partial t}$ holds for every $r > 0$, $t > 0$. The value of $n$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{5}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$- \\frac{5}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$- \\frac{7}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$- \\frac{3}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator pde_exponent_match (seed=20202)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "partial-differentiation",
+        "pde",
+        "exponent"
+      ]
+    },
+    {
+      "id": "unlim-M08-q060",
       "qNumber": 36,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
@@ -1683,22 +1695,166 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "For $z = xy$, the total differential $\\Delta z \\approx y\\,\\Delta x + x\\,\\Delta y$ with $x=20$, $y=5$, $\\Delta x=\\frac{1}{10}$, $\\Delta y=\\frac{1}{5}$ gives",
+      "stemLatex": "For $\\theta(r,t) = t^{n}e^{-r^{2}/(4t)}$ the identity $\\dfrac{1}{r^{3}}\\dfrac{\\partial}{\\partial r}\\left(r^{3}\\dfrac{\\partial \\theta}{\\partial r}\\right) = \\dfrac{\\partial \\theta}{\\partial t}$ holds for every $r > 0$, $t > 0$. The value of $n$ is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$\\frac{9}{2}$",
+          "latex": "$-3$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$\\frac{15}{2}$",
+          "latex": "$2$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$\\frac{1}{50}$",
+          "latex": "$-1$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-2$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator pde_exponent_match (seed=20300)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "partial-differentiation",
+        "pde",
+        "exponent"
+      ]
+    },
+    {
+      "id": "unlim-M08-q061",
+      "qNumber": 37,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $u = \\alpha x + \\beta y + f(ay - bx)$ with $\\alpha = 1$, $\\beta = 3$, $a = 1$, $b = 1$, then $\\dfrac{\\partial u}{\\partial x} + \\dfrac{\\partial u}{\\partial y}$ equals",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$5$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator directional_cancellation (seed=21000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "partial-differentiation",
+        "directional",
+        "characteristic"
+      ]
+    },
+    {
+      "id": "unlim-M08-q062",
+      "qNumber": 38,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $u = \\alpha x + \\beta y + f(ay - bx)$ with $\\alpha = 3$, $\\beta = 1$, $a = 1$, $b = 2$, then $\\dfrac{\\partial u}{\\partial x} + 2\\dfrac{\\partial u}{\\partial y}$ equals",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator directional_cancellation (seed=21100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "partial-differentiation",
+        "directional",
+        "characteristic"
+      ]
+    },
+    {
+      "id": "unlim-M08-q063",
+      "qNumber": 39,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $u = \\alpha x + \\beta y + f(ay - bx)$ with $\\alpha = 3$, $\\beta = 1$, $a = 2$, $b = 1$, then $2\\dfrac{\\partial u}{\\partial x} + \\dfrac{\\partial u}{\\partial y}$ equals",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$7$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$8$",
           "figure": null
         },
         {
@@ -1710,43 +1866,43 @@
       "key": {
         "status": "active",
         "correct": [
-          "A"
+          "B"
         ],
         "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator total_differential (seed=15500)"
+        "sourceRef": "Unlimited generator directional_cancellation (seed=21200)"
       },
       "difficulty": "medium",
       "tags": [
         "partial-differentiation",
-        "total-differential",
-        "error-propagation"
+        "directional",
+        "characteristic"
       ]
     },
     {
-      "id": "unlim-M08-q037",
-      "qNumber": 37,
+      "id": "unlim-M08-q064",
+      "qNumber": 40,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M08",
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "For $z = xy$, the total differential $\\Delta z \\approx y\\,\\Delta x + x\\,\\Delta y$ with $x=20$, $y=4$, $\\Delta x=\\frac{1}{20}$, $\\Delta y=\\frac{1}{5}$ gives",
+      "stemLatex": "If $u = \\alpha x + \\beta y + f(ay - bx)$ with $\\alpha = 2$, $\\beta = 2$, $a = 1$, $b = 3$, then $\\dfrac{\\partial u}{\\partial x} + 3\\dfrac{\\partial u}{\\partial y}$ equals",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$\\frac{21}{5}$",
+          "latex": "$8$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$\\frac{1}{100}$",
+          "latex": "$2$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$\\frac{9}{5}$",
+          "latex": "$9$",
           "figure": null
         },
         {
@@ -1761,45 +1917,93 @@
           "A"
         ],
         "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator total_differential (seed=15600)"
+        "sourceRef": "Unlimited generator directional_cancellation (seed=21300)"
       },
       "difficulty": "medium",
       "tags": [
         "partial-differentiation",
-        "total-differential",
-        "error-propagation"
+        "directional",
+        "characteristic"
       ]
     },
     {
-      "id": "unlim-M08-q038",
-      "qNumber": 38,
+      "id": "unlim-M08-q065",
+      "qNumber": 41,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M08",
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "For $z = xy$, the total differential $\\Delta z \\approx y\\,\\Delta x + x\\,\\Delta y$ with $x=20$, $y=6$, $\\Delta x=\\frac{1}{10}$, $\\Delta y=\\frac{1}{5}$ gives",
+      "stemLatex": "If $f(x,y) = \\dfrac{a x^{2}}{y} + \\dfrac{b y^{2}}{x}$ satisfies $\\dfrac{\\partial f}{\\partial x} = \\dfrac{\\partial f}{\\partial y}$ at the point $(x_0, y_0) = (3, 4)$, the value of $\\dfrac{a}{b}$ is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$\\frac{39}{5}$",
+          "latex": "$\\frac{937}{297}$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$\\frac{1}{50}$",
+          "latex": "$\\frac{343}{297}$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$\\frac{23}{5}$",
+          "latex": "$\\frac{297}{640}$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$\\frac{16}{5}$",
+          "latex": "$\\frac{640}{297}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator equality_of_partials (seed=22000)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "partial-differentiation",
+        "equality",
+        "parameters"
+      ]
+    },
+    {
+      "id": "unlim-M08-q066",
+      "qNumber": 42,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $f(x,y) = \\dfrac{a x^{2}}{y} + \\dfrac{b y^{2}}{x}$ satisfies $\\dfrac{\\partial f}{\\partial x} = \\dfrac{\\partial f}{\\partial y}$ at the point $(x_0, y_0) = (4, 4)$, the value of $\\dfrac{a}{b}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$0$",
           "figure": null
         }
       ],
@@ -1809,45 +2013,45 @@
           "C"
         ],
         "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator total_differential (seed=15702)"
+        "sourceRef": "Unlimited generator equality_of_partials (seed=22100)"
       },
-      "difficulty": "medium",
+      "difficulty": "hard",
       "tags": [
         "partial-differentiation",
-        "total-differential",
-        "error-propagation"
+        "equality",
+        "parameters"
       ]
     },
     {
-      "id": "unlim-M08-q039",
-      "qNumber": 39,
+      "id": "unlim-M08-q067",
+      "qNumber": 43,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M08",
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "For $z = xy$, the total differential $\\Delta z \\approx y\\,\\Delta x + x\\,\\Delta y$ with $x=30$, $y=4$, $\\Delta x=\\frac{1}{20}$, $\\Delta y=\\frac{1}{5}$ gives",
+      "stemLatex": "If $f(x,y) = \\dfrac{a x^{2}}{y} + \\dfrac{b y^{2}}{x}$ satisfies $\\dfrac{\\partial f}{\\partial x} = \\dfrac{\\partial f}{\\partial y}$ at the point $(x_0, y_0) = (3, 3)$, the value of $\\dfrac{a}{b}$ is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$\\frac{31}{5}$",
+          "latex": "$1$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$\\frac{23}{10}$",
+          "latex": "$3$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$\\frac{1}{100}$",
+          "latex": "$2$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$\\frac{17}{2}$",
+          "latex": "$0$",
           "figure": null
         }
       ],
@@ -1857,45 +2061,525 @@
           "A"
         ],
         "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator total_differential (seed=15802)"
+        "sourceRef": "Unlimited generator equality_of_partials (seed=22201)"
       },
-      "difficulty": "medium",
+      "difficulty": "hard",
       "tags": [
         "partial-differentiation",
-        "total-differential",
-        "error-propagation"
+        "equality",
+        "parameters"
       ]
     },
     {
-      "id": "unlim-M08-q040",
-      "qNumber": 40,
+      "id": "unlim-M08-q068",
+      "qNumber": 44,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M08",
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "For $z = xy$, the total differential $\\Delta z \\approx y\\,\\Delta x + x\\,\\Delta y$ with $x=10$, $y=6$, $\\Delta x=\\frac{1}{10}$, $\\Delta y=\\frac{1}{5}$ gives",
+      "stemLatex": "If $f(x,y) = \\dfrac{a x^{2}}{y} + \\dfrac{b y^{2}}{x}$ satisfies $\\dfrac{\\partial f}{\\partial x} = \\dfrac{\\partial f}{\\partial y}$ at the point $(x_0, y_0) = (4, 3)$, the value of $\\dfrac{a}{b}$ is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$\\frac{13}{5}$",
+          "latex": "$\\frac{937}{640}$",
           "figure": null
         },
         {
           "id": "B",
+          "latex": "$- \\frac{343}{640}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{297}{640}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{640}{297}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator equality_of_partials (seed=22300)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "partial-differentiation",
+        "equality",
+        "parameters"
+      ]
+    },
+    {
+      "id": "unlim-M08-q069",
+      "qNumber": 45,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $u = \\ln\\left((x+y)(y+z)(z+x)\\right)$, the value of $\\dfrac{\\partial u}{\\partial x} + \\dfrac{\\partial u}{\\partial y} + \\dfrac{\\partial u}{\\partial z}$ at the point $(x, y, z) = (1, 2, 4)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$- \\frac{7}{5}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{2}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{7}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{12}{5}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator three_var_log_partial_sum (seed=23000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "partial-differentiation",
+        "logarithmic",
+        "three-variable"
+      ]
+    },
+    {
+      "id": "unlim-M08-q070",
+      "qNumber": 46,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $u = \\ln\\left((x+y)(y+z)(z+x)\\right)$, the value of $\\dfrac{\\partial u}{\\partial x} + \\dfrac{\\partial u}{\\partial y} + \\dfrac{\\partial u}{\\partial z}$ at the point $(x, y, z) = (1, 1, 2)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{7}{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{10}{3}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$- \\frac{7}{3}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{4}{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator three_var_log_partial_sum (seed=23100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "partial-differentiation",
+        "logarithmic",
+        "three-variable"
+      ]
+    },
+    {
+      "id": "unlim-M08-q071",
+      "qNumber": 47,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $u = \\ln\\left((x+y)(y+z)(z+x)\\right)$, the value of $\\dfrac{\\partial u}{\\partial x} + \\dfrac{\\partial u}{\\partial y} + \\dfrac{\\partial u}{\\partial z}$ at the point $(x, y, z) = (1, 3, 4)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$- \\frac{83}{70}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{83}{70}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{153}{70}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{13}{70}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator three_var_log_partial_sum (seed=23200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "partial-differentiation",
+        "logarithmic",
+        "three-variable"
+      ]
+    },
+    {
+      "id": "unlim-M08-q072",
+      "qNumber": 48,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $u = \\ln\\left((x+y)(y+z)(z+x)\\right)$, the value of $\\dfrac{\\partial u}{\\partial x} + \\dfrac{\\partial u}{\\partial y} + \\dfrac{\\partial u}{\\partial z}$ at the point $(x, y, z) = (1, 1, 3)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-2$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator three_var_log_partial_sum (seed=23300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "partial-differentiation",
+        "logarithmic",
+        "three-variable"
+      ]
+    },
+    {
+      "id": "unlim-M08-q073",
+      "qNumber": 49,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Let $f(x,y) = \\begin{cases} \\dfrac{x(ax^{2} + y^{2})}{cx^{2} + y^{2}}, & (x,y) \\neq (0,0) \\\\ 0, & (x,y) = (0,0) \\end{cases}$ with $a = 2$, $c = 2$. The value of $\\dfrac{\\partial f}{\\partial x}$ at $(0,0)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$0$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$1$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator piecewise_partial_origin (seed=24000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "partial-differentiation",
+        "piecewise",
+        "definition"
+      ]
+    },
+    {
+      "id": "unlim-M08-q074",
+      "qNumber": 50,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Let $f(x,y) = \\begin{cases} \\dfrac{x(ax^{2} + y^{2})}{cx^{2} + y^{2}}, & (x,y) \\neq (0,0) \\\\ 0, & (x,y) = (0,0) \\end{cases}$ with $a = 3$, $c = 2$. The value of $\\dfrac{\\partial f}{\\partial x}$ at $(0,0)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{3}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$0$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{5}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{2}{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator piecewise_partial_origin (seed=24100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "partial-differentiation",
+        "piecewise",
+        "definition"
+      ]
+    },
+    {
+      "id": "unlim-M08-q075",
+      "qNumber": 51,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Let $f(x,y) = \\begin{cases} \\dfrac{x(ax^{2} + y^{2})}{cx^{2} + y^{2}}, & (x,y) \\neq (0,0) \\\\ 0, & (x,y) = (0,0) \\end{cases}$ with $a = 2$, $c = 1$. The value of $\\dfrac{\\partial f}{\\partial x}$ at $(0,0)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$0$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$3$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator piecewise_partial_origin (seed=24200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "partial-differentiation",
+        "piecewise",
+        "definition"
+      ]
+    },
+    {
+      "id": "unlim-M08-q076",
+      "qNumber": 52,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Let $f(x,y) = \\begin{cases} \\dfrac{x(ax^{2} + y^{2})}{cx^{2} + y^{2}}, & (x,y) \\neq (0,0) \\\\ 0, & (x,y) = (0,0) \\end{cases}$ with $a = 3$, $c = 1$. The value of $\\dfrac{\\partial f}{\\partial x}$ at $(0,0)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$0$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator piecewise_partial_origin (seed=24300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "partial-differentiation",
+        "piecewise",
+        "definition"
+      ]
+    },
+    {
+      "id": "unlim-M08-q077",
+      "qNumber": 53,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $z = \\ln\\left(x^{a} + y^{b}\\right)$ with $a = 2$, $b = 4$, the value of $x\\dfrac{\\partial z}{\\partial x} + y\\dfrac{\\partial z}{\\partial y}$ at the point $(x_0, y_0) = (3, 1)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{6}{5}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{16}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$- \\frac{11}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
           "latex": "$\\frac{11}{5}$",
           "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator log_weighted_partial_value (seed=25000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "partial-differentiation",
+        "logarithmic",
+        "euler"
+      ]
+    },
+    {
+      "id": "unlim-M08-q078",
+      "qNumber": 54,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $z = \\ln\\left(x^{a} + y^{b}\\right)$ with $a = 2$, $b = 3$, the value of $x\\dfrac{\\partial z}{\\partial x} + y\\dfrac{\\partial z}{\\partial y}$ at the point $(x_0, y_0) = (4, 1)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{35}{17}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{52}{17}$",
+          "figure": null
         },
         {
           "id": "C",
-          "latex": "$\\frac{24}{5}$",
+          "latex": "$- \\frac{35}{17}$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$\\frac{1}{50}$",
+          "latex": "$\\frac{18}{17}$",
           "figure": null
         }
       ],
@@ -1905,13 +2589,1645 @@
           "A"
         ],
         "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator total_differential (seed=15901)"
+        "sourceRef": "Unlimited generator log_weighted_partial_value (seed=25100)"
       },
       "difficulty": "medium",
       "tags": [
         "partial-differentiation",
+        "logarithmic",
+        "euler"
+      ]
+    },
+    {
+      "id": "unlim-M08-q079",
+      "qNumber": 55,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $z = \\ln\\left(x^{a} + y^{b}\\right)$ with $a = 3$, $b = 2$, the value of $x\\dfrac{\\partial z}{\\partial x} + y\\dfrac{\\partial z}{\\partial y}$ at the point $(x_0, y_0) = (3, 4)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$- \\frac{113}{43}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{113}{43}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{156}{43}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{70}{43}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator log_weighted_partial_value (seed=25200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "partial-differentiation",
+        "logarithmic",
+        "euler"
+      ]
+    },
+    {
+      "id": "unlim-M08-q080",
+      "qNumber": 56,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $z = \\ln\\left(x^{a} + y^{b}\\right)$ with $a = 2$, $b = 4$, the value of $x\\dfrac{\\partial z}{\\partial x} + y\\dfrac{\\partial z}{\\partial y}$ at the point $(x_0, y_0) = (1, 2)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{83}{17}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{49}{17}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{66}{17}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$- \\frac{66}{17}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator log_weighted_partial_value (seed=25300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "partial-differentiation",
+        "logarithmic",
+        "euler"
+      ]
+    },
+    {
+      "id": "unlim-M08-q081",
+      "qNumber": 57,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $z = \\ln\\left(\\tan^{k} x + \\tan^{k} y\\right)$ with $k = 3$, the value of $\\sin 2x\\dfrac{\\partial z}{\\partial x} + \\sin 2y\\dfrac{\\partial z}{\\partial y}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-6$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$12$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$6$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator weighted_trig_log_sum (seed=26000)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "partial-differentiation",
+        "trigonometric",
+        "logarithmic"
+      ]
+    },
+    {
+      "id": "unlim-M08-q082",
+      "qNumber": 58,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $z = \\ln\\left(\\tan^{k} x + \\tan^{k} y\\right)$ with $k = 2$, the value of $\\sin 2x\\dfrac{\\partial z}{\\partial x} + \\sin 2y\\dfrac{\\partial z}{\\partial y}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-4$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator weighted_trig_log_sum (seed=26100)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "partial-differentiation",
+        "trigonometric",
+        "logarithmic"
+      ]
+    },
+    {
+      "id": "unlim-M08-q083",
+      "qNumber": 59,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $z = \\ln\\left(\\tan^{k} x + \\tan^{k} y\\right)$ with $k = 5$, the value of $\\sin 2x\\dfrac{\\partial z}{\\partial x} + \\sin 2y\\dfrac{\\partial z}{\\partial y}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-10$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$5$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator weighted_trig_log_sum (seed=26200)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "partial-differentiation",
+        "trigonometric",
+        "logarithmic"
+      ]
+    },
+    {
+      "id": "unlim-M08-q084",
+      "qNumber": 60,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $z = \\ln\\left(\\tan^{k} x + \\tan^{k} y\\right)$ with $k = 4$, the value of $\\sin 2x\\dfrac{\\partial z}{\\partial x} + \\sin 2y\\dfrac{\\partial z}{\\partial y}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$16$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-8$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator weighted_trig_log_sum (seed=26301)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "partial-differentiation",
+        "trigonometric",
+        "logarithmic"
+      ]
+    },
+    {
+      "id": "unlim-M08-q085",
+      "qNumber": 61,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The function $z(x,y)$ satisfies $x^{x}z = 2y$. At the point where $x = 1$ and $z = 6$, the value of $\\dfrac{\\partial z}{\\partial x} + \\dfrac{\\partial z}{\\partial y}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-3$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-6$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator log_power_implicit_partial (seed=27000)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "partial-differentiation",
+        "implicit",
+        "logarithmic"
+      ]
+    },
+    {
+      "id": "unlim-M08-q086",
+      "qNumber": 62,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The function $z(x,y)$ satisfies $x^{x}z = 3y$. At the point where $x = 1$ and $z = 9$, the value of $\\dfrac{\\partial z}{\\partial x} + \\dfrac{\\partial z}{\\partial y}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-9$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-5$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-6$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator log_power_implicit_partial (seed=27101)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "partial-differentiation",
+        "implicit",
+        "logarithmic"
+      ]
+    },
+    {
+      "id": "unlim-M08-q087",
+      "qNumber": 63,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The function $z(x,y)$ satisfies $x^{x}z = 2y$. At the point where $x = 1$ and $z = 8$, the value of $\\dfrac{\\partial z}{\\partial x} + \\dfrac{\\partial z}{\\partial y}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-8$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-6$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-5$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator log_power_implicit_partial (seed=27201)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "partial-differentiation",
+        "implicit",
+        "logarithmic"
+      ]
+    },
+    {
+      "id": "unlim-M08-q088",
+      "qNumber": 64,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The function $z(x,y)$ satisfies $x^{x}z = 3y$. At the point where $x = 1$ and $z = 3$, the value of $\\dfrac{\\partial z}{\\partial x} + \\dfrac{\\partial z}{\\partial y}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-3$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$0$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$3$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator log_power_implicit_partial (seed=27300)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "partial-differentiation",
+        "implicit",
+        "logarithmic"
+      ]
+    },
+    {
+      "id": "unlim-M08-q089",
+      "qNumber": 65,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $u = ax^{m}y^{n} + bx^{n}y^{m}$ with $a = 3$, $b = 3$, $m = 4$, $n = 2$, the value of $\\dfrac{\\partial^{2}u}{\\partial x\\partial y}$ at the point $(x_0, y_0) = (3, 2)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1871$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$1873$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-1872$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$1872$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator second_partial_value (seed=28000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "partial-differentiation",
+        "second-order",
+        "polynomial"
+      ]
+    },
+    {
+      "id": "unlim-M08-q090",
+      "qNumber": 66,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $u = ax^{m}y^{n} + bx^{n}y^{m}$ with $a = 3$, $b = 2$, $m = 3$, $n = 2$, the value of $\\dfrac{\\partial^{2}u}{\\partial x\\partial y}$ at the point $(x_0, y_0) = (2, 1)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$97$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$95$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$96$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-96$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator second_partial_value (seed=28100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "partial-differentiation",
+        "second-order",
+        "polynomial"
+      ]
+    },
+    {
+      "id": "unlim-M08-q091",
+      "qNumber": 67,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $u = ax^{m}y^{n} + bx^{n}y^{m}$ with $a = 3$, $b = 3$, $m = 2$, $n = 1$, the value of $\\dfrac{\\partial^{2}u}{\\partial x\\partial y}$ at the point $(x_0, y_0) = (2, 2)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$23$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$25$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-24$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$24$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator second_partial_value (seed=28200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "partial-differentiation",
+        "second-order",
+        "polynomial"
+      ]
+    },
+    {
+      "id": "unlim-M08-q092",
+      "qNumber": 68,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $u = ax^{m}y^{n} + bx^{n}y^{m}$ with $a = 3$, $b = 3$, $m = 3$, $n = 2$, the value of $\\dfrac{\\partial^{2}u}{\\partial x\\partial y}$ at the point $(x_0, y_0) = (1, 2)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-108$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$107$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$109$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$108$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator second_partial_value (seed=28300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "partial-differentiation",
+        "second-order",
+        "polynomial"
+      ]
+    },
+    {
+      "id": "unlim-M08-q093",
+      "qNumber": 69,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $u = Ax^{3} + Bxy^{2} + Cx^{2}y + Dy^{3}$ with $A = 3$, $B = 3$, $C = 2$, $D = 2$, the value of $\\dfrac{\\partial^{2}u}{\\partial x^{2}} + \\dfrac{\\partial^{2}u}{\\partial y^{2}}$ at the point $(x_0, y_0) = (3, 2)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$104$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$105$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-104$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$103$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator harmonic_laplacian_value (seed=29000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "partial-differentiation",
+        "second-order",
+        "laplacian"
+      ]
+    },
+    {
+      "id": "unlim-M08-q094",
+      "qNumber": 70,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $u = Ax^{3} + Bxy^{2} + Cx^{2}y + Dy^{3}$ with $A = 3$, $B = 3$, $C = 2$, $D = 3$, the value of $\\dfrac{\\partial^{2}u}{\\partial x^{2}} + \\dfrac{\\partial^{2}u}{\\partial y^{2}}$ at the point $(x_0, y_0) = (2, 1)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$71$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-70$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$69$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$70$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator harmonic_laplacian_value (seed=29100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "partial-differentiation",
+        "second-order",
+        "laplacian"
+      ]
+    },
+    {
+      "id": "unlim-M08-q095",
+      "qNumber": 71,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $u = Ax^{3} + Bxy^{2} + Cx^{2}y + Dy^{3}$ with $A = 3$, $B = 2$, $C = 3$, $D = 3$, the value of $\\dfrac{\\partial^{2}u}{\\partial x^{2}} + \\dfrac{\\partial^{2}u}{\\partial y^{2}}$ at the point $(x_0, y_0) = (2, 2)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-92$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$92$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$91$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$93$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator harmonic_laplacian_value (seed=29200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "partial-differentiation",
+        "second-order",
+        "laplacian"
+      ]
+    },
+    {
+      "id": "unlim-M08-q096",
+      "qNumber": 72,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $u = Ax^{3} + Bxy^{2} + Cx^{2}y + Dy^{3}$ with $A = 2$, $B = 2$, $C = 2$, $D = 3$, the value of $\\dfrac{\\partial^{2}u}{\\partial x^{2}} + \\dfrac{\\partial^{2}u}{\\partial y^{2}}$ at the point $(x_0, y_0) = (2, 2)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-76$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$76$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$75$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$77$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator harmonic_laplacian_value (seed=29300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "partial-differentiation",
+        "second-order",
+        "laplacian"
+      ]
+    },
+    {
+      "id": "unlim-M08-q097",
+      "qNumber": 73,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $f = x^{p} + cx^{p-q}y^{q} + y^{p}$ with $p = 3$, $q = 1$, $c = 3$, the value of $x^{2}\\dfrac{\\partial^{2}f}{\\partial x^{2}} + 2xy\\dfrac{\\partial^{2}f}{\\partial x\\partial y} + y^{2}\\dfrac{\\partial^{2}f}{\\partial y^{2}}$ at the point $(x_0, y_0) = (2, 1)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-126$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$125$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$126$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$127$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator euler_second_order_value (seed=30000)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "partial-differentiation",
+        "euler",
+        "second-order"
+      ]
+    },
+    {
+      "id": "unlim-M08-q098",
+      "qNumber": 74,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $f = x^{p} + cx^{p-q}y^{q} + y^{p}$ with $p = 4$, $q = 2$, $c = 3$, the value of $x^{2}\\dfrac{\\partial^{2}f}{\\partial x^{2}} + 2xy\\dfrac{\\partial^{2}f}{\\partial x\\partial y} + y^{2}\\dfrac{\\partial^{2}f}{\\partial y^{2}}$ at the point $(x_0, y_0) = (3, 2)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$2459$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-2460$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$2461$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$2460$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator euler_second_order_value (seed=30100)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "partial-differentiation",
+        "euler",
+        "second-order"
+      ]
+    },
+    {
+      "id": "unlim-M08-q099",
+      "qNumber": 75,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $f = x^{p} + cx^{p-q}y^{q} + y^{p}$ with $p = 4$, $q = 2$, $c = 3$, the value of $x^{2}\\dfrac{\\partial^{2}f}{\\partial x^{2}} + 2xy\\dfrac{\\partial^{2}f}{\\partial x\\partial y} + y^{2}\\dfrac{\\partial^{2}f}{\\partial y^{2}}$ at the point $(x_0, y_0) = (1, 2)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-348$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$349$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$348$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$347$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator euler_second_order_value (seed=30200)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "partial-differentiation",
+        "euler",
+        "second-order"
+      ]
+    },
+    {
+      "id": "unlim-M08-q100",
+      "qNumber": 76,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $f = x^{p} + cx^{p-q}y^{q} + y^{p}$ with $p = 3$, $q = 1$, $c = 3$, the value of $x^{2}\\dfrac{\\partial^{2}f}{\\partial x^{2}} + 2xy\\dfrac{\\partial^{2}f}{\\partial x\\partial y} + y^{2}\\dfrac{\\partial^{2}f}{\\partial y^{2}}$ at the point $(x_0, y_0) = (3, 1)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$329$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$330$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-330$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$331$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator euler_second_order_value (seed=30300)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "partial-differentiation",
+        "euler",
+        "second-order"
+      ]
+    },
+    {
+      "id": "unlim-M08-q101",
+      "qNumber": 77,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $z = x^{3}y^{3}$, $x = t^{2} + 3t$ and $y = t^{3} + 2t$, the value of $\\dfrac{dz}{dt}$ at $t = 1$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-15120$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$15121$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$15120$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$15119$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator chain_rule_total_derivative (seed=31000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "partial-differentiation",
+        "chain-rule",
+        "parametric"
+      ]
+    },
+    {
+      "id": "unlim-M08-q102",
+      "qNumber": 78,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $z = x^{2}y^{2}$, $x = t^{2} + 3t$ and $y = t^{3} + 2t$, the value of $\\dfrac{dz}{dt}$ at $t = 3$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$972971$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-972972$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$972973$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$972972$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator chain_rule_total_derivative (seed=31100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "partial-differentiation",
+        "chain-rule",
+        "parametric"
+      ]
+    },
+    {
+      "id": "unlim-M08-q103",
+      "qNumber": 79,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $z = x^{3}y^{3}$, $x = t^{2} + 3t$ and $y = t^{3} + 3t$, the value of $\\dfrac{dz}{dt}$ at $t = 1$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-33792$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$33791$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$33792$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$33793$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator chain_rule_total_derivative (seed=31200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "partial-differentiation",
+        "chain-rule",
+        "parametric"
+      ]
+    },
+    {
+      "id": "unlim-M08-q104",
+      "qNumber": 80,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $z = x^{3}y^{3}$, $x = t^{2} + 3t$ and $y = t^{3} + 2t$, the value of $\\dfrac{dz}{dt}$ at $t = 3$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$866918052$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-866918052$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$866918053$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$866918051$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator chain_rule_total_derivative (seed=31300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "partial-differentiation",
+        "chain-rule",
+        "parametric"
+      ]
+    },
+    {
+      "id": "unlim-M08-q105",
+      "qNumber": 81,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $z = Ax^{2} + By^{2} + Cxy$ with $A = 3$, $B = 2$, $C = 3$, at the point $(x_0, y_0) = (3, 4)$ the increments are $\\Delta x = 1$ and $\\Delta y = 2$. The approximate change $\\Delta z$ in $z$, using total differentials, is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-80$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$79$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$80$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$81$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator total_differential_general (seed=32000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "partial-differentiation",
         "total-differential",
-        "error-propagation"
+        "error"
+      ]
+    },
+    {
+      "id": "unlim-M08-q106",
+      "qNumber": 82,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $z = Ax^{2} + By^{2} + Cxy$ with $A = 2$, $B = 3$, $C = 3$, at the point $(x_0, y_0) = (1, 3)$ the increments are $\\Delta x = 2$ and $\\Delta y = 1$. The approximate change $\\Delta z$ in $z$, using total differentials, is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-47$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$46$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$47$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$48$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator total_differential_general (seed=32100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "partial-differentiation",
+        "total-differential",
+        "error"
+      ]
+    },
+    {
+      "id": "unlim-M08-q107",
+      "qNumber": 83,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $z = Ax^{2} + By^{2} + Cxy$ with $A = 3$, $B = 2$, $C = 3$, at the point $(x_0, y_0) = (2, 1)$ the increments are $\\Delta x = 2$ and $\\Delta y = 2$. The approximate change $\\Delta z$ in $z$, using total differentials, is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$49$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$50$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$51$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-50$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator total_differential_general (seed=32200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "partial-differentiation",
+        "total-differential",
+        "error"
+      ]
+    },
+    {
+      "id": "unlim-M08-q108",
+      "qNumber": 84,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $z = Ax^{2} + By^{2} + Cxy$ with $A = 2$, $B = 2$, $C = 3$, at the point $(x_0, y_0) = (2, 3)$ the increments are $\\Delta x = 1$ and $\\Delta y = 2$. The approximate change $\\Delta z$ in $z$, using total differentials, is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$54$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-53$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$53$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$52$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator total_differential_general (seed=32300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "partial-differentiation",
+        "total-differential",
+        "error"
+      ]
+    },
+    {
+      "id": "unlim-M08-q109",
+      "qNumber": 85,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The surface $x^{2} + y^{2} + z^{2} + 2xyz = c$ passes through $(x, y, z) = (3, 3, 5)$. The value of $\\dfrac{\\partial z}{\\partial x}$ at this point is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{9}{7}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$- \\frac{16}{7}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$- \\frac{2}{7}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$- \\frac{9}{7}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator implicit_surface_partial (seed=33000)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "partial-differentiation",
+        "implicit",
+        "surface"
+      ]
+    },
+    {
+      "id": "unlim-M08-q110",
+      "qNumber": 86,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The surface $x^{2} + y^{2} + z^{2} + 2xyz = c$ passes through $(x, y, z) = (4, 3, 1)$. The value of $\\dfrac{\\partial z}{\\partial x}$ at this point is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{6}{13}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$- \\frac{7}{13}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{7}{13}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$- \\frac{20}{13}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator implicit_surface_partial (seed=33100)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "partial-differentiation",
+        "implicit",
+        "surface"
+      ]
+    },
+    {
+      "id": "unlim-M08-q111",
+      "qNumber": 87,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The surface $x^{2} + y^{2} + z^{2} + 2xyz = c$ passes through $(x, y, z) = (4, 5, 2)$. The value of $\\dfrac{\\partial z}{\\partial x}$ at this point is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{7}{11}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$- \\frac{7}{11}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{4}{11}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$- \\frac{18}{11}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator implicit_surface_partial (seed=33200)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "partial-differentiation",
+        "implicit",
+        "surface"
+      ]
+    },
+    {
+      "id": "unlim-M08-q112",
+      "qNumber": 88,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M08",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The surface $x^{2} + y^{2} + z^{2} + 2xyz = c$ passes through $(x, y, z) = (3, 4, 1)$. The value of $\\dfrac{\\partial z}{\\partial x}$ at this point is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$- \\frac{7}{13}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$- \\frac{20}{13}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{6}{13}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{7}{13}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator implicit_surface_partial (seed=33300)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "partial-differentiation",
+        "implicit",
+        "surface"
       ]
     }
   ]

@@ -510,6 +510,218 @@ SPECS = {
                    "dx": r"Delta x=([^$]+)", "dy": r"Delta y=([^$]+)"},
         "compute": lambda p: p["y"] * p["dx"] + p["x"] * p["dy"],
     },
+    # Phase 20 M08 — 18 new exact-four templates: independent stem re-derivation.
+    "wrapped_euler_log_degree": {
+        "params": {"a": r"\$a = (\d+)\$", "b": r"\$b = (\d+)\$"},
+        "check_stem": lambda s, p: 4 <= p["a"] <= 6 and 2 <= p["b"] <= 3 and p["a"] > p["b"],
+        "compute": lambda p: p["a"] - p["b"],
+    },
+    "wrapped_euler_arctan_point": {
+        "params": {
+            "c": r"x\^\{2\} - (\d+)\\cdot xy",
+            "x0": r"\(x_0, y_0\) = \((\d+),",
+            "y0": r"\(x_0, y_0\) = \(\d+, (\d+)\)",
+        },
+        "check_stem": lambda s, p: (p["c"] in (2, 3) and 1 <= p["x0"] <= 4
+                                    and 1 <= p["y0"] <= 4
+                                    and p["x0"]**2 - p["c"] * p["x0"] * p["y0"] + p["y0"]**2 >= 1),
+        "compute": lambda p: (2 * (p["x0"]**2 - p["c"] * p["x0"] * p["y0"] + p["y0"]**2)
+                              / (1 + (p["x0"]**2 - p["c"] * p["x0"] * p["y0"] + p["y0"]**2)**2)),
+    },
+    "wrapped_euler_arcsin_point": {
+        "params": {
+            "fa": r"\\sin\^\{-1\}\\left\(\\dfrac\{(\d+)x",
+            "fb": r"x \+ (\d+)y",
+            "fc": r"y\}\{(\d+)\}",
+            "x0": r"\(x_0, y_0\) = \((\d+),",
+            "y0": r"\(x_0, y_0\) = \(\d+, (\d+)\)",
+        },
+        "check_stem": lambda s, p: (
+            (p["fa"], p["fb"], p["fc"]) in ((3, 4, 25), (5, 12, 169))
+            and 0 < sp.Rational(p["fa"] * p["x0"] + p["fb"] * p["y0"], p["fc"]) < 1
+            and sp.sqrt(1 - sp.Rational(p["fa"] * p["x0"] + p["fb"] * p["y0"], p["fc"])**2).is_rational),
+        "compute": lambda p: (
+            lambda r: sp.simplify(r / sp.sqrt(1 - r * r)))(
+            sp.Rational(p["fa"] * p["x0"] + p["fb"] * p["y0"], p["fc"])),
+    },
+    "second_order_euler_wrap": {
+        "params": {
+            "fa": r"\\sin\^\{-1\}\\left\(\\dfrac\{(\d+)x",
+            "fb": r"x \+ (\d+)y",
+            "fc": r"y\}\{(\d+)\}",
+            "x0": r"\(x_0, y_0\) = \((\d+),",
+            "y0": r"\(x_0, y_0\) = \(\d+, (\d+)\)",
+        },
+        "check_stem": lambda s, p: (
+            (p["fa"], p["fb"], p["fc"]) in ((7, 24, 625), (8, 15, 289))
+            and 0 < sp.Rational(p["fa"] * p["x0"] + p["fb"] * p["y0"], p["fc"]) < 1
+            and sp.sqrt(1 - sp.Rational(p["fa"] * p["x0"] + p["fb"] * p["y0"], p["fc"])**2).is_rational),
+        "compute": lambda p: (
+            lambda r: sp.simplify((r / sp.sqrt(1 - r * r))**3))(
+            sp.Rational(p["fa"] * p["x0"] + p["fb"] * p["y0"], p["fc"])),
+    },
+    "pde_exponent_match": {
+        "params": {"p": r"\\dfrac\{1\}\{r\^\{(\d+)\}\}"},
+        "check_stem": lambda s, p: (2 <= p["p"] <= 5
+                                    and s.count("r^{%d}" % int(p["p"])) >= 2),
+        "compute": lambda p: -sp.Rational(p["p"] + 1, 2),
+    },
+    "directional_cancellation": {
+        "params": {
+            "alpha": r"\\alpha = (\d+)",
+            "beta": r"\\beta = (\d+)",
+            "a": r"\$a = (\d+)\$",
+            "b": r"\$b = (\d+)\$",
+        },
+        "check_stem": lambda s, p: (
+            all(1 <= p[k] <= 3 for k in ("alpha", "beta", "a", "b"))
+            and (("" if int(p["a"]) == 1 else str(int(p["a"])))
+                 + r"\dfrac{\partial u}{\partial x} + "
+                 + ("" if int(p["b"]) == 1 else str(int(p["b"])))
+                 + r"\dfrac{\partial u}{\partial y}") in s),
+        "compute": lambda p: p["a"] * p["alpha"] + p["b"] * p["beta"],
+    },
+    "equality_of_partials": {
+        "params": {
+            "x0": r"\(x_0, y_0\) = \((\d+),",
+            "y0": r"\(x_0, y_0\) = \(\d+, (\d+)\)",
+        },
+        "check_stem": lambda s, p: 1 <= p["x0"] <= 4 and 1 <= p["y0"] <= 4,
+        "compute": lambda p: (
+            lambda a_, b_, xs, ys: sp.simplify(
+                a_ / sp.solve(
+                    sp.diff(a_ * xs**2 / ys + b_ * ys**2 / xs, xs)
+                    - sp.diff(a_ * xs**2 / ys + b_ * ys**2 / xs, ys), b_)[0]
+            ).subs({xs: p["x0"], ys: p["y0"]})
+        )(*sp.symbols("a b x y")),
+    },
+    "three_var_log_partial_sum": {
+        "params": {
+            "x0": r"\(x, y, z\) = \((\d+),",
+            "y0": r"\(x, y, z\) = \(\d+, (\d+),",
+            "z0": r"\(x, y, z\) = \(\d+, \d+, (\d+)\)",
+        },
+        "check_stem": lambda s, p: all(1 <= p[k] <= 5 for k in ("x0", "y0", "z0")),
+        "compute": lambda p: 2 * (sp.Rational(1, p["x0"] + p["y0"])
+                                  + sp.Rational(1, p["y0"] + p["z0"])
+                                  + sp.Rational(1, p["z0"] + p["x0"])),
+    },
+    "piecewise_partial_origin": {
+        "params": {"a": r"\$a = (\d+)\$", "c": r"\$c = (\d+)\$"},
+        "check_stem": lambda s, p: 1 <= p["a"] <= 3 and 1 <= p["c"] <= 3,
+        "compute": lambda p: sp.Rational(p["a"], p["c"]),
+    },
+    "log_weighted_partial_value": {
+        "params": {
+            "a": r"\$a = (\d+)\$", "b": r"\$b = (\d+)\$",
+            "x0": r"\(x_0, y_0\) = \((\d+),",
+            "y0": r"\(x_0, y_0\) = \(\d+, (\d+)\)",
+        },
+        "check_stem": lambda s, p: (p["a"] != p["b"] and 1 <= p["a"] <= 3
+                                    and 1 <= p["b"] <= 4 and 1 <= p["x0"] <= 4
+                                    and 1 <= p["y0"] <= 4),
+        "compute": lambda p: ((p["a"] * p["x0"]**p["a"] + p["b"] * p["y0"]**p["b"])
+                              / (p["x0"]**p["a"] + p["y0"]**p["b"])),
+    },
+    "weighted_trig_log_sum": {
+        "params": {"k": r"\$k = (\d+)\$"},
+        "check_stem": lambda s, p: (2 <= p["k"] <= 5
+                                    and "\\tan^{k} x" in s
+                                    and "\\tan^{k} y" in s),
+        "compute": lambda p: 2 * p["k"],
+    },
+    "log_power_implicit_partial": {
+        "params": {
+            "c": r"x\^\{x\}z = (\d+)y",
+            "x0": r"where \$x = (\d+)\$",
+            "z0": r"and \$z = (\d+)\$",
+        },
+        "check_stem": lambda s, p: (p["c"] in (2, 3) and p["x0"] == 1
+                                    and 1 <= p["z0"] <= 12 and p["z0"] % p["c"] == 0),
+        "compute": lambda p: (-p["z0"] * (1 + sp.log(p["x0"]))
+                              + p["c"] * sp.Integer(p["x0"]) ** (-sp.Integer(p["x0"]))),
+    },
+    "second_partial_value": {
+        "params": {
+            "a": r"\$a = (\d+)\$", "b": r"\$b = (\d+)\$",
+            "m": r"\$m = (\d+)\$", "n": r"\$n = (\d+)\$",
+            "x0": r"\(x_0, y_0\) = \((\d+),",
+            "y0": r"\(x_0, y_0\) = \(\d+, (\d+)\)",
+        },
+        "check_stem": lambda s, p: (p["a"] in (2, 3) and p["b"] in (2, 3)
+                                    and 2 <= p["m"] <= 4 and p["n"] in (1, 2)
+                                    and p["n"] < p["m"]
+                                    and 1 <= p["x0"] <= 3 and 1 <= p["y0"] <= 3),
+        "compute": lambda p: (p["m"] * p["n"]
+                              * (p["a"] * p["x0"]**(p["m"] - 1) * p["y0"]**(p["n"] - 1)
+                                 + p["b"] * p["x0"]**(p["n"] - 1) * p["y0"]**(p["m"] - 1))),
+    },
+    "harmonic_laplacian_value": {
+        "params": {
+            "A": r"\$A = (\d+)\$", "B": r"\$B = (\d+)\$",
+            "C": r"\$C = (\d+)\$", "D": r"\$D = (\d+)\$",
+            "x0": r"\(x_0, y_0\) = \((\d+),",
+            "y0": r"\(x_0, y_0\) = \(\d+, (\d+)\)",
+        },
+        "check_stem": lambda s, p: (all(p[k] in (2, 3) for k in ("A", "B", "C", "D"))
+                                    and 1 <= p["x0"] <= 4 and 1 <= p["y0"] <= 4),
+        "compute": lambda p: ((6 * p["A"] + 2 * p["B"]) * p["x0"]
+                              + (2 * p["C"] + 6 * p["D"]) * p["y0"]),
+    },
+    "euler_second_order_value": {
+        "params": {
+            "p": r"\$p = (\d+)\$", "q": r"\$q = (\d+)\$", "c": r"\$c = (\d+)\$",
+            "x0": r"\(x_0, y_0\) = \((\d+),",
+            "y0": r"\(x_0, y_0\) = \(\d+, (\d+)\)",
+        },
+        "check_stem": lambda s, p: (p["p"] in (3, 4) and p["q"] in (1, 2)
+                                    and p["q"] < p["p"] and p["c"] in (2, 3)
+                                    and 1 <= p["x0"] <= 4 and 1 <= p["y0"] <= 4
+                                    and p["x0"] != p["y0"]),
+        "compute": lambda p: (p["p"] * (p["p"] - 1)
+                              * (p["x0"]**p["p"] + p["c"] * p["x0"]**(p["p"] - p["q"])
+                                 * p["y0"]**p["q"] + p["y0"]**p["p"])),
+    },
+    "chain_rule_total_derivative": {
+        "params": {
+            "a": r"z = x\^\{(\d+)\}y",
+            "b": r"x\^\{\d+\}y\^\{(\d+)\}",
+            "c": r"x = t\^\{2\} \+ (\d+)t",
+            "d": r"y = t\^\{3\} \+ (\d+)t",
+            "t0": r"at \$t = (\d+)\$",
+        },
+        "check_stem": lambda s, p: (all(p[k] in (2, 3) for k in ("a", "b", "c", "d"))
+                                    and 1 <= p["t0"] <= 3),
+        "compute": lambda p: (
+            lambda t: sp.diff((t**2 + p["c"] * t)**p["a"] * (t**3 + p["d"] * t)**p["b"],
+                              t).subs(t, p["t0"]))(sp.symbols("t")),
+    },
+    "total_differential_general": {
+        "params": {
+            "A": r"\$A = (\d+)\$", "B": r"\$B = (\d+)\$", "C": r"\$C = (\d+)\$",
+            "x0": r"\(x_0, y_0\) = \((\d+),",
+            "y0": r"\(x_0, y_0\) = \(\d+, (\d+)\)",
+            "dx": r"\\Delta x = (\d+)", "dy": r"\\Delta y = (\d+)",
+        },
+        "check_stem": lambda s, p: (all(p[k] in (2, 3) for k in ("A", "B", "C"))
+                                    and 1 <= p["x0"] <= 4 and 1 <= p["y0"] <= 4
+                                    and p["dx"] in (1, 2) and p["dy"] in (1, 2)),
+        "compute": lambda p: ((2 * p["A"] * p["x0"] + p["C"] * p["y0"]) * p["dx"]
+                              + (2 * p["B"] * p["y0"] + p["C"] * p["x0"]) * p["dy"]),
+    },
+    "implicit_surface_partial": {
+        "params": {
+            "k": r"\+ (\d+)xyz",
+            "x0": r"\(x, y, z\) = \((\d+),",
+            "y0": r"\(x, y, z\) = \(\d+, (\d+),",
+            "z0": r"\(x, y, z\) = \(\d+, \d+, (\d+)\)",
+        },
+        "check_stem": lambda s, p: (p["k"] in (2, 3) and p["y0"] in (3, 4, 5)
+                                    and 1 <= p["x0"] <= 5 and 1 <= p["z0"] <= 5
+                                    and p["x0"] != p["z0"]),
+        "compute": lambda p: (-(2 * p["x0"] + p["k"] * p["y0"] * p["z0"])
+                              / (2 * p["z0"] + p["k"] * p["x0"] * p["y0"])),
+    },
     # C06
     "ellingham_stability": {
         "params": {"dGA": r"A-oxide is \$(-?\d+)", "dGB": r"B-oxide is \$(-?\d+)"},

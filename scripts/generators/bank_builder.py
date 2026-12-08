@@ -74,7 +74,8 @@ UNITS = {
 UNITS_ORDER = ["E07", "P12", "C07", "M08", "C06", "P09", "P10", "M01", "M02", "M03", "M04", "M05", "M06", "M07", "M09", "M10", "M11", "P01", "P02", "P03", "P04", "P05", "P06", "P07", "P08", "P11", "P13", "P14", "P15", "C01", "C02", "C03", "C04", "C05", "C08", "E01", "E02", "E03", "E04", "E05", "E06", "E08"]
 # questions per template so each unit reaches >= 40 distinct items
 # (E07 has 5 templates -> 8 each = 40; the rest have 4 templates -> 10 each = 40)
-PER_TEMPLATE = {"E07": 8, "M01": 4, "M02": 4, "M03": 4, "M04": 4, "M05": 4, "M06": 4, "M07": 4}
+PER_TEMPLATE = {"E07": 8, "M01": 4, "M02": 4, "M03": 4, "M04": 4, "M05": 4, "M06": 4, "M07": 4,
+                "M08": 4}
 DEFAULT_PER_TEMPLATE = 10
 # Phase 20 owner amendment (2026-12-06): every type/template — existing and new —
 # emits exactly 4 questions when its unit is processed or normalized. The old
@@ -249,7 +250,7 @@ MAX_RETRIES = 60
 
 # Units normalized to the owner's exact-four amendment: every type in these units
 # must emit exactly 4 questions and pool exhaustion below four is a hard failure.
-EXACT_FOUR_UNITS = {"M01", "M02", "M03", "M04", "M05", "M06", "M07"}
+EXACT_FOUR_UNITS = {"M01", "M02", "M03", "M04", "M05", "M06", "M07", "M08"}
 # Legacy types whose original 10-draw ID blocks are preserved when their unit is
 # normalized: only the first four draws keep their shipped IDs; the six surplus
 # slots per block become holes that are NEVER reassigned to different questions
@@ -268,6 +269,8 @@ LEGACY_ID_SLOTS = {
             "tangent_slope", "limit_value"},
     "M07": {"max_value", "rate_of_change",
             "minimizer_x", "normal_slope"},
+    "M08": {"euler_homogeneous", "first_partial",
+            "implicit_diff", "total_differential"},
 }
 LEGACY_SLOT_WIDTH = 10
 # Templates in M04 whose original (ci, id_offset) slots from 7982ecf are pinned

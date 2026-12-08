@@ -50,7 +50,7 @@
 | E07 | FEEE | Analog Circuits (OP-AMP) | 5 | — | — | — | 5 | 40 | NOT STARTED | — |
 | P12 | PHYS | Reflection of Light | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
 | C07 | CHEM | Water | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
-| M08 | MATH | Partial Differentiation | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
+| M08 | MATH | Partial Differentiation | 4 | 12 | 6 | 18 | 22 | 88 | DONE | Exact-four expansion from base `c65b3ef` (2026-12-08); independent Step 8 Round-3 review returned **APPROVE** on 2026-12-08 (Round-2 blocker remediated in `071e474`) — closed **DONE** |
 | C06 | CHEM | Metallurgy | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
 | P09 | PHYS | Thermal Expansion of Solids | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
 | P10 | PHYS | Transmission of Heat | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
@@ -92,10 +92,10 @@
 
 ## Summary
 
-- Units: **42** · Current authored totals: **432 templates / 2,564 questions**
-  (`7` DONE units: `M01, M02, M03, M04, M05, M06, M07`; the first six are
-  merged to `main` on explicit owner authorization, while M07 is review-approved
-  on `arena/1f13e7ca-jelet`; `35` units `NOT STARTED`).
+- Units: **42** · Current authored totals: **450 templates / 2,612 questions**
+  (`8` DONE units: `M01, M02, M03, M04, M05, M06, M07, M08`; all merged to
+  `main` on explicit owner authorization via PRs #26, #27, #29, #30;
+  `34` units `NOT STARTED`).
   Owner amendment (2026-12-06): every type/template — existing and new — emits
   exactly 4 questions when its unit is processed or normalized; the legacy-count
   freeze is superseded.
@@ -150,7 +150,20 @@
   `17` Tier-1 PYQ-backed + `19` Tier-2 canonical syllabus/study-pack gaps,
   `maxTwelfths = 1,920`). Independent Step 8 Round-2 review returned **APPROVE**
   with no findings on 2026-12-07 — closed **DONE**.
-- Units DONE: **7 / 42** under the exact-four rule:
+- M08 normalization + JELET-focused expansion (2026-12-08, base `c65b3ef` on
+  `arena/0aaa3a14-jelet`): removes its 24 surplus legacy draws and adds 18
+  Partial-Differentiation templates × 4 (`+48` net questions: 2,564 →
+  **2,612** questions; **22 templates × 4 = 88 questions**, `4` legacy + `12`
+  Tier-1 PYQ-backed + `6` Tier-2 canonical study-pack gaps,
+  `maxTwelfths = 1,056`). Round-1 (branch not fetched) and Round-2
+  (`equality_of_partials` closed-form blocker — `y/x²` vs `y²/x²`, fixed by
+  symbolic solve of the stem's partials; suite extended to 9 tests) returned
+  **CHANGES REQUIRED**; remediation at `071e474` re-ran all gates green.
+  Independent Step 8 Round-3 review (`c65b3ef..071e474`) returned **APPROVE**
+  on 2026-12-08 (minor note: full-builder runs strip trailing newlines from
+  manifest/M06/M07 in worktrees — restored post-build, data unaffected) —
+  closed **DONE**.
+- Units DONE: **8 / 42** under the exact-four rule:
   - **M01** (`37 templates × 4 = 148`) and **M03** (`42 templates × 4 = 168`):
     combined single-reply independent review (`639ce9a..9bf37ea`) returned
     **APPROVE** on 2026-12-06 (findings 1–4 MINOR, author actions in `record.md`).
@@ -169,6 +182,10 @@
   - **M07** (`40 templates × 4 = 160`, `cbe0586`): independent Step 8 Round-2
     review (`6ae839c..cbe0586`, remediating `2c644cb`) returned **APPROVE** with
     no findings on 2026-12-07.
+  - **M08** (`22 templates × 4 = 88`, `071e474`): independent Step 8 Round-3
+    review (`c65b3ef..071e474`, remediating `18f00df`) returned **APPROVE** on
+    2026-12-08 (Round-2 blocker fixed and re-verified; residual minor note on
+    builder newline stripping documented in `record.md`).
 - **Merged to `main` with explicit owner authorization (`AGENTS.md` §5.5):**
   - PR #26 (`27b4f8f`, 2026-12-06) shipped M01 + M03 DONE alongside M02's
     exact-four bank.
@@ -182,6 +199,14 @@
     `d86201e`) DONE — **`6 / 42` units DONE**, `396` templates / `2,444`
     questions; next NOT STARTED unit (`M07` or next in `UNITS_ORDER`) begins on
     a fresh branch.
+  - PR #29 (`arena/1f13e7ca-jelet`, merged at `c65b3ef`, 2026-12-08) shipped
+    review-approved M07 (`40` templates / `160` Qs, `cbe0586`) DONE —
+    **`7 / 42` units DONE**, `432` templates / `2,564` questions.
+  - PR #30 (`arena/0aaa3a14-jelet`, 2026-12-08, owner directive: *"Merge and
+    next chat prompt"*) ships review-approved M08 (`22` templates / `88` Qs,
+    `071e474`, closure `578a06d`) DONE — **`8 / 42` units DONE**, `450`
+    templates / `2,612` questions; next NOT STARTED unit (`M09` or next in
+    `UNITS_ORDER`) begins on a fresh branch.
 - **M01 audit note (2026-11-29):** the initial survey was truncated by the Drive reader
   (middle of large files omitted), so tier-1 tags skewed to JEE-2026. A full-corpus audit
   (JEE 2019–2026 = 122 M01, JELET = 35, WBJEE = 6) found 14 additional value-computable

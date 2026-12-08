@@ -81,126 +81,6 @@
         "note": "sympy: euler = 2*f0 = 32."
       }
     },
-    "unlim-M08-q005": {
-      "conceptSummary": "For a homogeneous function of degree $n$, $x f_x + y f_y = n f$; here $n=2$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Partial derivatives",
-          "bodyLatex": "$f_x = 2 \\cdot x + 2 \\cdot y$, $f_y = 2 \\cdot x + 2 \\cdot y$."
-        },
-        {
-          "stepNumber": 2,
-          "title": "Euler sum at the point",
-          "bodyLatex": "At $(1,2)$: $x f_x + y f_y = 2 f = 2\\cdot9 = 18$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: euler = 2*f0 = 18."
-      }
-    },
-    "unlim-M08-q006": {
-      "conceptSummary": "For a homogeneous function of degree $n$, $x f_x + y f_y = n f$; here $n=2$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Partial derivatives",
-          "bodyLatex": "$f_x = 2 \\cdot x + y$, $f_y = x + 2 \\cdot y$."
-        },
-        {
-          "stepNumber": 2,
-          "title": "Euler sum at the point",
-          "bodyLatex": "At $(2,1)$: $x f_x + y f_y = 2 f = 2\\cdot7 = 14$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: euler = 2*f0 = 14."
-      }
-    },
-    "unlim-M08-q007": {
-      "conceptSummary": "For a homogeneous function of degree $n$, $x f_x + y f_y = n f$; here $n=2$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Partial derivatives",
-          "bodyLatex": "$f_x = 2 \\cdot x + 2 \\cdot y$, $f_y = 2 \\cdot x + 2 \\cdot y$."
-        },
-        {
-          "stepNumber": 2,
-          "title": "Euler sum at the point",
-          "bodyLatex": "At $(1,1)$: $x f_x + y f_y = 2 f = 2\\cdot4 = 8$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: euler = 2*f0 = 8."
-      }
-    },
-    "unlim-M08-q008": {
-      "conceptSummary": "For a homogeneous function of degree $n$, $x f_x + y f_y = n f$; here $n=2$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Partial derivatives",
-          "bodyLatex": "$f_x = 2 \\cdot x + 3 \\cdot y$, $f_y = 3 \\cdot x + 2 \\cdot y$."
-        },
-        {
-          "stepNumber": 2,
-          "title": "Euler sum at the point",
-          "bodyLatex": "At $(2,1)$: $x f_x + y f_y = 2 f = 2\\cdot11 = 22$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: euler = 2*f0 = 22."
-      }
-    },
-    "unlim-M08-q009": {
-      "conceptSummary": "For a homogeneous function of degree $n$, $x f_x + y f_y = n f$; here $n=2$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Partial derivatives",
-          "bodyLatex": "$f_x = 2 \\cdot x + 2 \\cdot y$, $f_y = 2 \\cdot x + 2 \\cdot y$."
-        },
-        {
-          "stepNumber": 2,
-          "title": "Euler sum at the point",
-          "bodyLatex": "At $(2,1)$: $x f_x + y f_y = 2 f = 2\\cdot9 = 18$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: euler = 2*f0 = 18."
-      }
-    },
-    "unlim-M08-q010": {
-      "conceptSummary": "For a homogeneous function of degree $n$, $x f_x + y f_y = n f$; here $n=2$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Partial derivatives",
-          "bodyLatex": "$f_x = 2 \\cdot x + 3 \\cdot y$, $f_y = 3 \\cdot x + 2 \\cdot y$."
-        },
-        {
-          "stepNumber": 2,
-          "title": "Euler sum at the point",
-          "bodyLatex": "At $(1,2)$: $x f_x + y f_y = 2 f = 2\\cdot11 = 22$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: euler = 2*f0 = 22."
-      }
-    },
     "unlim-M08-q011": {
       "conceptSummary": "Differentiate w.r.t. $x$ treating $y$ as constant: $\\partial_x(x^3 y^2)=3x^2 y^2$.",
       "steps": [
@@ -279,126 +159,6 @@
         "method": "sympy",
         "verifiedAt": "2026-11-28",
         "note": "sympy: fx = y \\cdot \\left(3 \\cdot x^{2} \\cdot y + 1\\right); at point = 110."
-      }
-    },
-    "unlim-M08-q015": {
-      "conceptSummary": "Differentiate w.r.t. $x$ treating $y$ as constant: $\\partial_x(x^3 y^2)=3x^2 y^2$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Partial w.r.t. x",
-          "bodyLatex": "$f_x = y \\cdot \\left(3 \\cdot x^{2} \\cdot y + 4\\right)$."
-        },
-        {
-          "stepNumber": 2,
-          "title": "Evaluate",
-          "bodyLatex": "At $(3,2)$: $f_x = 116$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: fx = y \\cdot \\left(3 \\cdot x^{2} \\cdot y + 4\\right); at point = 116."
-      }
-    },
-    "unlim-M08-q016": {
-      "conceptSummary": "Differentiate w.r.t. $x$ treating $y$ as constant: $\\partial_x(x^3 y^2)=3x^2 y^2$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Partial w.r.t. x",
-          "bodyLatex": "$f_x = y \\cdot \\left(3 \\cdot x^{2} \\cdot y + 4\\right)$."
-        },
-        {
-          "stepNumber": 2,
-          "title": "Evaluate",
-          "bodyLatex": "At $(1,3)$: $f_x = 39$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: fx = y \\cdot \\left(3 \\cdot x^{2} \\cdot y + 4\\right); at point = 39."
-      }
-    },
-    "unlim-M08-q017": {
-      "conceptSummary": "Differentiate w.r.t. $x$ treating $y$ as constant: $\\partial_x(x^3 y^2)=3x^2 y^2$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Partial w.r.t. x",
-          "bodyLatex": "$f_x = y \\cdot \\left(3 \\cdot x^{2} \\cdot y + 1\\right)$."
-        },
-        {
-          "stepNumber": 2,
-          "title": "Evaluate",
-          "bodyLatex": "At $(2,4)$: $f_x = 196$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: fx = y \\cdot \\left(3 \\cdot x^{2} \\cdot y + 1\\right); at point = 196."
-      }
-    },
-    "unlim-M08-q018": {
-      "conceptSummary": "Differentiate w.r.t. $x$ treating $y$ as constant: $\\partial_x(x^3 y^2)=3x^2 y^2$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Partial w.r.t. x",
-          "bodyLatex": "$f_x = 3 \\cdot y \\cdot \\left(x^{2} \\cdot y + 1\\right)$."
-        },
-        {
-          "stepNumber": 2,
-          "title": "Evaluate",
-          "bodyLatex": "At $(1,3)$: $f_x = 36$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: fx = 3 \\cdot y \\cdot \\left(x^{2} \\cdot y + 1\\right); at point = 36."
-      }
-    },
-    "unlim-M08-q019": {
-      "conceptSummary": "Differentiate w.r.t. $x$ treating $y$ as constant: $\\partial_x(x^3 y^2)=3x^2 y^2$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Partial w.r.t. x",
-          "bodyLatex": "$f_x = 3 \\cdot y \\cdot \\left(x^{2} \\cdot y + 1\\right)$."
-        },
-        {
-          "stepNumber": 2,
-          "title": "Evaluate",
-          "bodyLatex": "At $(3,4)$: $f_x = 444$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: fx = 3 \\cdot y \\cdot \\left(x^{2} \\cdot y + 1\\right); at point = 444."
-      }
-    },
-    "unlim-M08-q020": {
-      "conceptSummary": "Differentiate w.r.t. $x$ treating $y$ as constant: $\\partial_x(x^3 y^2)=3x^2 y^2$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Partial w.r.t. x",
-          "bodyLatex": "$f_x = y \\cdot \\left(3 \\cdot x^{2} \\cdot y + 4\\right)$."
-        },
-        {
-          "stepNumber": 2,
-          "title": "Evaluate",
-          "bodyLatex": "At $(3,2)$: $f_x = 116$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: fx = y \\cdot \\left(3 \\cdot x^{2} \\cdot y + 4\\right); at point = 116."
       }
     },
     "unlim-M08-q021": {
@@ -481,126 +241,6 @@
         "note": "sympy: dy/dx = - \\frac{5}{3} at point."
       }
     },
-    "unlim-M08-q025": {
-      "conceptSummary": "Differentiate implicitly: $F_x + F_y \\cdot y' = 0 \\Rightarrow y' = -F_x/F_y$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Implicit derivative",
-          "bodyLatex": "$F_x = 2 \\cdot x + 4 \\cdot y$, $F_y = 4 \\cdot x + 2 \\cdot y$, so $y' = -F_x/F_y = \\frac{- x - 2 \\cdot y}{2 \\cdot x + y}$."
-        },
-        {
-          "stepNumber": 2,
-          "title": "Evaluate",
-          "bodyLatex": "At $(2,3)$: $y' = - \\frac{8}{7}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: dy/dx = - \\frac{8}{7} at point."
-      }
-    },
-    "unlim-M08-q026": {
-      "conceptSummary": "Differentiate implicitly: $F_x + F_y \\cdot y' = 0 \\Rightarrow y' = -F_x/F_y$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Implicit derivative",
-          "bodyLatex": "$F_x = 2 \\cdot x + 6 \\cdot y$, $F_y = 6 \\cdot x + 2 \\cdot y$, so $y' = -F_x/F_y = \\frac{- x - 3 \\cdot y}{3 \\cdot x + y}$."
-        },
-        {
-          "stepNumber": 2,
-          "title": "Evaluate",
-          "bodyLatex": "At $(1,1)$: $y' = -1$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: dy/dx = -1 at point."
-      }
-    },
-    "unlim-M08-q027": {
-      "conceptSummary": "Differentiate implicitly: $F_x + F_y \\cdot y' = 0 \\Rightarrow y' = -F_x/F_y$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Implicit derivative",
-          "bodyLatex": "$F_x = 2 \\cdot x + 8 \\cdot y$, $F_y = 8 \\cdot x + 2 \\cdot y$, so $y' = -F_x/F_y = \\frac{- x - 4 \\cdot y}{4 \\cdot x + y}$."
-        },
-        {
-          "stepNumber": 2,
-          "title": "Evaluate",
-          "bodyLatex": "At $(1,3)$: $y' = - \\frac{13}{7}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: dy/dx = - \\frac{13}{7} at point."
-      }
-    },
-    "unlim-M08-q028": {
-      "conceptSummary": "Differentiate implicitly: $F_x + F_y \\cdot y' = 0 \\Rightarrow y' = -F_x/F_y$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Implicit derivative",
-          "bodyLatex": "$F_x = 2 \\cdot x + 4 \\cdot y$, $F_y = 4 \\cdot x + 2 \\cdot y$, so $y' = -F_x/F_y = \\frac{- x - 2 \\cdot y}{2 \\cdot x + y}$."
-        },
-        {
-          "stepNumber": 2,
-          "title": "Evaluate",
-          "bodyLatex": "At $(2,2)$: $y' = -1$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: dy/dx = -1 at point."
-      }
-    },
-    "unlim-M08-q029": {
-      "conceptSummary": "Differentiate implicitly: $F_x + F_y \\cdot y' = 0 \\Rightarrow y' = -F_x/F_y$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Implicit derivative",
-          "bodyLatex": "$F_x = 2 \\cdot x + 8 \\cdot y$, $F_y = 8 \\cdot x + 2 \\cdot y$, so $y' = -F_x/F_y = \\frac{- x - 4 \\cdot y}{4 \\cdot x + y}$."
-        },
-        {
-          "stepNumber": 2,
-          "title": "Evaluate",
-          "bodyLatex": "At $(2,2)$: $y' = -1$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: dy/dx = -1 at point."
-      }
-    },
-    "unlim-M08-q030": {
-      "conceptSummary": "Differentiate implicitly: $F_x + F_y \\cdot y' = 0 \\Rightarrow y' = -F_x/F_y$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Implicit derivative",
-          "bodyLatex": "$F_x = 2 \\cdot x + 8 \\cdot y$, $F_y = 8 \\cdot x + 2 \\cdot y$, so $y' = -F_x/F_y = \\frac{- x - 4 \\cdot y}{4 \\cdot x + y}$."
-        },
-        {
-          "stepNumber": 2,
-          "title": "Evaluate",
-          "bodyLatex": "At $(1,2)$: $y' = - \\frac{3}{2}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: dy/dx = - \\frac{3}{2} at point."
-      }
-    },
     "unlim-M08-q031": {
       "conceptSummary": "First-order total differential of $z=xy$ is $dz = y\\,dx + x\\,dy$.",
       "steps": [
@@ -661,94 +301,1444 @@
         "note": "sympy: dz = y*dx + x*dy = 12/5."
       }
     },
-    "unlim-M08-q035": {
-      "conceptSummary": "First-order total differential of $z=xy$ is $dz = y\\,dx + x\\,dy$.",
+    "unlim-M08-q041": {
+      "conceptSummary": "If $R$ is homogeneous of degree $n$ then $u = \\ln R$ satisfies $x u_x + y u_y = n$ (wrapped Euler rule with $\\psi = \\ln$).",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Apply the linearisation",
-          "bodyLatex": "$dz = 5\\cdot\\frac{1}{10} + 30\\cdot\\frac{1}{5} = \\frac{13}{2}$."
+          "title": "Degree of the ratio",
+          "bodyLatex": "$\\dfrac{x^{a} - y^{a}}{x^{b} - y^{b}}$ is homogeneous of degree $a - b = 4 - 2 = 2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Wrapped Euler rule",
+          "bodyLatex": "$x u_x + y u_y = n\\dfrac{\\psi(u)}{\\psi'(u)}\\cdot\\dfrac{R'}{R} = n = 2$ for $\\psi = \\ln$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: dz = y*dx + x*dy = 13/2."
+        "note": "sympy: degree = a - b = 2."
       }
     },
-    "unlim-M08-q036": {
-      "conceptSummary": "First-order total differential of $z=xy$ is $dz = y\\,dx + x\\,dy$.",
+    "unlim-M08-q042": {
+      "conceptSummary": "If $R$ is homogeneous of degree $n$ then $u = \\ln R$ satisfies $x u_x + y u_y = n$ (wrapped Euler rule with $\\psi = \\ln$).",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Apply the linearisation",
-          "bodyLatex": "$dz = 5\\cdot\\frac{1}{10} + 20\\cdot\\frac{1}{5} = \\frac{9}{2}$."
+          "title": "Degree of the ratio",
+          "bodyLatex": "$\\dfrac{x^{a} - y^{a}}{x^{b} - y^{b}}$ is homogeneous of degree $a - b = 5 - 2 = 3$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Wrapped Euler rule",
+          "bodyLatex": "$x u_x + y u_y = n\\dfrac{\\psi(u)}{\\psi'(u)}\\cdot\\dfrac{R'}{R} = n = 3$ for $\\psi = \\ln$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: dz = y*dx + x*dy = 9/2."
+        "note": "sympy: degree = a - b = 3."
       }
     },
-    "unlim-M08-q037": {
-      "conceptSummary": "First-order total differential of $z=xy$ is $dz = y\\,dx + x\\,dy$.",
+    "unlim-M08-q043": {
+      "conceptSummary": "If $R$ is homogeneous of degree $n$ then $u = \\ln R$ satisfies $x u_x + y u_y = n$ (wrapped Euler rule with $\\psi = \\ln$).",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Apply the linearisation",
-          "bodyLatex": "$dz = 4\\cdot\\frac{1}{20} + 20\\cdot\\frac{1}{5} = \\frac{21}{5}$."
+          "title": "Degree of the ratio",
+          "bodyLatex": "$\\dfrac{x^{a} - y^{a}}{x^{b} - y^{b}}$ is homogeneous of degree $a - b = 6 - 2 = 4$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Wrapped Euler rule",
+          "bodyLatex": "$x u_x + y u_y = n\\dfrac{\\psi(u)}{\\psi'(u)}\\cdot\\dfrac{R'}{R} = n = 4$ for $\\psi = \\ln$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: dz = y*dx + x*dy = 21/5."
+        "note": "sympy: degree = a - b = 4."
       }
     },
-    "unlim-M08-q038": {
-      "conceptSummary": "First-order total differential of $z=xy$ is $dz = y\\,dx + x\\,dy$.",
+    "unlim-M08-q044": {
+      "conceptSummary": "If $R$ is homogeneous of degree $n$ then $u = \\ln R$ satisfies $x u_x + y u_y = n$ (wrapped Euler rule with $\\psi = \\ln$).",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Apply the linearisation",
-          "bodyLatex": "$dz = 6\\cdot\\frac{1}{10} + 20\\cdot\\frac{1}{5} = \\frac{23}{5}$."
+          "title": "Degree of the ratio",
+          "bodyLatex": "$\\dfrac{x^{a} - y^{a}}{x^{b} - y^{b}}$ is homogeneous of degree $a - b = 5 - 3 = 2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Wrapped Euler rule",
+          "bodyLatex": "$x u_x + y u_y = n\\dfrac{\\psi(u)}{\\psi'(u)}\\cdot\\dfrac{R'}{R} = n = 2$ for $\\psi = \\ln$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: dz = y*dx + x*dy = 23/5."
+        "note": "sympy: degree = a - b = 2."
       }
     },
-    "unlim-M08-q039": {
-      "conceptSummary": "First-order total differential of $z=xy$ is $dz = y\\,dx + x\\,dy$.",
+    "unlim-M08-q045": {
+      "conceptSummary": "For $u = \\tan^{-1}R$ with $R$ homogeneous of degree $n$, $x u_x + y u_y = \\dfrac{n}{2}\\sin 2u$.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Apply the linearisation",
-          "bodyLatex": "$dz = 4\\cdot\\frac{1}{20} + 30\\cdot\\frac{1}{5} = \\frac{31}{5}$."
+          "title": "Evaluate the wrap at the point",
+          "bodyLatex": "$r = R(1, 4) = 1^{2} - 3\\cdot1\\cdot4 + 4^{2} = 5$, so $u_0 = \\tan^{-1} r$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Wrapped Euler value",
+          "bodyLatex": "$x u_x + y u_y = \\sin 2u_0 = \\dfrac{2r}{1+r^{2}} = \\dfrac{10}{26} = \\frac{5}{13}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: dz = y*dx + x*dy = 31/5."
+        "note": "sympy: 2r/(1+r^2) with r = 5 gives 5/13."
       }
     },
-    "unlim-M08-q040": {
-      "conceptSummary": "First-order total differential of $z=xy$ is $dz = y\\,dx + x\\,dy$.",
+    "unlim-M08-q046": {
+      "conceptSummary": "For $u = \\tan^{-1}R$ with $R$ homogeneous of degree $n$, $x u_x + y u_y = \\dfrac{n}{2}\\sin 2u$.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Apply the linearisation",
-          "bodyLatex": "$dz = 6\\cdot\\frac{1}{10} + 10\\cdot\\frac{1}{5} = \\frac{13}{5}$."
+          "title": "Evaluate the wrap at the point",
+          "bodyLatex": "$r = R(4, 1) = 4^{2} - 2\\cdot4\\cdot1 + 1^{2} = 9$, so $u_0 = \\tan^{-1} r$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Wrapped Euler value",
+          "bodyLatex": "$x u_x + y u_y = \\sin 2u_0 = \\dfrac{2r}{1+r^{2}} = \\dfrac{18}{82} = \\frac{9}{41}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: dz = y*dx + x*dy = 13/5."
+        "note": "sympy: 2r/(1+r^2) with r = 9 gives 9/41."
+      }
+    },
+    "unlim-M08-q047": {
+      "conceptSummary": "For $u = \\tan^{-1}R$ with $R$ homogeneous of degree $n$, $x u_x + y u_y = \\dfrac{n}{2}\\sin 2u$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Evaluate the wrap at the point",
+          "bodyLatex": "$r = R(3, 1) = 3^{2} - 3\\cdot3\\cdot1 + 1^{2} = 1$, so $u_0 = \\tan^{-1} r$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Wrapped Euler value",
+          "bodyLatex": "$x u_x + y u_y = \\sin 2u_0 = \\dfrac{2r}{1+r^{2}} = \\dfrac{2}{2} = 1$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 2r/(1+r^2) with r = 1 gives 1."
+      }
+    },
+    "unlim-M08-q048": {
+      "conceptSummary": "For $u = \\tan^{-1}R$ with $R$ homogeneous of degree $n$, $x u_x + y u_y = \\dfrac{n}{2}\\sin 2u$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Evaluate the wrap at the point",
+          "bodyLatex": "$r = R(4, 1) = 4^{2} - 3\\cdot4\\cdot1 + 1^{2} = 5$, so $u_0 = \\tan^{-1} r$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Wrapped Euler value",
+          "bodyLatex": "$x u_x + y u_y = \\sin 2u_0 = \\dfrac{2r}{1+r^{2}} = \\dfrac{10}{26} = \\frac{5}{13}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 2r/(1+r^2) with r = 5 gives 5/13."
+      }
+    },
+    "unlim-M08-q049": {
+      "conceptSummary": "For $u = \\sin^{-1}g$ with $g$ homogeneous of degree $n$, $x u_x + y u_y = \\dfrac{n g}{\\sqrt{1-g^2}} = n\\tan u$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Evaluate the radicand",
+          "bodyLatex": "$r = g(1, 5) = \\dfrac{5\\cdot1 + 12\\cdot5}{169} = \\frac{5}{13}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Wrapped Euler value",
+          "bodyLatex": "$x u_x + y u_y = \\dfrac{r}{\\sqrt{1-r^{2}}} = \\frac{5}{12}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: r/sqrt(1-r^2) with r = 5/13 gives 5/12."
+      }
+    },
+    "unlim-M08-q050": {
+      "conceptSummary": "For $u = \\sin^{-1}g$ with $g$ homogeneous of degree $n$, $x u_x + y u_y = \\dfrac{n g}{\\sqrt{1-g^2}} = n\\tan u$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Evaluate the radicand",
+          "bodyLatex": "$r = g(12, 8) = \\dfrac{5\\cdot12 + 12\\cdot8}{169} = \\frac{12}{13}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Wrapped Euler value",
+          "bodyLatex": "$x u_x + y u_y = \\dfrac{r}{\\sqrt{1-r^{2}}} = \\frac{12}{5}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: r/sqrt(1-r^2) with r = 12/13 gives 12/5."
+      }
+    },
+    "unlim-M08-q051": {
+      "conceptSummary": "For $u = \\sin^{-1}g$ with $g$ homogeneous of degree $n$, $x u_x + y u_y = \\dfrac{n g}{\\sqrt{1-g^2}} = n\\tan u$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Evaluate the radicand",
+          "bodyLatex": "$r = g(12, 5) = \\dfrac{5\\cdot12 + 12\\cdot5}{169} = \\frac{120}{169}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Wrapped Euler value",
+          "bodyLatex": "$x u_x + y u_y = \\dfrac{r}{\\sqrt{1-r^{2}}} = \\frac{120}{119}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: r/sqrt(1-r^2) with r = 120/169 gives 120/119."
+      }
+    },
+    "unlim-M08-q052": {
+      "conceptSummary": "For $u = \\sin^{-1}g$ with $g$ homogeneous of degree $n$, $x u_x + y u_y = \\dfrac{n g}{\\sqrt{1-g^2}} = n\\tan u$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Evaluate the radicand",
+          "bodyLatex": "$r = g(1, 1) = \\dfrac{3\\cdot1 + 4\\cdot1}{25} = \\frac{7}{25}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Wrapped Euler value",
+          "bodyLatex": "$x u_x + y u_y = \\dfrac{r}{\\sqrt{1-r^{2}}} = \\frac{7}{24}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: r/sqrt(1-r^2) with r = 7/25 gives 7/24."
+      }
+    },
+    "unlim-M08-q053": {
+      "conceptSummary": "With $D = x\\partial_x + y\\partial_y$ one has $x^2u_{xx} + 2xyu_{xy} + y^2u_{yy} = D^2u - Du$; for the arcsin wrap this reduces to $\\tan^3 u$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "First-order Euler value",
+          "bodyLatex": "$Du = \\tan u_0 = \\dfrac{r}{\\sqrt{1-r^{2}}} = \\frac{24}{7}$ at the point."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Second-order form",
+          "bodyLatex": "$D^2u = \\sec^2 u_0\\cdot Du$, so $D^2u - Du = \\tan^3 u_0 = \\frac{24}{7}^3 = \\frac{13824}{343}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (r/sqrt(1-r^2))^3 with r = 24/25 gives 13824/343."
+      }
+    },
+    "unlim-M08-q054": {
+      "conceptSummary": "With $D = x\\partial_x + y\\partial_y$ one has $x^2u_{xx} + 2xyu_{xy} + y^2u_{yy} = D^2u - Du$; for the arcsin wrap this reduces to $\\tan^3 u$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "First-order Euler value",
+          "bodyLatex": "$Du = \\tan u_0 = \\dfrac{r}{\\sqrt{1-r^{2}}} = \\frac{3}{4}$ at the point."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Second-order form",
+          "bodyLatex": "$D^2u = \\sec^2 u_0\\cdot Du$, so $D^2u - Du = \\tan^3 u_0 = \\frac{3}{4}^3 = \\frac{27}{64}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (r/sqrt(1-r^2))^3 with r = 3/5 gives 27/64."
+      }
+    },
+    "unlim-M08-q055": {
+      "conceptSummary": "With $D = x\\partial_x + y\\partial_y$ one has $x^2u_{xx} + 2xyu_{xy} + y^2u_{yy} = D^2u - Du$; for the arcsin wrap this reduces to $\\tan^3 u$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "First-order Euler value",
+          "bodyLatex": "$Du = \\tan u_0 = \\dfrac{r}{\\sqrt{1-r^{2}}} = \\frac{4}{3}$ at the point."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Second-order form",
+          "bodyLatex": "$D^2u = \\sec^2 u_0\\cdot Du$, so $D^2u - Du = \\tan^3 u_0 = \\frac{4}{3}^3 = \\frac{64}{27}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (r/sqrt(1-r^2))^3 with r = 4/5 gives 64/27."
+      }
+    },
+    "unlim-M08-q056": {
+      "conceptSummary": "With $D = x\\partial_x + y\\partial_y$ one has $x^2u_{xx} + 2xyu_{xy} + y^2u_{yy} = D^2u - Du$; for the arcsin wrap this reduces to $\\tan^3 u$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "First-order Euler value",
+          "bodyLatex": "$Du = \\tan u_0 = \\dfrac{r}{\\sqrt{1-r^{2}}} = \\frac{15}{8}$ at the point."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Second-order form",
+          "bodyLatex": "$D^2u = \\sec^2 u_0\\cdot Du$, so $D^2u - Du = \\tan^3 u_0 = \\frac{15}{8}^3 = \\frac{3375}{512}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (r/sqrt(1-r^2))^3 with r = 15/17 gives 3375/512."
+      }
+    },
+    "unlim-M08-q057": {
+      "conceptSummary": "Matching the coefficients of the $1/t$ term on both sides of the radial identity fixes $n$ in terms of the dimension exponent $p$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Expand both sides",
+          "bodyLatex": "$\\dfrac{1}{r^{5}}\\partial_r(r^{p}\\theta_r) = \\left[-\\dfrac{5+1}{2t} + \\dfrac{r^{2}}{4t^{2}}\\right]\\theta$ and $\\theta_t = \\left[\\dfrac{n}{t} + \\dfrac{r^{2}}{4t^{2}}\\right]\\theta$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Match the 1/t coefficient",
+          "bodyLatex": "$n = -\\dfrac{5+1}{2} = -3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: n = -(p+1)/2 with p = 5 gives -3."
+      }
+    },
+    "unlim-M08-q058": {
+      "conceptSummary": "Matching the coefficients of the $1/t$ term on both sides of the radial identity fixes $n$ in terms of the dimension exponent $p$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Expand both sides",
+          "bodyLatex": "$\\dfrac{1}{r^{2}}\\partial_r(r^{p}\\theta_r) = \\left[-\\dfrac{2+1}{2t} + \\dfrac{r^{2}}{4t^{2}}\\right]\\theta$ and $\\theta_t = \\left[\\dfrac{n}{t} + \\dfrac{r^{2}}{4t^{2}}\\right]\\theta$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Match the 1/t coefficient",
+          "bodyLatex": "$n = -\\dfrac{2+1}{2} = - \\frac{3}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: n = -(p+1)/2 with p = 2 gives -3/2."
+      }
+    },
+    "unlim-M08-q059": {
+      "conceptSummary": "Matching the coefficients of the $1/t$ term on both sides of the radial identity fixes $n$ in terms of the dimension exponent $p$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Expand both sides",
+          "bodyLatex": "$\\dfrac{1}{r^{4}}\\partial_r(r^{p}\\theta_r) = \\left[-\\dfrac{4+1}{2t} + \\dfrac{r^{2}}{4t^{2}}\\right]\\theta$ and $\\theta_t = \\left[\\dfrac{n}{t} + \\dfrac{r^{2}}{4t^{2}}\\right]\\theta$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Match the 1/t coefficient",
+          "bodyLatex": "$n = -\\dfrac{4+1}{2} = - \\frac{5}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: n = -(p+1)/2 with p = 4 gives -5/2."
+      }
+    },
+    "unlim-M08-q060": {
+      "conceptSummary": "Matching the coefficients of the $1/t$ term on both sides of the radial identity fixes $n$ in terms of the dimension exponent $p$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Expand both sides",
+          "bodyLatex": "$\\dfrac{1}{r^{3}}\\partial_r(r^{p}\\theta_r) = \\left[-\\dfrac{3+1}{2t} + \\dfrac{r^{2}}{4t^{2}}\\right]\\theta$ and $\\theta_t = \\left[\\dfrac{n}{t} + \\dfrac{r^{2}}{4t^{2}}\\right]\\theta$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Match the 1/t coefficient",
+          "bodyLatex": "$n = -\\dfrac{3+1}{2} = -2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: n = -(p+1)/2 with p = 3 gives -2."
+      }
+    },
+    "unlim-M08-q061": {
+      "conceptSummary": "Along the characteristic direction $(a, b)$ the derivatives of $f(ay - bx)$ cancel, leaving $a\\alpha + b\\beta$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Differentiate",
+          "bodyLatex": "$u_x = 1 - 1f'$, $u_y = 3 + 1f'$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Cancel the functional term",
+          "bodyLatex": "$\\dfrac{\\partial u}{\\partial x} + \\dfrac{\\partial u}{\\partial y} = 1(1 - 1f') + 1(3 + 1f') = 4$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: a*al + b*be = 4."
+      }
+    },
+    "unlim-M08-q062": {
+      "conceptSummary": "Along the characteristic direction $(a, b)$ the derivatives of $f(ay - bx)$ cancel, leaving $a\\alpha + b\\beta$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Differentiate",
+          "bodyLatex": "$u_x = 3 - 2f'$, $u_y = 1 + 1f'$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Cancel the functional term",
+          "bodyLatex": "$\\dfrac{\\partial u}{\\partial x} + 2\\dfrac{\\partial u}{\\partial y} = 1(3 - 2f') + 2(1 + 1f') = 5$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: a*al + b*be = 5."
+      }
+    },
+    "unlim-M08-q063": {
+      "conceptSummary": "Along the characteristic direction $(a, b)$ the derivatives of $f(ay - bx)$ cancel, leaving $a\\alpha + b\\beta$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Differentiate",
+          "bodyLatex": "$u_x = 3 - 1f'$, $u_y = 1 + 2f'$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Cancel the functional term",
+          "bodyLatex": "$2\\dfrac{\\partial u}{\\partial x} + \\dfrac{\\partial u}{\\partial y} = 2(3 - 1f') + 1(1 + 2f') = 7$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: a*al + b*be = 7."
+      }
+    },
+    "unlim-M08-q064": {
+      "conceptSummary": "Along the characteristic direction $(a, b)$ the derivatives of $f(ay - bx)$ cancel, leaving $a\\alpha + b\\beta$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Differentiate",
+          "bodyLatex": "$u_x = 2 - 3f'$, $u_y = 2 + 1f'$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Cancel the functional term",
+          "bodyLatex": "$\\dfrac{\\partial u}{\\partial x} + 3\\dfrac{\\partial u}{\\partial y} = 1(2 - 3f') + 3(2 + 1f') = 8$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: a*al + b*be = 8."
+      }
+    },
+    "unlim-M08-q065": {
+      "conceptSummary": "Setting the two partials equal at the point separates the unknown coefficients and fixes their ratio.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute the partials",
+          "bodyLatex": "$f_x = \\dfrac{2ax}{y} - \\dfrac{by^2}{x^2}$, $f_y = -\\dfrac{ax^2}{y^2} + \\dfrac{2by}{x}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Equate at the point",
+          "bodyLatex": "$\\dfrac{a}{b} = \\dfrac{2y_0/x_0 + y_0^2/x_0^{2}}{2x_0/y_0 + x_0^{2}/y_0^{2}} = \\frac{640}{297}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: a/b = 640/297 at (3, 4)."
+      }
+    },
+    "unlim-M08-q066": {
+      "conceptSummary": "Setting the two partials equal at the point separates the unknown coefficients and fixes their ratio.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute the partials",
+          "bodyLatex": "$f_x = \\dfrac{2ax}{y} - \\dfrac{by^2}{x^2}$, $f_y = -\\dfrac{ax^2}{y^2} + \\dfrac{2by}{x}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Equate at the point",
+          "bodyLatex": "$\\dfrac{a}{b} = \\dfrac{2y_0/x_0 + y_0^2/x_0^{2}}{2x_0/y_0 + x_0^{2}/y_0^{2}} = 1$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: a/b = 1 at (4, 4)."
+      }
+    },
+    "unlim-M08-q067": {
+      "conceptSummary": "Setting the two partials equal at the point separates the unknown coefficients and fixes their ratio.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute the partials",
+          "bodyLatex": "$f_x = \\dfrac{2ax}{y} - \\dfrac{by^2}{x^2}$, $f_y = -\\dfrac{ax^2}{y^2} + \\dfrac{2by}{x}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Equate at the point",
+          "bodyLatex": "$\\dfrac{a}{b} = \\dfrac{2y_0/x_0 + y_0^2/x_0^{2}}{2x_0/y_0 + x_0^{2}/y_0^{2}} = 1$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: a/b = 1 at (3, 3)."
+      }
+    },
+    "unlim-M08-q068": {
+      "conceptSummary": "Setting the two partials equal at the point separates the unknown coefficients and fixes their ratio.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute the partials",
+          "bodyLatex": "$f_x = \\dfrac{2ax}{y} - \\dfrac{by^2}{x^2}$, $f_y = -\\dfrac{ax^2}{y^2} + \\dfrac{2by}{x}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Equate at the point",
+          "bodyLatex": "$\\dfrac{a}{b} = \\dfrac{2y_0/x_0 + y_0^2/x_0^{2}}{2x_0/y_0 + x_0^{2}/y_0^{2}} = \\frac{297}{640}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: a/b = 297/640 at (4, 3)."
+      }
+    },
+    "unlim-M08-q069": {
+      "conceptSummary": "Splitting the log turns $u$ into three two-variable logs; each partial contributes two reciprocal terms.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Split the logarithm",
+          "bodyLatex": "$u = \\ln(x+y) + \\ln(y+z) + \\ln(z+x)$, so $u_x = \\dfrac{1}{x+y} + \\dfrac{1}{z+x}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Sum the three partials",
+          "bodyLatex": "$u_x + u_y + u_z = 2\\left[\\dfrac{1}{x+y} + \\dfrac{1}{y+z} + \\dfrac{1}{z+x}\\right] = \\frac{7}{5}$ at $(1, 2, 4)$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: partial sum = 7/5 at (1, 2, 4)."
+      }
+    },
+    "unlim-M08-q070": {
+      "conceptSummary": "Splitting the log turns $u$ into three two-variable logs; each partial contributes two reciprocal terms.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Split the logarithm",
+          "bodyLatex": "$u = \\ln(x+y) + \\ln(y+z) + \\ln(z+x)$, so $u_x = \\dfrac{1}{x+y} + \\dfrac{1}{z+x}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Sum the three partials",
+          "bodyLatex": "$u_x + u_y + u_z = 2\\left[\\dfrac{1}{x+y} + \\dfrac{1}{y+z} + \\dfrac{1}{z+x}\\right] = \\frac{7}{3}$ at $(1, 1, 2)$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: partial sum = 7/3 at (1, 1, 2)."
+      }
+    },
+    "unlim-M08-q071": {
+      "conceptSummary": "Splitting the log turns $u$ into three two-variable logs; each partial contributes two reciprocal terms.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Split the logarithm",
+          "bodyLatex": "$u = \\ln(x+y) + \\ln(y+z) + \\ln(z+x)$, so $u_x = \\dfrac{1}{x+y} + \\dfrac{1}{z+x}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Sum the three partials",
+          "bodyLatex": "$u_x + u_y + u_z = 2\\left[\\dfrac{1}{x+y} + \\dfrac{1}{y+z} + \\dfrac{1}{z+x}\\right] = \\frac{83}{70}$ at $(1, 3, 4)$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: partial sum = 83/70 at (1, 3, 4)."
+      }
+    },
+    "unlim-M08-q072": {
+      "conceptSummary": "Splitting the log turns $u$ into three two-variable logs; each partial contributes two reciprocal terms.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Split the logarithm",
+          "bodyLatex": "$u = \\ln(x+y) + \\ln(y+z) + \\ln(z+x)$, so $u_x = \\dfrac{1}{x+y} + \\dfrac{1}{z+x}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Sum the three partials",
+          "bodyLatex": "$u_x + u_y + u_z = 2\\left[\\dfrac{1}{x+y} + \\dfrac{1}{y+z} + \\dfrac{1}{z+x}\\right] = 2$ at $(1, 1, 3)$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: partial sum = 2 at (1, 1, 3)."
+      }
+    },
+    "unlim-M08-q073": {
+      "conceptSummary": "At a corner the partial is taken from the definition: $f_x(0,0) = \\lim_{h \\to 0} \\dfrac{f(h,0) - f(0,0)}{h}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Restrict to the x-axis",
+          "bodyLatex": "$f(h,0) = \\dfrac{h\\cdot a h^{2}}{c h^{2}} = \\dfrac{2}{2}h$ for $h \\neq 0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Take the limit",
+          "bodyLatex": "$f_x(0,0) = \\lim_{h \\to 0} \\dfrac{(a/c)h}{h} = 1$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: f_x(0,0) = a/c = 1."
+      }
+    },
+    "unlim-M08-q074": {
+      "conceptSummary": "At a corner the partial is taken from the definition: $f_x(0,0) = \\lim_{h \\to 0} \\dfrac{f(h,0) - f(0,0)}{h}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Restrict to the x-axis",
+          "bodyLatex": "$f(h,0) = \\dfrac{h\\cdot a h^{2}}{c h^{2}} = \\dfrac{3}{2}h$ for $h \\neq 0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Take the limit",
+          "bodyLatex": "$f_x(0,0) = \\lim_{h \\to 0} \\dfrac{(a/c)h}{h} = \\frac{3}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: f_x(0,0) = a/c = 3/2."
+      }
+    },
+    "unlim-M08-q075": {
+      "conceptSummary": "At a corner the partial is taken from the definition: $f_x(0,0) = \\lim_{h \\to 0} \\dfrac{f(h,0) - f(0,0)}{h}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Restrict to the x-axis",
+          "bodyLatex": "$f(h,0) = \\dfrac{h\\cdot a h^{2}}{c h^{2}} = \\dfrac{2}{1}h$ for $h \\neq 0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Take the limit",
+          "bodyLatex": "$f_x(0,0) = \\lim_{h \\to 0} \\dfrac{(a/c)h}{h} = 2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: f_x(0,0) = a/c = 2."
+      }
+    },
+    "unlim-M08-q076": {
+      "conceptSummary": "At a corner the partial is taken from the definition: $f_x(0,0) = \\lim_{h \\to 0} \\dfrac{f(h,0) - f(0,0)}{h}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Restrict to the x-axis",
+          "bodyLatex": "$f(h,0) = \\dfrac{h\\cdot a h^{2}}{c h^{2}} = \\dfrac{3}{1}h$ for $h \\neq 0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Take the limit",
+          "bodyLatex": "$f_x(0,0) = \\lim_{h \\to 0} \\dfrac{(a/c)h}{h} = 3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: f_x(0,0) = a/c = 3."
+      }
+    },
+    "unlim-M08-q077": {
+      "conceptSummary": "$x z_x + y z_y$ weights each partial by its variable; for a log the numerator collects the exponent of each term.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Differentiate the log",
+          "bodyLatex": "$z_x = \\dfrac{a x^{a-1}}{x^{a} + y^{b}}$, so $x z_x = \\dfrac{a x^{a}}{x^{a} + y^{b}}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Add the y-part and evaluate",
+          "bodyLatex": "$x z_x + y z_y = \\dfrac{a x^{a} + b y^{b}}{x^{a} + y^{b}} = \\dfrac{22}{10} = \\frac{11}{5}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: weighted sum = 11/5 at (3, 1)."
+      }
+    },
+    "unlim-M08-q078": {
+      "conceptSummary": "$x z_x + y z_y$ weights each partial by its variable; for a log the numerator collects the exponent of each term.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Differentiate the log",
+          "bodyLatex": "$z_x = \\dfrac{a x^{a-1}}{x^{a} + y^{b}}$, so $x z_x = \\dfrac{a x^{a}}{x^{a} + y^{b}}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Add the y-part and evaluate",
+          "bodyLatex": "$x z_x + y z_y = \\dfrac{a x^{a} + b y^{b}}{x^{a} + y^{b}} = \\dfrac{35}{17} = \\frac{35}{17}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: weighted sum = 35/17 at (4, 1)."
+      }
+    },
+    "unlim-M08-q079": {
+      "conceptSummary": "$x z_x + y z_y$ weights each partial by its variable; for a log the numerator collects the exponent of each term.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Differentiate the log",
+          "bodyLatex": "$z_x = \\dfrac{a x^{a-1}}{x^{a} + y^{b}}$, so $x z_x = \\dfrac{a x^{a}}{x^{a} + y^{b}}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Add the y-part and evaluate",
+          "bodyLatex": "$x z_x + y z_y = \\dfrac{a x^{a} + b y^{b}}{x^{a} + y^{b}} = \\dfrac{113}{43} = \\frac{113}{43}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: weighted sum = 113/43 at (3, 4)."
+      }
+    },
+    "unlim-M08-q080": {
+      "conceptSummary": "$x z_x + y z_y$ weights each partial by its variable; for a log the numerator collects the exponent of each term.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Differentiate the log",
+          "bodyLatex": "$z_x = \\dfrac{a x^{a-1}}{x^{a} + y^{b}}$, so $x z_x = \\dfrac{a x^{a}}{x^{a} + y^{b}}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Add the y-part and evaluate",
+          "bodyLatex": "$x z_x + y z_y = \\dfrac{a x^{a} + b y^{b}}{x^{a} + y^{b}} = \\dfrac{66}{17} = \\frac{66}{17}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: weighted sum = 66/17 at (1, 2)."
+      }
+    },
+    "unlim-M08-q081": {
+      "conceptSummary": "The weight $\\sin 2x = 2\\tan x\\cos^2 x$ turns each partial into $2k\\tan^k x$, which collapses over the common denominator.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Weighted x-partial",
+          "bodyLatex": "$\\sin 2x\\, z_x = \\dfrac{2k\\tan^{k}x}{\\tan^{k}x + \\tan^{k}y}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Collapse the sum",
+          "bodyLatex": "$\\sin 2x\\,z_x + \\sin 2y\\,z_y = \\dfrac{2k(\\tan^{k}x + \\tan^{k}y)}{\\tan^{k}x + \\tan^{k}y} = 6$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: weighted sum = 2k = 6."
+      }
+    },
+    "unlim-M08-q082": {
+      "conceptSummary": "The weight $\\sin 2x = 2\\tan x\\cos^2 x$ turns each partial into $2k\\tan^k x$, which collapses over the common denominator.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Weighted x-partial",
+          "bodyLatex": "$\\sin 2x\\, z_x = \\dfrac{2k\\tan^{k}x}{\\tan^{k}x + \\tan^{k}y}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Collapse the sum",
+          "bodyLatex": "$\\sin 2x\\,z_x + \\sin 2y\\,z_y = \\dfrac{2k(\\tan^{k}x + \\tan^{k}y)}{\\tan^{k}x + \\tan^{k}y} = 4$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: weighted sum = 2k = 4."
+      }
+    },
+    "unlim-M08-q083": {
+      "conceptSummary": "The weight $\\sin 2x = 2\\tan x\\cos^2 x$ turns each partial into $2k\\tan^k x$, which collapses over the common denominator.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Weighted x-partial",
+          "bodyLatex": "$\\sin 2x\\, z_x = \\dfrac{2k\\tan^{k}x}{\\tan^{k}x + \\tan^{k}y}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Collapse the sum",
+          "bodyLatex": "$\\sin 2x\\,z_x + \\sin 2y\\,z_y = \\dfrac{2k(\\tan^{k}x + \\tan^{k}y)}{\\tan^{k}x + \\tan^{k}y} = 10$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: weighted sum = 2k = 10."
+      }
+    },
+    "unlim-M08-q084": {
+      "conceptSummary": "The weight $\\sin 2x = 2\\tan x\\cos^2 x$ turns each partial into $2k\\tan^k x$, which collapses over the common denominator.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Weighted x-partial",
+          "bodyLatex": "$\\sin 2x\\, z_x = \\dfrac{2k\\tan^{k}x}{\\tan^{k}x + \\tan^{k}y}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Collapse the sum",
+          "bodyLatex": "$\\sin 2x\\,z_x + \\sin 2y\\,z_y = \\dfrac{2k(\\tan^{k}x + \\tan^{k}y)}{\\tan^{k}x + \\tan^{k}y} = 8$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: weighted sum = 2k = 8."
+      }
+    },
+    "unlim-M08-q085": {
+      "conceptSummary": "Taking $\\ln$ of $x^x z = cy$ linearises the power: $x\\ln x + \\ln z = \\ln c + \\ln y$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Logarithmic differentiation",
+          "bodyLatex": "$z_x = -z(1 + \\ln x)$ and $z_y = \\dfrac{c}{x^x}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate at the point",
+          "bodyLatex": "At $x = 1$: $z_x + z_y = -6 + 2 = -4$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: -z0*(1+ln 1) + c = -4."
+      }
+    },
+    "unlim-M08-q086": {
+      "conceptSummary": "Taking $\\ln$ of $x^x z = cy$ linearises the power: $x\\ln x + \\ln z = \\ln c + \\ln y$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Logarithmic differentiation",
+          "bodyLatex": "$z_x = -z(1 + \\ln x)$ and $z_y = \\dfrac{c}{x^x}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate at the point",
+          "bodyLatex": "At $x = 1$: $z_x + z_y = -9 + 3 = -6$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: -z0*(1+ln 1) + c = -6."
+      }
+    },
+    "unlim-M08-q087": {
+      "conceptSummary": "Taking $\\ln$ of $x^x z = cy$ linearises the power: $x\\ln x + \\ln z = \\ln c + \\ln y$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Logarithmic differentiation",
+          "bodyLatex": "$z_x = -z(1 + \\ln x)$ and $z_y = \\dfrac{c}{x^x}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate at the point",
+          "bodyLatex": "At $x = 1$: $z_x + z_y = -8 + 2 = -6$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: -z0*(1+ln 1) + c = -6."
+      }
+    },
+    "unlim-M08-q088": {
+      "conceptSummary": "Taking $\\ln$ of $x^x z = cy$ linearises the power: $x\\ln x + \\ln z = \\ln c + \\ln y$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Logarithmic differentiation",
+          "bodyLatex": "$z_x = -z(1 + \\ln x)$ and $z_y = \\dfrac{c}{x^x}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate at the point",
+          "bodyLatex": "At $x = 1$: $z_x + z_y = -3 + 3 = 0$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: -z0*(1+ln 1) + c = 0."
+      }
+    },
+    "unlim-M08-q089": {
+      "conceptSummary": "Differentiate with respect to $x$ first, then $y$: each monomial $x^m y^n$ contributes $mn\\,x^{m-1}y^{n-1}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "First partial",
+          "bodyLatex": "$u_x = 34x^{4-1}y^{2} + 32x^{2-1}y^{4}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Differentiate in y and evaluate",
+          "bodyLatex": "$u_{xy} = 42\\left(3x^{4-1}y^{2-1} + 3x^{2-1}y^{4-1}\\right) = 1872$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: u_xy = 1872 at (3, 2)."
+      }
+    },
+    "unlim-M08-q090": {
+      "conceptSummary": "Differentiate with respect to $x$ first, then $y$: each monomial $x^m y^n$ contributes $mn\\,x^{m-1}y^{n-1}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "First partial",
+          "bodyLatex": "$u_x = 33x^{3-1}y^{2} + 22x^{2-1}y^{3}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Differentiate in y and evaluate",
+          "bodyLatex": "$u_{xy} = 32\\left(3x^{3-1}y^{2-1} + 2x^{2-1}y^{3-1}\\right) = 96$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: u_xy = 96 at (2, 1)."
+      }
+    },
+    "unlim-M08-q091": {
+      "conceptSummary": "Differentiate with respect to $x$ first, then $y$: each monomial $x^m y^n$ contributes $mn\\,x^{m-1}y^{n-1}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "First partial",
+          "bodyLatex": "$u_x = 32x^{2-1}y^{1} + 31x^{1-1}y^{2}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Differentiate in y and evaluate",
+          "bodyLatex": "$u_{xy} = 21\\left(3x^{2-1}y^{1-1} + 3x^{1-1}y^{2-1}\\right) = 24$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: u_xy = 24 at (2, 2)."
+      }
+    },
+    "unlim-M08-q092": {
+      "conceptSummary": "Differentiate with respect to $x$ first, then $y$: each monomial $x^m y^n$ contributes $mn\\,x^{m-1}y^{n-1}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "First partial",
+          "bodyLatex": "$u_x = 33x^{3-1}y^{2} + 32x^{2-1}y^{3}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Differentiate in y and evaluate",
+          "bodyLatex": "$u_{xy} = 32\\left(3x^{3-1}y^{2-1} + 3x^{2-1}y^{3-1}\\right) = 108$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: u_xy = 108 at (1, 2)."
+      }
+    },
+    "unlim-M08-q093": {
+      "conceptSummary": "The Laplacian sums the two pure second partials; each cubic monomial contributes its power twice.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Second pure partials",
+          "bodyLatex": "$u_{xx} = 63x + 22y$, $u_{yy} = 23x + 62y$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Sum and evaluate",
+          "bodyLatex": "$u_{xx} + u_{yy} = 24\\,x + 16\\,y = 104$ at $(3, 2)$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: Laplacian = 104 at (3, 2)."
+      }
+    },
+    "unlim-M08-q094": {
+      "conceptSummary": "The Laplacian sums the two pure second partials; each cubic monomial contributes its power twice.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Second pure partials",
+          "bodyLatex": "$u_{xx} = 63x + 22y$, $u_{yy} = 23x + 63y$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Sum and evaluate",
+          "bodyLatex": "$u_{xx} + u_{yy} = 24\\,x + 22\\,y = 70$ at $(2, 1)$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: Laplacian = 70 at (2, 1)."
+      }
+    },
+    "unlim-M08-q095": {
+      "conceptSummary": "The Laplacian sums the two pure second partials; each cubic monomial contributes its power twice.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Second pure partials",
+          "bodyLatex": "$u_{xx} = 63x + 23y$, $u_{yy} = 22x + 63y$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Sum and evaluate",
+          "bodyLatex": "$u_{xx} + u_{yy} = 22\\,x + 24\\,y = 92$ at $(2, 2)$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: Laplacian = 92 at (2, 2)."
+      }
+    },
+    "unlim-M08-q096": {
+      "conceptSummary": "The Laplacian sums the two pure second partials; each cubic monomial contributes its power twice.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Second pure partials",
+          "bodyLatex": "$u_{xx} = 62x + 22y$, $u_{yy} = 22x + 63y$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Sum and evaluate",
+          "bodyLatex": "$u_{xx} + u_{yy} = 16\\,x + 22\\,y = 76$ at $(2, 2)$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: Laplacian = 76 at (2, 2)."
+      }
+    },
+    "unlim-M08-q097": {
+      "conceptSummary": "For a homogeneous $f$ of degree $p$ the second-order Euler form equals $p(p-1)f$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Evaluate f at the point",
+          "bodyLatex": "$f(2, 1) = 2^{3} + 3\\cdot2^{3-1}\\cdot1^{1} + 1^{3} = 21$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Apply the second-order Euler identity",
+          "bodyLatex": "$x^2f_{xx} + 2xyf_{xy} + y^2f_{yy} = 3(3-1)f = 126$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: p(p-1)*f = 126 at (2, 1)."
+      }
+    },
+    "unlim-M08-q098": {
+      "conceptSummary": "For a homogeneous $f$ of degree $p$ the second-order Euler form equals $p(p-1)f$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Evaluate f at the point",
+          "bodyLatex": "$f(3, 2) = 3^{4} + 3\\cdot3^{4-2}\\cdot2^{2} + 2^{4} = 205$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Apply the second-order Euler identity",
+          "bodyLatex": "$x^2f_{xx} + 2xyf_{xy} + y^2f_{yy} = 4(4-1)f = 2460$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: p(p-1)*f = 2460 at (3, 2)."
+      }
+    },
+    "unlim-M08-q099": {
+      "conceptSummary": "For a homogeneous $f$ of degree $p$ the second-order Euler form equals $p(p-1)f$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Evaluate f at the point",
+          "bodyLatex": "$f(1, 2) = 1^{4} + 3\\cdot1^{4-2}\\cdot2^{2} + 2^{4} = 29$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Apply the second-order Euler identity",
+          "bodyLatex": "$x^2f_{xx} + 2xyf_{xy} + y^2f_{yy} = 4(4-1)f = 348$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: p(p-1)*f = 348 at (1, 2)."
+      }
+    },
+    "unlim-M08-q100": {
+      "conceptSummary": "For a homogeneous $f$ of degree $p$ the second-order Euler form equals $p(p-1)f$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Evaluate f at the point",
+          "bodyLatex": "$f(3, 1) = 3^{3} + 3\\cdot3^{3-1}\\cdot1^{1} + 1^{3} = 55$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Apply the second-order Euler identity",
+          "bodyLatex": "$x^2f_{xx} + 2xyf_{xy} + y^2f_{yy} = 3(3-1)f = 330$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: p(p-1)*f = 330 at (3, 1)."
+      }
+    },
+    "unlim-M08-q101": {
+      "conceptSummary": "Chain rule: $\\dfrac{dz}{dt} = z_x\\dfrac{dx}{dt} + z_y\\dfrac{dy}{dt}$ with both paths evaluated at $t_0$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Path derivatives",
+          "bodyLatex": "$\\dfrac{dx}{dt} = 2t + 3$, $\\dfrac{dy}{dt} = 3t^{2} + 2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Assemble and evaluate",
+          "bodyLatex": "$\\dfrac{dz}{dt} = 3x^{3-1}y^{3}(2t + 3) + 3x^{3}y^{3-1}(3t^{2} + 2) = 15120$ at $t = 1$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dz/dt at t0 = 15120."
+      }
+    },
+    "unlim-M08-q102": {
+      "conceptSummary": "Chain rule: $\\dfrac{dz}{dt} = z_x\\dfrac{dx}{dt} + z_y\\dfrac{dy}{dt}$ with both paths evaluated at $t_0$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Path derivatives",
+          "bodyLatex": "$\\dfrac{dx}{dt} = 2t + 3$, $\\dfrac{dy}{dt} = 3t^{2} + 2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Assemble and evaluate",
+          "bodyLatex": "$\\dfrac{dz}{dt} = 2x^{2-1}y^{2}(2t + 3) + 2x^{2}y^{2-1}(3t^{2} + 2) = 972972$ at $t = 3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dz/dt at t0 = 972972."
+      }
+    },
+    "unlim-M08-q103": {
+      "conceptSummary": "Chain rule: $\\dfrac{dz}{dt} = z_x\\dfrac{dx}{dt} + z_y\\dfrac{dy}{dt}$ with both paths evaluated at $t_0$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Path derivatives",
+          "bodyLatex": "$\\dfrac{dx}{dt} = 2t + 3$, $\\dfrac{dy}{dt} = 3t^{2} + 3$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Assemble and evaluate",
+          "bodyLatex": "$\\dfrac{dz}{dt} = 3x^{3-1}y^{3}(2t + 3) + 3x^{3}y^{3-1}(3t^{2} + 3) = 33792$ at $t = 1$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dz/dt at t0 = 33792."
+      }
+    },
+    "unlim-M08-q104": {
+      "conceptSummary": "Chain rule: $\\dfrac{dz}{dt} = z_x\\dfrac{dx}{dt} + z_y\\dfrac{dy}{dt}$ with both paths evaluated at $t_0$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Path derivatives",
+          "bodyLatex": "$\\dfrac{dx}{dt} = 2t + 3$, $\\dfrac{dy}{dt} = 3t^{2} + 2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Assemble and evaluate",
+          "bodyLatex": "$\\dfrac{dz}{dt} = 3x^{3-1}y^{3}(2t + 3) + 3x^{3}y^{3-1}(3t^{2} + 2) = 866918052$ at $t = 3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dz/dt at t0 = 866918052."
+      }
+    },
+    "unlim-M08-q105": {
+      "conceptSummary": "$\\Delta z \\approx dz = z_x\\,\\Delta x + z_y\\,\\Delta y$ with both partials evaluated at the base point.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Partial derivatives at the point",
+          "bodyLatex": "$z_x = 23x + 3y = 30$, $z_y = 22y + 3x = 25$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Linearise",
+          "bodyLatex": "$dz = 30\\cdot1 + 25\\cdot2 = 80$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dz = 80."
+      }
+    },
+    "unlim-M08-q106": {
+      "conceptSummary": "$\\Delta z \\approx dz = z_x\\,\\Delta x + z_y\\,\\Delta y$ with both partials evaluated at the base point.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Partial derivatives at the point",
+          "bodyLatex": "$z_x = 22x + 3y = 13$, $z_y = 23y + 3x = 21$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Linearise",
+          "bodyLatex": "$dz = 13\\cdot2 + 21\\cdot1 = 47$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dz = 47."
+      }
+    },
+    "unlim-M08-q107": {
+      "conceptSummary": "$\\Delta z \\approx dz = z_x\\,\\Delta x + z_y\\,\\Delta y$ with both partials evaluated at the base point.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Partial derivatives at the point",
+          "bodyLatex": "$z_x = 23x + 3y = 15$, $z_y = 22y + 3x = 10$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Linearise",
+          "bodyLatex": "$dz = 15\\cdot2 + 10\\cdot2 = 50$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dz = 50."
+      }
+    },
+    "unlim-M08-q108": {
+      "conceptSummary": "$\\Delta z \\approx dz = z_x\\,\\Delta x + z_y\\,\\Delta y$ with both partials evaluated at the base point.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Partial derivatives at the point",
+          "bodyLatex": "$z_x = 22x + 3y = 17$, $z_y = 22y + 3x = 18$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Linearise",
+          "bodyLatex": "$dz = 17\\cdot1 + 18\\cdot2 = 53$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dz = 53."
+      }
+    },
+    "unlim-M08-q109": {
+      "conceptSummary": "For $F(x,y,z) = c$ with $F_z \\neq 0$ the implicit function theorem gives $\\dfrac{\\partial z}{\\partial x} = -\\dfrac{F_x}{F_z}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Form the gradient",
+          "bodyLatex": "$F_x = 2x + 2yz$, $F_z = 2z + 2xy$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate the ratio",
+          "bodyLatex": "$\\dfrac{\\partial z}{\\partial x} = -\\dfrac{2\\cdot3 + 2\\cdot3\\cdot5}{2\\cdot5 + 2\\cdot3\\cdot3} = - \\frac{9}{7}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: -F_x/F_z = -9/7 at (3, 3, 5)."
+      }
+    },
+    "unlim-M08-q110": {
+      "conceptSummary": "For $F(x,y,z) = c$ with $F_z \\neq 0$ the implicit function theorem gives $\\dfrac{\\partial z}{\\partial x} = -\\dfrac{F_x}{F_z}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Form the gradient",
+          "bodyLatex": "$F_x = 2x + 2yz$, $F_z = 2z + 2xy$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate the ratio",
+          "bodyLatex": "$\\dfrac{\\partial z}{\\partial x} = -\\dfrac{2\\cdot4 + 2\\cdot3\\cdot1}{2\\cdot1 + 2\\cdot4\\cdot3} = - \\frac{7}{13}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: -F_x/F_z = -7/13 at (4, 3, 1)."
+      }
+    },
+    "unlim-M08-q111": {
+      "conceptSummary": "For $F(x,y,z) = c$ with $F_z \\neq 0$ the implicit function theorem gives $\\dfrac{\\partial z}{\\partial x} = -\\dfrac{F_x}{F_z}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Form the gradient",
+          "bodyLatex": "$F_x = 2x + 2yz$, $F_z = 2z + 2xy$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate the ratio",
+          "bodyLatex": "$\\dfrac{\\partial z}{\\partial x} = -\\dfrac{2\\cdot4 + 2\\cdot5\\cdot2}{2\\cdot2 + 2\\cdot4\\cdot5} = - \\frac{7}{11}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: -F_x/F_z = -7/11 at (4, 5, 2)."
+      }
+    },
+    "unlim-M08-q112": {
+      "conceptSummary": "For $F(x,y,z) = c$ with $F_z \\neq 0$ the implicit function theorem gives $\\dfrac{\\partial z}{\\partial x} = -\\dfrac{F_x}{F_z}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Form the gradient",
+          "bodyLatex": "$F_x = 2x + 2yz$, $F_z = 2z + 2xy$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate the ratio",
+          "bodyLatex": "$\\dfrac{\\partial z}{\\partial x} = -\\dfrac{2\\cdot3 + 2\\cdot4\\cdot1}{2\\cdot1 + 2\\cdot3\\cdot4} = - \\frac{7}{13}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: -F_x/F_z = -7/13 at (3, 4, 1)."
       }
     }
   }
