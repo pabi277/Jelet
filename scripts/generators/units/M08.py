@@ -500,9 +500,13 @@ class M08EqualityOfPartials(BaseGenerator):
     def make(self, rng: SeededRNG):
         x0, y0 = rng.choice(self._POINTS)
         # f = a x^2/y + b y^2/x; f_x = f_y at (x0,y0) fixes a/b.
-        num = 2 * sp.Rational(y0, x0) + sp.Rational(y0, x0 ** 2)
-        den = 2 * sp.Rational(x0, y0) + sp.Rational(x0 ** 2, y0 ** 2)
-        ans = sp.simplify(num / den)
+        # Round-2 blocker fix: derive the ratio by symbolic solve of the stem's
+        # own partials (f_x = 2ax/y - b y^2/x^2, f_y = -a x^2/y^2 + 2by/x)
+        # instead of a hand-typed closed form (which had y/x^2 for y^2/x^2).
+        a_, b_, xs, ys = sp.symbols("a b x y", positive=True)
+        f_ = a_ * xs ** 2 / ys + b_ * ys ** 2 / xs
+        b_of_a = sp.solve(sp.diff(f_, xs) - sp.diff(f_, ys), b_)[0]
+        ans = sp.simplify(a_ / b_of_a).subs({xs: x0, ys: y0})
         options, correct = _distinct_opts(
             rng, ans, [sp.simplify(1 / ans), ans + 1, ans - 1, sp.Integer(1)],
         )
@@ -523,13 +527,13 @@ class M08EqualityOfPartials(BaseGenerator):
                 "steps": [
                     {"stepNumber": 1, "title": "Compute the partials",
                      "bodyLatex": (
-                         "$f_x = \\dfrac{2ax}{y} - \\dfrac{by}{x^2}$, "
+                         "$f_x = \\dfrac{2ax}{y} - \\dfrac{by^2}{x^2}$, "
                          "$f_y = -\\dfrac{ax^2}{y^2} + \\dfrac{2by}{x}$."
                      )},
                     {"stepNumber": 2, "title": "Equate at the point",
                      "bodyLatex": (
                          f"$\\dfrac{{a}}{{b}} = "
-                         f"\\dfrac{{2y_0/x_0 + y_0/x_0^{{2}}}}{{2x_0/y_0 + x_0^{{2}}/y_0^{{2}}}}"
+                         f"\\dfrac{{2y_0/x_0 + y_0^2/x_0^{{2}}}}{{2x_0/y_0 + x_0^{{2}}/y_0^{{2}}}}"
                          f" = {latex_expr(ans)}$."
                      )},
                 ],

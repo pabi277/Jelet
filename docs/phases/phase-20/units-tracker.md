@@ -156,8 +156,11 @@
   Partial-Differentiation templates × 4 (`+48` net questions: 2,564 →
   **2,612** questions; **22 templates × 4 = 88 questions**, `4` legacy + `12`
   Tier-1 PYQ-backed + `6` Tier-2 canonical study-pack gaps,
-  `maxTwelfths = 1,056`). All gates green — **AWAITING independent Step 8
-  review** (not DONE).
+  `maxTwelfths = 1,056`). Round-1 (branch not fetched) and Round-2
+  (`equality_of_partials` closed-form blocker — `y/x²` vs `y²/x²`, fixed by
+  symbolic solve of the stem's partials; suite extended to 9 tests) returned
+  **CHANGES REQUIRED**; gates re-run green — **AWAITING Round-3 independent
+  Step 8 review** (not DONE).
 - Units DONE: **7 / 42** under the exact-four rule:
   - **M01** (`37 templates × 4 = 148`) and **M03** (`42 templates × 4 = 168`):
     combined single-reply independent review (`639ce9a..9bf37ea`) returned

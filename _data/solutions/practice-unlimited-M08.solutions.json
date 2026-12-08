@@ -787,18 +787,18 @@
         {
           "stepNumber": 1,
           "title": "Compute the partials",
-          "bodyLatex": "$f_x = \\dfrac{2ax}{y} - \\dfrac{by}{x^2}$, $f_y = -\\dfrac{ax^2}{y^2} + \\dfrac{2by}{x}$."
+          "bodyLatex": "$f_x = \\dfrac{2ax}{y} - \\dfrac{by^2}{x^2}$, $f_y = -\\dfrac{ax^2}{y^2} + \\dfrac{2by}{x}$."
         },
         {
           "stepNumber": 2,
           "title": "Equate at the point",
-          "bodyLatex": "$\\dfrac{a}{b} = \\dfrac{2y_0/x_0 + y_0/x_0^{2}}{2x_0/y_0 + x_0^{2}/y_0^{2}} = \\frac{448}{297}$."
+          "bodyLatex": "$\\dfrac{a}{b} = \\dfrac{2y_0/x_0 + y_0^2/x_0^{2}}{2x_0/y_0 + x_0^{2}/y_0^{2}} = \\frac{640}{297}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: a/b = 448/297 at (3, 4)."
+        "note": "sympy: a/b = 640/297 at (3, 4)."
       }
     },
     "unlim-M08-q066": {
@@ -807,18 +807,18 @@
         {
           "stepNumber": 1,
           "title": "Compute the partials",
-          "bodyLatex": "$f_x = \\dfrac{2ax}{y} - \\dfrac{by}{x^2}$, $f_y = -\\dfrac{ax^2}{y^2} + \\dfrac{2by}{x}$."
+          "bodyLatex": "$f_x = \\dfrac{2ax}{y} - \\dfrac{by^2}{x^2}$, $f_y = -\\dfrac{ax^2}{y^2} + \\dfrac{2by}{x}$."
         },
         {
           "stepNumber": 2,
           "title": "Equate at the point",
-          "bodyLatex": "$\\dfrac{a}{b} = \\dfrac{2y_0/x_0 + y_0/x_0^{2}}{2x_0/y_0 + x_0^{2}/y_0^{2}} = \\frac{3}{4}$."
+          "bodyLatex": "$\\dfrac{a}{b} = \\dfrac{2y_0/x_0 + y_0^2/x_0^{2}}{2x_0/y_0 + x_0^{2}/y_0^{2}} = 1$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: a/b = 3/4 at (4, 4)."
+        "note": "sympy: a/b = 1 at (4, 4)."
       }
     },
     "unlim-M08-q067": {
@@ -827,18 +827,18 @@
         {
           "stepNumber": 1,
           "title": "Compute the partials",
-          "bodyLatex": "$f_x = \\dfrac{2ax}{y} - \\dfrac{by}{x^2}$, $f_y = -\\dfrac{ax^2}{y^2} + \\dfrac{2by}{x}$."
+          "bodyLatex": "$f_x = \\dfrac{2ax}{y} - \\dfrac{by^2}{x^2}$, $f_y = -\\dfrac{ax^2}{y^2} + \\dfrac{2by}{x}$."
         },
         {
           "stepNumber": 2,
           "title": "Equate at the point",
-          "bodyLatex": "$\\dfrac{a}{b} = \\dfrac{2y_0/x_0 + y_0/x_0^{2}}{2x_0/y_0 + x_0^{2}/y_0^{2}} = \\frac{7}{9}$."
+          "bodyLatex": "$\\dfrac{a}{b} = \\dfrac{2y_0/x_0 + y_0^2/x_0^{2}}{2x_0/y_0 + x_0^{2}/y_0^{2}} = 1$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: a/b = 7/9 at (3, 3)."
+        "note": "sympy: a/b = 1 at (3, 3)."
       }
     },
     "unlim-M08-q068": {
@@ -847,18 +847,18 @@
         {
           "stepNumber": 1,
           "title": "Compute the partials",
-          "bodyLatex": "$f_x = \\dfrac{2ax}{y} - \\dfrac{by}{x^2}$, $f_y = -\\dfrac{ax^2}{y^2} + \\dfrac{2by}{x}$."
+          "bodyLatex": "$f_x = \\dfrac{2ax}{y} - \\dfrac{by^2}{x^2}$, $f_y = -\\dfrac{ax^2}{y^2} + \\dfrac{2by}{x}$."
         },
         {
           "stepNumber": 2,
           "title": "Equate at the point",
-          "bodyLatex": "$\\dfrac{a}{b} = \\dfrac{2y_0/x_0 + y_0/x_0^{2}}{2x_0/y_0 + x_0^{2}/y_0^{2}} = \\frac{243}{640}$."
+          "bodyLatex": "$\\dfrac{a}{b} = \\dfrac{2y_0/x_0 + y_0^2/x_0^{2}}{2x_0/y_0 + x_0^{2}/y_0^{2}} = \\frac{297}{640}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: a/b = 243/640 at (4, 3)."
+        "note": "sympy: a/b = 297/640 at (4, 3)."
       }
     },
     "unlim-M08-q069": {

@@ -133,6 +133,28 @@ class M08ExactFourRegression(unittest.TestCase):
                         continue
                 self.assertTrue(changed, f"Inactive parameter {name!r} in {tpl}: {params}")
 
+    def test_equality_of_partials_direct_differentiation(self):
+        """Round-2 blocker: the keyed a/b must come from differentiating the
+        stem's own f = a x^2/y + b y^2/x, never from a closed form shared
+        with the SPEC (pre-fix key at (3,4) was 448/297; truth is 640/297)."""
+        a_, b_, xs, ys = sp.symbols("a b x y", positive=True)
+        f_ = a_ * xs ** 2 / ys + b_ * ys ** 2 / xs
+        b_of_a = sp.solve(sp.diff(f_, xs) - sp.diff(f_, ys), b_)[0]
+        ratio = sp.simplify(a_ / b_of_a)
+        self.assertEqual(sp.simplify(ratio.subs({xs: 3, ys: 4})),
+                         sp.Rational(640, 297))
+        qs = [q for q in self.bank["questions"]
+              if _tpl_of(q) == "equality_of_partials"]
+        self.assertEqual(len(qs), 4)
+        for q in qs:
+            params = _extract_params(SPECS["equality_of_partials"], q["stemLatex"])
+            self.assertIsNotNone(params, q["id"])
+            expected = sp.simplify(ratio.subs({xs: params["x0"], ys: params["y0"]}))
+            keyed = [o for o in q["options"] if o["id"] in q["key"]["correct"]]
+            self.assertEqual(len(keyed), 1, q["id"])
+            self.assertEqual(
+                sp.simplify(_parse_value(keyed[0]["latex"]) - expected), 0, q["id"])
+
     def test_multiseed_stress_and_latex_hygiene(self):
         for cls, tpl in unit_classes("M08")[4:]:
             spec = SPECS[tpl]

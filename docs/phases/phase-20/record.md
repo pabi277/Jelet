@@ -2655,11 +2655,13 @@ M07 is **awaiting the mandatory independent Step 8 review** and is not marked DO
 - `verify_bank.py --all`: **2,612 questions, 0 failures**; M08 `88 questions
   ok`; manifest, 42/42 unit coverage, and orphan-SVG checks pass.
 - `render_check.mjs`: **2,612 questions, 0 failures**.
-- `test_m08_exactfour.py`: **8/8 pass** (exact-four/IDs, 16 legacy SHA-256
+- `test_m08_exactfour.py`: **9/9 pass** (exact-four/IDs, 16 legacy SHA-256
   payload pins and seed traces, deterministic rebuild, active parameters and
-  exact derivation, 18×12 stress/hygiene, originality guards vs every read
-  official stem, tier/year tags, negative tamper checks). Prior exact-four
-  suites M01, M03–M07: **35/35 pass** (no M02 suite exists).
+  exact derivation, direct-differentiation regression for
+  `equality_of_partials` (Round-2 blocker), 18×12 stress/hygiene, originality
+  guards vs every read official stem, tier/year tags, negative tamper
+  checks). Prior exact-four suites M01, M03–M07: **35/35 pass** (no M02 suite
+  exists).
 - `calibration_report.py --check`: in sync (`unlimited=2,612`,
   `after_full=11,968`, `after_repo=3,012`, `all_ge_40=True`; M08 sampled
   capacity `479`, global `12,084`).
@@ -2675,7 +2677,42 @@ M07 is **awaiting the mandatory independent Step 8 review** and is not marked DO
   outside the repo; 3 modes × 4 conditions + 3 launcher-bounds checks).
 - `git diff --check` and Python `compileall`: **PASS**.
 
+#### Step 8 Round-2 review — CHANGES REQUIRED (blocker) and remediation (`2026-12-08`)
+
+- **Round-1 verdict:** CHANGES REQUIRED (BLOCKER) — the review clone had not
+  fetched the author branch (`18f00df` unavailable). Not a code defect; the
+  commit was verified present on `origin/arena/0aaa3a14-jelet` and Round 2 was
+  issued with fetch/detached-worktree instructions.
+- **Round-2 verdict:** CHANGES REQUIRED (BLOCKER) — `equality_of_partials`
+  used a hand-typed closed form with `y/x²` where the stem's
+  `f = a x²/y + b y²/x` requires `y²/x²` in the numerator of `a/b`. For the
+  drawn point `(3,4)` the bank keyed `448/297`; direct differentiation gives
+  **`640/297`**. The SPEC encoded the same wrong closed form (circular
+  oracle), so verification and the test suite both passed the faulty keys,
+  and the solution text also printed the wrong `f_x`.
+- **Fix:** the generator now derives `a/b` by symbolic `solve` of the stem's
+  own partials (`f_x − f_y = 0` for `b`, then `a/b`) — no hand algebra; the
+  SPEC `compute` was rewritten as an independent symbolic solve; the solution
+  step now prints the correct `f_x = 2ax/y − by²/x²` and numerator
+  `2y₀/x₀ + y₀²/x₀²`; a dedicated regression test
+  (`test_equality_of_partials_direct_differentiation`, suite now **9/9**)
+  re-derives every keyed answer from scratch and pins
+  `(3,4) → 640/297`.
+- **Blast radius:** only `q065..q068` (+ their solutions) changed; the 16
+  retained legacy payloads remain byte-identical; seeds, IDs, `qNumber`
+  1..88, counts (22×4=88, `maxTwelfths=1,056`) and the answer-letter
+  distribution (`A:18, B:19, C:29, D:22`; new-72 `A:14, B:16, C:23, D:19`)
+  are unchanged. Sibling families were re-audited by hand against their stems
+  (`piecewise_partial_origin`: `f(h,0) = (a/c)h` — correct).
+- **Gates re-run after the fix (all green):** `verify_bank --all`
+  2,612/0 · `render_check` 2,612/0 · `test_m08` **9/9** · prior suites
+  **35/35** · `calibration --check` in sync · `node --test` **271/271** ·
+  `verify_corpus` · `verify_solutions_sympy` · `tokens/links` ·
+  `bump_version` · `check_practice_matrix` **15/15** · `git diff --check` ·
+  `compileall`.
+- Round 3 review requested; M08 remains **not DONE** pending `APPROVE`.
+
 **Step 7 state:** implementation and gates are complete on branch
-`arena/0aaa3a14-jelet` from base `c65b3ef636d4adf24adc07426ddc0e9c4eae1d5d`.
-M08 is **awaiting the mandatory independent Step 8 review** and is not marked
-DONE.
+`arena/0aaa3a14-jelet` from base `c65b3ef636d4adf24adc07426ddc0e9c4eae1d5d`,
+including the Round-2 blocker remediation. M08 is **awaiting the mandatory
+independent Step 8 Round-3 review** and is not marked DONE.

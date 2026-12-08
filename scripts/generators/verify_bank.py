@@ -587,8 +587,13 @@ SPECS = {
             "y0": r"\(x_0, y_0\) = \(\d+, (\d+)\)",
         },
         "check_stem": lambda s, p: 1 <= p["x0"] <= 4 and 1 <= p["y0"] <= 4,
-        "compute": lambda p: ((2 * p["y0"] / p["x0"] + p["y0"] / p["x0"]**2)
-                              / (2 * p["x0"] / p["y0"] + p["x0"]**2 / p["y0"]**2)),
+        "compute": lambda p: (
+            lambda a_, b_, xs, ys: sp.simplify(
+                a_ / sp.solve(
+                    sp.diff(a_ * xs**2 / ys + b_ * ys**2 / xs, xs)
+                    - sp.diff(a_ * xs**2 / ys + b_ * ys**2 / xs, ys), b_)[0]
+            ).subs({xs: p["x0"], ys: p["y0"]})
+        )(*sp.symbols("a b x y")),
     },
     "three_var_log_partial_sum": {
         "params": {
