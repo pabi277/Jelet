@@ -50,7 +50,7 @@
 | E07 | FEEE | Analog Circuits (OP-AMP) | 5 | — | — | — | 5 | 40 | NOT STARTED | — |
 | P12 | PHYS | Reflection of Light | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
 | C07 | CHEM | Water | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
-| M08 | MATH | Partial Differentiation | 4 | 12 | 6 | 18 | 22 | 88 | GATES GREEN — Step 8 review pending (AWAITING REVIEW) | Exact-four expansion from base `c65b3ef` (2026-12-08); gates green per `record.md`; awaiting independent Step 8 `APPROVE` |
+| M08 | MATH | Partial Differentiation | 4 | 12 | 6 | 18 | 22 | 88 | DONE | Exact-four expansion from base `c65b3ef` (2026-12-08); independent Step 8 Round-3 review returned **APPROVE** on 2026-12-08 (Round-2 blocker remediated in `071e474`) — closed **DONE** |
 | C06 | CHEM | Metallurgy | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
 | P09 | PHYS | Thermal Expansion of Solids | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
 | P10 | PHYS | Transmission of Heat | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
@@ -93,10 +93,9 @@
 ## Summary
 
 - Units: **42** · Current authored totals: **450 templates / 2,612 questions**
-  (`7` DONE units: `M01, M02, M03, M04, M05, M06, M07`; the first six are
-  merged to `main` on explicit owner authorization, while M07 is review-approved
-  on `arena/1f13e7ca-jelet`; `M08` is GATES GREEN / AWAITING Step 8 review on
-  `arena/0aaa3a14-jelet`; `34` units `NOT STARTED`).
+  (`8` DONE units: `M01, M02, M03, M04, M05, M06, M07, M08`; the first six are
+  merged to `main` on explicit owner authorization, while M07 and M08 are
+  review-approved on their arena branches; `34` units `NOT STARTED`).
   Owner amendment (2026-12-06): every type/template — existing and new — emits
   exactly 4 questions when its unit is processed or normalized; the legacy-count
   freeze is superseded.
@@ -159,9 +158,12 @@
   `maxTwelfths = 1,056`). Round-1 (branch not fetched) and Round-2
   (`equality_of_partials` closed-form blocker — `y/x²` vs `y²/x²`, fixed by
   symbolic solve of the stem's partials; suite extended to 9 tests) returned
-  **CHANGES REQUIRED**; gates re-run green — **AWAITING Round-3 independent
-  Step 8 review** (not DONE).
-- Units DONE: **7 / 42** under the exact-four rule:
+  **CHANGES REQUIRED**; remediation at `071e474` re-ran all gates green.
+  Independent Step 8 Round-3 review (`c65b3ef..071e474`) returned **APPROVE**
+  on 2026-12-08 (minor note: full-builder runs strip trailing newlines from
+  manifest/M06/M07 in worktrees — restored post-build, data unaffected) —
+  closed **DONE**.
+- Units DONE: **8 / 42** under the exact-four rule:
   - **M01** (`37 templates × 4 = 148`) and **M03** (`42 templates × 4 = 168`):
     combined single-reply independent review (`639ce9a..9bf37ea`) returned
     **APPROVE** on 2026-12-06 (findings 1–4 MINOR, author actions in `record.md`).
@@ -180,6 +182,10 @@
   - **M07** (`40 templates × 4 = 160`, `cbe0586`): independent Step 8 Round-2
     review (`6ae839c..cbe0586`, remediating `2c644cb`) returned **APPROVE** with
     no findings on 2026-12-07.
+  - **M08** (`22 templates × 4 = 88`, `071e474`): independent Step 8 Round-3
+    review (`c65b3ef..071e474`, remediating `18f00df`) returned **APPROVE** on
+    2026-12-08 (Round-2 blocker fixed and re-verified; residual minor note on
+    builder newline stripping documented in `record.md`).
 - **Merged to `main` with explicit owner authorization (`AGENTS.md` §5.5):**
   - PR #26 (`27b4f8f`, 2026-12-06) shipped M01 + M03 DONE alongside M02's
     exact-four bank.

@@ -2712,7 +2712,25 @@ M07 is **awaiting the mandatory independent Step 8 review** and is not marked DO
   `compileall`.
 - Round 3 review requested; M08 remains **not DONE** pending `APPROVE`.
 
-**Step 7 state:** implementation and gates are complete on branch
-`arena/0aaa3a14-jelet` from base `c65b3ef636d4adf24adc07426ddc0e9c4eae1d5d`,
-including the Round-2 blocker remediation. M08 is **awaiting the mandatory
-independent Step 8 Round-3 review** and is not marked DONE.
+#### Step 8 Round-3 verdict — APPROVE; Step 9 closure (`2026-12-08`)
+
+- **Round-3 verdict: APPROVE.** The reviewer fetched and verified
+  `071e474` (two-commit range `c65b3ef..071e474`, 12-file fingerprint
+  matched), independently re-derived all four `equality_of_partials` keys
+  (`q065` = `640/297` confirmed), spot-derived further Tier-1/Tier-2 answers
+  (`q045`, `q049`, `q069`, `q073`, `q077`, `q081` — all match), rebuilt M08
+  (22 × 4 = 88, retained/retired ID layout intact, legacy payload/seed
+  checks pass), and re-ran the full gate suite: M08 suite **9/9**, prior
+  suites **35/35**, `verify_bank`/`render_check` **2,612/0** each, Node
+  **271/271**, calibration check, corpus + SymPy checks, tokens/version,
+  practice matrix **15/15**, `compileall`, `git diff --check`.
+- **Residual minor note (documented, no code change):** running the full
+  builder strips trailing newlines from the manifest and M06/M07 bank files
+  in an isolated worktree, producing newline-only unrelated diffs outside
+  the reviewed range; data unaffected. Author-side builds restore the
+  committed newlines after every rebuild (pre-existing builder quirk,
+  unchanged here to keep the reviewed range stable).
+- **M08 is now DONE (8 / 42 units)** in `units-tracker.md`. Repository
+  totals: **450 templates / 2,612 questions**. This closure does not
+  authorize merging to `main`; owner sign-off remains required by
+  `AGENTS.md` §5.5.
