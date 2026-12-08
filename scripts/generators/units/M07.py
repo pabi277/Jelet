@@ -1463,7 +1463,7 @@ class M07CubicExtremaCount(BaseGenerator):
     difficulty = "medium"; tags = ["application-of-derivative", "extrema", "cubic"]
 
     def make(self, rng: SeededRNG):
-        p = rng.choice([2, 4, 5])
+        p = rng.choice([4, 5, 7])
         # choose q so that p^2-3q has a definite sign
         if rng.choice([True, False]):
             q = (p * p + 3) // 3 + 1  # p^2 < 3q -> no extrema
@@ -1471,7 +1471,6 @@ class M07CubicExtremaCount(BaseGenerator):
         else:
             q = max(1, (p * p - 4) // 3)  # p^2 > 3q -> two extrema
             count = 2
-        r = rng.choice([1, 2])
         ans = sp.Integer(count)
         options, correct = _distinct_opts(
             rng, ans,
@@ -1479,7 +1478,7 @@ class M07CubicExtremaCount(BaseGenerator):
         )
         return {
             "stem": (
-                f"The number of local extrema of $f(x) = x^{{3}} + {p}x^{{2}} + {q}x + {r}$ is"
+                f"The number of local extrema of $f(x) = x^{{3}} + {p}x^{{2}} + {q}x$ is"
             ),
             "options": options,
             "correct_letters": correct,

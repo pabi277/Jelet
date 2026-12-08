@@ -166,6 +166,17 @@ class M07ExactFourRegression(unittest.TestCase):
             self.assertGreaterEqual(ok, 12, tpl)
             self.assertGreaterEqual(len(stems), 4, tpl)
 
+    def test_cubic_extrema_count_has_no_inactive_constant_term(self):
+        questions = [q for q in self.bank["questions"] if _tpl_of(q) == "cubic_extrema_count"]
+        self.assertEqual(len(questions), 4)
+        for q in questions:
+            # A vertical translation cannot affect f', so this family must not
+            # draw or display a cosmetic constant term.
+            self.assertRegex(
+                q["stemLatex"],
+                r"f\(x\) = x\^\{3\} \+ \d+x\^\{2\} \+ \d+x\$ is$",
+            )
+
     def test_no_verbatim_official_pyq_parameter_tuples(self):
         for q in self.bank["questions"][16:]:
             tpl, stem = _tpl_of(q), q["stemLatex"]

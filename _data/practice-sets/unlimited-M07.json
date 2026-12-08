@@ -7467,34 +7467,34 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "The number of local extrema of $f(x) = x^{3} + 4x^{2} + 7x + 1$ is",
+      "stemLatex": "The number of local extrema of $f(x) = x^{3} + 5x^{2} + 10x$ is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$1$",
-          "figure": null
-        },
-        {
-          "id": "B",
           "latex": "$3$",
           "figure": null
         },
         {
-          "id": "C",
+          "id": "B",
           "latex": "$0$",
           "figure": null
         },
         {
-          "id": "D",
+          "id": "C",
           "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$1$",
           "figure": null
         }
       ],
       "key": {
         "status": "active",
         "correct": [
-          "C"
+          "B"
         ],
         "keyTier": "sympy-verified-original",
         "sourceRef": "Unlimited generator cubic_extrema_count (seed=61000)"
@@ -7515,7 +7515,7 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "The number of local extrema of $f(x) = x^{3} + 5x^{2} + 7x + 1$ is",
+      "stemLatex": "The number of local extrema of $f(x) = x^{3} + 7x^{2} + 15x$ is",
       "stemFigure": null,
       "options": [
         {
@@ -7563,12 +7563,12 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "The number of local extrema of $f(x) = x^{3} + 4x^{2} + 4x + 2$ is",
+      "stemLatex": "The number of local extrema of $f(x) = x^{3} + 5x^{2} + 7x$ is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$4$",
+          "latex": "$1$",
           "figure": null
         },
         {
@@ -7583,7 +7583,7 @@
         },
         {
           "id": "D",
-          "latex": "$1$",
+          "latex": "$4$",
           "figure": null
         }
       ],
@@ -7611,22 +7611,22 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "The number of local extrema of $f(x) = x^{3} + 4x^{2} + 4x + 1$ is",
+      "stemLatex": "The number of local extrema of $f(x) = x^{3} + 4x^{2} + 4x$ is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$4$",
-          "figure": null
-        },
-        {
-          "id": "B",
           "latex": "$1$",
           "figure": null
         },
         {
-          "id": "C",
+          "id": "B",
           "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$4$",
           "figure": null
         },
         {
@@ -7638,10 +7638,10 @@
       "key": {
         "status": "active",
         "correct": [
-          "C"
+          "B"
         ],
         "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator cubic_extrema_count (seed=61300)"
+        "sourceRef": "Unlimited generator cubic_extrema_count (seed=61301)"
       },
       "difficulty": "medium",
       "tags": [

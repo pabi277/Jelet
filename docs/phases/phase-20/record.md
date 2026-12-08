@@ -2436,7 +2436,7 @@ the review-approved `M06` `DONE` state on explicit owner authorization.
 - **Diagnostics:** answer distribution `A:38, B:38, C:50, D:34` (new items
   `A:33, B:34, C:46, D:31`); maximum retry offset `5`
   (`interp_error_bound`, `q100`, seed `40305`); sampled M07 generator capacity
-  `195`, M07 combined capacity `355`; global `generator_capacity_total = 11,697`.
+  `609`; global `generator_capacity_total = 11,691` after Round-1 remediation.
 - **Defects caught before review:** completed missing registry imports and builder
   wiring; repaired SPEC captures for normal/tangent coefficients and `\\dfrac`;
   made cubic discriminant pools exact squares; rejected proportional parametric
@@ -2455,7 +2455,8 @@ the review-approved `M06` `DONE` state on explicit owner authorization.
   exact derivation, 36×12 stress/hygiene, originality guards, tier/year tags,
   negative tamper checks). Prior M01–M06 discovery: **29/29 pass**.
 - `calibration_report.py --check`: in sync (`unlimited=2,564`,
-  `after_full=11,920`, `after_repo=2,964`, `all_ge_40=True`, capacity `11,697`).
+  `after_full=11,920`, `after_repo=2,964`, `all_ge_40=True`; regenerated after
+  Round-1 remediation with capacity `11,691`).
 - `verify_corpus.py`: **PASS** (400 PYQs, 109 SVGs, 42 units).
 - `verify_solutions_sympy.py`: **PASS** (400/400).
 - `check_tokens_and_links.mjs`: **PASS** (0 raw hex/root paths/broken links/
@@ -2472,3 +2473,30 @@ the review-approved `M06` `DONE` state on explicit owner authorization.
 **Step 7 state:** implementation and gates are complete on branch
 `arena/1f13e7ca-jelet` from base `6ae839c1123329fdacab5a1df1e078f4117670c7`.
 M07 is **awaiting the mandatory independent Step 8 review** and is not marked DONE.
+
+#### Step 8 Round 1 — `CHANGES REQUIRED` and remediation (`2026-12-07`)
+
+- **Reviewer verdict on `6ae839c..2c644cb`: `CHANGES REQUIRED`** (`1 MAJOR`,
+  no blocker). Finding: `M07CubicExtremaCount` drew and displayed a random
+  constant term `r`, but the number of local extrema depends only on the
+  discriminant of `f'(x)` and therefore cannot depend on a vertical translation;
+  because the SPEC correctly extracted only `p,q`, the generic active-parameter
+  test could not see this unparsed cosmetic parameter.
+- **Remediation:** removed `r` from both the generator draw and emitted cubic,
+  leaving the stem as `f(x)=x^3+px^2+qx`; changed the `p` pool from `{2,4,5}` to
+  `{4,5,7}` so every emitted positive linear coefficient renders canonically
+  (no `1x`); rebuilt only M07's bank and solutions. Added
+  `test_cubic_extrema_count_has_no_inactive_constant_term` to pin all four stems
+  to the exact no-constant structure, preventing recurrence outside SPEC
+  extraction.
+- **Post-fix targeted evidence:** `test_m07_exactfour.py` now runs **9/9 PASS**;
+  deterministic rebuild, all 16 legacy SHA-256 pins, exact-four IDs/counts, and
+  all 36 new SPEC derivations remain green. Full affected gates are rerun below
+  before the remediation commit is submitted for Round 2 review.
+- **Post-remediation full gates:** `verify_bank.py --all` **2,564 / 0 failures**;
+  `render_check.mjs` **2,564 / 0 failures**; M07 regression **9/9**;
+  prior M01–M06 discovery **29/29**; calibration regenerated and `--check` green
+  (`M07 sampled capacity 609`, global `11,691`); Node **271/271**; corpus
+  **PASS**; official solutions SymPy **400/400 PASS**; tokens/links **PASS**;
+  version **PASS**; practice matrix **15/15**; `git diff --check` and Python
+  compilation **PASS**. M07 remains **AWAITING REVIEW** pending Round 2.
