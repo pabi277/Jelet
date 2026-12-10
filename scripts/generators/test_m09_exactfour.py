@@ -173,6 +173,67 @@ class M09ExactFourRegression(unittest.TestCase):
             self.assertGreaterEqual(ok, 12, tpl)
             self.assertGreaterEqual(len(stems), 4, tpl)
 
+    def test_solution_text_never_contradicts_the_key(self):
+        """Round-2 blocker: `quotient_rule_reverse` keyed the correct 1/m
+        antiderivative while its concept summary and evaluation step taught
+        -1/((m-1)(x^m+c)^{n-1}) -- a different, wrong rule. The taught rule must
+        equal the keyed integral for every draw of the family."""
+        x = sp.Symbol("x", positive=True)
+
+        def taught(lo, hi, m, n, c):
+            """Evaluate the antiderivative exactly as the solution text prints it:
+            -1 / (m (n-1) (x^m + c)^(n-1))."""
+            def F(t):   # sp.Rational, never Python int/int (float leak)
+                return -sp.Rational(1, m * (n - 1)) / (t**m + c) ** (n - 1)
+            return sp.simplify(F(hi) - F(lo))
+
+        for m in (2, 3, 4):
+            for n in (2, 3, 4, 5):
+                for c in (1, 2):
+                    truth = sp.integrate(x ** (m - 1) / (x**m + c) ** n, (x, 0, 1))
+                    self.assertEqual(sp.simplify(taught(0, 1, m, n, c) - truth), 0,
+                                     f"taught antiderivative wrong for m={m} n={n} c={c}")
+
+        checked = 0
+        for q in self.bank["questions"]:
+            if _tpl_of(q) != "quotient_rule_reverse":
+                continue
+            checked += 1
+            sol = self.sols[q["id"]]
+            text = (sol["conceptSummary"] + " "
+                    + " ".join(st["bodyLatex"] for st in sol["steps"])).replace(" ", "")
+            # the printed rule must carry the 1/m factor of the keyed integral
+            self.assertIn("m(n-1)", text, q["id"])
+            # and the solution must still key exactly the option the text derives
+            keyed = [o for o in q["options"] if o["id"] in q["key"]["correct"]]
+            self.assertEqual(len(keyed), 1, q["id"])
+        self.assertEqual(checked, 4, "quotient_rule_reverse must contribute four draws")
+
+    def test_solution_text_has_no_placeholder_or_python_leaks(self):
+        """A literal `{c}`/`{a}` f-string miss or a sympy repr such as `exp(2)`
+        in solution LaTeX is a visible defect even when the key is right."""
+        import re as _re
+        # single-letter brace groups are legitimate after ^ or _ (^{2}, _{0}) or as
+        # a bare LaTeX group (log(2x)); a leak looks like `u={c}+` or `dv={a}x`
+        leak = _re.compile(r"(?<![\^_])\{([a-z])\}")
+        # legitimate braced symbols: the floor index k and the rule-parameter
+        # forms of the tier-2 rule statements (\frac{h}{2}, x^{2}+a^{2}, A\cos...)
+        allowed = {"k", "a", "A", "h", "n", "t", "x", "r", "m", "d", "u", "e"}
+        py_internal = ("exp(", "**", "Rational", "sqrt(", "log(")
+        for q in self.bank["questions"]:
+            sol = self.sols[q["id"]]
+            parts = [("stem", q["stemLatex"]), ("concept", sol["conceptSummary"])] + [
+                (f"step{st['stepNumber']}", st["bodyLatex"]) for st in sol["steps"]]
+            parts += [(f"opt{o['id']}", o["latex"]) for o in q["options"]]
+            for where, text in parts:
+                for token in py_internal:
+                    self.assertNotIn(token, text, f"{q['id']} {where}: {token} in {text}")
+                if where == "stem":
+                    continue
+                for m in leak.finditer(text):
+                    self.assertIn(m.group(1), allowed,
+                                  f"{q['id']} {where}: placeholder leak {m.group(0)} in {text}")
+
     def test_no_verbatim_official_pyq_stems(self):
         for q in self.bank["questions"][16:]:
             tpl, stem = _tpl_of(q), q["stemLatex"]

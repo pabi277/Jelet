@@ -1103,6 +1103,14 @@ class M09QuotientRuleReverse(BaseGenerator):
         )
         num_tex = "x" if m - 1 == 1 else f"x^{{{m - 1}}}"
         den_tex = f"\\left(x^{{{m}}}+{c}\\right)^{{{n}}}"
+        # %-formatting (not f-strings) keeps the nested LaTeX braces readable
+        step1 = ("$u=x^{%d}+%d$, $du=%d%s\\,dx$, so "
+                 "$I=\\dfrac{1}{%d}\\displaystyle\\int u^{-%d}\\,du"
+                 "=-\\dfrac{1}{%d(%d - 1)u^{%d}}$."
+                 % (m, c, m, num_tex, m, n, m, n, n - 1))
+        step2 = ("$\\left[\\dfrac{-1}{%d(%d - 1)\\left(x^{%d}+%d\\right)^{%d}}"
+                 "\\right]_{0}^{%d}=%s$."
+                 % (m, n, m, c, n - 1, hi, latex_expr(ans)))
         return {
             "stem": (
                 f"The value of $\\displaystyle\\int_{{0}}^{{{hi}}}\\dfrac{{{num_tex}}}"
@@ -1112,21 +1120,16 @@ class M09QuotientRuleReverse(BaseGenerator):
             "correct_letters": correct,
             "solution": {
                 "conceptSummary": (
-                    "Recognise a reverse quotient/power rule: "
-                    "$\\dfrac{d}{dx}\\left[\\dfrac{-1}{(m-1)(x^{m}+c)^{n-1}}\\right]="
+                    "Recognise a reverse quotient/power rule: with $u=x^{m}+c$, "
+                    "$du=m\\,x^{m-1}dx$, so "
+                    "$\\dfrac{d}{dx}\\left[\\dfrac{-1}{m(n-1)(x^{m}+c)^{n-1}}\\right]="
                     "\\dfrac{x^{m-1}}{(x^{m}+c)^{n}}$."
                 ),
                 "steps": [
-                    {"stepNumber": 1, "title": "Spot the derivative",
-                     "bodyLatex": (
-                         f"The numerator $x^{{{m - 1}}}$ is $\\dfrac{{1}}{{{m}}}$ times the "
-                         f"derivative of $x^{{{m}}}+{c}$."
-                     )},
+                    {"stepNumber": 1, "title": "Substitute u = x^m + c",
+                     "bodyLatex": step1},
                     {"stepNumber": 2, "title": "Evaluate at the limits",
-                     "bodyLatex": (
-                         f"$\\left[\\dfrac{{-1}}{{({m - 1})\\left(x^{{{m}}}+{c}\\right)^{{{n - 1}}}"
-                         f"}}\\right]_{{0}}^{{{hi}}}={latex_expr(ans)}$."
-                     )},
+                     "bodyLatex": step2},
                 ],
                 "verification_note": f"sympy: reverse-quotient definite integral = {ans}.",
             },
@@ -1314,6 +1317,7 @@ class M09ByPartsPolynomialLog(BaseGenerator):
                - sp.Rational(a, 4) * x**2).subs(x, 1)
         )
         assert sp.simplify(ans - bp_val) == 0
+        log_arg = f"\\ln({_cf(b, 'x')})"   # never prints the degenerate `1x`
         options, correct = _distinct_opts(
             rng, ans,
             [sp.simplify(sp.Rational(a * hi**2, 2) * sp.log(b * hi)),
@@ -1329,19 +1333,21 @@ class M09ByPartsPolynomialLog(BaseGenerator):
             "correct_letters": correct,
             "solution": {
                 "conceptSummary": (
-                    "By parts with ILATE: take $u=\\ln(bx)$ (logarithm first) and "
-                    "$dv={a}x\\,dx$, so $\\int u\\,dv=uv-\\int v\\,du$."
+                    "By parts with ILATE: take $u=\\ln(bx)$ (the logarithm first) and "
+                    "$dv=ax\\,dx$, so $\\int u\\,dv=uv-\\int v\\,du$."
                 ),
                 "steps": [
                     {"stepNumber": 1, "title": "Choose u and dv",
                      "bodyLatex": (
-                         f"$u=\\ln({b}x)$, $du=\\dfrac{{dx}}{{x}}$; $dv={a}x\\,dx$, "
-                         f"$v=\\dfrac{{{a}x^{{2}}}}{{2}}$."
+                         f"$u={log_arg}$, $du=\\dfrac{{dx}}{{x}}$; "
+                         f"$dv={_cf(a, 'x')}\\,dx$, "
+                         f"$v=\\dfrac{{{_cf(a, 'x^{2}')}}}{{2}}$."
                      )},
                     {"stepNumber": 2, "title": "Apply parts and the limits",
                      "bodyLatex": (
-                         f"$I=\\left[\\dfrac{{{a}x^{{2}}}}{{2}}\\ln({b}x)-"
-                         f"\\dfrac{{{a}x^{{2}}}}{{4}}\\right]_{{1}}^{{{hi}}}={latex_expr(ans)}$."
+                         f"$I=\\left[\\dfrac{{{_cf(a, 'x^{2}')}}}{{2}}{log_arg}-"
+                         f"\\dfrac{{{_cf(a, 'x^{2}')}}}{{4}}\\right]_{{1}}^{{{hi}}}"
+                         f"={latex_expr(ans)}$."
                      )},
                 ],
                 "verification_note": f"sympy: by-parts logarithmic integral = {ans}.",
@@ -1427,8 +1433,8 @@ class M09SubstitutionPowerU(BaseGenerator):
             "correct_letters": correct,
             "solution": {
                 "conceptSummary": (
-                    "Put $u={c}+x^{n+1}$, so $du=(n+1)x^{n}dx$; the integral is a "
-                    "$f'/f$ form after the constant factor is pulled out."
+                    "Put $u=c+x^{n+1}$, so $du=(n+1)x^{n}dx$; the integral becomes a "
+                    "$\\ln$ form once the constant factor $1/(n+1)$ is pulled out."
                 ),
                 "steps": [
                     {"stepNumber": 1, "title": "Substitute",
@@ -1634,13 +1640,14 @@ class M09TrapezoidalRuleValue(BaseGenerator):
                 "steps": [
                     {"stepNumber": 1, "title": "Ordinates",
                      "bodyLatex": (
-                         f"$f({x0})={f.subs(x, x0)}$, $f({x1})={f.subs(x, x1)}$, "
-                         f"$f({x2})={f.subs(x, x2)}$."
+                         f"$f({x0})={latex_expr(f.subs(x, x0))}$, "
+                         f"$f({x1})={latex_expr(f.subs(x, x1))}$, "
+                         f"$f({x2})={latex_expr(f.subs(x, x2))}$."
                      )},
                     {"stepNumber": 2, "title": "Trapezoidal sum",
                      "bodyLatex": (
-                         f"$T=\\dfrac{{1}}{{2}}\\left({f.subs(x, x0)}+2\\cdot{f.subs(x, x1)}"
-                         f"+{f.subs(x, x2)}\\right)={latex_expr(ans)}$ "
+                         f"$T=\\dfrac{{1}}{{2}}\\left[(f({x0}))+2(f({x1}))+(f({x2}))"
+                         f"\\right]={latex_expr(ans)}$ "
                          f"(the Simpson value ${latex_expr(S)}$ is the coefficient trap)."
                      )},
                 ],
@@ -1685,13 +1692,14 @@ class M09SimpsonsRuleValue(BaseGenerator):
                 "steps": [
                     {"stepNumber": 1, "title": "Ordinates",
                      "bodyLatex": (
-                         f"$f({x0})={f.subs(x, x0)}$, $f({x1})={f.subs(x, x1)}$, "
-                         f"$f({x2})={f.subs(x, x2)}$."
+                         f"$f({x0})={latex_expr(f.subs(x, x0))}$, "
+                         f"$f({x1})={latex_expr(f.subs(x, x1))}$, "
+                         f"$f({x2})={latex_expr(f.subs(x, x2))}$."
                      )},
                     {"stepNumber": 2, "title": "Simpson sum",
                      "bodyLatex": (
-                         f"$S=\\dfrac{{1}}{{3}}\\left({f.subs(x, x0)}+4\\cdot{f.subs(x, x1)}"
-                         f"+{f.subs(x, x2)}\\right)={latex_expr(ans)}$ "
+                         f"$S=\\dfrac{{1}}{{3}}\\left[(f({x0}))"
+                         f"+4(f({x1}))+(f({x2}))\\right]={latex_expr(ans)}$ "
                          f"(trapezoidal would give ${latex_expr(T)}$)."
                      )},
                 ],

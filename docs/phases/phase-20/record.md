@@ -2912,3 +2912,65 @@ M07 is **awaiting the mandatory independent Step 8 review** and is not marked DO
   `2612 → 2728` plus a new `unlimited-M09 156 questions ok` line).
 - **Step 8 review requested** — reviewer prompt issued in chat
   (AGENTS §5.8). M09 status = **AWAITING REVIEW**; not DONE until `APPROVE`.
+
+#### Step 8 Round-1 review — CHANGES REQUIRED (BLOCKER) and remediation (`2026-12-08`)
+
+- **Round-1 verdict: CHANGES REQUIRED.**
+  - **BLOCKER (valid):** `quotient_rule_reverse` keyed the correct `1/m`
+    antiderivative but the **solution text taught a different, wrong rule** —
+    the concept summary asserted
+    `d/dx[-1/((m-1)(x^m+c)^{n-1})] = x^{m-1}/(x^m+c)^n` and the evaluation
+    step used the same `(m-1)` denominator. For `q109`
+    (`∫_0^1 x/(x²+2)⁵ dx`) the key `65/10368` is right while the printed
+    antiderivative would have been `-1/((2-1)(x²+2)⁴)`. The key was therefore
+    unverifiable from the worked solution — a teaching defect, not a key
+    defect.
+  - **MAJOR (environment, no code change):** the reviewer could not rerun the
+    gates (`ModuleNotFoundError: No module named 'sympy'` in their sandbox).
+    Every gate below was re-run in a SymPy-capable venv for this remediation.
+- **Fix 1 (the blocker).** `quotient_rule_reverse` now teaches the same rule it
+  keys: the concept summary states `u = x^m + c`, `du = m x^{m-1}dx` and
+  `d/dx[-1/(m(n-1)(x^m+c)^{n-1})] = x^{m-1}/(x^m+c)^n`; step 1 performs the
+  substitution (`I = (1/m)∫u^{-n}du = -1/(m(n-1)u^{n-1})`) and step 2 prints
+  `[-1/(m(n-1)(x^m+c)^{n-1})]` with the drawn numbers. The steps are built with
+  `%`-formatting, not f-strings, so the nested LaTeX braces stay readable.
+- **Fix 2 (found while auditing the flagged family).** A sweep of every M09
+  solution/option for placeholder and repr leaks found four more visible text
+  defects, all fixed:
+  - `power_substitution` concept summary was not an f-string and printed a
+    literal `u={c}+x^{n+1}`; it is now a generic rule statement
+    (`u = c + x^{n+1}`, `du = (n+1)x^n dx`).
+  - `by_parts_log` concept summary printed a literal `dv={a}x\,dx`; the worked
+    steps also printed the degenerate `1x` / `1x^{2}` (they bypassed `_cf`).
+  - `simpsons_rule_value` / `trapezoidal_rule_value` steps emitted bare sympy
+    reprs (`exp(2)`, `1 + exp(4)`) and unparenthesised ordinates
+    (`4\cdot1 + e^{4}` reads as `4(1+e^4)`); they now render `e^{4}` via
+    `latex_expr` and bracket each ordinate as `(f(x_1))`.
+- **Not changed (deliberate, recorded):** the `integral_between` legacy
+  solution prints `\frac{a}{2}` instead of the drawn coefficient. It is a
+  cosmetic legacy-text nit **outside this unit's authored scope**, and the
+  exact-four amendment pins retained legacy payloads byte-identical (the new
+  suite asserts their SHA-256), so it is left as-is and noted here for a
+  future owner-authorized legacy-text pass.
+- **New regression tests (suite now 11/11).**
+  `test_solution_text_never_contradicts_the_key` re-derives the *taught*
+  antiderivative over the whole `m×n×c` family and asserts it equals the keyed
+  integral (this test caught its own `int/int` float leak during development —
+  `sp.Rational` used), and
+  `test_solution_text_has_no_placeholder_or_python_leaks` scans every stem,
+  concept summary, step and option for `{x}`-style placeholder leaks and raw
+  sympy reprs.
+- **Blast radius:** only solution text of `quotient_rule_reverse` (q109–q112),
+  `power_substitution` (q133–q136), `by_parts_log` (q125–q128),
+  `trapezoidal_rule_value` (q149–q152) and `simpsons_rule_value` (q153–q156)
+  changed; **no stem, option or key changed**, the 16 retained legacy payloads
+  stay byte-identical (SHA-256 verified), counts stay 39 templates × 4 = 156 /
+  `maxTwelfths` 1,872, and the answer-letter spread is unchanged.
+- **Gates re-run after the fix (all green, SymPy-capable venv):**
+  `verify_bank --all` 2,728/0 · `render_check` 2,728/0 · full-bank
+  per-question sweep **156/0** · `test_m09_exactfour.py` **11/11** ·
+  `calibration_report --check` in sync · `verify_corpus` ·
+  `verify_solutions_sympy` 400/400 · `check_tokens_and_links` ·
+  `bump_version --check` · `check_practice_matrix` **15/15** ·
+  `node --test` **271/271** · `git diff --check` · `compileall`.
+- Round-2 review requested; M09 remains **AWAITING REVIEW** pending `APPROVE`.
