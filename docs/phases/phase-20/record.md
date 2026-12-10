@@ -2898,3 +2898,17 @@ M07 is **awaiting the mandatory independent Step 8 review** and is not marked DO
   total); every existing and new template at exactly **4**.
 - Type inventory: **24 tier 1 / 11 tier 2 / 0 tier 3** = 35 new templates.
 - Repository totals after this unit: **485 templates / 2,728 questions**.
+
+#### Step 7 — commit
+
+- Single unit-scoped commit **`e872afe`** on branch
+  **`arena/7495261f-jelet`** (base `main` @ `75a4d90`), pushed to origin.
+  Paths: `scripts/generators/{units/M09.py,registry.py,bank_builder.py,
+  verify_bank.py,test_m09_exactfour.py}`, `_data/practice-sets/unlimited-M09.json`,
+  `_data/solutions/practice-unlimited-M09.solutions.json`,
+  `_data/manifest.json`, `docs/phases/phase-18/CALIBRATION_REPORT.md`,
+  `docs/phases/phase-20/{record.md,units-tracker.md}`, and
+  `tests/phase17-qa-harness.test.mjs` (count/total assertions only:
+  `2612 → 2728` plus a new `unlimited-M09 156 questions ok` line).
+- **Step 8 review requested** — reviewer prompt issued in chat
+  (AGENTS §5.8). M09 status = **AWAITING REVIEW**; not DONE until `APPROVE`.
