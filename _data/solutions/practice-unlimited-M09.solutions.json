@@ -61,96 +61,6 @@
         "note": "sympy: integral = a*x0^2/2 = 24."
       }
     },
-    "unlim-M09-q005": {
-      "conceptSummary": "$\\int_0^{x_0} a x\\,dx = a\\dfrac{x_0^2}{2}$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Integrate and evaluate",
-          "bodyLatex": "$\\int_0^{1} 4 x\\,dx = 4\\cdot\\frac{1^2}{2} = 2$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: integral = a*x0^2/2 = 2."
-      }
-    },
-    "unlim-M09-q006": {
-      "conceptSummary": "$\\int_0^{x_0} a x\\,dx = a\\dfrac{x_0^2}{2}$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Integrate and evaluate",
-          "bodyLatex": "$\\int_0^{1} 3 x\\,dx = 3\\cdot\\frac{1^2}{2} = \\frac{3}{2}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: integral = a*x0^2/2 = 3/2."
-      }
-    },
-    "unlim-M09-q007": {
-      "conceptSummary": "$\\int_0^{x_0} a x\\,dx = a\\dfrac{x_0^2}{2}$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Integrate and evaluate",
-          "bodyLatex": "$\\int_0^{1} 2 x\\,dx = 2\\cdot\\frac{1^2}{2} = 1$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: integral = a*x0^2/2 = 1."
-      }
-    },
-    "unlim-M09-q008": {
-      "conceptSummary": "$\\int_0^{x_0} a x\\,dx = a\\dfrac{x_0^2}{2}$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Integrate and evaluate",
-          "bodyLatex": "$\\int_0^{3} 4 x\\,dx = 4\\cdot\\frac{3^2}{2} = 18$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: integral = a*x0^2/2 = 18."
-      }
-    },
-    "unlim-M09-q009": {
-      "conceptSummary": "$\\int_0^{x_0} a x\\,dx = a\\dfrac{x_0^2}{2}$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Integrate and evaluate",
-          "bodyLatex": "$\\int_0^{4} 2 x\\,dx = 2\\cdot\\frac{4^2}{2} = 16$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: integral = a*x0^2/2 = 16."
-      }
-    },
-    "unlim-M09-q010": {
-      "conceptSummary": "$\\int_0^{x_0} a x\\,dx = a\\dfrac{x_0^2}{2}$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Integrate and evaluate",
-          "bodyLatex": "$\\int_0^{2} 2 x\\,dx = 2\\cdot\\frac{2^2}{2} = 4$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: integral = a*x0^2/2 = 4."
-      }
-    },
     "unlim-M09-q011": {
       "conceptSummary": "$\\int_0^{x_0} a\\,dx = a x_0$.",
       "steps": [
@@ -209,96 +119,6 @@
         "method": "sympy",
         "verifiedAt": "2026-11-28",
         "note": "sympy: integral = a*x0 = 2."
-      }
-    },
-    "unlim-M09-q015": {
-      "conceptSummary": "$\\int_0^{x_0} a\\,dx = a x_0$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Integrate the constant",
-          "bodyLatex": "$\\int_0^{2} 2\\,dx = 2\\cdot2 = 4$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: integral = a*x0 = 4."
-      }
-    },
-    "unlim-M09-q016": {
-      "conceptSummary": "$\\int_0^{x_0} a\\,dx = a x_0$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Integrate the constant",
-          "bodyLatex": "$\\int_0^{3} 3\\,dx = 3\\cdot3 = 9$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: integral = a*x0 = 9."
-      }
-    },
-    "unlim-M09-q017": {
-      "conceptSummary": "$\\int_0^{x_0} a\\,dx = a x_0$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Integrate the constant",
-          "bodyLatex": "$\\int_0^{1} 3\\,dx = 3\\cdot1 = 3$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: integral = a*x0 = 3."
-      }
-    },
-    "unlim-M09-q018": {
-      "conceptSummary": "$\\int_0^{x_0} a\\,dx = a x_0$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Integrate the constant",
-          "bodyLatex": "$\\int_0^{3} 5\\,dx = 5\\cdot3 = 15$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: integral = a*x0 = 15."
-      }
-    },
-    "unlim-M09-q019": {
-      "conceptSummary": "$\\int_0^{x_0} a\\,dx = a x_0$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Integrate the constant",
-          "bodyLatex": "$\\int_0^{2} 4\\,dx = 4\\cdot2 = 8$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: integral = a*x0 = 8."
-      }
-    },
-    "unlim-M09-q020": {
-      "conceptSummary": "$\\int_0^{x_0} a\\,dx = a x_0$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Integrate the constant",
-          "bodyLatex": "$\\int_0^{3} 2\\,dx = 2\\cdot3 = 6$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: integral = a*x0 = 6."
       }
     },
     "unlim-M09-q021": {
@@ -361,96 +181,6 @@
         "note": "sympy: integral = a*x0^3/3 = 2/3."
       }
     },
-    "unlim-M09-q025": {
-      "conceptSummary": "$\\int_0^{x_0} a x^2\\,dx = a\\dfrac{x_0^3}{3}$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Power rule",
-          "bodyLatex": "$\\int_0^{2} 1 x^2\\,dx = 1\\cdot\\frac{2^3}{3} = \\frac{8}{3}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: integral = a*x0^3/3 = 8/3."
-      }
-    },
-    "unlim-M09-q026": {
-      "conceptSummary": "$\\int_0^{x_0} a x^2\\,dx = a\\dfrac{x_0^3}{3}$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Power rule",
-          "bodyLatex": "$\\int_0^{3} 2 x^2\\,dx = 2\\cdot\\frac{3^3}{3} = 18$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: integral = a*x0^3/3 = 18."
-      }
-    },
-    "unlim-M09-q027": {
-      "conceptSummary": "$\\int_0^{x_0} a x^2\\,dx = a\\dfrac{x_0^3}{3}$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Power rule",
-          "bodyLatex": "$\\int_0^{2} 3 x^2\\,dx = 3\\cdot\\frac{2^3}{3} = 8$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: integral = a*x0^3/3 = 8."
-      }
-    },
-    "unlim-M09-q028": {
-      "conceptSummary": "$\\int_0^{x_0} a x^2\\,dx = a\\dfrac{x_0^3}{3}$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Power rule",
-          "bodyLatex": "$\\int_0^{1} 3 x^2\\,dx = 3\\cdot\\frac{1^3}{3} = 1$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: integral = a*x0^3/3 = 1."
-      }
-    },
-    "unlim-M09-q029": {
-      "conceptSummary": "$\\int_0^{x_0} a x^2\\,dx = a\\dfrac{x_0^3}{3}$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Power rule",
-          "bodyLatex": "$\\int_0^{3} 1 x^2\\,dx = 1\\cdot\\frac{3^3}{3} = 9$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: integral = a*x0^3/3 = 9."
-      }
-    },
-    "unlim-M09-q030": {
-      "conceptSummary": "$\\int_0^{x_0} a x^2\\,dx = a\\dfrac{x_0^3}{3}$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Power rule",
-          "bodyLatex": "$\\int_0^{3} 3 x^2\\,dx = 3\\cdot\\frac{3^3}{3} = 27$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: integral = a*x0^3/3 = 27."
-      }
-    },
     "unlim-M09-q031": {
       "conceptSummary": "$\\int_{x_1}^{x_2} a x\\,dx = \\dfrac{a}{2}(x_2^2-x_1^2)$.",
       "steps": [
@@ -511,94 +241,2804 @@
         "note": "sympy: integral = a/2*(x2^2-x1^2) = 5."
       }
     },
-    "unlim-M09-q035": {
-      "conceptSummary": "$\\int_{x_1}^{x_2} a x\\,dx = \\dfrac{a}{2}(x_2^2-x_1^2)$.",
+    "unlim-M09-q041": {
+      "conceptSummary": "On a symmetric interval $[-a,a]$ an odd integrand contributes $0$ and an even integrand doubles over $[0,a]$.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Evaluate between limits",
-          "bodyLatex": "$\\int_{1}^{3} 3 x\\,dx = \\frac{a}{2}(3^2-1^2) = 12$."
+          "title": "Detect the parity of each term",
+          "bodyLatex": "$x^{3}\\cos x$ is odd because $x^{3}$ is odd for the odd power $m=3$ and $\\cos x$ is even; $x^{2}$ is even, and so is the constant."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integrate the surviving even part",
+          "bodyLatex": "$\\displaystyle\\int_{-2}^{2}\\left(4x^{2}+2\\right)dx = 2\\left[\\dfrac{4x^{3}}{3}+2x\\right]_{0}^{2} = \\frac{88}{3}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: integral = a/2*(x2^2-x1^2) = 12."
+        "note": "sympy: definite integral over [-2, 2] = 88/3."
       }
     },
-    "unlim-M09-q036": {
-      "conceptSummary": "$\\int_{x_1}^{x_2} a x\\,dx = \\dfrac{a}{2}(x_2^2-x_1^2)$.",
+    "unlim-M09-q042": {
+      "conceptSummary": "On a symmetric interval $[-a,a]$ an odd integrand contributes $0$ and an even integrand doubles over $[0,a]$.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Evaluate between limits",
-          "bodyLatex": "$\\int_{2}^{4} 2 x\\,dx = \\frac{a}{2}(4^2-2^2) = 12$."
+          "title": "Detect the parity of each term",
+          "bodyLatex": "$x^{5}\\cos x$ is odd because $x^{5}$ is odd for the odd power $m=5$ and $\\cos x$ is even; $x^{2}$ is even, and so is the constant."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integrate the surviving even part",
+          "bodyLatex": "$\\displaystyle\\int_{-2}^{2}\\left(3x^{2}+4\\right)dx = 2\\left[\\dfrac{3x^{3}}{3}+4x\\right]_{0}^{2} = 32$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: integral = a/2*(x2^2-x1^2) = 12."
+        "note": "sympy: definite integral over [-2, 2] = 32."
       }
     },
-    "unlim-M09-q037": {
-      "conceptSummary": "$\\int_{x_1}^{x_2} a x\\,dx = \\dfrac{a}{2}(x_2^2-x_1^2)$.",
+    "unlim-M09-q043": {
+      "conceptSummary": "On a symmetric interval $[-a,a]$ an odd integrand contributes $0$ and an even integrand doubles over $[0,a]$.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Evaluate between limits",
-          "bodyLatex": "$\\int_{1}^{3} 2 x\\,dx = \\frac{a}{2}(3^2-1^2) = 8$."
+          "title": "Detect the parity of each term",
+          "bodyLatex": "$x^{5}\\cos x$ is odd because $x^{5}$ is odd for the odd power $m=5$ and $\\cos x$ is even; $x^{2}$ is even, and so is the constant."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integrate the surviving even part",
+          "bodyLatex": "$\\displaystyle\\int_{-3}^{3}\\left(6x^{2}+2\\right)dx = 2\\left[\\dfrac{6x^{3}}{3}+2x\\right]_{0}^{3} = 120$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: integral = a/2*(x2^2-x1^2) = 8."
+        "note": "sympy: definite integral over [-3, 3] = 120."
       }
     },
-    "unlim-M09-q038": {
-      "conceptSummary": "$\\int_{x_1}^{x_2} a x\\,dx = \\dfrac{a}{2}(x_2^2-x_1^2)$.",
+    "unlim-M09-q044": {
+      "conceptSummary": "On a symmetric interval $[-a,a]$ an odd integrand contributes $0$ and an even integrand doubles over $[0,a]$.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Evaluate between limits",
-          "bodyLatex": "$\\int_{1}^{3} 4 x\\,dx = \\frac{a}{2}(3^2-1^2) = 16$."
+          "title": "Detect the parity of each term",
+          "bodyLatex": "$x^{3}\\cos x$ is odd because $x^{3}$ is odd for the odd power $m=3$ and $\\cos x$ is even; $x^{2}$ is even, and so is the constant."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integrate the surviving even part",
+          "bodyLatex": "$\\displaystyle\\int_{-4}^{4}\\left(5x^{2}+3\\right)dx = 2\\left[\\dfrac{5x^{3}}{3}+3x\\right]_{0}^{4} = \\frac{712}{3}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: integral = a/2*(x2^2-x1^2) = 16."
+        "note": "sympy: definite integral over [-4, 4] = 712/3."
       }
     },
-    "unlim-M09-q039": {
-      "conceptSummary": "$\\int_{x_1}^{x_2} a x\\,dx = \\dfrac{a}{2}(x_2^2-x_1^2)$.",
+    "unlim-M09-q045": {
+      "conceptSummary": "Every term is even, so the integral equals twice the integral over $[0,a]$; with $a>0$, $|x|^{m}=x^{m}$ on $[0,a]$.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Evaluate between limits",
-          "bodyLatex": "$\\int_{2}^{3} 4 x\\,dx = \\frac{a}{2}(3^2-2^2) = 10$."
+          "title": "Use evenness",
+          "bodyLatex": "$\\displaystyle\\int_{-3}^{3}f(x)\\,dx=2\\int_{0}^{3}f(x)\\,dx$ for the even integrand here."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate",
+          "bodyLatex": "$2\\left[\\dfrac{x^{4}}{4}+\\dfrac{3x^{3}}{3}+3x\\right]_{0}^{3} = \\frac{225}{2}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: integral = a/2*(x2^2-x1^2) = 10."
+        "note": "sympy: even-function integral = 225/2."
       }
     },
-    "unlim-M09-q040": {
-      "conceptSummary": "$\\int_{x_1}^{x_2} a x\\,dx = \\dfrac{a}{2}(x_2^2-x_1^2)$.",
+    "unlim-M09-q046": {
+      "conceptSummary": "Every term is even, so the integral equals twice the integral over $[0,a]$; with $a>0$, $|x|^{m}=x^{m}$ on $[0,a]$.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Evaluate between limits",
-          "bodyLatex": "$\\int_{2}^{4} 3 x\\,dx = \\frac{a}{2}(4^2-2^2) = 18$."
+          "title": "Use evenness",
+          "bodyLatex": "$\\displaystyle\\int_{-2}^{2}f(x)\\,dx=2\\int_{0}^{2}f(x)\\,dx$ for the even integrand here."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate",
+          "bodyLatex": "$2\\left[\\dfrac{x^{3}}{3}+\\dfrac{3x^{3}}{3}+2x\\right]_{0}^{2} = \\frac{88}{3}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: integral = a/2*(x2^2-x1^2) = 18."
+        "note": "sympy: even-function integral = 88/3."
+      }
+    },
+    "unlim-M09-q047": {
+      "conceptSummary": "Every term is even, so the integral equals twice the integral over $[0,a]$; with $a>0$, $|x|^{m}=x^{m}$ on $[0,a]$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Use evenness",
+          "bodyLatex": "$\\displaystyle\\int_{-3}^{3}f(x)\\,dx=2\\int_{0}^{3}f(x)\\,dx$ for the even integrand here."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate",
+          "bodyLatex": "$2\\left[\\dfrac{x^{5}}{5}+\\dfrac{3x^{3}}{3}+2x\\right]_{0}^{3} = \\frac{816}{5}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: even-function integral = 816/5."
+      }
+    },
+    "unlim-M09-q048": {
+      "conceptSummary": "Every term is even, so the integral equals twice the integral over $[0,a]$; with $a>0$, $|x|^{m}=x^{m}$ on $[0,a]$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Use evenness",
+          "bodyLatex": "$\\displaystyle\\int_{-2}^{2}f(x)\\,dx=2\\int_{0}^{2}f(x)\\,dx$ for the even integrand here."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate",
+          "bodyLatex": "$2\\left[\\dfrac{x^{4}}{4}+\\dfrac{3x^{3}}{3}+2x\\right]_{0}^{2} = 32$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: even-function integral = 32."
+      }
+    },
+    "unlim-M09-q049": {
+      "conceptSummary": "King's property $\\int_a^b f(x)\\,dx=\\int_a^b f(a+b-x)\\,dx$ pairs the integral with its reflection; the two numerators swap under $x\\mapsto a+b-x$, so $2I=b-a$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Reflect with King's property",
+          "bodyLatex": "On $\\left[\\frac{2 \\cdot \\pi}{3},\\frac{11 \\cdot \\pi}{6}\\right]$ the map $x\\mapsto \\frac{2 \\cdot \\pi}{3}+\\frac{11 \\cdot \\pi}{6}-x$ exchanges $\\cos x$ and $\\sin x$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Add and halve",
+          "bodyLatex": "$2I=\\displaystyle\\int_{\\frac{2 \\cdot \\pi}{3}}^{\\frac{11 \\cdot \\pi}{6}}1\\,dx=\\frac{7 \\cdot \\pi}{6}$, so $I=\\frac{7 \\cdot \\pi}{12}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: reflection identity verified; 2I = b-a = 7*pi/6."
+      }
+    },
+    "unlim-M09-q050": {
+      "conceptSummary": "King's property $\\int_a^b f(x)\\,dx=\\int_a^b f(a+b-x)\\,dx$ pairs the integral with its reflection; the two numerators swap under $x\\mapsto a+b-x$, so $2I=b-a$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Reflect with King's property",
+          "bodyLatex": "On $\\left[\\frac{5 \\cdot \\pi}{6},\\frac{5 \\cdot \\pi}{3}\\right]$ the map $x\\mapsto \\frac{5 \\cdot \\pi}{6}+\\frac{5 \\cdot \\pi}{3}-x$ exchanges $\\cos x$ and $\\sin x$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Add and halve",
+          "bodyLatex": "$2I=\\displaystyle\\int_{\\frac{5 \\cdot \\pi}{6}}^{\\frac{5 \\cdot \\pi}{3}}1\\,dx=\\frac{5 \\cdot \\pi}{6}$, so $I=\\frac{5 \\cdot \\pi}{12}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: reflection identity verified; 2I = b-a = 5*pi/6."
+      }
+    },
+    "unlim-M09-q051": {
+      "conceptSummary": "King's property $\\int_a^b f(x)\\,dx=\\int_a^b f(a+b-x)\\,dx$ pairs the integral with its reflection; the two numerators swap under $x\\mapsto a+b-x$, so $2I=b-a$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Reflect with King's property",
+          "bodyLatex": "On $\\left[\\frac{7 \\cdot \\pi}{6},\\frac{4 \\cdot \\pi}{3}\\right]$ the map $x\\mapsto \\frac{7 \\cdot \\pi}{6}+\\frac{4 \\cdot \\pi}{3}-x$ exchanges $\\sin x$ and $\\cos x$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Add and halve",
+          "bodyLatex": "$2I=\\displaystyle\\int_{\\frac{7 \\cdot \\pi}{6}}^{\\frac{4 \\cdot \\pi}{3}}1\\,dx=\\frac{\\pi}{6}$, so $I=\\frac{\\pi}{12}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: reflection identity verified; 2I = b-a = pi/6."
+      }
+    },
+    "unlim-M09-q052": {
+      "conceptSummary": "King's property $\\int_a^b f(x)\\,dx=\\int_a^b f(a+b-x)\\,dx$ pairs the integral with its reflection; the two numerators swap under $x\\mapsto a+b-x$, so $2I=b-a$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Reflect with King's property",
+          "bodyLatex": "On $\\left[\\frac{\\pi}{6},\\frac{\\pi}{3}\\right]$ the map $x\\mapsto \\frac{\\pi}{6}+\\frac{\\pi}{3}-x$ exchanges $\\sin^{3} x$ and $\\cos^{3} x$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Add and halve",
+          "bodyLatex": "$2I=\\displaystyle\\int_{\\frac{\\pi}{6}}^{\\frac{\\pi}{3}}1\\,dx=\\frac{\\pi}{6}$, so $I=\\frac{\\pi}{12}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: reflection identity verified; 2I = b-a = pi/6."
+      }
+    },
+    "unlim-M09-q053": {
+      "conceptSummary": "Remove each modulus by locating its sign changes inside the range of integration, then integrate the resulting polynomial pieces.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Locate the break points",
+          "bodyLatex": "$x^{2}-2x=x(x-2)$ changes sign at $x=2$ and $x-3$ changes sign at $x=3$; both lie inside $[0,4]$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integrate each piece and add",
+          "bodyLatex": "Dropping the moduli without splitting gives $\\frac{4}{3}$, which is wrong; the piecewise evaluation gives $I=13$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: piecewise re-integration of the modulus integrand = 13."
+      }
+    },
+    "unlim-M09-q054": {
+      "conceptSummary": "Remove each modulus by locating its sign changes inside the range of integration, then integrate the resulting polynomial pieces.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Locate the break points",
+          "bodyLatex": "$x^{2}-3x=x(x-3)$ changes sign at $x=3$ and $x-1$ changes sign at $x=1$; both lie inside $[0,4]$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integrate each piece and add",
+          "bodyLatex": "Dropping the moduli without splitting gives $\\frac{4}{3}$, which is wrong; the piecewise evaluation gives $I=\\frac{34}{3}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: piecewise re-integration of the modulus integrand = 34/3."
+      }
+    },
+    "unlim-M09-q055": {
+      "conceptSummary": "Remove each modulus by locating its sign changes inside the range of integration, then integrate the resulting polynomial pieces.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Locate the break points",
+          "bodyLatex": "$x^{2}-2x=x(x-2)$ changes sign at $x=2$ and $x-4$ changes sign at $x=4$; both lie inside $[0,6]$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integrate each piece and add",
+          "bodyLatex": "Dropping the moduli without splitting gives $30$, which is wrong; the piecewise evaluation gives $I=\\frac{146}{3}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: piecewise re-integration of the modulus integrand = 146/3."
+      }
+    },
+    "unlim-M09-q056": {
+      "conceptSummary": "Remove each modulus by locating its sign changes inside the range of integration, then integrate the resulting polynomial pieces.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Locate the break points",
+          "bodyLatex": "$x^{2}-3x=x(x-3)$ changes sign at $x=3$ and $x-2$ changes sign at $x=2$; both lie inside $[0,5]$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integrate each piece and add",
+          "bodyLatex": "Dropping the moduli without splitting gives $\\frac{20}{3}$, which is wrong; the piecewise evaluation gives $I=\\frac{59}{3}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: piecewise re-integration of the modulus integrand = 59/3."
+      }
+    },
+    "unlim-M09-q057": {
+      "conceptSummary": "Split the range of integration into the sub-intervals on which the greatest-integer step is constant, then add the strip areas.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Where the step is constant",
+          "bodyLatex": "$\\lfloor x^{2}\\rfloor=k$ on $\\left[\\sqrt{k},\\sqrt{k+1}\\right)$ for $k=0,\\dots,48$, so the strip sum collapses to $-\\sum_{k=1}^{48}\\sqrt{k}+48\\sqrt{49}=- 10 \\cdot \\sqrt{3} - 10 \\cdot \\sqrt{2} - 6 \\cdot \\sqrt{5} - 3 \\cdot \\sqrt{11} - 3 \\cdot \\sqrt{10} - 3 \\cdot \\sqrt{7} - 3 \\cdot \\sqrt{6} - \\sqrt{47} - \\sqrt{46} - \\sqrt{43} - \\sqrt{42} - \\sqrt{41} - \\sqrt{39} - \\sqrt{38} - \\sqrt{37} - \\sqrt{35} - \\sqrt{34} - \\sqrt{33} - \\sqrt{31} - \\sqrt{30} - \\sqrt{29} - \\sqrt{26} - \\sqrt{23} - \\sqrt{22} - \\sqrt{21} - \\sqrt{19} - \\sqrt{17} - \\sqrt{15} - \\sqrt{14} - \\sqrt{13} + 315$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Value",
+          "bodyLatex": "$I=- 10 \\cdot \\sqrt{3} - 10 \\cdot \\sqrt{2} - 6 \\cdot \\sqrt{5} - 3 \\cdot \\sqrt{11} - 3 \\cdot \\sqrt{10} - 3 \\cdot \\sqrt{7} - 3 \\cdot \\sqrt{6} - \\sqrt{47} - \\sqrt{46} - \\sqrt{43} - \\sqrt{42} - \\sqrt{41} - \\sqrt{39} - \\sqrt{38} - \\sqrt{37} - \\sqrt{35} - \\sqrt{34} - \\sqrt{33} - \\sqrt{31} - \\sqrt{30} - \\sqrt{29} - \\sqrt{26} - \\sqrt{23} - \\sqrt{22} - \\sqrt{21} - \\sqrt{19} - \\sqrt{17} - \\sqrt{15} - \\sqrt{14} - \\sqrt{13} + 315$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: strip-sum of the step function on [0, 7] = -10*sqrt(3) - 10*sqrt(2) - 6*sqrt(5) - 3*sqrt(11) - 3*sqrt(10) - 3*sqrt(7) - 3*sqrt(6) - sqrt(47) - sqrt(46) - sqrt(43) - sqrt(42) - sqrt(41) - sqrt(39) - sqrt(38) - sqrt(37) - sqrt(35) - sqrt(34) - sqrt(33) - sqrt(31) - sqrt(30) - sqrt(29) - sqrt(26) - sqrt(23) - sqrt(22) - sqrt(21) - sqrt(19) - sqrt(17) - sqrt(15) - sqrt(14) - sqrt(13) + 315."
+      }
+    },
+    "unlim-M09-q058": {
+      "conceptSummary": "Split the range of integration into the sub-intervals on which the greatest-integer step is constant, then add the strip areas.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Where the step is constant",
+          "bodyLatex": "$\\lfloor x\\rfloor=k$ on the unit strip $[k,k+1)$, so $I=\\sum_{k=0}^{6}k=21$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Value",
+          "bodyLatex": "$I=21$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: strip-sum of the step function on [0, 7] = 21."
+      }
+    },
+    "unlim-M09-q059": {
+      "conceptSummary": "Split the range of integration into the sub-intervals on which the greatest-integer step is constant, then add the strip areas.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Where the step is constant",
+          "bodyLatex": "$\\lfloor x\\rfloor=k$ on the unit strip $[k,k+1)$, so $I=\\sum_{k=0}^{3}k=6$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Value",
+          "bodyLatex": "$I=6$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: strip-sum of the step function on [0, 4] = 6."
+      }
+    },
+    "unlim-M09-q060": {
+      "conceptSummary": "Split the range of integration into the sub-intervals on which the greatest-integer step is constant, then add the strip areas.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Where the step is constant",
+          "bodyLatex": "$\\lfloor x^{2}\\rfloor=k$ on $\\left[\\sqrt{k},\\sqrt{k+1}\\right)$ for $k=0,\\dots,35$, so the strip sum collapses to $-\\sum_{k=1}^{35}\\sqrt{k}+35\\sqrt{36}=- 10 \\cdot \\sqrt{2} - 6 \\cdot \\sqrt{3} - 3 \\cdot \\sqrt{7} - 3 \\cdot \\sqrt{6} - 3 \\cdot \\sqrt{5} - \\sqrt{35} - \\sqrt{34} - \\sqrt{33} - \\sqrt{31} - \\sqrt{30} - \\sqrt{29} - \\sqrt{26} - \\sqrt{23} - \\sqrt{22} - \\sqrt{21} - \\sqrt{19} - \\sqrt{17} - \\sqrt{15} - \\sqrt{14} - \\sqrt{13} - \\sqrt{11} - \\sqrt{10} + 195$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Value",
+          "bodyLatex": "$I=- 10 \\cdot \\sqrt{2} - 6 \\cdot \\sqrt{3} - 3 \\cdot \\sqrt{7} - 3 \\cdot \\sqrt{6} - 3 \\cdot \\sqrt{5} - \\sqrt{35} - \\sqrt{34} - \\sqrt{33} - \\sqrt{31} - \\sqrt{30} - \\sqrt{29} - \\sqrt{26} - \\sqrt{23} - \\sqrt{22} - \\sqrt{21} - \\sqrt{19} - \\sqrt{17} - \\sqrt{15} - \\sqrt{14} - \\sqrt{13} - \\sqrt{11} - \\sqrt{10} + 195$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: strip-sum of the step function on [0, 6] = -10*sqrt(2) - 6*sqrt(3) - 3*sqrt(7) - 3*sqrt(6) - 3*sqrt(5) - sqrt(35) - sqrt(34) - sqrt(33) - sqrt(31) - sqrt(30) - sqrt(29) - sqrt(26) - sqrt(23) - sqrt(22) - sqrt(21) - sqrt(19) - sqrt(17) - sqrt(15) - sqrt(14) - sqrt(13) - sqrt(11) - sqrt(10) + 195."
+      }
+    },
+    "unlim-M09-q061": {
+      "conceptSummary": "$t=\\log x$ gives $dx/x=dt$, converting the integral to $\\int A\\cos(\\pi t)\\,dt = \\frac{A}{\\pi}\\sin(\\pi t)$, so the answer is governed by a pure sine value at the limits.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Substitute $t=\\log x$",
+          "bodyLatex": "Limits $x=1\\Rightarrow t=0$ and $x=k\\Rightarrow t=2$, so $I=2\\displaystyle\\int_{0}^{2}\\cos(\\pi t)\\,dt$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate the sine",
+          "bodyLatex": "$I=\\dfrac{2}{\\pi}\\left[\\sin(\\pi t)\\right]_{0}^{2}=0$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: log-substituted definite integral = 0."
+      }
+    },
+    "unlim-M09-q062": {
+      "conceptSummary": "$t=\\log x$ gives $dx/x=dt$, converting the integral to $\\int A\\cos(\\pi t)\\,dt = \\frac{A}{\\pi}\\sin(\\pi t)$, so the answer is governed by a pure sine value at the limits.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Substitute $t=\\log x$",
+          "bodyLatex": "Limits $x=1\\Rightarrow t=0$ and $x=k\\Rightarrow t=2$, so $I=4\\displaystyle\\int_{0}^{2}\\cos(\\pi t)\\,dt$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate the sine",
+          "bodyLatex": "$I=\\dfrac{4}{\\pi}\\left[\\sin(\\pi t)\\right]_{0}^{2}=0$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: log-substituted definite integral = 0."
+      }
+    },
+    "unlim-M09-q063": {
+      "conceptSummary": "$t=\\log x$ gives $dx/x=dt$, converting the integral to $\\int A\\cos(\\pi t)\\,dt = \\frac{A}{\\pi}\\sin(\\pi t)$, so the answer is governed by a pure sine value at the limits.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Substitute $t=\\log x$",
+          "bodyLatex": "Limits $x=1\\Rightarrow t=0$ and $x=k\\Rightarrow t=3$, so $I=3\\displaystyle\\int_{0}^{3}\\cos(\\pi t)\\,dt$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate the sine",
+          "bodyLatex": "$I=\\dfrac{3}{\\pi}\\left[\\sin(\\pi t)\\right]_{0}^{3}=0$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: log-substituted definite integral = 0."
+      }
+    },
+    "unlim-M09-q064": {
+      "conceptSummary": "$t=\\log x$ gives $dx/x=dt$, converting the integral to $\\int A\\cos(\\pi t)\\,dt = \\frac{A}{\\pi}\\sin(\\pi t)$, so the answer is governed by a pure sine value at the limits.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Substitute $t=\\log x$",
+          "bodyLatex": "Limits $x=1\\Rightarrow t=0$ and $x=k\\Rightarrow t=2$, so $I=3\\displaystyle\\int_{0}^{2}\\cos(\\pi t)\\,dt$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate the sine",
+          "bodyLatex": "$I=\\dfrac{3}{\\pi}\\left[\\sin(\\pi t)\\right]_{0}^{2}=0$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: log-substituted definite integral = 0."
+      }
+    },
+    "unlim-M09-q065": {
+      "conceptSummary": "Wallis reduction: $\\int_0^{\\pi/2}\\sin^{n}x\\,dx=\\frac{n-1}{n}\\times\\frac{n-3}{n-2}\\times\\ldots$, ending in $\\frac{\\pi}{2}$ for even $n$ and in $1$ for odd $n$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Wallis ladder",
+          "bodyLatex": "For $n=8$ the reduction gives $\\displaystyle\\int_0^{\\pi/2}\\sin^{8}x\\,dx=\\frac{35 \\cdot \\pi}{256}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Scale",
+          "bodyLatex": "$I=1\\cdot\\frac{35 \\cdot \\pi}{256}=\\frac{35 \\cdot \\pi}{256}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 1*wallis(8) = 35*pi/256."
+      }
+    },
+    "unlim-M09-q066": {
+      "conceptSummary": "Wallis reduction: $\\int_0^{\\pi/2}\\sin^{n}x\\,dx=\\frac{n-1}{n}\\times\\frac{n-3}{n-2}\\times\\ldots$, ending in $\\frac{\\pi}{2}$ for even $n$ and in $1$ for odd $n$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Wallis ladder",
+          "bodyLatex": "For $n=2$ the reduction gives $\\displaystyle\\int_0^{\\pi/2}\\sin^{2}x\\,dx=\\frac{\\pi}{4}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Scale",
+          "bodyLatex": "$I=1\\cdot\\frac{\\pi}{4}=\\frac{\\pi}{4}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 1*wallis(2) = pi/4."
+      }
+    },
+    "unlim-M09-q067": {
+      "conceptSummary": "Wallis reduction: $\\int_0^{\\pi/2}\\sin^{n}x\\,dx=\\frac{n-1}{n}\\times\\frac{n-3}{n-2}\\times\\ldots$, ending in $\\frac{\\pi}{2}$ for even $n$ and in $1$ for odd $n$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Wallis ladder",
+          "bodyLatex": "For $n=2$ the reduction gives $\\displaystyle\\int_0^{\\pi/2}\\sin^{2}x\\,dx=\\frac{\\pi}{4}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Scale",
+          "bodyLatex": "$I=3\\cdot\\frac{\\pi}{4}=\\frac{3 \\cdot \\pi}{4}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 3*wallis(2) = 3*pi/4."
+      }
+    },
+    "unlim-M09-q068": {
+      "conceptSummary": "Wallis reduction: $\\int_0^{\\pi/2}\\sin^{n}x\\,dx=\\frac{n-1}{n}\\times\\frac{n-3}{n-2}\\times\\ldots$, ending in $\\frac{\\pi}{2}$ for even $n$ and in $1$ for odd $n$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Wallis ladder",
+          "bodyLatex": "For $n=3$ the reduction gives $\\displaystyle\\int_0^{\\pi/2}\\sin^{3}x\\,dx=\\frac{2}{3}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Scale",
+          "bodyLatex": "$I=3\\cdot\\frac{2}{3}=2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 3*wallis(3) = 2."
+      }
+    },
+    "unlim-M09-q069": {
+      "conceptSummary": "Put $I=\\int_{1/a}^{a}\\frac{\\tan^{-1}x}{x}dx$ and substitute $x\\mapsto 1/t$; since $\\tan^{-1}u+\\tan^{-1}(1/u)=\\pi/2$ for $u>0$, adding the two forms leaves $2I=\\frac{\\pi}{2}\\int_{1/a}^{a}\\frac{dt}{t}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Mirror the integral",
+          "bodyLatex": "$x=\\dfrac{1}{t}\\Rightarrow\\dfrac{dx}{x}=-\\dfrac{dt}{t}$ and the limits swap, so $I=\\displaystyle\\int_{1/a}^{a}\\dfrac{\\tan^{-1}(1/t)}{t}\\,dt$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Add and use the arctangent identity",
+          "bodyLatex": "$2I=\\displaystyle\\int_{\\frac{1}{5}}^{5}\\dfrac{\\pi/2}{t}\\,dt=\\pi\\log 5$, hence $I=\\frac{\\pi \\cdot \\ln{\\left(5 \\right)}}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: atan(t)+atan(1/t)=pi/2 checked symbolically and numerically; value = pi*log(5)/2."
+      }
+    },
+    "unlim-M09-q070": {
+      "conceptSummary": "Put $I=\\int_{1/a}^{a}\\frac{\\tan^{-1}x}{x}dx$ and substitute $x\\mapsto 1/t$; since $\\tan^{-1}u+\\tan^{-1}(1/u)=\\pi/2$ for $u>0$, adding the two forms leaves $2I=\\frac{\\pi}{2}\\int_{1/a}^{a}\\frac{dt}{t}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Mirror the integral",
+          "bodyLatex": "$x=\\dfrac{1}{t}\\Rightarrow\\dfrac{dx}{x}=-\\dfrac{dt}{t}$ and the limits swap, so $I=\\displaystyle\\int_{1/a}^{a}\\dfrac{\\tan^{-1}(1/t)}{t}\\,dt$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Add and use the arctangent identity",
+          "bodyLatex": "$2I=\\displaystyle\\int_{\\frac{1}{4}}^{4}\\dfrac{\\pi/2}{t}\\,dt=\\pi\\log 4$, hence $I=\\pi \\cdot \\ln{\\left(2 \\right)}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: atan(t)+atan(1/t)=pi/2 checked symbolically and numerically; value = pi*log(2)."
+      }
+    },
+    "unlim-M09-q071": {
+      "conceptSummary": "Put $I=\\int_{1/a}^{a}\\frac{\\tan^{-1}x}{x}dx$ and substitute $x\\mapsto 1/t$; since $\\tan^{-1}u+\\tan^{-1}(1/u)=\\pi/2$ for $u>0$, adding the two forms leaves $2I=\\frac{\\pi}{2}\\int_{1/a}^{a}\\frac{dt}{t}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Mirror the integral",
+          "bodyLatex": "$x=\\dfrac{1}{t}\\Rightarrow\\dfrac{dx}{x}=-\\dfrac{dt}{t}$ and the limits swap, so $I=\\displaystyle\\int_{1/a}^{a}\\dfrac{\\tan^{-1}(1/t)}{t}\\,dt$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Add and use the arctangent identity",
+          "bodyLatex": "$2I=\\displaystyle\\int_{\\frac{1}{6}}^{6}\\dfrac{\\pi/2}{t}\\,dt=\\pi\\log 6$, hence $I=\\frac{\\pi \\cdot \\ln{\\left(6 \\right)}}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: atan(t)+atan(1/t)=pi/2 checked symbolically and numerically; value = pi*log(6)/2."
+      }
+    },
+    "unlim-M09-q072": {
+      "conceptSummary": "Put $I=\\int_{1/a}^{a}\\frac{\\tan^{-1}x}{x}dx$ and substitute $x\\mapsto 1/t$; since $\\tan^{-1}u+\\tan^{-1}(1/u)=\\pi/2$ for $u>0$, adding the two forms leaves $2I=\\frac{\\pi}{2}\\int_{1/a}^{a}\\frac{dt}{t}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Mirror the integral",
+          "bodyLatex": "$x=\\dfrac{1}{t}\\Rightarrow\\dfrac{dx}{x}=-\\dfrac{dt}{t}$ and the limits swap, so $I=\\displaystyle\\int_{1/a}^{a}\\dfrac{\\tan^{-1}(1/t)}{t}\\,dt$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Add and use the arctangent identity",
+          "bodyLatex": "$2I=\\displaystyle\\int_{\\frac{1}{2}}^{2}\\dfrac{\\pi/2}{t}\\,dt=\\pi\\log 2$, hence $I=\\frac{\\pi \\cdot \\ln{\\left(2 \\right)}}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: atan(t)+atan(1/t)=pi/2 checked symbolically and numerically; value = pi*log(2)/2."
+      }
+    },
+    "unlim-M09-q073": {
+      "conceptSummary": "Leibniz rule: $\\dfrac{d}{dx}\\int_{g(x)}^{h(x)}f(t)\\,dt=f(h(x))h'(x)-f(g(x))g'(x)$ — the chain factor $h'$ must be included.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the rule",
+          "bodyLatex": "$F'(x)=\\dfrac{1}{\\left(x^{3}\\right)^{2}+3}\\cdot3x^{2}=\\dfrac{3x^{2}}{x^{6}+3}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Substitute the point",
+          "bodyLatex": "$F'(1)=\\dfrac{3}{4}=\\frac{3}{4}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: diff of the variable-limit integral at x=1 = 3/4."
+      }
+    },
+    "unlim-M09-q074": {
+      "conceptSummary": "Leibniz rule: $\\dfrac{d}{dx}\\int_{g(x)}^{h(x)}f(t)\\,dt=f(h(x))h'(x)-f(g(x))g'(x)$ — the chain factor $h'$ must be included.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the rule",
+          "bodyLatex": "$F'(x)=\\dfrac{1}{\\left(x^{2}\\right)^{2}+3}\\cdot2x^{1}=\\dfrac{2x^{1}}{x^{4}+3}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Substitute the point",
+          "bodyLatex": "$F'(2)=\\dfrac{4}{19}=\\frac{4}{19}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: diff of the variable-limit integral at x=2 = 4/19."
+      }
+    },
+    "unlim-M09-q075": {
+      "conceptSummary": "Leibniz rule: $\\dfrac{d}{dx}\\int_{g(x)}^{h(x)}f(t)\\,dt=f(h(x))h'(x)-f(g(x))g'(x)$ — the chain factor $h'$ must be included.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the rule",
+          "bodyLatex": "$F'(x)=\\dfrac{1}{\\left(x^{2}\\right)^{2}+4}\\cdot2x^{1}=\\dfrac{2x^{1}}{x^{4}+4}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Substitute the point",
+          "bodyLatex": "$F'(3)=\\dfrac{6}{85}=\\frac{6}{85}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: diff of the variable-limit integral at x=3 = 6/85."
+      }
+    },
+    "unlim-M09-q076": {
+      "conceptSummary": "Leibniz rule: $\\dfrac{d}{dx}\\int_{g(x)}^{h(x)}f(t)\\,dt=f(h(x))h'(x)-f(g(x))g'(x)$ — the chain factor $h'$ must be included.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the rule",
+          "bodyLatex": "$F'(x)=\\dfrac{1}{\\left(x^{3}\\right)^{2}+2}\\cdot3x^{2}=\\dfrac{3x^{2}}{x^{6}+2}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Substitute the point",
+          "bodyLatex": "$F'(1)=\\dfrac{3}{3}=1$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: diff of the variable-limit integral at x=1 = 1."
+      }
+    },
+    "unlim-M09-q077": {
+      "conceptSummary": "$\\lim_{n\\to\\infty}\\frac{1}{n}\\sum_{r=1}^{n}f\\left(\\frac{r}{n}\\right)=\\int_0^{1}f(x)\\,dx$ — recognise the sum as a right-Riemann sum.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Identify $f$",
+          "bodyLatex": "The summand is $3\\left(\\dfrac{r}{n}\\right)^{3}$, so $f(x)=3x^{3}$ on $[0,1]$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integrate",
+          "bodyLatex": "$\\displaystyle\\int_0^1 3x^{3}\\,dx=\\frac{3}{4}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: c*int_0^1 x^p = 3/4."
+      }
+    },
+    "unlim-M09-q078": {
+      "conceptSummary": "$\\lim_{n\\to\\infty}\\frac{1}{n}\\sum_{r=1}^{n}f\\left(\\frac{r}{n}\\right)=\\int_0^{1}f(x)\\,dx$ — recognise the sum as a right-Riemann sum.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Identify $f$",
+          "bodyLatex": "The summand is $2\\left(\\dfrac{r}{n}\\right)^{4}$, so $f(x)=2x^{4}$ on $[0,1]$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integrate",
+          "bodyLatex": "$\\displaystyle\\int_0^1 2x^{4}\\,dx=\\frac{2}{5}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: c*int_0^1 x^p = 2/5."
+      }
+    },
+    "unlim-M09-q079": {
+      "conceptSummary": "$\\lim_{n\\to\\infty}\\frac{1}{n}\\sum_{r=1}^{n}f\\left(\\frac{r}{n}\\right)=\\int_0^{1}f(x)\\,dx$ — recognise the sum as a right-Riemann sum.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Identify $f$",
+          "bodyLatex": "The summand is $2\\left(\\dfrac{r}{n}\\right)^{2}$, so $f(x)=2x^{2}$ on $[0,1]$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integrate",
+          "bodyLatex": "$\\displaystyle\\int_0^1 2x^{2}\\,dx=\\frac{2}{3}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: c*int_0^1 x^p = 2/3."
+      }
+    },
+    "unlim-M09-q080": {
+      "conceptSummary": "$\\lim_{n\\to\\infty}\\frac{1}{n}\\sum_{r=1}^{n}f\\left(\\frac{r}{n}\\right)=\\int_0^{1}f(x)\\,dx$ — recognise the sum as a right-Riemann sum.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Identify $f$",
+          "bodyLatex": "The summand is $2\\left(\\dfrac{r}{n}\\right)^{3}$, so $f(x)=2x^{3}$ on $[0,1]$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integrate",
+          "bodyLatex": "$\\displaystyle\\int_0^1 2x^{3}\\,dx=\\frac{1}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: c*int_0^1 x^p = 1/2."
+      }
+    },
+    "unlim-M09-q081": {
+      "conceptSummary": "Find the two intersection points, decide which curve lies above on the enclosed interval, then integrate the height.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Intersections",
+          "bodyLatex": "$y=4x^{2}$ and $x=4y^{2}$ meet at $(0,0)$ and $\\left(\\dfrac{1}{4},\\dfrac{1}{4}\\right)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integrate the height",
+          "bodyLatex": "$A=\\displaystyle\\int_0^{1/4}\\left(\\sqrt{\\dfrac{x}{4}}-4x^{2}\\right)dx=\\frac{1}{48}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: enclosed area = 1/48."
+      }
+    },
+    "unlim-M09-q082": {
+      "conceptSummary": "Find the two intersection points, decide which curve lies above on the enclosed interval, then integrate the height.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Intersections",
+          "bodyLatex": "$y=1x^{2}$ and $x=1y^{2}$ meet at $(0,0)$ and $\\left(\\dfrac{1}{1},\\dfrac{1}{1}\\right)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integrate the height",
+          "bodyLatex": "$A=\\displaystyle\\int_0^{1/1}\\left(\\sqrt{\\dfrac{x}{1}}-1x^{2}\\right)dx=\\frac{1}{3}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: enclosed area = 1/3."
+      }
+    },
+    "unlim-M09-q083": {
+      "conceptSummary": "Find the two intersection points, decide which curve lies above on the enclosed interval, then integrate the height.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Intersections",
+          "bodyLatex": "$y=2x^{2}$ and $x=2y^{2}$ meet at $(0,0)$ and $\\left(\\dfrac{1}{2},\\dfrac{1}{2}\\right)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integrate the height",
+          "bodyLatex": "$A=\\displaystyle\\int_0^{1/2}\\left(\\sqrt{\\dfrac{x}{2}}-2x^{2}\\right)dx=\\frac{1}{12}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: enclosed area = 1/12."
+      }
+    },
+    "unlim-M09-q084": {
+      "conceptSummary": "Find the two intersection points, decide which curve lies above on the enclosed interval, then integrate the height.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Intersections",
+          "bodyLatex": "$y=3x^{2}$ and $x=3y^{2}$ meet at $(0,0)$ and $\\left(\\dfrac{1}{3},\\dfrac{1}{3}\\right)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integrate the height",
+          "bodyLatex": "$A=\\displaystyle\\int_0^{1/3}\\left(\\sqrt{\\dfrac{x}{3}}-3x^{2}\\right)dx=\\frac{1}{27}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: enclosed area = 1/27."
+      }
+    },
+    "unlim-M09-q085": {
+      "conceptSummary": "With both curves given as $x=\\phi(y)$, integrate the horizontal width $\\phi_{\\text{right}}-\\phi_{\\text{left}}$ between the intersection ordinates $\\pm\\sqrt{c/(2m)}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Intersections",
+          "bodyLatex": "$2-4y^{2}=4y^{2}\\Rightarrow y^{2}=\\dfrac{2}{8}\\Rightarrow y=\\pm\\dfrac{\\sqrt{2}}{\\sqrt{8}}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integrate the width",
+          "bodyLatex": "$A=\\displaystyle\\int_{-\\frac{1}{2}}^{\\frac{1}{2}}\\left(2-8y^{2}\\right)dy=\\frac{4}{3}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: horizontal-strip area = 4/3."
+      }
+    },
+    "unlim-M09-q086": {
+      "conceptSummary": "With both curves given as $x=\\phi(y)$, integrate the horizontal width $\\phi_{\\text{right}}-\\phi_{\\text{left}}$ between the intersection ordinates $\\pm\\sqrt{c/(2m)}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Intersections",
+          "bodyLatex": "$2-5y^{2}=5y^{2}\\Rightarrow y^{2}=\\dfrac{2}{10}\\Rightarrow y=\\pm\\dfrac{\\sqrt{2}}{\\sqrt{10}}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integrate the width",
+          "bodyLatex": "$A=\\displaystyle\\int_{-\\frac{\\sqrt{5}}{5}}^{\\frac{\\sqrt{5}}{5}}\\left(2-10y^{2}\\right)dy=\\frac{8 \\cdot \\sqrt{5}}{15}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: horizontal-strip area = 8*sqrt(5)/15."
+      }
+    },
+    "unlim-M09-q087": {
+      "conceptSummary": "With both curves given as $x=\\phi(y)$, integrate the horizontal width $\\phi_{\\text{right}}-\\phi_{\\text{left}}$ between the intersection ordinates $\\pm\\sqrt{c/(2m)}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Intersections",
+          "bodyLatex": "$2-3y^{2}=3y^{2}\\Rightarrow y^{2}=\\dfrac{2}{6}\\Rightarrow y=\\pm\\dfrac{\\sqrt{2}}{\\sqrt{6}}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integrate the width",
+          "bodyLatex": "$A=\\displaystyle\\int_{-\\frac{\\sqrt{3}}{3}}^{\\frac{\\sqrt{3}}{3}}\\left(2-6y^{2}\\right)dy=\\frac{8 \\cdot \\sqrt{3}}{9}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: horizontal-strip area = 8*sqrt(3)/9."
+      }
+    },
+    "unlim-M09-q088": {
+      "conceptSummary": "With both curves given as $x=\\phi(y)$, integrate the horizontal width $\\phi_{\\text{right}}-\\phi_{\\text{left}}$ between the intersection ordinates $\\pm\\sqrt{c/(2m)}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Intersections",
+          "bodyLatex": "$1-2y^{2}=2y^{2}\\Rightarrow y^{2}=\\dfrac{1}{4}\\Rightarrow y=\\pm\\dfrac{\\sqrt{1}}{\\sqrt{4}}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integrate the width",
+          "bodyLatex": "$A=\\displaystyle\\int_{-\\frac{1}{2}}^{\\frac{1}{2}}\\left(1-4y^{2}\\right)dy=\\frac{2}{3}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: horizontal-strip area = 2/3."
+      }
+    },
+    "unlim-M09-q089": {
+      "conceptSummary": "The region is the quadrant $0\\le x\\le a$, $0\\le y\\le b\\sqrt{1-x^2/a^2}$; the quarter-ellipse area is one quarter of $\\pi ab$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Set up the integral",
+          "bodyLatex": "$A=\\displaystyle\\int_0^{5}3\\sqrt{1-\\dfrac{x^{2}}{25}}\\,dx$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Quarter of the ellipse",
+          "bodyLatex": "$A=\\dfrac{\\pi 5\\cdot 3}{4}=\\frac{15 \\cdot \\pi}{4}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: quadrant integral = 15*pi/4."
+      }
+    },
+    "unlim-M09-q090": {
+      "conceptSummary": "The region is the quadrant $0\\le x\\le a$, $0\\le y\\le b\\sqrt{1-x^2/a^2}$; the quarter-ellipse area is one quarter of $\\pi ab$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Set up the integral",
+          "bodyLatex": "$A=\\displaystyle\\int_0^{6}4\\sqrt{1-\\dfrac{x^{2}}{36}}\\,dx$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Quarter of the ellipse",
+          "bodyLatex": "$A=\\dfrac{\\pi 6\\cdot 4}{4}=6 \\cdot \\pi$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: quadrant integral = 6*pi."
+      }
+    },
+    "unlim-M09-q091": {
+      "conceptSummary": "The region is the quadrant $0\\le x\\le a$, $0\\le y\\le b\\sqrt{1-x^2/a^2}$; the quarter-ellipse area is one quarter of $\\pi ab$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Set up the integral",
+          "bodyLatex": "$A=\\displaystyle\\int_0^{2}1\\sqrt{1-\\dfrac{x^{2}}{4}}\\,dx$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Quarter of the ellipse",
+          "bodyLatex": "$A=\\dfrac{\\pi 2\\cdot 1}{4}=\\frac{\\pi}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: quadrant integral = pi/2."
+      }
+    },
+    "unlim-M09-q092": {
+      "conceptSummary": "The region is the quadrant $0\\le x\\le a$, $0\\le y\\le b\\sqrt{1-x^2/a^2}$; the quarter-ellipse area is one quarter of $\\pi ab$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Set up the integral",
+          "bodyLatex": "$A=\\displaystyle\\int_0^{9}6\\sqrt{1-\\dfrac{x^{2}}{81}}\\,dx$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Quarter of the ellipse",
+          "bodyLatex": "$A=\\dfrac{\\pi 9\\cdot 6}{4}=\\frac{27 \\cdot \\pi}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: quadrant integral = 27*pi/2."
+      }
+    },
+    "unlim-M09-q093": {
+      "conceptSummary": "Both curves meet at $x=1$ (where $\\ln x=0$) and at $x=e$ (where $\\ln x=1$); between them $t^{m}>t^{n}$ once $t=\\ln x\\in(0,1)$ and $m<n$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Intersections and ordering",
+          "bodyLatex": "$t=\\ln x\\in[0,1]$ on $[1,e]$ and $t^{3}\\ge t^{5}$ there, so the upper curve is $y=(\\ln x)^{3}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate",
+          "bodyLatex": "$A=\\displaystyle\\int_1^{e}\\left((\\ln x)^{3}-(\\ln x)^{5}\\right)dx=-114 + 42 \\cdot e$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: log-power area on [1, e] = -114 + 42*E."
+      }
+    },
+    "unlim-M09-q094": {
+      "conceptSummary": "Both curves meet at $x=1$ (where $\\ln x=0$) and at $x=e$ (where $\\ln x=1$); between them $t^{m}>t^{n}$ once $t=\\ln x\\in(0,1)$ and $m<n$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Intersections and ordering",
+          "bodyLatex": "$t=\\ln x\\in[0,1]$ on $[1,e]$ and $t^{2}\\ge t^{4}$ there, so the upper curve is $y=(\\ln x)^{2}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate",
+          "bodyLatex": "$A=\\displaystyle\\int_1^{e}\\left((\\ln x)^{2}-(\\ln x)^{4}\\right)dx=22 - 8 \\cdot e$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: log-power area on [1, e] = 22 - 8*E."
+      }
+    },
+    "unlim-M09-q095": {
+      "conceptSummary": "Both curves meet at $x=1$ (where $\\ln x=0$) and at $x=e$ (where $\\ln x=1$); between them $t^{m}>t^{n}$ once $t=\\ln x\\in(0,1)$ and $m<n$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Intersections and ordering",
+          "bodyLatex": "$t=\\ln x\\in[0,1]$ on $[1,e]$ and $t^{3}\\ge t^{4}$ there, so the upper curve is $y=(\\ln x)^{3}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate",
+          "bodyLatex": "$A=\\displaystyle\\int_1^{e}\\left((\\ln x)^{3}-(\\ln x)^{4}\\right)dx=30 - 11 \\cdot e$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: log-power area on [1, e] = 30 - 11*E."
+      }
+    },
+    "unlim-M09-q096": {
+      "conceptSummary": "Both curves meet at $x=1$ (where $\\ln x=0$) and at $x=e$ (where $\\ln x=1$); between them $t^{m}>t^{n}$ once $t=\\ln x\\in(0,1)$ and $m<n$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Intersections and ordering",
+          "bodyLatex": "$t=\\ln x\\in[0,1]$ on $[1,e]$ and $t^{2}\\ge t^{3}$ there, so the upper curve is $y=(\\ln x)^{2}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate",
+          "bodyLatex": "$A=\\displaystyle\\int_1^{e}\\left((\\ln x)^{2}-(\\ln x)^{3}\\right)dx=-8 + 3 \\cdot e$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: log-power area on [1, e] = -8 + 3*E."
+      }
+    },
+    "unlim-M09-q097": {
+      "conceptSummary": "The region is the circular segment cut off by the line $x+y=c$; integrate (upper arc $-$ chord) over the $x$-range where the arc is above the line.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Set up the integral",
+          "bodyLatex": "The line meets the circle where $x^{2}+(\\text{2}-x)^{2}=9$, i.e. at $x=-1$ and $x=2$, so $A=\\displaystyle\\int_{-1}^{2}\\left(\\sqrt{9-x^{2}}-(2-x)\\right)dx$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate",
+          "bodyLatex": "$A=- \\frac{9}{2} + \\sqrt{2} + \\frac{9 \\cdot \\operatorname{asin}{\\left(\\frac{1}{3} \\right)}}{2} + \\sqrt{5} + \\frac{9 \\cdot \\operatorname{asin}{\\left(\\frac{2}{3} \\right)}}{2}$ (the naive full-semicircle minus triangle estimate $-12 + \\frac{9 \\cdot \\pi}{2}$ is wrong because the region is only the part above the chord inside the circle)."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: circular-segment area = -9/2 + sqrt(2) + 9*asin(1/3)/2 + sqrt(5) + 9*asin(2/3)/2."
+      }
+    },
+    "unlim-M09-q098": {
+      "conceptSummary": "The region is the circular segment cut off by the line $x+y=c$; integrate (upper arc $-$ chord) over the $x$-range where the arc is above the line.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Set up the integral",
+          "bodyLatex": "The line meets the circle where $x^{2}+(\\text{1}-x)^{2}=9$, i.e. at $x=-2$ and $x=1$, so $A=\\displaystyle\\int_{-2}^{1}\\left(\\sqrt{9-x^{2}}-(1-x)\\right)dx$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate",
+          "bodyLatex": "$A=- \\frac{9}{2} + \\sqrt{2} + \\frac{9 \\cdot \\operatorname{asin}{\\left(\\frac{1}{3} \\right)}}{2} + \\sqrt{5} + \\frac{9 \\cdot \\operatorname{asin}{\\left(\\frac{2}{3} \\right)}}{2}$ (the naive full-semicircle minus triangle estimate $-6 + \\frac{9 \\cdot \\pi}{2}$ is wrong because the region is only the part above the chord inside the circle)."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: circular-segment area = -9/2 + sqrt(2) + 9*asin(1/3)/2 + sqrt(5) + 9*asin(2/3)/2."
+      }
+    },
+    "unlim-M09-q099": {
+      "conceptSummary": "The region is the circular segment cut off by the line $x+y=c$; integrate (upper arc $-$ chord) over the $x$-range where the arc is above the line.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Set up the integral",
+          "bodyLatex": "The line meets the circle where $x^{2}+(\\text{1}-x)^{2}=4$, i.e. at $x=-1$ and $x=1$, so $A=\\displaystyle\\int_{-1}^{1}\\left(\\sqrt{4-x^{2}}-(1-x)\\right)dx$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate",
+          "bodyLatex": "$A=-2 + \\sqrt{3} + \\frac{2 \\cdot \\pi}{3}$ (the naive full-semicircle minus triangle estimate $-4 + 2 \\cdot \\pi$ is wrong because the region is only the part above the chord inside the circle)."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: circular-segment area = -2 + sqrt(3) + 2*pi/3."
+      }
+    },
+    "unlim-M09-q100": {
+      "conceptSummary": "The region is the circular segment cut off by the line $x+y=c$; integrate (upper arc $-$ chord) over the $x$-range where the arc is above the line.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Set up the integral",
+          "bodyLatex": "The line meets the circle where $x^{2}+(\\text{2}-x)^{2}=4$, i.e. at $x=0$ and $x=2$, so $A=\\displaystyle\\int_{0}^{2}\\left(\\sqrt{4-x^{2}}-(2-x)\\right)dx$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate",
+          "bodyLatex": "$A=-2 + \\pi$ (the naive full-semicircle minus triangle estimate $-8 + 2 \\cdot \\pi$ is wrong because the region is only the part above the chord inside the circle)."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: circular-segment area = -2 + pi."
+      }
+    },
+    "unlim-M09-q101": {
+      "conceptSummary": "$\\dfrac{d}{dx}\\left[e^{x}f(x)\\right]=e^{x}\\left[f(x)+f'(x)\\right]$, so the integral is simply $e^{x}f(x)$ evaluated at the limits.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Recognise the exact derivative",
+          "bodyLatex": "With $f(x)=2x^{2}+3x$ the integrand is exactly $\\dfrac{d}{dx}\\left[e^{x}f(x)\\right]$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate at the limits",
+          "bodyLatex": "$\\left[e^{x}\\left(2x^{2}+3x\\right)\\right]_{2}^{3}=\\left(-14 + 27 \\cdot e\\right) \\cdot e^{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: definite e^x(f+f') integral = (-14 + 27*E)*exp(2)."
+      }
+    },
+    "unlim-M09-q102": {
+      "conceptSummary": "$\\dfrac{d}{dx}\\left[e^{x}f(x)\\right]=e^{x}\\left[f(x)+f'(x)\\right]$, so the integral is simply $e^{x}f(x)$ evaluated at the limits.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Recognise the exact derivative",
+          "bodyLatex": "With $f(x)=1x^{2}+4x$ the integrand is exactly $\\dfrac{d}{dx}\\left[e^{x}f(x)\\right]$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate at the limits",
+          "bodyLatex": "$\\left[e^{x}\\left(1x^{2}+4x\\right)\\right]_{0}^{2}=12 \\cdot e^{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: definite e^x(f+f') integral = 12*exp(2)."
+      }
+    },
+    "unlim-M09-q103": {
+      "conceptSummary": "$\\dfrac{d}{dx}\\left[e^{x}f(x)\\right]=e^{x}\\left[f(x)+f'(x)\\right]$, so the integral is simply $e^{x}f(x)$ evaluated at the limits.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Recognise the exact derivative",
+          "bodyLatex": "With $f(x)=1x^{2}+3x$ the integrand is exactly $\\dfrac{d}{dx}\\left[e^{x}f(x)\\right]$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate at the limits",
+          "bodyLatex": "$\\left[e^{x}\\left(1x^{2}+3x\\right)\\right]_{0}^{1}=4 \\cdot e$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: definite e^x(f+f') integral = 4*E."
+      }
+    },
+    "unlim-M09-q104": {
+      "conceptSummary": "$\\dfrac{d}{dx}\\left[e^{x}f(x)\\right]=e^{x}\\left[f(x)+f'(x)\\right]$, so the integral is simply $e^{x}f(x)$ evaluated at the limits.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Recognise the exact derivative",
+          "bodyLatex": "With $f(x)=2x^{2}+2x$ the integrand is exactly $\\dfrac{d}{dx}\\left[e^{x}f(x)\\right]$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate at the limits",
+          "bodyLatex": "$\\left[e^{x}\\left(2x^{2}+2x\\right)\\right]_{1}^{3}=- 4 \\cdot e + 24 \\cdot e^{3}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: definite e^x(f+f') integral = -4*E + 24*exp(3)."
+      }
+    },
+    "unlim-M09-q105": {
+      "conceptSummary": "The series is arithmetico-geometric: $\\sum_{n\\ge1}n r^{n}=r/(1-r)^2$ with $r=x^{k}$, giving an elementary closed form to integrate.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Sum the series",
+          "bodyLatex": "$f(x)=2\\displaystyle\\sum_{n\\ge1}n\\left(x^{2}\\right)^{n}=\\dfrac{2x}{\\left(1-x^{2}\\right)^{2}}$ for $|x|<1$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integrate",
+          "bodyLatex": "$\\displaystyle\\int_0^{\\frac{1}{2}}f(x)\\,dx=\\frac{1}{3}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: symbolic summation identity checked; integral = 1/3."
+      }
+    },
+    "unlim-M09-q106": {
+      "conceptSummary": "The series is arithmetico-geometric: $\\sum_{n\\ge1}n r^{n}=r/(1-r)^2$ with $r=x^{k}$, giving an elementary closed form to integrate.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Sum the series",
+          "bodyLatex": "$f(x)=4\\displaystyle\\sum_{n\\ge1}n\\left(x^{1}\\right)^{n}=\\dfrac{4}{\\left(1-x\\right)^{2}}$ for $|x|<1$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integrate",
+          "bodyLatex": "$\\displaystyle\\int_0^{\\frac{1}{3}}f(x)\\,dx=2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: symbolic summation identity checked; integral = 2."
+      }
+    },
+    "unlim-M09-q107": {
+      "conceptSummary": "The series is arithmetico-geometric: $\\sum_{n\\ge1}n r^{n}=r/(1-r)^2$ with $r=x^{k}$, giving an elementary closed form to integrate.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Sum the series",
+          "bodyLatex": "$f(x)=3\\displaystyle\\sum_{n\\ge1}n\\left(x^{2}\\right)^{n}=\\dfrac{3x}{\\left(1-x^{2}\\right)^{2}}$ for $|x|<1$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integrate",
+          "bodyLatex": "$\\displaystyle\\int_0^{\\frac{1}{3}}f(x)\\,dx=\\frac{3}{16}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: symbolic summation identity checked; integral = 3/16."
+      }
+    },
+    "unlim-M09-q108": {
+      "conceptSummary": "The series is arithmetico-geometric: $\\sum_{n\\ge1}n r^{n}=r/(1-r)^2$ with $r=x^{k}$, giving an elementary closed form to integrate.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Sum the series",
+          "bodyLatex": "$f(x)=2\\displaystyle\\sum_{n\\ge1}n\\left(x^{3}\\right)^{n}=\\dfrac{2x^{2}}{\\left(1-x^{3}\\right)^{2}}$ for $|x|<1$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integrate",
+          "bodyLatex": "$\\displaystyle\\int_0^{\\frac{1}{2}}f(x)\\,dx=\\frac{2}{21}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: symbolic summation identity checked; integral = 2/21."
+      }
+    },
+    "unlim-M09-q109": {
+      "conceptSummary": "Recognise a reverse quotient/power rule: $\\dfrac{d}{dx}\\left[\\dfrac{-1}{(m-1)(x^{m}+c)^{n-1}}\\right]=\\dfrac{x^{m-1}}{(x^{m}+c)^{n}}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Spot the derivative",
+          "bodyLatex": "The numerator $x^{1}$ is $\\dfrac{1}{2}$ times the derivative of $x^{2}+2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate at the limits",
+          "bodyLatex": "$\\left[\\dfrac{-1}{(1)\\left(x^{2}+2\\right)^{4}}\\right]_{0}^{1}=\\frac{65}{10368}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: reverse-quotient definite integral = 65/10368."
+      }
+    },
+    "unlim-M09-q110": {
+      "conceptSummary": "Recognise a reverse quotient/power rule: $\\dfrac{d}{dx}\\left[\\dfrac{-1}{(m-1)(x^{m}+c)^{n-1}}\\right]=\\dfrac{x^{m-1}}{(x^{m}+c)^{n}}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Spot the derivative",
+          "bodyLatex": "The numerator $x^{3}$ is $\\dfrac{1}{4}$ times the derivative of $x^{4}+1$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate at the limits",
+          "bodyLatex": "$\\left[\\dfrac{-1}{(3)\\left(x^{4}+1\\right)^{2}}\\right]_{0}^{2}=\\frac{36}{289}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: reverse-quotient definite integral = 36/289."
+      }
+    },
+    "unlim-M09-q111": {
+      "conceptSummary": "Recognise a reverse quotient/power rule: $\\dfrac{d}{dx}\\left[\\dfrac{-1}{(m-1)(x^{m}+c)^{n-1}}\\right]=\\dfrac{x^{m-1}}{(x^{m}+c)^{n}}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Spot the derivative",
+          "bodyLatex": "The numerator $x^{1}$ is $\\dfrac{1}{2}$ times the derivative of $x^{2}+1$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate at the limits",
+          "bodyLatex": "$\\left[\\dfrac{-1}{(1)\\left(x^{2}+1\\right)^{2}}\\right]_{0}^{1}=\\frac{3}{16}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: reverse-quotient definite integral = 3/16."
+      }
+    },
+    "unlim-M09-q112": {
+      "conceptSummary": "Recognise a reverse quotient/power rule: $\\dfrac{d}{dx}\\left[\\dfrac{-1}{(m-1)(x^{m}+c)^{n-1}}\\right]=\\dfrac{x^{m-1}}{(x^{m}+c)^{n}}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Spot the derivative",
+          "bodyLatex": "The numerator $x^{1}$ is $\\dfrac{1}{2}$ times the derivative of $x^{2}+1$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate at the limits",
+          "bodyLatex": "$\\left[\\dfrac{-1}{(1)\\left(x^{2}+1\\right)^{3}}\\right]_{0}^{1}=\\frac{7}{48}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: reverse-quotient definite integral = 7/48."
+      }
+    },
+    "unlim-M09-q113": {
+      "conceptSummary": "Resolve into partial fractions $\\dfrac{1}{(x+a)(x+b)}=\\dfrac{1}{b-a}\\left(\\dfrac{1}{x+a}-\\dfrac{1}{x+b}\\right)$ and integrate each term logarithmically.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Partial fractions",
+          "bodyLatex": "$\\dfrac{1}{(x+3)(x+4)}=\\dfrac{1}{1}\\left(\\dfrac{1}{x+3}-\\dfrac{1}{x+4}\\right)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integrate and substitute the limits",
+          "bodyLatex": "$I=\\dfrac{1}{1}\\left[\\ln\\left|\\dfrac{x+3}{x+4}\\right|\\right]_{1}^{2}=\\ln{\\left(\\frac{25}{24} \\right)}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: logarithmic definite integral = log(25/24)."
+      }
+    },
+    "unlim-M09-q114": {
+      "conceptSummary": "Resolve into partial fractions $\\dfrac{1}{(x+a)(x+b)}=\\dfrac{1}{b-a}\\left(\\dfrac{1}{x+a}-\\dfrac{1}{x+b}\\right)$ and integrate each term logarithmically.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Partial fractions",
+          "bodyLatex": "$\\dfrac{1}{(x+1)(x+5)}=\\dfrac{1}{4}\\left(\\dfrac{1}{x+1}-\\dfrac{1}{x+5}\\right)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integrate and substitute the limits",
+          "bodyLatex": "$I=\\dfrac{1}{4}\\left[\\ln\\left|\\dfrac{x+1}{x+5}\\right|\\right]_{0}^{3}=- \\frac{\\ln{\\left(2 \\right)}}{4} + \\frac{\\ln{\\left(5 \\right)}}{4}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: logarithmic definite integral = -log(2)/4 + log(5)/4."
+      }
+    },
+    "unlim-M09-q115": {
+      "conceptSummary": "Resolve into partial fractions $\\dfrac{1}{(x+a)(x+b)}=\\dfrac{1}{b-a}\\left(\\dfrac{1}{x+a}-\\dfrac{1}{x+b}\\right)$ and integrate each term logarithmically.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Partial fractions",
+          "bodyLatex": "$\\dfrac{1}{(x+2)(x+3)}=\\dfrac{1}{1}\\left(\\dfrac{1}{x+2}-\\dfrac{1}{x+3}\\right)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integrate and substitute the limits",
+          "bodyLatex": "$I=\\dfrac{1}{1}\\left[\\ln\\left|\\dfrac{x+2}{x+3}\\right|\\right]_{1}^{3}=\\ln{\\left(\\frac{10}{9} \\right)}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: logarithmic definite integral = log(10/9)."
+      }
+    },
+    "unlim-M09-q116": {
+      "conceptSummary": "Resolve into partial fractions $\\dfrac{1}{(x+a)(x+b)}=\\dfrac{1}{b-a}\\left(\\dfrac{1}{x+a}-\\dfrac{1}{x+b}\\right)$ and integrate each term logarithmically.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Partial fractions",
+          "bodyLatex": "$\\dfrac{1}{(x+2)(x+5)}=\\dfrac{1}{3}\\left(\\dfrac{1}{x+2}-\\dfrac{1}{x+5}\\right)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integrate and substitute the limits",
+          "bodyLatex": "$I=\\dfrac{1}{3}\\left[\\ln\\left|\\dfrac{x+2}{x+5}\\right|\\right]_{0}^{1}=- \\ln{\\left(2 \\right)} + \\frac{\\ln{\\left(10 \\right)}}{3}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: logarithmic definite integral = log(10**(1/3)/2)."
+      }
+    },
+    "unlim-M09-q117": {
+      "conceptSummary": "$\\displaystyle\\int\\dfrac{dx}{x^{2}+a^{2}}=\\dfrac{1}{a}\\tan^{-1}\\dfrac{x}{a}+C$ — the coefficient $1/a$, not $1/a^{2}$, is the classic trap.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the standard form",
+          "bodyLatex": "$\\displaystyle\\int\\dfrac{3\\,dx}{x^{2}+16}=\\dfrac{3}{4}\\tan^{-1}\\dfrac{x}{4}+C$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Substitute the limits",
+          "bodyLatex": "$I=\\dfrac{3}{4}\\left[\\tan^{-1}\\dfrac{x}{4}\\right]_{0}^{8}=\\frac{3 \\cdot \\operatorname{atan}{\\left(2 \\right)}}{4}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: arctangent standard form = 3*atan(2)/4."
+      }
+    },
+    "unlim-M09-q118": {
+      "conceptSummary": "$\\displaystyle\\int\\dfrac{dx}{x^{2}+a^{2}}=\\dfrac{1}{a}\\tan^{-1}\\dfrac{x}{a}+C$ — the coefficient $1/a$, not $1/a^{2}$, is the classic trap.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the standard form",
+          "bodyLatex": "$\\displaystyle\\int\\dfrac{1\\,dx}{x^{2}+9}=\\dfrac{1}{3}\\tan^{-1}\\dfrac{x}{3}+C$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Substitute the limits",
+          "bodyLatex": "$I=\\dfrac{1}{3}\\left[\\tan^{-1}\\dfrac{x}{3}\\right]_{0}^{6}=\\frac{\\operatorname{atan}{\\left(2 \\right)}}{3}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: arctangent standard form = atan(2)/3."
+      }
+    },
+    "unlim-M09-q119": {
+      "conceptSummary": "$\\displaystyle\\int\\dfrac{dx}{x^{2}+a^{2}}=\\dfrac{1}{a}\\tan^{-1}\\dfrac{x}{a}+C$ — the coefficient $1/a$, not $1/a^{2}$, is the classic trap.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the standard form",
+          "bodyLatex": "$\\displaystyle\\int\\dfrac{1\\,dx}{x^{2}+16}=\\dfrac{1}{4}\\tan^{-1}\\dfrac{x}{4}+C$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Substitute the limits",
+          "bodyLatex": "$I=\\dfrac{1}{4}\\left[\\tan^{-1}\\dfrac{x}{4}\\right]_{0}^{4}=\\frac{\\pi}{16}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: arctangent standard form = pi/16."
+      }
+    },
+    "unlim-M09-q120": {
+      "conceptSummary": "$\\displaystyle\\int\\dfrac{dx}{x^{2}+a^{2}}=\\dfrac{1}{a}\\tan^{-1}\\dfrac{x}{a}+C$ — the coefficient $1/a$, not $1/a^{2}$, is the classic trap.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the standard form",
+          "bodyLatex": "$\\displaystyle\\int\\dfrac{1\\,dx}{x^{2}+4}=\\dfrac{1}{2}\\tan^{-1}\\dfrac{x}{2}+C$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Substitute the limits",
+          "bodyLatex": "$I=\\dfrac{1}{2}\\left[\\tan^{-1}\\dfrac{x}{2}\\right]_{0}^{2}=\\frac{\\pi}{8}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: arctangent standard form = pi/8."
+      }
+    },
+    "unlim-M09-q121": {
+      "conceptSummary": "$\\displaystyle\\int\\dfrac{f'(x)}{f(x)}dx=\\ln|f(x)|+C$: check that the numerator is exactly the derivative of the denominator.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Identify f'/f",
+          "bodyLatex": "The denominator is $f(x)=x^{2}+2x+2$ and its derivative is exactly the numerator."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate",
+          "bodyLatex": "$I=\\left[\\ln\\left(x^{2}+2x+2\\right)\\right]_{0}^{2}=\\ln{\\left(5 \\right)}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: f'/f logarithmic form = log(5)."
+      }
+    },
+    "unlim-M09-q122": {
+      "conceptSummary": "$\\displaystyle\\int\\dfrac{f'(x)}{f(x)}dx=\\ln|f(x)|+C$: check that the numerator is exactly the derivative of the denominator.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Identify f'/f",
+          "bodyLatex": "The denominator is $f(x)=x^{2}+2x+4$ and its derivative is exactly the numerator."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate",
+          "bodyLatex": "$I=\\left[\\ln\\left(x^{2}+2x+4\\right)\\right]_{0}^{3}=\\ln{\\left(\\frac{19}{4} \\right)}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: f'/f logarithmic form = log(19/4)."
+      }
+    },
+    "unlim-M09-q123": {
+      "conceptSummary": "$\\displaystyle\\int\\dfrac{f'(x)}{f(x)}dx=\\ln|f(x)|+C$: check that the numerator is exactly the derivative of the denominator.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Identify f'/f",
+          "bodyLatex": "The denominator is $f(x)=3x^{2}+2x+1$ and its derivative is exactly the numerator."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate",
+          "bodyLatex": "$I=\\left[\\ln\\left(3x^{2}+2x+1\\right)\\right]_{0}^{1}=\\ln{\\left(6 \\right)}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: f'/f logarithmic form = log(6)."
+      }
+    },
+    "unlim-M09-q124": {
+      "conceptSummary": "$\\displaystyle\\int\\dfrac{f'(x)}{f(x)}dx=\\ln|f(x)|+C$: check that the numerator is exactly the derivative of the denominator.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Identify f'/f",
+          "bodyLatex": "The denominator is $f(x)=x^{2}+4x+3$ and its derivative is exactly the numerator."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate",
+          "bodyLatex": "$I=\\left[\\ln\\left(x^{2}+4x+3\\right)\\right]_{0}^{4}=\\ln{\\left(\\frac{35}{3} \\right)}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: f'/f logarithmic form = log(35/3)."
+      }
+    },
+    "unlim-M09-q125": {
+      "conceptSummary": "By parts with ILATE: take $u=\\ln(bx)$ (logarithm first) and $dv={a}x\\,dx$, so $\\int u\\,dv=uv-\\int v\\,du$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Choose u and dv",
+          "bodyLatex": "$u=\\ln(2x)$, $du=\\dfrac{dx}{x}$; $dv=1x\\,dx$, $v=\\dfrac{1x^{2}}{2}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Apply parts and the limits",
+          "bodyLatex": "$I=\\left[\\dfrac{1x^{2}}{2}\\ln(2x)-\\dfrac{1x^{2}}{4}\\right]_{1}^{3}=-2 + \\ln{\\left(1296 \\cdot \\sqrt{3} \\right)}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: by-parts logarithmic integral = -2 + log(1296*sqrt(3))."
+      }
+    },
+    "unlim-M09-q126": {
+      "conceptSummary": "By parts with ILATE: take $u=\\ln(bx)$ (logarithm first) and $dv={a}x\\,dx$, so $\\int u\\,dv=uv-\\int v\\,du$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Choose u and dv",
+          "bodyLatex": "$u=\\ln(1x)$, $du=\\dfrac{dx}{x}$; $dv=2x\\,dx$, $v=\\dfrac{2x^{2}}{2}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Apply parts and the limits",
+          "bodyLatex": "$I=\\left[\\dfrac{2x^{2}}{2}\\ln(1x)-\\dfrac{2x^{2}}{4}\\right]_{1}^{2}=- \\frac{3}{2} + \\ln{\\left(16 \\right)}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: by-parts logarithmic integral = -3/2 + log(16)."
+      }
+    },
+    "unlim-M09-q127": {
+      "conceptSummary": "By parts with ILATE: take $u=\\ln(bx)$ (logarithm first) and $dv={a}x\\,dx$, so $\\int u\\,dv=uv-\\int v\\,du$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Choose u and dv",
+          "bodyLatex": "$u=\\ln(1x)$, $du=\\dfrac{dx}{x}$; $dv=1x\\,dx$, $v=\\dfrac{1x^{2}}{2}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Apply parts and the limits",
+          "bodyLatex": "$I=\\left[\\dfrac{1x^{2}}{2}\\ln(1x)-\\dfrac{1x^{2}}{4}\\right]_{1}^{3}=-2 + \\frac{9 \\cdot \\ln{\\left(3 \\right)}}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: by-parts logarithmic integral = -2 + 9*log(3)/2."
+      }
+    },
+    "unlim-M09-q128": {
+      "conceptSummary": "By parts with ILATE: take $u=\\ln(bx)$ (logarithm first) and $dv={a}x\\,dx$, so $\\int u\\,dv=uv-\\int v\\,du$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Choose u and dv",
+          "bodyLatex": "$u=\\ln(1x)$, $du=\\dfrac{dx}{x}$; $dv=3x\\,dx$, $v=\\dfrac{3x^{2}}{2}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Apply parts and the limits",
+          "bodyLatex": "$I=\\left[\\dfrac{3x^{2}}{2}\\ln(1x)-\\dfrac{3x^{2}}{4}\\right]_{1}^{2}=- \\frac{9}{4} + \\ln{\\left(64 \\right)}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: by-parts logarithmic integral = -9/4 + log(64)."
+      }
+    },
+    "unlim-M09-q129": {
+      "conceptSummary": "By parts with ILATE: the algebraic factor is $u$ and $e^{ax}dx$ is $dv$; the algebraic factor drops in degree at each application.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply parts",
+          "bodyLatex": "$\\displaystyle\\int xe^{1x}dx$ is reduced to boundary terms plus a simpler exponential integral."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Substitute the limits",
+          "bodyLatex": "$I=1$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: by-parts exponential integral = 1."
+      }
+    },
+    "unlim-M09-q130": {
+      "conceptSummary": "By parts with ILATE: the algebraic factor is $u$ and $e^{ax}dx$ is $dv$; the algebraic factor drops in degree at each application.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply parts",
+          "bodyLatex": "$\\displaystyle\\int x^{2}e^{1x}dx$ is reduced to boundary terms plus a simpler exponential integral."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Substitute the limits",
+          "bodyLatex": "$I=-2 + 2 \\cdot e^{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: by-parts exponential integral = -2 + 2*exp(2)."
+      }
+    },
+    "unlim-M09-q131": {
+      "conceptSummary": "By parts with ILATE: the algebraic factor is $u$ and $e^{ax}dx$ is $dv$; the algebraic factor drops in degree at each application.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply parts",
+          "bodyLatex": "$\\displaystyle\\int x^{2}e^{1x}dx$ is reduced to boundary terms plus a simpler exponential integral."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Substitute the limits",
+          "bodyLatex": "$I=-2 + e$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: by-parts exponential integral = -2 + E."
+      }
+    },
+    "unlim-M09-q132": {
+      "conceptSummary": "By parts with ILATE: the algebraic factor is $u$ and $e^{ax}dx$ is $dv$; the algebraic factor drops in degree at each application.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply parts",
+          "bodyLatex": "$\\displaystyle\\int xe^{3x}dx$ is reduced to boundary terms plus a simpler exponential integral."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Substitute the limits",
+          "bodyLatex": "$I=\\frac{1}{9} + \\frac{5 \\cdot e^{6}}{9}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: by-parts exponential integral = 1/9 + 5*exp(6)/9."
+      }
+    },
+    "unlim-M09-q133": {
+      "conceptSummary": "Put $u={c}+x^{n+1}$, so $du=(n+1)x^{n}dx$; the integral is a $f'/f$ form after the constant factor is pulled out.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Substitute",
+          "bodyLatex": "$u=1+x^{5}$, $du=5x^{4}dx$, so $I=\\dfrac{1}{5}\\displaystyle\\int\\dfrac{du}{u}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate",
+          "bodyLatex": "$I=\\dfrac{1}{5}\\left[\\ln\\left(1+x^{5}\\right)\\right]_{0}^{2}=\\frac{\\ln{\\left(33 \\right)}}{5}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: power-substitution integral = log(33)/5."
+      }
+    },
+    "unlim-M09-q134": {
+      "conceptSummary": "Put $u={c}+x^{n+1}$, so $du=(n+1)x^{n}dx$; the integral is a $f'/f$ form after the constant factor is pulled out.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Substitute",
+          "bodyLatex": "$u=1+x^{4}$, $du=4x^{3}dx$, so $I=\\dfrac{1}{4}\\displaystyle\\int\\dfrac{du}{u}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate",
+          "bodyLatex": "$I=\\dfrac{1}{4}\\left[\\ln\\left(1+x^{4}\\right)\\right]_{0}^{3}=\\frac{\\ln{\\left(82 \\right)}}{4}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: power-substitution integral = log(82)/4."
+      }
+    },
+    "unlim-M09-q135": {
+      "conceptSummary": "Put $u={c}+x^{n+1}$, so $du=(n+1)x^{n}dx$; the integral is a $f'/f$ form after the constant factor is pulled out.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Substitute",
+          "bodyLatex": "$u=1+x^{4}$, $du=4x^{3}dx$, so $I=\\dfrac{1}{4}\\displaystyle\\int\\dfrac{du}{u}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate",
+          "bodyLatex": "$I=\\dfrac{1}{4}\\left[\\ln\\left(1+x^{4}\\right)\\right]_{0}^{2}=\\frac{\\ln{\\left(17 \\right)}}{4}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: power-substitution integral = log(17)/4."
+      }
+    },
+    "unlim-M09-q136": {
+      "conceptSummary": "Put $u={c}+x^{n+1}$, so $du=(n+1)x^{n}dx$; the integral is a $f'/f$ form after the constant factor is pulled out.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Substitute",
+          "bodyLatex": "$u=1+x^{3}$, $du=3x^{2}dx$, so $I=\\dfrac{1}{3}\\displaystyle\\int\\dfrac{du}{u}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate",
+          "bodyLatex": "$I=\\dfrac{1}{3}\\left[\\ln\\left(1+x^{3}\\right)\\right]_{0}^{2}=\\frac{2 \\cdot \\ln{\\left(3 \\right)}}{3}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: power-substitution integral = 2*log(3)/3."
+      }
+    },
+    "unlim-M09-q137": {
+      "conceptSummary": "By parts with $u=x$, $dv=\\sin(nx)dx$; the boundary term $\\left[-x\\cos(nx)/n\\right]_0^{\\pi}$ carries the whole answer here.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "By parts",
+          "bodyLatex": "$\\displaystyle\\int x\\sin(1x)dx=-\\dfrac{x\\cos(1x)}{1}+\\dfrac{\\sin(1x)}{1}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Insert the limits",
+          "bodyLatex": "$I=1\\left[-\\dfrac{x\\cos(1x)}{1}+\\dfrac{\\sin(1x)}{1}\\right]_{0}^{\\pi}=\\pi$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: definite by-parts trigonometric integral = pi."
+      }
+    },
+    "unlim-M09-q138": {
+      "conceptSummary": "By parts with $u=x$, $dv=\\sin(nx)dx$; the boundary term $\\left[-x\\cos(nx)/n\\right]_0^{\\pi}$ carries the whole answer here.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "By parts",
+          "bodyLatex": "$\\displaystyle\\int x\\sin(2x)dx=-\\dfrac{x\\cos(2x)}{2}+\\dfrac{\\sin(2x)}{4}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Insert the limits",
+          "bodyLatex": "$I=2\\left[-\\dfrac{x\\cos(2x)}{2}+\\dfrac{\\sin(2x)}{4}\\right]_{0}^{\\pi}=- \\pi$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: definite by-parts trigonometric integral = -pi."
+      }
+    },
+    "unlim-M09-q139": {
+      "conceptSummary": "By parts with $u=x$, $dv=\\sin(nx)dx$; the boundary term $\\left[-x\\cos(nx)/n\\right]_0^{\\pi}$ carries the whole answer here.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "By parts",
+          "bodyLatex": "$\\displaystyle\\int x\\sin(1x)dx=-\\dfrac{x\\cos(1x)}{1}+\\dfrac{\\sin(1x)}{1}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Insert the limits",
+          "bodyLatex": "$I=3\\left[-\\dfrac{x\\cos(1x)}{1}+\\dfrac{\\sin(1x)}{1}\\right]_{0}^{\\pi}=3 \\cdot \\pi$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: definite by-parts trigonometric integral = 3*pi."
+      }
+    },
+    "unlim-M09-q140": {
+      "conceptSummary": "By parts with $u=x$, $dv=\\sin(nx)dx$; the boundary term $\\left[-x\\cos(nx)/n\\right]_0^{\\pi}$ carries the whole answer here.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "By parts",
+          "bodyLatex": "$\\displaystyle\\int x\\sin(1x)dx=-\\dfrac{x\\cos(1x)}{1}+\\dfrac{\\sin(1x)}{1}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Insert the limits",
+          "bodyLatex": "$I=2\\left[-\\dfrac{x\\cos(1x)}{1}+\\dfrac{\\sin(1x)}{1}\\right]_{0}^{\\pi}=2 \\cdot \\pi$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: definite by-parts trigonometric integral = 2*pi."
+      }
+    },
+    "unlim-M09-q141": {
+      "conceptSummary": "With $u=\\sqrt{ax+b}$ the integrand rationalises in $u$: $x=(u^{2}-b)/a$ and $dx=2u\\,du/a$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Substitute",
+          "bodyLatex": "$u=\\sqrt{2x+1}\\Rightarrow x=\\dfrac{u^{2}-1}{2}$, $dx=\\dfrac{2u}{2}du$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate",
+          "bodyLatex": "$I=\\dfrac{2}{\\sqrt{2}}\\left[\\sqrt{x}\\right]_{4}^{9}=\\sqrt{2} \\cdot \\left(- \\operatorname{acosh}{\\left(3 \\right)} + \\operatorname{acosh}{\\left(\\sqrt{19} \\right)}\\right)$ for this perfect-square form."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: sqrt-substitution integral = sqrt(2)*(-acosh(3) + acosh(sqrt(19)))."
+      }
+    },
+    "unlim-M09-q142": {
+      "conceptSummary": "With $u=\\sqrt{ax+b}$ the integrand rationalises in $u$: $x=(u^{2}-b)/a$ and $dx=2u\\,du/a$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Substitute",
+          "bodyLatex": "$u=\\sqrt{3x+1}\\Rightarrow x=\\dfrac{u^{2}-1}{3}$, $dx=\\dfrac{2u}{3}du$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate",
+          "bodyLatex": "$I=\\dfrac{2}{\\sqrt{3}}\\left[\\sqrt{x}\\right]_{4}^{9}=\\frac{2 \\cdot \\sqrt{3} \\cdot \\left(- \\operatorname{acosh}{\\left(\\sqrt{13} \\right)} + \\operatorname{acosh}{\\left(2 \\cdot \\sqrt{7} \\right)}\\right)}{3}$ for this perfect-square form."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: sqrt-substitution integral = 2*sqrt(3)*(-acosh(sqrt(13)) + acosh(2*sqrt(7)))/3."
+      }
+    },
+    "unlim-M09-q143": {
+      "conceptSummary": "With $u=\\sqrt{ax+b}$ the integrand rationalises in $u$: $x=(u^{2}-b)/a$ and $dx=2u\\,du/a$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Substitute",
+          "bodyLatex": "$u=\\sqrt{2x+3}\\Rightarrow x=\\dfrac{u^{2}-3}{2}$, $dx=\\dfrac{2u}{2}du$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate",
+          "bodyLatex": "$I=\\dfrac{2}{\\sqrt{2}}\\left[\\sqrt{x}\\right]_{1}^{4}=\\sqrt{2} \\cdot \\left(- \\operatorname{acosh}{\\left(\\frac{\\sqrt{15}}{3} \\right)} + \\operatorname{acosh}{\\left(\\frac{\\sqrt{33}}{3} \\right)}\\right)$ for this perfect-square form."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: sqrt-substitution integral = sqrt(2)*(-acosh(sqrt(15)/3) + acosh(sqrt(33)/3))."
+      }
+    },
+    "unlim-M09-q144": {
+      "conceptSummary": "With $u=\\sqrt{ax+b}$ the integrand rationalises in $u$: $x=(u^{2}-b)/a$ and $dx=2u\\,du/a$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Substitute",
+          "bodyLatex": "$u=\\sqrt{1x+3}\\Rightarrow x=\\dfrac{u^{2}-3}{1}$, $dx=\\dfrac{2u}{1}du$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate",
+          "bodyLatex": "$I=\\dfrac{2}{\\sqrt{1}}\\left[\\sqrt{x}\\right]_{4}^{16}=- 2 \\cdot \\operatorname{acosh}{\\left(\\frac{\\sqrt{21}}{3} \\right)} + 2 \\cdot \\operatorname{acosh}{\\left(\\frac{\\sqrt{57}}{3} \\right)}$ for this perfect-square form."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: sqrt-substitution integral = -2*acosh(sqrt(21)/3) + 2*acosh(sqrt(57)/3)."
+      }
+    },
+    "unlim-M09-q145": {
+      "conceptSummary": "Put $u=\\cos x$, $du=-\\sin x\\,dx$; then $\\int\\cos^{n}x\\sin x\\,dx=-\\dfrac{\\cos^{n+1}x}{n+1}+C$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Substitute $u=\\cos x$",
+          "bodyLatex": "$I=-2\\displaystyle\\int\\cos^{4}x\\,d(\\cos x)=-\\dfrac{2}{5}\\left[\\cos^{5}x\\right]_{0}^{\\frac{\\pi}{3}}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate",
+          "bodyLatex": "$I=\\frac{31}{80}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: cosine-power substitution = 31/80."
+      }
+    },
+    "unlim-M09-q146": {
+      "conceptSummary": "Put $u=\\cos x$, $du=-\\sin x\\,dx$; then $\\int\\cos^{n}x\\sin x\\,dx=-\\dfrac{\\cos^{n+1}x}{n+1}+C$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Substitute $u=\\cos x$",
+          "bodyLatex": "$I=-3\\displaystyle\\int\\cos^{2}x\\,d(\\cos x)=-\\dfrac{3}{3}\\left[\\cos^{3}x\\right]_{0}^{\\frac{2 \\cdot \\pi}{3}}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate",
+          "bodyLatex": "$I=\\frac{9}{8}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: cosine-power substitution = 9/8."
+      }
+    },
+    "unlim-M09-q147": {
+      "conceptSummary": "Put $u=\\cos x$, $du=-\\sin x\\,dx$; then $\\int\\cos^{n}x\\sin x\\,dx=-\\dfrac{\\cos^{n+1}x}{n+1}+C$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Substitute $u=\\cos x$",
+          "bodyLatex": "$I=-1\\displaystyle\\int\\cos^{2}x\\,d(\\cos x)=-\\dfrac{1}{3}\\left[\\cos^{3}x\\right]_{0}^{\\frac{\\pi}{2}}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate",
+          "bodyLatex": "$I=\\frac{1}{3}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: cosine-power substitution = 1/3."
+      }
+    },
+    "unlim-M09-q148": {
+      "conceptSummary": "Put $u=\\cos x$, $du=-\\sin x\\,dx$; then $\\int\\cos^{n}x\\sin x\\,dx=-\\dfrac{\\cos^{n+1}x}{n+1}+C$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Substitute $u=\\cos x$",
+          "bodyLatex": "$I=-2\\displaystyle\\int\\cos^{3}x\\,d(\\cos x)=-\\dfrac{2}{4}\\left[\\cos^{4}x\\right]_{0}^{\\frac{\\pi}{2}}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate",
+          "bodyLatex": "$I=\\frac{1}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: cosine-power substitution = 1/2."
+      }
+    },
+    "unlim-M09-q149": {
+      "conceptSummary": "Trapezoidal rule with two sub-intervals: $T=\\dfrac{h}{2}\\left[f(x_0)+2f(x_1)+f(x_2)\\right]$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Ordinates",
+          "bodyLatex": "$f(1)=8$, $f(2)=14$, $f(3)=22$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Trapezoidal sum",
+          "bodyLatex": "$T=\\dfrac{1}{2}\\left(8+2\\cdot14+22\\right)=29$ (the Simpson value $\\frac{86}{3}$ is the coefficient trap)."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: trapezoidal sum = 29; exact integral = 86/3."
+      }
+    },
+    "unlim-M09-q150": {
+      "conceptSummary": "Trapezoidal rule with two sub-intervals: $T=\\dfrac{h}{2}\\left[f(x_0)+2f(x_1)+f(x_2)\\right]$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Ordinates",
+          "bodyLatex": "$f(2)=9$, $f(3)=15$, $f(4)=23$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Trapezoidal sum",
+          "bodyLatex": "$T=\\dfrac{1}{2}\\left(9+2\\cdot15+23\\right)=31$ (the Simpson value $\\frac{92}{3}$ is the coefficient trap)."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: trapezoidal sum = 31; exact integral = 92/3."
+      }
+    },
+    "unlim-M09-q151": {
+      "conceptSummary": "Trapezoidal rule with two sub-intervals: $T=\\dfrac{h}{2}\\left[f(x_0)+2f(x_1)+f(x_2)\\right]$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Ordinates",
+          "bodyLatex": "$f(1)=8$, $f(2)=16$, $f(3)=28$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Trapezoidal sum",
+          "bodyLatex": "$T=\\dfrac{1}{2}\\left(8+2\\cdot16+28\\right)=34$ (the Simpson value $\\frac{100}{3}$ is the coefficient trap)."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: trapezoidal sum = 34; exact integral = 100/3."
+      }
+    },
+    "unlim-M09-q152": {
+      "conceptSummary": "Trapezoidal rule with two sub-intervals: $T=\\dfrac{h}{2}\\left[f(x_0)+2f(x_1)+f(x_2)\\right]$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Ordinates",
+          "bodyLatex": "$f(1)=6$, $f(2)=11$, $f(3)=18$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Trapezoidal sum",
+          "bodyLatex": "$T=\\dfrac{1}{2}\\left(6+2\\cdot11+18\\right)=23$ (the Simpson value $\\frac{68}{3}$ is the coefficient trap)."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: trapezoidal sum = 23; exact integral = 68/3."
+      }
+    },
+    "unlim-M09-q153": {
+      "conceptSummary": "Simpson's $\\frac13$ rule with two sub-intervals: $S=\\dfrac{h}{3}\\left[f(x_0)+4f(x_1)+f(x_2)\\right]$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Ordinates",
+          "bodyLatex": "$f(1)=1 + exp(2)$, $f(2)=1 + exp(4)$, $f(3)=1 + exp(6)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Simpson sum",
+          "bodyLatex": "$S=\\dfrac{1}{3}\\left(1 + exp(2)+4\\cdot1 + exp(4)+1 + exp(6)\\right)=2 + \\frac{e^{2}}{3} + \\frac{4 \\cdot e^{4}}{3} + \\frac{e^{6}}{3}$ (trapezoidal would give $2 + \\frac{e^{2}}{2} + e^{4} + \\frac{e^{6}}{2}$)."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: Simpson 1/3 sum = 2 + exp(2)/3 + 4*exp(4)/3 + exp(6)/3; exact = -exp(2)/2 + 2 + exp(6)/2."
+      }
+    },
+    "unlim-M09-q154": {
+      "conceptSummary": "Simpson's $\\frac13$ rule with two sub-intervals: $S=\\dfrac{h}{3}\\left[f(x_0)+4f(x_1)+f(x_2)\\right]$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Ordinates",
+          "bodyLatex": "$f(0)=3$, $f(1)=1 + 2*E$, $f(2)=1 + 2*exp(2)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Simpson sum",
+          "bodyLatex": "$S=\\dfrac{1}{3}\\left(3+4\\cdot1 + 2*E+1 + 2*exp(2)\\right)=\\frac{8}{3} + \\frac{2 \\cdot e^{2}}{3} + \\frac{8 \\cdot e}{3}$ (trapezoidal would give $3 + 2 \\cdot e + e^{2}$)."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: Simpson 1/3 sum = 8/3 + 2*exp(2)/3 + 8*E/3; exact = 2*exp(2)."
+      }
+    },
+    "unlim-M09-q155": {
+      "conceptSummary": "Simpson's $\\frac13$ rule with two sub-intervals: $S=\\dfrac{h}{3}\\left[f(x_0)+4f(x_1)+f(x_2)\\right]$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Ordinates",
+          "bodyLatex": "$f(1)=E + 3$, $f(2)=3 + exp(2)$, $f(3)=3 + exp(3)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Simpson sum",
+          "bodyLatex": "$S=\\dfrac{1}{3}\\left(E + 3+4\\cdot3 + exp(2)+3 + exp(3)\\right)=\\frac{e}{3} + 6 + \\frac{e^{3}}{3} + \\frac{4 \\cdot e^{2}}{3}$ (trapezoidal would give $\\frac{e}{2} + 6 + e^{2} + \\frac{e^{3}}{2}$)."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: Simpson 1/3 sum = E/3 + 6 + exp(3)/3 + 4*exp(2)/3; exact = -E + 6 + exp(3)."
+      }
+    },
+    "unlim-M09-q156": {
+      "conceptSummary": "Simpson's $\\frac13$ rule with two sub-intervals: $S=\\dfrac{h}{3}\\left[f(x_0)+4f(x_1)+f(x_2)\\right]$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Ordinates",
+          "bodyLatex": "$f(0)=4$, $f(1)=1 + 3*E$, $f(2)=1 + 3*exp(2)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Simpson sum",
+          "bodyLatex": "$S=\\dfrac{1}{3}\\left(4+4\\cdot1 + 3*E+1 + 3*exp(2)\\right)=3 + e^{2} + 4 \\cdot e$ (trapezoidal would give $\\frac{7}{2} + 3 \\cdot e + \\frac{3 \\cdot e^{2}}{2}$)."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: Simpson 1/3 sum = 3 + exp(2) + 4*E; exact = -1 + 3*exp(2)."
+      }
+    },
+    "unlim-M09-q157": {
+      "conceptSummary": "If $f(-x)=-f(x)$ on a symmetric interval then $\\int_{-a}^{a}f(x)\\,dx=0$; an odd power of $x$ multiplied by even factors is odd.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Test the parity",
+          "bodyLatex": "$(-x)^{3}=-x^{3}$ because $m=3$ is odd, while $3+x^{2}$ and $1+x^{2}$ are even, so the integrand is odd."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Conclude",
+          "bodyLatex": "$\\displaystyle\\int_{-1}^{1}f(x)\\,dx=0$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: odd integrand over [-1,1] = 0."
+      }
+    },
+    "unlim-M09-q158": {
+      "conceptSummary": "If $f(-x)=-f(x)$ on a symmetric interval then $\\int_{-a}^{a}f(x)\\,dx=0$; an odd power of $x$ multiplied by even factors is odd.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Test the parity",
+          "bodyLatex": "$(-x)^{1}=-x^{1}$ because $m=1$ is odd, while $3+x^{2}$ and $1+x^{2}$ are even, so the integrand is odd."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Conclude",
+          "bodyLatex": "$\\displaystyle\\int_{-2}^{2}f(x)\\,dx=0$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: odd integrand over [-2,2] = 0."
+      }
+    },
+    "unlim-M09-q159": {
+      "conceptSummary": "If $f(-x)=-f(x)$ on a symmetric interval then $\\int_{-a}^{a}f(x)\\,dx=0$; an odd power of $x$ multiplied by even factors is odd.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Test the parity",
+          "bodyLatex": "$(-x)^{1}=-x^{1}$ because $m=1$ is odd, while $3+x^{2}$ and $1+x^{2}$ are even, so the integrand is odd."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Conclude",
+          "bodyLatex": "$\\displaystyle\\int_{-3}^{3}f(x)\\,dx=0$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: odd integrand over [-3,3] = 0."
+      }
+    },
+    "unlim-M09-q160": {
+      "conceptSummary": "If $f(-x)=-f(x)$ on a symmetric interval then $\\int_{-a}^{a}f(x)\\,dx=0$; an odd power of $x$ multiplied by even factors is odd.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Test the parity",
+          "bodyLatex": "$(-x)^{3}=-x^{3}$ because $m=3$ is odd, while $3+x^{2}$ and $1+x^{2}$ are even, so the integrand is odd."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Conclude",
+          "bodyLatex": "$\\displaystyle\\int_{-2}^{2}f(x)\\,dx=0$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: odd integrand over [-2,2] = 0."
+      }
+    },
+    "unlim-M09-q161": {
+      "conceptSummary": "Solve for the two intersection abscissae, then integrate $(\\text{upper}-\\text{lower})$ between them.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Intersections",
+          "bodyLatex": "$1x^{2}=2+x$ gives $x=\\dfrac{1\\pm\\sqrt{9}}{2}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integrate the height",
+          "bodyLatex": "$A=\\displaystyle\\int_{-1}^{2}\\left(2+x-1x^{2}\\right)dx=\\frac{9}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: line-parabola area = 9/2."
+      }
+    },
+    "unlim-M09-q162": {
+      "conceptSummary": "Solve for the two intersection abscissae, then integrate $(\\text{upper}-\\text{lower})$ between them.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Intersections",
+          "bodyLatex": "$1x^{2}=1+x$ gives $x=\\dfrac{1\\pm\\sqrt{5}}{2}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integrate the height",
+          "bodyLatex": "$A=\\displaystyle\\int_{\\frac{1}{2} - \\frac{\\sqrt{5}}{2}}^{\\frac{1}{2} + \\frac{\\sqrt{5}}{2}}\\left(1+x-1x^{2}\\right)dx=\\frac{5 \\cdot \\sqrt{5}}{6}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: line-parabola area = 5*sqrt(5)/6."
+      }
+    },
+    "unlim-M09-q163": {
+      "conceptSummary": "Solve for the two intersection abscissae, then integrate $(\\text{upper}-\\text{lower})$ between them.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Intersections",
+          "bodyLatex": "$3x^{2}=1+x$ gives $x=\\dfrac{1\\pm\\sqrt{13}}{6}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integrate the height",
+          "bodyLatex": "$A=\\displaystyle\\int_{\\frac{1}{6} - \\frac{\\sqrt{13}}{6}}^{\\frac{1}{6} + \\frac{\\sqrt{13}}{6}}\\left(1+x-3x^{2}\\right)dx=\\frac{13 \\cdot \\sqrt{13}}{54}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: line-parabola area = 13*sqrt(13)/54."
+      }
+    },
+    "unlim-M09-q164": {
+      "conceptSummary": "Solve for the two intersection abscissae, then integrate $(\\text{upper}-\\text{lower})$ between them.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Intersections",
+          "bodyLatex": "$1x^{2}=3+x$ gives $x=\\dfrac{1\\pm\\sqrt{13}}{2}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integrate the height",
+          "bodyLatex": "$A=\\displaystyle\\int_{\\frac{1}{2} - \\frac{\\sqrt{13}}{2}}^{\\frac{1}{2} + \\frac{\\sqrt{13}}{2}}\\left(3+x-1x^{2}\\right)dx=\\frac{13 \\cdot \\sqrt{13}}{6}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: line-parabola area = 13*sqrt(13)/6."
+      }
+    },
+    "unlim-M09-q165": {
+      "conceptSummary": "Geometric area is $\\int|f|$, never $\\int f$: each half-loop of $\\sin x$ contributes $2$, and $|\\sin x|$ is non-negative throughout.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Count the loops",
+          "bodyLatex": "$[0,1\\pi]$ contains $1$ full period(s), i.e. $2$ half-loops of area $2$ each for $3\\sin x$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Add them",
+          "bodyLatex": "$A=3\\cdot 2\\cdot1=6$ (the signed integral would be $6$)."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: |sin| area = 6; signed = 6."
+      }
+    },
+    "unlim-M09-q166": {
+      "conceptSummary": "Geometric area is $\\int|f|$, never $\\int f$: each half-loop of $\\sin x$ contributes $2$, and $|\\sin x|$ is non-negative throughout.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Count the loops",
+          "bodyLatex": "$[0,1\\pi]$ contains $1$ full period(s), i.e. $2$ half-loops of area $2$ each for $4\\sin x$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Add them",
+          "bodyLatex": "$A=4\\cdot 2\\cdot1=8$ (the signed integral would be $8$)."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: |sin| area = 8; signed = 8."
+      }
+    },
+    "unlim-M09-q167": {
+      "conceptSummary": "Geometric area is $\\int|f|$, never $\\int f$: each half-loop of $\\sin x$ contributes $2$, and $|\\sin x|$ is non-negative throughout.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Count the loops",
+          "bodyLatex": "$[0,2\\pi]$ contains $2$ full period(s), i.e. $4$ half-loops of area $2$ each for $3\\sin x$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Add them",
+          "bodyLatex": "$A=3\\cdot 2\\cdot2=12$ (the signed integral would be $0$)."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: |sin| area = 12; signed = 0."
+      }
+    },
+    "unlim-M09-q168": {
+      "conceptSummary": "Geometric area is $\\int|f|$, never $\\int f$: each half-loop of $\\sin x$ contributes $2$, and $|\\sin x|$ is non-negative throughout.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Count the loops",
+          "bodyLatex": "$[0,2\\pi]$ contains $2$ full period(s), i.e. $4$ half-loops of area $2$ each for $2\\sin x$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Add them",
+          "bodyLatex": "$A=2\\cdot 2\\cdot2=8$ (the signed integral would be $0$)."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: |sin| area = 8; signed = 0."
+      }
+    },
+    "unlim-M09-q169": {
+      "conceptSummary": "On $[1,e^{k}]$ we have $\\ln x\\ge 0$, so the area is $n\\int_1^{e^{k}}\\ln x\\,dx$, evaluated by parts as $x\\ln x-x$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "By parts",
+          "bodyLatex": "$\\displaystyle\\int\\ln x\\,dx=x\\ln x-x+C$ (take $u=\\ln x$, $dv=dx$)."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Substitute the limits",
+          "bodyLatex": "$A=3\\left[x\\ln x-x\\right]_{1}^{e^{2}}=3 + 3 \\cdot e^{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: logarithmic area = 3 + 3*exp(2)."
+      }
+    },
+    "unlim-M09-q170": {
+      "conceptSummary": "On $[1,e^{k}]$ we have $\\ln x\\ge 0$, so the area is $n\\int_1^{e^{k}}\\ln x\\,dx$, evaluated by parts as $x\\ln x-x$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "By parts",
+          "bodyLatex": "$\\displaystyle\\int\\ln x\\,dx=x\\ln x-x+C$ (take $u=\\ln x$, $dv=dx$)."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Substitute the limits",
+          "bodyLatex": "$A=5\\left[x\\ln x-x\\right]_{1}^{e^{2}}=5 + 5 \\cdot e^{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: logarithmic area = 5 + 5*exp(2)."
+      }
+    },
+    "unlim-M09-q171": {
+      "conceptSummary": "On $[1,e^{k}]$ we have $\\ln x\\ge 0$, so the area is $n\\int_1^{e^{k}}\\ln x\\,dx$, evaluated by parts as $x\\ln x-x$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "By parts",
+          "bodyLatex": "$\\displaystyle\\int\\ln x\\,dx=x\\ln x-x+C$ (take $u=\\ln x$, $dv=dx$)."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Substitute the limits",
+          "bodyLatex": "$A=3\\left[x\\ln x-x\\right]_{1}^{e^{3}}=3 + 6 \\cdot e^{3}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: logarithmic area = 3 + 6*exp(3)."
+      }
+    },
+    "unlim-M09-q172": {
+      "conceptSummary": "On $[1,e^{k}]$ we have $\\ln x\\ge 0$, so the area is $n\\int_1^{e^{k}}\\ln x\\,dx$, evaluated by parts as $x\\ln x-x$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "By parts",
+          "bodyLatex": "$\\displaystyle\\int\\ln x\\,dx=x\\ln x-x+C$ (take $u=\\ln x$, $dv=dx$)."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Substitute the limits",
+          "bodyLatex": "$A=4\\left[x\\ln x-x\\right]_{1}^{e^{2}}=4 + 4 \\cdot e^{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: logarithmic area = 4 + 4*exp(2)."
+      }
+    },
+    "unlim-M09-q173": {
+      "conceptSummary": "Use $\\sin^{2}x=\\frac{1-\\cos 2x}{2}$ (or $\\cos^{2}x=\\frac{1+\\cos 2x}{2}$); on a whole number of half-periods the oscillating cosine term integrates away.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Linearise",
+          "bodyLatex": "$2\\sin^{2} x=\\dfrac{2}{2}(1-\\cos 2x)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integrate",
+          "bodyLatex": "$I=\\pi$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: squared-trigonometic definite integral = pi."
+      }
+    },
+    "unlim-M09-q174": {
+      "conceptSummary": "Use $\\sin^{2}x=\\frac{1-\\cos 2x}{2}$ (or $\\cos^{2}x=\\frac{1+\\cos 2x}{2}$); on a whole number of half-periods the oscillating cosine term integrates away.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Linearise",
+          "bodyLatex": "$1\\sin^{2} x=\\dfrac{1}{2}(1-\\cos 2x)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integrate",
+          "bodyLatex": "$I=\\frac{\\pi}{4}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: squared-trigonometic definite integral = pi/4."
+      }
+    },
+    "unlim-M09-q175": {
+      "conceptSummary": "Use $\\sin^{2}x=\\frac{1-\\cos 2x}{2}$ (or $\\cos^{2}x=\\frac{1+\\cos 2x}{2}$); on a whole number of half-periods the oscillating cosine term integrates away.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Linearise",
+          "bodyLatex": "$1\\sin^{2} x=\\dfrac{1}{2}(1-\\cos 2x)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integrate",
+          "bodyLatex": "$I=\\frac{\\pi}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: squared-trigonometic definite integral = pi/2."
+      }
+    },
+    "unlim-M09-q176": {
+      "conceptSummary": "Use $\\sin^{2}x=\\frac{1-\\cos 2x}{2}$ (or $\\cos^{2}x=\\frac{1+\\cos 2x}{2}$); on a whole number of half-periods the oscillating cosine term integrates away.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Linearise",
+          "bodyLatex": "$1\\cos^{2} x=\\dfrac{1}{2}(1+\\cos 2x)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integrate",
+          "bodyLatex": "$I=\\frac{\\pi}{4}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: squared-trigonometic definite integral = pi/4."
+      }
+    },
+    "unlim-M09-q177": {
+      "conceptSummary": "Locate both intersection abscissae, integrate the vertical gap $(\\text{line}-\\text{parabola})$ over each piece, then add.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Intersections",
+          "bodyLatex": "$5+7x=x^{2}$ gives $x=\\frac{7}{2} - \\frac{\\sqrt{69}}{2}$ and $x=\\frac{7}{2} + \\frac{\\sqrt{69}}{2}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Both pieces",
+          "bodyLatex": "$A_1=- \\frac{103}{12} + \\frac{23 \\cdot \\sqrt{69}}{4}$, $A_2=\\frac{103}{12} + \\frac{23 \\cdot \\sqrt{69}}{4}$, hence $A_1+A_2=\\frac{23 \\cdot \\sqrt{69}}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: split areas -103/12 + 23*sqrt(69)/4 + 103/12 + 23*sqrt(69)/4 = 23*sqrt(69)/2."
+      }
+    },
+    "unlim-M09-q178": {
+      "conceptSummary": "Locate both intersection abscissae, integrate the vertical gap $(\\text{line}-\\text{parabola})$ over each piece, then add.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Intersections",
+          "bodyLatex": "$6+7x=x^{2}$ gives $x=\\frac{7}{2} - \\frac{\\sqrt{73}}{2}$ and $x=\\frac{7}{2} + \\frac{\\sqrt{73}}{2}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Both pieces",
+          "bodyLatex": "$A_1=\\frac{109}{12} + \\frac{73 \\cdot \\sqrt{73}}{12}$, $A_2=- \\frac{109}{12} + \\frac{73 \\cdot \\sqrt{73}}{12}$, hence $A_1+A_2=\\frac{73 \\cdot \\sqrt{73}}{6}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: split areas 109/12 + 73*sqrt(73)/12 + -109/12 + 73*sqrt(73)/12 = 73*sqrt(73)/6."
+      }
+    },
+    "unlim-M09-q179": {
+      "conceptSummary": "Locate both intersection abscissae, integrate the vertical gap $(\\text{line}-\\text{parabola})$ over each piece, then add.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Intersections",
+          "bodyLatex": "$4+7x=x^{2}$ gives $x=\\frac{7}{2} - \\frac{\\sqrt{65}}{2}$ and $x=\\frac{7}{2} + \\frac{\\sqrt{65}}{2}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Both pieces",
+          "bodyLatex": "$A_1=\\frac{93}{4} + \\frac{65 \\cdot \\sqrt{65}}{12}$, $A_2=- \\frac{93}{4} + \\frac{65 \\cdot \\sqrt{65}}{12}$, hence $A_1+A_2=\\frac{65 \\cdot \\sqrt{65}}{6}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: split areas 93/4 + 65*sqrt(65)/12 + -93/4 + 65*sqrt(65)/12 = 65*sqrt(65)/6."
+      }
+    },
+    "unlim-M09-q180": {
+      "conceptSummary": "Locate both intersection abscissae, integrate the vertical gap $(\\text{line}-\\text{parabola})$ over each piece, then add.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Intersections",
+          "bodyLatex": "$3+7x=x^{2}$ gives $x=\\frac{7}{2} - \\frac{\\sqrt{61}}{2}$ and $x=\\frac{7}{2} + \\frac{\\sqrt{61}}{2}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Both pieces",
+          "bodyLatex": "$A_1=- \\frac{91}{12} + \\frac{61 \\cdot \\sqrt{61}}{12}$, $A_2=\\frac{91}{12} + \\frac{61 \\cdot \\sqrt{61}}{12}$, hence $A_1+A_2=\\frac{61 \\cdot \\sqrt{61}}{6}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: split areas -91/12 + 61*sqrt(61)/12 + 91/12 + 61*sqrt(61)/12 = 61*sqrt(61)/6."
       }
     }
   }

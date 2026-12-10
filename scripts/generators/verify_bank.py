@@ -104,8 +104,51 @@ def _frac_to_ratio(s: str) -> str:
     return "".join(out)
 
 
+def _wrap_latex_function(s: str, name: str, arity: int = 1, bare: bool = False) -> str:
+    """Rewrite ``\\name{...}`` (sympy's ``\\ln{x}`` style) into ``name(...)``.
+
+    ``bare=True`` also accepts the un-backslashed form, which is what the ``e^{..}``
+    rewrite produces before it becomes ``exp(..)``.
+    """
+    marker = "\\" + name
+    out, i = [], 0
+    while i < len(s):
+        marker_len = len(marker)
+        hit = s.startswith(marker, i)
+        if not hit and bare:
+            hit = (s.startswith(name, i)
+                   and (i == 0 or not (s[i - 1].isalnum() or s[i - 1] in "_.")))
+            if hit:
+                marker_len = len(name)
+        # the marker must be a whole LaTeX command: `\ln` inside `\lneq` is not one
+        if not hit or s[i + marker_len:i + marker_len + 1].isalpha():
+            out.append(s[i]); i += 1; continue
+        j = i + marker_len
+        args, ok = [], True
+        for _ in range(arity):
+            if j >= len(s) or s[j] != "{":
+                ok = False; break
+            depth, k = 0, j + 1
+            start = k
+            while k < len(s):
+                if s[k] == "{": depth += 1
+                elif s[k] == "}":
+                    if depth == 0:
+                        break
+                    depth -= 1
+                k += 1
+            if k >= len(s):
+                ok = False; break
+            args.append(s[start:k]); j = k + 1
+        if not ok:
+            out.append(s[i]); i += 1; continue
+        out.append(name + "(" + ",".join(args) + ")")
+        i = j
+    return "".join(out)
+
+
 def _latex_num(s):
-    """Parse a latex number fragment (int, decimal, \\frac, \\sqrt, \\pi) to sympy."""
+    """Parse a latex number fragment (int, decimal, \\frac, \\sqrt, \\pi, logs, e)."""
     s = s.strip()
     prev = None
     while prev != s:
@@ -113,8 +156,21 @@ def _latex_num(s):
         s = _frac_to_ratio(s)
     s = re.sub(r"\\sqrt\{([^}]*)\}", r"sqrt(\1)", s)
     s = re.sub(r"\\sqrt([^({ ]*)", r"sqrt(\1)", s)
+    # logarithms / exponentials appear in exact integral answers: \ln{3},
+    # \log{...}, e^{1/2} (Euler's number, never a variable)
+    s = s.replace("\\left", "").replace("\\right", "")
+    s = _wrap_latex_function(s, "ln")
+    s = _wrap_latex_function(s, "log")
+    s = re.sub(r"(?<![A-Za-z0-9_])e\s*\^\s*\{", "exp{", s)
+    s = _wrap_latex_function(s, "exp", bare=True)
+    s = re.sub(r"(?<![A-Za-z0-9_.])e(?![A-Za-z0-9_(])", "E", s)
     s = s.replace("\\pi", "pi")
     s = s.replace("\\cdot", "*").replace("\\times", "*")
+    # implicit multiplication survives on rendered exact answers: 7\sqrt{21}, 2\pi
+    s = re.sub(r"(?<=[0-9)])\s*\*?\s*(?=\\?sqrt\b)", "*", s)
+    s = re.sub(r"(?<=[0-9)])(?=\\?sqrt\b)", "*", s)
+    s = re.sub(r"(?<=\d)(?=pi\b)", "*", s)
+    s = re.sub(r"\)(?=\d)", ")*", s)
     s = re.sub(r"\\operatorname\{(\w+)\}", r"\1", s)
     s = re.sub(r"\\(?:left|right)", "", s)
     s = re.sub(r"\\text\{[^}]*\}", "", s)
@@ -124,7 +180,10 @@ def _latex_num(s):
         # parse plain integers/decimals as exact Rationals (avoid Float rounding)
         if re.fullmatch(r"-?\d+(\.\d+)?", s):
             return sp.Rational(s)
-        return sp.sympify(s)
+        expr = sp.sympify(s)
+        # canonicalise e**n -> exp(n) so e^{2} and exp(2) always compare equal
+        return expr.replace(lambda a: a.is_Pow and a.base == sp.E,
+                            lambda a: sp.exp(a.exp))
     except Exception:
         return None
 
@@ -433,6 +492,218 @@ def _m06_implicit_slope(ca, cb, cc, ck, x0, y0):
     x, y = sp.symbols("x y")
     F = ca * x**2 + cb * x * y + cc * y**2 - ck
     return sp.simplify(-sp.diff(F, x).subs({x: x0, y: y0}) / sp.diff(F, y).subs({x: x0, y: y0}))
+
+# --------------------------------------------------------------------------- #
+# Phase 20 M09 — independent helpers for the Integral-Calculus SPEC re-derivations.
+# These deliberately do NOT import generators/units/M09.py: each rebuilds the
+# stem's own mathematics from the numbers printed in the stem.
+# --------------------------------------------------------------------------- #
+def _tex_to_sympy(tex, var="x"):
+    """Small LaTeX->SymPy reader for the rendered expression blocks of this unit.
+
+    Covers exactly what the M09 stems print inside a raw parameter: polynomial and
+    exponential bodies (trapezoid/Simpson rules), plus \\pi and simple fractions in
+    the exponent bounds. Anything richer is rejected by sympify and the SPEC skips.
+    """
+    if isinstance(tex, sp.Expr):
+        return tex
+    t = tex.strip().strip("$")
+    t = t.replace("\\left", "").replace("\\right", "")
+    t = t.replace("\\dfrac", "\\frac").replace("\\tfrac", "\\frac")
+    for _ in range(4):
+        new = re.sub(r"\\frac\s*\{([^{}]*)\}\s*\{([^{}]*)\}", r"((\1)/(\2))", t)
+        if new == t:
+            break
+        t = new
+    # Euler's number is always exp(..), never a free symbol: e^{..}, e^2
+    t = re.sub(r"(?<![A-Za-z0-9_])e(?![A-Za-z])\s*\^\s*\{([^{}]*)\}", r"exp(\1)", t)
+    t = re.sub(r"\^\{([^{}]*)\}", r"**(\1)", t)
+    t = re.sub(r"\^(\w)", r"**\1", t)
+    t = t.replace("\\cdot", "*").replace("\\times", "*")
+    t = t.replace("\\pi", "pi")
+    t = re.sub(r"\\ln|\\log", "log", t)
+    # \sin x, \cos 2x, \exp x -> name(token)
+    t = re.sub(r"\\(sin|cos|tan|sec|csc|cot|exp|log|sqrt|sinh|cosh|tanh)"
+               r"\s*([0-9A-Za-z]+)", r"\1(\2)", t)
+    t = re.sub(r"\\(sin|cos|tan|sec|csc|cot|exp|log|sqrt|sinh|cosh|tanh)", r"\1", t)
+    # implicit multiplication: 2x, 2(x+1), x sin(x), (x+1)(x-1), )x
+    t = re.sub(r"(?<=[0-9\)])(?=[A-Za-z(])", "*", t)
+    t = re.sub(r"(?<=[xyz])(?=(?:sin|cos|tan|sec|csc|cot|exp|log|sqrt|pi)\b)", "*", t)
+    t = re.sub(r"(?<!=)(?<=[xyz])(?=[(])", "*", t)
+    return sp.sympify(t, locals={var: sp.Symbol(var), "pi": sp.pi})
+
+
+def _latex_fraction(tex):
+    """Parse the tiny LaTeX subset M09 emits for exponents: \\frac{p}{q}, p or {p}."""
+    tex = tex.strip()
+    m = re.fullmatch(r"\\frac\{(\d+)\}\{(\d+)\}", tex)
+    if m:
+        return sp.Rational(int(m.group(1)), int(m.group(2)))
+    m = re.fullmatch(r"\{?(\d+)\}?", tex)
+    if m:
+        return sp.Integer(int(m.group(1)))
+    raise ValueError(f"unparsable exponent {tex!r}")
+
+
+def _int_abs_power(A, m):
+    """int_{-A}^{A} |x|^m dx for an even power m (A > 0)."""
+    return sp.Rational(2 * A ** (m + 1), m + 1)
+
+
+def _int_modulus_sum(p, q, hi):
+    """int_0^hi (|x^2 - p x| + |x - q|) dx, split at every sign change in (0, hi)."""
+    x = sp.Symbol("x", real=True)
+    pts = sorted({sp.Integer(0), sp.Integer(hi), sp.Integer(p), sp.Integer(q)})
+    pts = [v for v in pts if 0 <= v <= hi]
+    total = sp.Integer(0)
+    for lo_, hi_ in zip(pts, pts[1:]):
+        mid = sp.Rational(lo_ + hi_, 2)
+        s1 = 1 if mid * (mid - p) >= 0 else -1
+        s2 = 1 if mid - q >= 0 else -1
+        total += sp.integrate(s1 * x * (x - p) + s2 * (x - q), (x, lo_, hi_))
+    return sp.simplify(total)
+
+
+def _int_floor(n, squared=False):
+    """int_0^n floor(x) dx (sum 0..n-1), or int_0^n floor(x^2) dx by sqrt strips."""
+    k = sp.Symbol("k", integer=True, nonnegative=True)
+    if not squared:
+        return sp.summation(k, (k, 0, n - 1))
+    return sp.simplify(sp.summation(k * (sp.sqrt(k + 1) - sp.sqrt(k)),
+                                    (k, 0, n**2 - 1)))
+
+
+def _int_log_cosine(A, k_tex):
+    """int_1^{e^K} A cos(pi log x)/x dx with t = log x: A/pi [sin(pi t)]_0^K."""
+    K = k_tex if isinstance(k_tex, sp.Expr) else _latex_fraction(k_tex)
+    return sp.simplify(A / sp.pi * sp.sin(sp.pi * K))
+
+
+def _int_wallis(n):
+    """int_0^{pi/2} sin^n x dx by the Wallis ladder."""
+    x = sp.Symbol("x", real=True)
+    return sp.integrate(sp.sin(x) ** n, (x, 0, sp.pi / 2))
+
+
+def _area_two_parabolas(m, c):
+    """Area between x = m y^2 and x = c - m y^2."""
+    y = sp.Symbol("y", real=True)
+    ymax = sp.sqrt(sp.Rational(c, 2 * m))
+    return sp.simplify(sp.integrate(c - 2 * m * y**2, (y, -ymax, ymax)))
+
+
+def _int_log_powers_area(m, n):
+    """Area between y = (ln x)^m and y = (ln x)^n on [1, e] for m < n."""
+    x = sp.Symbol("x", positive=True)
+    return sp.simplify(sp.integrate(sp.log(x) ** m - sp.log(x) ** n, (x, 1, sp.E)))
+
+
+def _area_circle_segment(r, c):
+    """Area inside x^2+y^2 <= r^2 above the chord x + y = c."""
+    x = sp.Symbol("x", real=True)
+    return sp.simplify(sp.integrate(sp.sqrt(r**2 - x**2) - (c - x), (x, c - r, c)))
+
+
+def _int_ags_series(c, k, upper):
+    """int_0^U sum_{n>=1} c n x^{k n - 1} dx using sum n r^n = r/(1-r)^2."""
+    x = sp.Symbol("x", positive=True)
+    f = c * x ** (k - 1) / (1 - x**k) ** 2
+    return sp.simplify(sp.integrate(f, (x, 0, upper)))
+
+
+def _int_reverse_quotient_stem(power, base, c, n, hi):
+    """int_0^{hi} x^{power}/(x^{base}+c)^n dx, all five numbers read from the stem.
+
+    With u = x^{base} + c we have du = base*x^{base-1} dx, so when power = base - 1
+    the integral is (1/base) * [u^{1-n}/(1-n)] at the two endpoint u-values.
+    """
+    x = sp.Symbol("x", positive=True)
+    if power != base - 1 or n < 2:
+        return sp.simplify(sp.integrate(x**power / (x**base + c) ** n, (x, 0, hi)))
+    u0, u1 = c, hi**base + c
+    return sp.simplify(sp.Rational(1, base) * (u1 ** (1 - n) - u0 ** (1 - n)) / (1 - n))
+
+
+def _int_partial_fractions(a, b, lo, hi):
+    """int_lo^hi dx/((x+a)(x+b)) by partial fractions."""
+    x = sp.Symbol("x", real=True)
+    return sp.simplify(sp.integrate(1 / ((x + a) * (x + b)), (x, lo, hi)))
+
+
+def _int_log_form_text(num, den_a, den_b, den_c, hi):
+    """int_0^{hi} (printed numerator)/(den_a x^2 + den_b x + den_c) dx by f'/f."""
+    x = sorted(num.free_symbols, key=str)[0] if num.free_symbols else sp.Symbol("x")
+    den = den_a * x**2 + den_b * x + den_c
+    # the printed numerator must be exactly the derivative of the printed denominator
+    assert sp.expand(sp.diff(den, x) - num) == 0, (num, den)
+    return sp.simplify(sp.log(den.subs(x, hi)) - sp.log(den.subs(x, 0)))
+
+
+def _int_x_ln(a, b, hi):
+    """int_1^hi a x ln(b x) dx by parts."""
+    x = sp.Symbol("x", positive=True)
+    return sp.simplify(sp.integrate(a * x * sp.log(b * x), (x, 1, hi)))
+
+
+def _int_x_pow_exp(a, b, c):
+    """int_0^c x^a e^{b x} dx by parts."""
+    x = sp.Symbol("x", real=True)
+    return sp.simplify(sp.integrate(x**a * sp.exp(b * x), (x, 0, c)))
+
+
+def _int_power_sub(n, c, hi):
+    """int_0^hi x^n/(c + x^{n+1}) dx by u = c + x^{n+1}."""
+    x = sp.Symbol("x", positive=True)
+    return sp.simplify(sp.integrate(x**n / (c + x ** (n + 1)), (x, 0, hi)))
+
+
+def _int_sqrt_sub(a, b, lo, hi):
+    """int_lo^hi dx/(sqrt(a x + b) sqrt(x))."""
+    x = sp.Symbol("x", positive=True)
+    return sp.simplify(sp.integrate(1 / (sp.sqrt(a * x + b) * sp.sqrt(x)), (x, lo, hi)))
+
+
+def _int_cos_power_sin(c, n, hi):
+    """int_0^{hi} c cos^n x sin x dx, u = cos x: c/(n+1) [1 - cos^{n+1} hi]."""
+    x = sp.Symbol("x", real=True)
+    return sp.simplify(sp.integrate(c * sp.cos(x) ** n * sp.sin(x), (x, 0, hi)))
+
+
+def _rule_value_from_tex(body_tex, lo, kind):
+    """Composite trapezoidal / Simpson 1/3 value with h = 1 on [lo, lo+2]."""
+    f = sp.lambdify(sp.Symbol("x"), _tex_to_sympy(body_tex), "sympy")
+    f0, f1, f2 = f(lo), f(lo + 1), f(lo + 2)
+    if kind == "trapezoid":
+        return sp.simplify(sp.Rational(1, 2) * (f0 + 2 * f1 + f2))
+    return sp.simplify(sp.Rational(1, 3) * (f0 + 4 * f1 + f2))
+
+
+def _int_exp_f(a, b, lo, hi):
+    """int_lo^hi e^x [f + f'] dx = [e^x f]_lo^hi for f = a x^2 + b x."""
+    def f(v):
+        return a * v**2 + b * v
+    return sp.simplify(sp.exp(hi) * f(hi) - sp.exp(lo) * f(lo))
+
+
+def _int_log_form(num_a, den_a, den_b, den_c, hi):
+    """int_0^hi (2 num_a x + 2 den_b)/(den_a x^2 + 2 den_b x + den_c) dx."""
+    x = sp.Symbol("x", real=True)
+    num = 2 * num_a * x + 2 * den_b
+    den = den_a * x**2 + 2 * den_b * x + den_c
+    return sp.simplify(sp.integrate(num / den, (x, 0, hi)))
+
+
+def _int_trig_square(c, hi):
+    """int_0^{hi} c sin^2 x dx."""
+    x = sp.Symbol("x", real=True)
+    return sp.simplify(sp.integrate(c * sp.sin(x) ** 2, (x, 0, hi)))
+
+
+def _area_line_parabola(a, c, slope=1):
+    """Area between y = c + slope*x and y = a x^2."""
+    x = sp.Symbol("x", real=True)
+    roots = sorted(sp.solve(sp.Eq(a * x**2, c + slope * x), x), key=lambda r: sp.N(r))
+    return sp.simplify(sp.integrate((c + slope * x) - a * x**2, (x, roots[0], roots[1])))
 
 
 SPECS = {
@@ -3008,6 +3279,260 @@ SPECS = {
         "params": {"a": r"\$a=(\d+)", "x1": r"\$x_1=(\d+)", "x2": r"\$x_2=(\d+)"},
         "compute": lambda p: p["a"] / 2 * (p["x2"] ** 2 - p["x1"] ** 2),
     },
+    # Phase 20 M09 — 35 new exact-four templates: independent stem re-derivation.
+    # Every `compute` rebuilds the answer from the numbers printed in the stem and
+    # never imports units/M09.py, so a generator formula slip cannot pass the gate.
+    #   optional : coefficients that disappear from the stem when they equal 1
+    #   raw      : the captured text is a LaTeX expression, parsed by _tex_to_sympy
+    #   counts   : 0/1 flags tested with re.search
+    "even_odd_mixed": {
+        "params": {"A": r"\\int_\{-(\d+)\}\^",
+                   "m": r"x\^\{(\d+)\}\\cos x",
+                   "b": r"cos x \+ (\d+)x\^\{2\}",
+                   "c": r"x\^\{2\} \+ (\d+)\\right\)dx"},
+        "check_stem": lambda s, p: p["m"] % 2 == 1,
+        "compute": lambda p: (sp.Rational(2 * p["b"] * p["A"] ** 3, 3)
+                              + 2 * p["c"] * p["A"]),
+    },
+    "even_modulus_value": {
+        "params": {"A": r"\\int_\{-(\d+)\}\^",
+                   "m": r"\|x\|\^\{(\d+)\}",
+                   "b": r"\|x\|\^\{\d+\} \+ (\d+)x\^\{2\}",
+                   "c": r"x\^\{2\} \+ (\d+)\\right\)"},
+        "compute": lambda p: (_int_abs_power(p["A"], p["m"])
+                              + sp.Rational(2 * p["b"] * p["A"] ** 3, 3)
+                              + 2 * p["c"] * p["A"]),
+    },
+    "king_ratio": {
+        "params": {"lo_n": r"\\int_\{\\frac\{(?:\\pi|(\d+) \\cdot \\pi)\}",
+                   "lo_d": r"\\int_\{\\frac\{(?:\\pi|\d+ \\cdot \\pi)\}\{(\d+)\}",
+                   "hi_n": r"\}\^\{\\frac\{(?:\\pi|(\d+) \\cdot \\pi)\}",
+                   "hi_d": r"\}\^\{\\frac\{(?:\\pi|\d+ \\cdot \\pi)\}\{(\d+)\}",
+                   "k": r"(?:\\(?:sin|cos)\^\{(\d+)\} x)?"},
+        "optional": {"lo_n": 1, "hi_n": 1, "k": 1},
+        "check_stem": lambda s, p: ("\\sin" in s and "\\cos" in s
+                                    and sp.Rational(p["hi_n"], p["hi_d"])
+                                    > sp.Rational(p["lo_n"], p["lo_d"])),
+        "compute": lambda p: sp.simplify(
+            (sp.Rational(p["hi_n"], p["hi_d"]) - sp.Rational(p["lo_n"], p["lo_d"]))
+            / 2 * sp.pi),
+    },
+    "modulus_piecewise": {
+        "params": {"hi": r"\\int_\{0\}\^\{(\d+)\}",
+                   "p": r"\|x\^\{2\} - (\d+)x\|",
+                   "q": r"\+ \|x - (\d+)\|"},
+        "check_stem": lambda s, p: 0 < p["q"] < p["hi"] and 0 < p["p"] < p["hi"],
+        "compute": lambda p: _int_modulus_sum(p["p"], p["q"], p["hi"]),
+    },
+    "step_floor_integral": {
+        "params": {"n": r"\\int_\{0\}\^\{(\d+)\}"},
+        "counts": {"sq": r"x\^\{2\}"},
+        "check_stem": lambda s, p: "\\lfloor" in s,
+        "compute": lambda p: _int_floor(p["n"], bool(p["sq"])),
+    },
+    "log_substitution_cosine": {
+        "params": {"A": r"\\dfrac\{(?:(\d+))?\\cos\(\\pi\\log x\)\}",
+                   "k_tex": r"\$k=e\^\{(.+?)\}\$"},
+        "optional": {"A": 1},
+        "raw": ("k_tex",),
+        "compute": lambda p: _int_log_cosine(p["A"], p["k"]),
+    },
+    "wallis_power": {
+        "params": {"c": r"\\pi/2\}(?:(\d+))?\\sin",
+                   "n": r"\\sin\^\{(\d+)\}x\\,dx"},
+        "optional": {"c": 1},
+        "compute": lambda p: p["c"] * _int_wallis(p["n"]),
+    },
+    "reciprocal_arctan": {
+        "params": {"a": r"\\int_\{\\frac\{1\}\{(\d+)\}\}"},
+        "compute": lambda p: sp.pi / 2 * sp.log(p["a"]),
+    },
+    "leibniz_variable_limit": {
+        "params": {"p": r"\\int_\{0\}\^\{x\^\{(\d+)\}\}",
+                   "a": r"t\^\{2\}\+(\d+)\}",
+                   "x0": r"F'\((\d+)\)"},
+        "compute": lambda p: sp.Rational(p["p"] * p["x0"] ** (p["p"] - 1),
+                                         p["x0"] ** (2 * p["p"]) + p["a"]),
+    },
+    "riemann_sum_limit": {
+        "params": {"c": r"\\dfrac\{(?:(\d+))?\}\{n\}",
+                   "p": r"\{n\}\\right\)\^\{(\d+)\}"},
+        "optional": {"c": 1},
+        "compute": lambda p: sp.Rational(p["c"], p["p"] + 1),
+    },
+    "area_reciprocal_parabolas": {
+        "params": {"a": r"curves \$y=(?:(\d+))?x\^\{2\}\$"},
+        "optional": {"a": 1},
+        "compute": lambda p: sp.Rational(1, 3 * p["a"] ** 2),
+    },
+    "area_two_parabolas_y": {
+        "params": {"m": r"parabolas \$x=(?:(\d+))?y\^\{2\}\$",
+                   "c": r"\$x=(?:(\d+))?-"},
+        "optional": {"m": 1, "c": 1},
+        "compute": lambda p: _area_two_parabolas(p["m"], p["c"]),
+    },
+    "area_ellipse_quadrant": {
+        "params": {"a2": r"\{x\^\{2\}\}\{(\d+)\}",
+                   "b2": r"\{y\^\{2\}\}\{(\d+)\}=1"},
+        "compute": lambda p: sp.pi * sp.sqrt(p["a2"]) * sp.sqrt(p["b2"]) / 4,
+    },
+    "area_log_powers": {
+        "params": {"m": r"\(\\ln x\)\^\{(\d+)\}\$ and",
+                   "n": r"and \$y=\(\\ln x\)\^\{(\d+)\}\$"},
+        "check_stem": lambda s, p: p["m"] < p["n"],
+        "compute": lambda p: _int_log_powers_area(p["m"], p["n"]),
+    },
+    "area_circle_segment": {
+        "params": {"r2": r"x\^\{2\}\+y\^\{2\}\\le (\d+)",
+                   "c": r"x\+y\\ge (\d+)"},
+        "compute": lambda p: _area_circle_segment(sp.sqrt(p["r2"]), p["c"]),
+    },
+    "exp_f_plus_derivative": {
+        "params": {"lo": r"\\int_\{(\d+)\}\^",
+                   "hi": r"\^\{(\d+)\}e\^\{x\}",
+                   "a": r"\\left\((?:(?:(\d+)x\^\{2\})|x\^\{2\})\+",
+                   "b": r"x\^\{2\}\+x\)|(\d+)x\\right\)"},
+        "optional": {"a": 1, "b": 1},
+        "compute": lambda p: _int_exp_f(p["a"], p["b"], p["lo"], p["hi"]),
+    },
+    "series_limit_antiderivative": {
+        "params": {"c": r"\\infty\}(?:(\d+))?n\\,",
+                   "k": r"x\^\{(?:(\d+))?n-1\}",
+                   "p": r"\\int_\{0\}\^\{\\frac\{1\}\{(\d+)\}\}"},
+        "optional": {"c": 1, "k": 1},
+        "compute": lambda p: _int_ags_series(p["c"], p["k"], sp.Rational(1, p["p"])),
+    },
+    "quotient_rule_reverse": {
+        "params": {"hi": r"\\int_\{0\}\^\{(\d+)\}",
+                   "power": r"\\dfrac\{x(?:(?:\^\{(\d+)\})|(?=\}))\}",
+                   "base": r"\\left\(x\^\{(\d+)\}\+",
+                   "c": r"\\left\(x\^\{\d+\}\+(\d+)\\right\)",
+                   "n": r"\\right\)\^\{(\d+)\}"},
+        "optional": {"power": 1},
+        "compute": lambda p: _int_reverse_quotient_stem(p["power"], p["base"], p["c"],
+                                                        p["n"], p["hi"]),
+    },
+    "partial_fractions_log": {
+        "params": {"lo": r"\\int_\{(\d+)\}\^",
+                   "hi": r"\^\{(\d+)\}\\dfrac\{dx\}",
+                   "a": r"\(x\+(\d+)\)\(x\+",
+                   "b": r"\(x\+\d+\)\(x\+(\d+)\)"},
+        "compute": lambda p: _int_partial_fractions(p["a"], p["b"], p["lo"], p["hi"]),
+    },
+    "standard_arctan_form": {
+        "params": {"c": r"\\dfrac\{(?:(\d+))?\\,dx\}\{x\^\{2\}",
+                   "a2": r"x\^\{2\}\+(\d+)\}",
+                   "hi": r"\\int_\{0\}\^\{(\d+)\}"},
+        "optional": {"c": 1},
+        "compute": lambda p: sp.Rational(p["c"], sp.sqrt(p["a2"])) * sp.atan(
+            sp.Rational(p["hi"], sp.sqrt(p["a2"]))),
+    },
+    "log_form_standard": {
+        "params": {"hi": r"\\int_\{0\}\^\{(\d+)\}",
+                   "num": r"\\dfrac\{([^{}]+?)\}",
+                   "den_a": r"\\dfrac\{[^{}]+?\}\{(?:(\d+))?x\^\{2\}",
+                   "den_b": r"x\^\{2\}\+(\d+)x\+",
+                   "den_c": r"x\^\{2\}\+\d+x\+(\d+)\}"},
+        "optional": {"den_a": 1},
+        "compute": lambda p: _int_log_form_text(p["num"], p["den_a"], p["den_b"],
+                                                p["den_c"], p["hi"]),
+    },
+    "by_parts_log": {
+        "params": {"hi": r"\\int_\{1\}\^\{(\d+)\}",
+                   "a": r"\}(?:(\d+))?x\\ln",
+                   "b": r"\\ln\((?:(\d+))?x\)"},
+        "optional": {"a": 1, "b": 1},
+        "compute": lambda p: _int_x_ln(p["a"], p["b"], p["hi"]),
+    },
+    "by_parts_exponential": {
+        "params": {"hi": r"\\int_\{0\}\^\{(\d+)\}",
+                   "a": r"x\^\{(\d+)\}",
+                   "b": r"e\^\{(?:(\d+))?x\}"},
+        "optional": {"a": 1, "b": 1},
+        "compute": lambda p: _int_x_pow_exp(p["a"], p["b"], p["hi"]),
+    },
+    "power_substitution": {
+        "params": {"hi": r"\\int_\{0\}\^\{(\d+)\}\\dfrac",
+                   "n": r"\\dfrac\{x\^\{(\d+)\}\\,dx\}",
+                   "c": r"\{(?:(\d+))?\+x\^\{",},
+        "optional": {"c": 1},
+        "compute": lambda p: _int_power_sub(p["n"], p["c"], p["hi"]),
+    },
+    "definite_by_parts_trig": {
+        "params": {"c": r"\\int_\{0\}\^\{\\pi\}(?:(\d+))?x\\sin",
+                   "n": r"\\sin\((?:(\d+))?x\)"},
+        "optional": {"c": 1, "n": 1},
+        "compute": lambda p: sp.Rational(p["c"] * (-1) ** (p["n"] + 1), p["n"]) * sp.pi,
+    },
+    "sqrt_substitution": {
+        "params": {"lo": r"\\int_\{(\d+)\}\^",
+                   "hi": r"\^\{(\d+)\}\\dfrac\{dx\}",
+                   "a": r"\\sqrt\{(?:(\d+))?x\+",
+                   "b": r"x\+(\d+)\}"},
+        "optional": {"a": 1},
+        "compute": lambda p: _int_sqrt_sub(p["a"], p["b"], p["lo"], p["hi"]),
+    },
+    "trig_product_power": {
+        "params": {"hi_n": r"\\int_\{0\}\^\{\\frac\{(?:\\pi|(\d+) \\cdot \\pi)\}",
+                   "hi_den": r"\\int_\{0\}\^\{\\frac\{(?:\\pi|\d+ \\cdot \\pi)\}\{(\d+)\}",
+                   "c": r"\}\s*(?:(\d+))?\\cos",
+                   "n": r"\\cos\^\{(\d+)\}x\\sin"},
+        "optional": {"hi_n": 1, "c": 1},
+        "compute": lambda p: _int_cos_power_sin(
+            p["c"], p["n"], sp.Rational(p["hi_n"], p["hi_den"]) * sp.pi),
+    },
+    "trapezoidal_rule_value": {
+        "params": {"body": r"\$f\(x\)=(.+?)\$ on",
+                   "lo": r"on \$\[(\d+),"},
+        "raw": ("body",),
+        "check_stem": lambda s, p: "trapezoidal" in s.lower(),
+        "compute": lambda p: _rule_value_from_tex(p["body"], p["lo"], "trapezoid"),
+    },
+    "simpsons_rule_value": {
+        "params": {"body": r"\$f\(x\)=(.+?)\$ on",
+                   "lo": r"on \$\[(\d+),"},
+        "raw": ("body",),
+        "check_stem": lambda s, p: "Simpson" in s,
+        "compute": lambda p: _rule_value_from_tex(p["body"], p["lo"], "simpson"),
+    },
+    "odd_function_zero": {
+        "params": {"a": r"\\int_\{-(\d+)\}\^",
+                   "m": r"\\dfrac\{x\^\{(\d+)\}"},
+        "optional": {"m": 1},
+        "check_stem": lambda s, p: p["m"] % 2 == 1,
+        "compute": lambda p: sp.Integer(0),
+    },
+    "area_line_parabola": {
+        "params": {"c": r"line \$y=(\d+)\+x\$",
+                   "a": r"parabola \$y=(?:(\d+))?x\^\{2\}\$"},
+        "optional": {"a": 1},
+        "compute": lambda p: _area_line_parabola(p["a"], p["c"]),
+    },
+    "area_modulus_sine": {
+        "params": {"n": r"bounded by \$y=(?:(\d+))?\|\\sin x\|",
+                   "per": r"x=(?:\{(\d+)\}|(\d+))?\s*(?:\\cdot )?\\pi\$ is"},
+        "optional": {"n": 1, "per": 1},
+        "compute": lambda p: sp.Integer(2 * p["n"] * p["per"]),
+    },
+    "area_under_log": {
+        "params": {"n": r"bounded by \$y=(?:(\d+))?\\ln x\$",
+                   "k": r"x=e\^\{(\d+)\}\$ is"},
+        "optional": {"n": 1},
+        "compute": lambda p: p["n"] * (sp.exp(p["k"]) * (p["k"] - 1) + 1),
+    },
+    "definite_trig_square": {
+        "params": {"hi_tex": r"\\int_\{0\}\^\{(\\frac\{\\pi\}\{2\}|\\pi)\}",
+                   "c": r"\}(?:(\d+))?(?:\\sin|\\cos)"},
+        "optional": {"c": 1},
+        "raw": ("hi_tex",),
+        "compute": lambda p: _int_trig_square(p["c"], p["hi"]),
+    },
+    "area_ratio_split": {
+        "params": {"c": r"enclosed by \$y=(\d+)\+7x\$",
+                   "a": r"and \$y=(?:(\d+))?x\^\{2\}\$"},
+        "optional": {"a": 1},
+        "compute": lambda p: _area_line_parabola(p["a"], p["c"], 7),
+    },
     # M10
     "ode_constant_slope": {
         "params": {"k": r"\$k=(\d+)", "x0": r"\$x_0=(\d+)", "y0": r"\$y_0=(\d+)"},
@@ -3541,23 +4066,50 @@ def _template_of(source_ref: str):
     return m.group(1) if m else None
 
 
+def _first_group(m):
+    """First non-None capture group (alternation branches use separate groups)."""
+    for g in m.groups():
+        if g is not None:
+            return g
+    return None
+
+
 def _extract_params(spec, stem):
     params = {}
+    for name, pat in (spec.get("counts") or {}).items():
+        params[name] = 1 if re.search(pat, stem) else 0
+    optional = spec.get("optional") or {}
+    raw_names = set(spec.get("raw") or ())
     for name, pat in spec["params"].items():
         m = re.search(pat, stem)
         if not m:
+            # a coefficient of 1 is simply not printed in these stems
+            if name in optional:
+                params[name] = sp.Integer(optional[name])
+                continue
             return None
         # 'a'/'coeff' use an optional leading coefficient group; absence means 1.
         # 'O' in a Hill formula is a bare 'O' when its subscript is 1.
         if name in ("a", "coeff", "O"):
-            g = m.group(1)
+            g = _first_group(m)
             params[name] = sp.Integer(g) if g else sp.Integer(1)
             continue
         # Raw params (e.g. a pmatrix block) are kept as strings, not parsed.
-        if name in RAW_PARAMS:
-            params[name] = m.group(1)
+        if name in RAW_PARAMS or name in raw_names:
+            params[name] = _first_group(m)
             continue
-        val = m.group(1)
+        val = _first_group(m)
+        if val is None:
+            # a spec may pin the implied value of an unprinted capture (e.g. a
+            # repeated factor whose power is suppressed in the stem text)
+            defaults = spec.get("defaults") or {}
+            if name in defaults:
+                params[name] = sp.Integer(defaults[name])
+                continue
+            if name in optional:
+                params[name] = sp.Integer(optional[name])
+                continue
+            return None
         defaults = spec.get("defaults")
         if defaults and name in defaults:
             stripped = (val or "").replace(" ", "")
@@ -3573,7 +4125,17 @@ def _extract_params(spec, stem):
         num = _latex_num(val)
         if num is None:
             return None
+        flags = spec.get("stem_flags") or {}
+        if name in flags and re.search(flags[name], stem):
+            num = -num
         params[name] = num
+    for name in raw_names:
+        if name not in params:
+            return None
+        try:
+            params[name[:-4] if name.endswith("_tex") else name] = _tex_to_sympy(params[name])
+        except Exception:
+            return None
     check_stem = spec.get("check_stem")
     if check_stem and not check_stem(stem, params):
         return None
