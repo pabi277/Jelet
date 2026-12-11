@@ -2736,3 +2736,267 @@ M07 is **awaiting the mandatory independent Step 8 review** and is not marked DO
   `AGENTS.md` §5.5.
 - **Merge:** owner sign-off received (`"Merge and next chat prompt"`,
   2026-12-08); shipped to `main` via **PR #30** (`arena/0aaa3a14-jelet`).
+
+### Unit M09 — Integral Calculus (`Math-I`) — Steps 0–7 (`2026-12-08`)
+
+#### Step 0 — inventory and scope decision
+
+- **Baseline:** 4 legacy templates / 40 questions (`integral_linear`,
+  `integral_constant`, `integral_quadratic`, `integral_between`). The first
+  four draws of each template remain byte-identical (seeds
+  `23000/23100/23200/23300`, `24000/24100/24201/24300`,
+  `25000/25100/25201/25300`, `26000/26100/26200/26300`); legacy IDs
+  `q005..q010`, `q015..q020`, `q025..q030`, `q035..q040` are retired and
+  never reassigned.
+- **Sources surveyed:** the `Math-I` scope row (`docs/01` line 132:
+  indefinite/definite integrals, standard forms, substitution, by parts,
+  partial fractions, definite-integral properties, areas, trapezoidal and
+  Simpson rules); the M09 study pack (`_data/units/M09.json`: 18 `pyqIds`,
+  3 sections, SF01–SF13 formula cards, 6 PRDs); the in-repo JELET
+  PYQ corpus for M09; and the Drive `google_drive/` collections
+  (`WBJEE_2017_2024_Official_Papers_and_Keys.md`,
+  `JELET_Legacy_2017_2021`, `JEE_Main_2019_2026`) searched for
+  `[M09 · …]` index tags — **42 hits** grouped into problem types.
+- **Tier 1 (24 new templates, PYQ-backed with year trace):**
+  `even_odd_mixed` (2025), `even_modulus_value` (2024), `king_ratio` (2024),
+  `modulus_piecewise` (2022), `step_floor_integral` (2020),
+  `log_substitution_cosine` (2023), `wallis_power` (2021),
+  `reciprocal_arctan` (2025), `leibniz_variable_limit` (2022),
+  `riemann_sum_limit` (2018), `area_reciprocal_parabolas` (2023),
+  `area_two_parabolas_y` (2022), `area_ellipse_quadrant` (2024),
+  `area_log_powers` (2026), `area_circle_segment` (2020),
+  `exp_f_plus_derivative` (2025), `series_limit_antiderivative` (2025),
+  `quotient_rule_reverse` (2025), `by_parts_log` (2019),
+  `by_parts_exponential` (2023), `trapezoidal_rule_value` (2017),
+  `simpsons_rule_value` (2019), `odd_function_zero` (2023),
+  `area_ratio_split` (2026).
+- **Tier 2 (11 new templates, canonical gap-fill):**
+  `partial_fractions_log`, `standard_arctan_form`, `log_form_standard`,
+  `power_substitution`, `definite_by_parts_trig`, `sqrt_substitution`,
+  `trig_product_power`, `area_line_parabola`, `area_modulus_sine`,
+  `area_under_log`, `definite_trig_square`.
+- **Tier 3 (excluded):** none required; every surveyed type is
+  SymPy-verifiable. `∫atan(x)/x` and definite `∫floor(x²)` closed forms that
+  SymPy cannot produce are covered by parameterized stems it *can* evaluate
+  (`reciprocal_arctan` uses `∫₁^a dx/x`-style reduction instead).
+- **Target:** 4 legacy + 35 new = **39 templates → 156 questions**
+  (`maxTwelfths = 1,872`), up from 40.
+
+#### Steps 1–4 — authoring, registration, SPECs, rebuild
+
+- 35 generator classes added to `scripts/generators/units/M09.py`
+  (1,825 lines), appended to `registry.py`'s M09 block and wired into
+  `bank_builder.PER_TEMPLATE_TPL` at 4 each; `M09` added to
+  `EXACT_FOUR_UNITS` and `LEGACY_ID_SLOTS`.
+- SPECs: 35 blocks added to `verify_bank.SPECS` before the `# M10` marker,
+  each re-deriving the answer from the **stem's own printed numbers** with a
+  dedicated helper (never importing the generator), plus a shared small
+  LaTeX→SymPy reader `_tex_to_sympy` for the stems whose free-form body
+  (`f(x)=…` in the two quadrature-rule templates) must be recomputed.
+- **Rebuild:** `unlimited-M09.json` 156 questions / `maxTwelfths` 1,872;
+  per-template yield exactly 4 for all 39 templates (no shortfall); the 16
+  retained legacy payloads are byte-identical (SHA-256 pinned in the new
+  regression test); IDs `q001–q004, q011–q014, q021–q024, q031–q034`
+  retained, new questions `q041…q180`, retired gaps never reused.
+
+#### Design decisions and generator defects found and fixed
+
+1. **Missing `1/m` in `quotient_rule_reverse`** — the antiderivative of
+   `x^{m-1}/(x^m+c)^n` is `(1/m)·…`, not `…`; three keys were wrong by the
+   factor `m` (e.g. `7/48` instead of `7/(48m)`). Fixed in the generator, and
+   the SPEC now recomputes it from the printed `power/base/c/n/hi`.
+2. **`log_form_standard` numerator** — the stem printed `(4x+2)` while the
+   keyed answer used `f'/f` with numerator `2x+2` (not `den'`). The SPEC now
+   *asserts* `diff(den, x) == num` from the printed denominator before
+   integrating, so any future mismatch fails loudly.
+3. **Float leak from Python `int/int`** — `a*hi**2/2`, `c/n`,
+   `1/(x0**(2p)+a)` are evaluated in plain Python before SymPy sees them,
+   producing options like `4.94375529900649` and `0.0526315789473684` in
+   `leibniz_variable_limit`, `by_parts_log`, `trig_product_power`. Added the
+   module helper `_ints()` (coerces `rng.choice(self._DATA)` tuples to
+   `sp.Integer`, 29 call sites) and `sp.Rational` in the three templates; the
+   rebuilt bank scans **0** long-decimal options and the new suite pins this
+   with `test_every_option_parses_exactly_and_is_unique`.
+4. **`\cdots` tripped the `\cdot<letter>` LaTeX lint** in the `wallis_power`
+   concept summary (`\cdot\frac` / `\cdots`) — rewritten with `\times` /
+   `\ldots`.
+5. **SPEC `defaults` restore** — an earlier guard returned `None` when an
+   optional capture group did not match, silently breaking two pre-existing
+   M06 SPECs (`diff_mod_sum_slope`, `mvt_rolle_power`); the guard now falls
+   back to the spec's `defaults` (and then `optional`) before giving up.
+
+#### Step 5 — gate results
+
+| gate | result |
+| --- | --- |
+| `verify_bank.py --all` | **42 files, 2,728 questions, 0 failures** |
+| `render_check.mjs` | **42 files, 2,728 questions, 0 failures** |
+| `calibration_report.py --check` | **[ok] in sync** (report regenerated) |
+| `verify_corpus.py` | **400 questions, 109 figures, 42 units — PASSED** |
+| `verify_solutions_sympy.py` | **400 / 400 SymPy-verified — PASSED** |
+| `check_tokens_and_links.mjs` | **PASSED** (621 files, 0 violations) |
+| `bump_version.mjs --check` | **PASSED** (`2026-11-29-57943ab`, SW `jelet-v3-sw-35`) |
+| `check_practice_matrix.mjs` | **15/15 PASSED** (`NODE_PATH=/tmp/pwtool/node_modules`) |
+| `node --test tests/*.test.mjs` | **271 / 271 passed** |
+| `test_m09_exactfour.py` | **9 / 9 passed** |
+| `git diff --check`, `compileall` | clean |
+
+- **Full-bank per-question sweep:** an independent `_verify_answer` run over
+  all 156 M09 questions (each re-derived from the stem text under a 25 s
+  SymPy guard) reports **0 failures**; the 10,448-option parser regression
+  remains at **0 diffs**.
+- **Answer-letter spread:** all 156 `A:32, B:53, C:39, D:32`; the 140 new
+  questions `A:29, B:49, C:34, D:28` — no single letter dominates because
+  every template shuffles its four options per draw.
+- **Difficulty:** `easy 40 · medium 88 · hard 28`; all questions Cat-I.
+- **Residual minor note (unchanged builder quirk):** a full
+  `bank_builder.py` run strips trailing newlines from the manifest and the
+  M06/M07 banks; author-side builds restore the committed newlines after
+  every rebuild so the diff stays limited to M09 files.
+
+#### Step 6 — evidence summary
+
+| template | tier | PYQ year | yield |
+| --- | --- | --- | --- |
+| `even_odd_mixed` | T1 | 2025 | 4 |
+| `even_modulus_value` | T1 | 2024 | 4 |
+| `king_ratio` | T1 | 2024 | 4 |
+| `modulus_piecewise` | T1 | 2022 | 4 |
+| `step_floor_integral` | T1 | 2020 | 4 |
+| `log_substitution_cosine` | T1 | 2023 | 4 |
+| `wallis_power` | T1 | 2021 | 4 |
+| `reciprocal_arctan` | T1 | 2025 | 4 |
+| `leibniz_variable_limit` | T1 | 2022 | 4 |
+| `riemann_sum_limit` | T1 | 2018 | 4 |
+| `area_reciprocal_parabolas` | T1 | 2023 | 4 |
+| `area_two_parabolas_y` | T1 | 2022 | 4 |
+| `area_ellipse_quadrant` | T1 | 2024 | 4 |
+| `area_log_powers` | T1 | 2026 | 4 |
+| `area_circle_segment` | T1 | 2020 | 4 |
+| `exp_f_plus_derivative` | T1 | 2025 | 4 |
+| `series_limit_antiderivative` | T1 | 2025 | 4 |
+| `quotient_rule_reverse` | T1 | 2025 | 4 |
+| `partial_fractions_log` | T2 | — | 4 |
+| `standard_arctan_form` | T2 | — | 4 |
+| `log_form_standard` | T2 | — | 4 |
+| `by_parts_log` | T1 | 2019 | 4 |
+| `by_parts_exponential` | T1 | 2023 | 4 |
+| `power_substitution` | T2 | — | 4 |
+| `definite_by_parts_trig` | T2 | — | 4 |
+| `sqrt_substitution` | T2 | — | 4 |
+| `trig_product_power` | T2 | — | 4 |
+| `trapezoidal_rule_value` | T1 | 2017 | 4 |
+| `simpsons_rule_value` | T1 | 2019 | 4 |
+| `odd_function_zero` | T1 | 2023 | 4 |
+| `area_line_parabola` | T2 | — | 4 |
+| `area_modulus_sine` | T2 | — | 4 |
+| `area_under_log` | T2 | — | 4 |
+| `definite_trig_square` | T2 | — | 4 |
+| `area_ratio_split` | T1 | 2026 | 4 |
+
+- Unit: **4 → 39 templates**, **40 → 156 questions** (2,612 → 2,728 repo
+  total); every existing and new template at exactly **4**.
+- Type inventory: **24 tier 1 / 11 tier 2 / 0 tier 3** = 35 new templates.
+- Repository totals after this unit: **485 templates / 2,728 questions**.
+
+#### Step 7 — commit
+
+- Single unit-scoped commit **`e872afe`** on branch
+  **`arena/7495261f-jelet`** (base `main` @ `75a4d90`), pushed to origin.
+  Paths: `scripts/generators/{units/M09.py,registry.py,bank_builder.py,
+  verify_bank.py,test_m09_exactfour.py}`, `_data/practice-sets/unlimited-M09.json`,
+  `_data/solutions/practice-unlimited-M09.solutions.json`,
+  `_data/manifest.json`, `docs/phases/phase-18/CALIBRATION_REPORT.md`,
+  `docs/phases/phase-20/{record.md,units-tracker.md}`, and
+  `tests/phase17-qa-harness.test.mjs` (count/total assertions only:
+  `2612 → 2728` plus a new `unlimited-M09 156 questions ok` line).
+- **Step 8 review requested** — reviewer prompt issued in chat
+  (AGENTS §5.8). M09 status = **AWAITING REVIEW**; not DONE until `APPROVE`.
+
+#### Step 8 Round-1 review — CHANGES REQUIRED (BLOCKER) and remediation (`2026-12-08`)
+
+- **Round-1 verdict: CHANGES REQUIRED.**
+  - **BLOCKER (valid):** `quotient_rule_reverse` keyed the correct `1/m`
+    antiderivative but the **solution text taught a different, wrong rule** —
+    the concept summary asserted
+    `d/dx[-1/((m-1)(x^m+c)^{n-1})] = x^{m-1}/(x^m+c)^n` and the evaluation
+    step used the same `(m-1)` denominator. For `q109`
+    (`∫_0^1 x/(x²+2)⁵ dx`) the key `65/10368` is right while the printed
+    antiderivative would have been `-1/((2-1)(x²+2)⁴)`. The key was therefore
+    unverifiable from the worked solution — a teaching defect, not a key
+    defect.
+  - **MAJOR (environment, no code change):** the reviewer could not rerun the
+    gates (`ModuleNotFoundError: No module named 'sympy'` in their sandbox).
+    Every gate below was re-run in a SymPy-capable venv for this remediation.
+- **Fix 1 (the blocker).** `quotient_rule_reverse` now teaches the same rule it
+  keys: the concept summary states `u = x^m + c`, `du = m x^{m-1}dx` and
+  `d/dx[-1/(m(n-1)(x^m+c)^{n-1})] = x^{m-1}/(x^m+c)^n`; step 1 performs the
+  substitution (`I = (1/m)∫u^{-n}du = -1/(m(n-1)u^{n-1})`) and step 2 prints
+  `[-1/(m(n-1)(x^m+c)^{n-1})]` with the drawn numbers. The steps are built with
+  `%`-formatting, not f-strings, so the nested LaTeX braces stay readable.
+- **Fix 2 (found while auditing the flagged family).** A sweep of every M09
+  solution/option for placeholder and repr leaks found four more visible text
+  defects, all fixed:
+  - `power_substitution` concept summary was not an f-string and printed a
+    literal `u={c}+x^{n+1}`; it is now a generic rule statement
+    (`u = c + x^{n+1}`, `du = (n+1)x^n dx`).
+  - `by_parts_log` concept summary printed a literal `dv={a}x\,dx`; the worked
+    steps also printed the degenerate `1x` / `1x^{2}` (they bypassed `_cf`).
+  - `simpsons_rule_value` / `trapezoidal_rule_value` steps emitted bare sympy
+    reprs (`exp(2)`, `1 + exp(4)`) and unparenthesised ordinates
+    (`4\cdot1 + e^{4}` reads as `4(1+e^4)`); they now render `e^{4}` via
+    `latex_expr` and bracket each ordinate as `(f(x_1))`.
+- **Not changed (deliberate, recorded):** the `integral_between` legacy
+  solution prints `\frac{a}{2}` instead of the drawn coefficient. It is a
+  cosmetic legacy-text nit **outside this unit's authored scope**, and the
+  exact-four amendment pins retained legacy payloads byte-identical (the new
+  suite asserts their SHA-256), so it is left as-is and noted here for a
+  future owner-authorized legacy-text pass.
+- **New regression tests (suite now 11/11).**
+  `test_solution_text_never_contradicts_the_key` re-derives the *taught*
+  antiderivative over the whole `m×n×c` family and asserts it equals the keyed
+  integral (this test caught its own `int/int` float leak during development —
+  `sp.Rational` used), and
+  `test_solution_text_has_no_placeholder_or_python_leaks` scans every stem,
+  concept summary, step and option for `{x}`-style placeholder leaks and raw
+  sympy reprs.
+- **Blast radius:** only solution text of `quotient_rule_reverse` (q109–q112),
+  `power_substitution` (q133–q136), `by_parts_log` (q125–q128),
+  `trapezoidal_rule_value` (q149–q152) and `simpsons_rule_value` (q153–q156)
+  changed; **no stem, option or key changed**, the 16 retained legacy payloads
+  stay byte-identical (SHA-256 verified), counts stay 39 templates × 4 = 156 /
+  `maxTwelfths` 1,872, and the answer-letter spread is unchanged.
+- **Gates re-run after the fix (all green, SymPy-capable venv):**
+  `verify_bank --all` 2,728/0 · `render_check` 2,728/0 · full-bank
+  per-question sweep **156/0** · `test_m09_exactfour.py` **11/11** ·
+  `calibration_report --check` in sync · `verify_corpus` ·
+  `verify_solutions_sympy` 400/400 · `check_tokens_and_links` ·
+  `bump_version --check` · `check_practice_matrix` **15/15** ·
+  `node --test` **271/271** · `git diff --check` · `compileall`.
+- Round-2 review requested; M09 remains **AWAITING REVIEW** pending `APPROVE`.
+
+#### Step 8 Round-2 verdict — APPROVE; Step 9 closure (`2026-12-08`)
+
+- **Round-2 verdict: APPROVE.** The reviewer confirmed the blocker resolved:
+  `quotient_rule_reverse` now uses `1/[m(n-1)]` consistently in the concept
+  summary and the worked steps, matching the keyed integral, and the new
+  regression test verifies the taught antiderivative reproduces the key across
+  the template's parameter family. The associated fixes
+  (`power_substitution`, `by_parts_log`, trapezoidal and Simpson solution
+  text) were re-read with **no new concrete defect** found.
+- **Environment caveat, unchanged and acknowledged:** the reviewer could not
+  independently rerun the SymPy-dependent gates (no SymPy in their sandbox),
+  so those results rest on the recorded evidence in this file. Every gate was
+  run in a SymPy-capable venv on the committed tree; the reproduction recipe
+  is `python3 -m venv /tmp/v && /tmp/v/bin/pip install sympy`, then
+  `PATH=/tmp/v/bin:$PATH` for the Python gates and
+  `NODE_PATH=<puppeteer-core + @sparticuz/chromium install>` for
+  `check_practice_matrix` and the node suites.
+- **Residual note carried forward:** the legacy `integral_between` solution
+  still prints `\frac{a}{2}` rather than the drawn coefficient. Cosmetic,
+  outside this unit's authored scope, and deliberately left byte-identical for
+  the exact-four legacy pin; recorded here for a future owner-authorized
+  legacy-text pass.
+- **M09 is now DONE (9 / 42 units)** in `units-tracker.md`. Repository totals:
+  **485 templates / 2,728 questions**. This closure does not authorize
+  merging to `main`; owner sign-off remains required by `AGENTS.md` §5.5.
