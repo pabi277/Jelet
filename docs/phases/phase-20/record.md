@@ -2974,3 +2974,29 @@ M07 is **awaiting the mandatory independent Step 8 review** and is not marked DO
   `bump_version --check` · `check_practice_matrix` **15/15** ·
   `node --test` **271/271** · `git diff --check` · `compileall`.
 - Round-2 review requested; M09 remains **AWAITING REVIEW** pending `APPROVE`.
+
+#### Step 8 Round-2 verdict — APPROVE; Step 9 closure (`2026-12-08`)
+
+- **Round-2 verdict: APPROVE.** The reviewer confirmed the blocker resolved:
+  `quotient_rule_reverse` now uses `1/[m(n-1)]` consistently in the concept
+  summary and the worked steps, matching the keyed integral, and the new
+  regression test verifies the taught antiderivative reproduces the key across
+  the template's parameter family. The associated fixes
+  (`power_substitution`, `by_parts_log`, trapezoidal and Simpson solution
+  text) were re-read with **no new concrete defect** found.
+- **Environment caveat, unchanged and acknowledged:** the reviewer could not
+  independently rerun the SymPy-dependent gates (no SymPy in their sandbox),
+  so those results rest on the recorded evidence in this file. Every gate was
+  run in a SymPy-capable venv on the committed tree; the reproduction recipe
+  is `python3 -m venv /tmp/v && /tmp/v/bin/pip install sympy`, then
+  `PATH=/tmp/v/bin:$PATH` for the Python gates and
+  `NODE_PATH=<puppeteer-core + @sparticuz/chromium install>` for
+  `check_practice_matrix` and the node suites.
+- **Residual note carried forward:** the legacy `integral_between` solution
+  still prints `\frac{a}{2}` rather than the drawn coefficient. Cosmetic,
+  outside this unit's authored scope, and deliberately left byte-identical for
+  the exact-four legacy pin; recorded here for a future owner-authorized
+  legacy-text pass.
+- **M09 is now DONE (9 / 42 units)** in `units-tracker.md`. Repository totals:
+  **485 templates / 2,728 questions**. This closure does not authorize
+  merging to `main`; owner sign-off remains required by `AGENTS.md` §5.5.
