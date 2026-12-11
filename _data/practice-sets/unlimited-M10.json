@@ -9,10 +9,10 @@
   "unitIds": [
     "M10"
   ],
-  "questionCount": 40,
-  "maxTwelfths": 480,
-  "recommendedMinutes": 80,
-  "authoringNote": "Procedurally generated, 100% originally authored, SymPy-verified (40 questions).",
+  "questionCount": 140,
+  "maxTwelfths": 1680,
+  "recommendedMinutes": 280,
+  "authoringNote": "Procedurally generated, 100% originally authored, SymPy-verified (140 questions).",
   "questions": [
     {
       "id": "unlim-M10-q001",
@@ -203,290 +203,8 @@
       ]
     },
     {
-      "id": "unlim-M10-q005",
-      "qNumber": 5,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M10",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "If $\\dfrac{dy}{dx}=k$ with $y(0)=y_0$, and $k=2$, $x_0=2$, $y_0=2$, then $y(x_0)$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$6$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$7$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$4$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$-2$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "A"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator ode_constant_slope (seed=24400)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "ode",
-        "first-order"
-      ]
-    },
-    {
-      "id": "unlim-M10-q006",
-      "qNumber": 6,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M10",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "If $\\dfrac{dy}{dx}=k$ with $y(0)=y_0$, and $k=3$, $x_0=1$, $y_0=1$, then $y(x_0)$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$-2$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$4$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$5$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$3$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "B"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator ode_constant_slope (seed=24500)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "ode",
-        "first-order"
-      ]
-    },
-    {
-      "id": "unlim-M10-q007",
-      "qNumber": 7,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M10",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "If $\\dfrac{dy}{dx}=k$ with $y(0)=y_0$, and $k=2$, $x_0=1$, $y_0=2$, then $y(x_0)$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$0$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$2$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$4$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$5$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "C"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator ode_constant_slope (seed=24600)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "ode",
-        "first-order"
-      ]
-    },
-    {
-      "id": "unlim-M10-q008",
-      "qNumber": 8,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M10",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "If $\\dfrac{dy}{dx}=k$ with $y(0)=y_0$, and $k=4$, $x_0=2$, $y_0=3$, then $y(x_0)$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$-5$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$12$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$11$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$8$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "C"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator ode_constant_slope (seed=24700)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "ode",
-        "first-order"
-      ]
-    },
-    {
-      "id": "unlim-M10-q009",
-      "qNumber": 9,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M10",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "If $\\dfrac{dy}{dx}=k$ with $y(0)=y_0$, and $k=2$, $x_0=2$, $y_0=1$, then $y(x_0)$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$4$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$5$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$-3$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$6$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "B"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator ode_constant_slope (seed=24801)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "ode",
-        "first-order"
-      ]
-    },
-    {
-      "id": "unlim-M10-q010",
-      "qNumber": 10,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M10",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "If $\\dfrac{dy}{dx}=k$ with $y(0)=y_0$, and $k=2$, $x_0=1$, $y_0=1$, then $y(x_0)$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$2$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$-1$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$4$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$3$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "D"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator ode_constant_slope (seed=24903)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "ode",
-        "first-order"
-      ]
-    },
-    {
       "id": "unlim-M10-q011",
-      "qNumber": 11,
+      "qNumber": 5,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M10",
@@ -533,7 +251,7 @@
     },
     {
       "id": "unlim-M10-q012",
-      "qNumber": 12,
+      "qNumber": 6,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M10",
@@ -580,7 +298,7 @@
     },
     {
       "id": "unlim-M10-q013",
-      "qNumber": 13,
+      "qNumber": 7,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M10",
@@ -627,7 +345,7 @@
     },
     {
       "id": "unlim-M10-q014",
-      "qNumber": 14,
+      "qNumber": 8,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M10",
@@ -673,290 +391,8 @@
       ]
     },
     {
-      "id": "unlim-M10-q015",
-      "qNumber": 15,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M10",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "If $\\dfrac{dy}{dx}=ax+b$ with $y(0)=y_0$, and $a=2$, $b=1$, $x_0=1$, $y_0=2$, then $y(x_0)$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$4$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$6$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$5$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$3$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "A"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator ode_linear_forcing (seed=25400)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "ode",
-        "first-order"
-      ]
-    },
-    {
-      "id": "unlim-M10-q016",
-      "qNumber": 16,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M10",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "If $\\dfrac{dy}{dx}=ax+b$ with $y(0)=y_0$, and $a=3$, $b=2$, $x_0=1$, $y_0=2$, then $y(x_0)$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$4$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$\\frac{13}{2}$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$7$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$\\frac{11}{2}$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "D"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator ode_linear_forcing (seed=25500)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "ode",
-        "first-order"
-      ]
-    },
-    {
-      "id": "unlim-M10-q017",
-      "qNumber": 17,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M10",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "If $\\dfrac{dy}{dx}=ax+b$ with $y(0)=y_0$, and $a=2$, $b=1$, $x_0=1$, $y_0=1$, then $y(x_0)$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$3$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$5$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$2$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$4$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "A"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator ode_linear_forcing (seed=25600)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "ode",
-        "first-order"
-      ]
-    },
-    {
-      "id": "unlim-M10-q018",
-      "qNumber": 18,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M10",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "If $\\dfrac{dy}{dx}=ax+b$ with $y(0)=y_0$, and $a=2$, $b=1$, $x_0=2$, $y_0=2$, then $y(x_0)$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$8$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$9$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$4$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$12$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "A"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator ode_linear_forcing (seed=25700)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "ode",
-        "first-order"
-      ]
-    },
-    {
-      "id": "unlim-M10-q019",
-      "qNumber": 19,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M10",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "If $\\dfrac{dy}{dx}=ax+b$ with $y(0)=y_0$, and $a=2$, $b=2$, $x_0=2$, $y_0=2$, then $y(x_0)$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$10$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$14$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$11$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$6$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "A"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator ode_linear_forcing (seed=25801)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "ode",
-        "first-order"
-      ]
-    },
-    {
-      "id": "unlim-M10-q020",
-      "qNumber": 20,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M10",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "If $\\dfrac{dy}{dx}=ax+b$ with $y(0)=y_0$, and $a=3$, $b=1$, $x_0=1$, $y_0=2$, then $y(x_0)$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$\\frac{11}{2}$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$6$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$\\frac{9}{2}$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$3$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "C"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator ode_linear_forcing (seed=25900)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "ode",
-        "first-order"
-      ]
-    },
-    {
       "id": "unlim-M10-q021",
-      "qNumber": 21,
+      "qNumber": 9,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M10",
@@ -1003,7 +439,7 @@
     },
     {
       "id": "unlim-M10-q022",
-      "qNumber": 22,
+      "qNumber": 10,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M10",
@@ -1050,7 +486,7 @@
     },
     {
       "id": "unlim-M10-q023",
-      "qNumber": 23,
+      "qNumber": 11,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M10",
@@ -1097,7 +533,7 @@
     },
     {
       "id": "unlim-M10-q024",
-      "qNumber": 24,
+      "qNumber": 12,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M10",
@@ -1143,290 +579,8 @@
       ]
     },
     {
-      "id": "unlim-M10-q025",
-      "qNumber": 25,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M10",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "If $\\dfrac{dy}{dx}=a x^2$ with $y(0)=y_0$, and $a=2$, $x_0=1$, $y_0=2$, then $y(x_0)$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$\\frac{8}{3}$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$\\frac{11}{3}$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$\\frac{14}{3}$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$\\frac{5}{3}$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "A"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator ode_cubic_forcing (seed=26400)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "ode",
-        "first-order"
-      ]
-    },
-    {
-      "id": "unlim-M10-q026",
-      "qNumber": 26,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M10",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "If $\\dfrac{dy}{dx}=a x^2$ with $y(0)=y_0$, and $a=1$, $x_0=3$, $y_0=2$, then $y(x_0)$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$12$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$11$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$29$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$5$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "B"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator ode_cubic_forcing (seed=26500)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "ode",
-        "first-order"
-      ]
-    },
-    {
-      "id": "unlim-M10-q027",
-      "qNumber": 27,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M10",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "If $\\dfrac{dy}{dx}=a x^2$ with $y(0)=y_0$, and $a=1$, $x_0=1$, $y_0=2$, then $y(x_0)$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$\\frac{13}{3}$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$\\frac{10}{3}$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$\\frac{4}{3}$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$\\frac{7}{3}$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "D"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator ode_cubic_forcing (seed=26600)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "ode",
-        "first-order"
-      ]
-    },
-    {
-      "id": "unlim-M10-q028",
-      "qNumber": 28,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M10",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "If $\\dfrac{dy}{dx}=a x^2$ with $y(0)=y_0$, and $a=3$, $x_0=1$, $y_0=1$, then $y(x_0)$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$4$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$3$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$1$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$2$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "D"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator ode_cubic_forcing (seed=26700)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "ode",
-        "first-order"
-      ]
-    },
-    {
-      "id": "unlim-M10-q029",
-      "qNumber": 29,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M10",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "If $\\dfrac{dy}{dx}=a x^2$ with $y(0)=y_0$, and $a=3$, $x_0=2$, $y_0=1$, then $y(x_0)$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$25$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$7$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$9$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$10$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "C"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator ode_cubic_forcing (seed=26801)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "ode",
-        "first-order"
-      ]
-    },
-    {
-      "id": "unlim-M10-q030",
-      "qNumber": 30,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M10",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "If $\\dfrac{dy}{dx}=a x^2$ with $y(0)=y_0$, and $a=1$, $x_0=3$, $y_0=1$, then $y(x_0)$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$10$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$11$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$28$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$4$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "A"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator ode_cubic_forcing (seed=26900)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "ode",
-        "first-order"
-      ]
-    },
-    {
       "id": "unlim-M10-q031",
-      "qNumber": 31,
+      "qNumber": 13,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M10",
@@ -1473,7 +627,7 @@
     },
     {
       "id": "unlim-M10-q032",
-      "qNumber": 32,
+      "qNumber": 14,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M10",
@@ -1520,7 +674,7 @@
     },
     {
       "id": "unlim-M10-q033",
-      "qNumber": 33,
+      "qNumber": 15,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M10",
@@ -1567,7 +721,7 @@
     },
     {
       "id": "unlim-M10-q034",
-      "qNumber": 34,
+      "qNumber": 16,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M10",
@@ -1613,109 +767,15 @@
       ]
     },
     {
-      "id": "unlim-M10-q035",
-      "qNumber": 35,
+      "id": "unlim-M10-q041",
+      "qNumber": 17,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M10",
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "If $\\dfrac{dy}{dx}=-a x$ with $y(0)=y_0$, and $a=2$, $x_0=1$, $y_0=5$, then $y(x_0)$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$5$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$4$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$6$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$3$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "B"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator ode_decay_poly (seed=27401)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "ode",
-        "first-order"
-      ]
-    },
-    {
-      "id": "unlim-M10-q036",
-      "qNumber": 36,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M10",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "If $\\dfrac{dy}{dx}=-a x$ with $y(0)=y_0$, and $a=2$, $x_0=1$, $y_0=4$, then $y(x_0)$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$5$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$3$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$4$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$2$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "B"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator ode_decay_poly (seed=27502)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "ode",
-        "first-order"
-      ]
-    },
-    {
-      "id": "unlim-M10-q037",
-      "qNumber": 37,
-      "sourceType": "unlimited-unit",
-      "subjectId": "MATH",
-      "unitId": "M10",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "If $\\dfrac{dy}{dx}=-a x$ with $y(0)=y_0$, and $a=3$, $x_0=2$, $y_0=6$, then $y(x_0)$ is",
+      "stemLatex": "The order of the differential equation $3\\dfrac{d^{2}y}{dx^{2}} + \\left(\\dfrac{dy}{dx}\\right)^{2} + 3y = 3$ is",
       "stemFigure": null,
       "options": [
         {
@@ -1730,12 +790,247 @@
         },
         {
           "id": "C",
-          "latex": "$-1$",
+          "latex": "$3$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$0$",
+          "latex": "$4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_order_degree_linear (seed=28000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "ode",
+        "order-degree"
+      ]
+    },
+    {
+      "id": "unlim-M10-q042",
+      "qNumber": 18,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The order of the differential equation $3\\dfrac{d^{2}y}{dx^{2}} + \\left(\\dfrac{dy}{dx}\\right)^{2} + 2y = 2$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_order_degree_linear (seed=28100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "ode",
+        "order-degree"
+      ]
+    },
+    {
+      "id": "unlim-M10-q043",
+      "qNumber": 19,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The order of the differential equation $3\\dfrac{d^{2}y}{dx^{2}} + \\left(\\dfrac{dy}{dx}\\right)^{2} + y = 3$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$1$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_order_degree_linear (seed=28200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "ode",
+        "order-degree"
+      ]
+    },
+    {
+      "id": "unlim-M10-q044",
+      "qNumber": 20,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The order of the differential equation $3\\dfrac{d^{2}y}{dx^{2}} + \\left(\\dfrac{dy}{dx}\\right)^{2} + 2y = 3$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$3$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_order_degree_linear (seed=28300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "ode",
+        "order-degree"
+      ]
+    },
+    {
+      "id": "unlim-M10-q045",
+      "qNumber": 21,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The degree of the differential equation $\\left(\\dfrac{d^{2}y}{dx^{2}}\\right)^{4} + 4\\left(\\dfrac{dy}{dx}\\right)^{3} + 3y = 0$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$5$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_order_degree_quadratic (seed=29000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "ode",
+        "order-degree"
+      ]
+    },
+    {
+      "id": "unlim-M10-q046",
+      "qNumber": 22,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The degree of the differential equation $\\left(\\dfrac{d^{2}y}{dx^{2}}\\right)^{4} + 4\\left(\\dfrac{dy}{dx}\\right)^{3} + 2y = 0$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$4$",
           "figure": null
         }
       ],
@@ -1745,16 +1040,730 @@
           "D"
         ],
         "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator ode_decay_poly (seed=27600)"
+        "sourceRef": "Unlimited generator ode_order_degree_quadratic (seed=29100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "ode",
+        "order-degree"
+      ]
+    },
+    {
+      "id": "unlim-M10-q047",
+      "qNumber": 23,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The degree of the differential equation $\\left(\\dfrac{d^{2}y}{dx^{2}}\\right)^{3} + 3\\left(\\dfrac{dy}{dx}\\right)^{2} + 2y = 0$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_order_degree_quadratic (seed=29200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "ode",
+        "order-degree"
+      ]
+    },
+    {
+      "id": "unlim-M10-q048",
+      "qNumber": 24,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The degree of the differential equation $\\left(\\dfrac{d^{2}y}{dx^{2}}\\right)^{2} + 2\\left(\\dfrac{dy}{dx}\\right)^{2} + 2y = 0$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$5$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_order_degree_quadratic (seed=29300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "ode",
+        "order-degree"
+      ]
+    },
+    {
+      "id": "unlim-M10-q049",
+      "qNumber": 25,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The degree of the differential equation $2\\left(\\dfrac{d^{2}y}{dx^{2}}\\right)^{2} = 3\\dfrac{dy}{dx} + 1y$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$1$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_order_degree_radical (seed=30000)"
       },
       "difficulty": "medium",
       "tags": [
         "ode",
-        "first-order"
+        "order-degree"
       ]
     },
     {
-      "id": "unlim-M10-q038",
+      "id": "unlim-M10-q050",
+      "qNumber": 26,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The degree of the differential equation $3\\left(\\dfrac{d^{2}y}{dx^{2}}\\right)^{3} = 3\\dfrac{dy}{dx} + 1y$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$3$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_order_degree_radical (seed=30100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "ode",
+        "order-degree"
+      ]
+    },
+    {
+      "id": "unlim-M10-q051",
+      "qNumber": 27,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The degree of the differential equation $3\\left(\\dfrac{d^{2}y}{dx^{2}}\\right)^{3} = 3\\dfrac{dy}{dx} + 3y$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$3$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_order_degree_radical (seed=30200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "ode",
+        "order-degree"
+      ]
+    },
+    {
+      "id": "unlim-M10-q052",
+      "qNumber": 28,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The degree of the differential equation $2\\left(\\dfrac{d^{2}y}{dx^{2}}\\right)^{2} = 3\\dfrac{dy}{dx} + 3y$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$3$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_order_degree_radical (seed=30300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "ode",
+        "order-degree"
+      ]
+    },
+    {
+      "id": "unlim-M10-q053",
+      "qNumber": 29,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $\\dfrac{dy}{dx} = 2e^{4y}$ and $y(0) = 0$, then $e^{-4y}$ at $x = 2$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$17$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-15$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-13$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-16$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_separable_exponential (seed=31000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "ode",
+        "variable-separable",
+        "exponential"
+      ]
+    },
+    {
+      "id": "unlim-M10-q054",
+      "qNumber": 30,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $\\dfrac{dy}{dx} = 3e^{4y}$ and $y(0) = 0$, then $e^{-4y}$ at $x = 1$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-12$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-11$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-9$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$13$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_separable_exponential (seed=31100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "ode",
+        "variable-separable",
+        "exponential"
+      ]
+    },
+    {
+      "id": "unlim-M10-q055",
+      "qNumber": 31,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $\\dfrac{dy}{dx} = 2e^{4y}$ and $y(0) = 0$, then $e^{-4y}$ at $x = 1$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-7$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$9$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-5$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-8$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_separable_exponential (seed=31201)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "ode",
+        "variable-separable",
+        "exponential"
+      ]
+    },
+    {
+      "id": "unlim-M10-q056",
+      "qNumber": 32,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $\\dfrac{dy}{dx} = 2e^{2y}$ and $y(0) = 0$, then $e^{-2y}$ at $x = 2$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-8$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-5$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$9$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-7$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_separable_exponential (seed=31301)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "ode",
+        "variable-separable",
+        "exponential"
+      ]
+    },
+    {
+      "id": "unlim-M10-q057",
+      "qNumber": 33,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If the solution of $2(1+x^{2})\\,dy = 4(1+y^{2})\\,dx$ passes through the origin, then $\\dfrac{dy}{dx}$ at the origin is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$2$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_separable_arctan (seed=32000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "ode",
+        "variable-separable",
+        "inverse-trig"
+      ]
+    },
+    {
+      "id": "unlim-M10-q058",
+      "qNumber": 34,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If the solution of $3(1+x^{2})\\,dy = 2(1+y^{2})\\,dx$ passes through the origin, then $\\dfrac{dy}{dx}$ at the origin is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{2}{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{3}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$- \\frac{2}{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_separable_arctan (seed=32100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "ode",
+        "variable-separable",
+        "inverse-trig"
+      ]
+    },
+    {
+      "id": "unlim-M10-q059",
+      "qNumber": 35,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If the solution of $3(1+x^{2})\\,dy = 4(1+y^{2})\\,dx$ passes through the origin, then $\\dfrac{dy}{dx}$ at the origin is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{3}{4}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{4}{3}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$12$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$- \\frac{4}{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_separable_arctan (seed=32200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "ode",
+        "variable-separable",
+        "inverse-trig"
+      ]
+    },
+    {
+      "id": "unlim-M10-q060",
+      "qNumber": 36,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If the solution of $(1+x^{2})\\,dy = 4(1+y^{2})\\,dx$ passes through the origin, then $\\dfrac{dy}{dx}$ at the origin is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$7$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_separable_arctan (seed=32300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "ode",
+        "variable-separable",
+        "inverse-trig"
+      ]
+    },
+    {
+      "id": "unlim-M10-q061",
+      "qNumber": 37,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $\\dfrac{dy}{dx} = y$ and $y(0) = 5$, then $y(1)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{5}{e}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$5 \\cdot e$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_separable_logistic (seed=33000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "ode",
+        "variable-separable",
+        "growth"
+      ]
+    },
+    {
+      "id": "unlim-M10-q062",
       "qNumber": 38,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
@@ -1762,22 +1771,310 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "If $\\dfrac{dy}{dx}=-a x$ with $y(0)=y_0$, and $a=3$, $x_0=1$, $y_0=5$, then $y(x_0)$ is",
+      "stemLatex": "If $\\dfrac{dy}{dx} = y$ and $y(0) = 2$, then $y(2)$ is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$\\frac{7}{2}$",
+          "latex": "$1 + 2 \\cdot e^{2}$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$\\frac{13}{2}$",
+          "latex": "$2 \\cdot e^{2}$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$\\frac{9}{2}$",
+          "latex": "$2 + 2 \\cdot e^{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-1 + 2 \\cdot e^{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_separable_logistic (seed=33100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "ode",
+        "variable-separable",
+        "growth"
+      ]
+    },
+    {
+      "id": "unlim-M10-q063",
+      "qNumber": 39,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $\\dfrac{dy}{dx} = 3y$ and $y(0) = 2$, then $y(2)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{2}{e^{6}}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2 \\cdot e^{6}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$12$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$8$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_separable_logistic (seed=33200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "ode",
+        "variable-separable",
+        "growth"
+      ]
+    },
+    {
+      "id": "unlim-M10-q064",
+      "qNumber": 40,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $\\dfrac{dy}{dx} = y$ and $y(0) = 4$, then $y(1)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$4 \\cdot e$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{4}{e}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$5$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_separable_logistic (seed=33300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "ode",
+        "variable-separable",
+        "growth"
+      ]
+    },
+    {
+      "id": "unlim-M10-q065",
+      "qNumber": 41,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If the general solution of the homogeneous equation $\\dfrac{dy}{dx} = \\dfrac{x + 4y}{4x - y}$ is written as $x^{2} + 8xy - y^{2} = C$, then $C$ for the solution through $(1, 1)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-8$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_homogeneous_classic (seed=34000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "ode",
+        "homogeneous",
+        "substitution-y-vx"
+      ]
+    },
+    {
+      "id": "unlim-M10-q066",
+      "qNumber": 42,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If the general solution of the homogeneous equation $\\dfrac{dy}{dx} = \\dfrac{x + 3y}{3x - y}$ is written as $x^{2} + 6xy - y^{2} = C$, then $C$ for the solution through $(1, 1)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-6$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$6$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_homogeneous_classic (seed=34100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "ode",
+        "homogeneous",
+        "substitution-y-vx"
+      ]
+    },
+    {
+      "id": "unlim-M10-q067",
+      "qNumber": 43,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If the general solution of the homogeneous equation $\\dfrac{dy}{dx} = \\dfrac{x + 1y}{x - y}$ is written as $x^{2} + 2xy - y^{2} = C$, then $C$ for the solution through $(1, 1)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-2$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$0$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_homogeneous_classic (seed=34203)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "ode",
+        "homogeneous",
+        "substitution-y-vx"
+      ]
+    },
+    {
+      "id": "unlim-M10-q068",
+      "qNumber": 44,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If the general solution of the homogeneous equation $\\dfrac{dy}{dx} = \\dfrac{x + 2y}{2x - y}$ is written as $x^{2} + 4xy - y^{2} = C$, then $C$ for the solution through $(1, 1)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-4$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$6$",
           "figure": null
         },
         {
@@ -1792,29 +2089,30 @@
           "A"
         ],
         "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator ode_decay_poly (seed=27702)"
+        "sourceRef": "Unlimited generator ode_homogeneous_classic (seed=34304)"
       },
       "difficulty": "medium",
       "tags": [
         "ode",
-        "first-order"
+        "homogeneous",
+        "substitution-y-vx"
       ]
     },
     {
-      "id": "unlim-M10-q039",
-      "qNumber": 39,
+      "id": "unlim-M10-q069",
+      "qNumber": 45,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M10",
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "If $\\dfrac{dy}{dx}=-a x$ with $y(0)=y_0$, and $a=3$, $x_0=2$, $y_0=4$, then $y(x_0)$ is",
+      "stemLatex": "The function $y = \\dfrac{x}{\\log(c x^{3})}$ is the general solution of $\\dfrac{dy}{dx} = \\dfrac{y}{x} + \\phi\\!\\left(\\dfrac{x}{y}\\right)$. The value of $\\dfrac{dy}{dx}$ at the point $(1, 1)$ is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$0$",
+          "latex": "$2$",
           "figure": null
         },
         {
@@ -1829,6 +2127,294 @@
         },
         {
           "id": "D",
+          "latex": "$3$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_homogeneous_parameter (seed=35000)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "ode",
+        "homogeneous",
+        "inverse-problem"
+      ]
+    },
+    {
+      "id": "unlim-M10-q070",
+      "qNumber": 46,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The function $y = \\dfrac{x}{\\log(c x^{2})}$ is the general solution of $\\dfrac{dy}{dx} = \\dfrac{y}{x} + \\phi\\!\\left(\\dfrac{x}{y}\\right)$. The value of $\\dfrac{dy}{dx}$ at the point $(1, 1)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-1$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-2$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_homogeneous_parameter (seed=35100)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "ode",
+        "homogeneous",
+        "inverse-problem"
+      ]
+    },
+    {
+      "id": "unlim-M10-q071",
+      "qNumber": 47,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The function $y = \\dfrac{x}{\\log(c x^{5})}$ is the general solution of $\\dfrac{dy}{dx} = \\dfrac{y}{x} + \\phi\\!\\left(\\dfrac{x}{y}\\right)$. The value of $\\dfrac{dy}{dx}$ at the point $(1, 1)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-5$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-4$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$5$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_homogeneous_parameter (seed=35200)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "ode",
+        "homogeneous",
+        "inverse-problem"
+      ]
+    },
+    {
+      "id": "unlim-M10-q072",
+      "qNumber": 48,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The function $y = \\dfrac{x}{\\log(c x^{4})}$ is the general solution of $\\dfrac{dy}{dx} = \\dfrac{y}{x} + \\phi\\!\\left(\\dfrac{x}{y}\\right)$. The value of $\\dfrac{dy}{dx}$ at the point $(1, 1)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-3$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_homogeneous_parameter (seed=35300)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "ode",
+        "homogeneous",
+        "inverse-problem"
+      ]
+    },
+    {
+      "id": "unlim-M10-q073",
+      "qNumber": 49,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For the differential equation $\\dfrac{dy}{dx} = \\dfrac{y}{x} - 3\\cos^{2}\\!\\left(\\dfrac{y}{x}\\right)$, the slope of the solution curve through the point $(1, 0)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-3$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-2$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_homogeneous_tan_substitution (seed=36000)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "ode",
+        "homogeneous",
+        "substitution-y-vx"
+      ]
+    },
+    {
+      "id": "unlim-M10-q074",
+      "qNumber": 50,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For the differential equation $\\dfrac{dy}{dx} = \\dfrac{y}{x} - 5\\cos^{2}\\!\\left(\\dfrac{y}{x}\\right)$, the slope of the solution curve through the point $(1, 0)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-5$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-6$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$5$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_homogeneous_tan_substitution (seed=36101)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "ode",
+        "homogeneous",
+        "substitution-y-vx"
+      ]
+    },
+    {
+      "id": "unlim-M10-q075",
+      "qNumber": 51,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For the differential equation $\\dfrac{dy}{dx} = \\dfrac{y}{x} - 2\\cos^{2}\\!\\left(\\dfrac{y}{x}\\right)$, the slope of the solution curve through the point $(1, 0)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-3$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "D",
           "latex": "$-1$",
           "figure": null
         }
@@ -1839,24 +2425,120 @@
           "B"
         ],
         "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator ode_decay_poly (seed=27800)"
+        "sourceRef": "Unlimited generator ode_homogeneous_tan_substitution (seed=36200)"
       },
-      "difficulty": "medium",
+      "difficulty": "hard",
       "tags": [
         "ode",
-        "first-order"
+        "homogeneous",
+        "substitution-y-vx"
       ]
     },
     {
-      "id": "unlim-M10-q040",
-      "qNumber": 40,
+      "id": "unlim-M10-q076",
+      "qNumber": 52,
       "sourceType": "unlimited-unit",
       "subjectId": "MATH",
       "unitId": "M10",
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "If $\\dfrac{dy}{dx}=-a x$ with $y(0)=y_0$, and $a=2$, $x_0=1$, $y_0=6$, then $y(x_0)$ is",
+      "stemLatex": "For the differential equation $\\dfrac{dy}{dx} = \\dfrac{y}{x} - 1\\cos^{2}\\!\\left(\\dfrac{y}{x}\\right)$, the slope of the solution curve through the point $(1, 0)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$0$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-1$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-2$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$1$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_homogeneous_tan_substitution (seed=36300)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "ode",
+        "homogeneous",
+        "substitution-y-vx"
+      ]
+    },
+    {
+      "id": "unlim-M10-q077",
+      "qNumber": 53,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The differential equation $6xy\\,dx + \\left(3x^{2} + 6y + 1\\right)dy = 0$ is exact. If its solution is written as $F(x, y) = C'$, then the coefficient of $x^{2}y$ in $F$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$3$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_exact_polynomial (seed=37000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "ode",
+        "exact-equation"
+      ]
+    },
+    {
+      "id": "unlim-M10-q078",
+      "qNumber": 54,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The differential equation $8xy\\,dx + \\left(4x^{2} + 4y + 3\\right)dy = 0$ is exact. If its solution is written as $F(x, y) = C'$, then the coefficient of $x^{2}y$ in $F$ is",
       "stemFigure": null,
       "options": [
         {
@@ -1883,15 +2565,4137 @@
       "key": {
         "status": "active",
         "correct": [
-          "B"
+          "C"
         ],
         "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator ode_decay_poly (seed=27901)"
+        "sourceRef": "Unlimited generator ode_exact_polynomial (seed=37100)"
       },
       "difficulty": "medium",
       "tags": [
         "ode",
-        "first-order"
+        "exact-equation"
+      ]
+    },
+    {
+      "id": "unlim-M10-q079",
+      "qNumber": 55,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The differential equation $8xy\\,dx + \\left(4x^{2} + 4y + 2\\right)dy = 0$ is exact. If its solution is written as $F(x, y) = C'$, then the coefficient of $x^{2}y$ in $F$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$7$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_exact_polynomial (seed=37200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "ode",
+        "exact-equation"
+      ]
+    },
+    {
+      "id": "unlim-M10-q080",
+      "qNumber": 56,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The differential equation $8xy\\,dx + \\left(4x^{2} + 6y + 3\\right)dy = 0$ is exact. If its solution is written as $F(x, y) = C'$, then the coefficient of $x^{2}y$ in $F$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$7$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$12$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_exact_polynomial (seed=37300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "ode",
+        "exact-equation"
+      ]
+    },
+    {
+      "id": "unlim-M10-q081",
+      "qNumber": 57,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The solution of $y\\,dx - x\\,dy = 4y^{2}\\,dy$ is written as $\\dfrac{x}{y} + 4y = C$. Then $C$ for the solution through $(2, 1)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_exact_grouped (seed=38000)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "ode",
+        "exact-equation",
+        "grouping"
+      ]
+    },
+    {
+      "id": "unlim-M10-q082",
+      "qNumber": 58,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The solution of $y\\,dx - x\\,dy = 5y^{2}\\,dy$ is written as $\\dfrac{x}{y} + 5y = C$. Then $C$ for the solution through $(2, 1)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-3$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$7$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_exact_grouped (seed=38100)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "ode",
+        "exact-equation",
+        "grouping"
+      ]
+    },
+    {
+      "id": "unlim-M10-q083",
+      "qNumber": 59,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The solution of $y\\,dx - x\\,dy = 6y^{2}\\,dy$ is written as $\\dfrac{x}{y} + 6y = C$. Then $C$ for the solution through $(2, 1)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$12$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_exact_grouped (seed=38200)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "ode",
+        "exact-equation",
+        "grouping"
+      ]
+    },
+    {
+      "id": "unlim-M10-q084",
+      "qNumber": 60,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The solution of $y\\,dx - x\\,dy = 3y^{2}\\,dy$ is written as $\\dfrac{x}{y} + 3y = C$. Then $C$ for the solution through $(2, 1)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-1$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_exact_grouped (seed=38300)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "ode",
+        "exact-equation",
+        "grouping"
+      ]
+    },
+    {
+      "id": "unlim-M10-q085",
+      "qNumber": 61,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The differential equation $(y^{2} + 2x^{2}y)\\,dx + (2x^{3} - xy)\\,dy = 0$ has an integrating factor of the form $x^{p}y^{q}$. If that factor is evaluated at $(1, 1)$ and multiplied by the coefficient of $dx$, the product $\\mu M$ there is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_exact_integrating_factor (seed=39000)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "ode",
+        "exact-equation",
+        "integrating-factor"
+      ]
+    },
+    {
+      "id": "unlim-M10-q086",
+      "qNumber": 62,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The differential equation $(y^{2} + x^{2}y)\\,dx + (x^{3} - xy)\\,dy = 0$ has an integrating factor of the form $x^{p}y^{q}$. If that factor is evaluated at $(1, 1)$ and multiplied by the coefficient of $dx$, the product $\\mu M$ there is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_exact_integrating_factor (seed=39103)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "ode",
+        "exact-equation",
+        "integrating-factor"
+      ]
+    },
+    {
+      "id": "unlim-M10-q087",
+      "qNumber": 63,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The differential equation $(y^{2} + 3x^{2}y)\\,dx + (3x^{3} - xy)\\,dy = 0$ has an integrating factor of the form $x^{p}y^{q}$. If that factor is evaluated at $(1, 1)$ and multiplied by the coefficient of $dx$, the product $\\mu M$ there is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$6$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_exact_integrating_factor (seed=39200)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "ode",
+        "exact-equation",
+        "integrating-factor"
+      ]
+    },
+    {
+      "id": "unlim-M10-q088",
+      "qNumber": 64,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The differential equation $(y^{2} + 4x^{2}y)\\,dx + (4x^{3} - xy)\\,dy = 0$ has an integrating factor of the form $x^{p}y^{q}$. If that factor is evaluated at $(1, 1)$ and multiplied by the coefficient of $dx$, the product $\\mu M$ there is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$5$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_exact_integrating_factor (seed=39300)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "ode",
+        "exact-equation",
+        "integrating-factor"
+      ]
+    },
+    {
+      "id": "unlim-M10-q089",
+      "qNumber": 65,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The solution of the exact equation $2y\\,dy + 4x\\,dx = 0$ through the point $(2, 1)$ is written as $2y^{2} + 4x^{2} = C$. Then $C$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$18$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$21$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$19$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_exact_solution_curve (seed=40000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "ode",
+        "exact-equation",
+        "initial-value"
+      ]
+    },
+    {
+      "id": "unlim-M10-q090",
+      "qNumber": 66,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The solution of the exact equation $3y\\,dy + 3x\\,dx = 0$ through the point $(2, 1)$ is written as $3y^{2} + 3x^{2} = C$. Then $C$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$16$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$17$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$18$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$15$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_exact_solution_curve (seed=40100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "ode",
+        "exact-equation",
+        "initial-value"
+      ]
+    },
+    {
+      "id": "unlim-M10-q091",
+      "qNumber": 67,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The solution of the exact equation $3y\\,dy + 4x\\,dx = 0$ through the point $(2, 1)$ is written as $3y^{2} + 4x^{2} = C$. Then $C$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$7$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$19$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$16$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$14$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_exact_solution_curve (seed=40202)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "ode",
+        "exact-equation",
+        "initial-value"
+      ]
+    },
+    {
+      "id": "unlim-M10-q092",
+      "qNumber": 68,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The solution of the exact equation $2y\\,dy + 3x\\,dx = 0$ through the point $(2, 1)$ is written as $2y^{2} + 3x^{2} = C$. Then $C$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$11$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$14$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$5$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_exact_solution_curve (seed=40300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "ode",
+        "exact-equation",
+        "initial-value"
+      ]
+    },
+    {
+      "id": "unlim-M10-q093",
+      "qNumber": 69,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The integrating factor of $\\dfrac{dy}{dx} + \\dfrac{4}{x}y = 5x^{6}$, evaluated at $x = 2$, is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$16$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$19$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$17$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$18$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_integrating_factor_power (seed=41000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "ode",
+        "linear-ode",
+        "integrating-factor"
+      ]
+    },
+    {
+      "id": "unlim-M10-q094",
+      "qNumber": 70,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The integrating factor of $\\dfrac{dy}{dx} + \\dfrac{4}{x}y = 5x^{7}$, evaluated at $x = 2$, is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$16$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$19$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$18$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$17$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_integrating_factor_power (seed=41100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "ode",
+        "linear-ode",
+        "integrating-factor"
+      ]
+    },
+    {
+      "id": "unlim-M10-q095",
+      "qNumber": 71,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The integrating factor of $\\dfrac{dy}{dx} + \\dfrac{5}{x}y = 6x^{3}$, evaluated at $x = 2$, is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$32$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$64$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$25$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_integrating_factor_power (seed=41200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "ode",
+        "linear-ode",
+        "integrating-factor"
+      ]
+    },
+    {
+      "id": "unlim-M10-q096",
+      "qNumber": 72,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The integrating factor of $\\dfrac{dy}{dx} + \\dfrac{3}{x}y = 4x^{6}$, evaluated at $x = 2$, is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$64$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$16$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$9$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_integrating_factor_power (seed=41300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "ode",
+        "linear-ode",
+        "integrating-factor"
+      ]
+    },
+    {
+      "id": "unlim-M10-q097",
+      "qNumber": 73,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The curve passing through $(\\pi, 1)$ with slope $\\dfrac{\\sin x}{x^{5}} - \\dfrac{5y}{x}$ satisfies $x^{5}y + \\cos x = C$. Then $C$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\pi^{5}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\pi^{6}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$1 + \\pi^{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-1 + \\pi^{5}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_linear_sin_coefficient (seed=42000)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "ode",
+        "linear-ode",
+        "initial-value"
+      ]
+    },
+    {
+      "id": "unlim-M10-q098",
+      "qNumber": 74,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The curve passing through $(\\pi, 1)$ with slope $\\dfrac{\\sin x}{x^{4}} - \\dfrac{4y}{x}$ satisfies $x^{4}y + \\cos x = C$. Then $C$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\pi^{4}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\pi^{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-1 + \\pi^{4}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$1 + \\pi^{4}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_linear_sin_coefficient (seed=42100)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "ode",
+        "linear-ode",
+        "initial-value"
+      ]
+    },
+    {
+      "id": "unlim-M10-q099",
+      "qNumber": 75,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The curve passing through $(\\pi, 1)$ with slope $\\dfrac{\\sin x}{x^{3}} - \\dfrac{3y}{x}$ satisfies $x^{3}y + \\cos x = C$. Then $C$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1 + \\pi^{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-1 + \\pi^{3}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\pi^{4}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\pi^{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_linear_sin_coefficient (seed=42200)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "ode",
+        "linear-ode",
+        "initial-value"
+      ]
+    },
+    {
+      "id": "unlim-M10-q100",
+      "qNumber": 76,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The curve passing through $(\\pi, 1)$ with slope $\\dfrac{\\sin x}{x^{2}} - \\dfrac{2y}{x}$ satisfies $x^{2}y + \\cos x = C$. Then $C$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\pi^{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\pi^{3}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$1 + \\pi^{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-1 + \\pi^{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_linear_sin_coefficient (seed=42301)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "ode",
+        "linear-ode",
+        "initial-value"
+      ]
+    },
+    {
+      "id": "unlim-M10-q101",
+      "qNumber": 77,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $y(0) = 0$ and $\\cos x\\,\\dfrac{dy}{dx} + y\\sin x = 2$, then $y\\!\\left(\\dfrac{\\pi}{4}\\right)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$2 \\cdot \\sqrt{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\sqrt{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_linear_sec_tan (seed=43000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "ode",
+        "linear-ode",
+        "integrating-factor"
+      ]
+    },
+    {
+      "id": "unlim-M10-q102",
+      "qNumber": 78,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $y(0) = 0$ and $\\cos x\\,\\dfrac{dy}{dx} + y\\sin x = 3$, then $y\\!\\left(\\dfrac{\\pi}{4}\\right)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{3 \\cdot \\sqrt{2}}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{3}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$3 \\cdot \\sqrt{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_linear_sec_tan (seed=43100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "ode",
+        "linear-ode",
+        "integrating-factor"
+      ]
+    },
+    {
+      "id": "unlim-M10-q103",
+      "qNumber": 79,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $y(0) = 0$ and $\\cos x\\,\\dfrac{dy}{dx} + y\\sin x = 5$, then $y\\!\\left(\\dfrac{\\pi}{4}\\right)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{5}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$5 \\cdot \\sqrt{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{5 \\cdot \\sqrt{2}}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_linear_sec_tan (seed=43200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "ode",
+        "linear-ode",
+        "integrating-factor"
+      ]
+    },
+    {
+      "id": "unlim-M10-q104",
+      "qNumber": 80,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $y(0) = 0$ and $\\cos x\\,\\dfrac{dy}{dx} + y\\sin x = 4$, then $y\\!\\left(\\dfrac{\\pi}{4}\\right)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$2 \\cdot \\sqrt{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$4 \\cdot \\sqrt{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_linear_sec_tan (seed=43306)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "ode",
+        "linear-ode",
+        "integrating-factor"
+      ]
+    },
+    {
+      "id": "unlim-M10-q105",
+      "qNumber": 81,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The solution of $x\\dfrac{dy}{dx} - y = 5x^{2}\\cot x$ satisfies $\\dfrac{y}{x} = 5\\ln(\\sin x) + C$. The derivative $\\dfrac{d}{dx}\\!\\left(\\dfrac{y}{x}\\right)$ at $x = \\dfrac{\\pi}{4}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-5$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$5$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_linear_reciprocal (seed=44000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "ode",
+        "linear-ode",
+        "integrating-factor"
+      ]
+    },
+    {
+      "id": "unlim-M10-q106",
+      "qNumber": 82,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The solution of $x\\dfrac{dy}{dx} - y = 4x^{2}\\cot x$ satisfies $\\dfrac{y}{x} = 4\\ln(\\sin x) + C$. The derivative $\\dfrac{d}{dx}\\!\\left(\\dfrac{y}{x}\\right)$ at $x = \\dfrac{\\pi}{4}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-4$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_linear_reciprocal (seed=44100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "ode",
+        "linear-ode",
+        "integrating-factor"
+      ]
+    },
+    {
+      "id": "unlim-M10-q107",
+      "qNumber": 83,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The solution of $x\\dfrac{dy}{dx} - y = 2x^{2}\\cot x$ satisfies $\\dfrac{y}{x} = 2\\ln(\\sin x) + C$. The derivative $\\dfrac{d}{dx}\\!\\left(\\dfrac{y}{x}\\right)$ at $x = \\dfrac{\\pi}{4}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-2$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_linear_reciprocal (seed=44200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "ode",
+        "linear-ode",
+        "integrating-factor"
+      ]
+    },
+    {
+      "id": "unlim-M10-q108",
+      "qNumber": 84,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The solution of $x\\dfrac{dy}{dx} - y = 3x^{2}\\cot x$ satisfies $\\dfrac{y}{x} = 3\\ln(\\sin x) + C$. The derivative $\\dfrac{d}{dx}\\!\\left(\\dfrac{y}{x}\\right)$ at $x = \\dfrac{\\pi}{4}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-3$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$3$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_linear_reciprocal (seed=44313)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "ode",
+        "linear-ode",
+        "integrating-factor"
+      ]
+    },
+    {
+      "id": "unlim-M10-q109",
+      "qNumber": 85,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $y(0) = 1$ and $\\dfrac{dy}{dx} + 3xy = x$, then $y(1)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{3} - \\frac{2}{3 \\cdot e^{\\frac{3}{2}}}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{3}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{3} + \\frac{2 \\cdot e^{\\frac{3}{2}}}{3}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{2}{3 \\cdot e^{\\frac{3}{2}}} + \\frac{1}{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_linear_initial_value (seed=45000)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "ode",
+        "linear-ode",
+        "initial-value"
+      ]
+    },
+    {
+      "id": "unlim-M10-q110",
+      "qNumber": 86,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $y(0) = 1$ and $\\dfrac{dy}{dx} + 4xy = x$, then $y(2)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{-3 + e^{8}}{4 \\cdot e^{8}}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{3 + e^{8}}{4 \\cdot e^{8}}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{4} + \\frac{3 \\cdot e^{8}}{4}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{4}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_linear_initial_value (seed=45101)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "ode",
+        "linear-ode",
+        "initial-value"
+      ]
+    },
+    {
+      "id": "unlim-M10-q111",
+      "qNumber": 87,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $y(0) = 1$ and $\\dfrac{dy}{dx} + 2xy = x$, then $y(1)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{2} + \\frac{e}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$- \\frac{1 - e}{2 \\cdot e}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1 + e}{2 \\cdot e}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_linear_initial_value (seed=45200)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "ode",
+        "linear-ode",
+        "initial-value"
+      ]
+    },
+    {
+      "id": "unlim-M10-q112",
+      "qNumber": 88,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $y(0) = 1$ and $\\dfrac{dy}{dx} + 3xy = x$, then $y(2)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{2 + e^{6}}{3 \\cdot e^{6}}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{3} + \\frac{2 \\cdot e^{6}}{3}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{-2 + e^{6}}{3 \\cdot e^{6}}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_linear_initial_value (seed=45301)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "ode",
+        "linear-ode",
+        "initial-value"
+      ]
+    },
+    {
+      "id": "unlim-M10-q113",
+      "qNumber": 89,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $\\sec x\\,\\dfrac{dy}{dx} - 3y = 3 + 2\\sin x$ with $y(0) = 0$, then $y\\!\\left(\\dfrac{\\pi}{6}\\right)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$- \\frac{11}{9} - \\frac{\\sqrt{2}}{3} + \\frac{11 \\cdot e^{\\frac{3 \\cdot \\sqrt{2}}{2}}}{9}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{14}{9} - \\frac{11 \\cdot e^{\\frac{3}{2}}}{9}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$- \\frac{14}{9} + \\frac{11 \\cdot e^{\\frac{3}{2}}}{9}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$- \\frac{11}{9} - \\frac{\\sqrt{3}}{3} + \\frac{11 \\cdot e^{\\frac{3 \\cdot \\sqrt{3}}{2}}}{9}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_linear_substitution_trig (seed=46000)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "ode",
+        "linear-ode",
+        "substitution"
+      ]
+    },
+    {
+      "id": "unlim-M10-q114",
+      "qNumber": 90,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $\\sec x\\,\\dfrac{dy}{dx} - 2y = 2 + \\sin x$ with $y(0) = 0$, then $y\\!\\left(\\dfrac{\\pi}{6}\\right)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$- \\frac{5}{4} - \\frac{\\sqrt{3}}{4} + \\frac{5 \\cdot e^{\\sqrt{3}}}{4}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$- \\frac{3}{2} + \\frac{5 \\cdot e}{4}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{3}{2} - \\frac{5 \\cdot e}{4}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$- \\frac{5}{4} - \\frac{\\sqrt{2}}{4} + \\frac{5 \\cdot e^{\\sqrt{2}}}{4}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_linear_substitution_trig (seed=46100)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "ode",
+        "linear-ode",
+        "substitution"
+      ]
+    },
+    {
+      "id": "unlim-M10-q115",
+      "qNumber": 91,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $\\sec x\\,\\dfrac{dy}{dx} - 3y = 3 + \\sin x$ with $y(0) = 0$, then $y\\!\\left(\\dfrac{\\pi}{6}\\right)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$- \\frac{10}{9} - \\frac{\\sqrt{2}}{6} + \\frac{10 \\cdot e^{\\frac{3 \\cdot \\sqrt{2}}{2}}}{9}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$- \\frac{23}{18} + \\frac{10 \\cdot e^{\\frac{3}{2}}}{9}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$- \\frac{10}{9} - \\frac{\\sqrt{3}}{6} + \\frac{10 \\cdot e^{\\frac{3 \\cdot \\sqrt{3}}{2}}}{9}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{23}{18} - \\frac{10 \\cdot e^{\\frac{3}{2}}}{9}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_linear_substitution_trig (seed=46202)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "ode",
+        "linear-ode",
+        "substitution"
+      ]
+    },
+    {
+      "id": "unlim-M10-q116",
+      "qNumber": 92,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $\\sec x\\,\\dfrac{dy}{dx} - 2y = 2 + 2\\sin x$ with $y(0) = 0$, then $y\\!\\left(\\dfrac{\\pi}{6}\\right)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$2 - \\frac{3 \\cdot e}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-2 + \\frac{3 \\cdot e}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$- \\frac{3}{2} - \\frac{\\sqrt{3}}{2} + \\frac{3 \\cdot e^{\\sqrt{3}}}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$- \\frac{3}{2} - \\frac{\\sqrt{2}}{2} + \\frac{3 \\cdot e^{\\sqrt{2}}}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_linear_substitution_trig (seed=46300)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "ode",
+        "linear-ode",
+        "substitution"
+      ]
+    },
+    {
+      "id": "unlim-M10-q117",
+      "qNumber": 93,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $y(0) = 1$ and $(1+x^{2})\\dfrac{dy}{dx} + 2y = 10\\tan^{-1}x$, then $y(1)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$- \\frac{5}{2} + \\frac{7}{2 \\cdot e^{2 \\cdot \\operatorname{atan}{\\left(\\frac{1}{2} \\right)}}} + 5 \\cdot \\operatorname{atan}{\\left(\\frac{1}{2} \\right)}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$- \\frac{5}{2} + \\frac{7}{2 \\cdot e^{2 \\cdot \\operatorname{atan}{\\left(2 \\right)}}} + 5 \\cdot \\operatorname{atan}{\\left(2 \\right)}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$- \\frac{5}{2} + \\frac{7}{2 \\cdot e^{\\frac{\\pi}{2}}} + \\frac{5 \\cdot \\pi}{4}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_linear_multiply_arctan (seed=47000)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "ode",
+        "linear-ode",
+        "inverse-trig"
+      ]
+    },
+    {
+      "id": "unlim-M10-q118",
+      "qNumber": 94,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $y(0) = 1$ and $(1+x^{2})\\dfrac{dy}{dx} + 5y = 25\\tan^{-1}x$, then $y(1)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-1 + \\frac{2}{e^{5 \\cdot \\operatorname{atan}{\\left(\\frac{1}{2} \\right)}}} + 5 \\cdot \\operatorname{atan}{\\left(\\frac{1}{2} \\right)}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-1 + \\frac{2}{e^{5 \\cdot \\operatorname{atan}{\\left(2 \\right)}}} + 5 \\cdot \\operatorname{atan}{\\left(2 \\right)}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-1 + \\frac{2}{e^{\\frac{5 \\cdot \\pi}{4}}} + \\frac{5 \\cdot \\pi}{4}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$1$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_linear_multiply_arctan (seed=47100)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "ode",
+        "linear-ode",
+        "inverse-trig"
+      ]
+    },
+    {
+      "id": "unlim-M10-q119",
+      "qNumber": 95,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $y(0) = 1$ and $(1+x^{2})\\dfrac{dy}{dx} + y = 5\\tan^{-1}x$, then $y(1)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-5 + 5 \\cdot \\operatorname{atan}{\\left(\\frac{1}{2} \\right)} + \\frac{6}{e^{\\operatorname{atan}{\\left(\\frac{1}{2} \\right)}}}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-5 + \\frac{6}{e^{\\frac{\\pi}{4}}} + \\frac{5 \\cdot \\pi}{4}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-5 + \\frac{6}{e^{\\operatorname{atan}{\\left(2 \\right)}}} + 5 \\cdot \\operatorname{atan}{\\left(2 \\right)}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_linear_multiply_arctan (seed=47203)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "ode",
+        "linear-ode",
+        "inverse-trig"
+      ]
+    },
+    {
+      "id": "unlim-M10-q120",
+      "qNumber": 96,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "If $y(0) = 1$ and $(1+x^{2})\\dfrac{dy}{dx} + 4y = 20\\tan^{-1}x$, then $y(1)$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$- \\frac{5}{4} + \\frac{9}{4 \\cdot e^{4 \\cdot \\operatorname{atan}{\\left(2 \\right)}}} + 5 \\cdot \\operatorname{atan}{\\left(2 \\right)}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{9 + 5 \\cdot \\left(-1 + \\pi\\right) \\cdot e^{\\pi}}{4 \\cdot e^{\\pi}}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$- \\frac{5}{4} + \\frac{9}{4 \\cdot e^{4 \\cdot \\operatorname{atan}{\\left(\\frac{1}{2} \\right)}}} + 5 \\cdot \\operatorname{atan}{\\left(\\frac{1}{2} \\right)}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_linear_multiply_arctan (seed=47300)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "ode",
+        "linear-ode",
+        "inverse-trig"
+      ]
+    },
+    {
+      "id": "unlim-M10-q121",
+      "qNumber": 97,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The differential equation $\\left(\\dfrac{dy}{dx}\\right)^{2} - 2\\left(e^{x} + e^{-x}\\right)\\dfrac{dy}{dx} + 4 = 0$ is satisfied at $x = 0$ by the slope",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_higher_degree_solvable_p (seed=48000)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "ode",
+        "higher-degree",
+        "factorisation"
+      ]
+    },
+    {
+      "id": "unlim-M10-q122",
+      "qNumber": 98,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The differential equation $\\left(\\dfrac{dy}{dx}\\right)^{2} - 3\\left(e^{x} + e^{-x}\\right)\\dfrac{dy}{dx} + 9 = 0$ is satisfied at $x = 0$ by the slope",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$9$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-3$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_higher_degree_solvable_p (seed=48101)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "ode",
+        "higher-degree",
+        "factorisation"
+      ]
+    },
+    {
+      "id": "unlim-M10-q123",
+      "qNumber": 99,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The differential equation $\\left(\\dfrac{dy}{dx}\\right)^{2} - 4\\left(e^{x} + e^{-x}\\right)\\dfrac{dy}{dx} + 16 = 0$ is satisfied at $x = 0$ by the slope",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$16$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$8$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_higher_degree_solvable_p (seed=48200)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "ode",
+        "higher-degree",
+        "factorisation"
+      ]
+    },
+    {
+      "id": "unlim-M10-q124",
+      "qNumber": 100,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The differential equation $\\left(\\dfrac{dy}{dx}\\right)^{2} - 5\\left(e^{x} + e^{-x}\\right)\\dfrac{dy}{dx} + 25 = 0$ is satisfied at $x = 0$ by the slope",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$25$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-5$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$5$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_higher_degree_solvable_p (seed=48301)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "ode",
+        "higher-degree",
+        "factorisation"
+      ]
+    },
+    {
+      "id": "unlim-M10-q125",
+      "qNumber": 101,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The singular solution of the Clairaut equation $y = x\\dfrac{dy}{dx} + \\left(\\dfrac{dy}{dx}\\right)^{2}$ is the parabola $x^{2} + 4y = 0$. Its ordinate at $x = 1$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-1$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{4}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$- \\frac{1}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$- \\frac{1}{4}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_clairaut (seed=49000)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "ode",
+        "clairaut",
+        "higher-degree"
+      ]
+    },
+    {
+      "id": "unlim-M10-q126",
+      "qNumber": 102,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The singular solution of the Clairaut equation $y = x\\dfrac{dy}{dx} + 5\\left(\\dfrac{dy}{dx}\\right)^{2}$ is the parabola $x^{2} + 20y = 0$. Its ordinate at $x = 1$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{20}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$- \\frac{1}{20}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$- \\frac{1}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$- \\frac{1}{10}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_clairaut (seed=49100)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "ode",
+        "clairaut",
+        "higher-degree"
+      ]
+    },
+    {
+      "id": "unlim-M10-q127",
+      "qNumber": 103,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The singular solution of the Clairaut equation $y = x\\dfrac{dy}{dx} + 3\\left(\\dfrac{dy}{dx}\\right)^{2}$ is the parabola $x^{2} + 12y = 0$. Its ordinate at $x = 1$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$- \\frac{1}{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$- \\frac{1}{6}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{12}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$- \\frac{1}{12}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_clairaut (seed=49203)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "ode",
+        "clairaut",
+        "higher-degree"
+      ]
+    },
+    {
+      "id": "unlim-M10-q128",
+      "qNumber": 104,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The singular solution of the Clairaut equation $y = x\\dfrac{dy}{dx} + 4\\left(\\dfrac{dy}{dx}\\right)^{2}$ is the parabola $x^{2} + 16y = 0$. Its ordinate at $x = 1$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{16}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$- \\frac{1}{8}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$- \\frac{1}{4}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$- \\frac{1}{16}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_clairaut (seed=49300)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "ode",
+        "clairaut",
+        "higher-degree"
+      ]
+    },
+    {
+      "id": "unlim-M10-q129",
+      "qNumber": 105,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The differential equation $\\left(\\dfrac{dy}{dx}\\right)^{2} - 8\\dfrac{dy}{dx} + 15 = 0$ has two families of straight-line solutions. The larger of the two slopes is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$15$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$3$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_higher_degree_quadratic_p (seed=50000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "ode",
+        "higher-degree",
+        "factorisation"
+      ]
+    },
+    {
+      "id": "unlim-M10-q130",
+      "qNumber": 106,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The differential equation $\\left(\\dfrac{dy}{dx}\\right)^{2} - 11\\dfrac{dy}{dx} + 28 = 0$ has two families of straight-line solutions. The larger of the two slopes is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$28$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$11$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$7$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_higher_degree_quadratic_p (seed=50100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "ode",
+        "higher-degree",
+        "factorisation"
+      ]
+    },
+    {
+      "id": "unlim-M10-q131",
+      "qNumber": 107,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The differential equation $\\left(\\dfrac{dy}{dx}\\right)^{2} - 7\\dfrac{dy}{dx} + 10 = 0$ has two families of straight-line solutions. The larger of the two slopes is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$7$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$10$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_higher_degree_quadratic_p (seed=50200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "ode",
+        "higher-degree",
+        "factorisation"
+      ]
+    },
+    {
+      "id": "unlim-M10-q132",
+      "qNumber": 108,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The differential equation $\\left(\\dfrac{dy}{dx}\\right)^{2} - 10\\dfrac{dy}{dx} + 21 = 0$ has two families of straight-line solutions. The larger of the two slopes is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$7$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$21$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$10$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_higher_degree_quadratic_p (seed=50300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "ode",
+        "higher-degree",
+        "factorisation"
+      ]
+    },
+    {
+      "id": "unlim-M10-q133",
+      "qNumber": 109,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The orthogonal trajectories of the family of straight lines $y = 2cx$, with $c$ arbitrary, are circles $x^{2} + y^{2} = C$. For the trajectory through $(3, 4)$ the value of $C$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$50$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$25$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$12$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$7$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_orthogonal_family (seed=51000)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "ode",
+        "orthogonal-trajectories"
+      ]
+    },
+    {
+      "id": "unlim-M10-q134",
+      "qNumber": 110,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The orthogonal trajectories of the family of straight lines $y = 5cx$, with $c$ arbitrary, are circles $x^{2} + y^{2} = C$. For the trajectory through $(3, 4)$ the value of $C$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$7$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$12$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$25$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$125$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_orthogonal_family (seed=51100)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "ode",
+        "orthogonal-trajectories"
+      ]
+    },
+    {
+      "id": "unlim-M10-q135",
+      "qNumber": 111,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The orthogonal trajectories of the family of straight lines $y = 3cx$, with $c$ arbitrary, are circles $x^{2} + y^{2} = C$. For the trajectory through $(3, 4)$ the value of $C$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$7$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$25$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$75$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$12$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_orthogonal_family (seed=51202)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "ode",
+        "orthogonal-trajectories"
+      ]
+    },
+    {
+      "id": "unlim-M10-q136",
+      "qNumber": 112,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The orthogonal trajectories of the family of straight lines $y = 4cx$, with $c$ arbitrary, are circles $x^{2} + y^{2} = C$. For the trajectory through $(3, 4)$ the value of $C$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$25$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$12$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$7$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$100$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_orthogonal_family (seed=51303)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "ode",
+        "orthogonal-trajectories"
+      ]
+    },
+    {
+      "id": "unlim-M10-q137",
+      "qNumber": 113,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The equation $\\left(D^{2} - 4D + 4\\right)y = 0$ has one repeated root. That repeated root is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_cf_repeated_root (seed=52000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "ode",
+        "second-order",
+        "complementary-function"
+      ]
+    },
+    {
+      "id": "unlim-M10-q138",
+      "qNumber": 114,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The equation $\\left(D^{2} - 2D + 1\\right)y = 0$ has one repeated root. That repeated root is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_cf_repeated_root (seed=52100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "ode",
+        "second-order",
+        "complementary-function"
+      ]
+    },
+    {
+      "id": "unlim-M10-q139",
+      "qNumber": 115,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The equation $\\left(D^{2} - 8D + 16\\right)y = 0$ has one repeated root. That repeated root is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-4$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$16$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_cf_repeated_root (seed=52200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "ode",
+        "second-order",
+        "complementary-function"
+      ]
+    },
+    {
+      "id": "unlim-M10-q140",
+      "qNumber": 116,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The equation $\\left(D^{2} - 10D + 25\\right)y = 0$ has one repeated root. That repeated root is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-5$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$25$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$5$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_cf_repeated_root (seed=52301)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "ode",
+        "second-order",
+        "complementary-function"
+      ]
+    },
+    {
+      "id": "unlim-M10-q141",
+      "qNumber": 117,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $\\left(D^{2} + 36\\right)y = 0$ the complementary function is $c_{1}\\cos(\\omega x) + c_{2}\\sin(\\omega x)$. The value of $\\omega$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$12$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$36$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_cf_complex_roots (seed=53000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "ode",
+        "second-order",
+        "complementary-function"
+      ]
+    },
+    {
+      "id": "unlim-M10-q142",
+      "qNumber": 118,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $\\left(D^{2} + 4\\right)y = 0$ the complementary function is $c_{1}\\cos(\\omega x) + c_{2}\\sin(\\omega x)$. The value of $\\omega$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$3$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_cf_complex_roots (seed=53100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "ode",
+        "second-order",
+        "complementary-function"
+      ]
+    },
+    {
+      "id": "unlim-M10-q143",
+      "qNumber": 119,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $\\left(D^{2} + 25\\right)y = 0$ the complementary function is $c_{1}\\cos(\\omega x) + c_{2}\\sin(\\omega x)$. The value of $\\omega$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$25$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_cf_complex_roots (seed=53202)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "ode",
+        "second-order",
+        "complementary-function"
+      ]
+    },
+    {
+      "id": "unlim-M10-q144",
+      "qNumber": 120,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $\\left(D^{2} + 9\\right)y = 0$ the complementary function is $c_{1}\\cos(\\omega x) + c_{2}\\sin(\\omega x)$. The value of $\\omega$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$9$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$3$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_cf_complex_roots (seed=53304)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "ode",
+        "second-order",
+        "complementary-function"
+      ]
+    },
+    {
+      "id": "unlim-M10-q145",
+      "qNumber": 121,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $\\left(D^{2} - 9\\right)y = e^{7x}$, the particular integral has the form $Ae^{7x}$. The value of $A$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{40}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{100}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$- \\frac{1}{40}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{16}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_pi_distinct_real (seed=54000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "ode",
+        "second-order",
+        "particular-integral"
+      ]
+    },
+    {
+      "id": "unlim-M10-q146",
+      "qNumber": 122,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $\\left(D^{2} - 4\\right)y = e^{5x}$, the particular integral has the form $Ae^{5x}$. The value of $A$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{21}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$- \\frac{1}{21}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{49}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{9}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_pi_distinct_real (seed=54100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "ode",
+        "second-order",
+        "particular-integral"
+      ]
+    },
+    {
+      "id": "unlim-M10-q147",
+      "qNumber": 123,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $\\left(D^{2} - 9\\right)y = e^{5x}$, the particular integral has the form $Ae^{5x}$. The value of $A$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{64}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{16}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$- \\frac{1}{16}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{4}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_pi_distinct_real (seed=54201)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "ode",
+        "second-order",
+        "particular-integral"
+      ]
+    },
+    {
+      "id": "unlim-M10-q148",
+      "qNumber": 124,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $\\left(D^{2} - D - 6\\right)y = e^{6x}$, the particular integral has the form $Ae^{6x}$. The value of $A$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{12}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$- \\frac{1}{24}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{24}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{72}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_pi_distinct_real (seed=54300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "ode",
+        "second-order",
+        "particular-integral"
+      ]
+    },
+    {
+      "id": "unlim-M10-q149",
+      "qNumber": 125,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $\\left(D^{2} - 9\\right)y = 2x$ the particular integral equals $Bx$. The value of $B$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{2}{9}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$- \\frac{2}{3}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$- \\frac{2}{9}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$6$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_pi_polynomial (seed=55000)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "ode",
+        "second-order",
+        "particular-integral"
+      ]
+    },
+    {
+      "id": "unlim-M10-q150",
+      "qNumber": 126,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $\\left(D^{2} - 4\\right)y = x$ the particular integral equals $Bx$. The value of $B$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{4}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$- \\frac{1}{4}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$- \\frac{1}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_pi_polynomial (seed=55101)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "ode",
+        "second-order",
+        "particular-integral"
+      ]
+    },
+    {
+      "id": "unlim-M10-q151",
+      "qNumber": 127,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $\\left(D^{2} - 9\\right)y = x$ the particular integral equals $Bx$. The value of $B$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$- \\frac{1}{9}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{9}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$- \\frac{1}{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_pi_polynomial (seed=55200)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "ode",
+        "second-order",
+        "particular-integral"
+      ]
+    },
+    {
+      "id": "unlim-M10-q152",
+      "qNumber": 128,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $\\left(D^{2} - 4\\right)y = 3x$ the particular integral equals $Bx$. The value of $B$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$- \\frac{3}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{3}{4}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$- \\frac{3}{4}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$6$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_pi_polynomial (seed=55300)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "ode",
+        "second-order",
+        "particular-integral"
+      ]
+    },
+    {
+      "id": "unlim-M10-q153",
+      "qNumber": 129,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $\\left(D^{2} + 64\\right)y = \\sin 3x$ the particular integral has the form $A\\sin 3x$. The value of $A$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{55}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{73}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{25}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$- \\frac{1}{55}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_pi_sine_cosine (seed=56000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "ode",
+        "second-order",
+        "particular-integral"
+      ]
+    },
+    {
+      "id": "unlim-M10-q154",
+      "qNumber": 130,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $\\left(D^{2} + 64\\right)y = \\sin 4x$ the particular integral has the form $A\\sin 4x$. The value of $A$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{16}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$- \\frac{1}{48}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{80}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{48}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_pi_sine_cosine (seed=56100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "ode",
+        "second-order",
+        "particular-integral"
+      ]
+    },
+    {
+      "id": "unlim-M10-q155",
+      "qNumber": 131,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $\\left(D^{2} + 36\\right)y = \\sin 3x$ the particular integral has the form $A\\sin 3x$. The value of $A$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{9}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$- \\frac{1}{27}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{27}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{45}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_pi_sine_cosine (seed=56200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "ode",
+        "second-order",
+        "particular-integral"
+      ]
+    },
+    {
+      "id": "unlim-M10-q156",
+      "qNumber": 132,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $\\left(D^{2} + 36\\right)y = \\sin 5x$ the particular integral has the form $A\\sin 5x$. The value of $A$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{61}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$- \\frac{1}{11}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{11}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$1$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_pi_sine_cosine (seed=56300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "ode",
+        "second-order",
+        "particular-integral"
+      ]
+    },
+    {
+      "id": "unlim-M10-q157",
+      "qNumber": 133,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $\\left(D^{2} - 1\\right)y = xe^{3x}$ the particular integral equals $e^{3x}\\left(C_{1}x + C_{0}\\right)$. The value of $C_{1}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{10}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$- \\frac{3}{32}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{8}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$- \\frac{1}{8}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_pi_eax_vx (seed=57000)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "ode",
+        "second-order",
+        "particular-integral"
+      ]
+    },
+    {
+      "id": "unlim-M10-q158",
+      "qNumber": 134,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $\\left(D^{2} - 36\\right)y = xe^{2x}$ the particular integral equals $e^{2x}\\left(C_{1}x + C_{0}\\right)$. The value of $C_{1}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{40}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$- \\frac{1}{256}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{32}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$- \\frac{1}{32}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_pi_eax_vx (seed=57100)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "ode",
+        "second-order",
+        "particular-integral"
+      ]
+    },
+    {
+      "id": "unlim-M10-q159",
+      "qNumber": 135,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $\\left(D^{2} - 36\\right)y = xe^{4x}$ the particular integral equals $e^{4x}\\left(C_{1}x + C_{0}\\right)$. The value of $C_{1}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$- \\frac{1}{20}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{52}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{20}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$- \\frac{1}{50}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_pi_eax_vx (seed=57200)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "ode",
+        "second-order",
+        "particular-integral"
+      ]
+    },
+    {
+      "id": "unlim-M10-q160",
+      "qNumber": 136,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $\\left(D^{2} - 25\\right)y = xe^{2x}$ the particular integral equals $e^{2x}\\left(C_{1}x + C_{0}\\right)$. The value of $C_{1}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$- \\frac{1}{21}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{21}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{29}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$- \\frac{4}{441}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_pi_eax_vx (seed=57300)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "ode",
+        "second-order",
+        "particular-integral"
+      ]
+    },
+    {
+      "id": "unlim-M10-q161",
+      "qNumber": 137,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $\\left(D^{2} - 2D + 1\\right)y = 4e^{x}$ the particular integral equals $\\lambda x^{2}e^{x}$. The value of $\\lambda$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$2$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_pi_resonance (seed=58000)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "ode",
+        "second-order",
+        "particular-integral"
+      ]
+    },
+    {
+      "id": "unlim-M10-q162",
+      "qNumber": 138,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $\\left(D^{2} - 4D + 4\\right)y = 5e^{2x}$ the particular integral equals $\\lambda x^{2}e^{2x}$. The value of $\\lambda$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{5}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{7}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{9}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{11}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_pi_resonance (seed=58100)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "ode",
+        "second-order",
+        "particular-integral"
+      ]
+    },
+    {
+      "id": "unlim-M10-q163",
+      "qNumber": 139,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $\\left(D^{2} - 2D + 1\\right)y = 3e^{x}$ the particular integral equals $\\lambda x^{2}e^{x}$. The value of $\\lambda$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{3}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{9}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{7}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{5}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_pi_resonance (seed=58200)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "ode",
+        "second-order",
+        "particular-integral"
+      ]
+    },
+    {
+      "id": "unlim-M10-q164",
+      "qNumber": 140,
+      "sourceType": "unlimited-unit",
+      "subjectId": "MATH",
+      "unitId": "M10",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For $\\left(D^{2} - 2D + 1\\right)y = 5e^{x}$ the particular integral equals $\\lambda x^{2}e^{x}$. The value of $\\lambda$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{5}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{9}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{11}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{7}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ode_pi_resonance (seed=58300)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "ode",
+        "second-order",
+        "particular-integral"
       ]
     }
   ]

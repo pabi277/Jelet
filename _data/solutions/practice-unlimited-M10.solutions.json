@@ -61,96 +61,6 @@
         "note": "sympy: y(x0) = k*x0 + y0 = 5."
       }
     },
-    "unlim-M10-q005": {
-      "conceptSummary": "Integrating $dy/dx=k$ gives $y=kx+C$; with $y(0)=y_0$, $y(x_0)=kx_0+y_0$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Integrate and apply IC",
-          "bodyLatex": "$y = 2x + y_0$; at $x=2$: $y(2) = 2\\cdot2 + 2 = 6$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: y(x0) = k*x0 + y0 = 6."
-      }
-    },
-    "unlim-M10-q006": {
-      "conceptSummary": "Integrating $dy/dx=k$ gives $y=kx+C$; with $y(0)=y_0$, $y(x_0)=kx_0+y_0$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Integrate and apply IC",
-          "bodyLatex": "$y = 3x + y_0$; at $x=1$: $y(1) = 3\\cdot1 + 1 = 4$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: y(x0) = k*x0 + y0 = 4."
-      }
-    },
-    "unlim-M10-q007": {
-      "conceptSummary": "Integrating $dy/dx=k$ gives $y=kx+C$; with $y(0)=y_0$, $y(x_0)=kx_0+y_0$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Integrate and apply IC",
-          "bodyLatex": "$y = 2x + y_0$; at $x=1$: $y(1) = 2\\cdot1 + 2 = 4$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: y(x0) = k*x0 + y0 = 4."
-      }
-    },
-    "unlim-M10-q008": {
-      "conceptSummary": "Integrating $dy/dx=k$ gives $y=kx+C$; with $y(0)=y_0$, $y(x_0)=kx_0+y_0$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Integrate and apply IC",
-          "bodyLatex": "$y = 4x + y_0$; at $x=2$: $y(2) = 4\\cdot2 + 3 = 11$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: y(x0) = k*x0 + y0 = 11."
-      }
-    },
-    "unlim-M10-q009": {
-      "conceptSummary": "Integrating $dy/dx=k$ gives $y=kx+C$; with $y(0)=y_0$, $y(x_0)=kx_0+y_0$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Integrate and apply IC",
-          "bodyLatex": "$y = 2x + y_0$; at $x=2$: $y(2) = 2\\cdot2 + 1 = 5$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: y(x0) = k*x0 + y0 = 5."
-      }
-    },
-    "unlim-M10-q010": {
-      "conceptSummary": "Integrating $dy/dx=k$ gives $y=kx+C$; with $y(0)=y_0$, $y(x_0)=kx_0+y_0$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Integrate and apply IC",
-          "bodyLatex": "$y = 2x + y_0$; at $x=1$: $y(1) = 2\\cdot1 + 1 = 3$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: y(x0) = k*x0 + y0 = 3."
-      }
-    },
     "unlim-M10-q011": {
       "conceptSummary": "$y=\\dfrac{a x^2}{2}+bx+y_0$, so $y(x_0)=\\dfrac{a x_0^2}{2}+b x_0+y_0$.",
       "steps": [
@@ -209,96 +119,6 @@
         "method": "sympy",
         "verifiedAt": "2026-11-28",
         "note": "sympy: y(x0) = a*x0^2/2 + b*x0 + y0 = 9."
-      }
-    },
-    "unlim-M10-q015": {
-      "conceptSummary": "$y=\\dfrac{a x^2}{2}+bx+y_0$, so $y(x_0)=\\dfrac{a x_0^2}{2}+b x_0+y_0$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Integrate the forcing",
-          "bodyLatex": "$y = \\frac{a x^2}{2} + b x + y_0$; at $x=1$: $y(1) = 4$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: y(x0) = a*x0^2/2 + b*x0 + y0 = 4."
-      }
-    },
-    "unlim-M10-q016": {
-      "conceptSummary": "$y=\\dfrac{a x^2}{2}+bx+y_0$, so $y(x_0)=\\dfrac{a x_0^2}{2}+b x_0+y_0$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Integrate the forcing",
-          "bodyLatex": "$y = \\frac{a x^2}{2} + b x + y_0$; at $x=1$: $y(1) = \\frac{11}{2}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: y(x0) = a*x0^2/2 + b*x0 + y0 = 11/2."
-      }
-    },
-    "unlim-M10-q017": {
-      "conceptSummary": "$y=\\dfrac{a x^2}{2}+bx+y_0$, so $y(x_0)=\\dfrac{a x_0^2}{2}+b x_0+y_0$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Integrate the forcing",
-          "bodyLatex": "$y = \\frac{a x^2}{2} + b x + y_0$; at $x=1$: $y(1) = 3$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: y(x0) = a*x0^2/2 + b*x0 + y0 = 3."
-      }
-    },
-    "unlim-M10-q018": {
-      "conceptSummary": "$y=\\dfrac{a x^2}{2}+bx+y_0$, so $y(x_0)=\\dfrac{a x_0^2}{2}+b x_0+y_0$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Integrate the forcing",
-          "bodyLatex": "$y = \\frac{a x^2}{2} + b x + y_0$; at $x=2$: $y(2) = 8$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: y(x0) = a*x0^2/2 + b*x0 + y0 = 8."
-      }
-    },
-    "unlim-M10-q019": {
-      "conceptSummary": "$y=\\dfrac{a x^2}{2}+bx+y_0$, so $y(x_0)=\\dfrac{a x_0^2}{2}+b x_0+y_0$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Integrate the forcing",
-          "bodyLatex": "$y = \\frac{a x^2}{2} + b x + y_0$; at $x=2$: $y(2) = 10$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: y(x0) = a*x0^2/2 + b*x0 + y0 = 10."
-      }
-    },
-    "unlim-M10-q020": {
-      "conceptSummary": "$y=\\dfrac{a x^2}{2}+bx+y_0$, so $y(x_0)=\\dfrac{a x_0^2}{2}+b x_0+y_0$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Integrate the forcing",
-          "bodyLatex": "$y = \\frac{a x^2}{2} + b x + y_0$; at $x=1$: $y(1) = \\frac{9}{2}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: y(x0) = a*x0^2/2 + b*x0 + y0 = 9/2."
       }
     },
     "unlim-M10-q021": {
@@ -361,96 +181,6 @@
         "note": "sympy: y(x0) = a*x0^3/3 + y0 = 11/3."
       }
     },
-    "unlim-M10-q025": {
-      "conceptSummary": "$y=\\dfrac{a x^3}{3}+y_0$, so $y(x_0)=\\dfrac{a x_0^3}{3}+y_0$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Power-rule integration",
-          "bodyLatex": "$y = \\frac{a x^3}{3} + y_0$; at $x=1$: $y(1) = \\frac{8}{3}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: y(x0) = a*x0^3/3 + y0 = 8/3."
-      }
-    },
-    "unlim-M10-q026": {
-      "conceptSummary": "$y=\\dfrac{a x^3}{3}+y_0$, so $y(x_0)=\\dfrac{a x_0^3}{3}+y_0$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Power-rule integration",
-          "bodyLatex": "$y = \\frac{a x^3}{3} + y_0$; at $x=3$: $y(3) = 11$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: y(x0) = a*x0^3/3 + y0 = 11."
-      }
-    },
-    "unlim-M10-q027": {
-      "conceptSummary": "$y=\\dfrac{a x^3}{3}+y_0$, so $y(x_0)=\\dfrac{a x_0^3}{3}+y_0$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Power-rule integration",
-          "bodyLatex": "$y = \\frac{a x^3}{3} + y_0$; at $x=1$: $y(1) = \\frac{7}{3}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: y(x0) = a*x0^3/3 + y0 = 7/3."
-      }
-    },
-    "unlim-M10-q028": {
-      "conceptSummary": "$y=\\dfrac{a x^3}{3}+y_0$, so $y(x_0)=\\dfrac{a x_0^3}{3}+y_0$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Power-rule integration",
-          "bodyLatex": "$y = \\frac{a x^3}{3} + y_0$; at $x=1$: $y(1) = 2$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: y(x0) = a*x0^3/3 + y0 = 2."
-      }
-    },
-    "unlim-M10-q029": {
-      "conceptSummary": "$y=\\dfrac{a x^3}{3}+y_0$, so $y(x_0)=\\dfrac{a x_0^3}{3}+y_0$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Power-rule integration",
-          "bodyLatex": "$y = \\frac{a x^3}{3} + y_0$; at $x=2$: $y(2) = 9$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: y(x0) = a*x0^3/3 + y0 = 9."
-      }
-    },
-    "unlim-M10-q030": {
-      "conceptSummary": "$y=\\dfrac{a x^3}{3}+y_0$, so $y(x_0)=\\dfrac{a x_0^3}{3}+y_0$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Power-rule integration",
-          "bodyLatex": "$y = \\frac{a x^3}{3} + y_0$; at $x=3$: $y(3) = 10$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: y(x0) = a*x0^3/3 + y0 = 10."
-      }
-    },
     "unlim-M10-q031": {
       "conceptSummary": "$y=y_0-\\dfrac{a x^2}{2}$, so $y(x_0)=y_0-\\dfrac{a x_0^2}{2}$.",
       "steps": [
@@ -511,94 +241,2964 @@
         "note": "sympy: y(x0) = y0 - a*x0^2/2 = 5/2."
       }
     },
-    "unlim-M10-q035": {
-      "conceptSummary": "$y=y_0-\\dfrac{a x^2}{2}$, so $y(x_0)=y_0-\\dfrac{a x_0^2}{2}$.",
+    "unlim-M10-q041": {
+      "conceptSummary": "The order of a differential equation is the order of the highest derivative that actually occurs in it; powers of lower derivatives are irrelevant.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Integrate the decay",
-          "bodyLatex": "$y = y_0 - \\frac{a x^2}{2}$; at $x=1$: $y(1) = 4$."
+          "title": "List the derivatives present",
+          "bodyLatex": "$\\dfrac{dy}{dx}$ and $\\dfrac{d^{2}y}{dx^{2}}$ both occur; the second derivative is the highest one."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Read the order",
+          "bodyLatex": "A second derivative present means the order is $2$; the square on $\\dfrac{dy}{dx}$ changes only the degree."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: y(x0) = y0 - a*x0^2/2 = 4."
+        "note": "sympy: the equation contains Derivative(y(x), x, 2) as its highest derivative, so order = 2."
       }
     },
-    "unlim-M10-q036": {
-      "conceptSummary": "$y=y_0-\\dfrac{a x^2}{2}$, so $y(x_0)=y_0-\\dfrac{a x_0^2}{2}$.",
+    "unlim-M10-q042": {
+      "conceptSummary": "The order of a differential equation is the order of the highest derivative that actually occurs in it; powers of lower derivatives are irrelevant.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Integrate the decay",
-          "bodyLatex": "$y = y_0 - \\frac{a x^2}{2}$; at $x=1$: $y(1) = 3$."
+          "title": "List the derivatives present",
+          "bodyLatex": "$\\dfrac{dy}{dx}$ and $\\dfrac{d^{2}y}{dx^{2}}$ both occur; the second derivative is the highest one."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Read the order",
+          "bodyLatex": "A second derivative present means the order is $2$; the square on $\\dfrac{dy}{dx}$ changes only the degree."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: y(x0) = y0 - a*x0^2/2 = 3."
+        "note": "sympy: the equation contains Derivative(y(x), x, 2) as its highest derivative, so order = 2."
       }
     },
-    "unlim-M10-q037": {
-      "conceptSummary": "$y=y_0-\\dfrac{a x^2}{2}$, so $y(x_0)=y_0-\\dfrac{a x_0^2}{2}$.",
+    "unlim-M10-q043": {
+      "conceptSummary": "The order of a differential equation is the order of the highest derivative that actually occurs in it; powers of lower derivatives are irrelevant.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Integrate the decay",
-          "bodyLatex": "$y = y_0 - \\frac{a x^2}{2}$; at $x=2$: $y(2) = 0$."
+          "title": "List the derivatives present",
+          "bodyLatex": "$\\dfrac{dy}{dx}$ and $\\dfrac{d^{2}y}{dx^{2}}$ both occur; the second derivative is the highest one."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Read the order",
+          "bodyLatex": "A second derivative present means the order is $2$; the square on $\\dfrac{dy}{dx}$ changes only the degree."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: y(x0) = y0 - a*x0^2/2 = 0."
+        "note": "sympy: the equation contains Derivative(y(x), x, 2) as its highest derivative, so order = 2."
       }
     },
-    "unlim-M10-q038": {
-      "conceptSummary": "$y=y_0-\\dfrac{a x^2}{2}$, so $y(x_0)=y_0-\\dfrac{a x_0^2}{2}$.",
+    "unlim-M10-q044": {
+      "conceptSummary": "The order of a differential equation is the order of the highest derivative that actually occurs in it; powers of lower derivatives are irrelevant.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Integrate the decay",
-          "bodyLatex": "$y = y_0 - \\frac{a x^2}{2}$; at $x=1$: $y(1) = \\frac{7}{2}$."
+          "title": "List the derivatives present",
+          "bodyLatex": "$\\dfrac{dy}{dx}$ and $\\dfrac{d^{2}y}{dx^{2}}$ both occur; the second derivative is the highest one."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Read the order",
+          "bodyLatex": "A second derivative present means the order is $2$; the square on $\\dfrac{dy}{dx}$ changes only the degree."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: y(x0) = y0 - a*x0^2/2 = 7/2."
+        "note": "sympy: the equation contains Derivative(y(x), x, 2) as its highest derivative, so order = 2."
       }
     },
-    "unlim-M10-q039": {
-      "conceptSummary": "$y=y_0-\\dfrac{a x^2}{2}$, so $y(x_0)=y_0-\\dfrac{a x_0^2}{2}$.",
+    "unlim-M10-q045": {
+      "conceptSummary": "The degree is the exponent of the highest derivative once the equation is a polynomial in all its derivatives.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Integrate the decay",
-          "bodyLatex": "$y = y_0 - \\frac{a x^2}{2}$; at $x=2$: $y(2) = -2$."
+          "title": "Order first",
+          "bodyLatex": "The highest derivative present is $\\dfrac{d^{2}y}{dx^{2}}$, so the order is $2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Read the exponent",
+          "bodyLatex": "That derivative occurs to the power $4$, and the equation is already polynomial in the derivatives, so the degree is $4$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: y(x0) = y0 - a*x0^2/2 = -2."
+        "note": "sympy: Poly(expr, Derivative(y(x), x, 2)).degree() = 4 (the power 3 on the first derivative is irrelevant)."
       }
     },
-    "unlim-M10-q040": {
-      "conceptSummary": "$y=y_0-\\dfrac{a x^2}{2}$, so $y(x_0)=y_0-\\dfrac{a x_0^2}{2}$.",
+    "unlim-M10-q046": {
+      "conceptSummary": "The degree is the exponent of the highest derivative once the equation is a polynomial in all its derivatives.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Integrate the decay",
-          "bodyLatex": "$y = y_0 - \\frac{a x^2}{2}$; at $x=1$: $y(1) = 5$."
+          "title": "Order first",
+          "bodyLatex": "The highest derivative present is $\\dfrac{d^{2}y}{dx^{2}}$, so the order is $2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Read the exponent",
+          "bodyLatex": "That derivative occurs to the power $4$, and the equation is already polynomial in the derivatives, so the degree is $4$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: y(x0) = y0 - a*x0^2/2 = 5."
+        "note": "sympy: Poly(expr, Derivative(y(x), x, 2)).degree() = 4 (the power 3 on the first derivative is irrelevant)."
+      }
+    },
+    "unlim-M10-q047": {
+      "conceptSummary": "The degree is the exponent of the highest derivative once the equation is a polynomial in all its derivatives.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Order first",
+          "bodyLatex": "The highest derivative present is $\\dfrac{d^{2}y}{dx^{2}}$, so the order is $2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Read the exponent",
+          "bodyLatex": "That derivative occurs to the power $3$, and the equation is already polynomial in the derivatives, so the degree is $3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: Poly(expr, Derivative(y(x), x, 2)).degree() = 3 (the power 2 on the first derivative is irrelevant)."
+      }
+    },
+    "unlim-M10-q048": {
+      "conceptSummary": "The degree is the exponent of the highest derivative once the equation is a polynomial in all its derivatives.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Order first",
+          "bodyLatex": "The highest derivative present is $\\dfrac{d^{2}y}{dx^{2}}$, so the order is $2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Read the exponent",
+          "bodyLatex": "That derivative occurs to the power $2$, and the equation is already polynomial in the derivatives, so the degree is $2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: Poly(expr, Derivative(y(x), x, 2)).degree() = 2 (the power 2 on the first derivative is irrelevant)."
+      }
+    },
+    "unlim-M10-q049": {
+      "conceptSummary": "The degree is defined only when the equation is polynomial in the derivatives, so a fractional power of the highest derivative must first be cleared.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Order first",
+          "bodyLatex": "The highest derivative is the second, so the order is $2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Clear the fractional power",
+          "bodyLatex": "Taking the $2$-th root gives $\\dfrac{d^{2}y}{dx^{2}} = \\left(\\dfrac{3y' + 1y}{2}\\right)^{1/2}$, so the exponent of the second derivative is $1$ until the equation is rationalised."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read the degree",
+          "bodyLatex": "Raising the printed form to the power $2$ makes the second derivative appear to the power $2$, so the degree is $2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: after raising a*(y'')**2 = (3*y' + 1*y) to the power 1 the exponent of y'' is 2."
+      }
+    },
+    "unlim-M10-q050": {
+      "conceptSummary": "The degree is defined only when the equation is polynomial in the derivatives, so a fractional power of the highest derivative must first be cleared.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Order first",
+          "bodyLatex": "The highest derivative is the second, so the order is $2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Clear the fractional power",
+          "bodyLatex": "Taking the $3$-th root gives $\\dfrac{d^{2}y}{dx^{2}} = \\left(\\dfrac{3y' + 1y}{3}\\right)^{1/3}$, so the exponent of the second derivative is $1$ until the equation is rationalised."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read the degree",
+          "bodyLatex": "Raising the printed form to the power $3$ makes the second derivative appear to the power $3$, so the degree is $3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: after raising a*(y'')**3 = (3*y' + 1*y) to the power 1 the exponent of y'' is 3."
+      }
+    },
+    "unlim-M10-q051": {
+      "conceptSummary": "The degree is defined only when the equation is polynomial in the derivatives, so a fractional power of the highest derivative must first be cleared.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Order first",
+          "bodyLatex": "The highest derivative is the second, so the order is $2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Clear the fractional power",
+          "bodyLatex": "Taking the $3$-th root gives $\\dfrac{d^{2}y}{dx^{2}} = \\left(\\dfrac{3y' + 3y}{3}\\right)^{1/3}$, so the exponent of the second derivative is $1$ until the equation is rationalised."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read the degree",
+          "bodyLatex": "Raising the printed form to the power $3$ makes the second derivative appear to the power $3$, so the degree is $3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: after raising a*(y'')**3 = (3*y' + 3*y) to the power 1 the exponent of y'' is 3."
+      }
+    },
+    "unlim-M10-q052": {
+      "conceptSummary": "The degree is defined only when the equation is polynomial in the derivatives, so a fractional power of the highest derivative must first be cleared.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Order first",
+          "bodyLatex": "The highest derivative is the second, so the order is $2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Clear the fractional power",
+          "bodyLatex": "Taking the $2$-th root gives $\\dfrac{d^{2}y}{dx^{2}} = \\left(\\dfrac{3y' + 3y}{2}\\right)^{1/2}$, so the exponent of the second derivative is $1$ until the equation is rationalised."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read the degree",
+          "bodyLatex": "Raising the printed form to the power $2$ makes the second derivative appear to the power $2$, so the degree is $2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: after raising a*(y'')**2 = (3*y' + 3*y) to the power 1 the exponent of y'' is 2."
+      }
+    },
+    "unlim-M10-q053": {
+      "conceptSummary": "A variable-separable equation is solved by putting every $y$ on one side and every $x$ on the other; multiplying by $e^{-by}$ makes the $y$-side an exact derivative.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Separate",
+          "bodyLatex": "$e^{-4y}\\,dy = 2\\,dx$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integrate",
+          "bodyLatex": "$\\dfrac{e^{-4y}}{(-4)} = 2x + c$, i.e. $e^{-4y} = 1 - 8x$ using $y(0)=0$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Evaluate at the printed point",
+          "bodyLatex": "At $x = 2$: $e^{-4y} = 1 - 8\\cdot 2 = -15$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dsolve(y' = 2*exp(4*y), y(0)=0); solving exp(-4*y(2)) gives -15."
+      }
+    },
+    "unlim-M10-q054": {
+      "conceptSummary": "A variable-separable equation is solved by putting every $y$ on one side and every $x$ on the other; multiplying by $e^{-by}$ makes the $y$-side an exact derivative.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Separate",
+          "bodyLatex": "$e^{-4y}\\,dy = 3\\,dx$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integrate",
+          "bodyLatex": "$\\dfrac{e^{-4y}}{(-4)} = 3x + c$, i.e. $e^{-4y} = 1 - 12x$ using $y(0)=0$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Evaluate at the printed point",
+          "bodyLatex": "At $x = 1$: $e^{-4y} = 1 - 12\\cdot 1 = -11$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dsolve(y' = 3*exp(4*y), y(0)=0); solving exp(-4*y(1)) gives -11."
+      }
+    },
+    "unlim-M10-q055": {
+      "conceptSummary": "A variable-separable equation is solved by putting every $y$ on one side and every $x$ on the other; multiplying by $e^{-by}$ makes the $y$-side an exact derivative.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Separate",
+          "bodyLatex": "$e^{-4y}\\,dy = 2\\,dx$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integrate",
+          "bodyLatex": "$\\dfrac{e^{-4y}}{(-4)} = 2x + c$, i.e. $e^{-4y} = 1 - 8x$ using $y(0)=0$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Evaluate at the printed point",
+          "bodyLatex": "At $x = 1$: $e^{-4y} = 1 - 8\\cdot 1 = -7$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dsolve(y' = 2*exp(4*y), y(0)=0); solving exp(-4*y(1)) gives -7."
+      }
+    },
+    "unlim-M10-q056": {
+      "conceptSummary": "A variable-separable equation is solved by putting every $y$ on one side and every $x$ on the other; multiplying by $e^{-by}$ makes the $y$-side an exact derivative.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Separate",
+          "bodyLatex": "$e^{-2y}\\,dy = 2\\,dx$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integrate",
+          "bodyLatex": "$\\dfrac{e^{-2y}}{(-2)} = 2x + c$, i.e. $e^{-2y} = 1 - 4x$ using $y(0)=0$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Evaluate at the printed point",
+          "bodyLatex": "At $x = 2$: $e^{-2y} = 1 - 4\\cdot 2 = -7$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dsolve(y' = 2*exp(2*y), y(0)=0); solving exp(-2*y(2)) gives -7."
+      }
+    },
+    "unlim-M10-q057": {
+      "conceptSummary": "Dividing by $(1+x^{2})(1+y^{2})$ separates the variables, and each side then integrates to an inverse tangent.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Separate",
+          "bodyLatex": "$\\dfrac{2\\,dy}{1+y^{2}} = \\dfrac{4\\,dx}{1+x^{2}}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integrate",
+          "bodyLatex": "$2\\tan^{-1}y = 4\\tan^{-1}x + c$; the origin gives $c = 0$, so $2\\tan^{-1}y = 4\\tan^{-1}x$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Differentiate at the origin",
+          "bodyLatex": "$\\dfrac{2}{1+y^{2}}\\dfrac{dy}{dx} = \\dfrac{4}{1+x^{2}}$, so at $(0,0)$ the slope is $\\dfrac{4}{2} = 2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: implicit differentiation of 2*atan(y) = 4*atan(x) at the origin gives y'(0) = 2."
+      }
+    },
+    "unlim-M10-q058": {
+      "conceptSummary": "Dividing by $(1+x^{2})(1+y^{2})$ separates the variables, and each side then integrates to an inverse tangent.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Separate",
+          "bodyLatex": "$\\dfrac{3\\,dy}{1+y^{2}} = \\dfrac{2\\,dx}{1+x^{2}}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integrate",
+          "bodyLatex": "$3\\tan^{-1}y = 2\\tan^{-1}x + c$; the origin gives $c = 0$, so $3\\tan^{-1}y = 2\\tan^{-1}x$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Differentiate at the origin",
+          "bodyLatex": "$\\dfrac{3}{1+y^{2}}\\dfrac{dy}{dx} = \\dfrac{2}{1+x^{2}}$, so at $(0,0)$ the slope is $\\dfrac{2}{3} = \\frac{2}{3}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: implicit differentiation of 3*atan(y) = 2*atan(x) at the origin gives y'(0) = 2/3."
+      }
+    },
+    "unlim-M10-q059": {
+      "conceptSummary": "Dividing by $(1+x^{2})(1+y^{2})$ separates the variables, and each side then integrates to an inverse tangent.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Separate",
+          "bodyLatex": "$\\dfrac{3\\,dy}{1+y^{2}} = \\dfrac{4\\,dx}{1+x^{2}}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integrate",
+          "bodyLatex": "$3\\tan^{-1}y = 4\\tan^{-1}x + c$; the origin gives $c = 0$, so $3\\tan^{-1}y = 4\\tan^{-1}x$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Differentiate at the origin",
+          "bodyLatex": "$\\dfrac{3}{1+y^{2}}\\dfrac{dy}{dx} = \\dfrac{4}{1+x^{2}}$, so at $(0,0)$ the slope is $\\dfrac{4}{3} = \\frac{4}{3}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: implicit differentiation of 3*atan(y) = 4*atan(x) at the origin gives y'(0) = 4/3."
+      }
+    },
+    "unlim-M10-q060": {
+      "conceptSummary": "Dividing by $(1+x^{2})(1+y^{2})$ separates the variables, and each side then integrates to an inverse tangent.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Separate",
+          "bodyLatex": "$\\dfrac{\\,dy}{1+y^{2}} = \\dfrac{4\\,dx}{1+x^{2}}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integrate",
+          "bodyLatex": "$\\tan^{-1}y = 4\\tan^{-1}x + c$; the origin gives $c = 0$, so $\\tan^{-1}y = 4\\tan^{-1}x$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Differentiate at the origin",
+          "bodyLatex": "$\\dfrac{}{1+y^{2}}\\dfrac{dy}{dx} = \\dfrac{4}{1+x^{2}}$, so at $(0,0)$ the slope is $\\dfrac{4}{1} = 4$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: implicit differentiation of 1*atan(y) = 4*atan(x) at the origin gives y'(0) = 4."
+      }
+    },
+    "unlim-M10-q061": {
+      "conceptSummary": "Dividing both sides by $y$ separates the variables; the left side integrates to a logarithm and the right side to a linear function.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Separate and integrate",
+          "bodyLatex": "$\\ln y = x + c$, so $y = C e^{x}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Fix the constant",
+          "bodyLatex": "$y(0) = C = 5$, hence $y = 5e^{x}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Evaluate",
+          "bodyLatex": "$y(1) = 5e^{} = 5 \\cdot e$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dsolve(y'=1*y, y(0)=5) at x=1 = 5*E."
+      }
+    },
+    "unlim-M10-q062": {
+      "conceptSummary": "Dividing both sides by $y$ separates the variables; the left side integrates to a logarithm and the right side to a linear function.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Separate and integrate",
+          "bodyLatex": "$\\ln y = x + c$, so $y = C e^{x}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Fix the constant",
+          "bodyLatex": "$y(0) = C = 2$, hence $y = 2e^{x}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Evaluate",
+          "bodyLatex": "$y(2) = 2e^{2} = 2 \\cdot e^{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dsolve(y'=1*y, y(0)=2) at x=2 = 2*exp(2)."
+      }
+    },
+    "unlim-M10-q063": {
+      "conceptSummary": "Dividing both sides by $y$ separates the variables; the left side integrates to a logarithm and the right side to a linear function.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Separate and integrate",
+          "bodyLatex": "$\\ln y = 3x + c$, so $y = C e^{3x}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Fix the constant",
+          "bodyLatex": "$y(0) = C = 2$, hence $y = 2e^{3x}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Evaluate",
+          "bodyLatex": "$y(2) = 2e^{6} = 2 \\cdot e^{6}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dsolve(y'=3*y, y(0)=2) at x=2 = 2*exp(6)."
+      }
+    },
+    "unlim-M10-q064": {
+      "conceptSummary": "Dividing both sides by $y$ separates the variables; the left side integrates to a logarithm and the right side to a linear function.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Separate and integrate",
+          "bodyLatex": "$\\ln y = x + c$, so $y = C e^{x}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Fix the constant",
+          "bodyLatex": "$y(0) = C = 4$, hence $y = 4e^{x}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Evaluate",
+          "bodyLatex": "$y(1) = 4e^{} = 4 \\cdot e$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dsolve(y'=1*y, y(0)=4) at x=1 = 4*E."
+      }
+    },
+    "unlim-M10-q065": {
+      "conceptSummary": "A homogeneous equation, whose right side depends on $x$ and $y$ only through $y/x$, becomes separable under $y = vx$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Substitute $y = vx$",
+          "bodyLatex": "$v + x\\dfrac{dv}{dx} = \\dfrac{1 + 4v}{4 - v}$, so $x\\dfrac{dv}{dx} = \\dfrac{1 + v^{2}}{4 - v}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Separate and integrate",
+          "bodyLatex": "$\\dfrac{4 - v}{1 + v^{2}}\\,dv = \\dfrac{dx}{x}$ gives $4\\tan^{-1}v - \\tfrac{1}{2}\\ln(1+v^{2}) = \\ln x + c$, equivalently $x^{2} + 8xy - y^{2} = C$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Apply the point $(1, 1)$",
+          "bodyLatex": "$C = 1 + 8\\cdot 1 \\cdot 1 - 1 = 8$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dsolve(y' = (x + 4*y)/(4*x - y)) through (1, 1) gives the invariant 8."
+      }
+    },
+    "unlim-M10-q066": {
+      "conceptSummary": "A homogeneous equation, whose right side depends on $x$ and $y$ only through $y/x$, becomes separable under $y = vx$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Substitute $y = vx$",
+          "bodyLatex": "$v + x\\dfrac{dv}{dx} = \\dfrac{1 + 3v}{3 - v}$, so $x\\dfrac{dv}{dx} = \\dfrac{1 + v^{2}}{3 - v}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Separate and integrate",
+          "bodyLatex": "$\\dfrac{3 - v}{1 + v^{2}}\\,dv = \\dfrac{dx}{x}$ gives $3\\tan^{-1}v - \\tfrac{1}{2}\\ln(1+v^{2}) = \\ln x + c$, equivalently $x^{2} + 6xy - y^{2} = C$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Apply the point $(1, 1)$",
+          "bodyLatex": "$C = 1 + 6\\cdot 1 \\cdot 1 - 1 = 6$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dsolve(y' = (x + 3*y)/(3*x - y)) through (1, 1) gives the invariant 6."
+      }
+    },
+    "unlim-M10-q067": {
+      "conceptSummary": "A homogeneous equation, whose right side depends on $x$ and $y$ only through $y/x$, becomes separable under $y = vx$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Substitute $y = vx$",
+          "bodyLatex": "$v + x\\dfrac{dv}{dx} = \\dfrac{1 + 1v}{ - v}$, so $x\\dfrac{dv}{dx} = \\dfrac{1 + v^{2}}{ - v}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Separate and integrate",
+          "bodyLatex": "$\\dfrac{ - v}{1 + v^{2}}\\,dv = \\dfrac{dx}{x}$ gives $\\tan^{-1}v - \\tfrac{1}{2}\\ln(1+v^{2}) = \\ln x + c$, equivalently $x^{2} + 2xy - y^{2} = C$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Apply the point $(1, 1)$",
+          "bodyLatex": "$C = 1 + 2\\cdot 1 \\cdot 1 - 1 = 2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dsolve(y' = (x + 1*y)/(1*x - y)) through (1, 1) gives the invariant 2."
+      }
+    },
+    "unlim-M10-q068": {
+      "conceptSummary": "A homogeneous equation, whose right side depends on $x$ and $y$ only through $y/x$, becomes separable under $y = vx$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Substitute $y = vx$",
+          "bodyLatex": "$v + x\\dfrac{dv}{dx} = \\dfrac{1 + 2v}{2 - v}$, so $x\\dfrac{dv}{dx} = \\dfrac{1 + v^{2}}{2 - v}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Separate and integrate",
+          "bodyLatex": "$\\dfrac{2 - v}{1 + v^{2}}\\,dv = \\dfrac{dx}{x}$ gives $2\\tan^{-1}v - \\tfrac{1}{2}\\ln(1+v^{2}) = \\ln x + c$, equivalently $x^{2} + 4xy - y^{2} = C$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Apply the point $(1, 1)$",
+          "bodyLatex": "$C = 1 + 4\\cdot 1 \\cdot 1 - 1 = 4$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dsolve(y' = (x + 2*y)/(2*x - y)) through (1, 1) gives the invariant 4."
+      }
+    },
+    "unlim-M10-q069": {
+      "conceptSummary": "Substituting the printed solution back into the equation identifies the unknown function, after which the slope follows by differentiation.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Write $y$ with $L = \\log(cx^{a})$",
+          "bodyLatex": "$y = xL^{-1}$ and $c = e$ at $(1,1)$ makes $L = \\log(c) = 1$, so $y = 1$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Differentiate",
+          "bodyLatex": "$\\dfrac{dy}{dx} = L^{-1} - xL^{-2}\\cdot \\dfrac{3}{x} = \\dfrac{1}{L} - \\dfrac{3}{L^{2}}$, which at $L = 1$ is $-2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: differentiating x/log(c*x**3) at x=1 with c=e gives -2."
+      }
+    },
+    "unlim-M10-q070": {
+      "conceptSummary": "Substituting the printed solution back into the equation identifies the unknown function, after which the slope follows by differentiation.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Write $y$ with $L = \\log(cx^{a})$",
+          "bodyLatex": "$y = xL^{-1}$ and $c = e$ at $(1,1)$ makes $L = \\log(c) = 1$, so $y = 1$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Differentiate",
+          "bodyLatex": "$\\dfrac{dy}{dx} = L^{-1} - xL^{-2}\\cdot \\dfrac{2}{x} = \\dfrac{1}{L} - \\dfrac{2}{L^{2}}$, which at $L = 1$ is $-1$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: differentiating x/log(c*x**2) at x=1 with c=e gives -1."
+      }
+    },
+    "unlim-M10-q071": {
+      "conceptSummary": "Substituting the printed solution back into the equation identifies the unknown function, after which the slope follows by differentiation.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Write $y$ with $L = \\log(cx^{a})$",
+          "bodyLatex": "$y = xL^{-1}$ and $c = e$ at $(1,1)$ makes $L = \\log(c) = 1$, so $y = 1$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Differentiate",
+          "bodyLatex": "$\\dfrac{dy}{dx} = L^{-1} - xL^{-2}\\cdot \\dfrac{5}{x} = \\dfrac{1}{L} - \\dfrac{5}{L^{2}}$, which at $L = 1$ is $-4$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: differentiating x/log(c*x**5) at x=1 with c=e gives -4."
+      }
+    },
+    "unlim-M10-q072": {
+      "conceptSummary": "Substituting the printed solution back into the equation identifies the unknown function, after which the slope follows by differentiation.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Write $y$ with $L = \\log(cx^{a})$",
+          "bodyLatex": "$y = xL^{-1}$ and $c = e$ at $(1,1)$ makes $L = \\log(c) = 1$, so $y = 1$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Differentiate",
+          "bodyLatex": "$\\dfrac{dy}{dx} = L^{-1} - xL^{-2}\\cdot \\dfrac{4}{x} = \\dfrac{1}{L} - \\dfrac{4}{L^{2}}$, which at $L = 1$ is $-3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: differentiating x/log(c*x**4) at x=1 with c=e gives -3."
+      }
+    },
+    "unlim-M10-q073": {
+      "conceptSummary": "With $y = vx$ the equation collapses to a separable equation in $v$, because $\\sec^{2}v\\,dv = -a\\,dx/x$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Substitute $y = vx$",
+          "bodyLatex": "$v + x\\dfrac{dv}{dx} = v - 3\\cos^{2}v$, so $x\\dfrac{dv}{dx} = (-3)\\cos^{2}v$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Separate and integrate",
+          "bodyLatex": "$\\sec^{2}v\\,dv = (-3)\\dfrac{dx}{x}$ gives $\\tan v = (-3)\\log x + C$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Apply the point $(1, 0)$",
+          "bodyLatex": "At $(1,0)$, $v = 0$ and $\\log x = 0$, so $C = 0$ and the original equation gives the slope $0 - 3\\cdot 1 = -3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: substituting y/x = 0, x = 1 in y/x - 3*cos(y/x)**2 gives -3."
+      }
+    },
+    "unlim-M10-q074": {
+      "conceptSummary": "With $y = vx$ the equation collapses to a separable equation in $v$, because $\\sec^{2}v\\,dv = -a\\,dx/x$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Substitute $y = vx$",
+          "bodyLatex": "$v + x\\dfrac{dv}{dx} = v - 5\\cos^{2}v$, so $x\\dfrac{dv}{dx} = (-5)\\cos^{2}v$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Separate and integrate",
+          "bodyLatex": "$\\sec^{2}v\\,dv = (-5)\\dfrac{dx}{x}$ gives $\\tan v = (-5)\\log x + C$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Apply the point $(1, 0)$",
+          "bodyLatex": "At $(1,0)$, $v = 0$ and $\\log x = 0$, so $C = 0$ and the original equation gives the slope $0 - 5\\cdot 1 = -5$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: substituting y/x = 0, x = 1 in y/x - 5*cos(y/x)**2 gives -5."
+      }
+    },
+    "unlim-M10-q075": {
+      "conceptSummary": "With $y = vx$ the equation collapses to a separable equation in $v$, because $\\sec^{2}v\\,dv = -a\\,dx/x$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Substitute $y = vx$",
+          "bodyLatex": "$v + x\\dfrac{dv}{dx} = v - 2\\cos^{2}v$, so $x\\dfrac{dv}{dx} = (-2)\\cos^{2}v$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Separate and integrate",
+          "bodyLatex": "$\\sec^{2}v\\,dv = (-2)\\dfrac{dx}{x}$ gives $\\tan v = (-2)\\log x + C$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Apply the point $(1, 0)$",
+          "bodyLatex": "At $(1,0)$, $v = 0$ and $\\log x = 0$, so $C = 0$ and the original equation gives the slope $0 - 2\\cdot 1 = -2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: substituting y/x = 0, x = 1 in y/x - 2*cos(y/x)**2 gives -2."
+      }
+    },
+    "unlim-M10-q076": {
+      "conceptSummary": "With $y = vx$ the equation collapses to a separable equation in $v$, because $\\sec^{2}v\\,dv = -a\\,dx/x$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Substitute $y = vx$",
+          "bodyLatex": "$v + x\\dfrac{dv}{dx} = v - 1\\cos^{2}v$, so $x\\dfrac{dv}{dx} = -\\cos^{2}v$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Separate and integrate",
+          "bodyLatex": "$\\sec^{2}v\\,dv = -\\dfrac{dx}{x}$ gives $\\tan v = -\\log x + C$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Apply the point $(1, 0)$",
+          "bodyLatex": "At $(1,0)$, $v = 0$ and $\\log x = 0$, so $C = 0$ and the original equation gives the slope $0 - 1\\cdot 1 = -1$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: substituting y/x = 0, x = 1 in y/x - 1*cos(y/x)**2 gives -1."
+      }
+    },
+    "unlim-M10-q077": {
+      "conceptSummary": "For $M\\,dx + N\\,dy = 0$ the test is $M_y = N_x$; when it holds the solution is the potential $F$ with $F_x = M$ and $F_y = N$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Check exactness",
+          "bodyLatex": "$M_y = 6x$ and $N_x = 6x$, so the form is exact."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integrate $M$ in $x$",
+          "bodyLatex": "$F = 3x^{2}y + x + g(y)$ after integrating the $dx$-part."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Fix $g(y)$ from $N$",
+          "bodyLatex": "$F_y = 3x^{2} + g'(y)$ must equal $3x^{2} + 6y + 1$, so $g(y) = 3y^{2} + 1y$. The $x^{2}y$ coefficient is $3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: integrate(M, x) with M = 6*x*y + 1 gives the coefficient 3 on x**2*y."
+      }
+    },
+    "unlim-M10-q078": {
+      "conceptSummary": "For $M\\,dx + N\\,dy = 0$ the test is $M_y = N_x$; when it holds the solution is the potential $F$ with $F_x = M$ and $F_y = N$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Check exactness",
+          "bodyLatex": "$M_y = 8x$ and $N_x = 8x$, so the form is exact."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integrate $M$ in $x$",
+          "bodyLatex": "$F = 4x^{2}y + 3x + g(y)$ after integrating the $dx$-part."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Fix $g(y)$ from $N$",
+          "bodyLatex": "$F_y = 4x^{2} + g'(y)$ must equal $4x^{2} + 4y + 3$, so $g(y) = 2y^{2} + 3y$. The $x^{2}y$ coefficient is $4$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: integrate(M, x) with M = 8*x*y + 3 gives the coefficient 4 on x**2*y."
+      }
+    },
+    "unlim-M10-q079": {
+      "conceptSummary": "For $M\\,dx + N\\,dy = 0$ the test is $M_y = N_x$; when it holds the solution is the potential $F$ with $F_x = M$ and $F_y = N$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Check exactness",
+          "bodyLatex": "$M_y = 8x$ and $N_x = 8x$, so the form is exact."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integrate $M$ in $x$",
+          "bodyLatex": "$F = 4x^{2}y + 2x + g(y)$ after integrating the $dx$-part."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Fix $g(y)$ from $N$",
+          "bodyLatex": "$F_y = 4x^{2} + g'(y)$ must equal $4x^{2} + 4y + 2$, so $g(y) = 2y^{2} + 2y$. The $x^{2}y$ coefficient is $4$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: integrate(M, x) with M = 8*x*y + 2 gives the coefficient 4 on x**2*y."
+      }
+    },
+    "unlim-M10-q080": {
+      "conceptSummary": "For $M\\,dx + N\\,dy = 0$ the test is $M_y = N_x$; when it holds the solution is the potential $F$ with $F_x = M$ and $F_y = N$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Check exactness",
+          "bodyLatex": "$M_y = 8x$ and $N_x = 8x$, so the form is exact."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integrate $M$ in $x$",
+          "bodyLatex": "$F = 4x^{2}y + 3x + g(y)$ after integrating the $dx$-part."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Fix $g(y)$ from $N$",
+          "bodyLatex": "$F_y = 4x^{2} + g'(y)$ must equal $4x^{2} + 6y + 3$, so $g(y) = 3y^{2} + 3y$. The $x^{2}y$ coefficient is $4$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: integrate(M, x) with M = 8*x*y + 3 gives the coefficient 4 on x**2*y."
+      }
+    },
+    "unlim-M10-q081": {
+      "conceptSummary": "Grouping the terms as $\\dfrac{y\\,dx - x\\,dy}{y^{2}}$ exposes the exact differential of the quotient $x/y$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Divide by $y^{2}$",
+          "bodyLatex": "$\\dfrac{y\\,dx - x\\,dy}{y^{2}} = 4\\,dy$, i.e. $-d\\!\\left(\\dfrac{x}{y}\\right) = 4\\,dy$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integrate",
+          "bodyLatex": "$-\\dfrac{x}{y} = 4y + c$, so $\\dfrac{x}{y} + 4y = C$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Apply $(2, 1)$",
+          "bodyLatex": "$C = 2 + 4 = 6$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: with x/y + 4*y = C, implicit differentiation through (2, 1) reproduces y dx - x dy = 4 y**2 dy."
+      }
+    },
+    "unlim-M10-q082": {
+      "conceptSummary": "Grouping the terms as $\\dfrac{y\\,dx - x\\,dy}{y^{2}}$ exposes the exact differential of the quotient $x/y$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Divide by $y^{2}$",
+          "bodyLatex": "$\\dfrac{y\\,dx - x\\,dy}{y^{2}} = 5\\,dy$, i.e. $-d\\!\\left(\\dfrac{x}{y}\\right) = 5\\,dy$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integrate",
+          "bodyLatex": "$-\\dfrac{x}{y} = 5y + c$, so $\\dfrac{x}{y} + 5y = C$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Apply $(2, 1)$",
+          "bodyLatex": "$C = 2 + 5 = 7$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: with x/y + 5*y = C, implicit differentiation through (2, 1) reproduces y dx - x dy = 5 y**2 dy."
+      }
+    },
+    "unlim-M10-q083": {
+      "conceptSummary": "Grouping the terms as $\\dfrac{y\\,dx - x\\,dy}{y^{2}}$ exposes the exact differential of the quotient $x/y$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Divide by $y^{2}$",
+          "bodyLatex": "$\\dfrac{y\\,dx - x\\,dy}{y^{2}} = 6\\,dy$, i.e. $-d\\!\\left(\\dfrac{x}{y}\\right) = 6\\,dy$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integrate",
+          "bodyLatex": "$-\\dfrac{x}{y} = 6y + c$, so $\\dfrac{x}{y} + 6y = C$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Apply $(2, 1)$",
+          "bodyLatex": "$C = 2 + 6 = 8$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: with x/y + 6*y = C, implicit differentiation through (2, 1) reproduces y dx - x dy = 6 y**2 dy."
+      }
+    },
+    "unlim-M10-q084": {
+      "conceptSummary": "Grouping the terms as $\\dfrac{y\\,dx - x\\,dy}{y^{2}}$ exposes the exact differential of the quotient $x/y$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Divide by $y^{2}$",
+          "bodyLatex": "$\\dfrac{y\\,dx - x\\,dy}{y^{2}} = 3\\,dy$, i.e. $-d\\!\\left(\\dfrac{x}{y}\\right) = 3\\,dy$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integrate",
+          "bodyLatex": "$-\\dfrac{x}{y} = 3y + c$, so $\\dfrac{x}{y} + 3y = C$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Apply $(2, 1)$",
+          "bodyLatex": "$C = 2 + 3 = 5$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: with x/y + 3*y = C, implicit differentiation through (2, 1) reproduces y dx - x dy = 3 y**2 dy."
+      }
+    },
+    "unlim-M10-q085": {
+      "conceptSummary": "A factor of the form $x^{p}y^{q}$ is an integrating factor exactly when the multiplied form is exact, which gives two linear equations for the two exponents.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Set up the exactness condition",
+          "bodyLatex": "With $M = y^{2} + 2x^{2}y$ and $N = 2x^{3} - xy$ require the cross partials of $x^{p}y^{q}M$ and $x^{p}y^{q}N$ to agree."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve for the exponents",
+          "bodyLatex": "Comparing the $x^{2}y$ and $y^{2}$ coefficients gives the exponents $-5/2$ on $x$ and $-1/2$ on $y$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Evaluate at $(1, 1)$",
+          "bodyLatex": "$\\mu(1,1) = 1$ and $M(1,1) = 1 + 2 = 3$, so $\\mu M = 3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: for k = 1, 2, 3 the exponents (-5/2, -1/2) make diff(mu*M, y) - diff(mu*N, x) identically zero."
+      }
+    },
+    "unlim-M10-q086": {
+      "conceptSummary": "A factor of the form $x^{p}y^{q}$ is an integrating factor exactly when the multiplied form is exact, which gives two linear equations for the two exponents.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Set up the exactness condition",
+          "bodyLatex": "With $M = y^{2} + x^{2}y$ and $N = x^{3} - xy$ require the cross partials of $x^{p}y^{q}M$ and $x^{p}y^{q}N$ to agree."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve for the exponents",
+          "bodyLatex": "Comparing the $x^{2}y$ and $y^{2}$ coefficients gives the exponents $-5/2$ on $x$ and $-1/2$ on $y$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Evaluate at $(1, 1)$",
+          "bodyLatex": "$\\mu(1,1) = 1$ and $M(1,1) = 1 +  = 2$, so $\\mu M = 2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: for k = 1, 2, 3 the exponents (-5/2, -1/2) make diff(mu*M, y) - diff(mu*N, x) identically zero."
+      }
+    },
+    "unlim-M10-q087": {
+      "conceptSummary": "A factor of the form $x^{p}y^{q}$ is an integrating factor exactly when the multiplied form is exact, which gives two linear equations for the two exponents.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Set up the exactness condition",
+          "bodyLatex": "With $M = y^{2} + 3x^{2}y$ and $N = 3x^{3} - xy$ require the cross partials of $x^{p}y^{q}M$ and $x^{p}y^{q}N$ to agree."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve for the exponents",
+          "bodyLatex": "Comparing the $x^{2}y$ and $y^{2}$ coefficients gives the exponents $-5/2$ on $x$ and $-1/2$ on $y$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Evaluate at $(1, 1)$",
+          "bodyLatex": "$\\mu(1,1) = 1$ and $M(1,1) = 1 + 3 = 4$, so $\\mu M = 4$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: for k = 1, 2, 3 the exponents (-5/2, -1/2) make diff(mu*M, y) - diff(mu*N, x) identically zero."
+      }
+    },
+    "unlim-M10-q088": {
+      "conceptSummary": "A factor of the form $x^{p}y^{q}$ is an integrating factor exactly when the multiplied form is exact, which gives two linear equations for the two exponents.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Set up the exactness condition",
+          "bodyLatex": "With $M = y^{2} + 4x^{2}y$ and $N = 4x^{3} - xy$ require the cross partials of $x^{p}y^{q}M$ and $x^{p}y^{q}N$ to agree."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve for the exponents",
+          "bodyLatex": "Comparing the $x^{2}y$ and $y^{2}$ coefficients gives the exponents $-5/2$ on $x$ and $-1/2$ on $y$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Evaluate at $(1, 1)$",
+          "bodyLatex": "$\\mu(1,1) = 1$ and $M(1,1) = 1 + 4 = 5$, so $\\mu M = 5$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: for k = 1, 2, 3 the exponents (-5/2, -1/2) make diff(mu*M, y) - diff(mu*N, x) identically zero."
+      }
+    },
+    "unlim-M10-q089": {
+      "conceptSummary": "Each term is already an exact differential once the equation is split, so the solution follows by term-by-term integration.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Integrate both terms",
+          "bodyLatex": "$2\\dfrac{y^{2}}{2} + 4\\dfrac{x^{2}}{2} = c$, i.e. $2y^{2} + 4x^{2} = C$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Apply $(2, 1)$",
+          "bodyLatex": "$C = 2\\cdot 1 + 4\\cdot 4 = 18$; the curve is an ellipse centred at the origin."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dsolve(2*y*y' + 4*x = 0, y(2)=1) gives 2*y**2 + 4*x**2 = 18."
+      }
+    },
+    "unlim-M10-q090": {
+      "conceptSummary": "Each term is already an exact differential once the equation is split, so the solution follows by term-by-term integration.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Integrate both terms",
+          "bodyLatex": "$3\\dfrac{y^{2}}{2} + 3\\dfrac{x^{2}}{2} = c$, i.e. $3y^{2} + 3x^{2} = C$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Apply $(2, 1)$",
+          "bodyLatex": "$C = 3\\cdot 1 + 3\\cdot 4 = 15$; the curve is an ellipse centred at the origin."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dsolve(3*y*y' + 3*x = 0, y(2)=1) gives 3*y**2 + 3*x**2 = 15."
+      }
+    },
+    "unlim-M10-q091": {
+      "conceptSummary": "Each term is already an exact differential once the equation is split, so the solution follows by term-by-term integration.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Integrate both terms",
+          "bodyLatex": "$3\\dfrac{y^{2}}{2} + 4\\dfrac{x^{2}}{2} = c$, i.e. $3y^{2} + 4x^{2} = C$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Apply $(2, 1)$",
+          "bodyLatex": "$C = 3\\cdot 1 + 4\\cdot 4 = 19$; the curve is an ellipse centred at the origin."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dsolve(3*y*y' + 4*x = 0, y(2)=1) gives 3*y**2 + 4*x**2 = 19."
+      }
+    },
+    "unlim-M10-q092": {
+      "conceptSummary": "Each term is already an exact differential once the equation is split, so the solution follows by term-by-term integration.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Integrate both terms",
+          "bodyLatex": "$2\\dfrac{y^{2}}{2} + 3\\dfrac{x^{2}}{2} = c$, i.e. $2y^{2} + 3x^{2} = C$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Apply $(2, 1)$",
+          "bodyLatex": "$C = 2\\cdot 1 + 3\\cdot 4 = 14$; the curve is an ellipse centred at the origin."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dsolve(2*y*y' + 3*x = 0, y(2)=1) gives 2*y**2 + 3*x**2 = 14."
+      }
+    },
+    "unlim-M10-q093": {
+      "conceptSummary": "For $\\dfrac{dy}{dx} + P(x)y = Q(x)$ the integrating factor $e^{\\int P\\,dx}$ turns the left side into the derivative of $y$ times that factor.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Identify $P$",
+          "bodyLatex": "$P(x) = \\dfrac{4}{x}$, hence $\\int P\\,dx = 4\\ln x$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Exponentiate",
+          "bodyLatex": "$\\text{IF} = e^{4\\ln x} = x^{4}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Evaluate at $x = 2$",
+          "bodyLatex": "At $x = 2$ the factor is $2^{4} = 16$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: exp(integrate(4/x, x)).subs(x, 2) = 16."
+      }
+    },
+    "unlim-M10-q094": {
+      "conceptSummary": "For $\\dfrac{dy}{dx} + P(x)y = Q(x)$ the integrating factor $e^{\\int P\\,dx}$ turns the left side into the derivative of $y$ times that factor.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Identify $P$",
+          "bodyLatex": "$P(x) = \\dfrac{4}{x}$, hence $\\int P\\,dx = 4\\ln x$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Exponentiate",
+          "bodyLatex": "$\\text{IF} = e^{4\\ln x} = x^{4}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Evaluate at $x = 2$",
+          "bodyLatex": "At $x = 2$ the factor is $2^{4} = 16$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: exp(integrate(4/x, x)).subs(x, 2) = 16."
+      }
+    },
+    "unlim-M10-q095": {
+      "conceptSummary": "For $\\dfrac{dy}{dx} + P(x)y = Q(x)$ the integrating factor $e^{\\int P\\,dx}$ turns the left side into the derivative of $y$ times that factor.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Identify $P$",
+          "bodyLatex": "$P(x) = \\dfrac{5}{x}$, hence $\\int P\\,dx = 5\\ln x$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Exponentiate",
+          "bodyLatex": "$\\text{IF} = e^{5\\ln x} = x^{5}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Evaluate at $x = 2$",
+          "bodyLatex": "At $x = 2$ the factor is $2^{5} = 32$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: exp(integrate(5/x, x)).subs(x, 2) = 32."
+      }
+    },
+    "unlim-M10-q096": {
+      "conceptSummary": "For $\\dfrac{dy}{dx} + P(x)y = Q(x)$ the integrating factor $e^{\\int P\\,dx}$ turns the left side into the derivative of $y$ times that factor.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Identify $P$",
+          "bodyLatex": "$P(x) = \\dfrac{3}{x}$, hence $\\int P\\,dx = 3\\ln x$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Exponentiate",
+          "bodyLatex": "$\\text{IF} = e^{3\\ln x} = x^{3}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Evaluate at $x = 2$",
+          "bodyLatex": "At $x = 2$ the factor is $2^{3} = 8$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: exp(integrate(3/x, x)).subs(x, 2) = 8."
+      }
+    },
+    "unlim-M10-q097": {
+      "conceptSummary": "A slope equal to a function of $x$ minus a constant multiple of $y/x$ is linear, with integrating factor a power of $x$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Standard form and IF",
+          "bodyLatex": "$\\dfrac{dy}{dx} + \\dfrac{5}{x}y = \\dfrac{\\sin x}{x^{5}}$, so $\\text{IF} = x^{5}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integrate",
+          "bodyLatex": "$(x^{5}y)' = \\sin x$ gives $x^{5}y = -\\cos x + c$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Apply $(\\pi, 1)$",
+          "bodyLatex": "$\\pi^{5} = -\\cos\\pi + c = 1 + c$, so $c = \\pi^{5} - 1$ and $C = c + 1 = \\pi^{5}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dsolve(x**5*y' + 5*x**(5-1)*y = sin(x)) with y(pi)=1 gives x**5*y + cos(x) = pi**5."
+      }
+    },
+    "unlim-M10-q098": {
+      "conceptSummary": "A slope equal to a function of $x$ minus a constant multiple of $y/x$ is linear, with integrating factor a power of $x$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Standard form and IF",
+          "bodyLatex": "$\\dfrac{dy}{dx} + \\dfrac{4}{x}y = \\dfrac{\\sin x}{x^{4}}$, so $\\text{IF} = x^{4}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integrate",
+          "bodyLatex": "$(x^{4}y)' = \\sin x$ gives $x^{4}y = -\\cos x + c$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Apply $(\\pi, 1)$",
+          "bodyLatex": "$\\pi^{4} = -\\cos\\pi + c = 1 + c$, so $c = \\pi^{4} - 1$ and $C = c + 1 = \\pi^{4}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dsolve(x**4*y' + 4*x**(4-1)*y = sin(x)) with y(pi)=1 gives x**4*y + cos(x) = pi**4."
+      }
+    },
+    "unlim-M10-q099": {
+      "conceptSummary": "A slope equal to a function of $x$ minus a constant multiple of $y/x$ is linear, with integrating factor a power of $x$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Standard form and IF",
+          "bodyLatex": "$\\dfrac{dy}{dx} + \\dfrac{3}{x}y = \\dfrac{\\sin x}{x^{3}}$, so $\\text{IF} = x^{3}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integrate",
+          "bodyLatex": "$(x^{3}y)' = \\sin x$ gives $x^{3}y = -\\cos x + c$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Apply $(\\pi, 1)$",
+          "bodyLatex": "$\\pi^{3} = -\\cos\\pi + c = 1 + c$, so $c = \\pi^{3} - 1$ and $C = c + 1 = \\pi^{3}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dsolve(x**3*y' + 3*x**(3-1)*y = sin(x)) with y(pi)=1 gives x**3*y + cos(x) = pi**3."
+      }
+    },
+    "unlim-M10-q100": {
+      "conceptSummary": "A slope equal to a function of $x$ minus a constant multiple of $y/x$ is linear, with integrating factor a power of $x$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Standard form and IF",
+          "bodyLatex": "$\\dfrac{dy}{dx} + \\dfrac{2}{x}y = \\dfrac{\\sin x}{x^{2}}$, so $\\text{IF} = x^{2}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integrate",
+          "bodyLatex": "$(x^{2}y)' = \\sin x$ gives $x^{2}y = -\\cos x + c$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Apply $(\\pi, 1)$",
+          "bodyLatex": "$\\pi^{2} = -\\cos\\pi + c = 1 + c$, so $c = \\pi^{2} - 1$ and $C = c + 1 = \\pi^{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dsolve(x**2*y' + 2*x**(2-1)*y = sin(x)) with y(pi)=1 gives x**2*y + cos(x) = pi**2."
+      }
+    },
+    "unlim-M10-q101": {
+      "conceptSummary": "Dividing by $\\cos x$ puts the equation in the linear form with coefficient $\\tan x$, whose integral gives the integrating factor $\\sec x$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Standard form",
+          "bodyLatex": "$\\dfrac{dy}{dx} + y\\tan x = 2\\sec x$, so $\\text{IF} = e^{\\int\\tan x\\,dx} = \\sec x$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integrate",
+          "bodyLatex": "$(y\\sec x)' = 2\\sec^{2}x$ gives $y\\sec x = 2\\tan x + C$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Apply the conditions",
+          "bodyLatex": "$y(0)=0$ gives $C = 0$; at $x = \\pi/4$, $y\\sqrt{2} = 2$, so $y = \\dfrac{2}{\\sqrt{2}} = \\sqrt{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dsolve(cos(x)*y' + y*sin(x) = 2, y(0)=0) at pi/4 = sqrt(2)."
+      }
+    },
+    "unlim-M10-q102": {
+      "conceptSummary": "Dividing by $\\cos x$ puts the equation in the linear form with coefficient $\\tan x$, whose integral gives the integrating factor $\\sec x$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Standard form",
+          "bodyLatex": "$\\dfrac{dy}{dx} + y\\tan x = 3\\sec x$, so $\\text{IF} = e^{\\int\\tan x\\,dx} = \\sec x$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integrate",
+          "bodyLatex": "$(y\\sec x)' = 3\\sec^{2}x$ gives $y\\sec x = 3\\tan x + C$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Apply the conditions",
+          "bodyLatex": "$y(0)=0$ gives $C = 0$; at $x = \\pi/4$, $y\\sqrt{2} = 3$, so $y = \\dfrac{3}{\\sqrt{2}} = \\frac{3 \\cdot \\sqrt{2}}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dsolve(cos(x)*y' + y*sin(x) = 3, y(0)=0) at pi/4 = 3*sqrt(2)/2."
+      }
+    },
+    "unlim-M10-q103": {
+      "conceptSummary": "Dividing by $\\cos x$ puts the equation in the linear form with coefficient $\\tan x$, whose integral gives the integrating factor $\\sec x$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Standard form",
+          "bodyLatex": "$\\dfrac{dy}{dx} + y\\tan x = 5\\sec x$, so $\\text{IF} = e^{\\int\\tan x\\,dx} = \\sec x$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integrate",
+          "bodyLatex": "$(y\\sec x)' = 5\\sec^{2}x$ gives $y\\sec x = 5\\tan x + C$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Apply the conditions",
+          "bodyLatex": "$y(0)=0$ gives $C = 0$; at $x = \\pi/4$, $y\\sqrt{2} = 5$, so $y = \\dfrac{5}{\\sqrt{2}} = \\frac{5 \\cdot \\sqrt{2}}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dsolve(cos(x)*y' + y*sin(x) = 5, y(0)=0) at pi/4 = 5*sqrt(2)/2."
+      }
+    },
+    "unlim-M10-q104": {
+      "conceptSummary": "Dividing by $\\cos x$ puts the equation in the linear form with coefficient $\\tan x$, whose integral gives the integrating factor $\\sec x$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Standard form",
+          "bodyLatex": "$\\dfrac{dy}{dx} + y\\tan x = 4\\sec x$, so $\\text{IF} = e^{\\int\\tan x\\,dx} = \\sec x$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integrate",
+          "bodyLatex": "$(y\\sec x)' = 4\\sec^{2}x$ gives $y\\sec x = 4\\tan x + C$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Apply the conditions",
+          "bodyLatex": "$y(0)=0$ gives $C = 0$; at $x = \\pi/4$, $y\\sqrt{2} = 4$, so $y = \\dfrac{4}{\\sqrt{2}} = 2 \\cdot \\sqrt{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dsolve(cos(x)*y' + y*sin(x) = 4, y(0)=0) at pi/4 = 2*sqrt(2)."
+      }
+    },
+    "unlim-M10-q105": {
+      "conceptSummary": "Dividing by $x^{2}$ turns the left side into the derivative of the quotient $y/x$, so the equation integrates at once.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Divide by $x^{2}$",
+          "bodyLatex": "$\\dfrac{xy' - y}{x^{2}} = 5\\cot x$, i.e. $\\left(\\dfrac{y}{x}\\right)' = 5\\cot x$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integrate",
+          "bodyLatex": "$\\dfrac{y}{x} = 5\\ln(\\sin x) + C$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Evaluate at $\\pi/4$",
+          "bodyLatex": "$\\cot\\dfrac{\\pi}{4} = 1$, so the derivative is $5 \\cdot 1 = 5$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: diff(5*log(sin(x)), x).subs(x, pi/4) = 5."
+      }
+    },
+    "unlim-M10-q106": {
+      "conceptSummary": "Dividing by $x^{2}$ turns the left side into the derivative of the quotient $y/x$, so the equation integrates at once.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Divide by $x^{2}$",
+          "bodyLatex": "$\\dfrac{xy' - y}{x^{2}} = 4\\cot x$, i.e. $\\left(\\dfrac{y}{x}\\right)' = 4\\cot x$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integrate",
+          "bodyLatex": "$\\dfrac{y}{x} = 4\\ln(\\sin x) + C$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Evaluate at $\\pi/4$",
+          "bodyLatex": "$\\cot\\dfrac{\\pi}{4} = 1$, so the derivative is $4 \\cdot 1 = 4$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: diff(4*log(sin(x)), x).subs(x, pi/4) = 4."
+      }
+    },
+    "unlim-M10-q107": {
+      "conceptSummary": "Dividing by $x^{2}$ turns the left side into the derivative of the quotient $y/x$, so the equation integrates at once.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Divide by $x^{2}$",
+          "bodyLatex": "$\\dfrac{xy' - y}{x^{2}} = 2\\cot x$, i.e. $\\left(\\dfrac{y}{x}\\right)' = 2\\cot x$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integrate",
+          "bodyLatex": "$\\dfrac{y}{x} = 2\\ln(\\sin x) + C$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Evaluate at $\\pi/4$",
+          "bodyLatex": "$\\cot\\dfrac{\\pi}{4} = 1$, so the derivative is $2 \\cdot 1 = 2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: diff(2*log(sin(x)), x).subs(x, pi/4) = 2."
+      }
+    },
+    "unlim-M10-q108": {
+      "conceptSummary": "Dividing by $x^{2}$ turns the left side into the derivative of the quotient $y/x$, so the equation integrates at once.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Divide by $x^{2}$",
+          "bodyLatex": "$\\dfrac{xy' - y}{x^{2}} = 3\\cot x$, i.e. $\\left(\\dfrac{y}{x}\\right)' = 3\\cot x$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integrate",
+          "bodyLatex": "$\\dfrac{y}{x} = 3\\ln(\\sin x) + C$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Evaluate at $\\pi/4$",
+          "bodyLatex": "$\\cot\\dfrac{\\pi}{4} = 1$, so the derivative is $3 \\cdot 1 = 3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: diff(3*log(sin(x)), x).subs(x, pi/4) = 3."
+      }
+    },
+    "unlim-M10-q109": {
+      "conceptSummary": "With $P = ax$ the integrating factor is a Gaussian factor $e^{ax^{2}/2}$, and the right side then integrates in closed form.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Integrating factor",
+          "bodyLatex": "$\\text{IF} = e^{\\int 3x\\,dx} = e^{3x^{2}/2}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integrate",
+          "bodyLatex": "$(y e^{3x^{2}/2})' = x e^{3x^{2}/2}$ gives $y e^{3x^{2}/2} = \\dfrac{1}{3}e^{3x^{2}/2} + C$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Apply $y(0)=1$ and evaluate",
+          "bodyLatex": "$C = 1 - \\dfrac{1}{3}$, so $y = \\dfrac{1}{3} + \\left(1 - \\dfrac{1}{3}\\right)e^{(-3)x^{2}/2}$ and $y(1) = \\frac{2}{3 \\cdot e^{\\frac{3}{2}}} + \\frac{1}{3}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dsolve(y' + 3*x*y = x, y(0)=1) at x=1 = 2*exp(-3/2)/3 + 1/3."
+      }
+    },
+    "unlim-M10-q110": {
+      "conceptSummary": "With $P = ax$ the integrating factor is a Gaussian factor $e^{ax^{2}/2}$, and the right side then integrates in closed form.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Integrating factor",
+          "bodyLatex": "$\\text{IF} = e^{\\int 4x\\,dx} = e^{4x^{2}/2}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integrate",
+          "bodyLatex": "$(y e^{4x^{2}/2})' = x e^{4x^{2}/2}$ gives $y e^{4x^{2}/2} = \\dfrac{1}{4}e^{4x^{2}/2} + C$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Apply $y(0)=1$ and evaluate",
+          "bodyLatex": "$C = 1 - \\dfrac{1}{4}$, so $y = \\dfrac{1}{4} + \\left(1 - \\dfrac{1}{4}\\right)e^{(-4)x^{2}/2}$ and $y(2) = \\frac{3 + e^{8}}{4 \\cdot e^{8}}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dsolve(y' + 4*x*y = x, y(0)=1) at x=2 = (3 + exp(8))*exp(-8)/4."
+      }
+    },
+    "unlim-M10-q111": {
+      "conceptSummary": "With $P = ax$ the integrating factor is a Gaussian factor $e^{ax^{2}/2}$, and the right side then integrates in closed form.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Integrating factor",
+          "bodyLatex": "$\\text{IF} = e^{\\int 2x\\,dx} = e^{2x^{2}/2}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integrate",
+          "bodyLatex": "$(y e^{2x^{2}/2})' = x e^{2x^{2}/2}$ gives $y e^{2x^{2}/2} = \\dfrac{1}{2}e^{2x^{2}/2} + C$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Apply $y(0)=1$ and evaluate",
+          "bodyLatex": "$C = 1 - \\dfrac{1}{2}$, so $y = \\dfrac{1}{2} + \\left(1 - \\dfrac{1}{2}\\right)e^{(-2)x^{2}/2}$ and $y(1) = \\frac{1 + e}{2 \\cdot e}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dsolve(y' + 2*x*y = x, y(0)=1) at x=1 = (1 + E)*exp(-1)/2."
+      }
+    },
+    "unlim-M10-q112": {
+      "conceptSummary": "With $P = ax$ the integrating factor is a Gaussian factor $e^{ax^{2}/2}$, and the right side then integrates in closed form.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Integrating factor",
+          "bodyLatex": "$\\text{IF} = e^{\\int 3x\\,dx} = e^{3x^{2}/2}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integrate",
+          "bodyLatex": "$(y e^{3x^{2}/2})' = x e^{3x^{2}/2}$ gives $y e^{3x^{2}/2} = \\dfrac{1}{3}e^{3x^{2}/2} + C$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Apply $y(0)=1$ and evaluate",
+          "bodyLatex": "$C = 1 - \\dfrac{1}{3}$, so $y = \\dfrac{1}{3} + \\left(1 - \\dfrac{1}{3}\\right)e^{(-3)x^{2}/2}$ and $y(2) = \\frac{2 + e^{6}}{3 \\cdot e^{6}}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dsolve(y' + 3*x*y = x, y(0)=1) at x=2 = (2 + exp(6))*exp(-6)/3."
+      }
+    },
+    "unlim-M10-q113": {
+      "conceptSummary": "Multiplying by $\\cos x$ makes the coefficient of $y$ a constant multiple of $\\cos x$, so the substitution $t = \\sin x$ linearises the equation.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Put $t = \\sin x$",
+          "bodyLatex": "With $dt = \\cos x\\,dx$ the equation becomes $\\dfrac{dy}{dt} - 3y = 3 + 2t$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve the linear equation",
+          "bodyLatex": "$\\text{IF} = e^{(-3)t}$, so $y = -1 + 0t + C e^{3t}$ after undetermined coefficients."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Apply $y(0)=0$",
+          "bodyLatex": "At $x = 0$, $t = 0$, giving $C$; at $x = \\pi/6$, $t = 1/2$ and $y = - \\frac{14}{9} + \\frac{11 \\cdot e^{\\frac{3}{2}}}{9}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dsolve(sec(x)*y' - 3y = 3 + 2*sin(x), y(0)=0) at x=pi/6 = -14/9 + 11*exp(3/2)/9."
+      }
+    },
+    "unlim-M10-q114": {
+      "conceptSummary": "Multiplying by $\\cos x$ makes the coefficient of $y$ a constant multiple of $\\cos x$, so the substitution $t = \\sin x$ linearises the equation.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Put $t = \\sin x$",
+          "bodyLatex": "With $dt = \\cos x\\,dx$ the equation becomes $\\dfrac{dy}{dt} - 2y = 2 + 1t$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve the linear equation",
+          "bodyLatex": "$\\text{IF} = e^{(-2)t}$, so $y = -1 + 0t + C e^{2t}$ after undetermined coefficients."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Apply $y(0)=0$",
+          "bodyLatex": "At $x = 0$, $t = 0$, giving $C$; at $x = \\pi/6$, $t = 1/2$ and $y = - \\frac{3}{2} + \\frac{5 \\cdot e}{4}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dsolve(sec(x)*y' - 2y = 2 + 1*sin(x), y(0)=0) at x=pi/6 = -3/2 + 5*E/4."
+      }
+    },
+    "unlim-M10-q115": {
+      "conceptSummary": "Multiplying by $\\cos x$ makes the coefficient of $y$ a constant multiple of $\\cos x$, so the substitution $t = \\sin x$ linearises the equation.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Put $t = \\sin x$",
+          "bodyLatex": "With $dt = \\cos x\\,dx$ the equation becomes $\\dfrac{dy}{dt} - 3y = 3 + 1t$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve the linear equation",
+          "bodyLatex": "$\\text{IF} = e^{(-3)t}$, so $y = -1 + 0t + C e^{3t}$ after undetermined coefficients."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Apply $y(0)=0$",
+          "bodyLatex": "At $x = 0$, $t = 0$, giving $C$; at $x = \\pi/6$, $t = 1/2$ and $y = - \\frac{23}{18} + \\frac{10 \\cdot e^{\\frac{3}{2}}}{9}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dsolve(sec(x)*y' - 3y = 3 + 1*sin(x), y(0)=0) at x=pi/6 = -23/18 + 10*exp(3/2)/9."
+      }
+    },
+    "unlim-M10-q116": {
+      "conceptSummary": "Multiplying by $\\cos x$ makes the coefficient of $y$ a constant multiple of $\\cos x$, so the substitution $t = \\sin x$ linearises the equation.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Put $t = \\sin x$",
+          "bodyLatex": "With $dt = \\cos x\\,dx$ the equation becomes $\\dfrac{dy}{dt} - 2y = 2 + 2t$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve the linear equation",
+          "bodyLatex": "$\\text{IF} = e^{(-2)t}$, so $y = -1 - 1t + C e^{2t}$ after undetermined coefficients."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Apply $y(0)=0$",
+          "bodyLatex": "At $x = 0$, $t = 0$, giving $C$; at $x = \\pi/6$, $t = 1/2$ and $y = -2 + \\frac{3 \\cdot e}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dsolve(sec(x)*y' - 2y = 2 + 2*sin(x), y(0)=0) at x=pi/6 = -2 + 3*E/2."
+      }
+    },
+    "unlim-M10-q117": {
+      "conceptSummary": "After dividing by $1+x^{2}$ the coefficient of $y$ integrates to a constant multiple of the inverse tangent, so $t = \\tan^{-1}x$ is the right substitution.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Integrating factor",
+          "bodyLatex": "$\\text{IF} = e^{\\int \\frac{2}{1+x^{2}}dx} = e^{2\\tan^{-1}x}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Substitute $t = \\tan^{-1}x$",
+          "bodyLatex": "$\\dfrac{d}{dt}\\!\\left(y e^{2t}\\right) = 10t\\,e^{2t}$, which integrates by parts."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Apply $y(0)=1$ and evaluate at $x=1$",
+          "bodyLatex": "$t = \\pi/4$ at $x = 1$, and the initial condition fixes the constant, giving $y(1) = - \\frac{5}{2} + \\frac{7}{2 \\cdot e^{\\frac{\\pi}{2}}} + \\frac{5 \\cdot \\pi}{4}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dsolve(...) with y(0)=1 at x=1 = -5/2 + 7*exp(-pi/2)/2 + 5*pi/4."
+      }
+    },
+    "unlim-M10-q118": {
+      "conceptSummary": "After dividing by $1+x^{2}$ the coefficient of $y$ integrates to a constant multiple of the inverse tangent, so $t = \\tan^{-1}x$ is the right substitution.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Integrating factor",
+          "bodyLatex": "$\\text{IF} = e^{\\int \\frac{5}{1+x^{2}}dx} = e^{5\\tan^{-1}x}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Substitute $t = \\tan^{-1}x$",
+          "bodyLatex": "$\\dfrac{d}{dt}\\!\\left(y e^{5t}\\right) = 25t\\,e^{5t}$, which integrates by parts."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Apply $y(0)=1$ and evaluate at $x=1$",
+          "bodyLatex": "$t = \\pi/4$ at $x = 1$, and the initial condition fixes the constant, giving $y(1) = -1 + \\frac{2}{e^{\\frac{5 \\cdot \\pi}{4}}} + \\frac{5 \\cdot \\pi}{4}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dsolve(...) with y(0)=1 at x=1 = -1 + 2*exp(-5*pi/4) + 5*pi/4."
+      }
+    },
+    "unlim-M10-q119": {
+      "conceptSummary": "After dividing by $1+x^{2}$ the coefficient of $y$ integrates to a constant multiple of the inverse tangent, so $t = \\tan^{-1}x$ is the right substitution.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Integrating factor",
+          "bodyLatex": "$\\text{IF} = e^{\\int \\frac{}{1+x^{2}}dx} = e^{\\tan^{-1}x}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Substitute $t = \\tan^{-1}x$",
+          "bodyLatex": "$\\dfrac{d}{dt}\\!\\left(y e^{t}\\right) = 5t\\,e^{t}$, which integrates by parts."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Apply $y(0)=1$ and evaluate at $x=1$",
+          "bodyLatex": "$t = \\pi/4$ at $x = 1$, and the initial condition fixes the constant, giving $y(1) = -5 + \\frac{6}{e^{\\frac{\\pi}{4}}} + \\frac{5 \\cdot \\pi}{4}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dsolve(...) with y(0)=1 at x=1 = -5 + 6*exp(-pi/4) + 5*pi/4."
+      }
+    },
+    "unlim-M10-q120": {
+      "conceptSummary": "After dividing by $1+x^{2}$ the coefficient of $y$ integrates to a constant multiple of the inverse tangent, so $t = \\tan^{-1}x$ is the right substitution.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Integrating factor",
+          "bodyLatex": "$\\text{IF} = e^{\\int \\frac{4}{1+x^{2}}dx} = e^{4\\tan^{-1}x}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Substitute $t = \\tan^{-1}x$",
+          "bodyLatex": "$\\dfrac{d}{dt}\\!\\left(y e^{4t}\\right) = 20t\\,e^{4t}$, which integrates by parts."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Apply $y(0)=1$ and evaluate at $x=1$",
+          "bodyLatex": "$t = \\pi/4$ at $x = 1$, and the initial condition fixes the constant, giving $y(1) = \\frac{9 + 5 \\cdot \\left(-1 + \\pi\\right) \\cdot e^{\\pi}}{4 \\cdot e^{\\pi}}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: dsolve(...) with y(0)=1 at x=1 = (9 + 5*(-1 + pi)*exp(pi))*exp(-pi)/4."
+      }
+    },
+    "unlim-M10-q121": {
+      "conceptSummary": "A first-order equation of higher degree is solved by factorising it in $p = \\dfrac{dy}{dx}$ and integrating each factor separately.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Factor in $p$",
+          "bodyLatex": "$\\left(p - 2e^{x}\\right)\\left(p - 2e^{-x}\\right) = 0$, since the product of the roots is $4$ and their sum is $2(e^{x} + e^{-x})$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integrate each factor",
+          "bodyLatex": "$p = 2e^{x}$ gives $y = 2e^{x} + c$ and $p = 2e^{-x}$ gives $y = -2e^{-x} + c$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read the slope at $x = 0$",
+          "bodyLatex": "At $x = 0$ both factors force the same value $p = 2$, so the slope is $2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: substituting p = 2 and x = 0 into p**2 - 2*(exp(x)+exp(-x))*p + 4 gives 0."
+      }
+    },
+    "unlim-M10-q122": {
+      "conceptSummary": "A first-order equation of higher degree is solved by factorising it in $p = \\dfrac{dy}{dx}$ and integrating each factor separately.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Factor in $p$",
+          "bodyLatex": "$\\left(p - 3e^{x}\\right)\\left(p - 3e^{-x}\\right) = 0$, since the product of the roots is $9$ and their sum is $3(e^{x} + e^{-x})$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integrate each factor",
+          "bodyLatex": "$p = 3e^{x}$ gives $y = 3e^{x} + c$ and $p = 3e^{-x}$ gives $y = -3e^{-x} + c$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read the slope at $x = 0$",
+          "bodyLatex": "At $x = 0$ both factors force the same value $p = 3$, so the slope is $3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: substituting p = 3 and x = 0 into p**2 - 3*(exp(x)+exp(-x))*p + 9 gives 0."
+      }
+    },
+    "unlim-M10-q123": {
+      "conceptSummary": "A first-order equation of higher degree is solved by factorising it in $p = \\dfrac{dy}{dx}$ and integrating each factor separately.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Factor in $p$",
+          "bodyLatex": "$\\left(p - 4e^{x}\\right)\\left(p - 4e^{-x}\\right) = 0$, since the product of the roots is $16$ and their sum is $4(e^{x} + e^{-x})$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integrate each factor",
+          "bodyLatex": "$p = 4e^{x}$ gives $y = 4e^{x} + c$ and $p = 4e^{-x}$ gives $y = -4e^{-x} + c$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read the slope at $x = 0$",
+          "bodyLatex": "At $x = 0$ both factors force the same value $p = 4$, so the slope is $4$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: substituting p = 4 and x = 0 into p**2 - 4*(exp(x)+exp(-x))*p + 16 gives 0."
+      }
+    },
+    "unlim-M10-q124": {
+      "conceptSummary": "A first-order equation of higher degree is solved by factorising it in $p = \\dfrac{dy}{dx}$ and integrating each factor separately.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Factor in $p$",
+          "bodyLatex": "$\\left(p - 5e^{x}\\right)\\left(p - 5e^{-x}\\right) = 0$, since the product of the roots is $25$ and their sum is $5(e^{x} + e^{-x})$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integrate each factor",
+          "bodyLatex": "$p = 5e^{x}$ gives $y = 5e^{x} + c$ and $p = 5e^{-x}$ gives $y = -5e^{-x} + c$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read the slope at $x = 0$",
+          "bodyLatex": "At $x = 0$ both factors force the same value $p = 5$, so the slope is $5$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: substituting p = 5 and x = 0 into p**2 - 5*(exp(x)+exp(-x))*p + 25 gives 0."
+      }
+    },
+    "unlim-M10-q125": {
+      "conceptSummary": "Differentiating the Clairaut form $y = xp + f(p)$ in $x$ gives $p' (x + f'(p)) = 0$: the branch $p' = 0$ is the general solution and the other branch is the singular solution.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Differentiate",
+          "bodyLatex": "$p = p + (x + 2p)\\dfrac{dp}{dx}$, so either $\\dfrac{dp}{dx} = 0$ or $x + 2p = 0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "General and singular branches",
+          "bodyLatex": "$p = c$ gives $y = cx + c^{2}$; eliminating $p$ between $p = -\\dfrac{x}{2}$ and the equation gives $x^{2} + 4y = 0$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Evaluate the singular branch",
+          "bodyLatex": "At $x = 1$: $y = -\\dfrac{1}{4} = - \\frac{1}{4}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: solving x**2 + 4*y = 0 for y at x=1 gives -1/4."
+      }
+    },
+    "unlim-M10-q126": {
+      "conceptSummary": "Differentiating the Clairaut form $y = xp + f(p)$ in $x$ gives $p' (x + f'(p)) = 0$: the branch $p' = 0$ is the general solution and the other branch is the singular solution.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Differentiate",
+          "bodyLatex": "$p = p + (x + 10p)\\dfrac{dp}{dx}$, so either $\\dfrac{dp}{dx} = 0$ or $x + 10p = 0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "General and singular branches",
+          "bodyLatex": "$p = c$ gives $y = cx + 5c^{2}$; eliminating $p$ between $p = -\\dfrac{x}{10}$ and the equation gives $x^{2} + 20y = 0$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Evaluate the singular branch",
+          "bodyLatex": "At $x = 1$: $y = -\\dfrac{1}{20} = - \\frac{1}{20}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: solving x**2 + 20*y = 0 for y at x=1 gives -1/20."
+      }
+    },
+    "unlim-M10-q127": {
+      "conceptSummary": "Differentiating the Clairaut form $y = xp + f(p)$ in $x$ gives $p' (x + f'(p)) = 0$: the branch $p' = 0$ is the general solution and the other branch is the singular solution.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Differentiate",
+          "bodyLatex": "$p = p + (x + 6p)\\dfrac{dp}{dx}$, so either $\\dfrac{dp}{dx} = 0$ or $x + 6p = 0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "General and singular branches",
+          "bodyLatex": "$p = c$ gives $y = cx + 3c^{2}$; eliminating $p$ between $p = -\\dfrac{x}{6}$ and the equation gives $x^{2} + 12y = 0$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Evaluate the singular branch",
+          "bodyLatex": "At $x = 1$: $y = -\\dfrac{1}{12} = - \\frac{1}{12}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: solving x**2 + 12*y = 0 for y at x=1 gives -1/12."
+      }
+    },
+    "unlim-M10-q128": {
+      "conceptSummary": "Differentiating the Clairaut form $y = xp + f(p)$ in $x$ gives $p' (x + f'(p)) = 0$: the branch $p' = 0$ is the general solution and the other branch is the singular solution.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Differentiate",
+          "bodyLatex": "$p = p + (x + 8p)\\dfrac{dp}{dx}$, so either $\\dfrac{dp}{dx} = 0$ or $x + 8p = 0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "General and singular branches",
+          "bodyLatex": "$p = c$ gives $y = cx + 4c^{2}$; eliminating $p$ between $p = -\\dfrac{x}{8}$ and the equation gives $x^{2} + 16y = 0$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Evaluate the singular branch",
+          "bodyLatex": "At $x = 1$: $y = -\\dfrac{1}{16} = - \\frac{1}{16}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: solving x**2 + 16*y = 0 for y at x=1 gives -1/16."
+      }
+    },
+    "unlim-M10-q129": {
+      "conceptSummary": "A higher-degree equation in $p = \\dfrac{dy}{dx}$ splits into separate first-degree equations, one per root.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Factor in $p$",
+          "bodyLatex": "$\\left(p - 3\\right)\\left(p - 5\\right) = 0$, since the roots have sum $8$ and product $15$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integrate each root",
+          "bodyLatex": "$p = 3$ gives $y = 3x + c$ and $p = 5$ gives $y = 5x + c$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Compare the slopes",
+          "bodyLatex": "The larger slope is $5$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: roots of p**2 - 8*p + 15 are 3 and 5."
+      }
+    },
+    "unlim-M10-q130": {
+      "conceptSummary": "A higher-degree equation in $p = \\dfrac{dy}{dx}$ splits into separate first-degree equations, one per root.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Factor in $p$",
+          "bodyLatex": "$\\left(p - 4\\right)\\left(p - 7\\right) = 0$, since the roots have sum $11$ and product $28$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integrate each root",
+          "bodyLatex": "$p = 4$ gives $y = 4x + c$ and $p = 7$ gives $y = 7x + c$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Compare the slopes",
+          "bodyLatex": "The larger slope is $7$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: roots of p**2 - 11*p + 28 are 4 and 7."
+      }
+    },
+    "unlim-M10-q131": {
+      "conceptSummary": "A higher-degree equation in $p = \\dfrac{dy}{dx}$ splits into separate first-degree equations, one per root.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Factor in $p$",
+          "bodyLatex": "$\\left(p - 2\\right)\\left(p - 5\\right) = 0$, since the roots have sum $7$ and product $10$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integrate each root",
+          "bodyLatex": "$p = 2$ gives $y = 2x + c$ and $p = 5$ gives $y = 5x + c$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Compare the slopes",
+          "bodyLatex": "The larger slope is $5$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: roots of p**2 - 7*p + 10 are 2 and 5."
+      }
+    },
+    "unlim-M10-q132": {
+      "conceptSummary": "A higher-degree equation in $p = \\dfrac{dy}{dx}$ splits into separate first-degree equations, one per root.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Factor in $p$",
+          "bodyLatex": "$\\left(p - 3\\right)\\left(p - 7\\right) = 0$, since the roots have sum $10$ and product $21$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integrate each root",
+          "bodyLatex": "$p = 3$ gives $y = 3x + c$ and $p = 7$ gives $y = 7x + c$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Compare the slopes",
+          "bodyLatex": "The larger slope is $7$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: roots of p**2 - 10*p + 21 are 3 and 7."
+      }
+    },
+    "unlim-M10-q133": {
+      "conceptSummary": "For a one-parameter family, eliminate the parameter by differentiation and then replace the slope by its negative reciprocal; the two slopes must multiply to $-1$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Eliminate $c$",
+          "bodyLatex": "$y = 2cx$ gives $\\dfrac{dy}{dx} = \\dfrac{y}{x}$, independent of $c$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Replace the slope",
+          "bodyLatex": "$\\dfrac{dy}{dx} = -\\dfrac{x}{y}$, so $y\\,dy = -x\\,dx$ and $x^{2} + y^{2} = C$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Apply $(3, 4)$",
+          "bodyLatex": "$C = 9 + 16 = 25$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: the radial slope x/y and the line slope 2c = y/x multiply to 1, while (-x/y)(y/x) = -1 as required."
+      }
+    },
+    "unlim-M10-q134": {
+      "conceptSummary": "For a one-parameter family, eliminate the parameter by differentiation and then replace the slope by its negative reciprocal; the two slopes must multiply to $-1$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Eliminate $c$",
+          "bodyLatex": "$y = 5cx$ gives $\\dfrac{dy}{dx} = \\dfrac{y}{x}$, independent of $c$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Replace the slope",
+          "bodyLatex": "$\\dfrac{dy}{dx} = -\\dfrac{x}{y}$, so $y\\,dy = -x\\,dx$ and $x^{2} + y^{2} = C$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Apply $(3, 4)$",
+          "bodyLatex": "$C = 9 + 16 = 25$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: the radial slope x/y and the line slope 5c = y/x multiply to 1, while (-x/y)(y/x) = -1 as required."
+      }
+    },
+    "unlim-M10-q135": {
+      "conceptSummary": "For a one-parameter family, eliminate the parameter by differentiation and then replace the slope by its negative reciprocal; the two slopes must multiply to $-1$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Eliminate $c$",
+          "bodyLatex": "$y = 3cx$ gives $\\dfrac{dy}{dx} = \\dfrac{y}{x}$, independent of $c$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Replace the slope",
+          "bodyLatex": "$\\dfrac{dy}{dx} = -\\dfrac{x}{y}$, so $y\\,dy = -x\\,dx$ and $x^{2} + y^{2} = C$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Apply $(3, 4)$",
+          "bodyLatex": "$C = 9 + 16 = 25$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: the radial slope x/y and the line slope 3c = y/x multiply to 1, while (-x/y)(y/x) = -1 as required."
+      }
+    },
+    "unlim-M10-q136": {
+      "conceptSummary": "For a one-parameter family, eliminate the parameter by differentiation and then replace the slope by its negative reciprocal; the two slopes must multiply to $-1$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Eliminate $c$",
+          "bodyLatex": "$y = 4cx$ gives $\\dfrac{dy}{dx} = \\dfrac{y}{x}$, independent of $c$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Replace the slope",
+          "bodyLatex": "$\\dfrac{dy}{dx} = -\\dfrac{x}{y}$, so $y\\,dy = -x\\,dx$ and $x^{2} + y^{2} = C$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Apply $(3, 4)$",
+          "bodyLatex": "$C = 9 + 16 = 25$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: the radial slope x/y and the line slope 4c = y/x multiply to 1, while (-x/y)(y/x) = -1 as required."
+      }
+    },
+    "unlim-M10-q137": {
+      "conceptSummary": "For constant coefficients the auxiliary equation gives the complementary function; a repeated root $m$ contributes $(c_{1} + c_{2}x)e^{mx}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Auxiliary equation",
+          "bodyLatex": "$m^{2} - 4m + 4 = 0$, i.e. $(m - 2)^{2} = 0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Read the root",
+          "bodyLatex": "The double root is $m = 2$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Write the C.F.",
+          "bodyLatex": "$y_{\\text{CF}} = (c_{1} + c_{2}x)e^{2x}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: roots of m**2 - 4*m + 4 are both 2 (discriminant 0)."
+      }
+    },
+    "unlim-M10-q138": {
+      "conceptSummary": "For constant coefficients the auxiliary equation gives the complementary function; a repeated root $m$ contributes $(c_{1} + c_{2}x)e^{mx}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Auxiliary equation",
+          "bodyLatex": "$m^{2} - 2m +  = 0$, i.e. $(m - 1)^{2} = 0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Read the root",
+          "bodyLatex": "The double root is $m = 1$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Write the C.F.",
+          "bodyLatex": "$y_{\\text{CF}} = (c_{1} + c_{2}x)e^{x}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: roots of m**2 - 2*m + 1 are both 1 (discriminant 0)."
+      }
+    },
+    "unlim-M10-q139": {
+      "conceptSummary": "For constant coefficients the auxiliary equation gives the complementary function; a repeated root $m$ contributes $(c_{1} + c_{2}x)e^{mx}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Auxiliary equation",
+          "bodyLatex": "$m^{2} - 8m + 16 = 0$, i.e. $(m - 4)^{2} = 0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Read the root",
+          "bodyLatex": "The double root is $m = 4$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Write the C.F.",
+          "bodyLatex": "$y_{\\text{CF}} = (c_{1} + c_{2}x)e^{4x}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: roots of m**2 - 8*m + 16 are both 4 (discriminant 0)."
+      }
+    },
+    "unlim-M10-q140": {
+      "conceptSummary": "For constant coefficients the auxiliary equation gives the complementary function; a repeated root $m$ contributes $(c_{1} + c_{2}x)e^{mx}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Auxiliary equation",
+          "bodyLatex": "$m^{2} - 10m + 25 = 0$, i.e. $(m - 5)^{2} = 0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Read the root",
+          "bodyLatex": "The double root is $m = 5$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Write the C.F.",
+          "bodyLatex": "$y_{\\text{CF}} = (c_{1} + c_{2}x)e^{5x}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: roots of m**2 - 10*m + 25 are both 5 (discriminant 0)."
+      }
+    },
+    "unlim-M10-q141": {
+      "conceptSummary": "Purely imaginary auxiliary roots $\\pm i\\beta$ give $\\cos \\beta x$ and $\\sin \\beta x$ with no exponential factor.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Auxiliary equation",
+          "bodyLatex": "$m^{2} + 36 = 0$ gives $m = \\pm 6i$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Identify $\\omega$",
+          "bodyLatex": "Here $\\alpha = 0$ and $\\beta = 6$, so $\\omega = 6$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: roots of m**2 + 36 are +/- 6*I."
+      }
+    },
+    "unlim-M10-q142": {
+      "conceptSummary": "Purely imaginary auxiliary roots $\\pm i\\beta$ give $\\cos \\beta x$ and $\\sin \\beta x$ with no exponential factor.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Auxiliary equation",
+          "bodyLatex": "$m^{2} + 4 = 0$ gives $m = \\pm 2i$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Identify $\\omega$",
+          "bodyLatex": "Here $\\alpha = 0$ and $\\beta = 2$, so $\\omega = 2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: roots of m**2 + 4 are +/- 2*I."
+      }
+    },
+    "unlim-M10-q143": {
+      "conceptSummary": "Purely imaginary auxiliary roots $\\pm i\\beta$ give $\\cos \\beta x$ and $\\sin \\beta x$ with no exponential factor.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Auxiliary equation",
+          "bodyLatex": "$m^{2} + 25 = 0$ gives $m = \\pm 5i$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Identify $\\omega$",
+          "bodyLatex": "Here $\\alpha = 0$ and $\\beta = 5$, so $\\omega = 5$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: roots of m**2 + 25 are +/- 5*I."
+      }
+    },
+    "unlim-M10-q144": {
+      "conceptSummary": "Purely imaginary auxiliary roots $\\pm i\\beta$ give $\\cos \\beta x$ and $\\sin \\beta x$ with no exponential factor.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Auxiliary equation",
+          "bodyLatex": "$m^{2} + 9 = 0$ gives $m = \\pm 3i$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Identify $\\omega$",
+          "bodyLatex": "Here $\\alpha = 0$ and $\\beta = 3$, so $\\omega = 3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: roots of m**2 + 9 are +/- 3*I."
+      }
+    },
+    "unlim-M10-q145": {
+      "conceptSummary": "For an $e^{kx}$ forcing the particular integral is $e^{kx}/f(k)$, provided $f(k) \\neq 0$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Auxiliary equation",
+          "bodyLatex": "$m^{2} + 0m - 9 = 0$ factors as $(m + 3)(m - 3) = 0$, so $m = (-3)$ or $m = 3$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate $f(k)$",
+          "bodyLatex": "$f(7) = (7 + 3)(7 - 3) = 40$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Write $A$",
+          "bodyLatex": "$A = \\dfrac{1}{f(7)} = \\frac{1}{40}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: substituted A = 1/((7+3)(7-3)) into the operator on e**(7x) gives e**(7x)."
+      }
+    },
+    "unlim-M10-q146": {
+      "conceptSummary": "For an $e^{kx}$ forcing the particular integral is $e^{kx}/f(k)$, provided $f(k) \\neq 0$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Auxiliary equation",
+          "bodyLatex": "$m^{2} + 0m - 4 = 0$ factors as $(m + 2)(m - 2) = 0$, so $m = (-2)$ or $m = 2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate $f(k)$",
+          "bodyLatex": "$f(5) = (5 + 2)(5 - 2) = 21$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Write $A$",
+          "bodyLatex": "$A = \\dfrac{1}{f(5)} = \\frac{1}{21}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: substituted A = 1/((5+2)(5-2)) into the operator on e**(5x) gives e**(5x)."
+      }
+    },
+    "unlim-M10-q147": {
+      "conceptSummary": "For an $e^{kx}$ forcing the particular integral is $e^{kx}/f(k)$, provided $f(k) \\neq 0$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Auxiliary equation",
+          "bodyLatex": "$m^{2} + 0m - 9 = 0$ factors as $(m + 3)(m - 3) = 0$, so $m = (-3)$ or $m = 3$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate $f(k)$",
+          "bodyLatex": "$f(5) = (5 + 3)(5 - 3) = 16$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Write $A$",
+          "bodyLatex": "$A = \\dfrac{1}{f(5)} = \\frac{1}{16}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: substituted A = 1/((5+3)(5-3)) into the operator on e**(5x) gives e**(5x)."
+      }
+    },
+    "unlim-M10-q148": {
+      "conceptSummary": "For an $e^{kx}$ forcing the particular integral is $e^{kx}/f(k)$, provided $f(k) \\neq 0$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Auxiliary equation",
+          "bodyLatex": "$m^{2} - 1m - 6 = 0$ factors as $(m + 2)(m - 3) = 0$, so $m = (-2)$ or $m = 3$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate $f(k)$",
+          "bodyLatex": "$f(6) = (6 + 2)(6 - 3) = 24$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Write $A$",
+          "bodyLatex": "$A = \\dfrac{1}{f(6)} = \\frac{1}{24}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: substituted A = 1/((6+2)(6-3)) into the operator on e**(6x) gives e**(6x)."
+      }
+    },
+    "unlim-M10-q149": {
+      "conceptSummary": "For a polynomial forcing, expand $1/f(D)$ as a series in $D$ and keep only the terms that do not annihilate the polynomial.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Expand the operator",
+          "bodyLatex": "$\\dfrac{1}{D^{2} - 9} = -\\dfrac{1}{9}\\left(1 - \\dfrac{D^{2}}{9}\\right)^{-1}$, and $D^{2}$ kills the linear forcing."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Read the coefficient",
+          "bodyLatex": "$y_{\\text{PI}} = -\\dfrac{2}{9}x$, so $B = - \\frac{2}{9}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: y'' - 9y for y = -2/9*x gives 2x."
+      }
+    },
+    "unlim-M10-q150": {
+      "conceptSummary": "For a polynomial forcing, expand $1/f(D)$ as a series in $D$ and keep only the terms that do not annihilate the polynomial.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Expand the operator",
+          "bodyLatex": "$\\dfrac{1}{D^{2} - 4} = -\\dfrac{1}{4}\\left(1 - \\dfrac{D^{2}}{4}\\right)^{-1}$, and $D^{2}$ kills the linear forcing."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Read the coefficient",
+          "bodyLatex": "$y_{\\text{PI}} = -\\dfrac{}{4}x$, so $B = - \\frac{1}{4}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: y'' - 4y for y = -1/4*x gives 1x."
+      }
+    },
+    "unlim-M10-q151": {
+      "conceptSummary": "For a polynomial forcing, expand $1/f(D)$ as a series in $D$ and keep only the terms that do not annihilate the polynomial.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Expand the operator",
+          "bodyLatex": "$\\dfrac{1}{D^{2} - 9} = -\\dfrac{1}{9}\\left(1 - \\dfrac{D^{2}}{9}\\right)^{-1}$, and $D^{2}$ kills the linear forcing."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Read the coefficient",
+          "bodyLatex": "$y_{\\text{PI}} = -\\dfrac{}{9}x$, so $B = - \\frac{1}{9}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: y'' - 9y for y = -1/9*x gives 1x."
+      }
+    },
+    "unlim-M10-q152": {
+      "conceptSummary": "For a polynomial forcing, expand $1/f(D)$ as a series in $D$ and keep only the terms that do not annihilate the polynomial.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Expand the operator",
+          "bodyLatex": "$\\dfrac{1}{D^{2} - 4} = -\\dfrac{1}{4}\\left(1 - \\dfrac{D^{2}}{4}\\right)^{-1}$, and $D^{2}$ kills the linear forcing."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Read the coefficient",
+          "bodyLatex": "$y_{\\text{PI}} = -\\dfrac{3}{4}x$, so $B = - \\frac{3}{4}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: y'' - 4y for y = -3/4*x gives 3x."
+      }
+    },
+    "unlim-M10-q153": {
+      "conceptSummary": "For a sine or cosine forcing, replace $D^{2}$ by $-\\omega^{2}$ in the operator and divide.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Replace $D^{2}$",
+          "bodyLatex": "$D^{2} \\to -9$, so the operator becomes $55$ on $\\sin 3x$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Read the coefficient",
+          "bodyLatex": "$A = \\dfrac{1}{55} = \\frac{1}{55}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: substituting A = 1/55 in y'' + 64y gives sin(3x)."
+      }
+    },
+    "unlim-M10-q154": {
+      "conceptSummary": "For a sine or cosine forcing, replace $D^{2}$ by $-\\omega^{2}$ in the operator and divide.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Replace $D^{2}$",
+          "bodyLatex": "$D^{2} \\to -16$, so the operator becomes $48$ on $\\sin 4x$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Read the coefficient",
+          "bodyLatex": "$A = \\dfrac{1}{48} = \\frac{1}{48}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: substituting A = 1/48 in y'' + 64y gives sin(4x)."
+      }
+    },
+    "unlim-M10-q155": {
+      "conceptSummary": "For a sine or cosine forcing, replace $D^{2}$ by $-\\omega^{2}$ in the operator and divide.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Replace $D^{2}$",
+          "bodyLatex": "$D^{2} \\to -9$, so the operator becomes $27$ on $\\sin 3x$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Read the coefficient",
+          "bodyLatex": "$A = \\dfrac{1}{27} = \\frac{1}{27}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: substituting A = 1/27 in y'' + 36y gives sin(3x)."
+      }
+    },
+    "unlim-M10-q156": {
+      "conceptSummary": "For a sine or cosine forcing, replace $D^{2}$ by $-\\omega^{2}$ in the operator and divide.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Replace $D^{2}$",
+          "bodyLatex": "$D^{2} \\to -25$, so the operator becomes $11$ on $\\sin 5x$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Read the coefficient",
+          "bodyLatex": "$A = \\dfrac{1}{11} = \\frac{1}{11}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: substituting A = 1/11 in y'' + 36y gives sin(5x)."
+      }
+    },
+    "unlim-M10-q157": {
+      "conceptSummary": "For $e^{ax}V(x)$ the rule $\\dfrac{1}{f(D)}e^{ax}V(x) = e^{ax}\\dfrac{1}{f(D+a)}V(x)$ moves the exponential out and shifts the operator.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Shift the operator",
+          "bodyLatex": "$f(D+a) = (D+a)^{2} -  = D^{2} + 6D + 8$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Invert on the polynomial $x$",
+          "bodyLatex": "Since $D^{2}x = 0$, $\\dfrac{1}{6D + 8}x = \\dfrac{1}{8}\\left(1 - \\dfrac{6D}{8}\\right)x = \\dfrac{x}{8} - \\dfrac{6}{64}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read $C_{1}$",
+          "bodyLatex": "$C_{1} = \\dfrac{1}{8} = \\frac{1}{8}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: substituting e**(3x)*(x/8 - 6/64) into y'' - 1y gives x*e**(3x)."
+      }
+    },
+    "unlim-M10-q158": {
+      "conceptSummary": "For $e^{ax}V(x)$ the rule $\\dfrac{1}{f(D)}e^{ax}V(x) = e^{ax}\\dfrac{1}{f(D+a)}V(x)$ moves the exponential out and shifts the operator.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Shift the operator",
+          "bodyLatex": "$f(D+a) = (D+a)^{2} - 36 = D^{2} + 4D - 32$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Invert on the polynomial $x$",
+          "bodyLatex": "Since $D^{2}x = 0$, $\\dfrac{1}{4D - 32}x = \\dfrac{1}{(-32)}\\left(1 - \\dfrac{4D}{(-32)}\\right)x = \\dfrac{x}{(-32)} - \\dfrac{4}{1024}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read $C_{1}$",
+          "bodyLatex": "$C_{1} = \\dfrac{1}{(-32)} = - \\frac{1}{32}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: substituting e**(2x)*(x/-32 - 4/1024) into y'' - 36y gives x*e**(2x)."
+      }
+    },
+    "unlim-M10-q159": {
+      "conceptSummary": "For $e^{ax}V(x)$ the rule $\\dfrac{1}{f(D)}e^{ax}V(x) = e^{ax}\\dfrac{1}{f(D+a)}V(x)$ moves the exponential out and shifts the operator.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Shift the operator",
+          "bodyLatex": "$f(D+a) = (D+a)^{2} - 36 = D^{2} + 8D - 20$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Invert on the polynomial $x$",
+          "bodyLatex": "Since $D^{2}x = 0$, $\\dfrac{1}{8D - 20}x = \\dfrac{1}{(-20)}\\left(1 - \\dfrac{8D}{(-20)}\\right)x = \\dfrac{x}{(-20)} - \\dfrac{8}{400}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read $C_{1}$",
+          "bodyLatex": "$C_{1} = \\dfrac{1}{(-20)} = - \\frac{1}{20}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: substituting e**(4x)*(x/-20 - 8/400) into y'' - 36y gives x*e**(4x)."
+      }
+    },
+    "unlim-M10-q160": {
+      "conceptSummary": "For $e^{ax}V(x)$ the rule $\\dfrac{1}{f(D)}e^{ax}V(x) = e^{ax}\\dfrac{1}{f(D+a)}V(x)$ moves the exponential out and shifts the operator.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Shift the operator",
+          "bodyLatex": "$f(D+a) = (D+a)^{2} - 25 = D^{2} + 4D - 21$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Invert on the polynomial $x$",
+          "bodyLatex": "Since $D^{2}x = 0$, $\\dfrac{1}{4D - 21}x = \\dfrac{1}{(-21)}\\left(1 - \\dfrac{4D}{(-21)}\\right)x = \\dfrac{x}{(-21)} - \\dfrac{4}{441}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read $C_{1}$",
+          "bodyLatex": "$C_{1} = \\dfrac{1}{(-21)} = - \\frac{1}{21}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: substituting e**(2x)*(x/-21 - 4/441) into y'' - 25y gives x*e**(2x)."
+      }
+    },
+    "unlim-M10-q161": {
+      "conceptSummary": "When the forcing frequency is itself a root of the auxiliary equation, the usual $e^{kx}/f(k)$ fails and the trial solution must be multiplied by a power of $x$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Spot the resonance",
+          "bodyLatex": "The root $m = 1$ is double, and $e^{x}$ is the forcing, so $f(1) = 0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Multiply by $x^{2}$",
+          "bodyLatex": "Try $y = \\lambda x^{2}e^{x}$: applying $(D-1)^{2}$ twice gives $(D-1)^{2}\\left(\\lambda x^{2}e^{x}\\right) = 2\\lambda e^{x}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Match the coefficient",
+          "bodyLatex": "$2\\lambda = 4$, so $\\lambda = \\dfrac{4}{2} = 2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: y'' - 2y' + 1y for y = 2*x**2*exp(1x) gives 4*exp(1x)."
+      }
+    },
+    "unlim-M10-q162": {
+      "conceptSummary": "When the forcing frequency is itself a root of the auxiliary equation, the usual $e^{kx}/f(k)$ fails and the trial solution must be multiplied by a power of $x$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Spot the resonance",
+          "bodyLatex": "The root $m = 2$ is double, and $e^{2x}$ is the forcing, so $f(2) = 0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Multiply by $x^{2}$",
+          "bodyLatex": "Try $y = \\lambda x^{2}e^{2x}$: applying $(D-2)^{2}$ twice gives $(D-2)^{2}\\left(\\lambda x^{2}e^{2x}\\right) = 2\\lambda e^{2x}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Match the coefficient",
+          "bodyLatex": "$2\\lambda = 5$, so $\\lambda = \\dfrac{5}{2} = \\frac{5}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: y'' - 4y' + 4y for y = 5/2*x**2*exp(2x) gives 5*exp(2x)."
+      }
+    },
+    "unlim-M10-q163": {
+      "conceptSummary": "When the forcing frequency is itself a root of the auxiliary equation, the usual $e^{kx}/f(k)$ fails and the trial solution must be multiplied by a power of $x$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Spot the resonance",
+          "bodyLatex": "The root $m = 1$ is double, and $e^{x}$ is the forcing, so $f(1) = 0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Multiply by $x^{2}$",
+          "bodyLatex": "Try $y = \\lambda x^{2}e^{x}$: applying $(D-1)^{2}$ twice gives $(D-1)^{2}\\left(\\lambda x^{2}e^{x}\\right) = 2\\lambda e^{x}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Match the coefficient",
+          "bodyLatex": "$2\\lambda = 3$, so $\\lambda = \\dfrac{3}{2} = \\frac{3}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: y'' - 2y' + 1y for y = 3/2*x**2*exp(1x) gives 3*exp(1x)."
+      }
+    },
+    "unlim-M10-q164": {
+      "conceptSummary": "When the forcing frequency is itself a root of the auxiliary equation, the usual $e^{kx}/f(k)$ fails and the trial solution must be multiplied by a power of $x$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Spot the resonance",
+          "bodyLatex": "The root $m = 1$ is double, and $e^{x}$ is the forcing, so $f(1) = 0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Multiply by $x^{2}$",
+          "bodyLatex": "Try $y = \\lambda x^{2}e^{x}$: applying $(D-1)^{2}$ twice gives $(D-1)^{2}\\left(\\lambda x^{2}e^{x}\\right) = 2\\lambda e^{x}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Match the coefficient",
+          "bodyLatex": "$2\\lambda = 5$, so $\\lambda = \\dfrac{5}{2} = \\frac{5}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: y'' - 2y' + 1y for y = 5/2*x**2*exp(1x) gives 5*exp(1x)."
       }
     }
   }

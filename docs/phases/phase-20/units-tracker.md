@@ -62,7 +62,7 @@
 | M06 | MATH | Differential Calculus | 4 | 38 | 14 | 52 | 56 | 224 | DONE (exact-four) | JELET-focused exact-four normalization + 52 new templates at `d86201e` (`293ae71..d86201e`; `38` Tier-1 + `14` Tier-2); independent Step 8 Round-2 `APPROVE` (2026-12-07) |
 | M07 | MATH | Application of Derivative | 4 | 17 | 19 | 36 | 40 | 160 | DONE (exact-four) | `cbe0586` (remediating `2c644cb`); independent Step 8 Round-2 `APPROVE` with no findings (2026-12-07) |
 | M09 | MATH | Integral Calculus | 4 | 24 | 11 | 35 | 39 | 156 | DONE (exact-four) | `134e73e` on `arena/7495261f-jelet` (unit `e872afe`); 35 new templates (`24` Tier-1 + `11` Tier-2); generator fixes: quotient-rule `1/m`, `f'/f` numerator, int/int Float leak. Step 8 Round-1 `CHANGES REQUIRED` (blocker: `quotient_rule_reverse` solution text taught a wrong antiderivative while its key was right) — fixed plus 4 further solution-text defects in the same sweep, 2 new regression tests (suite 11/11). Round-2 `APPROVE` (2026-12-08) |
-| M10 | MATH | Ordinary Differential Equations | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
+| M10 | MATH | Ordinary Differential Equations | 4 | 29 | 2 | 31 | 35 | 140 | DONE (exact-four) | 31 new templates (`29` Tier-1 + `2` Tier-2) on `arena/b93466b8-jelet`; generator fix: `ode_pi_distinct_real` printed `D^2 + (q-p)D - pq` while keying `1/((k+p)(k-q))`. Gates green (`verify_bank` 2,828 / `render_check` 2,828 / corpus / solutions), `calibration_report` regenerated; Step 8 review pending |
 | M11 | MATH | Probability | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
 | P01 | PHYS | Units, Dimensions & Measurement | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
 | P02 | PHYS | Kinematics | 4 | — | — | — | 4 | 40 | NOT STARTED | — |

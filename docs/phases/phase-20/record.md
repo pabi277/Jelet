@@ -3000,3 +3000,197 @@ M07 is **awaiting the mandatory independent Step 8 review** and is not marked DO
 - **M09 is now DONE (9 / 42 units)** in `units-tracker.md`. Repository totals:
   **485 templates / 2,728 questions**. This closure does not authorize
   merging to `main`; owner sign-off remains required by `AGENTS.md` §5.5.
+
+### Unit M10 — Ordinary Differential Equations (`Math-J`) — Steps 0–7 (`2026-12-11`)
+
+#### Step 0 — inventory and scope decision
+
+- **Baseline:** 4 legacy templates / 40 questions (`ode_constant_slope`,
+  `ode_linear_forcing`, `ode_cubic_forcing`, `ode_decay_poly`). The first four
+  draws of each template remain byte-identical (16/16 legacy questions
+  compared against `HEAD` with **0** field diffs); legacy IDs
+  `q005..q010`, `q015..q020`, `q025..q030`, `q035..q040` are retired and never
+  reassigned.
+- **Sources surveyed:** the `Math-J` scope row (`docs/01`: order and degree,
+  variable separable, homogeneous, exact, linear first order and integrating
+  factors, first-order higher degree, Clairaut, second order with constant
+  coefficients, complementary function and particular integral); the M10 study
+  pack (`_data/units/M10.json`); the in-repo JELET PYQ corpus (13 M10 items in
+  the 2022–25 papers plus `JELET_2026` Q15/Q19/Q39); and the Drive
+  `google_drive/` collections searched for `[M10 · …]` index tags. The INDEX
+  matrix puts the M10 pool at **285** items — repo 2022–25 = 13 ·
+  JELET-2026 = 3 · JELET legacy = 39 · WBJEE 2015–26 = 19 · JEE Main 2019–26 =
+  211.
+- **Tier 1 (29 new templates, PYQ-backed):** `ode_order_degree_linear`
+  (JELET 2019 Q10; JEE Main 2025), `ode_order_degree_quadratic` (WBJEE 2021;
+  JEE Main 2019–26), `ode_order_degree_radical` (JELET legacy; JEE Main),
+  `ode_separable_exponential` (JELET 2023), `ode_separable_arctan`
+  (JELET 2019), `ode_separable_logistic` (JEE Main 2026),
+  `ode_homogeneous_classic` (JEE Main 2026; JELET 2022),
+  `ode_homogeneous_parameter` (JELET 2025),
+  `ode_homogeneous_tan_substitution` (JELET 2022),
+  `ode_exact_polynomial` (JELET 2022; JEE Main 2026),
+  `ode_exact_grouped` (JELET 2022), `ode_exact_integrating_factor`
+  (JELET 2026 Q39), `ode_exact_solution_curve` (JELET 2022, 2024),
+  `ode_integrating_factor_power` (JELET 2024 / 2026),
+  `ode_linear_sin_coefficient` (JELET 2024), `ode_linear_sec_tan`
+  (JELET 2019 Q13; JEE Main 2026), `ode_linear_reciprocal` (JELET 2025),
+  `ode_linear_initial_value` (JEE Main 2026 21-Jan; JELET 2026),
+  `ode_linear_substitution_trig` (JEE Main 2026 21-Jan),
+  `ode_linear_multiply_arctan` (JEE Main 2026 21-Jan Morning),
+  `ode_higher_degree_solvable_p` (JELET 2025 Q34), `ode_clairaut`
+  (JELET 2023 Q40), `ode_higher_degree_quadratic_p` (JEE Main 2026; JELET
+  legacy), `ode_cf_repeated_root` (JELET 2022 Q28), `ode_cf_complex_roots`
+  (JELET 2019 Q14), `ode_pi_distinct_real` (JELET 2019; JEE Main 2026),
+  `ode_pi_polynomial` (JEE Main 2026), `ode_pi_sine_cosine` (JELET 2022;
+  JEE Main), `ode_pi_eax_vx` (JELET 2026 Q19).
+- **Tier 2 (2 new templates, canonical gap-fill):** `ode_orthogonal_family`
+  (orthogonal trajectories, a standard syllabus item with no in-pool PYQ) and
+  `ode_pi_resonance` (the $f(k)=0$ case of the $1/f(D)$ rule, which the PYQ
+  pool exercises only implicitly).
+- **Tier 3 (excluded):** none. Every surveyed type reduces to a SymPy-checkable
+  scalar, because the bank only accepts numeric options.
+- **Design constraint (decisive):** M10 has no statement/text options — the
+  verifier re-derives every Cat-I answer from numeric options, exactly as in
+  M01–M09. Every template therefore asks for a **number** (an order, a degree,
+  a coefficient of a printed form, a slope, a constant of integration, a
+  particular-integral coefficient) rather than for a solution curve.
+- **Target:** 4 legacy + 31 new = **35 templates → 140 questions**
+  (`maxTwelfths = 1,680`), up from 40.
+
+#### Steps 1–4 — authoring, registration, SPECs, rebuild
+
+- 31 generator classes added to `scripts/generators/units/M10.py` (1,416 added
+  lines) after eight shared rendering helpers (`_cf`, `_poly`, `_sgn`, `_lin`,
+  `_em`, `_term`, `_op`, `_shifted_root`); the four legacy classes above them
+  are untouched. Second-order operators print in $D$-notation through `_op()`
+  so a coefficient such as `- 4D + 4` can never be misread as `-4` or `+4`.
+- Registered in `registry.py` (31 classes) and wired into
+  `bank_builder.PER_TEMPLATE_TPL` at 4 each; `M10` added to `EXACT_FOUR_UNITS`
+  and `LEGACY_ID_SLOTS`.
+- SPECs: 31 blocks added to `verify_bank.SPECS` before the `# M11` marker, plus
+  four helpers above `_rederive_cat2` (`_m10_coeffs`, `_m10_fk`,
+  `_m10_linear_iv`, and the local re-derivation lambdas). Two deliberate
+  choices:
+  1. **No hand-escaped regex.** Every constant part of a stem pattern is
+     written as `re.escape(<literal LaTeX>)` and only the capture groups are
+     plain regex, so the backslash count can never drift from what the stem
+     prints. The earlier attempt to encode `\\` by hand produced 22 of 31
+     templates failing to parse.
+  2. **Operator-first parsing.** For the second-order family the SPEC captures
+     the whole printed operator (`\left(...\right)`) as `op`, converts it with
+     the existing `_tex_to_sympy`, and then applies the textbook rule
+     ($1/f(k)$, $1/f(a)$ shifted, $D^2\to-\omega^2$, the resonance
+     $b/(2a_n)$). The solution is therefore rebuilt from the operator the
+     student actually sees, not from the generator's private parameters.
+- **Rebuild:** `unlimited-M10.json` 140 questions / `maxTwelfths` 1,680;
+  per-template yield exactly 4 for all 35 templates (no shortfall); the 16
+  retained legacy payloads are byte-identical; IDs `q001–q004`,
+  `q011–q014`, `q021–q024`, `q031–q034` retained, new questions
+  `q041…q164`, retired gaps never reused.
+
+#### Design decisions and defects found and fixed
+
+1. **`M10PIDistinctReal` printed the wrong operator (real defect).** The
+   generator answered with $A = 1/((k+p)(k-q))$, i.e. it assumed
+   $f(D) = (D+p)(D-q) = D^2 + (p-q)D - pq$, but it printed `_op([-pq, q-p, 1])`,
+   i.e. $D^2 + (q-p)D - pq$. One of the four draws was therefore wrong
+   (`1/36` keyed where the printed operator gives `1/24`). Fixed to
+   `B = p - q`, and the step text that restated the auxiliary equation now uses
+   the same sign. Caught only because the SPEC re-derives from the printed
+   operator — a parameter-side SPEC would have agreed with the bug.
+2. **`ode_higher_degree_solvable_p` printed an empty constant term (real
+   defect).** The stem used `_cf(a * a)`, and `_cf(1)` renders nothing, so the
+   `a = 1` draw read `\left(e^{x} + e^{-x}\right)\dfrac{dy}{dx} +  = 0$` — a
+   visible double space and no constant at all. Fixed by printing `1` when the
+   factor is omitted; the same `_cf(1)` omission in the step text (`p = e^{x}`
+   instead of `p = 1e^{x}`) and the redundant `1` in the product-of-roots step
+   were corrected in the same pass. Found by the new multiseed stress test, not
+   by the bank itself, because only 1 seed in 5 draws `a = 1`.
+3. **Coefficient 1 is never printed.** `_cf(1)` renders nothing, so
+   `(y^{2} + x^{2}y)`, `(1+x^{2})y' + y`, `dy/dx = e^{4y}` and
+   `y = x y' + (y')^2` all hide a factor of one. Every affected SPEC group is
+   `(\d+)?` with an `optional` default of 1, and the `compute` then uses the
+   same default, so the "not printed ⇒ equals one" convention is exercised
+   rather than assumed.
+4. **Category stays numeric-only.** No template asks for a solution form, so
+   the numeric-option invariant of M01–M09 is preserved and `verify_bank`
+   re-derives every key.
+5. **`ode_linear_substitution_trig` and `ode_linear_multiply_arctan` are closed
+   form.** After the substitution $t = \sin x$ (resp. $t = \tan^{-1}x$) both
+   reduce to a first-order linear equation with constant coefficients, so the
+   re-derivation uses the closed forms
+   $y = -1 - \frac{b}{a^{2}} - \frac{b}{a}\sin x + (1+\frac{b}{a^{2}})e^{a\sin x}$
+   and $y = \frac{c}{a}t - \frac{c}{a^{2}} + (1+\frac{c}{a^{2}})e^{-at}$.
+   `sp.dsolve` with an initial condition was rejected for the SPEC because it
+   can return an unevaluated `Integral`.
+6. **`ode_separable_exponential` reports `e^{-by}`, not `y`.** The printed
+   quantity is the one that stays rational: $e^{-by} = 1 - abx$, so no option
+   ever needs a logarithm of a negative number.
+
+#### Step 5 — gate results
+
+| gate | result |
+| --- | --- |
+| `verify_bank.py --all` | **42 files, 2,828 questions, 0 failures** |
+| `render_check.mjs` | **42 files, 2,828 questions, 0 failures** |
+| `calibration_report.py --check` | **[ok] in sync** (report regenerated) |
+| `verify_corpus.py` | **400 questions, 109 figures, 42 units — PASSED** |
+| `verify_solutions_sympy.py` | **400 / 400 SymPy-verified — PASSED** |
+| `check_tokens_and_links.mjs` | **PASSED** (0 raw hex, 0 broken links) |
+| `bump_version.mjs --check` | **PASSED** (`2026-11-29-57943ab`, SW `jelet-v3-sw-35`) |
+| `check_practice_matrix.mjs` | **SKIPPED** — `puppeteer-core` not installed in this sandbox |
+| `node --test tests/*.test.mjs` | **271 / 271 passed** (`JELET_PYTHON=/tmp/venv/bin/python`; totals updated to 2,828 + `unlimited-M10 140 questions ok`) |
+| `test_m10_exactfour.py` | **11 / 11 passed** |
+| `git diff --check`, `compileall` | clean |
+
+- **Independent full-bank sweep:** a separate harness re-parsed all 140 M10
+  stems with the 31 SPEC patterns and recomputed each answer without importing
+  `units/M10.py`: **0 parse failures, 0 mismatches**.
+- **Answer-letter spread:** all 140 `A:29, B:39, C:35, D:37`; the 100 new
+  questions `A:22, B:27, C:25, D:26` — no dominant letter.
+- **Difficulty:** `easy 24 · medium 60 · hard 56`; all questions Cat-I.
+- **Residual note (unchanged builder quirk):** a full `bank_builder.py` run
+  strips trailing newlines from the manifest and the M06/M07/M09 banks; they
+  were restored after the rebuild so the data diff stays limited to M10.
+
+#### Step 6 — evidence summary
+
+| template | tier | PYQ year | yield |
+| --- | --- | --- | --- |
+| `ode_order_degree_linear` | T1 | 2019 | 4 |
+| `ode_order_degree_quadratic` | T1 | 2021 | 4 |
+| `ode_order_degree_radical` | T1 | legacy | 4 |
+| `ode_separable_exponential` | T1 | 2023 | 4 |
+| `ode_separable_arctan` | T1 | 2019 | 4 |
+| `ode_separable_logistic` | T1 | 2026 | 4 |
+| `ode_homogeneous_classic` | T1 | 2026 | 4 |
+| `ode_homogeneous_parameter` | T1 | 2025 | 4 |
+| `ode_homogeneous_tan_substitution` | T1 | 2022 | 4 |
+| `ode_exact_polynomial` | T1 | 2022 | 4 |
+| `ode_exact_grouped` | T1 | 2022 | 4 |
+| `ode_exact_integrating_factor` | T1 | 2026 | 4 |
+| `ode_exact_solution_curve` | T1 | 2022 | 4 |
+| `ode_integrating_factor_power` | T1 | 2024 | 4 |
+| `ode_linear_sin_coefficient` | T1 | 2024 | 4 |
+| `ode_linear_sec_tan` | T1 | 2019 | 4 |
+| `ode_linear_reciprocal` | T1 | 2025 | 4 |
+| `ode_linear_initial_value` | T1 | 2026 | 4 |
+| `ode_linear_substitution_trig` | T1 | 2026 | 4 |
+| `ode_linear_multiply_arctan` | T1 | 2026 | 4 |
+| `ode_higher_degree_solvable_p` | T1 | 2025 | 4 |
+| `ode_clairaut` | T1 | 2023 | 4 |
+| `ode_higher_degree_quadratic_p` | T1 | 2026 | 4 |
+| `ode_cf_repeated_root` | T1 | 2022 | 4 |
+| `ode_cf_complex_roots` | T1 | 2019 | 4 |
+| `ode_pi_distinct_real` | T1 | 2019 | 4 |
+| `ode_pi_polynomial` | T1 | 2026 | 4 |
+| `ode_pi_sine_cosine` | T1 | 2022 | 4 |
+| `ode_pi_eax_vx` | T1 | 2026 | 4 |
+| `ode_orthogonal_family` | T2 | — | 4 |
+| `ode_pi_resonance` | T2 | — | 4 |
+
+- Unit: **4 → 35 templates**, **40 → 140 questions** (2,728 → 2,828 repo
+  total); every existing and new template at exactly **4**.
+- Type inventory: **29 tier 1 / 2 tier 2 / 0 tier 3** = 31 new templates.
+- Repository totals after this unit: **516 templates / 2,828 questions**.

@@ -75,7 +75,7 @@ UNITS_ORDER = ["E07", "P12", "C07", "M08", "C06", "P09", "P10", "M01", "M02", "M
 # questions per template so each unit reaches >= 40 distinct items
 # (E07 has 5 templates -> 8 each = 40; the rest have 4 templates -> 10 each = 40)
 PER_TEMPLATE = {"E07": 8, "M01": 4, "M02": 4, "M03": 4, "M04": 4, "M05": 4, "M06": 4, "M07": 4,
-                "M08": 4, "M09": 4}
+                "M08": 4, "M09": 4, "M10": 4}
 DEFAULT_PER_TEMPLATE = 10
 # Phase 20 owner amendment (2026-12-06): every type/template — existing and new —
 # emits exactly 4 questions when its unit is processed or normalized. The old
@@ -242,6 +242,24 @@ PER_TEMPLATE_TPL = {
     "fence_max_area": 4, "min_distance_point_curve": 4,
     "open_cylinder_min_surface": 4, "normal_line_y_intercept": 4,
     "tangent_line_y_intercept": 4, "cubic_extrema_count": 4,
+    # Phase 20 M10 — all 35 ODE types, the four legacy ones included, emit four.
+    "ode_constant_slope": 4, "ode_linear_forcing": 4,
+    "ode_cubic_forcing": 4, "ode_decay_poly": 4,
+    "ode_order_degree_linear": 4, "ode_order_degree_quadratic": 4,
+    "ode_order_degree_radical": 4, "ode_separable_exponential": 4,
+    "ode_separable_arctan": 4, "ode_separable_logistic": 4,
+    "ode_homogeneous_classic": 4, "ode_homogeneous_parameter": 4,
+    "ode_homogeneous_tan_substitution": 4, "ode_exact_polynomial": 4,
+    "ode_exact_grouped": 4, "ode_exact_integrating_factor": 4,
+    "ode_exact_solution_curve": 4, "ode_integrating_factor_power": 4,
+    "ode_linear_sin_coefficient": 4, "ode_linear_sec_tan": 4,
+    "ode_linear_reciprocal": 4, "ode_linear_initial_value": 4,
+    "ode_linear_substitution_trig": 4, "ode_linear_multiply_arctan": 4,
+    "ode_higher_degree_solvable_p": 4, "ode_clairaut": 4,
+    "ode_higher_degree_quadratic_p": 4, "ode_orthogonal_family": 4,
+    "ode_cf_repeated_root": 4, "ode_cf_complex_roots": 4,
+    "ode_pi_distinct_real": 4, "ode_pi_polynomial": 4,
+    "ode_pi_sine_cosine": 4, "ode_pi_eax_vx": 4, "ode_pi_resonance": 4,
 }
 SEED_BASE = 9000
 SEED_STRIDE_TEMPLATE = 1000   # separate seed windows per template
@@ -250,7 +268,7 @@ MAX_RETRIES = 60
 
 # Units normalized to the owner's exact-four amendment: every type in these units
 # must emit exactly 4 questions and pool exhaustion below four is a hard failure.
-EXACT_FOUR_UNITS = {"M01", "M02", "M03", "M04", "M05", "M06", "M07", "M08", "M09"}
+EXACT_FOUR_UNITS = {"M01", "M02", "M03", "M04", "M05", "M06", "M07", "M08", "M09", "M10"}
 # Legacy types whose original 10-draw ID blocks are preserved when their unit is
 # normalized: only the first four draws keep their shipped IDs; the six surplus
 # slots per block become holes that are NEVER reassigned to different questions
@@ -273,6 +291,8 @@ LEGACY_ID_SLOTS = {
             "implicit_diff", "total_differential"},
     "M09": {"integral_linear", "integral_constant",
             "integral_quadratic", "integral_between"},
+    "M10": {"ode_constant_slope", "ode_linear_forcing",
+            "ode_cubic_forcing", "ode_decay_poly"},
 }
 LEGACY_SLOT_WIDTH = 10
 # Templates in M04 whose original (ci, id_offset) slots from 7982ecf are pinned

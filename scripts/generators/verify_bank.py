@@ -3550,6 +3550,274 @@ SPECS = {
         "params": {"a": r"\$a=(\d+)", "x0": r"\$x_0=(\d+)", "y0": r"\$y_0=(\d+)"},
         "compute": lambda p: p["y0"] - p["a"] * p["x0"] ** 2 / 2,
     },
+    # --- Phase 20 · M10 ordinary differential equations ---------------------- #
+    # Every `compute` rebuilds the answer from the numbers the stem prints, by a
+    # textbook route (separation, integrating factors, the $1/f(D)$ rules, the
+    # singular solution of Clairaut). Nothing here imports units/M10.py, so a
+    # generator formula slip cannot pass this gate. Each constant part of a pattern
+    # is written with re.escape() of the literal LaTeX the stem prints, so the
+    # backslash count can never drift away from what the stem really contains.
+    # ---- order & degree ----------------------------------------------------- #
+    "ode_order_degree_linear": {
+        "params": {},
+        "check_stem": lambda s, p: (re.search(re.escape(r"\dfrac{d^{2}y}{dx^{2}}"), s)
+                                    is not None
+                                    and not re.search(re.escape(r"\dfrac{d^{3}y}"), s)),
+        "compute": lambda p: sp.Integer(2),
+    },
+    "ode_order_degree_quadratic": {
+        "params": {"m": re.escape(r"\dfrac{d^{2}y}{dx^{2}}\right)^{") + r"(\d+)"},
+        "check_stem": lambda s, p: bool(re.search(re.escape(r"\dfrac{d^{2}y}{dx^{2}}"), s)),
+        "compute": lambda p: p["m"],
+    },
+    "ode_order_degree_radical": {
+        "params": {"m": re.escape(r"\dfrac{d^{2}y}{dx^{2}}\right)^{") + r"(\d+)",
+                   "a": re.escape("equation $") + r"(\d+)?" + re.escape(r"\left(")},
+        "check_stem": lambda s, p: bool(re.search(re.escape(r"\dfrac{d^{2}y}{dx^{2}}"), s)),
+        "compute": lambda p: p["m"],
+    },
+    # ---- variable separable ------------------------------------------------- #
+    "ode_separable_exponential": {
+        "params": {"a": re.escape(r"\dfrac{dy}{dx} = ") + r"(\d+)?",
+                   "b": re.escape("$e^{-") + r"(\d+)" + re.escape("y}$"),
+                   "x0": re.escape("at $x = ") + r"(\d+)"},
+        "optional": {"a": 1},
+        # e^{-by} = 1 - a b x
+        "compute": lambda p: 1 - p["a"] * p["b"] * p["x0"],
+    },
+    "ode_separable_arctan": {
+        "params": {"a": re.escape("solution of $") + r"(\d+)?"
+                        + re.escape(r"(1+x^{2})"),
+                   "b": re.escape(r"\,dy = ") + r"(\d+)?" + re.escape(r"(1+y^{2})")},
+        "optional": {"a": 1, "b": 1},
+        # a(1+x^2)dy = b(1+y^2)dx through the origin -> y'(0) = b/a
+        "compute": lambda p: p["b"] / p["a"],
+    },
+    "ode_separable_logistic": {
+        "params": {"k": re.escape(r"$\dfrac{dy}{dx} = ") + r"(\d+)?",
+                   "y0": re.escape("$y(0) = ") + r"(\d+)",
+                   "x0": re.escape("then $y(") + r"(\d+)" + re.escape(")$ is")},
+        "optional": {"k": 1},
+        "compute": lambda p: p["y0"] * sp.exp(p["k"] * p["x0"]),
+    },
+    # ---- homogeneous equations ---------------------------------------------- #
+    "ode_homogeneous_classic": {
+        "params": {"a": re.escape(r"\dfrac{x + ") + r"(\d+)" + re.escape("y}{"),
+                   "b": re.escape("}{") + r"(\d+)?" + re.escape("x - y}$")},
+        "optional": {"b": 1},
+        # the printed solution x^2 + 2a xy - y^2 = C is evaluated at (1, 1)
+        "check_stem": lambda s, p: (p["a"] == p["b"] and bool(re.search(
+            re.escape("$x^{2} + ") + str(2 * int(p["a"]))
+            + re.escape(r"xy - y^{2} = C$"), s))),
+        "compute": lambda p: 2 * p["a"],
+    },
+    "ode_homogeneous_parameter": {
+        "params": {"a": re.escape(r"\log(c x^{") + r"(\d+)"},
+        # y = x/log(c x^a) satisfies y' = y/x + phi(x/y) with phi(u) = u(1 - a/log)
+        "compute": lambda p: 1 - p["a"],
+    },
+    "ode_homogeneous_tan_substitution": {
+        "params": {"a": re.escape(r"\dfrac{y}{x} - ") + r"(\d+)" + re.escape(r"\cos^{2}")},
+        # at (1, 0): dy/dx = 0 - a*cos^2(0) = -a
+        "compute": lambda p: -p["a"],
+    },
+    # ---- exact equations ---------------------------------------------------- #
+    "ode_exact_polynomial": {
+        "params": {"a": re.escape(r"\left(") + r"(\d+)" + re.escape("x^{2}")},
+        "check_stem": lambda s, p: bool(re.search(re.escape("is exact"), s)),
+        "compute": lambda p: p["a"],
+    },
+    "ode_exact_grouped": {
+        "params": {"k": re.escape(" = ") + r"(\d+)?" + re.escape(r"y^{2}\,dy$"),
+                   "px": re.escape("through $(") + r"(\d+)",
+                   "py": re.escape(", ") + r"(\d+)" + re.escape(")$ is")},
+        "optional": {"k": 1},
+        # x/y + k y = C at (px, py)
+        "compute": lambda p: p["px"] / p["py"] + p["k"] * p["py"],
+    },
+    "ode_exact_integrating_factor": {
+        "params": {"k": re.escape("(y^{2} + ") + r"(\d+)?" + re.escape("x^{2}y)")},
+        "optional": {"k": 1},
+        # mu = x/y at (1, 1) is 1 and M(1, 1) = 1 + k
+        "compute": lambda p: 1 + p["k"],
+    },
+    "ode_exact_solution_curve": {
+        "params": {"a": re.escape("equation $") + r"(\d+)?" + re.escape(r"y\,dy + "),
+                   "k": re.escape(r"y\,dy + ") + r"(\d+)?" + re.escape(r"x\,dx = 0$"),
+                   "px": re.escape("through the point $(") + r"(\d+)",
+                   "py": re.escape(", ") + r"(\d+)" + re.escape(")$ is")},
+        "optional": {"a": 1, "k": 1},
+        "compute": lambda p: p["a"] * p["py"] ** 2 + p["k"] * p["px"] ** 2,
+    },
+    # ---- linear equations dy/dx + Py = Q ------------------------------------ #
+    "ode_integrating_factor_power": {
+        "params": {"k": re.escape(r"\dfrac{dy}{dx} + \dfrac{") + r"(\d+)" + re.escape("}{x}"),
+                   "xn": re.escape("evaluated at $x = ") + r"(\d+)"},
+        # IF = x^k
+        "compute": lambda p: p["xn"] ** p["k"],
+    },
+    "ode_linear_sin_coefficient": {
+        "params": {"k": re.escape(r"\dfrac{\sin x}{x^{") + r"(\d+)" + re.escape("}")},
+        # x^k y + cos x = C through (pi, 1) gives C = pi^k + 1 - 1
+        "compute": lambda p: sp.pi ** p["k"],
+    },
+    "ode_linear_sec_tan": {
+        "params": {"k": re.escape(r"y\sin x = ") + r"(\d+)",
+                   "q": re.escape(r"\dfrac{\pi}{") + r"(\d+)" + re.escape(r"}\right)$")},
+        # y sec x = k tan x with y(0) = 0, so y(pi/q) = k sin(pi/q)
+        "compute": lambda p: p["k"] * sp.sin(sp.pi / p["q"]),
+    },
+    "ode_linear_reciprocal": {
+        "params": {"k": re.escape(r"$x\dfrac{dy}{dx} - y = ") + r"(\d+)"
+                        + re.escape(r"x^{2}\cot x$")},
+        # (y/x)' = k cot x, so the slope at pi/4 is k
+        "compute": lambda p: p["k"],
+    },
+    "ode_linear_initial_value": {
+        "params": {"a": re.escape(r"$y(0) = 1$ and $\dfrac{dy}{dx} + ") + r"(\d+)"
+                        + re.escape("xy = x$"),
+                   "x0": re.escape("then $y(") + r"(\d+)" + re.escape(")$ is")},
+        # y = 1/a + (1 - 1/a) e^{-a x^2/2}
+        "compute": lambda p: (1 / p["a"] + (1 - 1 / p["a"])
+                              * sp.exp(-p["a"] * p["x0"] ** 2 / 2)),
+    },
+    "ode_linear_substitution_trig": {
+        "params": {"a": re.escape(r"$\sec x\,\dfrac{dy}{dx} - ") + r"(\d+)"
+                        + re.escape("y = "),
+                   "b": re.escape(" + ") + r"(\d+)?" + re.escape(r"\sin x$ with")},
+        "optional": {"b": 1},
+        # y' - a cos x y = cos x (a + b sin x) with y(0) = 0 integrates to
+        # y = -1 - b/a^2 - (b/a) sin x + (1 + b/a^2) e^{a sin x}
+        "compute": lambda p: (-1 - p["b"] / p["a"] ** 2 - p["b"] / p["a"] * sp.sin(sp.pi / 6)
+                              + (1 + p["b"] / p["a"] ** 2) * sp.exp(p["a"] * sp.sin(sp.pi / 6))),
+    },
+    "ode_linear_multiply_arctan": {
+        "params": {"a": re.escape(r"\dfrac{dy}{dx} + ") + r"(\d+)?" + re.escape("y = "),
+                   "c": re.escape("y = ") + r"(\d+)" + re.escape(r"\tan^{-1}x$")},
+        "optional": {"a": 1},
+        "check_stem": lambda s, p: p["c"] == 5 * p["a"],
+        # (1+x^2)y' + ay = 5a arctan x with y(0) = 1 gives
+        # y = (5/1) arctan x - c/a^2 + (1 + c/a^2) e^{-a arctan x} at x = 1
+        "compute": lambda p: (p["c"] / p["a"] * sp.pi / 4 - p["c"] / p["a"] ** 2
+                              + (1 + p["c"] / p["a"] ** 2)
+                              * sp.exp(-p["a"] * sp.pi / 4)),
+    },
+    # ---- first order, higher degree ----------------------------------------- #
+    "ode_higher_degree_solvable_p": {
+        "params": {"a": re.escape(r"\left(\dfrac{dy}{dx}\right)^{2} - ") + r"(\d+)?"
+                        + re.escape(r"\left(e^{x}"),
+                   "a2": re.escape(r"\right)\dfrac{dy}{dx} + ") + r"(\d+)" + re.escape(" = 0$")},
+        "optional": {"a": 1},
+        # at x = 0 the equation collapses to p^2 - 2a p + a^2 = 0, so p = a
+        "check_stem": lambda s, p: p["a2"] == p["a"] ** 2,
+        "compute": lambda p: p["a"],
+    },
+    "ode_higher_degree_quadratic_p": {
+        "params": {"b": re.escape(r"\right)^{2} - ") + r"(\d+)" + re.escape(r"\dfrac{dy}{dx}"),
+                   "c": re.escape(r"\dfrac{dy}{dx} + ") + r"(\d+)" + re.escape(" = 0$")},
+        "compute": lambda p: max(sp.solve(sp.Symbol("p") ** 2
+                                          - p["b"] * sp.Symbol("p") + p["c"],
+                                          sp.Symbol("p"))),
+    },
+    "ode_clairaut": {
+        "params": {"k": re.escape("Clairaut equation $y = x")
+                        + re.escape(r"\dfrac{dy}{dx} + ") + r"(\d+)?"
+                        + re.escape(r"\left(\dfrac{dy}{dx}"),
+                   "q": re.escape("is the parabola $x^{2} + ") + r"(\d+)"
+                        + re.escape("y = 0$")},
+        "optional": {"k": 1},
+        # the singular solution printed in the stem must be x^2 + 4ky = 0
+        "check_stem": lambda s, p: p["q"] == 4 * p["k"],
+        "compute": lambda p: -sp.Rational(1, 4 * p["k"]),
+    },
+    "ode_orthogonal_family": {
+        "params": {"px": re.escape("through $(") + r"(\d+)",
+                   "py": re.escape(", ") + r"(\d+)" + re.escape(")$ the value of")},
+        "check_stem": lambda s, p: bool(re.search(
+            re.escape("are circles $x^{2} + y^{2} = C$"), s)),
+        "compute": lambda p: p["px"] ** 2 + p["py"] ** 2,
+    },
+    # ---- second order, constant coefficients -------------------------------- #
+    "ode_cf_repeated_root": {
+        "params": {"op": re.escape("equation $\\left(") + r"([^$]*)"
+                        + re.escape("\\right)y = 0$")},
+        "raw": ("op",),
+        "check_stem": lambda s, p: sp.discriminant(sp.Poly(sp.expand(p["op"]),
+                                                           sp.Symbol("D"))) == 0,
+        "compute": lambda p: sp.solve(sum(
+            c * sp.Symbol("m") ** i
+            for i, c in enumerate(_m10_coeffs(p["op"]))), sp.Symbol("m"))[0],
+    },
+    "ode_cf_complex_roots": {
+        "params": {"op": re.escape("For $\\left(") + r"([^$]*)"
+                        + re.escape("\\right)y = 0$")},
+        "raw": ("op",),
+        # the printed operator must be D^2 + k^2: no D term, positive constant
+        "check_stem": lambda s, p: (_m10_coeffs(p["op"])[1] == 0
+                                    and _m10_coeffs(p["op"])[0] > 0),
+        "compute": lambda p: sp.sqrt(_m10_coeffs(p["op"])[0]),
+    },
+    "ode_pi_distinct_real": {
+        "params": {"op": re.escape("For $\\left(") + r"([^$]*)"
+                        + re.escape("\\right)y = e^{"),
+                   "k": re.escape(r"\right)y = e^{") + r"(\d+)?"
+                        + re.escape("x}$, the particular")},
+        "raw": ("op",),
+        "optional": {"k": 1},
+        # The M10 generator takes f(D) = (D + p)(D - q) = D^2 + (q - p)D - pq, so
+        # its printed operator does NOT factor as (D - p)(D + q); A = 1/f(k).
+        "check_stem": lambda s, p: _m10_fk(_m10_coeffs(p["op"]), p["k"]) != 0,
+        "compute": lambda p: 1 / _m10_fk(_m10_coeffs(p["op"]), p["k"]),
+    },
+    "ode_pi_polynomial": {
+        "params": {"op": re.escape("For $\\left(") + r"([^$]*)"
+                        + re.escape("\\right)y = "),
+                   "a": re.escape("y = ") + r"(\d+)?" + re.escape("x$ the particular")},
+        "raw": ("op",),
+        "optional": {"a": 1},
+        # f(D) acting on Bx keeps only the constant coefficient c0, so B = a / c0
+        "check_stem": lambda s, p: _m10_coeffs(p["op"])[1] == 0,
+        "compute": lambda p: p["a"] / _m10_coeffs(p["op"])[0],
+    },
+    "ode_pi_sine_cosine": {
+        "params": {"op": re.escape("For $\\left(") + r"([^$]*)"
+                        + re.escape("\\right)y = \\sin "),
+                   "w": re.escape(r"\right)y = \sin ") + r"(\d+)"
+                        + re.escape("x$ the particular")},
+        "raw": ("op",),
+        # f(D) on sin(wx) only ever sees D^2 -> -w^2, so the odd coefficients vanish
+        "check_stem": lambda s, p: all(c == 0 for c in _m10_coeffs(p["op"])[1::2]),
+        "compute": lambda p: 1 / sum(
+            c * (-p["w"] ** 2) ** (i // 2)
+            for i, c in enumerate(_m10_coeffs(p["op"])) if i % 2 == 0),
+    },
+    "ode_pi_eax_vx": {
+        "params": {"op": re.escape("For $\\left(") + r"([^$]*)"
+                        + re.escape("\\right)y = xe^{"),
+                   "a": re.escape(r"\right)y = xe^{") + r"(\d+)?"
+                        + re.escape("x}$ the particular")},
+        "raw": ("op",),
+        "optional": {"a": 1},
+        "check_stem": lambda s, p: _m10_fk(_m10_coeffs(p["op"]), p["a"]) != 0,
+        # the trial e^{ax}(C1 x + C0) forces C1 = 1/f(a)
+        "compute": lambda p: 1 / _m10_fk(_m10_coeffs(p["op"]), p["a"]),
+    },
+    "ode_pi_resonance": {
+        "params": {"op": re.escape("For $\\left(") + r"([^$]*)"
+                        + re.escape("\\right)y = "),
+                   "b": re.escape("\\right)y = ") + r"(\d+)?",
+                   "a": re.escape("e^{") + r"(\d+)?"
+                        + re.escape("x}$ the particular integral equals")},
+        "raw": ("op",),
+        "optional": {"a": 1, "b": 1},
+        # f(D) = (D-a)^2 g(D) with g(a) != 0 gives lambda = b / (2 g(a)), and g(a)
+        # is the leading coefficient of f
+        "check_stem": lambda s, p: (_m10_fk(_m10_coeffs(p["op"]), p["a"]) == 0
+                                    and _m10_fk([i * c for i, c in
+                                                 enumerate(_m10_coeffs(p["op"]))],
+                                                p["a"]) == 0),
+        "compute": lambda p: p["b"] / (2 * _m10_coeffs(p["op"])[-1]),
+    },
     # M11
     "prob_complement": {
         "params": {"a": r"\$a=(\d+)", "n": r"\$n=(\d+)"},
@@ -4039,6 +4307,33 @@ def _eval_bool_latex(latex, a, b, c):
         return bool(eval(s, {"__builtins__": {}}, {}))
     except Exception:
         return None
+
+
+# --------------------------------------------------------------------------- #
+# M10 · ordinary differential equations — independent re-derivation helpers.
+# Nothing here imports the generators: every quantity is rebuilt from the numbers
+# the stem itself prints, by textbook routes (separation, integrating factors,
+# the $1/f(D)$ rules, the singular solution of a Clairaut equation).
+# --------------------------------------------------------------------------- #
+def _m10_coeffs(op_expr):
+    """Low-to-high coefficients of a constant-coefficient operator in $D$."""
+    D = sp.Symbol("D")
+    poly = sp.Poly(sp.expand(op_expr), D)
+    return [poly.coeff_monomial(D ** i) for i in range(poly.degree() + 1)]
+
+
+def _m10_fk(coeffs, k):
+    """$f(k)$: the operator acting on $e^{kx}$."""
+    return sum(c * k ** i for i, c in enumerate(coeffs))
+
+
+def _m10_linear_iv(P, Q, x0, ics_at=0, ics_val=1):
+    """Integrating-factor solution of $y' + P(x)y = Q(x)$, evaluated at $x_0$."""
+    x = sp.Symbol("x")
+    mu = sp.exp(sp.integrate(P(x), x))
+    y = (sp.integrate(sp.simplify(mu * Q(x)), x) + sp.Symbol("C1")) / mu
+    c1 = sp.solve(sp.Eq(y.subs(x, ics_at), ics_val), sp.Symbol("C1"))[0]
+    return sp.simplify(y.subs(sp.Symbol("C1"), c1).subs(x, x0))
 
 
 def _rederive_cat2(stem, options):
