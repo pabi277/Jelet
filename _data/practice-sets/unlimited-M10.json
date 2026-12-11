@@ -775,7 +775,7 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "The order of the differential equation $3\\dfrac{d^{2}y}{dx^{2}} + \\left(\\dfrac{dy}{dx}\\right)^{2} + 3y = 3$ is",
+      "stemLatex": "The order of the differential equation $3\\dfrac{d^{2}y}{dx^{2}} + \\left(\\dfrac{dy}{dx}\\right)^{2} + 3y = 7$ is",
       "stemFigure": null,
       "options": [
         {
@@ -822,7 +822,7 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "The order of the differential equation $3\\dfrac{d^{2}y}{dx^{2}} + \\left(\\dfrac{dy}{dx}\\right)^{2} + 2y = 2$ is",
+      "stemLatex": "The order of the differential equation $3\\dfrac{d^{2}y}{dx^{2}} + \\left(\\dfrac{dy}{dx}\\right)^{2} + 2y = 5$ is",
       "stemFigure": null,
       "options": [
         {
@@ -869,7 +869,7 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "The order of the differential equation $3\\dfrac{d^{2}y}{dx^{2}} + \\left(\\dfrac{dy}{dx}\\right)^{2} + y = 3$ is",
+      "stemLatex": "The order of the differential equation $3\\dfrac{d^{2}y}{dx^{2}} + \\left(\\dfrac{dy}{dx}\\right)^{2} + y = 7$ is",
       "stemFigure": null,
       "options": [
         {
@@ -916,7 +916,7 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "The order of the differential equation $3\\dfrac{d^{2}y}{dx^{2}} + \\left(\\dfrac{dy}{dx}\\right)^{2} + 2y = 3$ is",
+      "stemLatex": "The order of the differential equation $3\\dfrac{d^{2}y}{dx^{2}} + \\left(\\dfrac{dy}{dx}\\right)^{2} + 2y = 7$ is",
       "stemFigure": null,
       "options": [
         {
@@ -5175,27 +5175,27 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "The orthogonal trajectories of the family of straight lines $y = 2cx$, with $c$ arbitrary, are circles $x^{2} + y^{2} = C$. For the trajectory through $(3, 4)$ the value of $C$ is",
+      "stemLatex": "The orthogonal trajectories of the family of straight lines $y = 2cx$, with $c$ arbitrary, are circles $x^{2} + y^{2} = C$. For the trajectory through $(2, 2)$ the value of $C$ is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$50$",
+          "latex": "$11$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$25$",
+          "latex": "$8$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$12$",
+          "latex": "$9$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$7$",
+          "latex": "$10$",
           "figure": null
         }
       ],
@@ -5222,34 +5222,34 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "The orthogonal trajectories of the family of straight lines $y = 5cx$, with $c$ arbitrary, are circles $x^{2} + y^{2} = C$. For the trajectory through $(3, 4)$ the value of $C$ is",
+      "stemLatex": "The orthogonal trajectories of the family of straight lines $y = 5cx$, with $c$ arbitrary, are circles $x^{2} + y^{2} = C$. For the trajectory through $(4, 2)$ the value of $C$ is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$7$",
+          "latex": "$8$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$12$",
+          "latex": "$20$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$25$",
+          "latex": "$40$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$125$",
+          "latex": "$6$",
           "figure": null
         }
       ],
       "key": {
         "status": "active",
         "correct": [
-          "C"
+          "B"
         ],
         "keyTier": "sympy-verified-original",
         "sourceRef": "Unlimited generator ode_orthogonal_family (seed=51100)"
@@ -5269,37 +5269,37 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "The orthogonal trajectories of the family of straight lines $y = 3cx$, with $c$ arbitrary, are circles $x^{2} + y^{2} = C$. For the trajectory through $(3, 4)$ the value of $C$ is",
+      "stemLatex": "The orthogonal trajectories of the family of straight lines $y = 5cx$, with $c$ arbitrary, are circles $x^{2} + y^{2} = C$. For the trajectory through $(5, 6)$ the value of $C$ is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$7$",
+          "latex": "$61$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$25$",
+          "latex": "$122$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$75$",
+          "latex": "$30$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$12$",
+          "latex": "$11$",
           "figure": null
         }
       ],
       "key": {
         "status": "active",
         "correct": [
-          "B"
+          "A"
         ],
         "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator ode_orthogonal_family (seed=51202)"
+        "sourceRef": "Unlimited generator ode_orthogonal_family (seed=51200)"
       },
       "difficulty": "hard",
       "tags": [
@@ -5316,37 +5316,37 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "The orthogonal trajectories of the family of straight lines $y = 4cx$, with $c$ arbitrary, are circles $x^{2} + y^{2} = C$. For the trajectory through $(3, 4)$ the value of $C$ is",
+      "stemLatex": "The orthogonal trajectories of the family of straight lines $y = 3cx$, with $c$ arbitrary, are circles $x^{2} + y^{2} = C$. For the trajectory through $(2, 3)$ the value of $C$ is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$25$",
+          "latex": "$6$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$12$",
+          "latex": "$5$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$7$",
+          "latex": "$26$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$100$",
+          "latex": "$13$",
           "figure": null
         }
       ],
       "key": {
         "status": "active",
         "correct": [
-          "A"
+          "D"
         ],
         "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator ode_orthogonal_family (seed=51303)"
+        "sourceRef": "Unlimited generator ode_orthogonal_family (seed=51300)"
       },
       "difficulty": "hard",
       "tags": [

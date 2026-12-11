@@ -241,7 +241,9 @@ class M10OrderDegreeLinear(BaseGenerator):
 
     def make(self, rng: SeededRNG):
         a = sp.Integer(rng.choice([2, 3]))
-        b = sp.Integer(rng.choice([2, 3, 4]))
+        # the right-hand side must never coincide with a distractor ($1$, $3$,
+        # $4$), or the printed constant would make a wrong option look right
+        b = sp.Integer(rng.choice([5, 6, 7, 8]))
         c = sp.Integer(rng.choice([1, 2, 3]))
         # highest derivative is the second: order 2; the squared first derivative
         # only affects the degree, never the order.
@@ -1217,17 +1219,21 @@ class M10OrthogonalFamily(BaseGenerator):
 
     def make(self, rng: SeededRNG):
         k = sp.Integer(rng.choice([2, 3, 4, 5]))
-        # family y = k c x has slope y/x; orthogonal slope -x/y gives x^2 + y^2 = C,
-        # so the radius through (3, 4) satisfies R^2 = 25.
-        val = sp.Integer(25)
-        values = [val, sp.Integer(7), sp.Integer(12), sp.Integer(k * 25)]
+        px = sp.Integer(rng.choice([1, 2, 3, 4, 5]))
+        py = sp.Integer(rng.choice([2, 3, 4, 6, 8]))
+        # family y = k c x has slope y/x; the orthogonal slope -x/y gives
+        # x^2 + y^2 = C, so the trajectory through (px, py) has C = px^2 + py^2.
+        # The point must vary or the answer would ignore every drawn parameter.
+        val = sp.Integer(px * px + py * py)
+        values = [val, sp.Integer(px + py), sp.Integer(px * py),
+                  sp.Integer(2 * (px * px + py * py))]
         if len({sp.simplify(v) for v in values}) < 4:
             values = [val, val + 1, val + 2, val + 3]
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (f"The orthogonal trajectories of the family of straight lines $y = {_cf(k)}cx$, "
                      f"with $c$ arbitrary, are circles $x^{{2}} + y^{{2}} = C$. For the trajectory "
-                     f"through $(3, 4)$ the value of $C$ is"),
+                     f"through $({px}, {py})$ the value of $C$ is"),
             "options": options,
             "correct_letters": correct,
             "solution": {
@@ -1241,8 +1247,8 @@ class M10OrthogonalFamily(BaseGenerator):
                     {"stepNumber": 2, "title": "Replace the slope",
                      "bodyLatex": (f"$\\dfrac{{dy}}{{dx}} = -\\dfrac{{x}}{{y}}$, so "
                                    f"$y\\,dy = -x\\,dx$ and $x^{{2}} + y^{{2}} = C$.")},
-                    {"stepNumber": 3, "title": "Apply $(3, 4)$",
-                     "bodyLatex": f"$C = 9 + 16 = {latex_expr(val)}$."},
+                    {"stepNumber": 3, "title": f"Apply $({px}, {py})$",
+                     "bodyLatex": f"$C = {px * px} + {py * py} = {latex_expr(val)}$."},
                 ],
                 "verification_note": (f"sympy: the radial slope x/y and the line slope {k}c = y/x "
                                       f"multiply to 1, while (-x/y)(y/x) = -1 as required."),

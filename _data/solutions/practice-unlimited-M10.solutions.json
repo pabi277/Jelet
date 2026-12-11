@@ -2476,8 +2476,8 @@
         },
         {
           "stepNumber": 3,
-          "title": "Apply $(3, 4)$",
-          "bodyLatex": "$C = 9 + 16 = 25$."
+          "title": "Apply $(2, 2)$",
+          "bodyLatex": "$C = 4 + 4 = 8$."
         }
       ],
       "verification": {
@@ -2501,8 +2501,8 @@
         },
         {
           "stepNumber": 3,
-          "title": "Apply $(3, 4)$",
-          "bodyLatex": "$C = 9 + 16 = 25$."
+          "title": "Apply $(4, 2)$",
+          "bodyLatex": "$C = 16 + 4 = 20$."
         }
       ],
       "verification": {
@@ -2517,6 +2517,31 @@
         {
           "stepNumber": 1,
           "title": "Eliminate $c$",
+          "bodyLatex": "$y = 5cx$ gives $\\dfrac{dy}{dx} = \\dfrac{y}{x}$, independent of $c$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Replace the slope",
+          "bodyLatex": "$\\dfrac{dy}{dx} = -\\dfrac{x}{y}$, so $y\\,dy = -x\\,dx$ and $x^{2} + y^{2} = C$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Apply $(5, 6)$",
+          "bodyLatex": "$C = 25 + 36 = 61$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: the radial slope x/y and the line slope 5c = y/x multiply to 1, while (-x/y)(y/x) = -1 as required."
+      }
+    },
+    "unlim-M10-q136": {
+      "conceptSummary": "For a one-parameter family, eliminate the parameter by differentiation and then replace the slope by its negative reciprocal; the two slopes must multiply to $-1$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Eliminate $c$",
           "bodyLatex": "$y = 3cx$ gives $\\dfrac{dy}{dx} = \\dfrac{y}{x}$, independent of $c$."
         },
         {
@@ -2526,39 +2551,14 @@
         },
         {
           "stepNumber": 3,
-          "title": "Apply $(3, 4)$",
-          "bodyLatex": "$C = 9 + 16 = 25$."
+          "title": "Apply $(2, 3)$",
+          "bodyLatex": "$C = 4 + 9 = 13$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
         "note": "sympy: the radial slope x/y and the line slope 3c = y/x multiply to 1, while (-x/y)(y/x) = -1 as required."
-      }
-    },
-    "unlim-M10-q136": {
-      "conceptSummary": "For a one-parameter family, eliminate the parameter by differentiation and then replace the slope by its negative reciprocal; the two slopes must multiply to $-1$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Eliminate $c$",
-          "bodyLatex": "$y = 4cx$ gives $\\dfrac{dy}{dx} = \\dfrac{y}{x}$, independent of $c$."
-        },
-        {
-          "stepNumber": 2,
-          "title": "Replace the slope",
-          "bodyLatex": "$\\dfrac{dy}{dx} = -\\dfrac{x}{y}$, so $y\\,dy = -x\\,dx$ and $x^{2} + y^{2} = C$."
-        },
-        {
-          "stepNumber": 3,
-          "title": "Apply $(3, 4)$",
-          "bodyLatex": "$C = 9 + 16 = 25$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: the radial slope x/y and the line slope 4c = y/x multiply to 1, while (-x/y)(y/x) = -1 as required."
       }
     },
     "unlim-M10-q137": {

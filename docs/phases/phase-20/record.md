@@ -3124,7 +3124,24 @@ M07 is **awaiting the mandatory independent Step 8 review** and is not marked DO
    and $y = \frac{c}{a}t - \frac{c}{a^{2}} + (1+\frac{c}{a^{2}})e^{-at}$.
    `sp.dsolve` with an initial condition was rejected for the SPEC because it
    can return an unevaluated `Integral`.
-6. **`ode_separable_exponential` reports `e^{-by}`, not `y`.** The printed
+6. **Degeneracy sweep before hand-off (2 templates fixed).** A script that
+   varies each drawn parameter in isolation flagged two items whose answer did
+   not respond to the draw:
+   - `ode_orthogonal_family` always asked for `C` at the fixed point `(3, 4)`,
+     so every draw keyed `25` and the drawn `k` was decorative. The point is now
+     `(px, py)` drawn from the generator, keyed `px^2 + py^2`.
+   - `ode_order_degree_linear` always printed the constant term `3`, which
+     happened to be one of the four options ($1, 3, 4$ plus the key $2$), so a
+     distractor looked right to a student reading the stem. The RHS is now drawn
+     from `5..8`, never an option value.
+   The same sweep confirmed `ode_separable_arctan`, `ode_homogeneous_classic`,
+   `ode_higher_degree_*`, `ode_clairaut`, `ode_pi_resonance` and
+   `ode_linear_multiply_arctan` are **not** degenerate: each drawn parameter
+   changes the printed stem (and, for `ode_homogeneous_classic`, the printed
+   solution constant), even where the key itself only depends on a subset of
+   them. Example: `ode_pi_resonance` keys `b/2a_n`, independent of the root `a`,
+   but `a` changes the printed operator (`D^2 - 2D + 1` vs `D^2 - 4D + 4`).
+7. **`ode_separable_exponential` reports `e^{-by}`, not `y`.** The printed
    quantity is the one that stays rational: $e^{-by} = 1 - abx$, so no option
    ever needs a logarithm of a negative number.
 
@@ -3147,8 +3164,8 @@ M07 is **awaiting the mandatory independent Step 8 review** and is not marked DO
 - **Independent full-bank sweep:** a separate harness re-parsed all 140 M10
   stems with the 31 SPEC patterns and recomputed each answer without importing
   `units/M10.py`: **0 parse failures, 0 mismatches**.
-- **Answer-letter spread:** all 140 `A:29, B:39, C:35, D:37`; the 100 new
-  questions `A:22, B:27, C:25, D:26` — no dominant letter.
+- **Answer-letter spread:** all 140 `A:29, B:39, C:34, D:38`; the 100 new
+  questions `A:22, B:27, C:24, D:27` — no dominant letter.
 - **Difficulty:** `easy 24 · medium 60 · hard 56`; all questions Cat-I.
 - **Residual note (unchanged builder quirk):** a full `bank_builder.py` run
   strips trailing newlines from the manifest and the M06/M07/M09 banks; they
