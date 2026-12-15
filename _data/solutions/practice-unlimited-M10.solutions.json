@@ -402,22 +402,17 @@
       }
     },
     "unlim-M10-q049": {
-      "conceptSummary": "The degree is defined only when the equation is polynomial in the derivatives, so a fractional power of the highest derivative must first be cleared.",
+      "conceptSummary": "The equation is already polynomial in its derivatives, so the degree is the power of the highest-order derivative.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Order first",
-          "bodyLatex": "The highest derivative is the second, so the order is $2$."
+          "title": "Identify the order",
+          "bodyLatex": "The highest derivative present is $y^{\\prime\\prime}$, so the order is $2$."
         },
         {
           "stepNumber": 2,
-          "title": "Clear the fractional power",
-          "bodyLatex": "Taking the $2$-th root gives $\\dfrac{d^{2}y}{dx^{2}} = \\left(\\dfrac{3y' + 1y}{2}\\right)^{1/2}$, so the exponent of the second derivative is $1$ until the equation is rationalised."
-        },
-        {
-          "stepNumber": 3,
-          "title": "Read the degree",
-          "bodyLatex": "Raising the printed form to the power $2$ makes the second derivative appear to the power $2$, so the degree is $2$."
+          "title": "Read the degree directly",
+          "bodyLatex": "The equation is already polynomial in the derivatives, and $y^{\\prime\\prime}$ occurs to the integer power $2$. Therefore its degree is $2$; the terms involving $y'$ and $y$ do not affect that degree."
         }
       ],
       "verification": {
@@ -427,22 +422,17 @@
       }
     },
     "unlim-M10-q050": {
-      "conceptSummary": "The degree is defined only when the equation is polynomial in the derivatives, so a fractional power of the highest derivative must first be cleared.",
+      "conceptSummary": "The equation is already polynomial in its derivatives, so the degree is the power of the highest-order derivative.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Order first",
-          "bodyLatex": "The highest derivative is the second, so the order is $2$."
+          "title": "Identify the order",
+          "bodyLatex": "The highest derivative present is $y^{\\prime\\prime}$, so the order is $2$."
         },
         {
           "stepNumber": 2,
-          "title": "Clear the fractional power",
-          "bodyLatex": "Taking the $3$-th root gives $\\dfrac{d^{2}y}{dx^{2}} = \\left(\\dfrac{3y' + 1y}{3}\\right)^{1/3}$, so the exponent of the second derivative is $1$ until the equation is rationalised."
-        },
-        {
-          "stepNumber": 3,
-          "title": "Read the degree",
-          "bodyLatex": "Raising the printed form to the power $3$ makes the second derivative appear to the power $3$, so the degree is $3$."
+          "title": "Read the degree directly",
+          "bodyLatex": "The equation is already polynomial in the derivatives, and $y^{\\prime\\prime}$ occurs to the integer power $3$. Therefore its degree is $3$; the terms involving $y'$ and $y$ do not affect that degree."
         }
       ],
       "verification": {
@@ -452,22 +442,17 @@
       }
     },
     "unlim-M10-q051": {
-      "conceptSummary": "The degree is defined only when the equation is polynomial in the derivatives, so a fractional power of the highest derivative must first be cleared.",
+      "conceptSummary": "The equation is already polynomial in its derivatives, so the degree is the power of the highest-order derivative.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Order first",
-          "bodyLatex": "The highest derivative is the second, so the order is $2$."
+          "title": "Identify the order",
+          "bodyLatex": "The highest derivative present is $y^{\\prime\\prime}$, so the order is $2$."
         },
         {
           "stepNumber": 2,
-          "title": "Clear the fractional power",
-          "bodyLatex": "Taking the $3$-th root gives $\\dfrac{d^{2}y}{dx^{2}} = \\left(\\dfrac{3y' + 3y}{3}\\right)^{1/3}$, so the exponent of the second derivative is $1$ until the equation is rationalised."
-        },
-        {
-          "stepNumber": 3,
-          "title": "Read the degree",
-          "bodyLatex": "Raising the printed form to the power $3$ makes the second derivative appear to the power $3$, so the degree is $3$."
+          "title": "Read the degree directly",
+          "bodyLatex": "The equation is already polynomial in the derivatives, and $y^{\\prime\\prime}$ occurs to the integer power $3$. Therefore its degree is $3$; the terms involving $y'$ and $y$ do not affect that degree."
         }
       ],
       "verification": {
@@ -477,22 +462,17 @@
       }
     },
     "unlim-M10-q052": {
-      "conceptSummary": "The degree is defined only when the equation is polynomial in the derivatives, so a fractional power of the highest derivative must first be cleared.",
+      "conceptSummary": "The equation is already polynomial in its derivatives, so the degree is the power of the highest-order derivative.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Order first",
-          "bodyLatex": "The highest derivative is the second, so the order is $2$."
+          "title": "Identify the order",
+          "bodyLatex": "The highest derivative present is $y^{\\prime\\prime}$, so the order is $2$."
         },
         {
           "stepNumber": 2,
-          "title": "Clear the fractional power",
-          "bodyLatex": "Taking the $2$-th root gives $\\dfrac{d^{2}y}{dx^{2}} = \\left(\\dfrac{3y' + 3y}{2}\\right)^{1/2}$, so the exponent of the second derivative is $1$ until the equation is rationalised."
-        },
-        {
-          "stepNumber": 3,
-          "title": "Read the degree",
-          "bodyLatex": "Raising the printed form to the power $2$ makes the second derivative appear to the power $2$, so the degree is $2$."
+          "title": "Read the degree directly",
+          "bodyLatex": "The equation is already polynomial in the derivatives, and $y^{\\prime\\prime}$ occurs to the integer power $2$. Therefore its degree is $2$; the terms involving $y'$ and $y$ do not affect that degree."
         }
       ],
       "verification": {
@@ -517,13 +497,13 @@
         {
           "stepNumber": 3,
           "title": "Evaluate at the printed point",
-          "bodyLatex": "At $x = 2$: $e^{-4y} = 1 - 8\\cdot 2 = -15$."
+          "bodyLatex": "At $x = \\frac{1}{24}$: $e^{-4y} = 1 - 8\\cdot \\frac{1}{24} = \\frac{2}{3}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: dsolve(y' = 2*exp(4*y), y(0)=0); solving exp(-4*y(2)) gives -15."
+        "note": "sympy: dsolve(y' = 2*exp(4*y), y(0)=0); at the domain point x=1/24, exp(-4*y(x)) = 2/3."
       }
     },
     "unlim-M10-q054": {
@@ -542,13 +522,13 @@
         {
           "stepNumber": 3,
           "title": "Evaluate at the printed point",
-          "bodyLatex": "At $x = 1$: $e^{-4y} = 1 - 12\\cdot 1 = -11$."
+          "bodyLatex": "At $x = \\frac{1}{24}$: $e^{-4y} = 1 - 12\\cdot \\frac{1}{24} = \\frac{1}{2}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: dsolve(y' = 3*exp(4*y), y(0)=0); solving exp(-4*y(1)) gives -11."
+        "note": "sympy: dsolve(y' = 3*exp(4*y), y(0)=0); at the domain point x=1/24, exp(-4*y(x)) = 1/2."
       }
     },
     "unlim-M10-q055": {
@@ -567,13 +547,13 @@
         {
           "stepNumber": 3,
           "title": "Evaluate at the printed point",
-          "bodyLatex": "At $x = 1$: $e^{-4y} = 1 - 8\\cdot 1 = -7$."
+          "bodyLatex": "At $x = \\frac{1}{16}$: $e^{-4y} = 1 - 8\\cdot \\frac{1}{16} = \\frac{1}{2}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: dsolve(y' = 2*exp(4*y), y(0)=0); solving exp(-4*y(1)) gives -7."
+        "note": "sympy: dsolve(y' = 2*exp(4*y), y(0)=0); at the domain point x=1/16, exp(-4*y(x)) = 1/2."
       }
     },
     "unlim-M10-q056": {
@@ -592,13 +572,13 @@
         {
           "stepNumber": 3,
           "title": "Evaluate at the printed point",
-          "bodyLatex": "At $x = 2$: $e^{-2y} = 1 - 4\\cdot 2 = -7$."
+          "bodyLatex": "At $x = \\frac{1}{12}$: $e^{-2y} = 1 - 4\\cdot \\frac{1}{12} = \\frac{2}{3}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: dsolve(y' = 2*exp(2*y), y(0)=0); solving exp(-2*y(2)) gives -7."
+        "note": "sympy: dsolve(y' = 2*exp(2*y), y(0)=0); at the domain point x=1/12, exp(-2*y(x)) = 2/3."
       }
     },
     "unlim-M10-q057": {
@@ -802,103 +782,103 @@
       }
     },
     "unlim-M10-q065": {
-      "conceptSummary": "A homogeneous equation, whose right side depends on $x$ and $y$ only through $y/x$, becomes separable under $y = vx$.",
+      "conceptSummary": "Differentiate the proposed first integral implicitly and compare its slope with the displayed homogeneous ODE.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Substitute $y = vx$",
-          "bodyLatex": "$v + x\\dfrac{dv}{dx} = \\dfrac{1 + 4v}{4 - v}$, so $x\\dfrac{dv}{dx} = \\dfrac{1 + v^{2}}{4 - v}$."
+          "title": "Differentiate the first integral",
+          "bodyLatex": "From $x^2 + 8xy - y^2=C$, $(2x+8y)+(8x-2y)y'=0$."
         },
         {
           "stepNumber": 2,
-          "title": "Separate and integrate",
-          "bodyLatex": "$\\dfrac{4 - v}{1 + v^{2}}\\,dv = \\dfrac{dx}{x}$ gives $4\\tan^{-1}v - \\tfrac{1}{2}\\ln(1+v^{2}) = \\ln x + c$, equivalently $x^{2} + 8xy - y^{2} = C$."
+          "title": "Check the slope",
+          "bodyLatex": "Thus $y'=-\\dfrac{x+4y}{4x-y}$, which is exactly the stated equation. The curve is a valid solution family."
         },
         {
           "stepNumber": 3,
-          "title": "Apply the point $(1, 1)$",
-          "bodyLatex": "$C = 1 + 8\\cdot 1 \\cdot 1 - 1 = 8$."
+          "title": "Apply $(1,1)$",
+          "bodyLatex": "$C=1+8-1=8$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: dsolve(y' = (x + 4*y)/(4*x - y)) through (1, 1) gives the invariant 8."
+        "note": "sympy: implicit differentiation of x**2+8*x*y-y**2 gives y'=-(x+4*y)/(4*x-y); C at (1,1) is 8."
       }
     },
     "unlim-M10-q066": {
-      "conceptSummary": "A homogeneous equation, whose right side depends on $x$ and $y$ only through $y/x$, becomes separable under $y = vx$.",
+      "conceptSummary": "Differentiate the proposed first integral implicitly and compare its slope with the displayed homogeneous ODE.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Substitute $y = vx$",
-          "bodyLatex": "$v + x\\dfrac{dv}{dx} = \\dfrac{1 + 3v}{3 - v}$, so $x\\dfrac{dv}{dx} = \\dfrac{1 + v^{2}}{3 - v}$."
+          "title": "Differentiate the first integral",
+          "bodyLatex": "From $x^2 + 6xy - y^2=C$, $(2x+6y)+(6x-2y)y'=0$."
         },
         {
           "stepNumber": 2,
-          "title": "Separate and integrate",
-          "bodyLatex": "$\\dfrac{3 - v}{1 + v^{2}}\\,dv = \\dfrac{dx}{x}$ gives $3\\tan^{-1}v - \\tfrac{1}{2}\\ln(1+v^{2}) = \\ln x + c$, equivalently $x^{2} + 6xy - y^{2} = C$."
+          "title": "Check the slope",
+          "bodyLatex": "Thus $y'=-\\dfrac{x+3y}{3x-y}$, which is exactly the stated equation. The curve is a valid solution family."
         },
         {
           "stepNumber": 3,
-          "title": "Apply the point $(1, 1)$",
-          "bodyLatex": "$C = 1 + 6\\cdot 1 \\cdot 1 - 1 = 6$."
+          "title": "Apply $(1,1)$",
+          "bodyLatex": "$C=1+6-1=6$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: dsolve(y' = (x + 3*y)/(3*x - y)) through (1, 1) gives the invariant 6."
+        "note": "sympy: implicit differentiation of x**2+6*x*y-y**2 gives y'=-(x+3*y)/(3*x-y); C at (1,1) is 6."
       }
     },
     "unlim-M10-q067": {
-      "conceptSummary": "A homogeneous equation, whose right side depends on $x$ and $y$ only through $y/x$, becomes separable under $y = vx$.",
+      "conceptSummary": "Differentiate the proposed first integral implicitly and compare its slope with the displayed homogeneous ODE.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Substitute $y = vx$",
-          "bodyLatex": "$v + x\\dfrac{dv}{dx} = \\dfrac{1 + 1v}{ - v}$, so $x\\dfrac{dv}{dx} = \\dfrac{1 + v^{2}}{ - v}$."
+          "title": "Differentiate the first integral",
+          "bodyLatex": "From $x^2 + 2xy - y^2=C$, $(2x+2y)+(2x-2y)y'=0$."
         },
         {
           "stepNumber": 2,
-          "title": "Separate and integrate",
-          "bodyLatex": "$\\dfrac{ - v}{1 + v^{2}}\\,dv = \\dfrac{dx}{x}$ gives $\\tan^{-1}v - \\tfrac{1}{2}\\ln(1+v^{2}) = \\ln x + c$, equivalently $x^{2} + 2xy - y^{2} = C$."
+          "title": "Check the slope",
+          "bodyLatex": "Thus $y'=-\\dfrac{x+y}{x-y}$, which is exactly the stated equation. The curve is a valid solution family."
         },
         {
           "stepNumber": 3,
-          "title": "Apply the point $(1, 1)$",
-          "bodyLatex": "$C = 1 + 2\\cdot 1 \\cdot 1 - 1 = 2$."
+          "title": "Apply $(1,1)$",
+          "bodyLatex": "$C=1+2-1=2$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: dsolve(y' = (x + 1*y)/(1*x - y)) through (1, 1) gives the invariant 2."
+        "note": "sympy: implicit differentiation of x**2+2*x*y-y**2 gives y'=-(x+1*y)/(1*x-y); C at (1,1) is 2."
       }
     },
     "unlim-M10-q068": {
-      "conceptSummary": "A homogeneous equation, whose right side depends on $x$ and $y$ only through $y/x$, becomes separable under $y = vx$.",
+      "conceptSummary": "Differentiate the proposed first integral implicitly and compare its slope with the displayed homogeneous ODE.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Substitute $y = vx$",
-          "bodyLatex": "$v + x\\dfrac{dv}{dx} = \\dfrac{1 + 2v}{2 - v}$, so $x\\dfrac{dv}{dx} = \\dfrac{1 + v^{2}}{2 - v}$."
+          "title": "Differentiate the first integral",
+          "bodyLatex": "From $x^2 + 4xy - y^2=C$, $(2x+4y)+(4x-2y)y'=0$."
         },
         {
           "stepNumber": 2,
-          "title": "Separate and integrate",
-          "bodyLatex": "$\\dfrac{2 - v}{1 + v^{2}}\\,dv = \\dfrac{dx}{x}$ gives $2\\tan^{-1}v - \\tfrac{1}{2}\\ln(1+v^{2}) = \\ln x + c$, equivalently $x^{2} + 4xy - y^{2} = C$."
+          "title": "Check the slope",
+          "bodyLatex": "Thus $y'=-\\dfrac{x+2y}{2x-y}$, which is exactly the stated equation. The curve is a valid solution family."
         },
         {
           "stepNumber": 3,
-          "title": "Apply the point $(1, 1)$",
-          "bodyLatex": "$C = 1 + 4\\cdot 1 \\cdot 1 - 1 = 4$."
+          "title": "Apply $(1,1)$",
+          "bodyLatex": "$C=1+4-1=4$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: dsolve(y' = (x + 2*y)/(2*x - y)) through (1, 1) gives the invariant 4."
+        "note": "sympy: implicit differentiation of x**2+4*x*y-y**2 gives y'=-(x+2*y)/(2*x-y); C at (1,1) is 4."
       }
     },
     "unlim-M10-q069": {
@@ -1187,23 +1167,23 @@
         {
           "stepNumber": 1,
           "title": "Divide by $y^{2}$",
-          "bodyLatex": "$\\dfrac{y\\,dx - x\\,dy}{y^{2}} = 4\\,dy$, i.e. $-d\\!\\left(\\dfrac{x}{y}\\right) = 4\\,dy$."
+          "bodyLatex": "$\\dfrac{y\\,dx - x\\,dy}{y^{2}} = 4\\,dy$, i.e. $d\\!\\left(\\dfrac{x}{y}\\right) = 4\\,dy$."
         },
         {
           "stepNumber": 2,
           "title": "Integrate",
-          "bodyLatex": "$-\\dfrac{x}{y} = 4y + c$, so $\\dfrac{x}{y} + 4y = C$."
+          "bodyLatex": "$\\dfrac{x}{y} = 4y + c$, so $\\dfrac{x}{y} - 4y = C$."
         },
         {
           "stepNumber": 3,
           "title": "Apply $(2, 1)$",
-          "bodyLatex": "$C = 2 + 4 = 6$."
+          "bodyLatex": "$C = 2 - 4 = -2$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: with x/y + 4*y = C, implicit differentiation through (2, 1) reproduces y dx - x dy = 4 y**2 dy."
+        "note": "sympy: with x/y - 4*y = C, implicit differentiation through (2, 1) reproduces y dx - x dy = 4 y**2 dy."
       }
     },
     "unlim-M10-q082": {
@@ -1212,23 +1192,23 @@
         {
           "stepNumber": 1,
           "title": "Divide by $y^{2}$",
-          "bodyLatex": "$\\dfrac{y\\,dx - x\\,dy}{y^{2}} = 5\\,dy$, i.e. $-d\\!\\left(\\dfrac{x}{y}\\right) = 5\\,dy$."
+          "bodyLatex": "$\\dfrac{y\\,dx - x\\,dy}{y^{2}} = 5\\,dy$, i.e. $d\\!\\left(\\dfrac{x}{y}\\right) = 5\\,dy$."
         },
         {
           "stepNumber": 2,
           "title": "Integrate",
-          "bodyLatex": "$-\\dfrac{x}{y} = 5y + c$, so $\\dfrac{x}{y} + 5y = C$."
+          "bodyLatex": "$\\dfrac{x}{y} = 5y + c$, so $\\dfrac{x}{y} - 5y = C$."
         },
         {
           "stepNumber": 3,
           "title": "Apply $(2, 1)$",
-          "bodyLatex": "$C = 2 + 5 = 7$."
+          "bodyLatex": "$C = 2 - 5 = -3$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: with x/y + 5*y = C, implicit differentiation through (2, 1) reproduces y dx - x dy = 5 y**2 dy."
+        "note": "sympy: with x/y - 5*y = C, implicit differentiation through (2, 1) reproduces y dx - x dy = 5 y**2 dy."
       }
     },
     "unlim-M10-q083": {
@@ -1237,23 +1217,23 @@
         {
           "stepNumber": 1,
           "title": "Divide by $y^{2}$",
-          "bodyLatex": "$\\dfrac{y\\,dx - x\\,dy}{y^{2}} = 6\\,dy$, i.e. $-d\\!\\left(\\dfrac{x}{y}\\right) = 6\\,dy$."
+          "bodyLatex": "$\\dfrac{y\\,dx - x\\,dy}{y^{2}} = 6\\,dy$, i.e. $d\\!\\left(\\dfrac{x}{y}\\right) = 6\\,dy$."
         },
         {
           "stepNumber": 2,
           "title": "Integrate",
-          "bodyLatex": "$-\\dfrac{x}{y} = 6y + c$, so $\\dfrac{x}{y} + 6y = C$."
+          "bodyLatex": "$\\dfrac{x}{y} = 6y + c$, so $\\dfrac{x}{y} - 6y = C$."
         },
         {
           "stepNumber": 3,
           "title": "Apply $(2, 1)$",
-          "bodyLatex": "$C = 2 + 6 = 8$."
+          "bodyLatex": "$C = 2 - 6 = -4$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: with x/y + 6*y = C, implicit differentiation through (2, 1) reproduces y dx - x dy = 6 y**2 dy."
+        "note": "sympy: with x/y - 6*y = C, implicit differentiation through (2, 1) reproduces y dx - x dy = 6 y**2 dy."
       }
     },
     "unlim-M10-q084": {
@@ -1262,23 +1242,23 @@
         {
           "stepNumber": 1,
           "title": "Divide by $y^{2}$",
-          "bodyLatex": "$\\dfrac{y\\,dx - x\\,dy}{y^{2}} = 3\\,dy$, i.e. $-d\\!\\left(\\dfrac{x}{y}\\right) = 3\\,dy$."
+          "bodyLatex": "$\\dfrac{y\\,dx - x\\,dy}{y^{2}} = 3\\,dy$, i.e. $d\\!\\left(\\dfrac{x}{y}\\right) = 3\\,dy$."
         },
         {
           "stepNumber": 2,
           "title": "Integrate",
-          "bodyLatex": "$-\\dfrac{x}{y} = 3y + c$, so $\\dfrac{x}{y} + 3y = C$."
+          "bodyLatex": "$\\dfrac{x}{y} = 3y + c$, so $\\dfrac{x}{y} - 3y = C$."
         },
         {
           "stepNumber": 3,
           "title": "Apply $(2, 1)$",
-          "bodyLatex": "$C = 2 + 3 = 5$."
+          "bodyLatex": "$C = 2 - 3 = -1$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: with x/y + 3*y = C, implicit differentiation through (2, 1) reproduces y dx - x dy = 3 y**2 dy."
+        "note": "sympy: with x/y - 3*y = C, implicit differentiation through (2, 1) reproduces y dx - x dy = 3 y**2 dy."
       }
     },
     "unlim-M10-q085": {
@@ -1577,13 +1557,13 @@
         {
           "stepNumber": 3,
           "title": "Apply $(\\pi, 1)$",
-          "bodyLatex": "$\\pi^{5} = -\\cos\\pi + c = 1 + c$, so $c = \\pi^{5} - 1$ and $C = c + 1 = \\pi^{5}$."
+          "bodyLatex": "$\\pi^{5} = -\\cos\\pi + c = 1 + c$, so $c=C=\\pi^{5}-1$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: dsolve(x**5*y' + 5*x**(5-1)*y = sin(x)) with y(pi)=1 gives x**5*y + cos(x) = pi**5."
+        "note": "sympy: dsolve(x**5*y' + 5*x**(5-1)*y = sin(x)) with y(pi)=1 gives x**5*y + cos(x) = pi**5-1."
       }
     },
     "unlim-M10-q098": {
@@ -1602,13 +1582,13 @@
         {
           "stepNumber": 3,
           "title": "Apply $(\\pi, 1)$",
-          "bodyLatex": "$\\pi^{4} = -\\cos\\pi + c = 1 + c$, so $c = \\pi^{4} - 1$ and $C = c + 1 = \\pi^{4}$."
+          "bodyLatex": "$\\pi^{4} = -\\cos\\pi + c = 1 + c$, so $c=C=\\pi^{4}-1$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: dsolve(x**4*y' + 4*x**(4-1)*y = sin(x)) with y(pi)=1 gives x**4*y + cos(x) = pi**4."
+        "note": "sympy: dsolve(x**4*y' + 4*x**(4-1)*y = sin(x)) with y(pi)=1 gives x**4*y + cos(x) = pi**4-1."
       }
     },
     "unlim-M10-q099": {
@@ -1627,13 +1607,13 @@
         {
           "stepNumber": 3,
           "title": "Apply $(\\pi, 1)$",
-          "bodyLatex": "$\\pi^{3} = -\\cos\\pi + c = 1 + c$, so $c = \\pi^{3} - 1$ and $C = c + 1 = \\pi^{3}$."
+          "bodyLatex": "$\\pi^{3} = -\\cos\\pi + c = 1 + c$, so $c=C=\\pi^{3}-1$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: dsolve(x**3*y' + 3*x**(3-1)*y = sin(x)) with y(pi)=1 gives x**3*y + cos(x) = pi**3."
+        "note": "sympy: dsolve(x**3*y' + 3*x**(3-1)*y = sin(x)) with y(pi)=1 gives x**3*y + cos(x) = pi**3-1."
       }
     },
     "unlim-M10-q100": {
@@ -1652,13 +1632,13 @@
         {
           "stepNumber": 3,
           "title": "Apply $(\\pi, 1)$",
-          "bodyLatex": "$\\pi^{2} = -\\cos\\pi + c = 1 + c$, so $c = \\pi^{2} - 1$ and $C = c + 1 = \\pi^{2}$."
+          "bodyLatex": "$\\pi^{2} = -\\cos\\pi + c = 1 + c$, so $c=C=\\pi^{2}-1$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: dsolve(x**2*y' + 2*x**(2-1)*y = sin(x)) with y(pi)=1 gives x**2*y + cos(x) = pi**2."
+        "note": "sympy: dsolve(x**2*y' + 2*x**(2-1)*y = sin(x)) with y(pi)=1 gives x**2*y + cos(x) = pi**2-1."
       }
     },
     "unlim-M10-q101": {
@@ -1972,7 +1952,7 @@
         {
           "stepNumber": 2,
           "title": "Solve the linear equation",
-          "bodyLatex": "$\\text{IF} = e^{(-3)t}$, so $y = -1 + 0t + C e^{3t}$ after undetermined coefficients."
+          "bodyLatex": "$\\text{IF} = e^{(-3)t}$. A linear particular solution is $y_p=-\\dfrac{2}{3}t-1-\\dfrac{2}{9}$, so $y=y_p+C e^{3t}$."
         },
         {
           "stepNumber": 3,
@@ -1997,7 +1977,7 @@
         {
           "stepNumber": 2,
           "title": "Solve the linear equation",
-          "bodyLatex": "$\\text{IF} = e^{(-2)t}$, so $y = -1 + 0t + C e^{2t}$ after undetermined coefficients."
+          "bodyLatex": "$\\text{IF} = e^{(-2)t}$. A linear particular solution is $y_p=-\\dfrac{}{2}t-1-\\dfrac{}{4}$, so $y=y_p+C e^{2t}$."
         },
         {
           "stepNumber": 3,
@@ -2022,7 +2002,7 @@
         {
           "stepNumber": 2,
           "title": "Solve the linear equation",
-          "bodyLatex": "$\\text{IF} = e^{(-3)t}$, so $y = -1 + 0t + C e^{3t}$ after undetermined coefficients."
+          "bodyLatex": "$\\text{IF} = e^{(-3)t}$. A linear particular solution is $y_p=-\\dfrac{}{3}t-1-\\dfrac{}{9}$, so $y=y_p+C e^{3t}$."
         },
         {
           "stepNumber": 3,
@@ -2047,7 +2027,7 @@
         {
           "stepNumber": 2,
           "title": "Solve the linear equation",
-          "bodyLatex": "$\\text{IF} = e^{(-2)t}$, so $y = -1 - 1t + C e^{2t}$ after undetermined coefficients."
+          "bodyLatex": "$\\text{IF} = e^{(-2)t}$. A linear particular solution is $y_p=-\\dfrac{2}{2}t-1-\\dfrac{2}{4}$, so $y=y_p+C e^{2t}$."
         },
         {
           "stepNumber": 3,
@@ -3007,7 +2987,7 @@
         {
           "stepNumber": 1,
           "title": "Shift the operator",
-          "bodyLatex": "$f(D+a) = (D+a)^{2} -  = D^{2} + 6D + 8$."
+          "bodyLatex": "$f(D+a) = (D+a)^{2} - 1 = D^{2} + 6D + 8$."
         },
         {
           "stepNumber": 2,

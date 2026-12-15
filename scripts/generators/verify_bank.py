@@ -3580,9 +3580,9 @@ SPECS = {
     "ode_separable_exponential": {
         "params": {"a": re.escape(r"\dfrac{dy}{dx} = ") + r"(\d+)?",
                    "b": re.escape("$e^{-") + r"(\d+)" + re.escape("y}$"),
-                   "x0": re.escape("at $x = ") + r"(\d+)"},
+                   "x0": re.escape("at $x = ") + r"(\\frac\{\d+\}\{\d+\}|\d+)"},
         "optional": {"a": 1},
-        # e^{-by} = 1 - a b x
+        # e^{-by}=1-abx; parse the exact integer/fraction printed in the stem.
         "compute": lambda p: 1 - p["a"] * p["b"] * p["x0"],
     },
     "ode_separable_arctan": {
@@ -3602,10 +3602,9 @@ SPECS = {
     },
     # ---- homogeneous equations ---------------------------------------------- #
     "ode_homogeneous_classic": {
-        "params": {"a": re.escape(r"\dfrac{x + ") + r"(\d+)" + re.escape("y}{"),
+        "params": {"a": re.escape(r"\dfrac{dy}{dx} = -\dfrac{x + ") + r"(\d+)?" + re.escape("y}{"),
                    "b": re.escape("}{") + r"(\d+)?" + re.escape("x - y}$")},
-        "optional": {"b": 1},
-        # the printed solution x^2 + 2a xy - y^2 = C is evaluated at (1, 1)
+        "optional": {"a": 1, "b": 1},
         "check_stem": lambda s, p: (p["a"] == p["b"] and bool(re.search(
             re.escape("$x^{2} + ") + str(2 * int(p["a"]))
             + re.escape(r"xy - y^{2} = C$"), s))),
@@ -3632,8 +3631,8 @@ SPECS = {
                    "px": re.escape("through $(") + r"(\d+)",
                    "py": re.escape(", ") + r"(\d+)" + re.escape(")$ is")},
         "optional": {"k": 1},
-        # x/y + k y = C at (px, py)
-        "compute": lambda p: p["px"] / p["py"] + p["k"] * p["py"],
+        # x/y - k y = C at (px, py)
+        "compute": lambda p: p["px"] / p["py"] - p["k"] * p["py"],
     },
     "ode_exact_integrating_factor": {
         "params": {"k": re.escape("(y^{2} + ") + r"(\d+)?" + re.escape("x^{2}y)")},
@@ -3658,8 +3657,8 @@ SPECS = {
     },
     "ode_linear_sin_coefficient": {
         "params": {"k": re.escape(r"\dfrac{\sin x}{x^{") + r"(\d+)" + re.escape("}")},
-        # x^k y + cos x = C through (pi, 1) gives C = pi^k + 1 - 1
-        "compute": lambda p: sp.pi ** p["k"],
+        # x^k y + cos x = C through (pi, 1) gives C = pi^k - 1
+        "compute": lambda p: sp.pi ** p["k"] - 1,
     },
     "ode_linear_sec_tan": {
         "params": {"k": re.escape(r"y\sin x = ") + r"(\d+)",

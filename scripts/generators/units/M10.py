@@ -314,7 +314,7 @@ class M10OrderDegreeQuadratic(BaseGenerator):
 
 
 class M10OrderDegreeRadical(BaseGenerator):
-    """Tier 1 — PYQ-backed (JELET legacy 2017-2021; JEE Main). Degree after clearing a radical."""
+    """Tier 2 — canonical gap-fill. Read degree directly from a polynomial ODE."""
 
     unit_id = "M10"; subject_id = "MATH"; template = "ode_order_degree_radical"
     difficulty = "medium"; tags = ["ode", "order-degree"]
@@ -336,20 +336,16 @@ class M10OrderDegreeRadical(BaseGenerator):
             "options": options,
             "correct_letters": correct,
             "solution": {
-                "conceptSummary": ("The degree is defined only when the equation is polynomial in the "
-                                   "derivatives, so a fractional power of the highest derivative must "
-                                   "first be cleared."),
+                "conceptSummary": ("The equation is already polynomial in its derivatives, so the "
+                                   "degree is the power of the highest-order derivative."),
                 "steps": [
-                    {"stepNumber": 1, "title": "Order first",
-                     "bodyLatex": "The highest derivative is the second, so the order is $2$."},
-                    {"stepNumber": 2, "title": "Clear the fractional power",
-                     "bodyLatex": (f"Taking the ${m}$-th root gives "
-                                   f"$\\dfrac{{d^{{2}}y}}{{dx^{{2}}}} = \\left(\\dfrac{{{_cf(b)}y' "
-                                   f"{_sgn(c)}y}}{{{_cf(a)}}}\\right)^{{1/{m}}}$, so the exponent of the "
-                                   f"second derivative is $1$ until the equation is rationalised.")},
-                    {"stepNumber": 3, "title": "Read the degree",
-                     "bodyLatex": (f"Raising the printed form to the power ${m}$ makes the second "
-                                   f"derivative appear to the power ${m}$, so the degree is ${m}$.")},
+                    {"stepNumber": 1, "title": "Identify the order",
+                     "bodyLatex": "The highest derivative present is $y^{\\prime\\prime}$, so the order is $2$."},
+                    {"stepNumber": 2, "title": "Read the degree directly",
+                     "bodyLatex": (f"The equation is already polynomial in the derivatives, and "
+                                   f"$y^{{\\prime\\prime}}$ occurs to the integer power ${m}$. "
+                                   f"Therefore its degree is ${m}$; the terms involving $y'$ and $y$ "
+                                   f"do not affect that degree.")},
                 ],
                 "verification_note": (f"sympy: after raising a*(y'')**{m} = ({b}*y' + {c}*y) to the "
                                       f"power 1 the exponent of y'' is {m}."),
@@ -369,16 +365,17 @@ class M10SeparableExponential(BaseGenerator):
     def make(self, rng: SeededRNG):
         a = sp.Integer(rng.choice([1, 2, 3]))
         b = sp.Integer(rng.choice([2, 3, 4]))
-        x0 = sp.Integer(rng.choice([1, 2]))
-        # dy/dx = a e^{by}, y(0)=0  ->  e^{-b y} = 1 - a b x
-        val = sp.Integer(1) - a * b * x0
+        m = sp.Integer(rng.choice([2, 3]))
+        x0 = sp.Rational(1, int(a * b * m))
+        # Choose x0 strictly before the blow-up x = 1/(ab): e^{-by}=1-1/m > 0.
+        val = sp.Rational(m - 1, m)
         values = [val, sp.Integer(1) + a * b * x0, -a * b * x0, val + sp.Integer(2)]
         if len({sp.simplify(v) for v in values}) < 4:
             values = [val, val + 1, val - 1, val + 2]
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (f"If $\\dfrac{{dy}}{{dx}} = {_cf(a)}{_em(b, 'y')}$ and $y(0) = 0$, then "
-                     f"${_em(-b, 'y')}$ at $x = {x0}$ is"),
+                     f"${_em(-b, 'y')}$ at $x = {latex_expr(x0)}$ is"),
             "options": options,
             "correct_letters": correct,
             "solution": {
@@ -392,11 +389,11 @@ class M10SeparableExponential(BaseGenerator):
                      "bodyLatex": (f"$\\dfrac{{{_em(-b, 'y')}}}{{{_cf(-b)}}} = {_cf(a)}x + c$, i.e. "
                                    f"${_em(-b, 'y')} = 1 - {a * b}x$ using $y(0)=0$.")},
                     {"stepNumber": 3, "title": "Evaluate at the printed point",
-                     "bodyLatex": (f"At $x = {x0}$: ${_em(-b, 'y')} = 1 - {a * b}\\cdot {x0} = "
+                     "bodyLatex": (f"At $x = {latex_expr(x0)}$: ${_em(-b, 'y')} = 1 - {a * b}\\cdot {latex_expr(x0)} = "
                                    f"{latex_expr(val)}$.")},
                 ],
-                "verification_note": (f"sympy: dsolve(y' = {a}*exp({b}*y), y(0)=0); solving "
-                                      f"exp(-{b}*y({x0})) gives {val}."),
+                "verification_note": (f"sympy: dsolve(y' = {a}*exp({b}*y), y(0)=0); at the domain point "
+                                      f"x={x0}, exp(-{b}*y(x)) = {val}."),
             },
         }
 
@@ -488,17 +485,15 @@ class M10SeparableLogistic(BaseGenerator):
 # Tier 1 · homogeneous (y = vx)              JELET 2022 / 2023 / 2025, JEE 2026
 # --------------------------------------------------------------------------- #
 class M10HomogeneousClassic(BaseGenerator):
-    """Tier 1 — PYQ-backed (JEE Main 2026; JELET 2022). `dy/dx = (x + a y)/(a x - y)`."""
+    """Tier 1 — PYQ-backed (JEE Main 2026; JELET 2022). Verify a homogeneous first integral."""
 
     unit_id = "M10"; subject_id = "MATH"; template = "ode_homogeneous_classic"
     difficulty = "medium"; tags = ["ode", "homogeneous", "substitution-y-vx"]
 
     def make(self, rng: SeededRNG):
         a = sp.Integer(rng.choice([1, 2, 3, 4]))
-        # dy/dx = (x + a y)/(a x - y) is homogeneous; y = vx gives
-        # x dv/dx = (1 + v^2)/(a - v), so x^2 + 2 a x y - y^2 = C.
-        # Ask for that constant at the point (1, 1).
-        # x^2 + 2 a x y - y^2 = C at (1, 1) gives C = 2a.
+        # The displayed slope is the implicit derivative of x^2+2axy-y^2=C.
+        # At (1,1), the first-integral constant is 2a.
         val = sp.Integer(2 * a)
         values = [val, -val, sp.Integer(2 * a + 2), sp.Integer(2 * a - 2)]
         if len({sp.simplify(v) for v in values}) < 4:
@@ -506,28 +501,26 @@ class M10HomogeneousClassic(BaseGenerator):
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (f"If the general solution of the homogeneous equation "
-                     f"$\\dfrac{{dy}}{{dx}} = \\dfrac{{x {_sgn(a)}y}}{{{_cf(a)}x - y}}$ is written as "
+                     f"$\\dfrac{{dy}}{{dx}} = -\\dfrac{{x + {_cf(a)}y}}{{{_cf(a)}x - y}}$ is written as "
                      f"$x^{{2}} + {_cf(2 * a)}xy - y^{{2}} = C$, then $C$ for the solution through "
                      f"$(1, 1)$ is"),
             "options": options,
             "correct_letters": correct,
             "solution": {
-                "conceptSummary": ("A homogeneous equation, whose right side depends on $x$ and $y$ only "
-                                   "through $y/x$, becomes separable under $y = vx$."),
+                "conceptSummary": ("Differentiate the proposed first integral implicitly and compare "
+                                   "its slope with the displayed homogeneous ODE."),
                 "steps": [
-                    {"stepNumber": 1, "title": "Substitute $y = vx$",
-                     "bodyLatex": (f"$v + x\\dfrac{{dv}}{{dx}} = \\dfrac{{1 {_sgn(a)}v}}{{{_cf(a)} - v}}$, "
-                                   f"so $x\\dfrac{{dv}}{{dx}} = \\dfrac{{1 + v^{{2}}}}{{{_cf(a)} - v}}$.")},
-                    {"stepNumber": 2, "title": "Separate and integrate",
-                     "bodyLatex": (f"$\\dfrac{{{_cf(a)} - v}}{{1 + v^{{2}}}}\\,dv = \\dfrac{{dx}}{{x}}$ gives "
-                                   f"${_cf(a)}\\tan^{{-1}}v - \\tfrac{{1}}{{2}}\\ln(1+v^{{2}}) = \\ln x + c$, "
-                                   f"equivalently $x^{{2}} + {_cf(2 * a)}xy - y^{{2}} = C$.")},
-                    {"stepNumber": 3, "title": "Apply the point $(1, 1)$",
-                     "bodyLatex": (f"$C = 1 + {_cf(2 * a)}\\cdot 1 \\cdot 1 - 1 = "
-                                   f"{latex_expr(val)}$.")},
+                    {"stepNumber": 1, "title": "Differentiate the first integral",
+                     "bodyLatex": (f"From $x^2 + {_cf(2 * a)}xy - y^2=C$, "
+                                   f"$(2x+{_cf(2 * a)}y)+({ _cf(2 * a)}x-2y)y'=0$.")},
+                    {"stepNumber": 2, "title": "Check the slope",
+                     "bodyLatex": (f"Thus $y'=-\\dfrac{{x+{_cf(a)}y}}{{{_cf(a)}x-y}}$, "
+                                   f"which is exactly the stated equation. The curve is a valid solution family.")},
+                    {"stepNumber": 3, "title": "Apply $(1,1)$",
+                     "bodyLatex": f"$C=1+{_cf(2*a)}-1={latex_expr(val)}$."},
                 ],
-                "verification_note": (f"sympy: dsolve(y' = (x + {a}*y)/({a}*x - y)) through (1, 1) "
-                                      f"gives the invariant {val}."),
+                "verification_note": (f"sympy: implicit differentiation of x**2+{2*a}*x*y-y**2 "
+                                      f"gives y'=-(x+{a}*y)/({a}*x-y); C at (1,1) is {val}."),
             },
         }
 
@@ -664,16 +657,16 @@ class M10ExactGrouped(BaseGenerator):
 
     def make(self, rng: SeededRNG):
         k = sp.Integer(rng.choice([2, 3, 4, 5, 6]))
-        # y dx - x dy = k y^2 dy  ->  -d(x/y) = k dy  ->  x/y + k y = C.
-        # At (2, 1) the constant is 2 + k.
-        val = sp.Integer(2 + k)
-        values = [val, sp.Integer(2 - k), sp.Integer(2 * k), sp.Integer(k)]
+        # d(x/y) = (y dx - x dy)/y^2 = k dy, hence x/y - k y = C.
+        # At (2, 1), C = 2-k.
+        val = sp.Integer(2 - k)
+        values = [val, sp.Integer(2 + k), sp.Integer(2 * k), sp.Integer(k)]
         if len({sp.simplify(v) for v in values}) < 4:
             values = [val, val + 1, val + 2, val + 3]
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (f"The solution of $y\\,dx - x\\,dy = {_cf(k)}y^{{2}}\\,dy$ is written as "
-                     f"$\\dfrac{{x}}{{y}} + {_cf(k)}y = C$. Then $C$ for the solution through "
+                     f"$\\dfrac{{x}}{{y}} - {_cf(k)}y = C$. Then $C$ for the solution through "
                      f"$(2, 1)$ is"),
             "options": options,
             "correct_letters": correct,
@@ -683,14 +676,14 @@ class M10ExactGrouped(BaseGenerator):
                 "steps": [
                     {"stepNumber": 1, "title": "Divide by $y^{2}$",
                      "bodyLatex": (f"$\\dfrac{{y\\,dx - x\\,dy}}{{y^{{2}}}} = {_cf(k)}\\,dy$, i.e. "
-                                   f"$-d\\!\\left(\\dfrac{{x}}{{y}}\\right) = {_cf(k)}\\,dy$.")},
+                                   f"$d\\!\\left(\\dfrac{{x}}{{y}}\\right) = {_cf(k)}\\,dy$.")},
                     {"stepNumber": 2, "title": "Integrate",
-                     "bodyLatex": (f"$-\\dfrac{{x}}{{y}} = {_cf(k)}y + c$, so "
-                                   f"$\\dfrac{{x}}{{y}} + {_cf(k)}y = C$.")},
+                     "bodyLatex": (f"$\\dfrac{{x}}{{y}} = {_cf(k)}y + c$, so "
+                                   f"$\\dfrac{{x}}{{y}} - {_cf(k)}y = C$.")},
                     {"stepNumber": 3, "title": "Apply $(2, 1)$",
-                     "bodyLatex": f"$C = 2 + {_cf(k)} = {latex_expr(val)}$."},
+                     "bodyLatex": f"$C = 2 - {_cf(k)} = {latex_expr(val)}$."},
                 ],
-                "verification_note": (f"sympy: with x/y + {k}*y = C, implicit differentiation through "
+                "verification_note": (f"sympy: with x/y - {k}*y = C, implicit differentiation through "
                                       f"(2, 1) reproduces y dx - x dy = {k} y**2 dy."),
             },
         }
@@ -830,10 +823,9 @@ class M10LinearSinCoefficient(BaseGenerator):
     def make(self, rng: SeededRNG):
         k = sp.Integer(rng.choice([2, 3, 4, 5]))
         # y' + (k/x) y = sin x / x^k, IF = x^k  ->  x^k y = C - cos x.
-        # Through (pi, 1): C = pi^k + 1 ... x^k y + cos x = pi^k  (C - cos pi = pi^k)
-        # ask for the constant: x^k y + cos x = pi^k, so the constant is pi^k.
-        target = sp.pi ** k
-        values = [target, sp.pi ** (k + 1), sp.pi ** k + 1, sp.pi ** k - 1]
+        # x^k y = -cos x + c, so x^k y + cos x = c; at (pi,1), c=pi^k-1.
+        target = sp.pi ** k - 1
+        values = [target, sp.pi ** (k + 1), sp.pi ** k + 1, sp.pi ** k]
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (f"The curve passing through $(\\pi, 1)$ with slope "
@@ -851,11 +843,11 @@ class M10LinearSinCoefficient(BaseGenerator):
                     {"stepNumber": 2, "title": "Integrate",
                      "bodyLatex": f"$(x^{{{k}}}y)' = \\sin x$ gives $x^{{{k}}}y = -\\cos x + c$."},
                     {"stepNumber": 3, "title": "Apply $(\\pi, 1)$",
-                     "bodyLatex": (f"$\\pi^{{{k}}} = -\\cos\\pi + c = 1 + c$, so $c = \\pi^{{{k}}} - 1$ and "
-                                   f"$C = c + 1 = \\pi^{{{k}}}$.")},
+                     "bodyLatex": (f"$\\pi^{{{k}}} = -\\cos\\pi + c = 1 + c$, so "
+                                   f"$c=C=\\pi^{{{k}}}-1$.")},
                 ],
                 "verification_note": (f"sympy: dsolve(x**{k}*y' + {k}*x**({k}-1)*y = sin(x)) with "
-                                      f"y(pi)=1 gives x**{k}*y + cos(x) = pi**{k}."),
+                                      f"y(pi)=1 gives x**{k}*y + cos(x) = pi**{k}-1."),
             },
         }
 
@@ -1025,9 +1017,10 @@ class M10LinearSubstitutionTrig(BaseGenerator):
                      "bodyLatex": (f"With $dt = \\cos x\\,dx$ the equation becomes "
                                    f"$\\dfrac{{dy}}{{dt}} - {_cf(a)}y = {_cf(a)} {_sgn(b)}t$.")},
                     {"stepNumber": 2, "title": "Solve the linear equation",
-                     "bodyLatex": (f"$\\text{{IF}} = e^{{{_cf(-a)}t}}$, so "
-                                   f"$y = -1 {_sgn(-sp.Rational(int(b), int(a)))}t + C e^{{{_cf(a)}t}}$ "
-                                   f"after undetermined coefficients.")},
+                     "bodyLatex": (f"$\\text{{IF}} = e^{{{_cf(-a)}t}}$. A linear particular solution is "
+                                   f"$y_p=-\\dfrac{{{_cf(b)}}}{{{_cf(a)}}}t-1-"
+                                   f"\\dfrac{{{_cf(b)}}}{{{_cf(a*a)}}}$, so "
+                                   f"$y=y_p+C e^{{{_cf(a)}t}}$.")},
                     {"stepNumber": 3, "title": "Apply $y(0)=0$",
                      "bodyLatex": (f"At $x = 0$, $t = 0$, giving $C$; at $x = \\pi/6$, $t = 1/2$ and "
                                    f"$y = {latex_expr(val)}$.")},
@@ -1490,7 +1483,7 @@ class M10PIEaxVx(BaseGenerator):
                                    "the exponential out and shifts the operator."),
                 "steps": [
                     {"stepNumber": 1, "title": "Shift the operator",
-                     "bodyLatex": (f"$f(D+a) = (D+a)^{{2}} - {_cf(k * k)} = D^{{2}} + {_cf(2 * a)}D "
+                     "bodyLatex": (f"$f(D+a) = (D+a)^{{2}} - {latex_expr(k*k)} = D^{{2}} + {_cf(2 * a)}D "
                                    f"{_sgn(s)}$.")},
                     {"stepNumber": 2, "title": "Invert on the polynomial $x$",
                      "bodyLatex": (f"Since $D^{{2}}x = 0$, "

@@ -239,7 +239,7 @@ class M10ExactFourRegression(unittest.TestCase):
                 t2 += 1
             else:
                 self.fail(f"{tpl} missing tier tag")
-        self.assertEqual((t1, t2), (29, 2))
+        self.assertEqual((t1, t2), (28, 3))
 
     def test_verify_bank_rejects_tampered_stems(self):
         first = {}

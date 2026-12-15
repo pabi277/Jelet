@@ -3023,7 +3023,7 @@ M07 is **awaiting the mandatory independent Step 8 review** and is not marked DO
   211.
 - **Tier 1 (29 new templates, PYQ-backed):** `ode_order_degree_linear`
   (JELET 2019 Q10; JEE Main 2025), `ode_order_degree_quadratic` (WBJEE 2021;
-  JEE Main 2019–26), `ode_order_degree_radical` (JELET legacy; JEE Main),
+  JEE Main 2019–26), `ode_order_degree_radical` (canonical gap-fill; no identifiable paper item verified),
   `ode_separable_exponential` (JELET 2023), `ode_separable_arctan`
   (JELET 2019), `ode_separable_logistic` (JEE Main 2026),
   `ode_homogeneous_classic` (JEE Main 2026; JELET 2022),
@@ -3141,9 +3141,11 @@ M07 is **awaiting the mandatory independent Step 8 review** and is not marked DO
    solution constant), even where the key itself only depends on a subset of
    them. Example: `ode_pi_resonance` keys `b/2a_n`, independent of the root `a`,
    but `a` changes the printed operator (`D^2 - 2D + 1` vs `D^2 - 4D + 4`).
-7. **`ode_separable_exponential` reports `e^{-by}`, not `y`.** The printed
-   quantity is the one that stays rational: $e^{-by} = 1 - abx$, so no option
-   ever needs a logarithm of a negative number.
+7. **`ode_separable_exponential` stays inside the real IVP domain.** Its point is
+   now drawn as $x_0=1/(abm)$ for $m\in\{2,3\}$, strictly before the
+   blow-up at $1/(ab)$; the keyed value $e^{-by}=1-1/m$ remains positive.
+8. **`ode_order_degree_radical` is a canonical gap-fill.** No specific paper/item
+   trace could be verified, so the template is no longer presented as PYQ-backed.
 
 #### Step 5 — gate results
 
@@ -3177,7 +3179,7 @@ M07 is **awaiting the mandatory independent Step 8 review** and is not marked DO
 | --- | --- | --- | --- |
 | `ode_order_degree_linear` | T1 | 2019 | 4 |
 | `ode_order_degree_quadratic` | T1 | 2021 | 4 |
-| `ode_order_degree_radical` | T1 | legacy | 4 |
+| `ode_order_degree_radical` | T2 | gap-fill | 4 |
 | `ode_separable_exponential` | T1 | 2023 | 4 |
 | `ode_separable_arctan` | T1 | 2019 | 4 |
 | `ode_separable_logistic` | T1 | 2026 | 4 |
@@ -3209,5 +3211,5 @@ M07 is **awaiting the mandatory independent Step 8 review** and is not marked DO
 
 - Unit: **4 → 35 templates**, **40 → 140 questions** (2,728 → 2,828 repo
   total); every existing and new template at exactly **4**.
-- Type inventory: **29 tier 1 / 2 tier 2 / 0 tier 3** = 31 new templates.
+- Type inventory: **28 tier 1 / 3 tier 2 / 0 tier 3** = 31 new templates.
 - Repository totals after this unit: **516 templates / 2,828 questions**.
