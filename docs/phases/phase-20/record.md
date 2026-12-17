@@ -3021,10 +3021,9 @@ M07 is **awaiting the mandatory independent Step 8 review** and is not marked DO
   matrix puts the M10 pool at **285** items — repo 2022–25 = 13 ·
   JELET-2026 = 3 · JELET legacy = 39 · WBJEE 2015–26 = 19 · JEE Main 2019–26 =
   211.
-- **Tier 1 (29 new templates, PYQ-backed):** `ode_order_degree_linear`
+- **Tier 1 (28 new templates, PYQ-backed):** `ode_order_degree_linear`
   (JELET 2019 Q10; JEE Main 2025), `ode_order_degree_quadratic` (WBJEE 2021;
-  JEE Main 2019–26), `ode_order_degree_radical` (canonical gap-fill; no identifiable paper item verified),
-  `ode_separable_exponential` (JELET 2023), `ode_separable_arctan`
+  JEE Main 2019–26), `ode_separable_exponential` (JELET 2023), `ode_separable_arctan`
   (JELET 2019), `ode_separable_logistic` (JEE Main 2026),
   `ode_homogeneous_classic` (JEE Main 2026; JELET 2022),
   `ode_homogeneous_parameter` (JELET 2025),
@@ -3044,10 +3043,11 @@ M07 is **awaiting the mandatory independent Step 8 review** and is not marked DO
   (JELET 2019 Q14), `ode_pi_distinct_real` (JELET 2019; JEE Main 2026),
   `ode_pi_polynomial` (JEE Main 2026), `ode_pi_sine_cosine` (JELET 2022;
   JEE Main), `ode_pi_eax_vx` (JELET 2026 Q19).
-- **Tier 2 (2 new templates, canonical gap-fill):** `ode_orthogonal_family`
-  (orthogonal trajectories, a standard syllabus item with no in-pool PYQ) and
-  `ode_pi_resonance` (the $f(k)=0$ case of the $1/f(D)$ rule, which the PYQ
-  pool exercises only implicitly).
+- **Tier 2 (3 new templates, canonical gap-fill):** `ode_order_degree_radical`
+  (degree read directly from an already-polynomial ODE; no identifiable paper
+  item verified), `ode_orthogonal_family` (orthogonal trajectories, a standard
+  syllabus item with no in-pool PYQ), and `ode_pi_resonance` (the $f(k)=0$ case
+  of the $1/f(D)$ rule, which the PYQ pool exercises only implicitly).
 - **Tier 3 (excluded):** none. Every surveyed type reduces to a SymPy-checkable
   scalar, because the bank only accepts numeric options.
 - **Design constraint (decisive):** M10 has no statement/text options — the
@@ -3159,7 +3159,7 @@ M07 is **awaiting the mandatory independent Step 8 review** and is not marked DO
 | `check_tokens_and_links.mjs` | **PASSED** (0 raw hex, 0 broken links) |
 | `bump_version.mjs --check` | **PASSED** (`2026-11-29-57943ab`, SW `jelet-v3-sw-35`) |
 | `check_practice_matrix.mjs` | **SKIPPED** — `puppeteer-core` not installed in this sandbox |
-| `node --test tests/*.test.mjs` | **271 / 271 passed** (`JELET_PYTHON=/tmp/venv/bin/python`; totals updated to 2,828 + `unlimited-M10 140 questions ok`) |
+| `node --test tests/*.test.mjs` | **271 / 271 passed** before the final review fixes (`JELET_PYTHON=/tmp/venv/bin/python`; totals updated to 2,828 + `unlimited-M10 140 questions ok`). Post-fix independent rerun timed out at test 195/271 without a summary (inconclusive, not a failure); focused M10 suite passed 11/11. |
 | `test_m10_exactfour.py` | **11 / 11 passed** |
 | `git diff --check`, `compileall` | clean |
 
