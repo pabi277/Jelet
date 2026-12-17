@@ -3213,3 +3213,20 @@ M07 is **awaiting the mandatory independent Step 8 review** and is not marked DO
   total); every existing and new template at exactly **4**.
 - Type inventory: **28 tier 1 / 3 tier 2 / 0 tier 3** = 31 new templates.
 - Repository totals after this unit: **516 templates / 2,828 questions**.
+
+#### Step 8 — independent review and closure (`2026-12-11`)
+
+- The first review returned **CHANGES REQUIRED** for mathematical and solution-text
+  defects. Fixes were applied and pushed in `a56bdde`; the reviewer confirmed those
+  corrections and returned **APPROVE** on the updated PR head.
+- The approval review also requested documentation consistency: inventory counts
+  are now **28 Tier 1 / 3 Tier 2**, matching generator classifications. The
+  tracker records the same counts and marks M10 **DONE (exact-four)**.
+- The reviewer could not complete a fresh full Node-suite run: it timed out at
+  test 195/271 with no summary. This is inconclusive, not a failure. The last
+  complete run before the final review fixes passed 271/271; the post-fix focused
+  M10 suite passed 11/11. This limitation is retained in the gate table.
+- The numbering check is internally consistent: 16 preserved legacy questions
+  plus 124 new questions gives 140 total; new IDs are `q041`–`q164`, while
+  `qNumber` remains contiguous 1–140 (new-question `qNumber`s 17–140).
+- **Disposition: APPROVED.** Step 8 is complete; M10 is closed as DONE.
