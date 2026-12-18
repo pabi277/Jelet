@@ -137,3 +137,10 @@ Every stylesheet MUST consume only these tokens (zero raw hex values in componen
   * **Card 1 — `JU Target & Diploma CGPA Check` (`13`):** Target year/branch selector + WBSCTE CGPA input (`9.35` → `86.0% WBJEEB Equiv · JU Eligible ✔`).
   * **Card 2 — `CodeC BYOK AI Tutor` (`13`):** Provider selector (`Google Gemini` free key default), masked key (`AIza••••7xQ`), `Test Connection`, `Clear Key`, and **`Preview prompt before sending`** toggle.
   * **Card 3 — `Preferences, Activity & Offline Pack` (`01` + `13`):** `AMOLED Dark Mode` switch, `Saved Bookmarks` & `Mistake Queue` tiles, explicit opt-in `Offline Papers 2022–2026 (~3.8 MB)` download button, `Export Signed Backup (.json)`, and `Import Backup`.
+
+---
+
+## 4. Visual Quality Gate & Owner Design Inputs
+
+* **Visual Pass (every UI phase):** before a phase that ships UI is marked complete, score it against this document's approved design — five dimensions 1–10 (spacing & alignment, colour/token adherence, typography hierarchy, component consistency, state completeness & finish); pass = every ≥ `7` and total ≥ `40/50`. Full rubric: `docs/05-PHASE-ROADMAP-AND-GATES.md` §4 (AGENTS §5.9); scores and top findings are recorded in `docs/phases/phase-XX/record.md`. Owner taste overrides are recorded in the phase record, never silent.
+* **Owner design inputs (adapt, never copy):** the owner may supply **(A)** a captured reference site with good CSS and/or **(B)** externally generated mockup images as design input. The agent extracts clean-room technique notes only (spacing scale, type system, colour roles, motion/layout idioms) — captured code, text, assets, or distinctive composition NEVER enter the repository or the shipped app. Captures and mockups are private, temporary inputs: keep them out of git (ignored or outside the repo), dedupe and grade before use, and record provenance honestly (owner-supplied, with date). They feed the existing token-approval flow — no new gate, no extra question batch.

@@ -1,6 +1,8 @@
 # 05 — Staged Implementation Roadmap, Acceptance Gates & Dev Workflow
 
-> **Golden Rule:** Follow **gates, not calendar guesses**. No phase starts until the previous phase's automated scripts and mobile/desktop visual checks pass `100%`.
+> **Golden Rule:** Follow **gates, not calendar guesses**. No phase starts until the previous phase's automated scripts and mobile/desktop visual checks pass `100%`. Any phase that ships UI must additionally pass the **Visual Pass** (§4) — five scored dimensions, each ≥ `7`, total ≥ `40/50`.
+>
+> **Owner-set time budget:** roadmap planning follows the owner's recorded time budget — set at plan time, **no fixed ceiling**; a short budget means fewer, bigger phases. Timelines never override a gate.
 
 ---
 
@@ -53,3 +55,41 @@ On every Pull Request and `main` push, the workflow runs 4 fast, deterministic c
 2. **`python3 scripts/verify_solutions_sympy.py`** — Re-runs symbolic/numerical math verification on derived keys and worked examples.
 3. **`node scripts/check_tokens_and_links.mjs`** — Verifies `0` hardcoded colors outside `tokens.css`, `0` absolute root-breaking paths (`/assets/...` forbidden; `./assets/...` required), `100%` valid internal anchors, and **`0` `.pdf`/`.epub`/`.zip` or copyrighted reference files anywhere in the repository**.
 4. **`npx vitest run && npx playwright test`** — Runs `1/12`-mark scoring invariants, IndexedDB backup merge tests, AI vault isolation tests, `axe` accessibility scans, and offline Service Worker smoke tests.
+
+---
+
+## 4. Visual Pass — Scored Visual-Quality Gate (UI Phases)
+
+> CI proves correctness; it cannot see how something looks. Screenshot diffs
+> prove *no change*, not *good* — a consistently ugly screen passes a pure
+> pixel-diff gate. The Visual Pass closes that hole **without** pretending CI
+> can judge beauty: it is deliberately agent-run, not a CI row. Canonical
+> rubric adopted from the AppFlow playbook (`knowledge/visual-pass.md`,
+> established 2026-12-17) and adapted for Jelet (AGENTS §5.9).
+
+**The rule**
+
+- **When:** every phase that ships UI, before it may be marked complete —
+  alongside the green automated gates (§3), never replacing them.
+- **Yardstick:** the phase's approved design target — frozen
+  `assets/css/tokens.css` tokens, the `docs/references/ui-v3/` reference
+  screens, and any owner mockups (`docs/02-UI-UX-DESIGN-SYSTEM.md` §4).
+  Score against **this project's approved design**, not generic taste.
+- **Score five dimensions 1–10:**
+  1. **Spacing & alignment** — consistent scale, no arbitrary values;
+  2. **Colour/token adherence** — zero off-palette values (§3 gate 3);
+  3. **Typography hierarchy** — roles used correctly, scale respected;
+  4. **Component consistency** — one visual language; no unstyled or
+     default-looking elements;
+  5. **State completeness & finish** — loading / empty / error / dark /
+     large-font states styled, not bare.
+- **Pass:** every dimension ≥ `7` **and** total ≥ `40/50`.
+- **Fail → the phase is not done:** fix, re-score. The five scores plus the
+  top findings go in `docs/phases/phase-XX/record.md` — auditable numbers,
+  not vibes.
+- **Engine:** agent-run against the rubric above (not a CI row). Where a
+  browser or screenshot tool exists, score the **rendered** output; otherwise
+  score the built output and code against the design spec — never the
+  author's intentions.
+- **Owner override:** taste disputes are the owner's call; an override is
+  recorded in the phase record, never silent.

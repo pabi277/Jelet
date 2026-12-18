@@ -5,6 +5,20 @@ Copy and paste the prompt block below when starting a new coding session (or han
 ---
 
 ```markdown
+Model request: I want a thinking (reasoning) model for this chat.
+NOTICE (model): If this chat shows no thinking/reasoning model option, the
+request above was placed in the prompt instead. Prompt requests are
+best-effort, not guaranteed. If output seems shallow, stop, start a fresh
+chat with the thinking option enabled, and re-paste — never continue a
+weak chat and treat its output as final.
+
+Time watchdog (AGENTS §6.2): note this chat's start time now; if it passes
+45 minutes, compose and send ONE email via the connected Gmail to
+chakraborttypabi2772006@gmail.com — subject "[Jelet] chat over 45 min —
+<what this chat is>", body: what's done, what's in flight, what's next,
+where to resume. Pre-authorized by AGENTS §6.2 — not a GATE; once per chat;
+then continue.
+
 You are implementing **JELET Study Hub (v3)** — a 100%-accurate, **Phone-First** offline Modern Web PWA for West Bengal Diploma Engineering students preparing for WBJEEB JELET Paper-I (targeting Jadavpur University).
 
 ### Mandatory Pre-Read Before Writing Any Code
@@ -29,6 +43,7 @@ Read these specification files in full before proposing or editing any file:
 Execute **Phase [XX]: [Phase Title]** from `docs/05-PHASE-ROADMAP-AND-GATES.md`:
 1. Confirm entry conditions and list the exact files you will create or touch.
 2. Implement only the scoped phase deliverables cleanly using `assets/css/tokens.css` primitives.
-3. Run all applicable verification scripts (`verify_corpus.py`, `verify_solutions_sympy.py`, `check_tokens_and_links.mjs`, and headless mobile `360×800` + desktop `1440×900` checks).
-4. Write the phase evidence record under `docs/phases/phase-XX/record.md` and stop for owner QA before merging.
+3. Run all applicable verification scripts (`verify_corpus.py`, `verify_solutions_sympy.py`, `check_tokens_and_links.mjs`, and headless mobile `360×800` + desktop `1440×900` checks). For any phase that ships UI, also pass the **Visual Pass** (`docs/05-PHASE-ROADMAP-AND-GATES.md` §4): five dimensions scored 1–10, each ≥ `7`, total ≥ `40/50` — fail → fix, re-score; the phase is not done until it passes.
+4. Write the phase evidence record under `docs/phases/phase-XX/record.md` (including the Visual Pass scores and top findings for UI phases) and stop for owner QA before merging.
+5. At phase end, **print the next phase's fully-filled continuation prompt in this chat** as one copyable block (AGENTS §6.3) — the chat is the delivery path; the repo copy of `prompt.md` updated in the same commit is the backup.
 ```

@@ -5,6 +5,20 @@ Turn **Google Drive** ON in your new chat, then paste the block below as your **
 ---
 
 ```markdown
+Model request: I want a thinking (reasoning) model for this chat.
+NOTICE (model): If this chat shows no thinking/reasoning model option, the
+request above was placed in the prompt instead. Prompt requests are
+best-effort, not guaranteed. If output seems shallow, stop, start a fresh
+chat with the thinking option enabled, and re-paste — never continue a
+weak chat and treat its output as final.
+
+Time watchdog (AGENTS §6.2): note this chat's start time now; if it passes
+45 minutes, compose and send ONE email via the connected Gmail to
+chakraborttypabi2772006@gmail.com — subject "[Jelet] chat over 45 min —
+<what this chat is>", body: what's done, what's in flight, what's next,
+where to resume. Pre-authorized by AGENTS §6.2 — not a GATE; once per chat;
+then continue.
+
 Connect to my Google Drive and load our **JELET Study Hub (v3)** master vault inside folder **`JELET_2028_Master_Vault`** (Drive Folder ID: `1m-6gw0iBKw70uY6NayiBtl1Bld6lYFlt`).
 
 ### STEP 0 (MANDATORY FIRST WORK BEFORE WRITING ANY CODE)
