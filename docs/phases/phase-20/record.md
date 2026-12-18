@@ -3353,7 +3353,7 @@ maps to ≥1 official JELET/WBJEE/JEE item or an official workbook worked exampl
 | 41 | `prob_matching_fixed_point` | JEE 2023-0079 (WBJEE 2019 Q45 asks the counting form — no probability asked, excluded below) |
 | 42 | `prob_minmax_subset` | WBJEE 2025 Q71 |
 | 43 | `prob_disjoint_subsets` | JEE 2026-0016 |
-| 44 | `prob_pandigital_div` | **JELET 2022 Q29 (official, divisor parameterised to 4 for exact tractable re-derivation)** |
+| 44 | `prob_pandigital_div` | **JELET 2022 Q29 (official, divisor parameterised, k ∈ {2..9}, full four-digit re-count)** |
 | 45 | `prob_unit_digit_product` | WBJEE 2026 Q61 |
 | 46 | `prob_none_independent` | workbook SF05/EX01; WBJEE 2026 Q68 family |
 | 47 | `prob_system_unique_count` | JEE 2023-0073, 2021-0130 (circulant det, own design) |
@@ -3429,7 +3429,7 @@ q031–034` retained with pinned seeds 25000/26000/27000/28000 (+0..300);
 | `calibration_report.py --check` | **PASS — `[ok] in sync`** (report regenerated: M11 row 40 → 220, difficulty 40/120/60, repo 2,828 → 3,008, combined pool 9,356 → 12,364; the phase-18 freshness test also re-ran `--check` against the committed report and a tampered fixture — both behaved correctly) |
 | `verify_corpus.py` | **400 questions, 109 figures, 42 units — PASSED** |
 | `verify_solutions_sympy.py` | **400 / 400 SymPy-verified — PASSED** |
-| `check_tokens_and_links.mjs` | **PASSED** (630 files scanned, 0 issues / copyrighted files) |
+| `check_tokens_and_links.mjs` | **PASSED** (0 raw hex, 0 broken links, 0 copyrighted files; file count varies with working-tree extras, so no count asserted) |
 | `bump_version.mjs --check` | **PASSED** (`2026-11-29-57943ab`, SW `jelet-v3-sw-35`) |
 | `check_practice_matrix.mjs` | **SKIPPED** — `puppeteer-core` not installed in this sandbox (M10 precedent; acknowledged, not a green gate) |
 | `node --test tests/*.test.mjs` | **271 / 271 passed, 0 failed, 0 skipped** (`NODE_TEST_EXIT=0`, ~48 min; includes the phase-17 harness on the 3,008-question counts + `unlimited-M11 220 questions ok`, and the phase-18 calibration freshness + tamper tests) |
@@ -3573,3 +3573,64 @@ bank **40 → 220 questions** (repo 2,828 → **3,008**; combined matrix pool
 - Rebuilds used targeted `build_unit("M11")` runs so the data diff stays
   limited to M11 (a full-bank run's manifest/bank trailing-newline quirk was
   observed and reverted; manifest keeps its trailing newline).
+
+#### Step 8 Round-1 review — CHANGES REQUIRED and remediation (`2026-12-18`)
+
+- **Round-1 verdict: CHANGES REQUIRED** on `dd906bf` (independent read-only
+  review; gates re-run by the reviewer in a detached worktree — all green,
+  `check_practice_matrix` skipped with puppeteer absent, acknowledged).
+  - **BLOCKER:** `prob_bayes_two_urn` solution step 2 prints arithmetically
+    false equations on 3 of 4 shipped questions (q125, q126, q128): the label
+    and numerator are hardcoded to urn I (`P(I \mid colour)`, `post1`) while
+    `val` is the requested urn's posterior — urn-II asks display
+    `P(I|blue) = (1/5)/(13/15) = 10/13`-style contradictions.
+  - **MAJOR 1:** `prob_geometric_even_success` conceptSummary (q177–q180)
+    states an impossible event order ("…failures, a success, then a failure"
+    before the first success); true requirement is 2j−1 consecutive failures
+    then a success. Steps/key are correct.
+  - **MAJOR 2:** `prob_det_binary_invertible` conceptSummary hardcodes the 2×2
+    case ("s⁴ … ad − bc") — false for d ≠ 2 draws (q191 is 3×3, total s⁹).
+    Steps interpolate correctly; only the summary is stale.
+  - **MINOR 1:** `prob_total_probability_two` q137 is degenerate (c1 = c2 =
+    3/4 ⇒ P(E) = 3/4 regardless of a, n) — guard e1 ≠ e2.
+  - **MINOR 2:** `prob_year_53_weekdays` uniform-weekday model disclosed only
+    in the solution, not the stem (exact range enumeration would give 3/16 vs
+    keyed 5/28; official JELET convention is uniform).
+  - **MINOR 3:** record.md Step-0 pandigital line stale ("divisor
+    parameterised to 4, digits 1–4"; code uses k ∈ {2..9}).
+  - **INFO:** verify_bank adds 15 `_m11_*` helpers, not 14 as the brief said.
+- **Remediation (follow-up commit):** ask-aware bayes-two step 2; corrected
+  geometric-even and det-binary concept summaries; e1 ≠ e2 guard;
+  uniform-weekday assumption added to the year-53 stem; record.md doc fixes.
+
+**Round-1 remediation gates (re-run on the fixed tree, `2026-12-18`):**
+
+| gate | result |
+| --- | --- |
+| `verify_bank.py --all` | **42 files, 3,008 questions, 0 failures** |
+| `render_check.mjs` | **42 files, 3,008 questions, 0 failures** |
+| `test_m11_exactfour.py` | **10 / 10 passed** |
+| `verify_corpus.py` | **400 questions, 109 figures, 42 units — PASSED** |
+| `verify_solutions_sympy.py` | **400 / 400 SymPy-verified — PASSED** |
+| `check_tokens_and_links.mjs` | **PASSED** (0 raw hex, 0 broken links, 0 copyrighted files) |
+| `bump_version.mjs --check` | **PASSED** (`2026-11-29-57943ab`, SW `jelet-v3-sw-35`) |
+| `calibration_report.py --check` | **PASS — `[ok] in sync`** (report identical to `dd906bf`; counts/difficulty unchanged by the remediation) |
+| `node --test tests/*.test.mjs` | **271 / 271 passed, 0 failed, 0 skipped** (`NODE_TEST_EXIT=0`; includes phase-17 harness on 3,008 counts and phase-18 calibration freshness + tamper tests) |
+| `git diff --check`, `compileall` | **clean** |
+
+- **Blast radius:** only 5 questions' stems/keys and 13 solutions changed vs
+  `dd906bf` — `q137` (total-prob redraw), `q185`–`q188` (year-53 stem model
+  clause); solutions for `q125`–`q128` (bayes-two step 2), `q137`,
+  `q177`–`q180` (geometric concept), `q189`–`q192` (det concept). All 16
+  legacy draws untouched; `q138`–`q140` stems unchanged (no redraw hit);
+  counts, difficulty mix, manifest and calibration report unchanged.
+- **Direct re-verification of the fixed texts:** bayes-two step 2 now prints
+  ask-aware, arithmetically true equations for all four shipped questions
+  (`q125 P(II|blue) = (2/3)/(13/15) = 10/13`, `q126 = (5/6)/(85/66) = 11/17`,
+  `q127 P(I|red) = (1/2)/(7/6) = 3/7`, `q128 = (5/8)/(31/24) = 15/31`) and a
+  500-seed label/arithmetic sweep passed; SPEC re-derivations for all five
+  affected templates passed (year53 107, total-prob 382, bayes-two 382, det 4,
+  geometric 4 draws, 0 mismatches); `q137` redrawn to `e1 = 3/4 ≠ e2 = 2/12`,
+  500-seed sweep 0 degenerate; hygiene sweep 0 real violations (literal
+  `\dfrac{f}{g}` parameter symbols appear only in stems, which the leak test
+  does not scan and KaTeX renders correctly).

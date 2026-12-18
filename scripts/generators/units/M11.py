@@ -1277,10 +1277,10 @@ class M11BayesTwoUrn(BaseGenerator):
                                    f"$P(\\text{{{colour}}} \\mid II) = "
                                    f"\\dfrac{{{c2}}}{{{n2}}}$ (priors cancel).")},
                     {"stepNumber": 2, "title": "Normalise",
-                     "bodyLatex": (f"$P(I \\mid \\text{{{colour}}}) = "
-                                   f"\\dfrac{{{latex_expr(post1)}}}"
+                     "bodyLatex": (f"$P({urn} \\mid \\text{{{colour}}}) = "
+                                   f"\\dfrac{{{latex_expr(ask)}}}"
                                    f"{{{latex_expr(post1 + post2)}}} = "
-                                   f"{latex_expr(val)}$ for urn {urn}.")},
+                                   f"{latex_expr(val)}$.")},
                 ],
                 "verification_note": (f"sympy: Bayes posterior for urn {urn} = {val}."),
             },
@@ -1439,6 +1439,10 @@ class M11TotalProbabilityCaptain(BaseGenerator):
         a = sp.Integer(rng.choice([1, 2, 3, 4, 5])); n = sp.Integer(rng.choice([5, 6, 8, 10]))
         c = sp.Integer(rng.choice([1, 2, 3, 4])); d = sp.Integer(rng.choice([4, 5, 6, 8]))
         f = sp.Integer(rng.choice([1, 2, 3])); g = sp.Integer(rng.choice([4, 5, 8, 10, 12]))
+        while sp.Rational(f, g) == sp.Rational(c, d):
+            # identical branch conditionals collapse the total-probability
+            # structure (answer would not depend on a, n) — redraw B's rates
+            f = sp.Integer(rng.choice([1, 2, 3])); g = sp.Integer(rng.choice([4, 5, 8, 10, 12]))
         if a >= n or c > d or f >= g:
             raise AssertionError("total-prob: improper fractions")
         h1, e1, e2 = sp.Rational(a, n), sp.Rational(c, d), sp.Rational(f, g)
@@ -1958,8 +1962,9 @@ class M11GeometricEvenSuccess(BaseGenerator):
             "options": options,
             "correct_letters": correct,
             "solution": {
-                "conceptSummary": ("The first success on trial 2j needs j-1 "
-                                   "failures, a success, then a failure: sum the "
+                "conceptSummary": ("The first success on trial 2j needs 2j-1 "
+                                   "consecutive failures (j-1 failed pairs plus "
+                                   "a final failure) then a success: sum the "
                                    "geometric series in q^2."),
                 "steps": [
                     {"stepNumber": 1, "title": "Series",
@@ -2059,8 +2064,10 @@ class M11Year53Weekdays(BaseGenerator):
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (f"A year is chosen at random from the years $y_1$ to $y_2$ "
-                     f"inclusive, with $y_1={y1}$ and $y_2={y2}$. The probability "
-                     f"that the chosen year contains 53 {weekday} is"),
+                     f"inclusive, with $y_1={y1}$ and $y_2={y2}$. Assuming "
+                     f"January 1 of the chosen year is equally likely to fall "
+                     f"on any weekday, the probability that the chosen year "
+                     f"contains 53 {weekday} is"),
             "options": options,
             "correct_letters": correct,
             "solution": {
@@ -2128,8 +2135,10 @@ class M11DetBinaryInvertible(BaseGenerator):
             "options": options,
             "correct_letters": correct,
             "solution": {
-                "conceptSummary": ("Enumerate all s^4 equally likely entry "
-                                   "quadruples and count those with ad - bc != 0."),
+                "conceptSummary": (f"Enumerate all s^{int(d) * int(d)} equally "
+                                   f"likely {int(d)} x {int(d)} entry matrices "
+                                   f"and count those with non-zero determinant "
+                                   f"(ad - bc != 0 when d = 2)."),
                 "steps": [
                     {"stepNumber": 1, "title": "Count invertible matrices",
                      "bodyLatex": (f"Scanning the ${total}$ matrices of size "
