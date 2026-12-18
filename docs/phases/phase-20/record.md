@@ -3948,3 +3948,99 @@ end: unit **4 → 27 templates**, bank **40 → 108 questions** (repo
   exact-four rebuild → gates → record → two-round reviewer gate → tracker
   DONE → merge). Next unit per `units-tracker.md` stays unclaimed until
   the owner starts it.
+
+---
+
+### P02 Step 0 — unit survey and inventory (2026-12-18, owner order "Continue to next unit")
+
+**Scope:** P02 = PHYS "Kinematics" (plan.md unit loop lines 143–159; tracker
+line 68 `NOT STARTED`). HEAD at entry `13afe35` (clean), main `dcfee46`.
+
+**Infra note (3rd/4th env wipe cycle):** `/tmp/pyq_work` and the workspace
+`google_drive/` staging dir were both wiped between turns — venv recreated
+(`python3 -m venv /tmp/pyq_work/venv && pip install sympy==1.14.0`) and all
+seven corpora re-staged via the google_drive connector (ids re-resolved by
+search; never committed — `.gitignore` guard intact).
+
+#### Baseline (Step 1 runs next)
+
+- 4 legacy templates → `kinematics_final_velocity`, `kinematics_displacement`,
+  `kinematics_acceleration`, `kinematics_avg_velocity`
+  (`scripts/generators/units/P02.py`, 133 lines).
+- Legacy bank **40 Q** (q001–q040, 10 draws each); seed bases
+  27000/28000/29000/30000 → **`seed_offset = 27000`** (REGISTRY idx 18, the
+  slot after P01's 17/26000); **new P02 slots start at base 31000**.
+
+#### Pool — 42-unit index matrix, unit `P02` row
+
+| Source | Count | Where |
+| :--- | ---: | :--- |
+| Repo `2022–25` | 15 reconciles to 4 legacy tpls / 40 Q | `units/P02.py` + bank |
+| JELET 2026 Official | 1 | `Q67` Cat-II (projectile 30° vs 30°-from-vertical, R/h ratios) |
+| JELET Legacy 2017–21 Engg | 10 | `JELET-2021 Q77/81/82/83/85`, `JELET-2018 Q78/79/81`, `JELET-2017 Q79/81` |
+| WBJEE 2015–26 | 21 | topicwise 10 (SOLVED-011/091/121/271/112/272/145/116/108/100) + official 2023 PC Q1/Q28/Q31, 2026 PC Q4/Q11/Q18/Q19/Q37/Q39, 2025 PC Q23/Q29 |
+| JEE Main 2019–26 (Vol2 curated) | 22 curated / 216 mapped | `P02-JEE-001…022` |
+| **Combined pool** | **263** | — |
+
+JEE curated topic split: Motion in a Straight Line ×8, Motion in a Plane ×9,
+Circular Motion ×5.
+
+#### Trace survey — problem families observed (with exemplar ids)
+
+**Straight line:** `x(t)` polynomial analysis incl. turning point / return to
+origin (JEE-001, JEE-022) · nth-second displacement + momentum ratio (JEE-006)
+· stopping distance `v²=u²−2as` (WBJEE-SOLVED-091) · vertical throw max
+height `u²/2g` and `v=g` height condition (WBJEE-SOLVED-108, JEE-005) · stone
+dropped from rising balloon (JEE-004) · relative-velocity pursuit between
+cars (JEE-003) · two-phase motion accel→constant (WBJEE-SOLVED-271) ·
+paratrooper multi-phase descent (JEE-009) · water-drop chain at regular
+intervals (JEE-011) · uniform-velocity concept (WBJEE-SOLVED-121).
+
+**Plane / projectile:** river-boat round trip min-time + drift (JEE-007) ·
+height at time `t` / roof landing (JEE-010) · projectile direction angle from
+speed or parametric x(t),y(t) (JEE-008, JEE-013) · range/height ratios across
+angles (JEE-014 15°/30°, JEE-020 45°±α, JELET'26 Q67) · same range two
+times-of-flight (JEE-016) · max-range `u²/g` and H:R at 45° (JEE-017,
+WBJEE-SOLVED-145) · KE fraction at apex / KE min at half range (JEE-018,
+JELET legacy line 1386) · projectile on inclined plane (JELET-2018 Q78) ·
+angular momentum at max height ∝sin²θcosθ (WBJEE-2023 PC Q1).
+
+**Circular:** angular kinematics θ(t)→α (JEE-002) · vertical-circle string
+KE ratio top/bottom with `n√(gR)` (JEE-021) · banked road with friction max
+speed (JEE-019) · rotating drum wall friction (JEE-012) · car-turn pendulum
+angle `tanθ=v²/rg` (JEE-015) · rotating-ceiling-fan angular-velocity
+fraction (WBJEE-2023 PC Q28) · absolute velocity = relative + transport
+(barrel swing, JELET-2021 Q83).
+
+**Graphs:** v-t graph single-valuedness / possible-representation (WBJEE-2026
+PC Q37, Cat-3).
+
+**Cross-mapped or mistagged — NOT authored into P02** (same policy as P01):
+WBJEE-SOLVED-112 (F=ma → P03), SOLVED-100 (magnetism), SOLVED-116 (SHM),
+SOLVED-272 (laws of motion) · WBJEE-2023 PC Q31 (elastic collision chain) ·
+WBJEE-2026 PC Q39 (displacement current) · JELET'26 Q25 areal velocity
+(tagged M03) · JELET legacy cross-radial acceleration item (line 5168).
+
+#### Tier plan (design floor; exact list fixed at Step 2)
+
+- **Tier 1 (PYQ-backed, ≥1 exemplar above):** ~22 candidate templates —
+  `nth_second_displacement`, `x_of_t_analysis`, `stopping_distance`,
+  `vertical_throw_height`, `free_fall_from_carrier`,
+  `relative_velocity_pursuit`, `two_phase_motion`, `drop_chain_heights`,
+  `river_boat_crossing`, `projectile_height_at_time`,
+  `projectile_direction_angle`, `projectile_range_ratio`,
+  `projectile_same_range_times`, `projectile_max_range`,
+  `projectile_ke_apex`, `projectile_incline_range`,
+  `projectile_angular_momentum`, `angular_kinematics`,
+  `vertical_circle_energy`, `banked_road_friction`, `drum_wall_friction`,
+  `turn_pendulum_angle`, `velocity_composition_absolute`,
+  `v_t_graph_validity`.
+- **Tier 2 (canonical, no direct trace):** `projectile_time_of_flight`,
+  `vertical_circle_min_velocity`, `graph_reading_xt_vt`,
+  `horizontal_projectile`.
+- Legacy4 retained under the exact-four rule (first four seeded draws
+  byte-identical; surplus ids dropped, never reused). Pool 263 ≫ target —
+  no exhaustion risk expected.
+
+**Next:** Step 1 — pre-flight baseline via `unit-workflow.md` step-3 script
+(both directions), then Step 2 authoring.
