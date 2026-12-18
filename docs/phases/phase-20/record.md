@@ -3230,3 +3230,433 @@ M07 is **awaiting the mandatory independent Step 8 review** and is not marked DO
   plus 124 new questions gives 140 total; new IDs are `q041`–`q164`, while
   `qNumber` remains contiguous 1–140 (new-question `qNumber`s 17–140).
 - **Disposition: APPROVED.** Step 8 is complete; M10 is closed as DONE.
+
+---
+
+## M11 (Probability · MATH-K) — Phase 20 execution record
+
+### Step 0 — PYQ survey and type inventory
+
+**Pre-flight (2026-12-16):** repo clean at `eb70457`; venv `/tmp/pyq_work/venv`
+(sympy 1.14.0) on PATH. Google Drive vault search confirmed file IDs; the 8
+corpora downloaded to `/tmp/pyq/` (outside the checkout — zero copyrighted
+material in Git) and SHA-256 re-verified against this record's checksum table:
+`JEE_Main_2019_2026_Complete_Mapped_42_Unit_Corpus.json`,
+`JEE_Main_2019_2026_Vol1_Mathematics_M01_M11.md`,
+`JELET_2026_Paper1_SetA_Verified.md`,
+`JELET_Legacy_2017_2021_Engg_and_BSc_800_PYQs.md`,
+`WBJEE_2017_2024_Official_Papers_and_Keys.md`,
+`WBJEE_2015_2024_Solved_Topicwise_300_PYQs.md`,
+`WBJEE_2025_2026_Official_Papers_and_Keys.md` — **all match**.
+
+**Combined M11 pool = 213 of 9,356** (Drive index coverage matrix M11 row):
+Repo 2022–25 **11** · JELET 2026 **3** · JELET legacy 17–21 **6** · WBJEE 15–26
+**24** · JEE Main 19–26 **169**. Repo M11 = the 11 `pyqIds` below (all 11 found
+in `_data/papers/2022–2025.json`; `2026.json` does not exist locally — JELET
+2026 lives only in the Drive corpus).
+
+**Survey extracts (design references only, never transcribed):**
+- **JELET 2026 (3):** Q8 two-box Bayes (key C 4/9); Q29 four-subject
+  qualify = mandatory α + ≥2 of βγδ (key D 61/90); Q33 Cat-II year 2001–2010
+  with 53 Mondays (key C 6/35 = (8·1 + 2·2)/(7·10), the standard weekday model).
+- **JELET legacy (6):** 2021 Q19 two dice P(A ≤ B) = 7/12; 2021 Q20 five horses
+  pick 2 holds winner = 2/5; 2019 Q15 three of first 20 integers, P(product even)
+  = 17/19; 2017 Q16 coin ×4, P(2 heads) = 3/8; 2017 B.Sc Q79 symmetric binomial
+  SD = 3 → mean 18; 2017 B.Sc Q80 three coins P(≥1 head) = 7/8.
+- **Repo 2022–25 (11):** 2022-q029 nine-digit pandigital ÷36; 2022-q030
+  P(A′)+P(B′) from union 0.6 ∩ 0.3 (= 11/10); 2023-q029 two of 1..10 P(min < 5)
+  = 2/3; 2023-q030 P(A)=P(A|B)=1/4, P(B|A)=1/2 → independence; 2024-q029 coin ×2
+  P(≥1 head) = 3/4; 2024-q030 De Morgan P(Aᶜ∪Bᶜ) = 2/3; 2024-q040 Cat-II
+  independent (1−a)b = 2/15, a(1−b) = 1/6 → P(B) ∈ {1/6, 4/5}; 2025-q013 2×2
+  det over {0,1} nonzero = 3/8; 2025-q015 unknown balls + added white → 2/3;
+  2025-q030 indistinguishable coins 1H1T = 1/2; 2025-q037 Cat-II independent
+  pq = 1/12, neither = 1/2 → {P(E),P(F)} = {1/2, 1/4}.
+- **WBJEE (24):** SOLVED-231 SD = √9 (statistics); SOLVED-064 die P(prime) = 1/2;
+  SOLVED-216 bag P(red) = 3/5; SOLVED-227 neither cricket nor football = 8/30;
+  SOLVED-257 data variance (statistics); SOLVED-297 two aces = 1/221; SOLVED-260
+  dice sum 7 = 1/6; 2022 Q7 det{0,1} = 3/8; 2020 Q4 four-player alternating die
+  win = 8/15; 2019 Q5 four solvers P(≥1 solved) = 4/5; 2019 Q45 envelopes exactly
+  4 correct (counting, not a probability); 2018 Q11 min tosses P(≥1 head) ≥ 0.9 → 4;
+  2018 Q12 statement-relation Cat-I (statement options); 2018 Q75 cards sent
+  (pure P&C, no probability); 2017 Q12 direction cosines (mistag → M05);
+  2017 Q48 non-leap 53 Sundays = 1/7; 2026 Q3 discriminant counting (integer a ∈
+  [−5,30], quadratic above axis); 2026 Q26 ellipse (mistag → M04); 2026 Q31
+  injective mappings = 3/32 → n = 4; 2026 Q46 three of 1..13 in AP = 18/143;
+  2026 Q61 Cat-II unit digit of product ∈ {1,3,7,9} = 16/625; 2026 Q68 Cat-3
+  ∏(1 − 1/2i) none-occur factorial form; 2025 Q62 Cat-II non-leap 53 Sun or Sat
+  = 2/7; 2025 Q71 Cat-3 three of 1..10, P(min = 3 or max = 7) = 11/40.
+- **JEE Main mapped corpus (169)** by topic: classical-definition 46 ·
+  probability-distribution 34 · P&C-based 27 · conditional+multiplication 27 ·
+  Bayes 19 · Venn/set 7 · total-probability 5 · binomial 3 · independent 1.
+  Vol1 MD carries 28 curated (`M11-JEE-001..028`, "28 Curated / 169 Total").
+
+**Scope bar applied:** owner's `jelet_focused_22_28` standing directive (record
+§4.2 amendments): tier 1 = types actually asked across the combined
+JELET + WBJEE + JEE corpora at JELET-comparable depth (incl. direct foundation
+stretch); heavy JEE-only multi-stage puzzles, out-of-row subtopics, statement-
+grammar options and mistags → tier 3 with recorded reasons; workbook/study-pack
+subtopics with no direct PYQ → tier 2 (canonical gap-fill). docs/01 line 134
+Math-K row does not name binomial, but owner-approved workbook note 3 + study
+pack SF12–SF14 + Phase-13 record do (classical → addition/De Morgan →
+conditional → independence → total probability + Bayes → binomial mean/variance)
+→ binomial is in-scope Tier 1 (workbook precedent, same as M06's `ln_` gap).
+
+**Tier 1 — 52 templates** (legacy 4 retained + 48 new PYQ-backed; every template
+maps to ≥1 official JELET/WBJEE/JEE item or an official workbook worked example):
+
+| # | template | PYQ trace |
+|---|---|---|
+| L1 | `prob_complement` | legacy (frozen family) |
+| L2 | `prob_combination` | legacy (frozen family) |
+| L3 | `prob_and` | legacy (frozen family) |
+| L4 | `prob_or` | legacy (frozen family) |
+| 1 | `prob_die_sum_count` | WBJEE 2015 SOLVED-260; workbook MCQ03 |
+| 2 | `prob_favorable_over_total` | WBJEE 2019 SOLVED-216; 2023 SOLVED-064 |
+| 3 | `prob_ordered_pair_min` | **JELET 2023 Q29 (official)** |
+| 4 | `prob_dice_pair_inequality` | JELET legacy 2021 Q19; JEE 2021-0117 |
+| 5 | `prob_multiples_range` | JEE 2024-0044 |
+| 6 | `prob_product_divisible` | JELET legacy 2019 Q15; JEE 2026-0003 |
+| 7 | `prob_cards_subset` | WBJEE 2018 SOLVED-297 |
+| 8 | `prob_subset_special` | JELET legacy 2021 Q20 |
+| 9 | `prob_quadratic_condition_count` | WBJEE 2026 Q3; JEE 2024-0053/0064, 2021-0126 |
+| 10 | `prob_ap_triple` | WBJEE 2026 Q46; JEE 2026-0018, 2020-0148 |
+| 11 | `prob_min_tosses_atleast` | WBJEE 2018 Q11; JEE 2019-0156/0162, 2020-0155 |
+| 12 | `prob_at_least_one_n` | JELET legacy B.Sc 2017 Q80; WBJEE 2019 Q5 (n ≥ 3; n = 2 covered by legacy `prob_or`) |
+| 13 | `prob_exactly_one_of_two` | workbook SF15/MCQ10; JEE 2020-0150, 2021-0131 |
+| 14 | `prob_complement_sum` | **JELET 2022 Q30 (official)** |
+| 15 | `prob_demorgan_union_complement` | **JELET 2024 Q30 (official)** |
+| 16 | `prob_independent_from_conditionals` | **JELET 2023 Q30 (official, numeric kernel)** |
+| 17 | `prob_multiplication_conditional` | workbook MCQ04; JEE 2021-0125 |
+| 18 | `prob_conditional_draw` | JEE 2025-0022 |
+| 19 | `prob_conditional_sum_event` | JEE 2020-0145, 2019-0158 |
+| 20 | `prob_independent_pair_solve` | **JELET 2025 Q37 (official, numeric kernel p+q)** |
+| 21 | `prob_independent_solve_ordered` | **JELET 2024 Q40 (official, numeric kernel + order constraint)** |
+| 22 | `prob_bayes_two_urn` | **JELET 2026 Q8 (official)**; JEE 2024-0065 |
+| 23 | `prob_bayes_three_urn` | JEE 2024-0051, 2025-0026/0031 |
+| 24 | `prob_bayes_defective_pct` | JEE 2023-0084, 2024-0055; workbook EX02/MCQ05 |
+| 25 | `prob_total_probability_two` | JEE 2026-0010; workbook SF10 |
+| 26 | `prob_transfer_draw` | JEE 2026-0005, 2025-0030 |
+| 27 | `prob_unknown_config_draw` | **JELET 2025 Q15 (official)** |
+| 28 | `prob_missing_card_bayes` | JEE 2021-0115, 2026-0039 |
+| 29 | `prob_binomial_exact` | JELET legacy 2017 Q16; workbook MCQ06 |
+| 30 | `prob_binomial_atleast` | JEE 2026-0006 |
+| 31 | `prob_binomial_mean_from_variance` | JELET legacy B.Sc 2017 Q79 |
+| 32 | `prob_qualify_atleast_two` | **JELET 2026 Q29 (official)** |
+| 33 | `prob_alternating_win_k` | WBJEE 2020 Q4 (k ≥ 3 equal players) |
+| 34 | `prob_alternating_win_two` | JEE 2025-0025, 2020-0146 |
+| 35 | `prob_geometric_even_success` | JEE 2024-0045 |
+| 36 | `prob_geometric_memoryless` | JEE 2021-0129, 2024-0058 |
+| 37 | `prob_year_53_weekdays` | **JELET 2026 Q33 (official)**; WBJEE 2017 Q48, 2025 Q62 |
+| 38 | `prob_det_binary_invertible` | **JELET 2025 Q13 (official)**; WBJEE 2022 Q7; JEE 2025-0024 |
+| 39 | `prob_set_neither_count` | WBJEE 2018 SOLVED-227; JEE 2019-0169 |
+| 40 | `prob_injective_mappings` | WBJEE 2026 Q31 |
+| 41 | `prob_matching_fixed_point` | JEE 2023-0079 (WBJEE 2019 Q45 asks the counting form — no probability asked, excluded below) |
+| 42 | `prob_minmax_subset` | WBJEE 2025 Q71 |
+| 43 | `prob_disjoint_subsets` | JEE 2026-0016 |
+| 44 | `prob_pandigital_div` | **JELET 2022 Q29 (official, divisor parameterised, k ∈ {2..9}, full four-digit re-count)** |
+| 45 | `prob_unit_digit_product` | WBJEE 2026 Q61 |
+| 46 | `prob_none_independent` | workbook SF05/EX01; WBJEE 2026 Q68 family |
+| 47 | `prob_system_unique_count` | JEE 2023-0073, 2021-0130 (circulant det, own design) |
+| 48 | `prob_urn_recolor_draw` | JEE 2019-0165 |
+
+**Tier 2 — 3 canonical gap-fills** (workbook/study-pack formulas with no direct
+PYQ ask): `prob_union_general` (P(A∪B) = a+b−c, non-independent — SF03/MCQ02;
+legacy `prob_or` covers only the independent case), `prob_conditional_value`
+(P(A|B) direct — SF06), `prob_binomial_n_from_moments` (μ, σ² → n = μ²/(μ−σ²) —
+MCQ08/SF13).
+
+**Tier 3 — recorded exclusions:**
+1. *Descriptive statistics (data-set variance/SD)* — WBJEE SOLVED-231,
+   SOLVED-257: not in the docs/01 Math-K subtopic row; binomial variance is the
+   in-scope moment content (tiers 1.31/2.51).
+2. *General random-variable distribution tables (k-normalisation, E(X), Var(X)
+   of arbitrary tables)* — JEE 34-item bucket: not in docs/01 nor the approved
+   workbook (only the Bernoulli→binomial bridge SF12–SF14); zero official
+   JELET/WBJEE items in that shape.
+3. *Statement-option relation classification* — JELET 2023 Q30 (statements),
+   WBJEE 2018 Q12 (statements): options are prose, outside Cat-I numeric
+   verification grammar; each item's numeric kernel is shipped (templates 16,
+   13/32).
+4. *Multi-correct statement/factorial option bundles* — WBJEE 2026 Q68 (Cat-3),
+   JELET 2024 Q40 / 2025 Q37 (Cat-II): shipped as numeric Cat-I kernels
+   (templates 46, 21, 20); the bundle-option grammar itself is not authored for
+   Math-K (no Cat-II bank shape precedent in M11).
+5. *Pure counting without a probability* — WBJEE 2018 Q75 (cards sent),
+   WBJEE 2019 Q45 (envelope count = 70): no probability is asked; the matching
+   *probability* kernel ships as template 41.
+6. *Heavy JEE-only multi-stage puzzles* — points-coin sequence (JEE 2026-0009),
+   GARDEN/EXAMINATION word arrangements and onto-function constraints (JEE
+   2025-0027, 2021-0119/0134, 2020-0144), until-second-A waiting chains (JEE
+   2020-0154, 2019-0161), committee/box multi-stage draws (JEE 2025-0033,
+   2021-0128, 2020-0153): multi-stage JEE depth beyond the observed JELET bar;
+   their elementary kernels (classical counting, binomial, at-least-one) ship in
+   templates 1–12/29–30.
+7. *Continuous/geometric (area) probability* — JEE 2023-0090, 2022-0111:
+   continuous sample spaces are outside the discrete Math-K row; zero
+   JELET/WBJEE evidence.
+8. *Number-theoretic counting (Euler φ)* — JEE 2022-0110 (HCF(n, 2022) = 1):
+   φ-function outside Math-K; divisibility counting ships as template 5.
+9. *Three-event exactly-one / parametric mutually-exclusive systems with range
+   answers* — JEE 2021-0118, 2022-0095, 2020-0147: interval/parametric answers
+   outside single-value Cat-I grammar; the two-event exactly-one algebra ships
+   as template 13.
+10. *Mistags* — WBJEE 2017 Q12 (direction cosines → M05), WBJEE 2026 Q26
+    (ellipse → M04), JEE 2022-0106-class linear-system items wrapped as
+    probability over a die are retained only via template 47 (the genuine
+    random-parameter probability shape); the pure matrix kernel stays M01/M02.
+11. *Indistinguishable-coins macrostate framing* — JELET 2025 Q30: identical
+    computation to `prob_binomial_exact` (C(n,r)/2^n); stem-variant, not a
+    distinct family (no redundant duplicate shipped); the microstate discipline
+    is carried in that template's solution note.
+12. *P(C) = 1 / P(∅) = 0 axioms* — constants forbidden by template-authoring
+    guide §4A; covered in the unit workbook notes instead.
+
+**Wiring plan (Steps 1–5):** `PER_TEMPLATE["M11"] = 4`, `PER_TEMPLATE_TPL` entries
+for all 55 templates, `EXACT_FOUR_UNITS` += M11, `LEGACY_ID_SLOTS["M11"]` =
+the 4 legacy templates (first-four IDs `q001–004, q011–014, q021–024,
+q031–034` retained with pinned seeds 25000/26000/27000/28000 (+0..300);
+`q005–010, q015–020, q025–030, q035–040` retired as holes; new questions start
+`q041`), 51 new SPECs appended in the `# M11` block of `verify_bank.py`,
+`test_m11_exactfour.py` suite, phase-17 harness count assertions updated
+(2828 → 3008: 55 × 4 = 220 M11 questions = 16 legacy retained + 204 new).
+
+#### Step 5 — gate results
+
+| gate | result |
+| --- | --- |
+| `verify_bank.py --all` | **42 files, 3,008 questions, 0 failures** |
+| `render_check.mjs` | **42 files, 3,008 questions, 0 failures** |
+| `calibration_report.py --check` | **PASS — `[ok] in sync`** (report regenerated: M11 row 40 → 220, difficulty 40/120/60, repo 2,828 → 3,008, combined pool 9,356 → 12,364; the phase-18 freshness test also re-ran `--check` against the committed report and a tampered fixture — both behaved correctly) |
+| `verify_corpus.py` | **400 questions, 109 figures, 42 units — PASSED** |
+| `verify_solutions_sympy.py` | **400 / 400 SymPy-verified — PASSED** |
+| `check_tokens_and_links.mjs` | **PASSED** (0 raw hex, 0 broken links, 0 copyrighted files; file count varies with working-tree extras, so no count asserted) |
+| `bump_version.mjs --check` | **PASSED** (`2026-11-29-57943ab`, SW `jelet-v3-sw-35`) |
+| `check_practice_matrix.mjs` | **SKIPPED** — `puppeteer-core` not installed in this sandbox (M10 precedent; acknowledged, not a green gate) |
+| `node --test tests/*.test.mjs` | **271 / 271 passed, 0 failed, 0 skipped** (`NODE_TEST_EXIT=0`, ~48 min; includes the phase-17 harness on the 3,008-question counts + `unlimited-M11 220 questions ok`, and the phase-18 calibration freshness + tamper tests) |
+| `test_m11_exactfour.py` | **10 / 10 passed** (exact-four + ids, deterministic rebuild, all-new SPEC derivation, option parse/unique/no-float, LaTeX hygiene, multiseed stress ≥12 ok across seeds 91000+, retained-16 SHA-256 pins, solution leak scan, docstring tier tags `(48, 3)`, 3 tamper rejections) |
+| `git diff --check`, `compileall` | **clean** |
+
+- **Independent bank-only SPEC recheck** (stems + SPECs, no `units/M11.py` import):
+  **220 / 220 re-derived, 0 parse failures, 0 key mismatches**. Generator-level
+  SPEC smoke over 100 seeds × 51 classes: 1,515 ok / 0; full answer sweeps
+  across all 51 new classes (≥400 valid seeds each; 214 guard rejections for
+  degenerate draws, 0 wrong keys); the two solution-text-fixed classes re-swept
+  after the final rebuild: 783 ok / 0.
+- **Retention:** 16 legacy questions **and their solutions** byte-identical to
+  `HEAD` (mod `qNumber`); 24 surplus legacy ids (`q005–010`, `q015–020`,
+  `q025–030`, `q035–040`) removed, never reused; new ids `q041`–`q244`
+  (204 contiguous); `qNumber` contiguous 1–220; all other 41 bank/solution
+  pairs untouched (targeted `build_unit("M11")` rebuilds only).
+- **Options:** 0 duplicate option sets, 0 float-leaking options
+  (`\d.\d{3,}`), all Cat-I with exactly one zero-difference key option.
+- **Difficulty / letters:** easy 40 · medium 120 · hard 60 (new: 36/112/56,
+  bank difficulty matches generator class tags 0 mismatches); answer letters
+  A:56 B:55 C:55 D:54 (new: A:54 B:48 C:52 D:50); all
+  `keyTier = sympy-verified-original`, `status = active`, `sourceType = unlimited-unit`.
+
+#### Step 6 — evidence summary
+
+**Type inventory (Step 0):** Tier 1 = **52** templates (4 legacy retained + 48
+new PYQ-backed) · Tier 2 = **3** canonical gap-fills · Tier 3 = 12 recorded
+exclusions → **55 templates**, 100% of the in-scope type space authored
+(AGENTS §5.7; no template cap). Baseline → new: unit **4 → 55 templates**,
+bank **40 → 220 questions** (repo 2,828 → **3,008**; combined matrix pool
+9,356 → 12,364).
+
+**Per-template yield — every template exactly 4** (pool exhaustion: none):
+
+| template | tier | PYQ year | yield |
+| --- | --- | --- | --- |
+| `prob_complement` | T1 | legacy | 4 |
+| `prob_combination` | T1 | legacy | 4 |
+| `prob_and` | T1 | legacy | 4 |
+| `prob_or` | T1 | legacy | 4 |
+| `prob_die_sum_count` | T1 | 2015 | 4 |
+| `prob_favorable_over_total` | T1 | 2019 | 4 |
+| `prob_ordered_pair_min` | T1 | 2023 | 4 |
+| `prob_dice_pair_inequality` | T1 | 2021 | 4 |
+| `prob_multiples_range` | T1 | 2024 | 4 |
+| `prob_product_divisible` | T1 | 2019 | 4 |
+| `prob_cards_subset` | T1 | 2018 | 4 |
+| `prob_subset_special` | T1 | 2021 | 4 |
+| `prob_quadratic_condition_count` | T1 | 2026 | 4 |
+| `prob_ap_triple` | T1 | 2026 | 4 |
+| `prob_min_tosses_atleast` | T1 | 2018 | 4 |
+| `prob_at_least_one_n` | T1 | 2017 | 4 |
+| `prob_exactly_one_of_two` | T1 | 2020 | 4 |
+| `prob_complement_sum` | T1 | 2022 | 4 |
+| `prob_demorgan_union_complement` | T1 | 2024 | 4 |
+| `prob_independent_from_conditionals` | T1 | 2023 | 4 |
+| `prob_multiplication_conditional` | T1 | 2021 | 4 |
+| `prob_conditional_draw` | T1 | 2025 | 4 |
+| `prob_conditional_sum_event` | T1 | 2020 | 4 |
+| `prob_independent_pair_solve` | T1 | 2025 | 4 |
+| `prob_independent_solve_ordered` | T1 | 2024 | 4 |
+| `prob_bayes_two_urn` | T1 | 2026 | 4 |
+| `prob_bayes_three_urn` | T1 | 2024 | 4 |
+| `prob_bayes_defective_pct` | T1 | 2023 | 4 |
+| `prob_total_probability_two` | T1 | 2026 | 4 |
+| `prob_transfer_draw` | T1 | 2026 | 4 |
+| `prob_unknown_config_draw` | T1 | 2025 | 4 |
+| `prob_missing_card_bayes` | T1 | 2021 | 4 |
+| `prob_binomial_exact` | T1 | 2017 | 4 |
+| `prob_binomial_atleast` | T1 | 2026 | 4 |
+| `prob_binomial_mean_from_variance` | T1 | 2017 | 4 |
+| `prob_qualify_atleast_two` | T1 | 2026 | 4 |
+| `prob_alternating_win_k` | T1 | 2020 | 4 |
+| `prob_alternating_win_two` | T1 | 2025 | 4 |
+| `prob_geometric_even_success` | T1 | 2024 | 4 |
+| `prob_geometric_memoryless` | T1 | 2021 | 4 |
+| `prob_year_53_weekdays` | T1 | 2026 | 4 |
+| `prob_det_binary_invertible` | T1 | 2025 | 4 |
+| `prob_set_neither_count` | T1 | 2018 | 4 |
+| `prob_injective_mappings` | T1 | 2026 | 4 |
+| `prob_matching_fixed_point` | T1 | 2023 | 4 |
+| `prob_minmax_subset` | T1 | 2025 | 4 |
+| `prob_disjoint_subsets` | T1 | 2026 | 4 |
+| `prob_pandigital_div` | T1 | 2022 | 4 |
+| `prob_unit_digit_product` | T1 | 2026 | 4 |
+| `prob_none_independent` | T1 | 2026 | 4 |
+| `prob_system_unique_count` | T1 | 2023 | 4 |
+| `prob_urn_recolor_draw` | T1 | 2019 | 4 |
+| `prob_union_general` | T2 | gap-fill | 4 |
+| `prob_conditional_value` | T2 | gap-fill | 4 |
+| `prob_binomial_n_from_moments` | T2 | gap-fill | 4 |
+
+- **The 4 rule:** `Counter` over all 220 bank questions = 55 templates × 4,
+  asserted in `test_m11_exactfour.py` together with the exact retained/new id
+  lists (`q001–004, q011–014, q021–024, q031–034` retained; `q041–q244` new).
+- **Solutions:** 220/220 complete (`conceptSummary` + steps + `verification`);
+  every **new** solution has ≥ 2 teaching steps (the 16 frozen legacy solutions
+  keep their historical 1-step shape, same as M08–M10).
+- **Retained seed traces:** `prob_complement` seed 25000, `prob_combination`
+  26000, `prob_and` 27000, `prob_or` 28000 (+0..300 blocks); SHA-256 pins for
+  all 16 retained draws live in `test_m11_exactfour.py`.
+
+**Defects found and fixed during validation (all pre-commit):**
+
+1. `prob_conditional_draw` — colour-equality branch mis-compared truthiness
+   (seed 50013 gave 5/9); now `bool(second_black) == bool(first_black)`.
+2. `prob_independent_from_conditionals` — SPEC compute corrected to
+   `a·d·k / (n·l·c)` (independent-given-conditional form).
+3. `prob_bayes_three_urn` — favourable-count exponent corrected to
+   `1 + j2 + 2·j3`.
+4. `prob_bayes_defective_pct` — third source share now derived as
+   `100 − p1 − p2` with its printed `d_3` (SPEC helper `_m11_bayes_pct`);
+   stray `p_3` removed.
+5. `prob_dice_pair_inequality` — solution step printed `j + -5` for negative
+   thresholds; now sign-aware (`j − 5`); stress scan over 2,000 seeds shows
+   only `+ n` / `− n` forms.
+6. Four solution texts used `\cdots`, which trips `_check_latex`'s
+   `\cdot[A-Za-z]` rejection → replaced with `\ldots` (no checker exception
+   added).
+7. Two stray-`$` slips (`prob_year_53_weekdays` missing closing `$`;
+   `prob_none_independent` missing opening `$`).
+8. Two thin 1-step new solutions (`prob_multiplication_conditional`,
+   `prob_conditional_value`) expanded to 2 steps each — M08–M10 ship zero
+   1-step new solutions.
+9. `test_m11_exactfour.py` leak allow-list extended with M11's legitimate
+   single-letter math variables (`r` binomials, `i` summation index, `p`/`q`
+   series ratios, `j` derangement sum).
+
+**Design decisions / caveats:**
+
+- `prob_cards_subset`: special-class pool `m ∈ {4, 8, 12, 13, 26}` (5-value
+  pool, recorded); SPEC smoke + bank recheck fully green.
+- `prob_unknown_config_draw`: for `n = 1` the white-branch value collides with
+  the `(n+2)/(2(n+1))` distractor → the `±1/20` collision fallback engages;
+  no SPEC or sweep failures across all seeds.
+- WBJEE 2026 Q3 official-key discrepancy noted in Step 0 — the template keys
+  its own honest derivation; family-traced only, nothing transcribed.
+- Calendar family (`prob_year_53_weekdays`) uses the standard uniform-weekday
+  count (official 53-Monday key 6/35 reproduced as design reference).
+- Rebuilds used targeted `build_unit("M11")` runs so the data diff stays
+  limited to M11 (a full-bank run's manifest/bank trailing-newline quirk was
+  observed and reverted; manifest keeps its trailing newline).
+
+#### Step 8 Round-1 review — CHANGES REQUIRED and remediation (`2026-12-18`)
+
+- **Round-1 verdict: CHANGES REQUIRED** on `dd906bf` (independent read-only
+  review; gates re-run by the reviewer in a detached worktree — all green,
+  `check_practice_matrix` skipped with puppeteer absent, acknowledged).
+  - **BLOCKER:** `prob_bayes_two_urn` solution step 2 prints arithmetically
+    false equations on 3 of 4 shipped questions (q125, q126, q128): the label
+    and numerator are hardcoded to urn I (`P(I \mid colour)`, `post1`) while
+    `val` is the requested urn's posterior — urn-II asks display
+    `P(I|blue) = (1/5)/(13/15) = 10/13`-style contradictions.
+  - **MAJOR 1:** `prob_geometric_even_success` conceptSummary (q177–q180)
+    states an impossible event order ("…failures, a success, then a failure"
+    before the first success); true requirement is 2j−1 consecutive failures
+    then a success. Steps/key are correct.
+  - **MAJOR 2:** `prob_det_binary_invertible` conceptSummary hardcodes the 2×2
+    case ("s⁴ … ad − bc") — false for d ≠ 2 draws (q191 is 3×3, total s⁹).
+    Steps interpolate correctly; only the summary is stale.
+  - **MINOR 1:** `prob_total_probability_two` q137 is degenerate (c1 = c2 =
+    3/4 ⇒ P(E) = 3/4 regardless of a, n) — guard e1 ≠ e2.
+  - **MINOR 2:** `prob_year_53_weekdays` uniform-weekday model disclosed only
+    in the solution, not the stem (exact range enumeration would give 3/16 vs
+    keyed 5/28; official JELET convention is uniform).
+  - **MINOR 3:** record.md Step-0 pandigital line stale ("divisor
+    parameterised to 4, digits 1–4"; code uses k ∈ {2..9}).
+  - **INFO:** verify_bank adds 15 `_m11_*` helpers, not 14 as the brief said.
+- **Remediation (follow-up commit):** ask-aware bayes-two step 2; corrected
+  geometric-even and det-binary concept summaries; e1 ≠ e2 guard;
+  uniform-weekday assumption added to the year-53 stem; record.md doc fixes.
+
+**Round-1 remediation gates (re-run on the fixed tree, `2026-12-18`):**
+
+| gate | result |
+| --- | --- |
+| `verify_bank.py --all` | **42 files, 3,008 questions, 0 failures** |
+| `render_check.mjs` | **42 files, 3,008 questions, 0 failures** |
+| `test_m11_exactfour.py` | **10 / 10 passed** |
+| `verify_corpus.py` | **400 questions, 109 figures, 42 units — PASSED** |
+| `verify_solutions_sympy.py` | **400 / 400 SymPy-verified — PASSED** |
+| `check_tokens_and_links.mjs` | **PASSED** (0 raw hex, 0 broken links, 0 copyrighted files) |
+| `bump_version.mjs --check` | **PASSED** (`2026-11-29-57943ab`, SW `jelet-v3-sw-35`) |
+| `calibration_report.py --check` | **PASS — `[ok] in sync`** (report identical to `dd906bf`; counts/difficulty unchanged by the remediation) |
+| `node --test tests/*.test.mjs` | **271 / 271 passed, 0 failed, 0 skipped** (`NODE_TEST_EXIT=0`; includes phase-17 harness on 3,008 counts and phase-18 calibration freshness + tamper tests) |
+| `git diff --check`, `compileall` | **clean** |
+
+- **Blast radius:** only 5 questions' stems/keys and 13 solutions changed vs
+  `dd906bf` — `q137` (total-prob redraw), `q185`–`q188` (year-53 stem model
+  clause); solutions for `q125`–`q128` (bayes-two step 2), `q137`,
+  `q177`–`q180` (geometric concept), `q189`–`q192` (det concept). All 16
+  legacy draws untouched; `q138`–`q140` stems unchanged (no redraw hit);
+  counts, difficulty mix, manifest and calibration report unchanged.
+- **Direct re-verification of the fixed texts:** bayes-two step 2 now prints
+  ask-aware, arithmetically true equations for all four shipped questions
+  (`q125 P(II|blue) = (2/3)/(13/15) = 10/13`, `q126 = (5/6)/(85/66) = 11/17`,
+  `q127 P(I|red) = (1/2)/(7/6) = 3/7`, `q128 = (5/8)/(31/24) = 15/31`) and a
+  500-seed label/arithmetic sweep passed; SPEC re-derivations for all five
+  affected templates passed (year53 107, total-prob 382, bayes-two 382, det 4,
+  geometric 4 draws, 0 mismatches); `q137` redrawn to `e1 = 3/4 ≠ e2 = 2/12`,
+  500-seed sweep 0 degenerate; hygiene sweep 0 real violations (literal
+  `\dfrac{f}{g}` parameter symbols appear only in stems, which the leak test
+  does not scan and KaTeX renders correctly).
+
+#### Step 8 Round-2 review — APPROVE and closure (`2026-12-18`)
+
+- **Round-2 verdict: APPROVE** on `9ebbdc8` (range `eb70457..9ebbdc8`, the two
+  unit commits; independent read-only review with gates re-run in a detached
+  worktree — verify_bank 3,008/0, render_check 3,008/0, calibration
+  `--check` `[ok] in sync`, corpus 400/109, solutions 400/400, tokens, version,
+  `node --test` 271/271, `test_m11_exactfour.py` 10/10, diff-check/compileall
+  clean; `check_practice_matrix` skipped with puppeteer absent, acknowledged).
+- **All six Round-1 findings verified fixed** independently: bayes-two blocker
+  (hand-recomputed all 4 shipped equations + 567-draw sweep, 0 violations);
+  geometric-even and det-binary concept summaries (200-draw sweeps clean);
+  q137 degeneracy guard (568-draw sweep, 0 degenerate, key 5/9 hand-verified);
+  year-53 stem disclosure (all 4 keys re-derived: 5/28, 19/105, 1/7, 26/147 —
+  MATCH); record.md doc fixes. Blast radius exactly as specified: only
+  {q137, q185–q188} question objects and 13 solutions differ from `dd906bf`.
+- **Non-blocking findings recorded (no fix required for approval):**
+  - MINOR (observational): `prob_year_53_weekdays` q187 is a single-year draw
+    (`y_1 = y_2 = 2010`) — "chosen at random" is vacuous; key 1/7 is correct
+    under the disclosed uniform-weekday model. Suggested future pass: exclude
+    `y1 == y2` from the seed pool.
+  - INFO (cosmetic): dead assignment `val = post1/(post1+post2)` in
+    `M11BayesTwoUrn.make`, immediately overwritten by the ask-aware value
+    (pre-dates the remediation; zero behavioural impact).
+- **Disposition: APPROVED.** Step 8 is complete; Step 9 marks M11 **DONE
+  (exact-four)** in the tracker.

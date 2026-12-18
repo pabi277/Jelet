@@ -75,7 +75,7 @@ UNITS_ORDER = ["E07", "P12", "C07", "M08", "C06", "P09", "P10", "M01", "M02", "M
 # questions per template so each unit reaches >= 40 distinct items
 # (E07 has 5 templates -> 8 each = 40; the rest have 4 templates -> 10 each = 40)
 PER_TEMPLATE = {"E07": 8, "M01": 4, "M02": 4, "M03": 4, "M04": 4, "M05": 4, "M06": 4, "M07": 4,
-                "M08": 4, "M09": 4, "M10": 4}
+                "M08": 4, "M09": 4, "M10": 4, "M11": 4}
 DEFAULT_PER_TEMPLATE = 10
 # Phase 20 owner amendment (2026-12-06): every type/template — existing and new —
 # emits exactly 4 questions when its unit is processed or normalized. The old
@@ -260,6 +260,31 @@ PER_TEMPLATE_TPL = {
     "ode_cf_repeated_root": 4, "ode_cf_complex_roots": 4,
     "ode_pi_distinct_real": 4, "ode_pi_polynomial": 4,
     "ode_pi_sine_cosine": 4, "ode_pi_eax_vx": 4, "ode_pi_resonance": 4,
+    # Phase 20 M11 — all 55 probability types, the four legacy ones
+    # included, emit four.
+    "prob_complement": 4, "prob_combination": 4, "prob_and": 4, "prob_or": 4,
+    "prob_die_sum_count": 4, "prob_favorable_over_total": 4, "prob_ordered_pair_min": 4,
+    "prob_dice_pair_inequality": 4, "prob_multiples_range": 4, "prob_product_divisible": 4,
+    "prob_cards_subset": 4, "prob_subset_special": 4, "prob_quadratic_condition_count": 4,
+    "prob_ap_triple": 4, "prob_min_tosses_atleast": 4, "prob_at_least_one_n": 4,
+    "prob_exactly_one_of_two": 4, "prob_complement_sum": 4,
+    "prob_demorgan_union_complement": 4, "prob_independent_from_conditionals": 4,
+    "prob_multiplication_conditional": 4, "prob_conditional_draw": 4,
+    "prob_conditional_sum_event": 4, "prob_independent_pair_solve": 4,
+    "prob_independent_solve_ordered": 4, "prob_bayes_two_urn": 4,
+    "prob_bayes_three_urn": 4, "prob_bayes_defective_pct": 4,
+    "prob_total_probability_two": 4, "prob_transfer_draw": 4,
+    "prob_unknown_config_draw": 4, "prob_missing_card_bayes": 4, "prob_binomial_exact": 4,
+    "prob_binomial_atleast": 4, "prob_binomial_mean_from_variance": 4,
+    "prob_qualify_atleast_two": 4, "prob_alternating_win_k": 4,
+    "prob_alternating_win_two": 4, "prob_geometric_even_success": 4,
+    "prob_geometric_memoryless": 4, "prob_year_53_weekdays": 4,
+    "prob_det_binary_invertible": 4, "prob_set_neither_count": 4,
+    "prob_injective_mappings": 4, "prob_matching_fixed_point": 4, "prob_minmax_subset": 4,
+    "prob_disjoint_subsets": 4, "prob_pandigital_div": 4, "prob_unit_digit_product": 4,
+    "prob_none_independent": 4, "prob_system_unique_count": 4, "prob_urn_recolor_draw": 4,
+    "prob_union_general": 4, "prob_conditional_value": 4,
+    "prob_binomial_n_from_moments": 4,
 }
 SEED_BASE = 9000
 SEED_STRIDE_TEMPLATE = 1000   # separate seed windows per template
@@ -268,7 +293,7 @@ MAX_RETRIES = 60
 
 # Units normalized to the owner's exact-four amendment: every type in these units
 # must emit exactly 4 questions and pool exhaustion below four is a hard failure.
-EXACT_FOUR_UNITS = {"M01", "M02", "M03", "M04", "M05", "M06", "M07", "M08", "M09", "M10"}
+EXACT_FOUR_UNITS = {"M01", "M02", "M03", "M04", "M05", "M06", "M07", "M08", "M09", "M10", "M11"}
 # Legacy types whose original 10-draw ID blocks are preserved when their unit is
 # normalized: only the first four draws keep their shipped IDs; the six surplus
 # slots per block become holes that are NEVER reassigned to different questions
@@ -293,6 +318,8 @@ LEGACY_ID_SLOTS = {
             "integral_quadratic", "integral_between"},
     "M10": {"ode_constant_slope", "ode_linear_forcing",
             "ode_cubic_forcing", "ode_decay_poly"},
+    "M11": {"prob_complement", "prob_combination",
+            "prob_and", "prob_or"},
 }
 LEGACY_SLOT_WIDTH = 10
 # Templates in M04 whose original (ci, id_offset) slots from 7982ecf are pinned

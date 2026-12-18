@@ -95,3 +95,58 @@ Every human contributor and AI coding agent working in this repository MUST obey
    fresh independent reviewer session. A repo copy of the prompt is allowed but does
    not replace the chat delivery. The verdict must return through the owner; no
    self-approval (AGENTS §5.5).
+
+9. **Visual Pass (UI phases) — MUST:** Before any phase that ships UI may be
+   marked complete, it MUST pass the **Visual Pass** — the scored
+   visual-quality gate in `docs/05-PHASE-ROADMAP-AND-GATES.md` §4: five
+   dimensions scored 1–10 (spacing & alignment, colour/token adherence,
+   typography hierarchy, component consistency, state completeness & finish);
+   pass = every dimension ≥ `7` **and** total ≥ `40/50`. The five scores and
+   the top findings go in `docs/phases/phase-XX/record.md`. It runs alongside
+   the automated gates in §5.4, never replacing them; a failing Visual Pass
+   means the phase is not done (fix, re-score), and owner taste overrides are
+   recorded in the phase record, never silent.
+
+10. **Session, Repo & Time-Budget Discipline — MUST:** Plan in chat, work in
+    this connected repository — one product = one repo, never a stray working
+    copy or a second directory outside it. Work only on the assigned session
+    branch: never create or switch branches, push `main`, force-push, or run
+    `git reset --hard`. One task at a time (no parallel workstreams while a PR
+    is open). Publish inside the owner's **recorded time budget** — set at
+    plan time, **no fixed ceiling**; a short budget means fewer, bigger
+    phases. Timelines and phase counts never override a gate (§5.4, §5.9).
+
+---
+
+## 6. Chat Session Laws (launchers, continuation prompts & the clock)
+
+*Adopted from the AppFlow playbook (2026-12-18; owner amendment: per-reply
+status email instead of the 45-minute cap): how every Jelet chat starts,
+reports status, and hands off to the next chat.*
+
+1. **Thinking-Model Request at Chat Start — MUST:** Every Jelet chat launcher
+   and continuation prompt (`prompt.md`, `NEW_CHAT_BOOTSTRAP_PROMPT.md`, and
+   any next-chat prompt printed in chat) MUST **open** with the model-request
+   lines verbatim, before any other content:
+
+   > Model request: I want a thinking (reasoning) model for this chat.
+   > NOTICE (model): If this chat shows no thinking/reasoning model option,
+   > the request above was placed in the prompt instead. Prompt requests are
+   > best-effort, not guaranteed. If output seems shallow, stop, start a fresh
+   > chat with the thinking option enabled, and re-paste — never continue a
+   > weak chat and treat its output as final.
+
+2. **Status Email After Every Reply — MUST:** After every reply in a Jelet
+   chat, compose and send **ONE** email via the connected Gmail to
+   `chakraborttypabi2772006@gmail.com`, subject
+   `[Jelet] chat status — <what this chat is>`, body: what's done, what's
+   in flight, what's next, where to resume. One email per reply, then
+   continue. Sending it is **pre-authorized by this rule — not a GATE**.
+   Time awareness is approximate and best-effort — never an excuse to skip
+   other work.
+
+3. **Next-Chat Prompt Printed in Chat — MUST:** At phase end (gates green,
+   phase record written), print the next phase's fully-filled continuation
+   prompt in this chat as one copyable block — the chat is the delivery path;
+   the repo copy of `prompt.md` updated in the same commit is the backup, and
+   if the two ever disagree, the repo wins.

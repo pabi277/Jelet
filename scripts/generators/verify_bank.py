@@ -706,6 +706,158 @@ def _area_line_parabola(a, c, slope=1):
     return sp.simplify(sp.integrate((c + slope * x) - a * x**2, (x, roots[0], roots[1])))
 
 
+
+def _m11_dice_pair(d):
+    """Ordered pairs (i, j) of six-sided dice results with i - j <= d."""
+    return sum(min(6, max(0, j + d)) for j in range(1, 7))
+
+
+def _m11_quad_count(s, cond):
+    """Coefficient triples in 1..s with b^2-4ac satisfying cond (ge/eq/lt)."""
+    n = 0
+    for a in range(1, s + 1):
+        for b in range(1, s + 1):
+            for c in range(1, s + 1):
+                disc = b * b - 4 * a * c
+                if ((cond == "ge" and disc >= 0)
+                        or (cond == "eq" and disc == 0)
+                        or (cond == "lt" and disc < 0)):
+                    n += 1
+    return n
+
+
+def _m11_ap_count(N):
+    """3-subsets x<y<z of 1..N with x+z=2y (arithmetic-progressions)."""
+    n = 0
+    for x in range(1, N - 1):
+        for y in range(x + 1, N):
+            if 2 * y - x <= N:
+                n += 1
+    return n
+
+
+def _m11_min_tosses(a, b, c, d):
+    """Least n with 1 - (1 - a/b)^n >= c/d (WBJEE 2018 Q11 kernel)."""
+    p = sp.Rational(a, b)
+    t = sp.Rational(c, d)
+    n = 1
+    while 1 - (1 - p) ** n < t:
+        n += 1
+        if n > 500:
+            raise ValueError("min-tosses: no solution")
+    return sp.Integer(n)
+
+
+def _m11_derangements(n):
+    """Permutations of n objects with no fixed point (matching family)."""
+    return sum((-1) ** j * int(sp.binomial(n, j)) * int(sp.factorial(n - j))
+               for j in range(n + 1))
+
+
+def _m11_det_binary(d, s):
+    """d x d matrices over {0..s-1} with non-zero determinant."""
+    from itertools import product
+    cnt = 0
+    for entries in product(range(s), repeat=d * d):
+        if sp.Matrix(d, d, entries).det() != 0:
+            cnt += 1
+    return cnt
+
+
+def _m11_pandigital(k):
+    """Four-digit numbers on distinct digits 1..9 divisible by k."""
+    n = 0
+    for a in range(1, 10):
+        for b in range(1, 10):
+            if b == a:
+                continue
+            for c in range(1, 10):
+                if c in (a, b):
+                    continue
+                for d in range(1, 10):
+                    if d in (a, b, c):
+                        continue
+                    if (1000 * a + 100 * b + 10 * c + d) % k == 0:
+                        n += 1
+    return n
+
+
+def _m11_year53(y1, y2):
+    """(nl + 2L)/(7n) over the Gregorian year range y1..y2."""
+    nl = L = 0
+    for y in range(y1, y2 + 1):
+        if y % 4 == 0 and (y % 100 != 0 or y % 400 == 0):
+            L += 1
+        else:
+            nl += 1
+    return sp.Rational(nl + 2 * L, 7 * (nl + L))
+
+
+def _m11_solve_ordered(x, y):
+    """P(B) from (1-a)b = x, a(1-b) = y with a+b > 1 (JELET 2024 Q40)."""
+    disc = sp.sqrt((1 + x - y) ** 2 - 4 * x)
+    for u in ((1 + x - y + disc) / 2, (1 + x - y - disc) / 2):
+        a = u - (x - y)
+        if 0 < a < 1 and 0 < u < 1 and a + u > 1:
+            return sp.simplify(u)
+    raise ValueError("indep-ordered: no admissible root")
+
+
+def _m11_bayes_two(r1, b1, r2, b2, ev_red, j2):
+    """Posterior P(urn | colour), equal priors (JELET 2026 Q8 kernel)."""
+    c1 = r1 if ev_red else b1
+    c2 = r2 if ev_red else b2
+    post1 = sp.Rational(c1, r1 + b1)
+    post2 = sp.Rational(c2, r2 + b2)
+    ask = post2 if j2 else post1
+    return sp.simplify(ask / (post1 + post2))
+
+
+def _m11_bayes_three(r1, b1, r2, b2, r3, b3, ev_red, j):
+    """Posterior over three equally likely urns, j in 1..3."""
+    likes = [sp.Rational(r if ev_red else b, r + b)
+             for (r, b) in ((r1, b1), (r2, b2), (r3, b3))]
+    return sp.simplify(likes[j - 1] / sum(likes))
+
+
+def _m11_bayes_pct(p1, d1, p2, d2, d3, three, j):
+    """Share x rate posterior; the third share is the unprinted 100-p1-p2."""
+    shares = [(p1, d1), (p2, d2)] + ([(100 - p1 - p2, d3)] if three else [])
+    num = shares[j - 1][0] * shares[j - 1][1]
+    den = sum(p * d for p, d in shares)
+    return sp.Rational(num, den)
+
+
+def _m11_cond_sum(m, even, r):
+    """P(first die = r) or P(both even) given m divides the dice sum."""
+    pairs = [(i, j) for i in range(1, 7) for j in range(1, 7)
+             if (i + j) % m == 0]
+    if even:
+        fav = [t for t in pairs if t[0] % 2 == 0 and t[1] % 2 == 0]
+    else:
+        fav = [t for t in pairs if t[0] == r]
+    return sp.Rational(len(fav), len(pairs))
+
+
+def _m11_unknown_config(n, white):
+    """Average the draw colour over the 2^n latent configurations."""
+    tot = 0
+    for w in range(n + 1):
+        cfg = sp.Rational(int(sp.binomial(n, w)), 2 ** n)
+        tot += cfg * sp.Rational((w + 1) if white else (n - w), n + 1)
+    return sp.simplify(tot)
+
+
+def _m11_qualify(p):
+    """Mandatory subject 1 plus at least two of subjects 2-4 (JELET 2026 Q29)."""
+    p1 = sp.Rational(int(p["a_1"]), int(p["b_1"]))
+    p2 = sp.Rational(int(p["a_2"]), int(p["b_2"]))
+    p3 = sp.Rational(int(p["a_3"]), int(p["b_3"]))
+    p4 = sp.Rational(int(p["a_4"]), int(p["b_4"]))
+    two = p2 * p3 + p2 * p4 + p3 * p4 - 2 * p2 * p3 * p4
+    return sp.simplify(p1 * two)
+
+
 SPECS = {
     # E07
     "inverting_gain": {
@@ -3834,6 +3986,340 @@ SPECS = {
         "params": {"a": r"\$a=(\d+)", "n": r"\$n=(\d+)", "b": r"\$b=(\d+)", "m": r"\$m=(\d+)"},
         "compute": lambda p: (sp.Rational(p["a"], p["n"]) + sp.Rational(p["b"], p["m"])
                               - sp.Rational(p["a"], p["n"]) * sp.Rational(p["b"], p["m"])),
+    },
+
+    # Phase 20 M11 — 51 new probability templates (48 Tier-1 + 3 Tier-2).
+    "prob_die_sum_count": {
+        "params": {"s": r"\$s=(\d+)"},
+        "compute": lambda p: sp.Rational(6 - abs(int(p["s"]) - 7), 36),
+    },
+    "prob_favorable_over_total": {
+        "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)"},
+        "compute": lambda p: sp.Rational(int(p["a"]), int(p["a"]) + int(p["b"])),
+    },
+    "prob_ordered_pair_min": {
+        "params": {"N": r"\$N=(\d+)", "t": r"\$t=(\d+)"},
+        "compute": lambda p: 1 - sp.Rational(
+            int(sp.binomial(int(p["N"]) - int(p["t"]) + 1, 2)),
+            int(sp.binomial(int(p["N"]), 2))),
+    },
+    "prob_dice_pair_inequality": {
+        "params": {"d": r"\$d=(-?\d+)"},
+        "compute": lambda p: sp.Rational(_m11_dice_pair(int(p["d"])), 36),
+    },
+    "prob_multiples_range": {
+        "params": {"N": r"\$N=(\d+)", "a": r"\$a=(\d+)", "b": r"\$b=(\d+)"},
+        "compute": lambda p: sp.Rational(
+            int(p["N"]) // int(p["a"]) + int(p["N"]) // int(p["b"])
+            - int(p["N"]) // int(sp.ilcm(p["a"], p["b"])), int(p["N"])),
+    },
+    "prob_product_divisible": {
+        "params": {"N": r"\$N=(\d+)", "k": r"\$k=(\d+)", "p": r"\$p=(\d+)"},
+        "compute": lambda p: 1 - sp.Rational(
+            int(sp.binomial(int(p["N"]) - int(p["N"]) // int(p["p"]), int(p["k"]))),
+            int(sp.binomial(int(p["N"]), int(p["k"])))),
+    },
+    "prob_cards_subset": {
+        "params": {"m": r"\$m=(\d+)"},
+        "compute": lambda p: sp.binomial(int(p["m"]), 2) / sp.binomial(52, 2),
+    },
+    "prob_subset_special": {
+        "params": {"n": r"\$n=(\d+)", "k": r"\$k=(\d+)"},
+        "compute": lambda p: sp.Rational(int(p["k"]), int(p["n"])),
+    },
+    "prob_quadratic_condition_count": {
+        "params": {"s": r"\$s=(\d+)"},
+        "counts": {"ge": r"at least one real root",
+                   "eq": r"repeated real root",
+                   "lt": r"no real root"},
+        "compute": lambda p: sp.Rational(
+            _m11_quad_count(int(p["s"]),
+                            "eq" if p["eq"] else "ge" if p["ge"] else "lt"),
+            int(p["s"]) ** 3),
+    },
+    "prob_ap_triple": {
+        "params": {"N": r"\$N=(\d+)"},
+        "compute": lambda p: sp.Rational(
+            _m11_ap_count(int(p["N"])), int(sp.binomial(int(p["N"]), 3))),
+    },
+    "prob_min_tosses_atleast": {
+        "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)",
+                   "c": r"\$c=(\d+)", "d": r"\$d=(\d+)"},
+        "compute": lambda p: _m11_min_tosses(int(p["a"]), int(p["b"]),
+                                             int(p["c"]), int(p["d"])),
+    },
+    "prob_at_least_one_n": {
+        "params": {"n": r"\$n=(\d+)", "a": r"\$a=(\d+)", "b": r"\$b=(\d+)"},
+        "compute": lambda p: 1 - sp.Rational(int(p["b"]) - int(p["a"]),
+                                              int(p["b"])) ** int(p["n"]),
+    },
+    "prob_exactly_one_of_two": {
+        "params": {"a": r"\$a=(\d+)", "n": r"\$n=(\d+)", "b": r"\$b=(\d+)",
+                   "m": r"\$m=(\d+)", "c": r"\$c=(\d+)", "k": r"\$k=(\d+)"},
+        "compute": lambda p: (sp.Rational(int(p["a"]), int(p["n"]))
+                              + sp.Rational(int(p["b"]), int(p["m"]))
+                              - 2 * sp.Rational(int(p["c"]), int(p["k"]))),
+    },
+    "prob_complement_sum": {
+        "params": {"u": r"\$u=(\d+)", "v": r"\$v=(\d+)",
+                   "c": r"\$c=(\d+)", "k": r"\$k=(\d+)"},
+        "compute": lambda p: (2 - sp.Rational(int(p["u"]), int(p["v"]))
+                              - sp.Rational(int(p["c"]), int(p["k"]))),
+    },
+    "prob_demorgan_union_complement": {
+        "params": {"a": r"\$a=(\d+)", "n": r"\$n=(\d+)", "b": r"\$b=(\d+)",
+                   "m": r"\$m=(\d+)", "c": r"\$c=(\d+)", "k": r"\$k=(\d+)"},
+        "compute": lambda p: (2 - sp.Rational(int(p["a"]), int(p["n"]))
+                              - sp.Rational(int(p["b"]), int(p["m"]))
+                              - sp.Rational(int(p["c"]), int(p["k"]))),
+    },
+    "prob_independent_from_conditionals": {
+        "params": {"a": r"\$a=(\d+)", "n": r"\$n=(\d+)", "c": r"\$c=(\d+)",
+                   "k": r"\$k=(\d+)", "d": r"\$d=(\d+)", "l": r"\$l=(\d+)"},
+        "compute": lambda p: sp.Rational(
+            int(p["a"]) * int(p["d"]) * int(p["k"]),
+            int(p["n"]) * int(p["l"]) * int(p["c"])),
+    },
+    "prob_multiplication_conditional": {
+        "params": {"a": r"\$a=(\d+)", "n": r"\$n=(\d+)",
+                   "c": r"\$c=(\d+)", "k": r"\$k=(\d+)"},
+        "compute": lambda p: (sp.Rational(int(p["a"]), int(p["n"]))
+                              * sp.Rational(int(p["c"]), int(p["k"]))),
+    },
+    "prob_conditional_draw": {
+        "params": {"w": r"\$w=(\d+)", "b": r"\$b=(\d+)"},
+        "counts": {"second_black": r"second ball drawn is black",
+                   "first_black": r"first ball drawn is black"},
+        "compute": lambda p: (
+            sp.Rational((int(p["b"]) if p["second_black"] else int(p["w"])) - 1,
+                        int(p["w"]) + int(p["b"]) - 1)
+            if p["second_black"] == p["first_black"] else
+            sp.Rational(int(p["b"]) if p["first_black"] else int(p["w"]),
+                        int(p["w"]) + int(p["b"]) - 1)),
+    },
+    "prob_conditional_sum_event": {
+        "params": {"m": r"\$m=(\d+)", "r": r"\$r=(\d+)"},
+        "optional": {"r": 0},
+        "counts": {"even": r"both dice show even numbers"},
+        "compute": lambda p: _m11_cond_sum(int(p["m"]), bool(p["even"]),
+                                           int(p["r"])),
+    },
+    "prob_independent_pair_solve": {
+        "params": {"u": r"\$u=(\d+)", "v": r"\$v=(\d+)",
+                   "c": r"\$c=(\d+)", "k": r"\$k=(\d+)"},
+        "compute": lambda p: (1 - sp.Rational(int(p["c"]), int(p["k"]))
+                              + sp.Rational(int(p["u"]), int(p["v"]))),
+    },
+    "prob_independent_solve_ordered": {
+        "params": {"x_1": r"\$x_1=(\d+)", "k_1": r"\$k_1=(\d+)",
+                   "x_2": r"\$x_2=(\d+)", "k_2": r"\$k_2=(\d+)"},
+        "compute": lambda p: _m11_solve_ordered(
+            sp.Rational(int(p["x_1"]), int(p["k_1"])),
+            sp.Rational(int(p["x_2"]), int(p["k_2"]))),
+    },
+    "prob_bayes_two_urn": {
+        "params": {"r_1": r"\$r_1=(\d+)", "b_1": r"\$b_1=(\d+)",
+                   "r_2": r"\$r_2=(\d+)", "b_2": r"\$b_2=(\d+)"},
+        "counts": {"ev_red": r"drawn is red", "j2": r"came from urn II is"},
+        "compute": lambda p: _m11_bayes_two(
+            int(p["r_1"]), int(p["b_1"]), int(p["r_2"]), int(p["b_2"]),
+            bool(p["ev_red"]), bool(p["j2"])),
+    },
+    "prob_bayes_three_urn": {
+        "params": {"r_1": r"\$r_1=(\d+)", "b_1": r"\$b_1=(\d+)",
+                   "r_2": r"\$r_2=(\d+)", "b_2": r"\$b_2=(\d+)",
+                   "r_3": r"\$r_3=(\d+)", "b_3": r"\$b_3=(\d+)"},
+        "counts": {"ev_red": r"drawn is red",
+                   "j2": r"came from urn II is",
+                   "j3": r"came from urn III is"},
+        "compute": lambda p: _m11_bayes_three(
+            int(p["r_1"]), int(p["b_1"]), int(p["r_2"]), int(p["b_2"]),
+            int(p["r_3"]), int(p["b_3"]), bool(p["ev_red"]),
+            1 + p["j2"] + 2 * p["j3"]),
+    },
+    "prob_bayes_defective_pct": {
+        "params": {"p_1": r"\$p_1=(\d+)", "d_1": r"\$d_1=(\d+)",
+                   "p_2": r"\$p_2=(\d+)", "d_2": r"\$d_2=(\d+)",
+                   "d_3": r"\$d_3=(\d+)"},
+        "optional": {"d_3": 0},
+        "counts": {"three": r"machine C",
+                   "ja": r"made by machine A",
+                   "jb": r"made by machine B",
+                   "jc": r"made by machine C"},
+        "compute": lambda p: _m11_bayes_pct(
+            int(p["p_1"]), int(p["d_1"]), int(p["p_2"]), int(p["d_2"]),
+            int(p["d_3"]), bool(p["three"]), 1 + p["jb"] + 2 * p["jc"]),
+    },
+    "prob_total_probability_two": {
+        "params": {"a": r"\$a=(\d+)", "n": r"\$n=(\d+)", "c": r"\$c=(\d+)",
+                   "d": r"\$d=(\d+)", "f": r"\$f=(\d+)", "g": r"\$g=(\d+)"},
+        "compute": lambda p: (
+            sp.Rational(int(p["a"]), int(p["n"])) * sp.Rational(int(p["c"]), int(p["d"]))
+            + (1 - sp.Rational(int(p["a"]), int(p["n"])))
+            * sp.Rational(int(p["f"]), int(p["g"]))),
+    },
+    "prob_transfer_draw": {
+        "params": {"w_1": r"\$w_1=(\d+)", "b_1": r"\$b_1=(\d+)",
+                   "w_2": r"\$w_2=(\d+)", "b_2": r"\$b_2=(\d+)"},
+        "compute": lambda p: (
+            sp.Rational(int(p["w_1"]), int(p["w_1"]) + int(p["b_1"]))
+            * sp.Rational(int(p["w_2"]) + 1,
+                          int(p["w_2"]) + int(p["b_2"]) + 1)
+            + sp.Rational(int(p["b_1"]), int(p["w_1"]) + int(p["b_1"]))
+            * sp.Rational(int(p["w_2"]),
+                          int(p["w_2"]) + int(p["b_2"]) + 1)),
+    },
+    "prob_unknown_config_draw": {
+        "params": {"n": r"\$n=(\d+)"},
+        "counts": {"white": r"probability it is white"},
+        "compute": lambda p: _m11_unknown_config(int(p["n"]), bool(p["white"])),
+    },
+    "prob_missing_card_bayes": {
+        "params": {"M": r"\$M=(\d+)", "k": r"\$k=(\d+)"},
+        "compute": lambda p: sp.Rational(
+            int(p["M"]) * int(sp.binomial(int(p["M"]) - 1, int(p["k"]))),
+            int(p["M"]) * int(sp.binomial(int(p["M"]) - 1, int(p["k"])))
+            + (52 - int(p["M"])) * int(sp.binomial(int(p["M"]), int(p["k"])))),
+    },
+    "prob_binomial_exact": {
+        "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)",
+                   "n": r"\$n=(\d+)", "r": r"\$r=(\d+)"},
+        "compute": lambda p: (sp.binomial(int(p["n"]), int(p["r"]))
+                              * sp.Rational(int(p["a"]), int(p["b"])) ** int(p["r"])
+                              * sp.Rational(int(p["b"]) - int(p["a"]), int(p["b"]))
+                              ** (int(p["n"]) - int(p["r"]))),
+    },
+    "prob_binomial_atleast": {
+        "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)",
+                   "n": r"\$n=(\d+)", "k": r"\$k=(\d+)"},
+        "compute": lambda p: sum(
+            sp.binomial(int(p["n"]), j)
+            * sp.Rational(int(p["a"]), int(p["b"])) ** j
+            * sp.Rational(int(p["b"]) - int(p["a"]), int(p["b"]))
+            ** (int(p["n"]) - j)
+            for j in range(int(p["k"]), int(p["n"]) + 1)),
+    },
+    "prob_binomial_mean_from_variance": {
+        "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)", "v": r"\$v=(\d+)"},
+        "compute": lambda p: sp.Rational(int(p["v"]) * int(p["b"]),
+                                         int(p["b"]) - int(p["a"])),
+    },
+    "prob_qualify_atleast_two": {
+        "params": {"a_1": r"\$a_1=(\d+)", "b_1": r"\$b_1=(\d+)",
+                   "a_2": r"\$a_2=(\d+)", "b_2": r"\$b_2=(\d+)",
+                   "a_3": r"\$a_3=(\d+)", "b_3": r"\$b_3=(\d+)",
+                   "a_4": r"\$a_4=(\d+)", "b_4": r"\$b_4=(\d+)"},
+        "compute": lambda p: _m11_qualify(p),
+    },
+    "prob_alternating_win_k": {
+        "params": {"k": r"\$k=(\d+)", "a": r"\$a=(\d+)", "b": r"\$b=(\d+)"},
+        "compute": lambda p: (
+            sp.Rational(int(p["a"]), int(p["b"]))
+            / (1 - sp.Rational(int(p["b"]) - int(p["a"]), int(p["b"]))
+               ** int(p["k"]))),
+    },
+    "prob_alternating_win_two": {
+        "params": {"s_A": r"\$s_A=(\d+)", "s_B": r"\$s_B=(\d+)"},
+        "compute": lambda p: (
+            (lambda pa, pb: sp.simplify(pa / (1 - (1 - pa) * (1 - pb))))(
+                sp.Rational(6 - abs(int(p["s_A"]) - 7), 36),
+                sp.Rational(6 - abs(int(p["s_B"]) - 7), 36))),
+    },
+    "prob_geometric_even_success": {
+        "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)"},
+        "compute": lambda p: sp.Rational(int(p["b"]) - int(p["a"]),
+                                         2 * int(p["b"]) - int(p["a"])),
+    },
+    "prob_geometric_memoryless": {
+        "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)",
+                   "m": r"\$m=(\d+)", "r": r"\$r=(\d+)"},
+        "compute": lambda p: (
+            sp.Rational(int(p["b"]) - int(p["a"]), int(p["b"]))
+            ** (int(p["r"]) - int(p["m"]) - 1)),
+    },
+    "prob_year_53_weekdays": {
+        "params": {"y_1": r"\$y_1=(\d+)", "y_2": r"\$y_2=(\d+)"},
+        "compute": lambda p: _m11_year53(int(p["y_1"]), int(p["y_2"])),
+    },
+    "prob_det_binary_invertible": {
+        "params": {"d": r"\$d=(\d+)", "s": r"\$s=(\d+)"},
+        "compute": lambda p: sp.Rational(
+            _m11_det_binary(int(p["d"]), int(p["s"])),
+            int(p["s"]) ** (int(p["d"]) * int(p["d"]))),
+    },
+    "prob_set_neither_count": {
+        "params": {"n": r"\$n=(\d+)", "c": r"\$c=(\d+)",
+                   "f": r"\$f=(\d+)", "b": r"\$b=(\d+)"},
+        "compute": lambda p: sp.Rational(
+            int(p["n"]) - int(p["c"]) - int(p["f"]) + int(p["b"]), int(p["n"])),
+    },
+    "prob_injective_mappings": {
+        "params": {"n": r"\$n=(\d+)", "m": r"\$m=(\d+)"},
+        "compute": lambda p: (sp.factorial(int(p["m"]))
+                              / (sp.factorial(int(p["m"]) - int(p["n"]))
+                                 * int(p["m"]) ** int(p["n"]))),
+    },
+    "prob_matching_fixed_point": {
+        "params": {"n": r"\$n=(\d+)"},
+        "compute": lambda p: sp.Rational(
+            _m11_derangements(int(p["n"])), int(sp.factorial(int(p["n"])))),
+    },
+    "prob_minmax_subset": {
+        "params": {"n": r"\$n=(\d+)", "r": r"\$r=(\d+)"},
+        "compute": lambda p: sp.Rational(
+            2 ** (int(p["n"]) - int(p["r"])), 2 ** int(p["n"]) - 1),
+    },
+    "prob_disjoint_subsets": {
+        "params": {"n": r"\$n=(\d+)"},
+        "compute": lambda p: sp.Rational(3 ** int(p["n"]), 4 ** int(p["n"])),
+    },
+    "prob_pandigital_div": {
+        "params": {"k": r"\$k=(\d+)"},
+        "compute": lambda p: sp.Rational(_m11_pandigital(int(p["k"])), 3024),
+    },
+    "prob_unit_digit_product": {
+        "params": {"r": r"\$r=(\d+)"},
+        "compute": lambda p: sp.Rational(
+            sum(1 for a in range(10) for b in range(10)
+                if (a * b) % 10 == int(p["r"])), 100),
+    },
+    "prob_none_independent": {
+        "params": {"n": r"\$n=(\d+)", "a": r"\$a=(\d+)", "b": r"\$b=(\d+)"},
+        "compute": lambda p: (sp.Rational(int(p["b"]) - int(p["a"]), int(p["b"]))
+                              ** int(p["n"])),
+    },
+    "prob_system_unique_count": {
+        "params": {"M": r"\$M=(\d+)"},
+        "check_stem": lambda s, p: "(N-5)" in s,
+        "compute": lambda p: sp.Rational(
+            sum(1 for n in range(1, int(p["M"]) + 1)
+                if n * n - 5 * n + 6 != 0), int(p["M"])),
+    },
+    "prob_urn_recolor_draw": {
+        "params": {"w": r"\$w=(\d+)", "b": r"\$b=(\d+)"},
+        "compute": lambda p: sp.Rational(
+            int(p["w"]) * (int(p["w"]) - 1) + int(p["b"]) * (int(p["w"]) + 1),
+            (int(p["w"]) + int(p["b"])) ** 2),
+    },
+    "prob_union_general": {
+        "params": {"a": r"\$a=(\d+)", "n": r"\$n=(\d+)", "b": r"\$b=(\d+)",
+                   "m": r"\$m=(\d+)", "c": r"\$c=(\d+)", "k": r"\$k=(\d+)"},
+        "compute": lambda p: (sp.Rational(int(p["a"]), int(p["n"]))
+                              + sp.Rational(int(p["b"]), int(p["m"]))
+                              - sp.Rational(int(p["c"]), int(p["k"]))),
+    },
+    "prob_conditional_value": {
+        "params": {"c": r"\$c=(\d+)", "k": r"\$k=(\d+)",
+                   "b": r"\$b=(\d+)", "m": r"\$m=(\d+)"},
+        "compute": lambda p: sp.Rational(int(p["c"]) * int(p["m"]),
+                                         int(p["k"]) * int(p["b"])),
+    },
+    "prob_binomial_n_from_moments": {
+        "params": {"u": r"\$u=(\d+)", "v": r"\$v=(\d+)",
+                   "x": r"\$x=(\d+)", "y": r"\$y=(\d+)"},
+        "compute": lambda p: sp.Rational(
+            int(p["u"]) ** 2 * int(p["y"]),
+            int(p["v"]) * (int(p["u"]) * int(p["y"]) - int(p["v"]) * int(p["x"]))),
     },
     # P01
     "unit_km_to_m": {
