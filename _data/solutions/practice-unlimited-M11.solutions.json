@@ -61,96 +61,6 @@
         "note": "sympy: P(A') = 1 - a/n = 1/2."
       }
     },
-    "unlim-M11-q005": {
-      "conceptSummary": "$P(A')=1-P(A)=1-\\dfrac{a}{n}=\\dfrac{n-a}{n}$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Apply the complement rule",
-          "bodyLatex": "$P(A') = 1 - \\frac{1}{5} = \\frac{5-1}{5} = \\frac{4}{5}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: P(A') = 1 - a/n = 4/5."
-      }
-    },
-    "unlim-M11-q006": {
-      "conceptSummary": "$P(A')=1-P(A)=1-\\dfrac{a}{n}=\\dfrac{n-a}{n}$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Apply the complement rule",
-          "bodyLatex": "$P(A') = 1 - \\frac{2}{6} = \\frac{6-2}{6} = \\frac{2}{3}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: P(A') = 1 - a/n = 2/3."
-      }
-    },
-    "unlim-M11-q007": {
-      "conceptSummary": "$P(A')=1-P(A)=1-\\dfrac{a}{n}=\\dfrac{n-a}{n}$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Apply the complement rule",
-          "bodyLatex": "$P(A') = 1 - \\frac{3}{5} = \\frac{5-3}{5} = \\frac{2}{5}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: P(A') = 1 - a/n = 2/5."
-      }
-    },
-    "unlim-M11-q008": {
-      "conceptSummary": "$P(A')=1-P(A)=1-\\dfrac{a}{n}=\\dfrac{n-a}{n}$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Apply the complement rule",
-          "bodyLatex": "$P(A') = 1 - \\frac{3}{4} = \\frac{4-3}{4} = \\frac{1}{4}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: P(A') = 1 - a/n = 1/4."
-      }
-    },
-    "unlim-M11-q009": {
-      "conceptSummary": "$P(A')=1-P(A)=1-\\dfrac{a}{n}=\\dfrac{n-a}{n}$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Apply the complement rule",
-          "bodyLatex": "$P(A') = 1 - \\frac{1}{6} = \\frac{6-1}{6} = \\frac{5}{6}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: P(A') = 1 - a/n = 5/6."
-      }
-    },
-    "unlim-M11-q010": {
-      "conceptSummary": "$P(A')=1-P(A)=1-\\dfrac{a}{n}=\\dfrac{n-a}{n}$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Apply the complement rule",
-          "bodyLatex": "$P(A') = 1 - \\frac{3}{6} = \\frac{6-3}{6} = \\frac{1}{2}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: P(A') = 1 - a/n = 1/2."
-      }
-    },
     "unlim-M11-q011": {
       "conceptSummary": "$\\binom{n}{r}=\\dfrac{n!}{r!(n-r)!}$.",
       "steps": [
@@ -209,96 +119,6 @@
         "method": "sympy",
         "verifiedAt": "2026-11-28",
         "note": "sympy: C(n,r) = 15."
-      }
-    },
-    "unlim-M11-q015": {
-      "conceptSummary": "$\\binom{n}{r}=\\dfrac{n!}{r!(n-r)!}$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Apply the combination formula",
-          "bodyLatex": "$\\binom{7}{1} = \\frac{7!}{1!(7-1)!} = 7$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: C(n,r) = 7."
-      }
-    },
-    "unlim-M11-q016": {
-      "conceptSummary": "$\\binom{n}{r}=\\dfrac{n!}{r!(n-r)!}$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Apply the combination formula",
-          "bodyLatex": "$\\binom{6}{3} = \\frac{6!}{3!(6-3)!} = 20$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: C(n,r) = 20."
-      }
-    },
-    "unlim-M11-q017": {
-      "conceptSummary": "$\\binom{n}{r}=\\dfrac{n!}{r!(n-r)!}$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Apply the combination formula",
-          "bodyLatex": "$\\binom{5}{2} = \\frac{5!}{2!(5-2)!} = 10$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: C(n,r) = 10."
-      }
-    },
-    "unlim-M11-q018": {
-      "conceptSummary": "$\\binom{n}{r}=\\dfrac{n!}{r!(n-r)!}$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Apply the combination formula",
-          "bodyLatex": "$\\binom{7}{2} = \\frac{7!}{2!(7-2)!} = 21$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: C(n,r) = 21."
-      }
-    },
-    "unlim-M11-q019": {
-      "conceptSummary": "$\\binom{n}{r}=\\dfrac{n!}{r!(n-r)!}$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Apply the combination formula",
-          "bodyLatex": "$\\binom{8}{3} = \\frac{8!}{3!(8-3)!} = 56$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: C(n,r) = 56."
-      }
-    },
-    "unlim-M11-q020": {
-      "conceptSummary": "$\\binom{n}{r}=\\dfrac{n!}{r!(n-r)!}$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Apply the combination formula",
-          "bodyLatex": "$\\binom{5}{3} = \\frac{5!}{3!(5-3)!} = 10$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: C(n,r) = 10."
       }
     },
     "unlim-M11-q021": {
@@ -361,96 +181,6 @@
         "note": "sympy: P(A n B) = (a/n)*(b/m) = 1/10."
       }
     },
-    "unlim-M11-q025": {
-      "conceptSummary": "For independent events, $P(A\\cap B)=P(A)P(B)$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Multiply the probabilities",
-          "bodyLatex": "$P(A\\cap B) = \\frac{2}{5}\\cdot\\frac{2}{5} = \\frac{4}{25}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: P(A n B) = (a/n)*(b/m) = 4/25."
-      }
-    },
-    "unlim-M11-q026": {
-      "conceptSummary": "For independent events, $P(A\\cap B)=P(A)P(B)$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Multiply the probabilities",
-          "bodyLatex": "$P(A\\cap B) = \\frac{2}{4}\\cdot\\frac{1}{4} = \\frac{1}{8}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: P(A n B) = (a/n)*(b/m) = 1/8."
-      }
-    },
-    "unlim-M11-q027": {
-      "conceptSummary": "For independent events, $P(A\\cap B)=P(A)P(B)$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Multiply the probabilities",
-          "bodyLatex": "$P(A\\cap B) = \\frac{2}{5}\\cdot\\frac{1}{6} = \\frac{1}{15}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: P(A n B) = (a/n)*(b/m) = 1/15."
-      }
-    },
-    "unlim-M11-q028": {
-      "conceptSummary": "For independent events, $P(A\\cap B)=P(A)P(B)$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Multiply the probabilities",
-          "bodyLatex": "$P(A\\cap B) = \\frac{1}{6}\\cdot\\frac{2}{6} = \\frac{1}{18}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: P(A n B) = (a/n)*(b/m) = 1/18."
-      }
-    },
-    "unlim-M11-q029": {
-      "conceptSummary": "For independent events, $P(A\\cap B)=P(A)P(B)$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Multiply the probabilities",
-          "bodyLatex": "$P(A\\cap B) = \\frac{2}{5}\\cdot\\frac{1}{4} = \\frac{1}{10}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: P(A n B) = (a/n)*(b/m) = 1/10."
-      }
-    },
-    "unlim-M11-q030": {
-      "conceptSummary": "For independent events, $P(A\\cap B)=P(A)P(B)$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Multiply the probabilities",
-          "bodyLatex": "$P(A\\cap B) = \\frac{1}{6}\\cdot\\frac{1}{6} = \\frac{1}{36}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: P(A n B) = (a/n)*(b/m) = 1/36."
-      }
-    },
     "unlim-M11-q031": {
       "conceptSummary": "Inclusion-exclusion: $P(A\\cup B)=P(A)+P(B)-P(A)P(B)$.",
       "steps": [
@@ -511,94 +241,4264 @@
         "note": "sympy: P(A u B) = a/n + b/m - (a/n)(b/m) = 16/25."
       }
     },
-    "unlim-M11-q035": {
-      "conceptSummary": "Inclusion-exclusion: $P(A\\cup B)=P(A)+P(B)-P(A)P(B)$.",
+    "unlim-M11-q041": {
+      "conceptSummary": "Classical probability: count the ordered pairs (i, j) with i + j = s, then divide by 36.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Apply inclusion-exclusion",
-          "bodyLatex": "$P(A\\cup B) = \\frac{2}{5} + \\frac{1}{6} - \\frac{2}{5}\\cdot\\frac{1}{6} = \\frac{1}{2}$."
+          "title": "Count favourable pairs",
+          "bodyLatex": "The pairs summing to $s=11$ number $6 - |11 - 7| = 2$ (each die shows 1 to 6)."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Divide by the sample space",
+          "bodyLatex": "$P = \\dfrac{2}{36} = \\frac{1}{18}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: P(A u B) = a/n + b/m - (a/n)(b/m) = 1/2."
+        "note": "sympy: count = 6-|s-7| = 2; P = 1/18."
       }
     },
-    "unlim-M11-q036": {
-      "conceptSummary": "Inclusion-exclusion: $P(A\\cup B)=P(A)+P(B)-P(A)P(B)$.",
+    "unlim-M11-q042": {
+      "conceptSummary": "Classical probability: count the ordered pairs (i, j) with i + j = s, then divide by 36.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Apply inclusion-exclusion",
-          "bodyLatex": "$P(A\\cup B) = \\frac{2}{6} + \\frac{1}{4} - \\frac{2}{6}\\cdot\\frac{1}{4} = \\frac{1}{2}$."
+          "title": "Count favourable pairs",
+          "bodyLatex": "The pairs summing to $s=10$ number $6 - |10 - 7| = 3$ (each die shows 1 to 6)."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Divide by the sample space",
+          "bodyLatex": "$P = \\dfrac{3}{36} = \\frac{1}{12}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: P(A u B) = a/n + b/m - (a/n)(b/m) = 1/2."
+        "note": "sympy: count = 6-|s-7| = 3; P = 1/12."
       }
     },
-    "unlim-M11-q037": {
-      "conceptSummary": "Inclusion-exclusion: $P(A\\cup B)=P(A)+P(B)-P(A)P(B)$.",
+    "unlim-M11-q043": {
+      "conceptSummary": "Classical probability: count the ordered pairs (i, j) with i + j = s, then divide by 36.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Apply inclusion-exclusion",
-          "bodyLatex": "$P(A\\cup B) = \\frac{2}{4} + \\frac{2}{4} - \\frac{2}{4}\\cdot\\frac{2}{4} = \\frac{3}{4}$."
+          "title": "Count favourable pairs",
+          "bodyLatex": "The pairs summing to $s=9$ number $6 - |9 - 7| = 4$ (each die shows 1 to 6)."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Divide by the sample space",
+          "bodyLatex": "$P = \\dfrac{4}{36} = \\frac{1}{9}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: P(A u B) = a/n + b/m - (a/n)(b/m) = 3/4."
+        "note": "sympy: count = 6-|s-7| = 4; P = 1/9."
       }
     },
-    "unlim-M11-q038": {
-      "conceptSummary": "Inclusion-exclusion: $P(A\\cup B)=P(A)+P(B)-P(A)P(B)$.",
+    "unlim-M11-q044": {
+      "conceptSummary": "Classical probability: count the ordered pairs (i, j) with i + j = s, then divide by 36.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Apply inclusion-exclusion",
-          "bodyLatex": "$P(A\\cup B) = \\frac{1}{6} + \\frac{1}{4} - \\frac{1}{6}\\cdot\\frac{1}{4} = \\frac{3}{8}$."
+          "title": "Count favourable pairs",
+          "bodyLatex": "The pairs summing to $s=5$ number $6 - |5 - 7| = 4$ (each die shows 1 to 6)."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Divide by the sample space",
+          "bodyLatex": "$P = \\dfrac{4}{36} = \\frac{1}{9}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: P(A u B) = a/n + b/m - (a/n)(b/m) = 3/8."
+        "note": "sympy: count = 6-|s-7| = 4; P = 1/9."
       }
     },
-    "unlim-M11-q039": {
-      "conceptSummary": "Inclusion-exclusion: $P(A\\cup B)=P(A)+P(B)-P(A)P(B)$.",
+    "unlim-M11-q045": {
+      "conceptSummary": "Classical probability: favourable outcomes over total equally likely outcomes, P = a/(a + b).",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Apply inclusion-exclusion",
-          "bodyLatex": "$P(A\\cup B) = \\frac{1}{4} + \\frac{2}{4} - \\frac{1}{4}\\cdot\\frac{2}{4} = \\frac{5}{8}$."
+          "title": "Total outcomes",
+          "bodyLatex": "The urn holds $a + b = 3 + 1 = 4$ balls, each equally likely to be drawn."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Favourable outcomes",
+          "bodyLatex": "$a = 3$ balls are red, so $P = \\dfrac{3}{4} = \\frac{3}{4}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: P(A u B) = a/n + b/m - (a/n)(b/m) = 5/8."
+        "note": "sympy: P = a/(a+b) = 3/4 = 3/4."
       }
     },
-    "unlim-M11-q040": {
-      "conceptSummary": "Inclusion-exclusion: $P(A\\cup B)=P(A)+P(B)-P(A)P(B)$.",
+    "unlim-M11-q046": {
+      "conceptSummary": "Classical probability: favourable outcomes over total equally likely outcomes, P = a/(a + b).",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Apply inclusion-exclusion",
-          "bodyLatex": "$P(A\\cup B) = \\frac{2}{5} + \\frac{2}{4} - \\frac{2}{5}\\cdot\\frac{2}{4} = \\frac{7}{10}$."
+          "title": "Total outcomes",
+          "bodyLatex": "The urn holds $a + b = 4 + 3 = 7$ balls, each equally likely to be drawn."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Favourable outcomes",
+          "bodyLatex": "$a = 4$ balls are red, so $P = \\dfrac{4}{7} = \\frac{4}{7}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: P(A u B) = a/n + b/m - (a/n)(b/m) = 7/10."
+        "note": "sympy: P = a/(a+b) = 4/7 = 4/7."
+      }
+    },
+    "unlim-M11-q047": {
+      "conceptSummary": "Classical probability: favourable outcomes over total equally likely outcomes, P = a/(a + b).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Total outcomes",
+          "bodyLatex": "The urn holds $a + b = 5 + 3 = 8$ balls, each equally likely to be drawn."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Favourable outcomes",
+          "bodyLatex": "$a = 5$ balls are red, so $P = \\dfrac{5}{8} = \\frac{5}{8}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: P = a/(a+b) = 5/8 = 5/8."
+      }
+    },
+    "unlim-M11-q048": {
+      "conceptSummary": "Classical probability: favourable outcomes over total equally likely outcomes, P = a/(a + b).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Total outcomes",
+          "bodyLatex": "The urn holds $a + b = 3 + 2 = 5$ balls, each equally likely to be drawn."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Favourable outcomes",
+          "bodyLatex": "$a = 3$ balls are red, so $P = \\dfrac{3}{5} = \\frac{3}{5}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: P = a/(a+b) = 3/5 = 3/5."
+      }
+    },
+    "unlim-M11-q049": {
+      "conceptSummary": "Complement counting: P(min < t) = 1 - P(both at least t), and both at least t means both lie in {t, ..., N}.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Complement event",
+          "bodyLatex": "$m \\ge 10$ exactly when both chosen integers lie in $\\{10, \\ldots, 12\\}$, which holds in $\\binom{3}{2} = 3$ ways."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Total and complement",
+          "bodyLatex": "$\\binom{12}{2} = 66$ pairs in all, so $P(m \\ge 10) = \\frac{1}{22}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Subtract from 1",
+          "bodyLatex": "$P(m < t) = 1 - \\frac{1}{22} = \\frac{21}{22}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 1 - C(3,2)/C(12,2) = 21/22."
+      }
+    },
+    "unlim-M11-q050": {
+      "conceptSummary": "Complement counting: P(min < t) = 1 - P(both at least t), and both at least t means both lie in {t, ..., N}.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Complement event",
+          "bodyLatex": "$m \\ge 11$ exactly when both chosen integers lie in $\\{11, \\ldots, 14\\}$, which holds in $\\binom{4}{2} = 6$ ways."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Total and complement",
+          "bodyLatex": "$\\binom{14}{2} = 91$ pairs in all, so $P(m \\ge 11) = \\frac{6}{91}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Subtract from 1",
+          "bodyLatex": "$P(m < t) = 1 - \\frac{6}{91} = \\frac{85}{91}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 1 - C(4,2)/C(14,2) = 85/91."
+      }
+    },
+    "unlim-M11-q051": {
+      "conceptSummary": "Complement counting: P(min < t) = 1 - P(both at least t), and both at least t means both lie in {t, ..., N}.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Complement event",
+          "bodyLatex": "$m \\ge 11$ exactly when both chosen integers lie in $\\{11, \\ldots, 12\\}$, which holds in $\\binom{2}{2} = 1$ ways."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Total and complement",
+          "bodyLatex": "$\\binom{12}{2} = 66$ pairs in all, so $P(m \\ge 11) = \\frac{1}{66}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Subtract from 1",
+          "bodyLatex": "$P(m < t) = 1 - \\frac{1}{66} = \\frac{65}{66}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 1 - C(2,2)/C(12,2) = 65/66."
+      }
+    },
+    "unlim-M11-q052": {
+      "conceptSummary": "Complement counting: P(min < t) = 1 - P(both at least t), and both at least t means both lie in {t, ..., N}.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Complement event",
+          "bodyLatex": "$m \\ge 9$ exactly when both chosen integers lie in $\\{9, \\ldots, 10\\}$, which holds in $\\binom{2}{2} = 1$ ways."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Total and complement",
+          "bodyLatex": "$\\binom{10}{2} = 45$ pairs in all, so $P(m \\ge 9) = \\frac{1}{45}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Subtract from 1",
+          "bodyLatex": "$P(m < t) = 1 - \\frac{1}{45} = \\frac{44}{45}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 1 - C(2,2)/C(10,2) = 44/45."
+      }
+    },
+    "unlim-M11-q053": {
+      "conceptSummary": "Count the ordered pairs (i, j) of dice results satisfying i - j <= d and divide by 36.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Count favourable pairs",
+          "bodyLatex": "For each second-die value $j \\in \\{1, \\ldots, 6\\}$ the first die may show any $i \\le j + 0$; summing the admissible counts gives $21$ ordered pairs."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Divide by 36",
+          "bodyLatex": "$P = \\dfrac{21}{36} = \\frac{7}{12}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: favourable = 21; P = 7/12."
+      }
+    },
+    "unlim-M11-q054": {
+      "conceptSummary": "Count the ordered pairs (i, j) of dice results satisfying i - j <= d and divide by 36.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Count favourable pairs",
+          "bodyLatex": "For each second-die value $j \\in \\{1, \\ldots, 6\\}$ the first die may show any $i \\le j + 4$; summing the admissible counts gives $35$ ordered pairs."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Divide by 36",
+          "bodyLatex": "$P = \\dfrac{35}{36} = \\frac{35}{36}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: favourable = 35; P = 35/36."
+      }
+    },
+    "unlim-M11-q055": {
+      "conceptSummary": "Count the ordered pairs (i, j) of dice results satisfying i - j <= d and divide by 36.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Count favourable pairs",
+          "bodyLatex": "For each second-die value $j \\in \\{1, \\ldots, 6\\}$ the first die may show any $i \\le j - 4$; summing the admissible counts gives $3$ ordered pairs."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Divide by 36",
+          "bodyLatex": "$P = \\dfrac{3}{36} = \\frac{1}{12}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: favourable = 3; P = 1/12."
+      }
+    },
+    "unlim-M11-q056": {
+      "conceptSummary": "Count the ordered pairs (i, j) of dice results satisfying i - j <= d and divide by 36.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Count favourable pairs",
+          "bodyLatex": "For each second-die value $j \\in \\{1, \\ldots, 6\\}$ the first die may show any $i \\le j + 3$; summing the admissible counts gives $33$ ordered pairs."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Divide by 36",
+          "bodyLatex": "$P = \\dfrac{33}{36} = \\frac{11}{12}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: favourable = 33; P = 11/12."
+      }
+    },
+    "unlim-M11-q057": {
+      "conceptSummary": "Inclusion-exclusion on multiples: |A u B| = |A| + |B| - |A n B| with |A n B| the multiples of lcm(a, b).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Count each set of multiples",
+          "bodyLatex": "Multiples of $a=5$: $\\lfloor 12/5 \\rfloor = 2$; of $b=8$: $\\lfloor 12/8 \\rfloor = 1$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Subtract the overlap",
+          "bodyLatex": "$\\mathrm{lcm}(5,8) = 40$ contributes $\\lfloor 12/40 \\rfloor = 0$ double-counted integers."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Divide by N",
+          "bodyLatex": "$P = \\dfrac{3}{12} = \\frac{1}{4}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: count = 2+1-0 = 3; P = 1/4."
+      }
+    },
+    "unlim-M11-q058": {
+      "conceptSummary": "Inclusion-exclusion on multiples: |A u B| = |A| + |B| - |A n B| with |A n B| the multiples of lcm(a, b).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Count each set of multiples",
+          "bodyLatex": "Multiples of $a=2$: $\\lfloor 12/2 \\rfloor = 6$; of $b=9$: $\\lfloor 12/9 \\rfloor = 1$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Subtract the overlap",
+          "bodyLatex": "$\\mathrm{lcm}(2,9) = 18$ contributes $\\lfloor 12/18 \\rfloor = 0$ double-counted integers."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Divide by N",
+          "bodyLatex": "$P = \\dfrac{7}{12} = \\frac{7}{12}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: count = 6+1-0 = 7; P = 7/12."
+      }
+    },
+    "unlim-M11-q059": {
+      "conceptSummary": "Inclusion-exclusion on multiples: |A u B| = |A| + |B| - |A n B| with |A n B| the multiples of lcm(a, b).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Count each set of multiples",
+          "bodyLatex": "Multiples of $a=2$: $\\lfloor 50/2 \\rfloor = 25$; of $b=5$: $\\lfloor 50/5 \\rfloor = 10$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Subtract the overlap",
+          "bodyLatex": "$\\mathrm{lcm}(2,5) = 10$ contributes $\\lfloor 50/10 \\rfloor = 5$ double-counted integers."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Divide by N",
+          "bodyLatex": "$P = \\dfrac{30}{50} = \\frac{3}{5}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: count = 25+10-5 = 30; P = 3/5."
+      }
+    },
+    "unlim-M11-q060": {
+      "conceptSummary": "Inclusion-exclusion on multiples: |A u B| = |A| + |B| - |A n B| with |A n B| the multiples of lcm(a, b).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Count each set of multiples",
+          "bodyLatex": "Multiples of $a=3$: $\\lfloor 12/3 \\rfloor = 4$; of $b=6$: $\\lfloor 12/6 \\rfloor = 2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Subtract the overlap",
+          "bodyLatex": "$\\mathrm{lcm}(3,6) = 6$ contributes $\\lfloor 12/6 \\rfloor = 2$ double-counted integers."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Divide by N",
+          "bodyLatex": "$P = \\dfrac{4}{12} = \\frac{1}{3}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: count = 4+2-2 = 4; P = 1/3."
+      }
+    },
+    "unlim-M11-q061": {
+      "conceptSummary": "Complement: the product fails to be divisible by the prime p exactly when every chosen integer avoids the multiples of p.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Avoidance count",
+          "bodyLatex": "$\\lfloor 24/5 \\rfloor = 4$ multiples of $p$ lie in the range, so 20 integers avoid $p$, and there are $\\binom{20}{4} = 4845$ avoidance draws."
+        },
+        {
+          "stepNumber": 2,
+          "title": "All draws",
+          "bodyLatex": "$\\binom{24}{4} = 10626$ draws in all."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Complement",
+          "bodyLatex": "$P = 1 - \\dfrac{4845}{10626} = \\frac{1927}{3542}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 1 - C(20,4)/C(24,4) = 1927/3542."
+      }
+    },
+    "unlim-M11-q062": {
+      "conceptSummary": "Complement: the product fails to be divisible by the prime p exactly when every chosen integer avoids the multiples of p.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Avoidance count",
+          "bodyLatex": "$\\lfloor 21/5 \\rfloor = 4$ multiples of $p$ lie in the range, so 17 integers avoid $p$, and there are $\\binom{17}{2} = 136$ avoidance draws."
+        },
+        {
+          "stepNumber": 2,
+          "title": "All draws",
+          "bodyLatex": "$\\binom{21}{2} = 210$ draws in all."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Complement",
+          "bodyLatex": "$P = 1 - \\dfrac{136}{210} = \\frac{37}{105}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 1 - C(17,2)/C(21,2) = 37/105."
+      }
+    },
+    "unlim-M11-q063": {
+      "conceptSummary": "Complement: the product fails to be divisible by the prime p exactly when every chosen integer avoids the multiples of p.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Avoidance count",
+          "bodyLatex": "$\\lfloor 21/2 \\rfloor = 10$ multiples of $p$ lie in the range, so 11 integers avoid $p$, and there are $\\binom{11}{3} = 165$ avoidance draws."
+        },
+        {
+          "stepNumber": 2,
+          "title": "All draws",
+          "bodyLatex": "$\\binom{21}{3} = 1330$ draws in all."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Complement",
+          "bodyLatex": "$P = 1 - \\dfrac{165}{1330} = \\frac{233}{266}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 1 - C(11,3)/C(21,3) = 233/266."
+      }
+    },
+    "unlim-M11-q064": {
+      "conceptSummary": "Complement: the product fails to be divisible by the prime p exactly when every chosen integer avoids the multiples of p.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Avoidance count",
+          "bodyLatex": "$\\lfloor 30/2 \\rfloor = 15$ multiples of $p$ lie in the range, so 15 integers avoid $p$, and there are $\\binom{15}{4} = 1365$ avoidance draws."
+        },
+        {
+          "stepNumber": 2,
+          "title": "All draws",
+          "bodyLatex": "$\\binom{30}{4} = 27405$ draws in all."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Complement",
+          "bodyLatex": "$P = 1 - \\dfrac{1365}{27405} = \\frac{248}{261}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 1 - C(15,4)/C(30,4) = 248/261."
+      }
+    },
+    "unlim-M11-q065": {
+      "conceptSummary": "Classical count: C(m, 2) favourable pairs out of C(52, 2) equally likely pairs.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Favourable pairs",
+          "bodyLatex": "$\\binom{8}{2} = 28$ pairs lie inside the special class."
+        },
+        {
+          "stepNumber": 2,
+          "title": "All pairs",
+          "bodyLatex": "$\\binom{52}{2} = 1326$ pairs in the pack."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Ratio",
+          "bodyLatex": "$P = \\dfrac{28}{1326} = \\frac{14}{663}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: C(8,2)/C(52,2) = 14/663."
+      }
+    },
+    "unlim-M11-q066": {
+      "conceptSummary": "Classical count: C(m, 2) favourable pairs out of C(52, 2) equally likely pairs.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Favourable pairs",
+          "bodyLatex": "$\\binom{4}{2} = 6$ pairs lie inside the special class."
+        },
+        {
+          "stepNumber": 2,
+          "title": "All pairs",
+          "bodyLatex": "$\\binom{52}{2} = 1326$ pairs in the pack."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Ratio",
+          "bodyLatex": "$P = \\dfrac{6}{1326} = \\frac{1}{221}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: C(4,2)/C(52,2) = 1/221."
+      }
+    },
+    "unlim-M11-q067": {
+      "conceptSummary": "Classical count: C(m, 2) favourable pairs out of C(52, 2) equally likely pairs.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Favourable pairs",
+          "bodyLatex": "$\\binom{26}{2} = 325$ pairs lie inside the special class."
+        },
+        {
+          "stepNumber": 2,
+          "title": "All pairs",
+          "bodyLatex": "$\\binom{52}{2} = 1326$ pairs in the pack."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Ratio",
+          "bodyLatex": "$P = \\dfrac{325}{1326} = \\frac{25}{102}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: C(26,2)/C(52,2) = 25/102."
+      }
+    },
+    "unlim-M11-q068": {
+      "conceptSummary": "Classical count: C(m, 2) favourable pairs out of C(52, 2) equally likely pairs.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Favourable pairs",
+          "bodyLatex": "$\\binom{12}{2} = 66$ pairs lie inside the special class."
+        },
+        {
+          "stepNumber": 2,
+          "title": "All pairs",
+          "bodyLatex": "$\\binom{52}{2} = 1326$ pairs in the pack."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Ratio",
+          "bodyLatex": "$P = \\dfrac{66}{1326} = \\frac{11}{221}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: C(12,2)/C(52,2) = 11/221."
+      }
+    },
+    "unlim-M11-q069": {
+      "conceptSummary": "Symmetry: each of the n horses is equally likely to be the winner, and k of them are held, so the chance is k/n.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Favourable horses",
+          "bodyLatex": "Among the $n=6$ horses, the $k=4$ held ones include the winner in $k$ of the $n$ equally likely cases."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Ratio",
+          "bodyLatex": "$P = \\dfrac{4}{6} = \\frac{2}{3}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: P = k/n = 4/6 = 2/3."
+      }
+    },
+    "unlim-M11-q070": {
+      "conceptSummary": "Symmetry: each of the n horses is equally likely to be the winner, and k of them are held, so the chance is k/n.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Favourable horses",
+          "bodyLatex": "Among the $n=8$ horses, the $k=6$ held ones include the winner in $k$ of the $n$ equally likely cases."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Ratio",
+          "bodyLatex": "$P = \\dfrac{6}{8} = \\frac{3}{4}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: P = k/n = 6/8 = 3/4."
+      }
+    },
+    "unlim-M11-q071": {
+      "conceptSummary": "Symmetry: each of the n horses is equally likely to be the winner, and k of them are held, so the chance is k/n.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Favourable horses",
+          "bodyLatex": "Among the $n=5$ horses, the $k=4$ held ones include the winner in $k$ of the $n$ equally likely cases."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Ratio",
+          "bodyLatex": "$P = \\dfrac{4}{5} = \\frac{4}{5}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: P = k/n = 4/5 = 4/5."
+      }
+    },
+    "unlim-M11-q072": {
+      "conceptSummary": "Symmetry: each of the n horses is equally likely to be the winner, and k of them are held, so the chance is k/n.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Favourable horses",
+          "bodyLatex": "Among the $n=4$ horses, the $k=2$ held ones include the winner in $k$ of the $n$ equally likely cases."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Ratio",
+          "bodyLatex": "$P = \\dfrac{2}{4} = \\frac{1}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: P = k/n = 2/4 = 1/2."
+      }
+    },
+    "unlim-M11-q073": {
+      "conceptSummary": "Discriminant test: b^2 - 4ac decides the root type; count the s^3 equally likely coefficient triples.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enumerate the discriminant",
+          "bodyLatex": "Each triple from $\\{1, \\ldots, 5\\}$ gives $b^2 - 4ac$; scanning all $125$ triples, 101 satisfy the stated root condition."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Divide by the total",
+          "bodyLatex": "$P = \\dfrac{101}{125} = \\frac{101}{125}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: favourable triples = 101 of 125; P = 101/125."
+      }
+    },
+    "unlim-M11-q074": {
+      "conceptSummary": "Discriminant test: b^2 - 4ac decides the root type; count the s^3 equally likely coefficient triples.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enumerate the discriminant",
+          "bodyLatex": "Each triple from $\\{1, \\ldots, 2\\}$ gives $b^2 - 4ac$; scanning all $8$ triples, 7 satisfy the stated root condition."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Divide by the total",
+          "bodyLatex": "$P = \\dfrac{7}{8} = \\frac{7}{8}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: favourable triples = 7 of 8; P = 7/8."
+      }
+    },
+    "unlim-M11-q075": {
+      "conceptSummary": "Discriminant test: b^2 - 4ac decides the root type; count the s^3 equally likely coefficient triples.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enumerate the discriminant",
+          "bodyLatex": "Each triple from $\\{1, \\ldots, 3\\}$ gives $b^2 - 4ac$; scanning all $27$ triples, 1 satisfy the stated root condition."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Divide by the total",
+          "bodyLatex": "$P = \\dfrac{1}{27} = \\frac{1}{27}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: favourable triples = 1 of 27; P = 1/27."
+      }
+    },
+    "unlim-M11-q076": {
+      "conceptSummary": "Discriminant test: b^2 - 4ac decides the root type; count the s^3 equally likely coefficient triples.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enumerate the discriminant",
+          "bodyLatex": "Each triple from $\\{1, \\ldots, 6\\}$ gives $b^2 - 4ac$; scanning all $216$ triples, 173 satisfy the stated root condition."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Divide by the total",
+          "bodyLatex": "$P = \\dfrac{173}{216} = \\frac{173}{216}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: favourable triples = 173 of 216; P = 173/216."
+      }
+    },
+    "unlim-M11-q077": {
+      "conceptSummary": "A 3-set is an A.P. exactly when its middle element is the average of the other two; count those triples over C(N, 3).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Count A.P. triples",
+          "bodyLatex": "Choosing the middle term $y$ and the step, every A.P. is $x < y < z$ with $x + z = 2y$; scanning the range gives $16$ such triples."
+        },
+        {
+          "stepNumber": 2,
+          "title": "All triples",
+          "bodyLatex": "$\\binom{9}{3} = 84$ triples in all."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Ratio",
+          "bodyLatex": "$P = \\dfrac{16}{84} = \\frac{4}{21}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: A.P. triples = 16 of 84; P = 4/21."
+      }
+    },
+    "unlim-M11-q078": {
+      "conceptSummary": "A 3-set is an A.P. exactly when its middle element is the average of the other two; count those triples over C(N, 3).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Count A.P. triples",
+          "bodyLatex": "Choosing the middle term $y$ and the step, every A.P. is $x < y < z$ with $x + z = 2y$; scanning the range gives $20$ such triples."
+        },
+        {
+          "stepNumber": 2,
+          "title": "All triples",
+          "bodyLatex": "$\\binom{10}{3} = 120$ triples in all."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Ratio",
+          "bodyLatex": "$P = \\dfrac{20}{120} = \\frac{1}{6}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: A.P. triples = 20 of 120; P = 1/6."
+      }
+    },
+    "unlim-M11-q079": {
+      "conceptSummary": "A 3-set is an A.P. exactly when its middle element is the average of the other two; count those triples over C(N, 3).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Count A.P. triples",
+          "bodyLatex": "Choosing the middle term $y$ and the step, every A.P. is $x < y < z$ with $x + z = 2y$; scanning the range gives $30$ such triples."
+        },
+        {
+          "stepNumber": 2,
+          "title": "All triples",
+          "bodyLatex": "$\\binom{12}{3} = 220$ triples in all."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Ratio",
+          "bodyLatex": "$P = \\dfrac{30}{220} = \\frac{3}{22}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: A.P. triples = 30 of 220; P = 3/22."
+      }
+    },
+    "unlim-M11-q080": {
+      "conceptSummary": "A 3-set is an A.P. exactly when its middle element is the average of the other two; count those triples over C(N, 3).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Count A.P. triples",
+          "bodyLatex": "Choosing the middle term $y$ and the step, every A.P. is $x < y < z$ with $x + z = 2y$; scanning the range gives $9$ such triples."
+        },
+        {
+          "stepNumber": 2,
+          "title": "All triples",
+          "bodyLatex": "$\\binom{7}{3} = 35$ triples in all."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Ratio",
+          "bodyLatex": "$P = \\dfrac{9}{35} = \\frac{9}{35}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: A.P. triples = 9 of 35; P = 9/35."
+      }
+    },
+    "unlim-M11-q081": {
+      "conceptSummary": "P(no head in n tosses) = (1 - p)^n, so the least n with 1 - (1 - p)^n >= t is required.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Set up the inequality",
+          "bodyLatex": "$1 - (1 - \\dfrac{1}{4})^{n} \\ge \\dfrac{1}{2}$, i.e. $(1 - \\dfrac{1}{4})^{n} \\le \\frac{1}{2}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Test successive n",
+          "bodyLatex": "Since $1 - p = \\frac{3}{4}$, the first exponent meeting the bound is $n = 3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: least n with 1-(1-1/4)^n >= 1/2 is 3."
+      }
+    },
+    "unlim-M11-q082": {
+      "conceptSummary": "P(no head in n tosses) = (1 - p)^n, so the least n with 1 - (1 - p)^n >= t is required.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Set up the inequality",
+          "bodyLatex": "$1 - (1 - \\dfrac{1}{3})^{n} \\ge \\dfrac{1}{2}$, i.e. $(1 - \\dfrac{1}{3})^{n} \\le \\frac{1}{2}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Test successive n",
+          "bodyLatex": "Since $1 - p = \\frac{2}{3}$, the first exponent meeting the bound is $n = 2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: least n with 1-(1-1/3)^n >= 1/2 is 2."
+      }
+    },
+    "unlim-M11-q083": {
+      "conceptSummary": "P(no head in n tosses) = (1 - p)^n, so the least n with 1 - (1 - p)^n >= t is required.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Set up the inequality",
+          "bodyLatex": "$1 - (1 - \\dfrac{2}{10})^{n} \\ge \\dfrac{99}{100}$, i.e. $(1 - \\dfrac{2}{10})^{n} \\le \\frac{1}{100}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Test successive n",
+          "bodyLatex": "Since $1 - p = \\frac{4}{5}$, the first exponent meeting the bound is $n = 21$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: least n with 1-(1-1/5)^n >= 99/100 is 21."
+      }
+    },
+    "unlim-M11-q084": {
+      "conceptSummary": "P(no head in n tosses) = (1 - p)^n, so the least n with 1 - (1 - p)^n >= t is required.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Set up the inequality",
+          "bodyLatex": "$1 - (1 - \\dfrac{2}{3})^{n} \\ge \\dfrac{99}{100}$, i.e. $(1 - \\dfrac{2}{3})^{n} \\le \\frac{1}{100}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Test successive n",
+          "bodyLatex": "Since $1 - p = \\frac{1}{3}$, the first exponent meeting the bound is $n = 5$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: least n with 1-(1-2/3)^n >= 99/100 is 5."
+      }
+    },
+    "unlim-M11-q085": {
+      "conceptSummary": "P(at least one) = 1 - P(none) = 1 - (1 - p)^n for independent events.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Probability none occurs",
+          "bodyLatex": "$P(\\text{none}) = \\left(1 - \\dfrac{2}{5}\\right)^{5} = \\frac{243}{3125}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Complement",
+          "bodyLatex": "$P(\\text{at least one}) = 1 - \\frac{243}{3125} = \\frac{2882}{3125}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 1-(1-2/5)^5 = 2882/3125."
+      }
+    },
+    "unlim-M11-q086": {
+      "conceptSummary": "P(at least one) = 1 - P(none) = 1 - (1 - p)^n for independent events.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Probability none occurs",
+          "bodyLatex": "$P(\\text{none}) = \\left(1 - \\dfrac{3}{10}\\right)^{4} = \\frac{2401}{10000}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Complement",
+          "bodyLatex": "$P(\\text{at least one}) = 1 - \\frac{2401}{10000} = \\frac{7599}{10000}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 1-(1-3/10)^4 = 7599/10000."
+      }
+    },
+    "unlim-M11-q087": {
+      "conceptSummary": "P(at least one) = 1 - P(none) = 1 - (1 - p)^n for independent events.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Probability none occurs",
+          "bodyLatex": "$P(\\text{none}) = \\left(1 - \\dfrac{3}{4}\\right)^{4} = \\frac{1}{256}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Complement",
+          "bodyLatex": "$P(\\text{at least one}) = 1 - \\frac{1}{256} = \\frac{255}{256}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 1-(1-3/4)^4 = 255/256."
+      }
+    },
+    "unlim-M11-q088": {
+      "conceptSummary": "P(at least one) = 1 - P(none) = 1 - (1 - p)^n for independent events.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Probability none occurs",
+          "bodyLatex": "$P(\\text{none}) = \\left(1 - \\dfrac{2}{8}\\right)^{4} = \\frac{81}{256}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Complement",
+          "bodyLatex": "$P(\\text{at least one}) = 1 - \\frac{81}{256} = \\frac{175}{256}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 1-(1-1/4)^4 = 175/256."
+      }
+    },
+    "unlim-M11-q089": {
+      "conceptSummary": "Exactly one = P(A) + P(B) - 2 P(A n B): each intersection point is counted twice in the sum and must be removed twice.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Sum the marginals",
+          "bodyLatex": "$P(A) + P(B) = \\dfrac{3}{10} + \\dfrac{1}{5} = \\frac{1}{2}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Remove the intersection twice",
+          "bodyLatex": "$P(A \\text{ only}) + P(B \\text{ only}) = \\frac{1}{2} - 2\\cdot\\dfrac{1}{5} = \\frac{1}{10}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: a+b-2i = 3/10+1/5-2(1/5) = 1/10."
+      }
+    },
+    "unlim-M11-q090": {
+      "conceptSummary": "Exactly one = P(A) + P(B) - 2 P(A n B): each intersection point is counted twice in the sum and must be removed twice.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Sum the marginals",
+          "bodyLatex": "$P(A) + P(B) = \\dfrac{3}{10} + \\dfrac{3}{5} = \\frac{9}{10}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Remove the intersection twice",
+          "bodyLatex": "$P(A \\text{ only}) + P(B \\text{ only}) = \\frac{9}{10} - 2\\cdot\\dfrac{3}{10} = \\frac{3}{10}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: a+b-2i = 3/10+3/5-2(3/10) = 3/10."
+      }
+    },
+    "unlim-M11-q091": {
+      "conceptSummary": "Exactly one = P(A) + P(B) - 2 P(A n B): each intersection point is counted twice in the sum and must be removed twice.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Sum the marginals",
+          "bodyLatex": "$P(A) + P(B) = \\dfrac{2}{5} + \\dfrac{1}{4} = \\frac{13}{20}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Remove the intersection twice",
+          "bodyLatex": "$P(A \\text{ only}) + P(B \\text{ only}) = \\frac{13}{20} - 2\\cdot\\dfrac{1}{10} = \\frac{9}{20}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: a+b-2i = 2/5+1/4-2(1/10) = 9/20."
+      }
+    },
+    "unlim-M11-q092": {
+      "conceptSummary": "Exactly one = P(A) + P(B) - 2 P(A n B): each intersection point is counted twice in the sum and must be removed twice.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Sum the marginals",
+          "bodyLatex": "$P(A) + P(B) = \\dfrac{1}{3} + \\dfrac{1}{5} = \\frac{8}{15}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Remove the intersection twice",
+          "bodyLatex": "$P(A \\text{ only}) + P(B \\text{ only}) = \\frac{8}{15} - 2\\cdot\\dfrac{1}{12} = \\frac{11}{30}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: a+b-2i = 1/3+1/5-2(1/12) = 11/30."
+      }
+    },
+    "unlim-M11-q093": {
+      "conceptSummary": "P(A) + P(B) = P(A u B) + P(A n B), and P(A') + P(B') = 2 - P(A) - P(B).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Recover the marginal sum",
+          "bodyLatex": "$P(A) + P(B) = \\dfrac{3}{4} + \\dfrac{7}{12} = \\frac{4}{3}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Subtract from 2",
+          "bodyLatex": "$P(A')+P(B') = 2 - \\frac{4}{3} = \\frac{2}{3}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 2 - union - int = 2 - 3/4 - 7/12 = 2/3."
+      }
+    },
+    "unlim-M11-q094": {
+      "conceptSummary": "P(A) + P(B) = P(A u B) + P(A n B), and P(A') + P(B') = 2 - P(A) - P(B).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Recover the marginal sum",
+          "bodyLatex": "$P(A) + P(B) = \\dfrac{5}{6} + \\dfrac{1}{2} = \\frac{4}{3}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Subtract from 2",
+          "bodyLatex": "$P(A')+P(B') = 2 - \\frac{4}{3} = \\frac{2}{3}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 2 - union - int = 2 - 5/6 - 1/2 = 2/3."
+      }
+    },
+    "unlim-M11-q095": {
+      "conceptSummary": "P(A) + P(B) = P(A u B) + P(A n B), and P(A') + P(B') = 2 - P(A) - P(B).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Recover the marginal sum",
+          "bodyLatex": "$P(A) + P(B) = \\dfrac{2}{3} + \\dfrac{7}{15} = \\frac{17}{15}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Subtract from 2",
+          "bodyLatex": "$P(A')+P(B') = 2 - \\frac{17}{15} = \\frac{13}{15}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 2 - union - int = 2 - 2/3 - 7/15 = 13/15."
+      }
+    },
+    "unlim-M11-q096": {
+      "conceptSummary": "P(A) + P(B) = P(A u B) + P(A n B), and P(A') + P(B') = 2 - P(A) - P(B).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Recover the marginal sum",
+          "bodyLatex": "$P(A) + P(B) = \\dfrac{2}{3} + \\dfrac{3}{5} = \\frac{19}{15}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Subtract from 2",
+          "bodyLatex": "$P(A')+P(B') = 2 - \\frac{19}{15} = \\frac{11}{15}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 2 - union - int = 2 - 2/3 - 3/5 = 11/15."
+      }
+    },
+    "unlim-M11-q097": {
+      "conceptSummary": "De Morgan: A' u B' is the complement of A n B, so P(A' u B') = 1 - P(A n B) with P(A n B) = P(A) + P(B) - P(A u B).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Recover P(A u B)",
+          "bodyLatex": "$P(A \\cup B) = 1 - P(A' \\cap B') = 1 - \\dfrac{4}{15} = \\frac{11}{15}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Intersection then complement",
+          "bodyLatex": "$P(A \\cap B) = \\frac{1}{2} + \\frac{2}{5} - \\frac{11}{15} = \\frac{1}{6}$, so $P(A' \\cup B') = 1 - \\frac{1}{6} = \\frac{5}{6}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 2 - pa - pb - pc = 5/6."
+      }
+    },
+    "unlim-M11-q098": {
+      "conceptSummary": "De Morgan: A' u B' is the complement of A n B, so P(A' u B') = 1 - P(A n B) with P(A n B) = P(A) + P(B) - P(A u B).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Recover P(A u B)",
+          "bodyLatex": "$P(A \\cup B) = 1 - P(A' \\cap B') = 1 - \\dfrac{3}{5} = \\frac{2}{5}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Intersection then complement",
+          "bodyLatex": "$P(A \\cap B) = \\frac{1}{4} + \\frac{1}{4} - \\frac{2}{5} = \\frac{1}{10}$, so $P(A' \\cup B') = 1 - \\frac{1}{10} = \\frac{9}{10}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 2 - pa - pb - pc = 9/10."
+      }
+    },
+    "unlim-M11-q099": {
+      "conceptSummary": "De Morgan: A' u B' is the complement of A n B, so P(A' u B') = 1 - P(A n B) with P(A n B) = P(A) + P(B) - P(A u B).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Recover P(A u B)",
+          "bodyLatex": "$P(A \\cup B) = 1 - P(A' \\cap B') = 1 - \\dfrac{1}{30} = \\frac{29}{30}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Intersection then complement",
+          "bodyLatex": "$P(A \\cap B) = \\frac{3}{5} + \\frac{2}{3} - \\frac{29}{30} = \\frac{3}{10}$, so $P(A' \\cup B') = 1 - \\frac{3}{10} = \\frac{7}{10}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 2 - pa - pb - pc = 7/10."
+      }
+    },
+    "unlim-M11-q100": {
+      "conceptSummary": "De Morgan: A' u B' is the complement of A n B, so P(A' u B') = 1 - P(A n B) with P(A n B) = P(A) + P(B) - P(A u B).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Recover P(A u B)",
+          "bodyLatex": "$P(A \\cup B) = 1 - P(A' \\cap B') = 1 - \\dfrac{1}{10} = \\frac{9}{10}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Intersection then complement",
+          "bodyLatex": "$P(A \\cap B) = \\frac{3}{5} + \\frac{2}{5} - \\frac{9}{10} = \\frac{1}{10}$, so $P(A' \\cup B') = 1 - \\frac{1}{10} = \\frac{9}{10}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 2 - pa - pb - pc = 9/10."
+      }
+    },
+    "unlim-M11-q101": {
+      "conceptSummary": "The multiplication rule in both directions: P(A n B) = P(A)P(B|A) = P(B)P(A|B), so P(B) = P(A)P(B|A)/P(A|B).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Intersection from A's side",
+          "bodyLatex": "$P(A \\cap B) = P(A)\\,P(B \\mid A) = \\dfrac{3}{10}\\cdot\\dfrac{4}{5} = \\frac{6}{25}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Divide by P(A|B)",
+          "bodyLatex": "$P(B) = \\dfrac{P(A \\cap B)}{P(A \\mid B)} = \\dfrac{\\frac{6}{25}}{\\frac{1}{4}} = \\frac{24}{25}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: P(B) = pa*w/v = 24/25."
+      }
+    },
+    "unlim-M11-q102": {
+      "conceptSummary": "The multiplication rule in both directions: P(A n B) = P(A)P(B|A) = P(B)P(A|B), so P(B) = P(A)P(B|A)/P(A|B).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Intersection from A's side",
+          "bodyLatex": "$P(A \\cap B) = P(A)\\,P(B \\mid A) = \\dfrac{2}{5}\\cdot\\dfrac{1}{2} = \\frac{1}{5}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Divide by P(A|B)",
+          "bodyLatex": "$P(B) = \\dfrac{P(A \\cap B)}{P(A \\mid B)} = \\dfrac{\\frac{1}{5}}{\\frac{3}{5}} = \\frac{1}{3}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: P(B) = pa*w/v = 1/3."
+      }
+    },
+    "unlim-M11-q103": {
+      "conceptSummary": "The multiplication rule in both directions: P(A n B) = P(A)P(B|A) = P(B)P(A|B), so P(B) = P(A)P(B|A)/P(A|B).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Intersection from A's side",
+          "bodyLatex": "$P(A \\cap B) = P(A)\\,P(B \\mid A) = \\dfrac{1}{4}\\cdot\\dfrac{2}{5} = \\frac{1}{10}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Divide by P(A|B)",
+          "bodyLatex": "$P(B) = \\dfrac{P(A \\cap B)}{P(A \\mid B)} = \\dfrac{\\frac{1}{10}}{\\frac{1}{2}} = \\frac{1}{5}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: P(B) = pa*w/v = 1/5."
+      }
+    },
+    "unlim-M11-q104": {
+      "conceptSummary": "The multiplication rule in both directions: P(A n B) = P(A)P(B|A) = P(B)P(A|B), so P(B) = P(A)P(B|A)/P(A|B).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Intersection from A's side",
+          "bodyLatex": "$P(A \\cap B) = P(A)\\,P(B \\mid A) = \\dfrac{1}{2}\\cdot\\dfrac{2}{5} = \\frac{1}{5}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Divide by P(A|B)",
+          "bodyLatex": "$P(B) = \\dfrac{P(A \\cap B)}{P(A \\mid B)} = \\dfrac{\\frac{1}{5}}{\\frac{2}{3}} = \\frac{3}{10}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: P(B) = pa*w/v = 3/10."
+      }
+    },
+    "unlim-M11-q105": {
+      "conceptSummary": "Multiplication rule: P(A n B) = P(A) P(B | A).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Identify the factors",
+          "bodyLatex": "The rule $P(A \\cap B) = P(A)\\,P(B \\mid A)$ uses $P(A) = \\dfrac{2}{4}$ and $P(B \\mid A) = \\dfrac{1}{6}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Multiply",
+          "bodyLatex": "$P(A \\cap B) = \\dfrac{2}{4}\\cdot\\dfrac{1}{6} = \\frac{1}{12}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: P(A n B) = (a/n)(c/k) = 1/12."
+      }
+    },
+    "unlim-M11-q106": {
+      "conceptSummary": "Multiplication rule: P(A n B) = P(A) P(B | A).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Identify the factors",
+          "bodyLatex": "The rule $P(A \\cap B) = P(A)\\,P(B \\mid A)$ uses $P(A) = \\dfrac{2}{5}$ and $P(B \\mid A) = \\dfrac{3}{3}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Multiply",
+          "bodyLatex": "$P(A \\cap B) = \\dfrac{2}{5}\\cdot\\dfrac{3}{3} = \\frac{2}{5}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: P(A n B) = (a/n)(c/k) = 2/5."
+      }
+    },
+    "unlim-M11-q107": {
+      "conceptSummary": "Multiplication rule: P(A n B) = P(A) P(B | A).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Identify the factors",
+          "bodyLatex": "The rule $P(A \\cap B) = P(A)\\,P(B \\mid A)$ uses $P(A) = \\dfrac{1}{5}$ and $P(B \\mid A) = \\dfrac{1}{4}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Multiply",
+          "bodyLatex": "$P(A \\cap B) = \\dfrac{1}{5}\\cdot\\dfrac{1}{4} = \\frac{1}{20}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: P(A n B) = (a/n)(c/k) = 1/20."
+      }
+    },
+    "unlim-M11-q108": {
+      "conceptSummary": "Multiplication rule: P(A n B) = P(A) P(B | A).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Identify the factors",
+          "bodyLatex": "The rule $P(A \\cap B) = P(A)\\,P(B \\mid A)$ uses $P(A) = \\dfrac{2}{10}$ and $P(B \\mid A) = \\dfrac{3}{3}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Multiply",
+          "bodyLatex": "$P(A \\cap B) = \\dfrac{2}{10}\\cdot\\dfrac{3}{3} = \\frac{1}{5}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: P(A n B) = (a/n)(c/k) = 1/5."
+      }
+    },
+    "unlim-M11-q109": {
+      "conceptSummary": "P(first = Y | second = X) = P(first = Y and second = X) / P(second = X); the second draw's marginal equals the first's by symmetry.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Joint probability",
+          "bodyLatex": "Drawing black then white has probability $\\dfrac{5}{10}\\cdot\\dfrac{5}{9}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Divide by the given event",
+          "bodyLatex": "$P(\\text{second is white}) = \\dfrac{5}{10}$, so the ratio simplifies to $\\dfrac{5}{9} = \\frac{5}{9}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: conditional ratio = 5/9 (n = 10)."
+      }
+    },
+    "unlim-M11-q110": {
+      "conceptSummary": "P(first = Y | second = X) = P(first = Y and second = X) / P(second = X); the second draw's marginal equals the first's by symmetry.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Joint probability",
+          "bodyLatex": "Drawing white then black has probability $\\dfrac{3}{5}\\cdot\\dfrac{2}{4}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Divide by the given event",
+          "bodyLatex": "$P(\\text{second is black}) = \\dfrac{2}{5}$, so the ratio simplifies to $\\dfrac{3}{4} = \\frac{3}{4}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: conditional ratio = 3/4 (n = 5)."
+      }
+    },
+    "unlim-M11-q111": {
+      "conceptSummary": "P(first = Y | second = X) = P(first = Y and second = X) / P(second = X); the second draw's marginal equals the first's by symmetry.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Joint probability",
+          "bodyLatex": "Drawing black then black has probability $\\dfrac{5}{9}\\cdot\\dfrac{4}{8}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Divide by the given event",
+          "bodyLatex": "$P(\\text{second is black}) = \\dfrac{5}{9}$, so the ratio simplifies to $\\dfrac{1}{2} = \\frac{1}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: conditional ratio = 1/2 (n = 9)."
+      }
+    },
+    "unlim-M11-q112": {
+      "conceptSummary": "P(first = Y | second = X) = P(first = Y and second = X) / P(second = X); the second draw's marginal equals the first's by symmetry.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Joint probability",
+          "bodyLatex": "Drawing black then white has probability $\\dfrac{6}{8}\\cdot\\dfrac{2}{7}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Divide by the given event",
+          "bodyLatex": "$P(\\text{second is white}) = \\dfrac{2}{8}$, so the ratio simplifies to $\\dfrac{6}{7} = \\frac{6}{7}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: conditional ratio = 6/7 (n = 8)."
+      }
+    },
+    "unlim-M11-q113": {
+      "conceptSummary": "Conditional probability over the equally likely dice pairs: restrict the sample space to pairs whose sum is divisible by m, then count the favourable ones.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Conditioning set",
+          "bodyLatex": "Of the $36$ pairs, $12$ have sum divisible by $m=3$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Favourable pairs",
+          "bodyLatex": "3 of those satisfy the stated event, so $P = \\dfrac{3}{12} = \\frac{1}{4}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 3/12 = 1/4."
+      }
+    },
+    "unlim-M11-q114": {
+      "conceptSummary": "Conditional probability over the equally likely dice pairs: restrict the sample space to pairs whose sum is divisible by m, then count the favourable ones.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Conditioning set",
+          "bodyLatex": "Of the $36$ pairs, $7$ have sum divisible by $m=5$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Favourable pairs",
+          "bodyLatex": "2 of those satisfy the stated event, so $P = \\dfrac{2}{7} = \\frac{2}{7}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 2/7 = 2/7."
+      }
+    },
+    "unlim-M11-q115": {
+      "conceptSummary": "Conditional probability over the equally likely dice pairs: restrict the sample space to pairs whose sum is divisible by m, then count the favourable ones.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Conditioning set",
+          "bodyLatex": "Of the $36$ pairs, $7$ have sum divisible by $m=5$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Favourable pairs",
+          "bodyLatex": "2 of those satisfy the stated event, so $P = \\dfrac{2}{7} = \\frac{2}{7}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 2/7 = 2/7."
+      }
+    },
+    "unlim-M11-q116": {
+      "conceptSummary": "Conditional probability over the equally likely dice pairs: restrict the sample space to pairs whose sum is divisible by m, then count the favourable ones.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Conditioning set",
+          "bodyLatex": "Of the $36$ pairs, $9$ have sum divisible by $m=4$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Favourable pairs",
+          "bodyLatex": "2 of those satisfy the stated event, so $P = \\dfrac{2}{9} = \\frac{2}{9}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 2/9 = 2/9."
+      }
+    },
+    "unlim-M11-q117": {
+      "conceptSummary": "For independent events P(A' n B') = (1 - P(A))(1 - P(B)), and expanding gives P(A) + P(B) = 1 - P(A' n B') + P(A)P(B).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Expand the complement product",
+          "bodyLatex": "$(1 - P(A))(1 - P(B)) = 1 - [P(A)+P(B)] + P(A)P(B) = \\dfrac{8}{15}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve for the sum",
+          "bodyLatex": "$P(A)+P(B) = 1 - \\dfrac{8}{15} + \\dfrac{1}{15} = \\frac{8}{15}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 1 - neither + prod = 8/15."
+      }
+    },
+    "unlim-M11-q118": {
+      "conceptSummary": "For independent events P(A' n B') = (1 - P(A))(1 - P(B)), and expanding gives P(A) + P(B) = 1 - P(A' n B') + P(A)P(B).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Expand the complement product",
+          "bodyLatex": "$(1 - P(A))(1 - P(B)) = 1 - [P(A)+P(B)] + P(A)P(B) = \\dfrac{1}{2}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve for the sum",
+          "bodyLatex": "$P(A)+P(B) = 1 - \\dfrac{1}{2} + \\dfrac{1}{12} = \\frac{7}{12}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 1 - neither + prod = 7/12."
+      }
+    },
+    "unlim-M11-q119": {
+      "conceptSummary": "For independent events P(A' n B') = (1 - P(A))(1 - P(B)), and expanding gives P(A) + P(B) = 1 - P(A' n B') + P(A)P(B).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Expand the complement product",
+          "bodyLatex": "$(1 - P(A))(1 - P(B)) = 1 - [P(A)+P(B)] + P(A)P(B) = \\dfrac{3}{5}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve for the sum",
+          "bodyLatex": "$P(A)+P(B) = 1 - \\dfrac{3}{5} + \\dfrac{1}{20} = \\frac{9}{20}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 1 - neither + prod = 9/20."
+      }
+    },
+    "unlim-M11-q120": {
+      "conceptSummary": "For independent events P(A' n B') = (1 - P(A))(1 - P(B)), and expanding gives P(A) + P(B) = 1 - P(A' n B') + P(A)P(B).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Expand the complement product",
+          "bodyLatex": "$(1 - P(A))(1 - P(B)) = 1 - [P(A)+P(B)] + P(A)P(B) = \\dfrac{3}{10}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve for the sum",
+          "bodyLatex": "$P(A)+P(B) = 1 - \\dfrac{3}{10} + \\dfrac{1}{5} = \\frac{9}{10}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 1 - neither + prod = 9/10."
+      }
+    },
+    "unlim-M11-q121": {
+      "conceptSummary": "Independence factorises both mixed intersections; the system in P(A), P(B) has two complementary roots, and P(A)+P(B) > 1 selects the drawn solution.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Set up the system",
+          "bodyLatex": "$(1-P(A))P(B) = \\dfrac{4}{15}$ and $P(A)(1-P(B)) = \\dfrac{1}{5}$; subtracting gives $P(A) - P(B) = - \\frac{1}{15}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Quadratic in P(B)",
+          "bodyLatex": "Eliminating P(A) yields $P(B)^2 - (1 + x - y)P(B) + x = 0$ with $x = \\frac{4}{15}$, $y = \\frac{1}{5}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Select the ordered root",
+          "bodyLatex": "The two roots pair up as $(P(A), P(B))$ and its double complement; the condition $P(A)+P(B) > 1$ keeps $P(B) = \\frac{2}{3}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: root with a+b>1 gives P(B) = 2/3."
+      }
+    },
+    "unlim-M11-q122": {
+      "conceptSummary": "Independence factorises both mixed intersections; the system in P(A), P(B) has two complementary roots, and P(A)+P(B) > 1 selects the drawn solution.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Set up the system",
+          "bodyLatex": "$(1-P(A))P(B) = \\dfrac{2}{15}$ and $P(A)(1-P(B)) = \\dfrac{1}{6}$; subtracting gives $P(A) - P(B) = \\frac{1}{30}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Quadratic in P(B)",
+          "bodyLatex": "Eliminating P(A) yields $P(B)^2 - (1 + x - y)P(B) + x = 0$ with $x = \\frac{2}{15}$, $y = \\frac{1}{6}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Select the ordered root",
+          "bodyLatex": "The two roots pair up as $(P(A), P(B))$ and its double complement; the condition $P(A)+P(B) > 1$ keeps $P(B) = \\frac{4}{5}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: root with a+b>1 gives P(B) = 4/5."
+      }
+    },
+    "unlim-M11-q123": {
+      "conceptSummary": "Independence factorises both mixed intersections; the system in P(A), P(B) has two complementary roots, and P(A)+P(B) > 1 selects the drawn solution.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Set up the system",
+          "bodyLatex": "$(1-P(A))P(B) = \\dfrac{6}{25}$ and $P(A)(1-P(B)) = \\dfrac{6}{25}$; subtracting gives $P(A) - P(B) = 0$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Quadratic in P(B)",
+          "bodyLatex": "Eliminating P(A) yields $P(B)^2 - (1 + x - y)P(B) + x = 0$ with $x = \\frac{6}{25}$, $y = \\frac{6}{25}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Select the ordered root",
+          "bodyLatex": "The two roots pair up as $(P(A), P(B))$ and its double complement; the condition $P(A)+P(B) > 1$ keeps $P(B) = \\frac{3}{5}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: root with a+b>1 gives P(B) = 3/5."
+      }
+    },
+    "unlim-M11-q124": {
+      "conceptSummary": "Independence factorises both mixed intersections; the system in P(A), P(B) has two complementary roots, and P(A)+P(B) > 1 selects the drawn solution.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Set up the system",
+          "bodyLatex": "$(1-P(A))P(B) = \\dfrac{3}{25}$ and $P(A)(1-P(B)) = \\dfrac{8}{25}$; subtracting gives $P(A) - P(B) = \\frac{1}{5}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Quadratic in P(B)",
+          "bodyLatex": "Eliminating P(A) yields $P(B)^2 - (1 + x - y)P(B) + x = 0$ with $x = \\frac{3}{25}$, $y = \\frac{8}{25}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Select the ordered root",
+          "bodyLatex": "The two roots pair up as $(P(A), P(B))$ and its double complement; the condition $P(A)+P(B) > 1$ keeps $P(B) = \\frac{3}{5}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: root with a+b>1 gives P(B) = 3/5."
+      }
+    },
+    "unlim-M11-q125": {
+      "conceptSummary": "Bayes with equal priors: posterior is likelihood / (sum of likelihoods), where the likelihood of urn X is its share of {colour} balls.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Likelihoods",
+          "bodyLatex": "$P(\\text{blue} \\mid I) = \\dfrac{1}{5}$ and $P(\\text{blue} \\mid II) = \\dfrac{4}{6}$ (priors cancel)."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Normalise",
+          "bodyLatex": "$P(I \\mid \\text{blue}) = \\dfrac{\\frac{1}{5}}{\\frac{13}{15}} = \\frac{10}{13}$ for urn II."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: Bayes posterior for urn II = 10/13."
+      }
+    },
+    "unlim-M11-q126": {
+      "conceptSummary": "Bayes with equal priors: posterior is likelihood / (sum of likelihoods), where the likelihood of urn X is its share of {colour} balls.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Likelihoods",
+          "bodyLatex": "$P(\\text{blue} \\mid I) = \\dfrac{5}{11}$ and $P(\\text{blue} \\mid II) = \\dfrac{5}{6}$ (priors cancel)."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Normalise",
+          "bodyLatex": "$P(I \\mid \\text{blue}) = \\dfrac{\\frac{5}{11}}{\\frac{85}{66}} = \\frac{11}{17}$ for urn II."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: Bayes posterior for urn II = 11/17."
+      }
+    },
+    "unlim-M11-q127": {
+      "conceptSummary": "Bayes with equal priors: posterior is likelihood / (sum of likelihoods), where the likelihood of urn X is its share of {colour} balls.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Likelihoods",
+          "bodyLatex": "$P(\\text{red} \\mid I) = \\dfrac{2}{4}$ and $P(\\text{red} \\mid II) = \\dfrac{4}{6}$ (priors cancel)."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Normalise",
+          "bodyLatex": "$P(I \\mid \\text{red}) = \\dfrac{\\frac{1}{2}}{\\frac{7}{6}} = \\frac{3}{7}$ for urn I."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: Bayes posterior for urn I = 3/7."
+      }
+    },
+    "unlim-M11-q128": {
+      "conceptSummary": "Bayes with equal priors: posterior is likelihood / (sum of likelihoods), where the likelihood of urn X is its share of {colour} balls.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Likelihoods",
+          "bodyLatex": "$P(\\text{blue} \\mid I) = \\dfrac{6}{9}$ and $P(\\text{blue} \\mid II) = \\dfrac{5}{8}$ (priors cancel)."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Normalise",
+          "bodyLatex": "$P(I \\mid \\text{blue}) = \\dfrac{\\frac{2}{3}}{\\frac{31}{24}} = \\frac{15}{31}$ for urn II."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: Bayes posterior for urn II = 15/31."
+      }
+    },
+    "unlim-M11-q129": {
+      "conceptSummary": "Bayes with equal priors 1/3: the priors cancel, so the posterior is the urn's likelihood share of the observed colour.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Likelihoods",
+          "bodyLatex": "$\\ell_I = \\dfrac{6}{7}$, $\\ell_{II} = \\dfrac{6}{8}$, $\\ell_{III} = \\dfrac{3}{4}$ for blue."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Normalise",
+          "bodyLatex": "$P(\\text{urn I} \\mid blue) = \\dfrac{\\ell_{\\text{urn}}}{\\frac{33}{14}} = \\frac{4}{11}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: Bayes posterior for urn I = 4/11."
+      }
+    },
+    "unlim-M11-q130": {
+      "conceptSummary": "Bayes with equal priors 1/3: the priors cancel, so the posterior is the urn's likelihood share of the observed colour.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Likelihoods",
+          "bodyLatex": "$\\ell_I = \\dfrac{5}{10}$, $\\ell_{II} = \\dfrac{4}{8}$, $\\ell_{III} = \\dfrac{1}{7}$ for red."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Normalise",
+          "bodyLatex": "$P(\\text{urn II} \\mid red) = \\dfrac{\\ell_{\\text{urn}}}{\\frac{8}{7}} = \\frac{7}{16}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: Bayes posterior for urn II = 7/16."
+      }
+    },
+    "unlim-M11-q131": {
+      "conceptSummary": "Bayes with equal priors 1/3: the priors cancel, so the posterior is the urn's likelihood share of the observed colour.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Likelihoods",
+          "bodyLatex": "$\\ell_I = \\dfrac{5}{9}$, $\\ell_{II} = \\dfrac{4}{10}$, $\\ell_{III} = \\dfrac{6}{8}$ for blue."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Normalise",
+          "bodyLatex": "$P(\\text{urn II} \\mid blue) = \\dfrac{\\ell_{\\text{urn}}}{\\frac{307}{180}} = \\frac{72}{307}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: Bayes posterior for urn II = 72/307."
+      }
+    },
+    "unlim-M11-q132": {
+      "conceptSummary": "Bayes with equal priors 1/3: the priors cancel, so the posterior is the urn's likelihood share of the observed colour.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Likelihoods",
+          "bodyLatex": "$\\ell_I = \\dfrac{2}{7}$, $\\ell_{II} = \\dfrac{1}{4}$, $\\ell_{III} = \\dfrac{4}{10}$ for blue."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Normalise",
+          "bodyLatex": "$P(\\text{urn III} \\mid blue) = \\dfrac{\\ell_{\\text{urn}}}{\\frac{131}{140}} = \\frac{56}{131}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: Bayes posterior for urn III = 56/131."
+      }
+    },
+    "unlim-M11-q133": {
+      "conceptSummary": "Bayes on shares: posterior for source j is (share_j x rate_j) / sum over sources of (share x rate).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Weight each source",
+          "bodyLatex": "Defective mass: $\\dfrac{25}{100}\\cdot\\dfrac{2}{100}$ and $\\dfrac{20}{100}\\cdot\\dfrac{5}{100}$ and $\\dfrac{55}{100}\\cdot\\dfrac{8}{100}$; the machine asked about contributes $\\dfrac{440}{10000}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Normalise",
+          "bodyLatex": "Common denominators cancel, leaving $P = \\dfrac{440}{590} = \\frac{44}{59}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: share*rate posterior = 440/590 = 44/59."
+      }
+    },
+    "unlim-M11-q134": {
+      "conceptSummary": "Bayes on shares: posterior for source j is (share_j x rate_j) / sum over sources of (share x rate).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Weight each source",
+          "bodyLatex": "Defective mass: $\\dfrac{30}{100}\\cdot\\dfrac{8}{100}$ and $\\dfrac{30}{100}\\cdot\\dfrac{7}{100}$ and $\\dfrac{40}{100}\\cdot\\dfrac{1}{100}$; the machine asked about contributes $\\dfrac{210}{10000}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Normalise",
+          "bodyLatex": "Common denominators cancel, leaving $P = \\dfrac{210}{490} = \\frac{3}{7}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: share*rate posterior = 210/490 = 3/7."
+      }
+    },
+    "unlim-M11-q135": {
+      "conceptSummary": "Bayes on shares: posterior for source j is (share_j x rate_j) / sum over sources of (share x rate).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Weight each source",
+          "bodyLatex": "Defective mass: $\\dfrac{40}{100}\\cdot\\dfrac{3}{100}$ and $\\dfrac{60}{100}\\cdot\\dfrac{8}{100}$; the machine asked about contributes $\\dfrac{480}{10000}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Normalise",
+          "bodyLatex": "Common denominators cancel, leaving $P = \\dfrac{480}{600} = \\frac{4}{5}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: share*rate posterior = 480/600 = 4/5."
+      }
+    },
+    "unlim-M11-q136": {
+      "conceptSummary": "Bayes on shares: posterior for source j is (share_j x rate_j) / sum over sources of (share x rate).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Weight each source",
+          "bodyLatex": "Defective mass: $\\dfrac{30}{100}\\cdot\\dfrac{7}{100}$ and $\\dfrac{30}{100}\\cdot\\dfrac{2}{100}$ and $\\dfrac{40}{100}\\cdot\\dfrac{7}{100}$; the machine asked about contributes $\\dfrac{280}{10000}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Normalise",
+          "bodyLatex": "Common denominators cancel, leaving $P = \\dfrac{280}{550} = \\frac{28}{55}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: share*rate posterior = 280/550 = 28/55."
+      }
+    },
+    "unlim-M11-q137": {
+      "conceptSummary": "Total probability over the two captains: P(E) = P(H1)P(E|H1) + P(H2)P(E|H2).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Branch contributions",
+          "bodyLatex": "$P(H_1)P(E\\mid H_1) = \\dfrac{4}{6}\\cdot\\dfrac{3}{4} = \\frac{1}{2}$; $P(H_2)P(E\\mid H_2) = \\dfrac{2}{6}\\cdot\\dfrac{3}{4} = \\frac{1}{4}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Add the branches",
+          "bodyLatex": "$P(E) = \\frac{1}{2} + \\frac{1}{4} = \\frac{3}{4}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: h1*e1 + (1-h1)*e2 = 3/4."
+      }
+    },
+    "unlim-M11-q138": {
+      "conceptSummary": "Total probability over the two captains: P(E) = P(H1)P(E|H1) + P(H2)P(E|H2).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Branch contributions",
+          "bodyLatex": "$P(H_1)P(E\\mid H_1) = \\dfrac{1}{6}\\cdot\\dfrac{2}{8} = \\frac{1}{24}$; $P(H_2)P(E\\mid H_2) = \\dfrac{5}{6}\\cdot\\dfrac{3}{4} = \\frac{5}{8}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Add the branches",
+          "bodyLatex": "$P(E) = \\frac{1}{24} + \\frac{5}{8} = \\frac{2}{3}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: h1*e1 + (1-h1)*e2 = 2/3."
+      }
+    },
+    "unlim-M11-q139": {
+      "conceptSummary": "Total probability over the two captains: P(E) = P(H1)P(E|H1) + P(H2)P(E|H2).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Branch contributions",
+          "bodyLatex": "$P(H_1)P(E\\mid H_1) = \\dfrac{4}{5}\\cdot\\dfrac{3}{6} = \\frac{2}{5}$; $P(H_2)P(E\\mid H_2) = \\dfrac{1}{5}\\cdot\\dfrac{1}{8} = \\frac{1}{40}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Add the branches",
+          "bodyLatex": "$P(E) = \\frac{2}{5} + \\frac{1}{40} = \\frac{17}{40}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: h1*e1 + (1-h1)*e2 = 17/40."
+      }
+    },
+    "unlim-M11-q140": {
+      "conceptSummary": "Total probability over the two captains: P(E) = P(H1)P(E|H1) + P(H2)P(E|H2).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Branch contributions",
+          "bodyLatex": "$P(H_1)P(E\\mid H_1) = \\dfrac{3}{8}\\cdot\\dfrac{4}{8} = \\frac{3}{16}$; $P(H_2)P(E\\mid H_2) = \\dfrac{5}{8}\\cdot\\dfrac{1}{5} = \\frac{1}{8}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Add the branches",
+          "bodyLatex": "$P(E) = \\frac{3}{16} + \\frac{1}{8} = \\frac{5}{16}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: h1*e1 + (1-h1)*e2 = 5/16."
+      }
+    },
+    "unlim-M11-q141": {
+      "conceptSummary": "Total probability over the colour of the transferred ball: each branch updates bag Q before the final draw.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Branch on the transfer",
+          "bodyLatex": "White transferred (prob $\\dfrac{5}{8}$): Q holds $(6, 4)$, so $P(\\text{white} \\mid \\cdot) = \\dfrac{6}{10}$; black transferred (prob $\\dfrac{3}{8}$): $P = \\dfrac{5}{10}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Weight the branches",
+          "bodyLatex": "$P = \\dfrac{5}{8}\\cdot\\dfrac{6}{10} + \\dfrac{3}{8}\\cdot\\dfrac{5}{10} = \\frac{9}{16}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: transfer total probability = 9/16."
+      }
+    },
+    "unlim-M11-q142": {
+      "conceptSummary": "Total probability over the colour of the transferred ball: each branch updates bag Q before the final draw.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Branch on the transfer",
+          "bodyLatex": "White transferred (prob $\\dfrac{4}{6}$): Q holds $(2, 4)$, so $P(\\text{white} \\mid \\cdot) = \\dfrac{2}{6}$; black transferred (prob $\\dfrac{2}{6}$): $P = \\dfrac{1}{6}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Weight the branches",
+          "bodyLatex": "$P = \\dfrac{4}{6}\\cdot\\dfrac{2}{6} + \\dfrac{2}{6}\\cdot\\dfrac{1}{6} = \\frac{5}{18}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: transfer total probability = 5/18."
+      }
+    },
+    "unlim-M11-q143": {
+      "conceptSummary": "Total probability over the colour of the transferred ball: each branch updates bag Q before the final draw.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Branch on the transfer",
+          "bodyLatex": "White transferred (prob $\\dfrac{4}{9}$): Q holds $(3, 1)$, so $P(\\text{white} \\mid \\cdot) = \\dfrac{3}{4}$; black transferred (prob $\\dfrac{5}{9}$): $P = \\dfrac{2}{4}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Weight the branches",
+          "bodyLatex": "$P = \\dfrac{4}{9}\\cdot\\dfrac{3}{4} + \\dfrac{5}{9}\\cdot\\dfrac{2}{4} = \\frac{11}{18}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: transfer total probability = 11/18."
+      }
+    },
+    "unlim-M11-q144": {
+      "conceptSummary": "Total probability over the colour of the transferred ball: each branch updates bag Q before the final draw.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Branch on the transfer",
+          "bodyLatex": "White transferred (prob $\\dfrac{4}{7}$): Q holds $(4, 3)$, so $P(\\text{white} \\mid \\cdot) = \\dfrac{4}{7}$; black transferred (prob $\\dfrac{3}{7}$): $P = \\dfrac{3}{7}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Weight the branches",
+          "bodyLatex": "$P = \\dfrac{4}{7}\\cdot\\dfrac{4}{7} + \\dfrac{3}{7}\\cdot\\dfrac{3}{7} = \\frac{25}{49}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: transfer total probability = 25/49."
+      }
+    },
+    "unlim-M11-q145": {
+      "conceptSummary": "Total probability over the 2^n equally likely colour configurations of the original balls, then a direct draw from the enlarged box.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Average over configurations",
+          "bodyLatex": "If $w$ of the $n$ original balls are white (probability $\\binom{3}{w}/2^{3}$), the box holds $w+1$ white among $n+1$ balls."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Sum the branches",
+          "bodyLatex": "Weighting each $w$ by its configuration probability gives $P = \\frac{3}{8}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: sum over configurations = 3/8."
+      }
+    },
+    "unlim-M11-q146": {
+      "conceptSummary": "Total probability over the 2^n equally likely colour configurations of the original balls, then a direct draw from the enlarged box.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Average over configurations",
+          "bodyLatex": "If $w$ of the $n$ original balls are white (probability $\\binom{2}{w}/2^{2}$), the box holds $w+1$ white among $n+1$ balls."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Sum the branches",
+          "bodyLatex": "Weighting each $w$ by its configuration probability gives $P = \\frac{2}{3}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: sum over configurations = 2/3."
+      }
+    },
+    "unlim-M11-q147": {
+      "conceptSummary": "Total probability over the 2^n equally likely colour configurations of the original balls, then a direct draw from the enlarged box.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Average over configurations",
+          "bodyLatex": "If $w$ of the $n$ original balls are white (probability $\\binom{3}{w}/2^{3}$), the box holds $w+1$ white among $n+1$ balls."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Sum the branches",
+          "bodyLatex": "Weighting each $w$ by its configuration probability gives $P = \\frac{5}{8}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: sum over configurations = 5/8."
+      }
+    },
+    "unlim-M11-q148": {
+      "conceptSummary": "Total probability over the 2^n equally likely colour configurations of the original balls, then a direct draw from the enlarged box.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Average over configurations",
+          "bodyLatex": "If $w$ of the $n$ original balls are white (probability $\\binom{2}{w}/2^{2}$), the box holds $w+1$ white among $n+1$ balls."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Sum the branches",
+          "bodyLatex": "Weighting each $w$ by its configuration probability gives $P = \\frac{1}{3}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: sum over configurations = 1/3."
+      }
+    },
+    "unlim-M11-q149": {
+      "conceptSummary": "Bayes with prior M/52: the likelihood of drawing k class cards is C(M-1,k) if the lost card is in the class and C(M,k) otherwise (common C(51,k) denominators cancel).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Likelihoods",
+          "bodyLatex": "Lost in class: $\\binom{11}{2}$ class cards remain; lost outside: $\\binom{12}{2}$ remain."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Weight by the prior",
+          "bodyLatex": "$P = \\dfrac{12\\cdot\\binom{11}{2}}{12\\cdot\\binom{11}{2} + 40\\cdot\\binom{12}{2}} = \\frac{1}{5}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: posterior = 660/3300 = 1/5."
+      }
+    },
+    "unlim-M11-q150": {
+      "conceptSummary": "Bayes with prior M/52: the likelihood of drawing k class cards is C(M-1,k) if the lost card is in the class and C(M,k) otherwise (common C(51,k) denominators cancel).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Likelihoods",
+          "bodyLatex": "Lost in class: $\\binom{12}{2}$ class cards remain; lost outside: $\\binom{13}{2}$ remain."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Weight by the prior",
+          "bodyLatex": "$P = \\dfrac{13\\cdot\\binom{12}{2}}{13\\cdot\\binom{12}{2} + 39\\cdot\\binom{13}{2}} = \\frac{11}{50}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: posterior = 858/3900 = 11/50."
+      }
+    },
+    "unlim-M11-q151": {
+      "conceptSummary": "Bayes with prior M/52: the likelihood of drawing k class cards is C(M-1,k) if the lost card is in the class and C(M,k) otherwise (common C(51,k) denominators cancel).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Likelihoods",
+          "bodyLatex": "Lost in class: $\\binom{11}{1}$ class cards remain; lost outside: $\\binom{12}{1}$ remain."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Weight by the prior",
+          "bodyLatex": "$P = \\dfrac{12\\cdot\\binom{11}{1}}{12\\cdot\\binom{11}{1} + 40\\cdot\\binom{12}{1}} = \\frac{11}{51}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: posterior = 132/612 = 11/51."
+      }
+    },
+    "unlim-M11-q152": {
+      "conceptSummary": "Bayes with prior M/52: the likelihood of drawing k class cards is C(M-1,k) if the lost card is in the class and C(M,k) otherwise (common C(51,k) denominators cancel).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Likelihoods",
+          "bodyLatex": "Lost in class: $\\binom{25}{3}$ class cards remain; lost outside: $\\binom{26}{3}$ remain."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Weight by the prior",
+          "bodyLatex": "$P = \\dfrac{26\\cdot\\binom{25}{3}}{26\\cdot\\binom{25}{3} + 26\\cdot\\binom{26}{3}} = \\frac{23}{49}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: posterior = 59800/127400 = 23/49."
+      }
+    },
+    "unlim-M11-q153": {
+      "conceptSummary": "Binomial PMF: P(X = r) = C(n, r) p^r (1-p)^(n-r).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Binomial coefficient",
+          "bodyLatex": "$\\binom{4}{1} = 4$ ways to choose the successful trials."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Weight each arrangement",
+          "bodyLatex": "Each has probability $\\left(\\dfrac{2}{4}\\right)^{1}\\left(\\dfrac{2}{4}\\right)^{3}$, so $P = \\frac{1}{4}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: C(4,1) p^r q^(n-r) = 1/4."
+      }
+    },
+    "unlim-M11-q154": {
+      "conceptSummary": "Binomial PMF: P(X = r) = C(n, r) p^r (1-p)^(n-r).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Binomial coefficient",
+          "bodyLatex": "$\\binom{5}{1} = 5$ ways to choose the successful trials."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Weight each arrangement",
+          "bodyLatex": "Each has probability $\\left(\\dfrac{1}{4}\\right)^{1}\\left(\\dfrac{3}{4}\\right)^{4}$, so $P = \\frac{405}{1024}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: C(5,1) p^r q^(n-r) = 405/1024."
+      }
+    },
+    "unlim-M11-q155": {
+      "conceptSummary": "Binomial PMF: P(X = r) = C(n, r) p^r (1-p)^(n-r).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Binomial coefficient",
+          "bodyLatex": "$\\binom{6}{5} = 6$ ways to choose the successful trials."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Weight each arrangement",
+          "bodyLatex": "Each has probability $\\left(\\dfrac{3}{8}\\right)^{5}\\left(\\dfrac{5}{8}\\right)^{1}$, so $P = \\frac{3645}{131072}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: C(6,5) p^r q^(n-r) = 3645/131072."
+      }
+    },
+    "unlim-M11-q156": {
+      "conceptSummary": "Binomial PMF: P(X = r) = C(n, r) p^r (1-p)^(n-r).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Binomial coefficient",
+          "bodyLatex": "$\\binom{8}{6} = 28$ ways to choose the successful trials."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Weight each arrangement",
+          "bodyLatex": "Each has probability $\\left(\\dfrac{1}{6}\\right)^{6}\\left(\\dfrac{5}{6}\\right)^{2}$, so $P = \\frac{175}{419904}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: C(8,6) p^r q^(n-r) = 175/419904."
+      }
+    },
+    "unlim-M11-q157": {
+      "conceptSummary": "Binomial tail: sum the PMF over i = k, k+1, ..., n.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Write the tail sum",
+          "bodyLatex": "$P(X \\ge 3) = \\sum_{i=3}^{5} \\binom{5}{i}\\left(\\dfrac{1}{6}\\right)^{i}\\left(\\dfrac{5}{6}\\right)^{n - i}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate",
+          "bodyLatex": "Adding the terms for $i = 3, \\ldots, 5$ gives $P = \\frac{23}{648}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: binomial tail k=3, n=5 = 23/648."
+      }
+    },
+    "unlim-M11-q158": {
+      "conceptSummary": "Binomial tail: sum the PMF over i = k, k+1, ..., n.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Write the tail sum",
+          "bodyLatex": "$P(X \\ge 7) = \\sum_{i=7}^{8} \\binom{8}{i}\\left(\\dfrac{2}{10}\\right)^{i}\\left(\\dfrac{8}{10}\\right)^{n - i}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate",
+          "bodyLatex": "Adding the terms for $i = 7, \\ldots, 8$ gives $P = \\frac{33}{390625}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: binomial tail k=7, n=8 = 33/390625."
+      }
+    },
+    "unlim-M11-q159": {
+      "conceptSummary": "Binomial tail: sum the PMF over i = k, k+1, ..., n.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Write the tail sum",
+          "bodyLatex": "$P(X \\ge 5) = \\sum_{i=5}^{6} \\binom{6}{i}\\left(\\dfrac{1}{5}\\right)^{i}\\left(\\dfrac{4}{5}\\right)^{n - i}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate",
+          "bodyLatex": "Adding the terms for $i = 5, \\ldots, 6$ gives $P = \\frac{1}{625}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: binomial tail k=5, n=6 = 1/625."
+      }
+    },
+    "unlim-M11-q160": {
+      "conceptSummary": "Binomial tail: sum the PMF over i = k, k+1, ..., n.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Write the tail sum",
+          "bodyLatex": "$P(X \\ge 4) = \\sum_{i=4}^{6} \\binom{6}{i}\\left(\\dfrac{1}{10}\\right)^{i}\\left(\\dfrac{9}{10}\\right)^{n - i}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate",
+          "bodyLatex": "Adding the terms for $i = 4, \\ldots, 6$ gives $P = \\frac{127}{100000}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: binomial tail k=4, n=6 = 127/100000."
+      }
+    },
+    "unlim-M11-q161": {
+      "conceptSummary": "For a binomial law, sigma^2 = n p (1-p) and mu = n p, so mu = sigma^2 / (1 - p).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Relate the moments",
+          "bodyLatex": "$\\mu = np$ and $\\sigma^2 = np(1-p)$, hence $\\mu = \\dfrac{\\sigma^2}{1-p}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Substitute",
+          "bodyLatex": "$\\mu = \\dfrac{5}{1 - \\dfrac{1}{2}} = 10$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: mu = v/(1-p) = 10."
+      }
+    },
+    "unlim-M11-q162": {
+      "conceptSummary": "For a binomial law, sigma^2 = n p (1-p) and mu = n p, so mu = sigma^2 / (1 - p).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Relate the moments",
+          "bodyLatex": "$\\mu = np$ and $\\sigma^2 = np(1-p)$, hence $\\mu = \\dfrac{\\sigma^2}{1-p}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Substitute",
+          "bodyLatex": "$\\mu = \\dfrac{4}{1 - \\dfrac{1}{2}} = 8$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: mu = v/(1-p) = 8."
+      }
+    },
+    "unlim-M11-q163": {
+      "conceptSummary": "For a binomial law, sigma^2 = n p (1-p) and mu = n p, so mu = sigma^2 / (1 - p).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Relate the moments",
+          "bodyLatex": "$\\mu = np$ and $\\sigma^2 = np(1-p)$, hence $\\mu = \\dfrac{\\sigma^2}{1-p}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Substitute",
+          "bodyLatex": "$\\mu = \\dfrac{1}{1 - \\dfrac{1}{2}} = 2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: mu = v/(1-p) = 2."
+      }
+    },
+    "unlim-M11-q164": {
+      "conceptSummary": "For a binomial law, sigma^2 = n p (1-p) and mu = n p, so mu = sigma^2 / (1 - p).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Relate the moments",
+          "bodyLatex": "$\\mu = np$ and $\\sigma^2 = np(1-p)$, hence $\\mu = \\dfrac{\\sigma^2}{1-p}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Substitute",
+          "bodyLatex": "$\\mu = \\dfrac{9}{1 - \\dfrac{1}{2}} = 18$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: mu = v/(1-p) = 18."
+      }
+    },
+    "unlim-M11-q165": {
+      "conceptSummary": "Independence: P(qualify) = p1 times the probability of at least two successes among p2, p3, p4 (three doubles plus the triple).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "At least two of three",
+          "bodyLatex": "$P(\\ge 2 \\text{ of } p_2,p_3,p_4) = p_2p_3 + p_2p_4 + p_3p_4 - 2p_2p_3p_4 = \\frac{16}{21}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Multiply by the mandatory pass",
+          "bodyLatex": "$P(\\text{qualify}) = \\frac{5}{8}\\cdot\\frac{16}{21} = \\frac{10}{21}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: p1*(sums - 2 triple) = 10/21."
+      }
+    },
+    "unlim-M11-q166": {
+      "conceptSummary": "Independence: P(qualify) = p1 times the probability of at least two successes among p2, p3, p4 (three doubles plus the triple).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "At least two of three",
+          "bodyLatex": "$P(\\ge 2 \\text{ of } p_2,p_3,p_4) = p_2p_3 + p_2p_4 + p_3p_4 - 2p_2p_3p_4 = \\frac{65}{72}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Multiply by the mandatory pass",
+          "bodyLatex": "$P(\\text{qualify}) = \\frac{4}{5}\\cdot\\frac{65}{72} = \\frac{13}{18}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: p1*(sums - 2 triple) = 13/18."
+      }
+    },
+    "unlim-M11-q167": {
+      "conceptSummary": "Independence: P(qualify) = p1 times the probability of at least two successes among p2, p3, p4 (three doubles plus the triple).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "At least two of three",
+          "bodyLatex": "$P(\\ge 2 \\text{ of } p_2,p_3,p_4) = p_2p_3 + p_2p_4 + p_3p_4 - 2p_2p_3p_4 = \\frac{389}{560}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Multiply by the mandatory pass",
+          "bodyLatex": "$P(\\text{qualify}) = \\frac{4}{5}\\cdot\\frac{389}{560} = \\frac{389}{700}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: p1*(sums - 2 triple) = 389/700."
+      }
+    },
+    "unlim-M11-q168": {
+      "conceptSummary": "Independence: P(qualify) = p1 times the probability of at least two successes among p2, p3, p4 (three doubles plus the triple).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "At least two of three",
+          "bodyLatex": "$P(\\ge 2 \\text{ of } p_2,p_3,p_4) = p_2p_3 + p_2p_4 + p_3p_4 - 2p_2p_3p_4 = \\frac{87}{112}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Multiply by the mandatory pass",
+          "bodyLatex": "$P(\\text{qualify}) = \\frac{2}{3}\\cdot\\frac{87}{112} = \\frac{29}{56}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: p1*(sums - 2 triple) = 29/56."
+      }
+    },
+    "unlim-M11-q169": {
+      "conceptSummary": "Player 1 wins on turn 1, k+1, 2k+1, ...; the win probabilities form a geometric series with ratio (1-p)^k.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Series of opportunities",
+          "bodyLatex": "$P = p + p(1-p)^4 + p(1-p)^{2k} + \\ldots$ with common ratio $(1-p)^4 = \\frac{256}{625}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Sum the series",
+          "bodyLatex": "$P = \\dfrac{p}{1 - (1-p)^4} = \\frac{125}{369}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: p/(1-(1-p)^k) = 125/369."
+      }
+    },
+    "unlim-M11-q170": {
+      "conceptSummary": "Player 1 wins on turn 1, k+1, 2k+1, ...; the win probabilities form a geometric series with ratio (1-p)^k.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Series of opportunities",
+          "bodyLatex": "$P = p + p(1-p)^5 + p(1-p)^{2k} + \\ldots$ with common ratio $(1-p)^5 = \\frac{243}{3125}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Sum the series",
+          "bodyLatex": "$P = \\dfrac{p}{1 - (1-p)^5} = \\frac{625}{1441}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: p/(1-(1-p)^k) = 625/1441."
+      }
+    },
+    "unlim-M11-q171": {
+      "conceptSummary": "Player 1 wins on turn 1, k+1, 2k+1, ...; the win probabilities form a geometric series with ratio (1-p)^k.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Series of opportunities",
+          "bodyLatex": "$P = p + p(1-p)^4 + p(1-p)^{2k} + \\ldots$ with common ratio $(1-p)^4 = \\frac{81}{256}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Sum the series",
+          "bodyLatex": "$P = \\dfrac{p}{1 - (1-p)^4} = \\frac{64}{175}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: p/(1-(1-p)^k) = 64/175."
+      }
+    },
+    "unlim-M11-q172": {
+      "conceptSummary": "Player 1 wins on turn 1, k+1, 2k+1, ...; the win probabilities form a geometric series with ratio (1-p)^k.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Series of opportunities",
+          "bodyLatex": "$P = p + p(1-p)^4 + p(1-p)^{2k} + \\ldots$ with common ratio $(1-p)^4 = \\frac{1}{16}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Sum the series",
+          "bodyLatex": "$P = \\dfrac{p}{1 - (1-p)^4} = \\frac{8}{15}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: p/(1-(1-p)^k) = 8/15."
+      }
+    },
+    "unlim-M11-q173": {
+      "conceptSummary": "A wins on his first throw, or after both miss one round: P = p / (1 - (1-p)(1-q)).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Per-throw chances",
+          "bodyLatex": "$p = \\dfrac{1}{36}$ for A's total $12$, $q = \\dfrac{6}{36}$ for B's total $7$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Geometric rounds",
+          "bodyLatex": "$P(A) = p + p(1-p)(1-q) + [p(1-p)(1-q)]^2 + \\ldots = \\dfrac{p}{1 - (1-p)(1-q)} = \\frac{6}{41}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: p/(1-(1-p)(1-q)) = 6/41."
+      }
+    },
+    "unlim-M11-q174": {
+      "conceptSummary": "A wins on his first throw, or after both miss one round: P = p / (1 - (1-p)(1-q)).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Per-throw chances",
+          "bodyLatex": "$p = \\dfrac{2}{36}$ for A's total $3$, $q = \\dfrac{1}{36}$ for B's total $12$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Geometric rounds",
+          "bodyLatex": "$P(A) = p + p(1-p)(1-q) + [p(1-p)(1-q)]^2 + \\ldots = \\dfrac{p}{1 - (1-p)(1-q)} = \\frac{36}{53}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: p/(1-(1-p)(1-q)) = 36/53."
+      }
+    },
+    "unlim-M11-q175": {
+      "conceptSummary": "A wins on his first throw, or after both miss one round: P = p / (1 - (1-p)(1-q)).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Per-throw chances",
+          "bodyLatex": "$p = \\dfrac{2}{36}$ for A's total $3$, $q = \\dfrac{3}{36}$ for B's total $10$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Geometric rounds",
+          "bodyLatex": "$P(A) = p + p(1-p)(1-q) + [p(1-p)(1-q)]^2 + \\ldots = \\dfrac{p}{1 - (1-p)(1-q)} = \\frac{12}{29}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: p/(1-(1-p)(1-q)) = 12/29."
+      }
+    },
+    "unlim-M11-q176": {
+      "conceptSummary": "A wins on his first throw, or after both miss one round: P = p / (1 - (1-p)(1-q)).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Per-throw chances",
+          "bodyLatex": "$p = \\dfrac{4}{36}$ for A's total $5$, $q = \\dfrac{2}{36}$ for B's total $3$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Geometric rounds",
+          "bodyLatex": "$P(A) = p + p(1-p)(1-q) + [p(1-p)(1-q)]^2 + \\ldots = \\dfrac{p}{1 - (1-p)(1-q)} = \\frac{9}{13}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: p/(1-(1-p)(1-q)) = 9/13."
+      }
+    },
+    "unlim-M11-q177": {
+      "conceptSummary": "The first success on trial 2j needs j-1 failures, a success, then a failure: sum the geometric series in q^2.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Series",
+          "bodyLatex": "$P = qp + q^3p + q^5p + \\ldots = \\dfrac{qp}{1 - q^2}$ where $q = \\frac{7}{10}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Simplify",
+          "bodyLatex": "$1 - q^2 = (1-q)(1+q) = p(1+q)$, so $P = \\dfrac{q}{1 + q} = \\frac{7}{17}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: q/(1+q) = 7/17."
+      }
+    },
+    "unlim-M11-q178": {
+      "conceptSummary": "The first success on trial 2j needs j-1 failures, a success, then a failure: sum the geometric series in q^2.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Series",
+          "bodyLatex": "$P = qp + q^3p + q^5p + \\ldots = \\dfrac{qp}{1 - q^2}$ where $q = \\frac{3}{5}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Simplify",
+          "bodyLatex": "$1 - q^2 = (1-q)(1+q) = p(1+q)$, so $P = \\dfrac{q}{1 + q} = \\frac{3}{8}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: q/(1+q) = 3/8."
+      }
+    },
+    "unlim-M11-q179": {
+      "conceptSummary": "The first success on trial 2j needs j-1 failures, a success, then a failure: sum the geometric series in q^2.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Series",
+          "bodyLatex": "$P = qp + q^3p + q^5p + \\ldots = \\dfrac{qp}{1 - q^2}$ where $q = \\frac{4}{5}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Simplify",
+          "bodyLatex": "$1 - q^2 = (1-q)(1+q) = p(1+q)$, so $P = \\dfrac{q}{1 + q} = \\frac{4}{9}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: q/(1+q) = 4/9."
+      }
+    },
+    "unlim-M11-q180": {
+      "conceptSummary": "The first success on trial 2j needs j-1 failures, a success, then a failure: sum the geometric series in q^2.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Series",
+          "bodyLatex": "$P = qp + q^3p + q^5p + \\ldots = \\dfrac{qp}{1 - q^2}$ where $q = \\frac{1}{2}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Simplify",
+          "bodyLatex": "$1 - q^2 = (1-q)(1+q) = p(1+q)$, so $P = \\dfrac{q}{1 + q} = \\frac{1}{3}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: q/(1+q) = 1/3."
+      }
+    },
+    "unlim-M11-q181": {
+      "conceptSummary": "Geometric memorylessness: given X > m, the residual waiting time is still geometric, so P(X >= r | X > m) = q^(r-m-1).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Condition away the first m trials",
+          "bodyLatex": "Past $m$ failures, the process restarts; we need $r - m$ further trials to pass, i.e. at least $r - m - 1 = 2$ more failures."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Survival probability",
+          "bodyLatex": "$P = q^{2} = (\\frac{3}{5})^{2} = \\frac{9}{25}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: q^(r-m-1) = 9/25."
+      }
+    },
+    "unlim-M11-q182": {
+      "conceptSummary": "Geometric memorylessness: given X > m, the residual waiting time is still geometric, so P(X >= r | X > m) = q^(r-m-1).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Condition away the first m trials",
+          "bodyLatex": "Past $m$ failures, the process restarts; we need $r - m$ further trials to pass, i.e. at least $r - m - 1 = 3$ more failures."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Survival probability",
+          "bodyLatex": "$P = q^{3} = (\\frac{9}{10})^{3} = \\frac{729}{1000}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: q^(r-m-1) = 729/1000."
+      }
+    },
+    "unlim-M11-q183": {
+      "conceptSummary": "Geometric memorylessness: given X > m, the residual waiting time is still geometric, so P(X >= r | X > m) = q^(r-m-1).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Condition away the first m trials",
+          "bodyLatex": "Past $m$ failures, the process restarts; we need $r - m$ further trials to pass, i.e. at least $r - m - 1 = 3$ more failures."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Survival probability",
+          "bodyLatex": "$P = q^{3} = (\\frac{1}{4})^{3} = \\frac{1}{64}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: q^(r-m-1) = 1/64."
+      }
+    },
+    "unlim-M11-q184": {
+      "conceptSummary": "Geometric memorylessness: given X > m, the residual waiting time is still geometric, so P(X >= r | X > m) = q^(r-m-1).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Condition away the first m trials",
+          "bodyLatex": "Past $m$ failures, the process restarts; we need $r - m$ further trials to pass, i.e. at least $r - m - 1 = 2$ more failures."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Survival probability",
+          "bodyLatex": "$P = q^{2} = (\\frac{3}{4})^{2} = \\frac{9}{16}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: q^(r-m-1) = 9/16."
+      }
+    },
+    "unlim-M11-q185": {
+      "conceptSummary": "A year has 53 of a weekday only through its extra day(s): probability 1/7 for a non-leap year, 2/7 for a leap year; average over the range.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Split the range",
+          "bodyLatex": "Among the $16$ years from $2005$ to $2020$, $12$ are non-leap and $4$ are leap."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Average the two rates",
+          "bodyLatex": "$P = \\dfrac{12\\cdot 1 + 4\\cdot 2}{7 \\cdot 16} = \\frac{5}{28}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (nl+2L)/(7n) = (12+8)/112 = 5/28."
+      }
+    },
+    "unlim-M11-q186": {
+      "conceptSummary": "A year has 53 of a weekday only through its extra day(s): probability 1/7 for a non-leap year, 2/7 for a leap year; average over the range.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Split the range",
+          "bodyLatex": "Among the $15$ years from $2010$ to $2024$, $11$ are non-leap and $4$ are leap."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Average the two rates",
+          "bodyLatex": "$P = \\dfrac{11\\cdot 1 + 4\\cdot 2}{7 \\cdot 15} = \\frac{19}{105}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (nl+2L)/(7n) = (11+8)/105 = 19/105."
+      }
+    },
+    "unlim-M11-q187": {
+      "conceptSummary": "A year has 53 of a weekday only through its extra day(s): probability 1/7 for a non-leap year, 2/7 for a leap year; average over the range.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Split the range",
+          "bodyLatex": "Among the $1$ years from $2010$ to $2010$, $1$ are non-leap and $0$ are leap."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Average the two rates",
+          "bodyLatex": "$P = \\dfrac{1\\cdot 1 + 0\\cdot 2}{7 \\cdot 1} = \\frac{1}{7}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (nl+2L)/(7n) = (1+0)/7 = 1/7."
+      }
+    },
+    "unlim-M11-q188": {
+      "conceptSummary": "A year has 53 of a weekday only through its extra day(s): probability 1/7 for a non-leap year, 2/7 for a leap year; average over the range.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Split the range",
+          "bodyLatex": "Among the $21$ years from $1995$ to $2015$, $16$ are non-leap and $5$ are leap."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Average the two rates",
+          "bodyLatex": "$P = \\dfrac{16\\cdot 1 + 5\\cdot 2}{7 \\cdot 21} = \\frac{26}{147}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (nl+2L)/(7n) = (16+10)/147 = 26/147."
+      }
+    },
+    "unlim-M11-q189": {
+      "conceptSummary": "Enumerate all s^4 equally likely entry quadruples and count those with ad - bc != 0.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Count invertible matrices",
+          "bodyLatex": "Scanning the $625$ matrices of size $2 \\times 2$ over $\\{0, \\ldots, 4\\}$, $512$ have non-zero determinant."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Divide",
+          "bodyLatex": "$P = \\dfrac{512}{625} = \\frac{512}{625}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: det != 0 count = 512/625 = 512/625."
+      }
+    },
+    "unlim-M11-q190": {
+      "conceptSummary": "Enumerate all s^4 equally likely entry quadruples and count those with ad - bc != 0.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Count invertible matrices",
+          "bodyLatex": "Scanning the $81$ matrices of size $2 \\times 2$ over $\\{0, \\ldots, 2\\}$, $50$ have non-zero determinant."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Divide",
+          "bodyLatex": "$P = \\dfrac{50}{81} = \\frac{50}{81}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: det != 0 count = 50/81 = 50/81."
+      }
+    },
+    "unlim-M11-q191": {
+      "conceptSummary": "Enumerate all s^4 equally likely entry quadruples and count those with ad - bc != 0.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Count invertible matrices",
+          "bodyLatex": "Scanning the $512$ matrices of size $3 \\times 3$ over $\\{0, \\ldots, 1\\}$, $174$ have non-zero determinant."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Divide",
+          "bodyLatex": "$P = \\dfrac{174}{512} = \\frac{87}{256}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: det != 0 count = 174/512 = 87/256."
+      }
+    },
+    "unlim-M11-q192": {
+      "conceptSummary": "Enumerate all s^4 equally likely entry quadruples and count those with ad - bc != 0.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Count invertible matrices",
+          "bodyLatex": "Scanning the $16$ matrices of size $2 \\times 2$ over $\\{0, \\ldots, 1\\}$, $6$ have non-zero determinant."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Divide",
+          "bodyLatex": "$P = \\dfrac{6}{16} = \\frac{3}{8}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: det != 0 count = 6/16 = 3/8."
+      }
+    },
+    "unlim-M11-q193": {
+      "conceptSummary": "Inclusion-exclusion: |C u F| = c + f - b, so n - (c + f - b) students play neither.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Union of the two groups",
+          "bodyLatex": "$|C \\cup F| = 20 + 15 - 5 = 30$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Outside the union",
+          "bodyLatex": "Neither = $50 - 30 = 20$, so $P = \\dfrac{20}{50} = \\frac{2}{5}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: neither = 20; P = 2/5."
+      }
+    },
+    "unlim-M11-q194": {
+      "conceptSummary": "Inclusion-exclusion: |C u F| = c + f - b, so n - (c + f - b) students play neither.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Union of the two groups",
+          "bodyLatex": "$|C \\cup F| = 20 + 12 - 4 = 28$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Outside the union",
+          "bodyLatex": "Neither = $40 - 28 = 12$, so $P = \\dfrac{12}{40} = \\frac{3}{10}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: neither = 12; P = 3/10."
+      }
+    },
+    "unlim-M11-q195": {
+      "conceptSummary": "Inclusion-exclusion: |C u F| = c + f - b, so n - (c + f - b) students play neither.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Union of the two groups",
+          "bodyLatex": "$|C \\cup F| = 20 + 10 - 5 = 25$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Outside the union",
+          "bodyLatex": "Neither = $40 - 25 = 15$, so $P = \\dfrac{15}{40} = \\frac{3}{8}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: neither = 15; P = 3/8."
+      }
+    },
+    "unlim-M11-q196": {
+      "conceptSummary": "Inclusion-exclusion: |C u F| = c + f - b, so n - (c + f - b) students play neither.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Union of the two groups",
+          "bodyLatex": "$|C \\cup F| = 10 + 12 - 5 = 17$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Outside the union",
+          "bodyLatex": "Neither = $30 - 17 = 13$, so $P = \\dfrac{13}{30} = \\frac{13}{30}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: neither = 13; P = 13/30."
+      }
+    },
+    "unlim-M11-q197": {
+      "conceptSummary": "Injective functions: choose ordered distinct images m(m-1)...(m-n+1) out of all m^n functions.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Count injections",
+          "bodyLatex": "$m(m-1)\\ldots(m-n+1) = P(6, 4) = 360$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Divide by all functions",
+          "bodyLatex": "Total functions $= 6^{4} = 1296$, so $P = \\dfrac{360}{1296} = \\frac{5}{18}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: P(6,4)/6^4 = 5/18."
+      }
+    },
+    "unlim-M11-q198": {
+      "conceptSummary": "Injective functions: choose ordered distinct images m(m-1)...(m-n+1) out of all m^n functions.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Count injections",
+          "bodyLatex": "$m(m-1)\\ldots(m-n+1) = P(7, 2) = 42$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Divide by all functions",
+          "bodyLatex": "Total functions $= 7^{2} = 49$, so $P = \\dfrac{42}{49} = \\frac{6}{7}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: P(7,2)/7^2 = 6/7."
+      }
+    },
+    "unlim-M11-q199": {
+      "conceptSummary": "Injective functions: choose ordered distinct images m(m-1)...(m-n+1) out of all m^n functions.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Count injections",
+          "bodyLatex": "$m(m-1)\\ldots(m-n+1) = P(5, 2) = 20$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Divide by all functions",
+          "bodyLatex": "Total functions $= 5^{2} = 25$, so $P = \\dfrac{20}{25} = \\frac{4}{5}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: P(5,2)/5^2 = 4/5."
+      }
+    },
+    "unlim-M11-q200": {
+      "conceptSummary": "Injective functions: choose ordered distinct images m(m-1)...(m-n+1) out of all m^n functions.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Count injections",
+          "bodyLatex": "$m(m-1)\\ldots(m-n+1) = P(5, 3) = 60$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Divide by all functions",
+          "bodyLatex": "Total functions $= 5^{3} = 125$, so $P = \\dfrac{60}{125} = \\frac{12}{25}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: P(5,3)/5^3 = 12/25."
+      }
+    },
+    "unlim-M11-q201": {
+      "conceptSummary": "Derangement: inclusion-exclusion over the n! permutations gives !n fixed-point-free permutations.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Inclusion-exclusion count",
+          "bodyLatex": "$!n = \\sum_{j=0}^{5} (-1)^{j}\\binom{5}{j}(5-j)! = 44$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Ratio",
+          "bodyLatex": "$P = \\dfrac{44}{120} = \\frac{11}{30}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: !5 = 44; P = 11/30."
+      }
+    },
+    "unlim-M11-q202": {
+      "conceptSummary": "Derangement: inclusion-exclusion over the n! permutations gives !n fixed-point-free permutations.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Inclusion-exclusion count",
+          "bodyLatex": "$!n = \\sum_{j=0}^{8} (-1)^{j}\\binom{8}{j}(8-j)! = 14833$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Ratio",
+          "bodyLatex": "$P = \\dfrac{14833}{40320} = \\frac{2119}{5760}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: !8 = 14833; P = 2119/5760."
+      }
+    },
+    "unlim-M11-q203": {
+      "conceptSummary": "Derangement: inclusion-exclusion over the n! permutations gives !n fixed-point-free permutations.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Inclusion-exclusion count",
+          "bodyLatex": "$!n = \\sum_{j=0}^{7} (-1)^{j}\\binom{7}{j}(7-j)! = 1854$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Ratio",
+          "bodyLatex": "$P = \\dfrac{1854}{5040} = \\frac{103}{280}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: !7 = 1854; P = 103/280."
+      }
+    },
+    "unlim-M11-q204": {
+      "conceptSummary": "Derangement: inclusion-exclusion over the n! permutations gives !n fixed-point-free permutations.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Inclusion-exclusion count",
+          "bodyLatex": "$!n = \\sum_{j=0}^{9} (-1)^{j}\\binom{9}{j}(9-j)! = 133496$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Ratio",
+          "bodyLatex": "$P = \\dfrac{133496}{362880} = \\frac{16687}{45360}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: !9 = 133496; P = 16687/45360."
+      }
+    },
+    "unlim-M11-q205": {
+      "conceptSummary": "Fix the minimum at r: r must be in, 1..r-1 must be out, the n-r larger elements are free.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Favourable subsets",
+          "bodyLatex": "Choices: $1$ way for $1..5$, $r$ in, $2^{2} = 4$ free above $r$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Divide by non-empty total",
+          "bodyLatex": "$P = \\dfrac{4}{2^{8} - 1} = \\frac{4}{255}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 2^(n-r)/(2^n-1) = 4/255 = 4/255."
+      }
+    },
+    "unlim-M11-q206": {
+      "conceptSummary": "Fix the minimum at r: r must be in, 1..r-1 must be out, the n-r larger elements are free.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Favourable subsets",
+          "bodyLatex": "Choices: $1$ way for $1..4$, $r$ in, $2^{3} = 8$ free above $r$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Divide by non-empty total",
+          "bodyLatex": "$P = \\dfrac{8}{2^{8} - 1} = \\frac{8}{255}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 2^(n-r)/(2^n-1) = 8/255 = 8/255."
+      }
+    },
+    "unlim-M11-q207": {
+      "conceptSummary": "Fix the minimum at r: r must be in, 1..r-1 must be out, the n-r larger elements are free.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Favourable subsets",
+          "bodyLatex": "Choices: $1$ way for $1..7$, $r$ in, $2^{0} = 1$ free above $r$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Divide by non-empty total",
+          "bodyLatex": "$P = \\dfrac{1}{2^{8} - 1} = \\frac{1}{255}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 2^(n-r)/(2^n-1) = 1/255 = 1/255."
+      }
+    },
+    "unlim-M11-q208": {
+      "conceptSummary": "Fix the minimum at r: r must be in, 1..r-1 must be out, the n-r larger elements are free.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Favourable subsets",
+          "bodyLatex": "Choices: $1$ way for $1..2$, $r$ in, $2^{3} = 8$ free above $r$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Divide by non-empty total",
+          "bodyLatex": "$P = \\dfrac{8}{2^{6} - 1} = \\frac{8}{63}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 2^(n-r)/(2^n-1) = 8/63 = 8/63."
+      }
+    },
+    "unlim-M11-q209": {
+      "conceptSummary": "Element-wise: each element avoids A n B with probability 1 - (1/2)(1/2) = 3/4, and the elements are independent.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "One element's fate",
+          "bodyLatex": "$P(e \\notin A \\cap B) = 1 - \\dfrac{1}{2}\\cdot\\dfrac{1}{2} = \\dfrac{3}{4}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Raise to the n-th power",
+          "bodyLatex": "All $5$ elements independent: $P = \\left(\\dfrac{3}{4}\\right)^{5} = \\frac{243}{1024}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (3/4)^5 = 243/1024."
+      }
+    },
+    "unlim-M11-q210": {
+      "conceptSummary": "Element-wise: each element avoids A n B with probability 1 - (1/2)(1/2) = 3/4, and the elements are independent.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "One element's fate",
+          "bodyLatex": "$P(e \\notin A \\cap B) = 1 - \\dfrac{1}{2}\\cdot\\dfrac{1}{2} = \\dfrac{3}{4}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Raise to the n-th power",
+          "bodyLatex": "All $6$ elements independent: $P = \\left(\\dfrac{3}{4}\\right)^{6} = \\frac{729}{4096}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (3/4)^6 = 729/4096."
+      }
+    },
+    "unlim-M11-q211": {
+      "conceptSummary": "Element-wise: each element avoids A n B with probability 1 - (1/2)(1/2) = 3/4, and the elements are independent.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "One element's fate",
+          "bodyLatex": "$P(e \\notin A \\cap B) = 1 - \\dfrac{1}{2}\\cdot\\dfrac{1}{2} = \\dfrac{3}{4}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Raise to the n-th power",
+          "bodyLatex": "All $3$ elements independent: $P = \\left(\\dfrac{3}{4}\\right)^{3} = \\frac{27}{64}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (3/4)^3 = 27/64."
+      }
+    },
+    "unlim-M11-q212": {
+      "conceptSummary": "Element-wise: each element avoids A n B with probability 1 - (1/2)(1/2) = 3/4, and the elements are independent.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "One element's fate",
+          "bodyLatex": "$P(e \\notin A \\cap B) = 1 - \\dfrac{1}{2}\\cdot\\dfrac{1}{2} = \\dfrac{3}{4}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Raise to the n-th power",
+          "bodyLatex": "All $2$ elements independent: $P = \\left(\\dfrac{3}{4}\\right)^{2} = \\frac{9}{16}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (3/4)^2 = 9/16."
+      }
+    },
+    "unlim-M11-q213": {
+      "conceptSummary": "Classical count: scan every ordered 4-tuple of distinct digits 1-9 and keep those whose value is divisible by k.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Sample space",
+          "bodyLatex": "$9 \\cdot 8 \\cdot 7 \\cdot 6 = 3024$ equally likely numbers."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Count the multiples",
+          "bodyLatex": "Scanning all $3024$ values, $336$ are divisible by $8$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Ratio",
+          "bodyLatex": "$P = \\dfrac{336}{3024} = \\frac{1}{9}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: multiples of 8 = 336/3024 = 1/9."
+      }
+    },
+    "unlim-M11-q214": {
+      "conceptSummary": "Classical count: scan every ordered 4-tuple of distinct digits 1-9 and keep those whose value is divisible by k.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Sample space",
+          "bodyLatex": "$9 \\cdot 8 \\cdot 7 \\cdot 6 = 3024$ equally likely numbers."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Count the multiples",
+          "bodyLatex": "Scanning all $3024$ values, $427$ are divisible by $7$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Ratio",
+          "bodyLatex": "$P = \\dfrac{427}{3024} = \\frac{61}{432}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: multiples of 7 = 427/3024 = 61/432."
+      }
+    },
+    "unlim-M11-q215": {
+      "conceptSummary": "Classical count: scan every ordered 4-tuple of distinct digits 1-9 and keep those whose value is divisible by k.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Sample space",
+          "bodyLatex": "$9 \\cdot 8 \\cdot 7 \\cdot 6 = 3024$ equally likely numbers."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Count the multiples",
+          "bodyLatex": "Scanning all $3024$ values, $336$ are divisible by $5$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Ratio",
+          "bodyLatex": "$P = \\dfrac{336}{3024} = \\frac{1}{9}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: multiples of 5 = 336/3024 = 1/9."
+      }
+    },
+    "unlim-M11-q216": {
+      "conceptSummary": "Classical count: scan every ordered 4-tuple of distinct digits 1-9 and keep those whose value is divisible by k.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Sample space",
+          "bodyLatex": "$9 \\cdot 8 \\cdot 7 \\cdot 6 = 3024$ equally likely numbers."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Count the multiples",
+          "bodyLatex": "Scanning all $3024$ values, $1344$ are divisible by $2$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Ratio",
+          "bodyLatex": "$P = \\dfrac{1344}{3024} = \\frac{4}{9}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: multiples of 2 = 1344/3024 = 4/9."
+      }
+    },
+    "unlim-M11-q217": {
+      "conceptSummary": "Classical count over the 100 equally likely ordered digit pairs.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Scan the pairs",
+          "bodyLatex": "Of the $100$ pairs $(a, b)$, $9$ have $ab \\equiv 5 \\pmod{10}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Ratio",
+          "bodyLatex": "$P = \\dfrac{9}{100} = \\frac{9}{100}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: unit-digit count = 9/100 = 9/100."
+      }
+    },
+    "unlim-M11-q218": {
+      "conceptSummary": "Classical count over the 100 equally likely ordered digit pairs.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Scan the pairs",
+          "bodyLatex": "Of the $100$ pairs $(a, b)$, $12$ have $ab \\equiv 4 \\pmod{10}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Ratio",
+          "bodyLatex": "$P = \\dfrac{12}{100} = \\frac{3}{25}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: unit-digit count = 12/100 = 3/25."
+      }
+    },
+    "unlim-M11-q219": {
+      "conceptSummary": "Classical count over the 100 equally likely ordered digit pairs.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Scan the pairs",
+          "bodyLatex": "Of the $100$ pairs $(a, b)$, $12$ have $ab \\equiv 8 \\pmod{10}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Ratio",
+          "bodyLatex": "$P = \\dfrac{12}{100} = \\frac{3}{25}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: unit-digit count = 12/100 = 3/25."
+      }
+    },
+    "unlim-M11-q220": {
+      "conceptSummary": "Classical count over the 100 equally likely ordered digit pairs.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Scan the pairs",
+          "bodyLatex": "Of the $100$ pairs $(a, b)$, $27$ have $ab \\equiv 0 \\pmod{10}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Ratio",
+          "bodyLatex": "$P = \\dfrac{27}{100} = \\frac{27}{100}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: unit-digit count = 27/100 = 27/100."
+      }
+    },
+    "unlim-M11-q221": {
+      "conceptSummary": "Independence multiplies: P(none) = (1-p)^n for n independent events.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Failure probability",
+          "bodyLatex": "Each event fails with probability $1 - \\dfrac{2}{5} = \\dfrac{3}{5}$, i.e. $\\frac{3}{5}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Multiply n times",
+          "bodyLatex": "$P = \\left(\\dfrac{3}{5}\\right)^{4} = \\frac{81}{625}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (1-p)^4 = 81/625."
+      }
+    },
+    "unlim-M11-q222": {
+      "conceptSummary": "Independence multiplies: P(none) = (1-p)^n for n independent events.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Failure probability",
+          "bodyLatex": "Each event fails with probability $1 - \\dfrac{3}{8} = \\dfrac{5}{8}$, i.e. $\\frac{5}{8}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Multiply n times",
+          "bodyLatex": "$P = \\left(\\dfrac{5}{8}\\right)^{5} = \\frac{3125}{32768}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (1-p)^5 = 3125/32768."
+      }
+    },
+    "unlim-M11-q223": {
+      "conceptSummary": "Independence multiplies: P(none) = (1-p)^n for n independent events.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Failure probability",
+          "bodyLatex": "Each event fails with probability $1 - \\dfrac{3}{5} = \\dfrac{2}{5}$, i.e. $\\frac{2}{5}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Multiply n times",
+          "bodyLatex": "$P = \\left(\\dfrac{2}{5}\\right)^{5} = \\frac{32}{3125}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (1-p)^5 = 32/3125."
+      }
+    },
+    "unlim-M11-q224": {
+      "conceptSummary": "Independence multiplies: P(none) = (1-p)^n for n independent events.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Failure probability",
+          "bodyLatex": "Each event fails with probability $1 - \\dfrac{1}{4} = \\dfrac{3}{4}$, i.e. $\\frac{3}{4}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Multiply n times",
+          "bodyLatex": "$P = \\left(\\dfrac{3}{4}\\right)^{4} = \\frac{81}{256}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: (1-p)^4 = 81/256."
+      }
+    },
+    "unlim-M11-q225": {
+      "conceptSummary": "A 2x2 linear system has a unique solution iff its determinant is non-zero; count the N in 1..M with det != 0.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Determinant in N",
+          "bodyLatex": "$\\det = N(N-5) - 2\\cdot(-3) = N^{2} - 5N + 6 = (N-2)(N-3)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Count the good N",
+          "bodyLatex": "$\\det = 0$ only at $N = 2, 3$, both inside $1..20$, so $18$ of the $20$ values work."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Ratio",
+          "bodyLatex": "$P = \\dfrac{18}{20} = \\frac{9}{10}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: det = (N-2)(N-3); count = 18/20 = 9/10."
+      }
+    },
+    "unlim-M11-q226": {
+      "conceptSummary": "A 2x2 linear system has a unique solution iff its determinant is non-zero; count the N in 1..M with det != 0.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Determinant in N",
+          "bodyLatex": "$\\det = N(N-5) - 2\\cdot(-3) = N^{2} - 5N + 6 = (N-2)(N-3)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Count the good N",
+          "bodyLatex": "$\\det = 0$ only at $N = 2, 3$, both inside $1..12$, so $10$ of the $12$ values work."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Ratio",
+          "bodyLatex": "$P = \\dfrac{10}{12} = \\frac{5}{6}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: det = (N-2)(N-3); count = 10/12 = 5/6."
+      }
+    },
+    "unlim-M11-q227": {
+      "conceptSummary": "A 2x2 linear system has a unique solution iff its determinant is non-zero; count the N in 1..M with det != 0.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Determinant in N",
+          "bodyLatex": "$\\det = N(N-5) - 2\\cdot(-3) = N^{2} - 5N + 6 = (N-2)(N-3)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Count the good N",
+          "bodyLatex": "$\\det = 0$ only at $N = 2, 3$, both inside $1..8$, so $6$ of the $8$ values work."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Ratio",
+          "bodyLatex": "$P = \\dfrac{6}{8} = \\frac{3}{4}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: det = (N-2)(N-3); count = 6/8 = 3/4."
+      }
+    },
+    "unlim-M11-q228": {
+      "conceptSummary": "A 2x2 linear system has a unique solution iff its determinant is non-zero; count the N in 1..M with det != 0.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Determinant in N",
+          "bodyLatex": "$\\det = N(N-5) - 2\\cdot(-3) = N^{2} - 5N + 6 = (N-2)(N-3)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Count the good N",
+          "bodyLatex": "$\\det = 0$ only at $N = 2, 3$, both inside $1..10$, so $8$ of the $10$ values work."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Ratio",
+          "bodyLatex": "$P = \\dfrac{8}{10} = \\frac{4}{5}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: det = (N-2)(N-3); count = 8/10 = 4/5."
+      }
+    },
+    "unlim-M11-q229": {
+      "conceptSummary": "Total probability over the colour of the first (recoloured) ball; the composition after the return depends on that case.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Case white drawn first",
+          "bodyLatex": "Prob $\\dfrac{4}{7}$, urn then has $3$ white: second white with prob $\\dfrac{3}{7}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Case black drawn first",
+          "bodyLatex": "Prob $\\dfrac{3}{7}$, urn then has $5$ white: second white with prob $\\dfrac{5}{7}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Weight the cases",
+          "bodyLatex": "$P = \\dfrac{4}{7}\\cdot\\dfrac{3}{7} + \\dfrac{3}{7}\\cdot\\dfrac{5}{7} = \\frac{27}{49}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: [w(w-1)+b(w+1)]/n^2 = 27/49."
+      }
+    },
+    "unlim-M11-q230": {
+      "conceptSummary": "Total probability over the colour of the first (recoloured) ball; the composition after the return depends on that case.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Case white drawn first",
+          "bodyLatex": "Prob $\\dfrac{2}{3}$, urn then has $1$ white: second white with prob $\\dfrac{1}{3}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Case black drawn first",
+          "bodyLatex": "Prob $\\dfrac{1}{3}$, urn then has $3$ white: second white with prob $\\dfrac{3}{3}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Weight the cases",
+          "bodyLatex": "$P = \\dfrac{2}{3}\\cdot\\dfrac{1}{3} + \\dfrac{1}{3}\\cdot\\dfrac{3}{3} = \\frac{5}{9}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: [w(w-1)+b(w+1)]/n^2 = 5/9."
+      }
+    },
+    "unlim-M11-q231": {
+      "conceptSummary": "Total probability over the colour of the first (recoloured) ball; the composition after the return depends on that case.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Case white drawn first",
+          "bodyLatex": "Prob $\\dfrac{5}{9}$, urn then has $4$ white: second white with prob $\\dfrac{4}{9}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Case black drawn first",
+          "bodyLatex": "Prob $\\dfrac{4}{9}$, urn then has $6$ white: second white with prob $\\dfrac{6}{9}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Weight the cases",
+          "bodyLatex": "$P = \\dfrac{5}{9}\\cdot\\dfrac{4}{9} + \\dfrac{4}{9}\\cdot\\dfrac{6}{9} = \\frac{44}{81}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: [w(w-1)+b(w+1)]/n^2 = 44/81."
+      }
+    },
+    "unlim-M11-q232": {
+      "conceptSummary": "Total probability over the colour of the first (recoloured) ball; the composition after the return depends on that case.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Case white drawn first",
+          "bodyLatex": "Prob $\\dfrac{4}{9}$, urn then has $3$ white: second white with prob $\\dfrac{3}{9}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Case black drawn first",
+          "bodyLatex": "Prob $\\dfrac{5}{9}$, urn then has $5$ white: second white with prob $\\dfrac{5}{9}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Weight the cases",
+          "bodyLatex": "$P = \\dfrac{4}{9}\\cdot\\dfrac{3}{9} + \\dfrac{5}{9}\\cdot\\dfrac{5}{9} = \\frac{37}{81}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: [w(w-1)+b(w+1)]/n^2 = 37/81."
+      }
+    },
+    "unlim-M11-q233": {
+      "conceptSummary": "Addition theorem without independence: P(A u B) = P(A) + P(B) - P(A n B).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Add the marginals",
+          "bodyLatex": "$P(A) + P(B) = \\dfrac{2}{5} + \\dfrac{1}{5} = \\frac{3}{5}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Subtract the overlap",
+          "bodyLatex": "$P(A \\cup B) = \\frac{3}{5} - \\dfrac{1}{10} = \\frac{1}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: pa+pb-pc = 2/5+1/5-1/10 = 1/2."
+      }
+    },
+    "unlim-M11-q234": {
+      "conceptSummary": "Addition theorem without independence: P(A u B) = P(A) + P(B) - P(A n B).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Add the marginals",
+          "bodyLatex": "$P(A) + P(B) = \\dfrac{3}{10} + \\dfrac{1}{5} = \\frac{1}{2}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Subtract the overlap",
+          "bodyLatex": "$P(A \\cup B) = \\frac{1}{2} - \\dfrac{1}{5} = \\frac{3}{10}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: pa+pb-pc = 3/10+1/5-1/5 = 3/10."
+      }
+    },
+    "unlim-M11-q235": {
+      "conceptSummary": "Addition theorem without independence: P(A u B) = P(A) + P(B) - P(A n B).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Add the marginals",
+          "bodyLatex": "$P(A) + P(B) = \\dfrac{1}{2} + \\dfrac{2}{5} = \\frac{9}{10}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Subtract the overlap",
+          "bodyLatex": "$P(A \\cup B) = \\frac{9}{10} - \\dfrac{1}{5} = \\frac{7}{10}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: pa+pb-pc = 1/2+2/5-1/5 = 7/10."
+      }
+    },
+    "unlim-M11-q236": {
+      "conceptSummary": "Addition theorem without independence: P(A u B) = P(A) + P(B) - P(A n B).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Add the marginals",
+          "bodyLatex": "$P(A) + P(B) = \\dfrac{1}{2} + \\dfrac{1}{5} = \\frac{7}{10}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Subtract the overlap",
+          "bodyLatex": "$P(A \\cup B) = \\frac{7}{10} - \\dfrac{3}{20} = \\frac{11}{20}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: pa+pb-pc = 1/2+1/5-3/20 = 11/20."
+      }
+    },
+    "unlim-M11-q237": {
+      "conceptSummary": "Definition of conditioning: P(A|B) = P(A n B)/P(B).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Identify the givens",
+          "bodyLatex": "By definition $P(A \\mid B) = \\dfrac{P(A \\cap B)}{P(B)}$ with $P(A \\cap B) = \\dfrac{5}{24}$ and $P(B) = \\dfrac{7}{10}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Divide",
+          "bodyLatex": "$P(A \\mid B) = \\dfrac{5}{24} \\big/ \\dfrac{7}{10} = \\frac{25}{84}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: pc/pb = 5/24/7/10 = 25/84."
+      }
+    },
+    "unlim-M11-q238": {
+      "conceptSummary": "Definition of conditioning: P(A|B) = P(A n B)/P(B).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Identify the givens",
+          "bodyLatex": "By definition $P(A \\mid B) = \\dfrac{P(A \\cap B)}{P(B)}$ with $P(A \\cap B) = \\dfrac{11}{15}$ and $P(B) = \\dfrac{4}{5}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Divide",
+          "bodyLatex": "$P(A \\mid B) = \\dfrac{11}{15} \\big/ \\dfrac{4}{5} = \\frac{11}{12}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: pc/pb = 11/15/4/5 = 11/12."
+      }
+    },
+    "unlim-M11-q239": {
+      "conceptSummary": "Definition of conditioning: P(A|B) = P(A n B)/P(B).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Identify the givens",
+          "bodyLatex": "By definition $P(A \\mid B) = \\dfrac{P(A \\cap B)}{P(B)}$ with $P(A \\cap B) = \\dfrac{11}{30}$ and $P(B) = \\dfrac{3}{5}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Divide",
+          "bodyLatex": "$P(A \\mid B) = \\dfrac{11}{30} \\big/ \\dfrac{3}{5} = \\frac{11}{18}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: pc/pb = 11/30/3/5 = 11/18."
+      }
+    },
+    "unlim-M11-q240": {
+      "conceptSummary": "Definition of conditioning: P(A|B) = P(A n B)/P(B).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Identify the givens",
+          "bodyLatex": "By definition $P(A \\mid B) = \\dfrac{P(A \\cap B)}{P(B)}$ with $P(A \\cap B) = \\dfrac{1}{6}$ and $P(B) = \\dfrac{5}{8}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Divide",
+          "bodyLatex": "$P(A \\mid B) = \\dfrac{1}{6} \\big/ \\dfrac{5}{8} = \\frac{4}{15}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: pc/pb = 1/6/5/8 = 4/15."
+      }
+    },
+    "unlim-M11-q241": {
+      "conceptSummary": "For a binomial law sigma^2/mu = q, so p = 1 - q and n = mu/p = mu^2/(mu - sigma^2).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Recover q and p",
+          "bodyLatex": "$q = \\sigma^2/\\mu = \\dfrac{10}{9} \\big/ \\dfrac{5}{3}$, so $p = 1 - q$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve for n",
+          "bodyLatex": "$n = \\mu / p = \\dfrac{\\mu^2}{\\mu - \\sigma^2} = 5$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: mu^2/(mu-sigma^2) = 5 = 5."
+      }
+    },
+    "unlim-M11-q242": {
+      "conceptSummary": "For a binomial law sigma^2/mu = q, so p = 1 - q and n = mu/p = mu^2/(mu - sigma^2).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Recover q and p",
+          "bodyLatex": "$q = \\sigma^2/\\mu = \\dfrac{72}{25} \\big/ \\dfrac{24}{5}$, so $p = 1 - q$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve for n",
+          "bodyLatex": "$n = \\mu / p = \\dfrac{\\mu^2}{\\mu - \\sigma^2} = 12$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: mu^2/(mu-sigma^2) = 12 = 12."
+      }
+    },
+    "unlim-M11-q243": {
+      "conceptSummary": "For a binomial law sigma^2/mu = q, so p = 1 - q and n = mu/p = mu^2/(mu - sigma^2).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Recover q and p",
+          "bodyLatex": "$q = \\sigma^2/\\mu = \\dfrac{9}{8} \\big/ \\dfrac{3}{2}$, so $p = 1 - q$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve for n",
+          "bodyLatex": "$n = \\mu / p = \\dfrac{\\mu^2}{\\mu - \\sigma^2} = 6$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: mu^2/(mu-sigma^2) = 6 = 6."
+      }
+    },
+    "unlim-M11-q244": {
+      "conceptSummary": "For a binomial law sigma^2/mu = q, so p = 1 - q and n = mu/p = mu^2/(mu - sigma^2).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Recover q and p",
+          "bodyLatex": "$q = \\sigma^2/\\mu = \\dfrac{9}{4} \\big/ \\dfrac{3}{1}$, so $p = 1 - q$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Solve for n",
+          "bodyLatex": "$n = \\mu / p = \\dfrac{\\mu^2}{\\mu - \\sigma^2} = 12$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: mu^2/(mu-sigma^2) = 12 = 12."
       }
     }
   }
