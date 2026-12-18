@@ -3660,3 +3660,195 @@ bank **40 → 220 questions** (repo 2,828 → **3,008**; combined matrix pool
     (pre-dates the remediation; zero behavioural impact).
 - **Disposition: APPROVED.** Step 8 is complete; Step 9 marks M11 **DONE
   (exact-four)** in the tracker.
+
+---
+
+## P01 — Units, Dimensions & Measurement (Phys-A) — Step 0 type inventory (2026-12-18)
+
+- **Unit / session:** `P01` on `arena/ad6d271b-jelet` (base `eb70457`, head `1599bc6`;
+  started after M11 closure + PR #33 merge to main `396490b`).
+- **Baseline (script-captured):** 4 legacy templates — `unit_km_to_m`, `unit_g_to_kg`,
+  `unit_speed_ms`, `unit_density` — × 10 = **40 questions**, IDs `unlim-P01-q001`–`q040`
+  (seed families 26000 / 27000 / 28000 / 29000), all Cat-I. Normalization plan (AGENTS
+  §5.6): retain the **first four seeded draws** of each legacy type (seeds `26000, 26100,
+  26200, 26300` · `27000…` · `28000…` · `29000…`), remove surplus `q005`–`q010` per type
+  (never reuse removed IDs); legacy → 4 × 4 = **16**.
+- **Pools (index matrix `00_INDEX_AND_42_UNIT_SYLLABUS_MAP.md`, 2026-11-28):** combined
+  P01 pool **244** = repo `2022–25`: 6 · JELET 2026: 1 · JELET legacy 17–21: 1 ·
+  WBJEE 15–26: 7 · JEE Main 19–26: **229** (Vol2 header: "22 Curated / 229 Total Mapped").
+- **Survey method (corpora re-downloaded this session into `google_drive/`, gitignored,
+  never committed):** JEE Vol2 Physics **P01 section read in full (all 22 curated)**;
+  WBJEE official 2017–24 + 2025–26 + topicwise-300 grepped for `Unit \`P01\`` headers
+  (**7 found = pool**); JELET 2026 Set A + JELET legacy 800 grepped (**2 found = pool**);
+  repo `_data/papers` grepped for `unitId: "P01"` (**6 found = pool**). Total
+  **37 mapped questions read and classified**; the remaining JEE mapped entries are
+  uncurated duplicates of the same type space.
+- **Official scope (`docs/01` Phys-A):** *CGS, MKS, SI units; dimensions & dimensional
+  analysis; measurement errors, accuracy, precision, resolution, significant figures.*
+
+### Tier 1 — PYQ-backed (18 families)
+
+| # | Template (planned) | Structural pattern | Traces (exam · Q) |
+|---|---|---|---|
+| 1 | `dim_params_equation` | find dimensions of parameters inside a given equation (homogeneity) | JEE-2026 001·002 (Bernoulli A,B) · WBJEE-2026 PC Q24 (a,b,c) · repo 2022 Q41 · repo 2023 Q41 · repo 2025 Q41 |
+| 2 | `dim_match` | List-I/List-II matching: quantities ↔ dimensional formulas | JEE-004, JEE-008, JEE-011, JEE-018 (4 JEE shifts) |
+| 3 | `dim_direct` | direct "dimensions of X are …" | WBJEE-SOLVED-021 (2024, pressure) · WBJEE-SOLVED-135 (2020, velocity) |
+| 4 | `dim_same_as` | "dimension of X is same as …" incl. negative variant | WBJEE-SOLVED-124 (2021, impulse) · WBJEE-2025 PC Q7 · JELET-2018 Q71 ("do NOT have identical") |
+| 5 | `dim_alt_base` | dimensional analysis in alternative base systems / in terms of constants | JEE-014 (G via h,L,M,T) · JEE-020 (base units ↔ h,G,c) · repo 2024 Q41 (v,t,F basic → mass) |
+| 6 | `dim_exponent_combo` | given M^a L^b T^c compute a numeric exponent combination | JEE-016 (2a−b+c of ½ε₀E²) |
+| 7 | `unit_of_expression` | SI unit of a composite expression | JEE-003 (εEt) |
+| 8 | `sigfig_sum` | addition/subtraction significant-figure rounding (least decimal places) | JEE-001 |
+| 9 | `sigfig_count` | count significant figures in a measurement | WBJEE-2023 PC Q27 (0.0650 m) |
+| 10 | `error_pct` | percentage error / percentage change propagation | JEE-009 (k from T,m) · JEE-010 (%change → new value) · WBJEE-2025 PC Q12 · JELET-2026 Q59 · repo 2025 Q42 · repo 2022 Q42 (product with ±) |
+| 11 | `error_abs_lc` | absolute error from instrument least counts | JEE-017 (Young's modulus) · JEE-021 (R = V/I) |
+| 12 | `error_relative_readings` | relative error of the mean from repeated readings | JEE-006 (4 length readings) |
+| 13 | `vernier_lc` | vernier least count from n VSD = m MSD | JEE-007 (50 VSD = 48 MSD) |
+| 14 | `vernier_reading` | vernier measured length with zero-error correction | JEE-013 |
+| 15 | `vernier_zero_error` | zero-error sign + magnitude from coincidence | JEE-022 |
+| 16 | `screw_reading` | screw-gauge reading with zero-error correction | JEE-005 (negative ZE) · JEE-015 (positive ZE) |
+| 17 | `screw_lc` | screw-gauge least count from pitch/rotations | JEE-019 (5 rotations = 2.5 mm, 100 div) |
+| 18 | `lc_inference` | infer instrument least count from its reading set | JEE-012 (1.24/1.25/1.23/1.21 mm) |
+
+### Tier 2 — canonical gap-fill (5)
+
+| # | Template (planned) | Justification (unit scope) |
+|---|---|---|
+| 19 | `unit_convert_systems` | **CGS, MKS, SI** cross-system conversion (N↔dyne, J↔erg…); legacy `unit_km_to_m`/`g_to_kg` cover metric *prefixes* only, not cross-base scaling |
+| 20 | `dim_consistency` | dimensional analysis: which equation is dimensionally consistent (canonical; never asked in the 37 observed) |
+| 21 | `sigfig_product` | multiplication/division rule (least significant figures) — canonical complement of `sigfig_sum` |
+| 22 | `base_vs_derived` | CGS/MKS/SI base vs derived units (syllabus "CGS, MKS, SI units") |
+| 23 | `accuracy_precision_scenario` | syllabus words **accuracy, precision, resolution**: scenario-based statement MCQ, key derived from a fixed rule table (M11 `geom_concept` pattern) |
+
+### Tier 3 — excluded: **0 observed**
+
+Every one of the 37 observed PYQs maps to a re-derivable family above, and each
+canonical-scope family has a SPEC path (statement items use rule-table re-derivation,
+not judgment). No P01 type required an exclusion reason under AGENTS §5.7.
+
+### Target (computed)
+
+- New templates: **18 + 5 = 23** → ×4 = **92** new questions.
+- Legacy normalization: 40 → **16** (retain first four seeded draws; surplus removed,
+  IDs never reassigned).
+- **P01 end state: 27 templates / 108 questions** (bank `40 → 108`;
+  repo `3,008 → 3,076`). Exact-4 for all 27; P01 ids are `q001–q004`,
+  `q011–q014`, `q021–q024`, `q031–q034` (legacy, holes never reused) plus
+  new `q041–q132`. (`q244` above is M11's last id, not P01's.)
+
+#### Steps 1–7 — execution record (2026-12-18)
+
+- **Registration (Steps 1–2):** 23 new `BaseGenerator` classes appended in
+  `scripts/generators/units/P01.py` (file now 1,55x lines; 4 legacy + 23 new
+  = 27 classes); `registry.py` import extended + 23 `(Class, template)`
+  entries appended **after** `unit_density` (pure additions, +32 lines —
+  append-only order keeps the four legacy seed windows at 26000/27000/28000/
+  29000); `bank_builder.py`: `PER_TEMPLATE_TPL["<tpl>"] = 4` for all 27 P01
+  templates, `EXACT_FOUR_UNITS` += `P01`, `LEGACY_ID_SLOTS["P01"]` = the four
+  legacy conversion templates.
+- **Difficulty mix (class tags, script census):** new templates easy **10** ·
+  medium **9** · hard **4** (hard: `dim_match`, `dim_alt_base`, `error_abs_lc`,
+  `accuracy_precision_scenario`); legacy adds easy 3 · medium 1 → bank
+  easy 52 · medium 40 · hard 16 (all three declared levels emitted).
+- **Wiring plan executed exactly as Target above:** per-template yield
+  **27 × 4 = 108** (script census: every template exactly 4, no shortfall);
+  new ids `q041–q132` contiguous; `qNumber` 1–108; `maxTwelfths` 1296.
+- **Retention (script-computed):** all **16 retained legacy questions and
+  their solutions byte-identical to `HEAD`** (whole dict minus `qNumber`);
+  retained seed traces `km [26000, 26100, 26200, 26301]`, `g [27000…27300]`,
+  `speed [28000, 28100, 28201, 28300]`, `density [29000…29300]` (two retry
+  draws visible in the traces); surplus legacy ids `q005–010, q015–020,
+  q025–030, q035–040` removed and never reused. Targeted
+  `build_unit("P01")` rebuild only — M06/M07/M09 trailing-newline drift from
+  the full official rebuild was restored to byte-identity; only the P01 bank,
+  its solutions and `manifest.json` changed under `_data/`.
+- **Options / keys:** 0 duplicate option sets (algebraic simplify for numeric
+  templates, `_norm_txt` distinctness for the 9 text-keyed ones), 0
+  float-leaking options (`\d\.\d{3,}`), every question Cat-I with exactly one
+  correct option; all `keyTier = sympy-verified-original`, `status = active`,
+  `sourceType = unlimited-unit`. Answer letters (new 92): A 12 · B 22 ·
+  C 29 · D 29.
+- **Content fixes during the cycle (do not regress):**
+  1. `unit_of_expression` EXPRS slot `E s^{-1} → E t^{-1}` (key `W`): the
+     helper/SPEC symbol tables treat `s` as displacement (L), so the old slot
+     keyed `W` (needs `s` = time) while its own solution printed `N`-dims —
+     the stress sweep caught it at seed 81010; the slot index is preserved, so
+     the four shipped questions are unaffected (byte-stable rebuild proven by
+     the deterministic-rebuild test).
+  2. `sigfig_product` docstring retagged `Tier 1 → Tier 2` to match the Step-0
+     inventory; 13 Tier-1 docstrings gained their verified `JEE Main 2026`
+     / `WBJEE …2024/2020` year traces (all JEE-0xx corpus ids resolve to JEE
+     Main 2026 shifts in the Vol2 corpus).
+  3. `tests/phase17-qa-harness.test.mjs` count assertions `3008 → 3076`
+     (twice) — the reviewer prompt's criterion-10 allowance for bank-tracking
+     totals only; no other test logic touched.
+
+#### Step 5 — gate results (this tree)
+
+| gate | result |
+| --- | --- |
+| `verify_bank.py --all` | **42 files, 3,076 questions, 0 failures** |
+| `render_check.mjs` | **42 files, 3,076 questions, 0 failures** |
+| `calibration_report.py --check` | **PASS — `[ok] … CALIBRATION_REPORT.md is in sync with calibration_report.py output`** (report regenerated for P01 40 → 108, repo 3,008 → 3,076; phase-18 freshness + tamper tests also re-ran `--check` — both green) |
+| `verify_corpus.py` | **400 questions, 109 figures, 42 units — PASSED** |
+| `verify_solutions_sympy.py` | **400 / 400 SymPy-verified — PASSED** |
+| `check_tokens_and_links.mjs` | **PASSED** (0 raw hex, 0 broken links, 0 copyrighted files; 639 files scanned) |
+| `bump_version.mjs --check` | **PASSED** (`2026-11-29-57943ab`, SW `jelet-v3-sw-35`) |
+| `check_practice_matrix.mjs` | **SKIPPED** — `puppeteer-core` not installed in this sandbox (M10/M11 precedent; acknowledged, not a green gate) |
+| `node --test tests/*.test.mjs` | **271 / 271 passed, 0 failed, 0 skipped** (~36 min; includes phase-17 harness on the 3,076-question counts + `unlimited-P01 108 questions ok`, and phase-18 calibration freshness + tamper tests) |
+| `test_p01_exactfour.py` | **10 / 10 passed** (exact-four + ids, retained-16 SHA-256 pins + seed traces, deterministic rebuild == shipped bank/solutions, all-new SPEC re-derivation incl. text computes, option parse/unique, LaTeX hygiene, multiseed stress ≥12 ok across seeds 81000+ for all 23 new classes, solution leak scan, docstring tier tags `(18, 5)` with verified years, 3 tamper rejections) |
+| `compileall`, `git diff --check` | **clean** |
+
+#### Step 6 — evidence summary
+
+**Coverage:** Tier 1 = 18 new PYQ-backed templates · Tier 2 = 5 canonical
+gap-fills · Tier 3 exclusions = 0 (every observed PYQ family mapped) →
+**23/23 in-scope families authored** (AGENTS §5.7, 100% coverage). Baseline →
+end: unit **4 → 27 templates**, bank **40 → 108 questions** (repo
+3,008 → **3,076**).
+
+**Per-template yield — every template exactly 4** (pool exhaustion: none):
+
+| # | template | tier | yield |
+| --- | --- | --- | --- |
+| 1 | `unit_km_to_m` | legacy | 4 |
+| 2 | `unit_g_to_kg` | legacy | 4 |
+| 3 | `unit_speed_ms` | legacy | 4 |
+| 4 | `unit_density` | legacy | 4 |
+| 5 | `dim_params_equation` | T1 | 4 |
+| 6 | `dim_match` | T1 | 4 |
+| 7 | `dim_direct` | T1 | 4 |
+| 8 | `dim_same_as` | T1 | 4 |
+| 9 | `dim_alt_base` | T1 | 4 |
+| 10 | `dim_exponent_combo` | T1 | 4 |
+| 11 | `unit_of_expression` | T1 | 4 |
+| 12 | `sigfig_sum` | T1 | 4 |
+| 13 | `sigfig_count` | T1 | 4 |
+| 14 | `sigfig_product` | T2 | 4 |
+| 15 | `error_pct` | T1 | 4 |
+| 16 | `error_abs_lc` | T1 | 4 |
+| 17 | `error_relative_readings` | T1 | 4 |
+| 18 | `vernier_lc` | T1 | 4 |
+| 19 | `vernier_reading` | T1 | 4 |
+| 20 | `vernier_zero_error` | T1 | 4 |
+| 21 | `screw_reading` | T1 | 4 |
+| 22 | `screw_lc` | T1 | 4 |
+| 23 | `lc_inference` | T1 | 4 |
+| 24 | `unit_convert_systems` | T2 | 4 |
+| 25 | `dim_consistency` | T2 | 4 |
+| 26 | `base_vs_derived` | T2 | 4 |
+| 27 | `accuracy_precision_scenario` | T2 | 4 |
+
+#### Step 7 — commit
+
+- One unit commit on `arena/ad6d271b-jelet`: **“Phase 20 P01: add 23
+  templates, bank 40→108 Qs”** (paths: `scripts/generators/{units/P01.py,
+  registry.py, bank_builder.py, verify_bank.py, base.py,
+  test_p01_exactfour.py}`, `_data/practice-sets/unlimited-P01.json`,
+  `_data/solutions/practice-unlimited-P01.solutions.json`,
+  `_data/manifest.json`, `docs/phases/phase-20/record.md`,
+  `docs/phases/phase-18/CALIBRATION_REPORT.md`,
+  `tests/phase17-qa-harness.test.mjs` count assertions only, plus the
+  owner-directed `.gitignore` `google_drive/` corpora guard — survey material
+  must never be committed, AGENTS §5.2).
+- **Step 8:** reviewer prompt written out in full in chat; tracker P01 row
+  stays **pending** until the reviewer verdict (no self-approval).

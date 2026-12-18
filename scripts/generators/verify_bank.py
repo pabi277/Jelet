@@ -858,6 +858,344 @@ def _m11_qualify(p):
     return sp.simplify(p1 * two)
 
 
+# ---------------------------------------------------------------------------
+# P01 (Phase 20) — verify-side copies of the canonical formatters and rule
+# tables for TEXT-keyed Cat-I templates. verify_bank never imports units/*.py,
+# so these are maintained as an independent second copy (guide section 5).
+# ---------------------------------------------------------------------------
+def _p01_dim_latex(a, b, c) -> str:
+    parts = []
+    for sym, e in (("M", a), ("L", b), ("T", c)):
+        if e == 0:
+            continue
+        parts.append(sym if e == 1 else f"{sym}^{{{e}}}")
+    return "".join(parts) if parts else "1"
+
+
+_P01_NAMED_DIMS = {
+    "force": (1, 1, -2), "weight": (1, 1, -2), "tension": (1, 1, -2),
+    "thrust": (1, 1, -2),
+    "pressure": (1, -1, -2), "stress": (1, -1, -2),
+    "power": (1, 2, -3),
+    "energy": (1, 2, -2), "work": (1, 2, -2), "torque": (1, 2, -2),
+    "heat": (1, 2, -2),
+    "impulse": (1, 1, -1), "momentum": (1, 1, -1),
+    "surface tension": (1, 0, -2),
+    "viscosity": (1, -1, -1),
+    "angular momentum": (1, 2, -1),
+    "frequency": (0, 0, -1), "angular velocity": (0, 0, -1),
+    "acceleration": (0, 1, -2),
+    "velocity": (0, 1, -1),
+    "density": (1, -3, 0),
+}
+_P01_SYM_DIMS = {
+    "F": (1, 1, -2), "m": (1, 0, 0), "t": (0, 0, 1), "s": (0, 1, 0),
+    "v": (0, 1, -1), "a": (0, 1, -2), "P": (1, 2, -3), "E": (1, 2, -2),
+    "p": (1, 1, -1), "d": (1, -3, 0), "A": (0, 2, 0), "V": (0, 3, 0),
+    "r": (0, 1, 0), "h": (0, 1, 0), "u": (0, 1, -1), "g": (0, 1, -2),
+    "l": (0, 1, 0), "T": (0, 0, 1), "n": (0, 0, -1),
+}
+
+
+def _p01_parse_monomial(body: str):
+    body = body.strip()
+    if not body:
+        return None
+    out = {}
+    for tok in body.split():
+        mm = re.fullmatch(r"([A-Za-z])(?:\^\{(-?\d+)\})?", tok)
+        if mm is None:
+            return None
+        sym, exp = mm.group(1), mm.group(2)
+        if sym in out:
+            return None
+        out[sym] = int(exp) if exp is not None else 1
+    return out
+
+
+def _p01_monomial_dims(body: str):
+    mono = _p01_parse_monomial(body)
+    if mono is None:
+        return None
+    a = b = c = 0
+    for sym, e in mono.items():
+        dims = _P01_SYM_DIMS.get(sym)
+        if dims is None:
+            return None
+        a += dims[0] * e
+        b += dims[1] * e
+        c += dims[2] * e
+    return (a, b, c)
+
+
+def _p01_sigfigs(s: str) -> int:
+    s = s.strip().lstrip("+-")
+    if "." in s:
+        body = s.lstrip("0")
+        if body.startswith("."):
+            body = body[1:]
+        return len(body.replace(".", ""))
+    body = s.lstrip("0")
+    return len(body) if body else 1
+
+
+def _p01_dp(s: str) -> int:
+    s = s.strip().lstrip("+-")
+    return len(s.split(".")[1]) if "." in s else 0
+
+
+_P01_RELATIONS = [
+    ("s = u t + \\dfrac{1}{2} a t^{2}", "a", (0, 1, -2)),
+    ("P + \\dfrac{1}{2} \\rho v^{2} + \\rho g h = \\text{constant}",
+     "P", (1, -1, -2)),
+    ("E = \\dfrac{p^{2}}{2 m}", "p", (1, 1, -1)),
+    ("F = \\dfrac{G m_{1} m_{2}}{r^{2}}", "G", (-1, 3, -2)),
+    ("T = 2 \\pi \\sqrt{\\dfrac{l}{g}}", "g", (0, 1, -2)),
+    ("v = u + a t", "a", (0, 1, -2)),
+]
+_P01_QUANTITIES = [
+    ("u = \\dfrac{1}{2}\\varepsilon_0 E^{2}", (1, -1, -2)),
+    ("F v", (1, 2, -3)),
+    ("m g h", (1, 2, -2)),
+    ("F s", (1, 2, -2)),
+    ("\\dfrac{m v}{t}", (1, 1, -2)),
+    ("\\rho v^{2}", (1, -1, -2)),
+    ("E t^{-1}", (1, 2, -3)),
+]
+_P01_UNITS_BY_DIMS = {
+    (0, 1, 0): "\\text{m}", (0, 0, 1): "\\text{s}",
+    (1, 0, 0): "\\text{kg}", (0, 1, -1): "\\text{m/s}",
+    (0, 1, -2): "\\text{m}/\\text{s}^{2}", (1, 1, -2): "\\text{N}",
+    (1, 2, -2): "\\text{J}", (1, 2, -3): "\\text{W}",
+    (1, -1, -2): "\\text{Pa}", (0, 0, -1): "\\text{Hz}",
+}
+_P01_ERROR_FORMS = [
+    ("\\dfrac{a^{3} b^{2}}{\\sqrt{c d}}",
+     [("a", 3), ("b", 2), ("c", sp.Rational(1, 2)),
+      ("d", sp.Rational(1, 2))]),
+    ("\\dfrac{a^{2}}{b^{3} c}", [("a", 2), ("b", 3), ("c", 1)]),
+    ("a b^{2} c^{-1}", [("a", 1), ("b", 2), ("c", 1)]),
+    ("\\dfrac{\\sqrt{a} b}{c^{2}}",
+     [("a", sp.Rational(1, 2)), ("b", 1), ("c", 2)]),
+    ("\\dfrac{a^{4}}{b^{2} \\sqrt{c}}",
+     [("a", 4), ("b", 2), ("c", sp.Rational(1, 2))]),
+]
+_P01_UNIT_FACTORS = {
+    ("dyne", "newton"): sp.Rational(1, 10 ** 5),
+    ("erg", "joule"): sp.Rational(1, 10 ** 7),
+    ("bar", "pascal"): sp.Integer(10 ** 5),
+    ("gauss", "tesla"): sp.Rational(1, 10 ** 4),
+}
+_P01_BASE_UNITS = ["metre", "kilogram", "second", "ampere", "kelvin",
+                   "mole", "candela"]
+_P01_DERIVED_UNITS = ["newton", "joule", "watt", "pascal", "hertz",
+                      "coulomb", "volt", "ohm"]
+_P01_CLAIMS = [
+    "\\text{A is more precise than B}",
+    "\\text{A is more accurate than B}",
+    "\\text{A has better resolution than B}",
+    "\\text{B is more precise than A}",
+]
+
+
+def _p01_truths(T, lA, lB, xA, xB, dA, dB):
+    return [bool(dA < dB), bool(abs(xA - T) < abs(xB - T)),
+            bool(lA < lB), bool(dB < dA)]
+
+
+def _p01_compute_dim_params(p, opts):
+    rel = p["rel"].strip()
+    for stored, param, dims in _P01_RELATIONS:
+        if stored.replace(" ", "") == rel.replace(" ", ""):
+            if p["p"] != param:
+                raise AssertionError(
+                    f"dim_params_equation: stem asks {p['p']} but relation "
+                    f"defines {param}")
+            return _p01_dim_latex(*dims)
+    raise AssertionError(f"dim_params_equation: unknown relation {rel!r}")
+
+
+def _p01_compute_dim_match(p, opts):
+    q_cells = re.findall(
+        r"\\text\{((?:I{1,3}V?)\.\s+[a-z][a-z\s]+)\}", p["li"])
+    d_cells = re.findall(
+        r"\\text\{((?:I{1,3}V?)\.)\}([^&$]+?)(?=\\quad|\\text\{|$)",
+        p["ll"])
+    d_cells = [(lab.rstrip("."), dims) for lab, dims in d_cells]
+    if len(q_cells) != 4 or len(d_cells) != 4:
+        raise AssertionError(
+            f"dim_match: parsed {len(q_cells)} quantities, "
+            f"{len(d_cells)} dims")
+    dims_map = {re.sub(r"\s+", "", d): lab for lab, d in d_cells}
+    pairs = []
+    for cell in q_cells:
+        lab, name = cell.split(".", 1)
+        dd = _P01_NAMED_DIMS[name.strip()]
+        want = re.sub(r"\s+", "", _p01_dim_latex(*dd))
+        pairs.append(f"{lab.strip()}-{dims_map[want]}")
+    return ", ".join(pairs)
+
+
+def _p01_compute_dim_same_as(p, opts):
+    td = _P01_NAMED_DIMS[p["target"]]
+    neg = bool(p.get("neg"))
+    out = set()
+    for o in opts:
+        name = o["latex"].replace("$", "")
+        if name.startswith("\\text{") and name.endswith("}"):
+            name = name[len("\\text{"):-1]
+        dd = _P01_NAMED_DIMS[name]
+        if (dd == td) != neg:
+            out.add(o["id"])
+    return out
+
+
+def _p01_compute_dim_alt_base(p, opts):
+    td = _P01_SYM_DIMS[p["q"]]
+    out = set()
+    for o in opts:
+        dims = _p01_monomial_dims(o["latex"].replace("$", ""))
+        if dims is not None and dims == td:
+            out.add(o["id"])
+    return out
+
+
+def _p01_compute_dim_consistency(p, opts):
+    out = set()
+    for o in opts:
+        body = o["latex"].replace("$", "")
+        lhs, rhs = body.split(" = ")
+        dl = _p01_monomial_dims(lhs)
+        dr = _p01_monomial_dims(rhs)
+        if dl is not None and dl == dr:
+            out.add(o["id"])
+    return out
+
+
+def _p01_compute_unit_of(p, opts):
+    dims = _p01_monomial_dims(p["expr"])
+    if dims is None:
+        raise AssertionError(f"unit_of_expression: unparsable {p['expr']!r}")
+    return _P01_UNITS_BY_DIMS[dims]
+
+
+def _p01_compute_dim_exponent(p, opts=None):
+    expr = p["expr"].replace(" ", "")
+    dims = None
+    for stored, dd in _P01_QUANTITIES:
+        if stored.replace(" ", "") == expr:
+            dims = dd
+            break
+    if dims is None:
+        raise AssertionError(f"dim_exponent_combo: unknown quantity {p['expr']!r}")
+    m = re.fullmatch(r"(\d+)?a\s*([+-])\s*(\d+)?b\s*([+-])\s*(\d+)?c",
+                     p["combo"].strip())
+    if m is None:
+        raise AssertionError(f"dim_exponent_combo: bad combo {p['combo']!r}")
+    a, b, c = dims
+    n1 = int(m.group(1) or 1)
+    n2 = int(m.group(3) or 1)
+    n3 = int(m.group(5) or 1)
+    val = n1 * a
+    val = val + n2 * b if m.group(2) == "+" else val - n2 * b
+    val = val + n3 * c if m.group(4) == "+" else val - n3 * c
+    return sp.Integer(val)
+
+
+def _p01_compute_sigfig_sum(p, opts=None):
+    a_s, b_s = p["p1"], p["p2"]
+    dp = min(_p01_dp(a_s), _p01_dp(b_s))
+    total = sp.Rational(a_s) + sp.Rational(b_s)
+    scaled = total * 10 ** dp
+    frac = scaled - sp.floor(scaled)
+    if frac == sp.Rational(1, 2):
+        raise AssertionError(f"sigfig_sum: rounding tie at {a_s}+{b_s}")
+    rounded = sp.Rational(int(scaled.round())) / 10 ** dp
+    s = str(float(rounded))
+    if "." in s:
+        s = s.rstrip("0").rstrip(".") if dp == 0 else s
+    return sp.Integer(_p01_sigfigs(s))
+
+
+def _p01_compute_sigfig_count(p, opts=None):
+    mant = p["tok"].split(" \\times ")[0]
+    return sp.Integer(_p01_sigfigs(mant))
+
+
+def _p01_compute_sigfig_product(p, opts=None):
+    a_s, b_s = p["p1"], p["p2"]
+    k = min(_p01_sigfigs(a_s), _p01_sigfigs(b_s))
+    prod = sp.Rational(a_s) * sp.Rational(b_s)
+    import math
+    e = math.floor(math.log10(float(prod)))
+    step = sp.Integer(10) ** (e - k + 1)
+    scaled = prod / step
+    return sp.Rational(int(scaled.round())) * step
+
+
+def _p01_compute_error_pct(p, opts=None):
+    expr = p["expr"].replace(" ", "")
+    form = None
+    for stored, coeffs in _P01_ERROR_FORMS:
+        if stored.replace(" ", "") == expr:
+            form = coeffs
+            break
+    if form is None:
+        raise AssertionError(f"error_pct: unknown expression {p['expr']!r}")
+    errs = [sp.Rational(x) for x in re.findall(r"[\d.]+", p["errs"])]
+    if len(errs) != len(form):
+        raise AssertionError(f"error_pct: {len(errs)} errors vs "
+                             f"{len(form)} variables")
+    return sp.simplify(sum(c * e for (_v, c), e in zip(form, errs)))
+
+
+def _p01_compute_error_abs_lc(p, opts=None):
+    F = sp.Integer(p["F"])
+    lcF = sp.Rational(p["lcF"])
+    L = sp.Rational(p["L"])
+    lcL = sp.Rational(p["lcL"])
+    A = sp.Rational(p["A"])
+    lcA = sp.Rational(p["lcA"])
+    E = F * L / A
+    return sp.simplify(E * (lcF / F + lcL / L + lcA / A))
+
+
+def _p01_compute_error_rel(p, opts=None):
+    xs = [sp.Rational(p[f"x{i}"]) for i in (1, 2, 3, 4)]
+    mean = sum(xs) / 4
+    mad = sum(abs(x - mean) for x in xs) / 4
+    return sp.simplify(mad / mean)
+
+
+def _p01_compute_lc_inference(p, opts=None):
+    vals = [sp.Rational(x) for x in re.findall(r"[\d.]+", p["rd"])]
+    if len(vals) < 3:
+        raise AssertionError(f"lc_inference: {len(vals)} readings")
+    ints = [int(round(v * 1000)) for v in vals]
+    g = 0
+    import math
+    for i in range(len(ints)):
+        for j in range(i + 1, len(ints)):
+            g = math.gcd(g, abs(ints[i] - ints[j]))
+    if g == 0:
+        raise AssertionError("lc_inference: zero differences")
+    return sp.Rational(g, 1000)
+
+
+def _p01_compute_accuracy(p, opts):
+    T = sp.Integer(p["T"])
+    lA, lB = sp.Rational(p["lA"]), sp.Rational(p["lB"])
+    xA, xB = sp.Rational(p["xA"]), sp.Rational(p["xB"])
+    dA, dB = sp.Rational(p["dA"]), sp.Rational(p["dB"])
+    truths = _p01_truths(T, lA, lB, xA, xB, dA, dB)
+    if sum(truths) != 1:
+        raise AssertionError(f"accuracy_precision_scenario: truths "
+                             f"{truths} are not unique")
+    claim = _P01_CLAIMS[truths.index(True)]
+    want = _norm_txt(claim)
+    return {o["id"] for o in opts if _norm_txt(o["latex"]) == want}
+
+
 SPECS = {
     # E07
     "inverting_gain": {
@@ -4338,6 +4676,182 @@ SPECS = {
         "params": {"m": r"\$m=(\d+)", "V": r"\$V=(\d+)"},
         "compute": lambda p: sp.Rational(p["m"], p["V"]),
     },
+    # P01 · Phase 20 new families (text-keyed entries carry "text": True)
+    "dim_params_equation": {
+        "params": {"rel": r"relation \$([^$]+)\$",
+                   "p": r"dimensions of \$([A-Za-z])\$"},
+        "strings": ("rel", "p"),
+        "text": True,
+        "compute": _p01_compute_dim_params,
+    },
+    "dim_match": {
+        "params": {"li": r"List-I: \$([^$]+)\$",
+                   "ll": r"List-II: \$([^$]+)\$"},
+        "strings": ("li", "ll"),
+        "text": True,
+        "compute": _p01_compute_dim_match,
+    },
+    "dim_direct": {
+        "params": {"name": r"dimensions of \$\\text\{([^}]+)\}\$"},
+        "strings": ("name",),
+        "text": True,
+        "compute": lambda p, opts: _p01_dim_latex(
+            *_P01_NAMED_DIMS[p["name"]]),
+    },
+    "dim_same_as": {
+        "params": {"target": r"dimensions of \$\\text\{([^}]+)\}\$"},
+        "strings": ("target",),
+        "counts": {"neg": r"\\text\{NOT\}"},
+        "text": True,
+        "compute": _p01_compute_dim_same_as,
+    },
+    "dim_alt_base": {
+        "params": {"q": r"expresses \$([A-Za-z])\$",
+                   "b1": r"in terms of \$([A-Za-z])\$ and",
+                   "b2": r"and \$([A-Za-z])\$"},
+        "strings": ("q", "b1", "b2"),
+        "text": True,
+        "compute": _p01_compute_dim_alt_base,
+    },
+    "dim_exponent_combo": {
+        "params": {"expr": r"quantity \$([^$]+)\$",
+                   "combo": r"\$k = ([^$]+)\$"},
+        "strings": ("expr", "combo"),
+        "compute": _p01_compute_dim_exponent,
+    },
+    "unit_of_expression": {
+        "params": {"expr": r"unit of \$([^$]+)\$"},
+        "strings": ("expr",),
+        "text": True,
+        "compute": _p01_compute_unit_of,
+    },
+    "sigfig_sum": {
+        "params": {"p1": r"result of \$([\d.]+) \+",
+                   "p2": r"\+ ([\d.]+)\$"},
+        "strings": ("p1", "p2"),
+        "compute": _p01_compute_sigfig_sum,
+    },
+    "sigfig_count": {
+        "params": {"tok": r"figures in \$([^$]+)\$"},
+        "strings": ("tok",),
+        "compute": _p01_compute_sigfig_count,
+    },
+    "sigfig_product": {
+        "params": {"p1": r"product \$([\d.]+) \\times",
+                   "p2": r"\\times ([\d.]+)\$"},
+        "strings": ("p1", "p2"),
+        "compute": _p01_compute_sigfig_product,
+    },
+    "error_pct": {
+        "params": {"expr": r"\$X = ([^$]+)\$",
+                   "errs": r"are (.+?) respectively"},
+        "strings": ("expr", "errs"),
+        "compute": _p01_compute_error_pct,
+    },
+    "error_abs_lc": {
+        "params": {"F": r"\$F = (\d+)\$ N",
+                   "lcF": r"N with least count \$([\d.]+)\$",
+                   "L": r"\$L = ([\d.]+)\$",
+                   "lcL": r"m with least count \$([\d.]+)\$",
+                   "A": r"\$A = ([\d.]+)\$",
+                   "lcA": r"least count \$([\d.]+)\$ \$\\text\{m\}\^\{2\}\$"},
+        "strings": ("lcF", "L", "lcL", "A", "lcA"),
+        "compute": _p01_compute_error_abs_lc,
+    },
+    "error_relative_readings": {
+        "params": {"x1": r"\$x_\{1\} = ([\d.]+)\$",
+                   "x2": r"\$x_\{2\} = ([\d.]+)\$",
+                   "x3": r"\$x_\{3\} = ([\d.]+)\$",
+                   "x4": r"\$x_\{4\} = ([\d.]+)\$"},
+        "strings": ("x1", "x2", "x3", "x4"),
+        "compute": _p01_compute_error_rel,
+    },
+    "vernier_lc": {
+        "params": {"n": r"\$(\d+)\$ vernier scale divisions",
+                   "m": r"coincide with \$(\d+)\$ main scale",
+                   "d": r"divided into \$([\d.]+)\$ mm"},
+        "strings": ("d",),
+        "compute": lambda p: sp.Rational(p["d"]) * (p["n"] - p["m"]) / p["n"],
+    },
+    "vernier_reading": {
+        "params": {"c": r"caliper has least count \$([\d.]+)\$ mm",
+                   "M": r"main scale reads \$(\d+)\$ mm",
+                   "k": r"\$(\d+)\$-th vernier division",
+                   "z": r"zero error is \$([+-]?[\d.]+)\$"},
+        "strings": ("c", "z"),
+        "compute": lambda p: (sp.Integer(p["M"])
+                              + sp.Integer(p["k"]) * sp.Rational(p["c"])
+                              - sp.Rational(p["z"])),
+    },
+    "vernier_zero_error": {
+        "params": {"q": r"lies \$([\d.]+)\$ mm"},
+        "strings": ("q",),
+        "counts": {"left": r"\\text\{left\}"},
+        "compute": lambda p: (-sp.Rational(p["q"]) if p.get("left")
+                              else sp.Rational(p["q"])),
+    },
+    "screw_reading": {
+        "params": {"p": r"pitch \$([\d.]+)\$ mm",
+                   "N": r"\$(\d+)\$ circular divisions",
+                   "M": r"main scale reads \$(\d+)\$ mm",
+                   "k": r"\$(\d+)\$-th circular division",
+                   "z": r"zero error is \$([+-]?[\d.]+)\$"},
+        "strings": ("p", "z"),
+        "counts": {"half": r"\\text\{visible\}"},
+        "compute": lambda p: (
+            sp.Integer(p["M"]) + (sp.Rational(p["p"]) if p.get("half") else 0)
+            + sp.Integer(p["k"]) * sp.Rational(p["p"]) / sp.Integer(p["N"])
+            - sp.Rational(p["z"])),
+    },
+    "screw_lc": {
+        "params": {"D": r"advances \$([\d.]+)\$ mm",
+                   "r": r"in \$(\d+)\$ complete rotations",
+                   "N": r"circular scale has \$(\d+)\$ divisions"},
+        "strings": ("D",),
+        "compute": lambda p: sp.Rational(p["D"]) / (sp.Integer(p["r"])
+                                                    * sp.Integer(p["N"])),
+    },
+    "lc_inference": {
+        "params": {"rd": r"readings (.+?) mm"},
+        "strings": ("rd",),
+        "compute": _p01_compute_lc_inference,
+    },
+    "unit_convert_systems": {
+        "params": {"n": r"\$(\d+)\$",
+                   "src": r"\$\\text\{([a-z]+)\}\$ expressed",
+                   "dst": r"expressed in \$\\text\{([a-z]+)\}\$"},
+        "strings": ("src", "dst"),
+        "compute": lambda p: sp.Integer(p["n"])
+        * _P01_UNIT_FACTORS[(p["src"], p["dst"])],
+    },
+    "dim_consistency": {
+        "params": {},
+        "text": True,
+        "compute": _p01_compute_dim_consistency,
+    },
+    "base_vs_derived": {
+        "params": {},
+        "counts": {"derived": r"\\text\{derived\}"},
+        "text": True,
+        "compute": lambda p, opts: {
+            o["id"] for o in opts
+            if o["latex"].replace("$", "").replace("\\text{", "")
+            .rstrip("}")
+            in (_P01_DERIVED_UNITS if p.get("derived")
+                else _P01_BASE_UNITS)},
+    },
+    "accuracy_precision_scenario": {
+        "params": {"T": r"true value is \$(\d+)\$ mm",
+                   "lA": r"Instrument \$A\$ has least count \$([\d.]+)\$",
+                   "xA": r"Instrument \$A\$.*?mean reading \$([\d.]+)\$",
+                   "dA": r"Instrument \$A\$.*?spread \$([\d.]+)\$",
+                   "lB": r"; instrument \$B\$ has least count \$([\d.]+)\$",
+                   "xB": r"; instrument \$B\$.*?mean reading \$([\d.]+)\$",
+                   "dB": r"; instrument \$B\$.*?spread \$([\d.]+)\$"},
+        "strings": ("lA", "xA", "dA", "lB", "xB", "dB"),
+        "text": True,
+        "compute": _p01_compute_accuracy,
+    },
     # P02
     "kinematics_final_velocity": {
         "params": {"u": r"\$u=(\d+)", "a": r"\$a=(\d+)", "t": r"\$t=(\d+)"},
@@ -4846,6 +5360,12 @@ def _template_of(source_ref: str):
     return m.group(1) if m else None
 
 
+def _norm_txt(s: str) -> str:
+    """Whitespace- and $-insensitive normalisation for text-keyed Cat-I
+    options (P01 'text' SPECs)."""
+    return re.sub(r"\s+", "", (s or "").replace("$", ""))
+
+
 def _first_group(m):
     """First non-None capture group (alternation branches use separate groups)."""
     for g in m.groups():
@@ -4860,6 +5380,9 @@ def _extract_params(spec, stem):
         params[name] = 1 if re.search(pat, stem) else 0
     optional = spec.get("optional") or {}
     raw_names = set(spec.get("raw") or ())
+    # "strings": captures kept as plain Python str (no _tex_to_sympy pass) —
+    # used by P01 text SPECs whose computes re-parse names/LaTeX themselves.
+    str_names = set(spec.get("strings") or ())
     for name, pat in spec["params"].items():
         m = re.search(pat, stem)
         if not m:
@@ -4873,6 +5396,10 @@ def _extract_params(spec, stem):
         if name in ("a", "coeff", "O"):
             g = _first_group(m)
             params[name] = sp.Integer(g) if g else sp.Integer(1)
+            continue
+        # Plain-string params (names, equations, lists) stay strings.
+        if name in str_names:
+            params[name] = _first_group(m)
             continue
         # Raw params (e.g. a pmatrix block) are kept as strings, not parsed.
         if name in RAW_PARAMS or name in raw_names:
@@ -4982,25 +5509,48 @@ def _verify_answer(q, fails):
         fails.append(f"{where}: could not extract parameters for {tpl} from stem")
         return
     try:
-        expected = sp.simplify(spec["compute"](params))
+        if spec.get("text"):
+            # Text-keyed template (P01): compute(params, options) returns the
+            # canonical option text or the set of correct option ids.
+            expected = spec["compute"](params, options)
+        else:
+            expected = sp.simplify(spec["compute"](params))
     except Exception as e:
         fails.append(f"{where}: re-derivation error for {tpl}: {e}")
         return
-    # Collect ALL options whose value equals the re-derived answer under
-    # sp.simplify. Cat-I must have exactly one — a second algebraically
-    # equal option is a uniqueness violation (Finding #2).
     matched = []
-    for o in options:
-        v = _parse_value(o["latex"])
-        if v is not None:
-            try:
-                if sp.simplify(expected - v) == 0:
-                    matched.append(o["id"])
-            except Exception:
-                pass
-    if not matched:
-        fails.append(f"{where}: no option matches re-derived value {expected} (tpl {tpl})")
-        return
+    if spec.get("text"):
+        if isinstance(expected, str):
+            want = _norm_txt(expected)
+            matched = [o["id"] for o in options
+                       if _norm_txt(o["latex"]) == want]
+        else:
+            exp_ids = set(expected)
+            known = {o["id"] for o in options}
+            if not exp_ids <= known:
+                fails.append(f"{where}: text judge returned unknown ids "
+                             f"{sorted(exp_ids - known)} (tpl {tpl})")
+                return
+            matched = [o["id"] for o in options if o["id"] in exp_ids]
+        if not matched:
+            fails.append(f"{where}: no option matches re-derived text "
+                         f"{expected!r} (tpl {tpl})")
+            return
+    else:
+        # Collect ALL options whose value equals the re-derived answer under
+        # sp.simplify. Cat-I must have exactly one — a second algebraically
+        # equal option is a uniqueness violation (Finding #2).
+        for o in options:
+            v = _parse_value(o["latex"])
+            if v is not None:
+                try:
+                    if sp.simplify(expected - v) == 0:
+                        matched.append(o["id"])
+                except Exception:
+                    pass
+        if not matched:
+            fails.append(f"{where}: no option matches re-derived value {expected} (tpl {tpl})")
+            return
     if set(matched) != set(q["key"]["correct"]):
         fails.append(f"{where}: key {q['key']['correct']} != re-derived correct {matched} (tpl {tpl})")
 
@@ -5271,10 +5821,20 @@ def verify_file(path: str):
             _nonempty(o.get("latex", ""), where, f"option {o.get('id')} latex", fails)
             values.append(o.get("latex", ""))
         if cat == 1:
-            num_values = [_parse_value(v) for v in values]
-            for i, v in enumerate(num_values):
-                if not _finite(v):
-                    fails.append(f"{where}: option {opts[i]['id']} value {opts[i]['latex']!r} is not a finite real")
+            tpl_g = _template_of(q.get("key", {}).get("sourceRef", ""))
+            spec_g = SPECS.get(tpl_g) if tpl_g else None
+            if spec_g is not None and spec_g.get("text"):
+                # Text-keyed template: options are non-numeric by design; the
+                # numeric finiteness gate is replaced by exact-string
+                # distinctness (the re-derivation path then keys by string).
+                if len(set(values)) != len(values):
+                    fails.append(f"{where}: duplicate text option strings")
+                num_values = [None] * len(values)
+            else:
+                num_values = [_parse_value(v) for v in values]
+                for i, v in enumerate(num_values):
+                    if not _finite(v):
+                        fails.append(f"{where}: option {opts[i]['id']} value {opts[i]['latex']!r} is not a finite real")
             for i in range(len(num_values)):
                 for j in range(i + 1, len(num_values)):
                     if num_values[i] is not None and num_values[j] is not None:
