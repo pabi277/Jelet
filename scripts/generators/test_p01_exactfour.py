@@ -223,9 +223,11 @@ class P01ExactFourRegression(unittest.TestCase):
 
     def test_solution_text_has_no_placeholder_or_python_leaks(self):
         leak = re.compile(r"(?<![\^_])\{([a-z])\}")
-        # P01's legitimate single-letter math variables (full alphabet: the
-        # unit spans kinematics symbols, dimension letters and error terms).
-        allowed = set("abcdefghijklmnopqrstuvwxyz")
+        # Single-letter braces that legitimately occur in P01 solution text:
+        # unit symbols inside \text{...} (g, m, s, n) and a monomial letter in
+        # a fraction denominator (t). Anything else is an f-string leak —
+        # the set is deliberately NOT the full alphabet (review finding 6).
+        allowed = {"m", "g", "n", "t", "s"}
         # a sympy repr leaks a bare call; "\log(" is legitimate LaTeX
         py_internal = re.compile(r"(?<!\\)(?:exp|sqrt|log|ln|Rational|Integer|Symbol)\(")
         py_bare = ("**",)

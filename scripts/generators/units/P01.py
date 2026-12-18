@@ -361,7 +361,7 @@ class P01DimMatch(BaseGenerator):
                 "steps": [
                     {"stepNumber": 1, "title": "Dimensions of List-I",
                      "bodyLatex": ("; ".join(
-                         f"${n}$ is ${p01_dim_latex(*d)}$"
+                         f"$\\text{{{n}}}$ is ${p01_dim_latex(*d)}$"
                          for n, d in picks)) + "."},
                     {"stepNumber": 2, "title": "Pair with List-II",
                      "bodyLatex": (f"Equating formulae gives the matching "
@@ -444,7 +444,8 @@ class P01DimSameAs(BaseGenerator):
         else:
             keyed = partner
             key_idx = 0
-        options, letters = build_options_text(rng, values, [key_idx])
+        options, letters = build_options_text(
+            rng, [f"\\text{{{v}}}" for v in values], [key_idx])
         not_mark = " $\\text{NOT}$" if neg else ""
         return {
             "stem": (f"The dimensions of $\\text{{{target}}}$ are{not_mark} "
@@ -459,11 +460,13 @@ class P01DimSameAs(BaseGenerator):
                      "bodyLatex": (f"$\\text{{{target}}}$ has dimensions "
                                    f"${p01_dim_latex(*P01_NAMED_DIMS[target])}$.")},
                     {"stepNumber": 2, "title": "Compare with the options",
-                     "bodyLatex": (f"Only $\\text{{{keyed}}}$ has the same "
-                                   f"triple"
-                                   + (" (the rest differ)." if not neg
-                                      else "; all others match, so the "
-                                           "exception is keyed."))},
+                     "bodyLatex": (
+                         f"Only $\\text{{{keyed}}}$ has the same "
+                         f"triple (the rest differ)." if not neg else
+                         f"Only $\\text{{{keyed}}}$ has a different "
+                         f"triple; the other three match "
+                         f"$\\text{{{target}}}$, so it is the exception "
+                         f"keyed.")},
                 ],
                 "verification_note": (f"sympy-independent: dims(target) = "
                                       f"{p01_dim_latex(*P01_NAMED_DIMS[target])}; "
@@ -728,11 +731,11 @@ class P01SigfigSum(BaseGenerator):
                                    "significant figures of that rounded sum."),
                 "steps": [
                     {"stepNumber": 1, "title": "Add exactly",
-                     "bodyLatex": (f"${sa} + {sb} = {latex_expr(total)}$ "
+                     "bodyLatex": (f"${sa} + {sb} = {p01_fmt_num(total)}$ "
                                    f"({dp} decimal places least).")},
                     {"stepNumber": 2, "title": "Round and count",
                      "bodyLatex": (f"Rounded to {dp} places: "
-                                   f"${latex_expr(rounded)}$, which has "
+                                   f"${p01_fmt_num(rounded)}$, which has "
                                    f"${sf}$ significant figures.")},
                 ],
                 "verification_note": (f"sympy: sum={total}, round dp={dp} -> "
@@ -789,8 +792,8 @@ class P01SigfigCount(BaseGenerator):
 
 
 class P01SigfigProduct(BaseGenerator):
-    """Tier 2 — canonical gap-fill (dimensional analysis): multiplication rule
-    (least significant figures) — rounded product value."""
+    """Tier 2 — canonical gap-fill (significant figures): multiplication and
+    division rule (least significant figures) — rounded product value."""
 
     unit_id = "P01"; subject_id = "PHYS"; template = "sigfig_product"
     difficulty = "medium"; tags = ["units-dimensions", "significant-figures"]
@@ -834,11 +837,11 @@ class P01SigfigProduct(BaseGenerator):
                                    "that many figures."),
                 "steps": [
                     {"stepNumber": 1, "title": "Multiply exactly",
-                     "bodyLatex": (f"${sa} \\times {sb} = {latex_expr(prod)}$, "
+                     "bodyLatex": (f"${sa} \\times {sb} = {p01_fmt_num(prod)}$, "
                                    f"with {k} significant figures allowed.")},
                     {"stepNumber": 2, "title": "Round",
                      "bodyLatex": (f"Rounded to {k} figures: "
-                                   f"${latex_expr(ans)}$.")},
+                                   f"${p01_fmt_num(ans)}$.")},
                 ],
                 "verification_note": (f"sympy: product={prod}, k={k} -> {ans}."),
             },
@@ -1386,10 +1389,16 @@ class P01DimConsistency(BaseGenerator):
         values = [true_eq] + false_eqs
         assert len(set(values)) == 4, values
         options, letters = build_options_text(rng, values, [0])
-        syms = sorted({t.split()[0] for t in
-                       [true_eq.split(" = ")[0], true_eq.split(" = ")[1]]} |
-                      {w for w in true_eq.replace(" = ", " ").split()
-                       if w.isalpha() and len(w) == 1})
+        # Enumerate every symbol that appears in ANY of the four candidate
+        # relations (true + distractors), so the stem's quantity list is
+        # factually complete (review finding 2).
+        syms = set()
+        for eq in values:
+            for side in eq.split(" = "):
+                mono = p01_parse_monomial(side)
+                if mono:
+                    syms.update(mono)
+        syms = sorted(syms)
         return {
             "stem": ("Which of the following relations between the "
                      f"quantities ${'$, $'.join(syms)}$ is dimensionally "
@@ -1435,7 +1444,8 @@ class P01BaseVsDerived(BaseGenerator):
         values = [target] + others
         assert len(set(values)) == 4, values
         key_idx = 0
-        options, letters = build_options_text(rng, values, [key_idx])
+        options, letters = build_options_text(
+            rng, [f"\\text{{{v}}}" for v in values], [key_idx])
         mode = "derived" if want_derived else "base"
         return {
             "stem": (f"Which of the following is a $\\text{{{mode}}}$ SI "
@@ -1547,7 +1557,7 @@ class P01AccuracyPrecisionScenario(BaseGenerator):
                     {"stepNumber": 2, "title": "Judge the claims",
                      "bodyLatex": (f"Resolution is equal, so only one of the "
                                    f"precision/accuracy claims holds: "
-                                   f"${key_claim[6:-1]}$.")},
+                                   f"${key_claim}$.")},
                 ],
                 "verification_note": (f"rule table: truths = {truths}; "
                                       f"key = {key_claim}."),

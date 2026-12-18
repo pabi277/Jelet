@@ -3852,3 +3852,54 @@ end: unit **4 → 27 templates**, bank **40 → 108 questions** (repo
   must never be committed, AGENTS §5.2).
 - **Step 8:** reviewer prompt written out in full in chat; tracker P01 row
   stays **pending** until the reviewer verdict (no self-approval).
+
+#### Step 8 — Round-1 review verdict + remediation (2026-12-18)
+
+- **Verdict on `e84d68f` (range `1599bc6..e84d68f`): `CHANGES REQUIRED`**
+  (reviewer status email `1a289f9ea1b47e13`; full findings in chat). One
+  BLOCKER + 2 MINOR + 3 NIT:
+  1. **BLOCKER** — `dim_same_as` NOT-variant solution step 2 shipped a false,
+     self-contradictory sentence (q055): "Only {diff} has the same triple;
+     all others match…" — for the neg draw the keyed quantity is precisely
+     the one that does *not* share the target's triple.
+  2. **MINOR** — `dim_consistency` stems enumerated an incomplete symbol set
+     (built from the true equation only; distractor symbols and
+     exponentiated letters such as `t` in `t^{-1}` dropped).
+  3. **MINOR** — `sigfig_product` docstring tier-2 scope read "dimensional
+     analysis" instead of significant figures.
+  4. **NIT** — `manifest.json` lost its trailing newline.
+  5. **NIT** — word-valued options/solution text in bare `$…$` math mode
+     (`$tension$`, `$metre$`, `$angular momentum$`, the accuracy claim step);
+     sigfig solutions printed exact arithmetic as `\frac{11}{4}`.
+  6. **NIT** — placeholder-leak test's allow-set was the full lowercase
+     alphabet, so the brace check could never fail.
+- **Remediation applied:**
+  1. neg-branch step 2 rewritten — "Only {diff} has a *different* triple;
+     the other three match {target}, so it is the exception keyed."
+  2. stem symbol list now unions `p01_parse_monomial` symbols over **all
+     four** candidate relations (true + distractors).
+  3. docstring → `Tier 2 — canonical gap-fill (significant figures):
+     multiplication and division rule (least significant figures)`.
+  4. manifest trailing newline restored (still valid JSON).
+  5. `dim_same_as` / `base_vs_derived` option values wrapped in `\text{…}`
+     (both computes strip `\text{}` before judging — contract unchanged);
+     `dim_match` step-1 quantity names and the accuracy step-2 claim wrapped;
+     sigfig sum/product steps print exact values via `p01_fmt_num`
+     (`0.45 + 2.30 = 2.75`, not `\frac{11}{4}`).
+  6. leak-test allow-set curated to the braces that legitimately occur in
+     P01 solutions — `{m, g, n, t, s}` (unit symbols + a fraction
+     denominator); any other single-letter brace now fails.
+- **Rebuild delta (script-checked):** bank — **12** questions changed
+  (q053–056 options, q121–124 stems, q125–128 options); solutions — **17**
+  (q045–048, **q055 blocker**, q069–072, q077–080, q129–132); ids, keys,
+  `qNumber`, difficulty and all 16 retained legacy questions byte-identical
+  to `e84d68f`.
+- **Re-run gates (remediated tree):** verify_bank ✅ 42 files / 3,076 Q /
+  0 failures · render_check ✅ 3,076 / 0 · `test_p01_exactfour.py` ✅ 10/10 ·
+  verify_corpus ✅ 400/400 (109 figs) · verify_solutions_sympy ✅ 400/400 ·
+  tokens ✅ 0 issues (619 files) · bump_version ✅ in sync · compileall +
+  `git diff --check` clean · calibration `--check` ✅ `[ok] … in sync` ·
+  `node --test tests/*.test.mjs` ✅ **271 / 271, 0 failed** (~44 min) ·
+  practice matrix **SKIPPED** (puppeteer absent, M10/M11 precedent).
+  Round-2 reviewer prompt issued in chat for the remediation commit; tracker
+  P01 row remains **pending** the Round-2 verdict.
