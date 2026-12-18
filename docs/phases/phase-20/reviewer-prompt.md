@@ -12,6 +12,17 @@
 > need separate normalization work. Historical evidence remains historical; changed
 > banks require fresh gates and reviewer approval before DONE.
 
+> **Owner amendment (2026-12-18) — MAIL SYSTEM:** every reply in this project
+> carries a status email (Gmail, subject `[Jelet] chat status — <headline>`,
+> sent to the owner). For a review cycle the status email must state: the commit
+> under review, the gate results, whether the reviewer prompt has been issued in
+> chat, and the current verdict state (`pending` / `APPROVE` / `CHANGES REQUIRED`
+> / `NEEDS DISCUSSION`). The reviewer's verdict is recorded as one line in
+> `record.md` and relayed in the next status email; the tracker row stays
+> **pending** until that verdict exists — no self-approval, no DONE without the
+> reviewer. The reviewer returns findings as their chat response; the mail system
+> carries status, not the review itself.
+
 
 *Hand this to the reviewer verbatim after **every** Phase 20 unit finishes: per
 AGENTS §5.8 the full prompt (with the working branch name, base commit, review range
