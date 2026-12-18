@@ -3903,3 +3903,31 @@ end: unit **4 → 27 templates**, bank **40 → 108 questions** (repo
   practice matrix **SKIPPED** (puppeteer absent, M10/M11 precedent).
   Round-2 reviewer prompt issued in chat for the remediation commit; tracker
   P01 row remains **pending** the Round-2 verdict.
+
+#### Step 8 Round-2 review — APPROVE and closure (`2026-12-18`)
+
+- **Round-2 verdict: APPROVE** on `269e6d6` (range `1599bc6..269e6d6`;
+  remediation delta `e84d68f..269e6d6` = exactly the 6 claimed files,
+  +149/−86; independent read-only review with gates re-run in a detached
+  worktree — verify_bank 3,076/0, render_check 3,076/0, calibration
+  `--check` `[ok] in sync`, corpus 400/109, solutions 400/400, tokens,
+  version, `node --test` 271/271, `test_p01_exactfour.py` 10/10,
+  diff-check/compileall clean; `check_practice_matrix` skipped with
+  puppeteer absent, acknowledged). Reviewer status email `1a28a7e210edfe6d`.
+- **All six Round-1 findings verified resolved** independently: q055 blocker
+  sentence now true (key B re-verified); `dim_consistency` stem symbol sets
+  equal the option-symbol sets on all four draws (keys A/C/B/C re-derived);
+  `sigfig_product` docstring scope fixed (tier census 18/5 intact);
+  manifest newline restored; `\text{}` wraps + decimal sigfig steps read
+  correctly with **zero** double-wraps across all 108; leak allow-set
+  `{m, g, n, t, s}` passes and can now fail. Blast radius exactly as
+  claimed: bank 12 questions (q053–056, q121–124, q125–128), solutions 17
+  (incl. q055); ids/keys/`qNumber`/difficulty and the retained 16
+  byte-identical to `e84d68f`.
+- **Non-blocking finding recorded:** MINOR — tracker P01 row still read
+  `NOT STARTED` during the review gap (should have been the legend's
+  `GATES GREEN — Step 8 re-review pending`); resolved by this Step-9
+  update. Tokens file count 619 vs 620 noted as `__pycache__` counting
+  noise (gate green either way).
+- **Disposition: APPROVED.** Step 8 is complete; Step 9 marks P01 **DONE
+  (exact-four)** in the tracker.
