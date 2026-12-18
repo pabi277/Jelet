@@ -3634,3 +3634,29 @@ bank **40 → 220 questions** (repo 2,828 → **3,008**; combined matrix pool
   500-seed sweep 0 degenerate; hygiene sweep 0 real violations (literal
   `\dfrac{f}{g}` parameter symbols appear only in stems, which the leak test
   does not scan and KaTeX renders correctly).
+
+#### Step 8 Round-2 review — APPROVE and closure (`2026-12-18`)
+
+- **Round-2 verdict: APPROVE** on `9ebbdc8` (range `eb70457..9ebbdc8`, the two
+  unit commits; independent read-only review with gates re-run in a detached
+  worktree — verify_bank 3,008/0, render_check 3,008/0, calibration
+  `--check` `[ok] in sync`, corpus 400/109, solutions 400/400, tokens, version,
+  `node --test` 271/271, `test_m11_exactfour.py` 10/10, diff-check/compileall
+  clean; `check_practice_matrix` skipped with puppeteer absent, acknowledged).
+- **All six Round-1 findings verified fixed** independently: bayes-two blocker
+  (hand-recomputed all 4 shipped equations + 567-draw sweep, 0 violations);
+  geometric-even and det-binary concept summaries (200-draw sweeps clean);
+  q137 degeneracy guard (568-draw sweep, 0 degenerate, key 5/9 hand-verified);
+  year-53 stem disclosure (all 4 keys re-derived: 5/28, 19/105, 1/7, 26/147 —
+  MATCH); record.md doc fixes. Blast radius exactly as specified: only
+  {q137, q185–q188} question objects and 13 solutions differ from `dd906bf`.
+- **Non-blocking findings recorded (no fix required for approval):**
+  - MINOR (observational): `prob_year_53_weekdays` q187 is a single-year draw
+    (`y_1 = y_2 = 2010`) — "chosen at random" is vacuous; key 1/7 is correct
+    under the disclosed uniform-weekday model. Suggested future pass: exclude
+    `y1 == y2` from the seed pool.
+  - INFO (cosmetic): dead assignment `val = post1/(post1+post2)` in
+    `M11BayesTwoUrn.make`, immediately overwritten by the ask-aware value
+    (pre-dates the remediation; zero behavioural impact).
+- **Disposition: APPROVED.** Step 8 is complete; Step 9 marks M11 **DONE
+  (exact-four)** in the tracker.
