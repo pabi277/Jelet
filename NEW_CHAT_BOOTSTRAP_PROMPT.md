@@ -12,12 +12,11 @@ best-effort, not guaranteed. If output seems shallow, stop, start a fresh
 chat with the thinking option enabled, and re-paste — never continue a
 weak chat and treat its output as final.
 
-Time watchdog (AGENTS §6.2): note this chat's start time now; if it passes
-45 minutes, compose and send ONE email via the connected Gmail to
-chakraborttypabi2772006@gmail.com — subject "[Jelet] chat over 45 min —
-<what this chat is>", body: what's done, what's in flight, what's next,
-where to resume. Pre-authorized by AGENTS §6.2 — not a GATE; once per chat;
-then continue.
+Status email (AGENTS §6.2): after every reply, compose and send ONE email
+via the connected Gmail to chakraborttypabi2772006@gmail.com — subject
+"[Jelet] chat status — <what this chat is>", body: what's done, what's in
+flight, what's next, where to resume. Pre-authorized by AGENTS §6.2 — not a
+GATE; one email per reply; then continue.
 
 Connect to my Google Drive and load our **JELET Study Hub (v3)** master vault inside folder **`JELET_2028_Master_Vault`** (Drive Folder ID: `1m-6gw0iBKw70uY6NayiBtl1Bld6lYFlt`).
 

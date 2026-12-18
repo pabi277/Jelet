@@ -22,7 +22,7 @@
 
 Read these documents in order before writing a single line of code:
 
-1. **[`AGENTS.md`](./AGENTS.md)** — Non-negotiable engineering, accuracy, UI, privacy, and testing laws for human contributors and coding agents, plus the chat-session laws (thinking-model request, 45-minute watchdog, next-chat prompt delivery) and Visual Pass / time-budget discipline.
+1. **[`AGENTS.md`](./AGENTS.md)** — Non-negotiable engineering, accuracy, UI, privacy, and testing laws for human contributors and coding agents, plus the chat-session laws (thinking-model request, per-reply status email, next-chat prompt delivery) and Visual Pass / time-budget discipline.
 2. **[`prompt.md`](./prompt.md)** — Reusable master handoff prompt to start each implementation phase cleanly without context drift.
 3. **[`docs/01-PRODUCT-AND-EXAM-SPEC.md`](./docs/01-PRODUCT-AND-EXAM-SPEC.md)** — Official WBJEEB JELET Paper-I rules (`2022–2026`), exact `1/12`-mark integer scoring math, 9-step tie-breaker order, complete **42-unit canonical syllabus registry (`M01–M11`, `P01–P15`, `C01–C08`, `E01–E08`)**, and Jadavpur University lateral-entry eligibility & cutoff benchmarks.
 4. **[`docs/02-UI-UX-DESIGN-SYSTEM.md`](./docs/02-UI-UX-DESIGN-SYSTEM.md)** — Complete **Phone-First Modern Web** design token specification (`tokens.css` incl. AMOLED dark mode), primary **`360px–430px` Phone UX** (`5-tab` bottom bar + `82dvh` OMR & AI bottom sheets) scaling cleanly via `min-width` to Tablet & Desktop (`240px` left rail), screen-by-screen functional specs, the owner design-input channels (adapt, never copy), and the Visual Pass quality gate (§4).
