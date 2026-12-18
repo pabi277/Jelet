@@ -3931,3 +3931,20 @@ end: unit **4 → 27 templates**, bank **40 → 108 questions** (repo
   noise (gate green either way).
 - **Disposition: APPROVED.** Step 8 is complete; Step 9 marks P01 **DONE
   (exact-four)** in the tracker.
+
+#### Merge to `main` — owner sign-off and PR #34 (`2026-12-18`)
+
+- **Owner instruction:** *"Complete docs and merged"* — recorded as the
+  AGENTS §5.5 **owner sign-off** for this branch. Branch delta vs `main`
+  (GitHub compare: ahead 4) = `e84d68f` (unit) → `006829e` (mail-system
+  docs) → `269e6d6` (Round-1 remediation) → `0ad7b00` (Round-2 APPROVE +
+  tracker DONE) — content already covered by the two independent unit
+  reviews above with all Step-5 gates green on `269e6d6`.
+- **PR #34** *"Phase 20 P01 (Units, Dimensions & Measurement): +23
+  templates, bank 3,008→3,076 Q"* opened with the full gate table and
+  review history in the body, then merged with `gh pr merge 34 --merge`
+  → **merge commit `dcfee46`** (`main`, 2026-12-18 19:11 UTC).
+- **P01 is fully closed** (inventory → authoring → registration → SPECs →
+  exact-four rebuild → gates → record → two-round reviewer gate → tracker
+  DONE → merge). Next unit per `units-tracker.md` stays unclaimed until
+  the owner starts it.
