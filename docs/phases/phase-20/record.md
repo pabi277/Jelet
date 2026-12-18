@@ -4044,3 +4044,73 @@ WBJEE-2026 PC Q39 (displacement current) · JELET'26 Q25 areal velocity
 
 **Next:** Step 1 — pre-flight baseline via `unit-workflow.md` step-3 script
 (both directions), then Step 2 authoring.
+
+## P02 — Kinematics (Phys-A) — execution record (2026-12-18, owner order "Done the full process upto reviewer check")
+
+### Steps 1–4 — authoring, registry, SPECs, rebuild
+
+- **Step 1** — `scripts/generators/units/P02.py`: **36 classes**, parse-clean —
+  local helpers (`p02_values`: truncates option lists to 4, TypeError-guarded
+  comparisons, positive/negative guards against zoo), the **4 legacy** classes
+  re-inserted byte-identical from HEAD, and **32 new** (28 tier-1 PYQ-backed +
+  4 tier-2 canonical). Tier/exclusion mapping follows the P02 Step-0 inventory above.
+- **Step 2** — `scripts/generators/registry.py`: import + **36 entries appended at
+  the END** of the P02 block (0 duplicate template names, order append-only).
+  `bank_builder.py`: `EXACT_FOUR_UNITS` + P02, `PER_TEMPLATE_TPL[<name>] = 4` for
+  all 36 P02 templates (legacy normalized from 6→4), `LEGACY_ID_SLOTS["P02"]`
+  = the 4 legacy names, pool-exhaustion raise at line 471.
+- **Step 3** — `scripts/generators/verify_bank.py`: `_P02_MOTION_CASES` (5 labels),
+  `_p02_compute_vt_graph`, `_p02_compute_uniform_motion` + **32 SPECs** after
+  `kinematics_avg_velocity`.
+- **Step 4 rebuild** — `_data/practice-sets/unlimited-P02.json` +
+  `_data/solutions/practice-unlimited-P02.solutions.json` regenerated:
+  **144 questions (36 templates × 4)**, ids `unlim-P02-q001..q168` unique,
+  **24 surplus legacy ids removed** (q005–010, q015–020, q025–030, q035–040 —
+  never reused), **128 added** (q041–q168); the **16 retained legacy questions
+  byte-identical** (only display `qNumber` renumbered q011→5 … q034→16).
+  Manifest P02 entry: `questionCount 144`, `maxTwelfths 1728`. The 8 foreign
+  newline-only files (M06/M07/M09/P01 banks+solutions) were restored to their
+  committed state after every build and the P01 manifest newline preserved —
+  the diff is exactly the 7 P02-scoped files.
+- **Build fixes made during Step 4 (all pre-gate):**
+  1. `uniform_motion_concept` pool exhaustion (<4 distinct stems) → **+2 labels**
+     (`uniform retardation`, `uniform circular motion`) mirrored into
+     `_P02_MOTION_CASES` (text templates need ≥5 labels for a 4-draw margin).
+  2. `v_t_graph_validity` n-pool extended to {2,4,6,8,10} (≥4 distinct n).
+  3. Nested-radical distractors on q096 (`\sqrt{3\sqrt3+6}`, `\sqrt{2-\sqrt3}`
+     — `_latex_num` cannot round-trip) → range/height-ratio distractors restricted
+     to single-level forms (`1/r`, `sin²θ₁/sin²θ₂`, `r/2`, `cos²θ₁/cos²θ₂`);
+     exhaustive all-pairs × parse pre-check: **0 bad**.
+  4. `p02_values`: truncates to 4 options; try/except TypeError on zoo comparisons
+     (protects `cos2θ` distractors at θ₂=45°).
+  5. `projectile_incline_range` third distractor `2u·sin(α+β)/(g·cosβ)` printed a
+     nested radical (`\sqrt{3\sqrt3+6}` for α+β=75°) that `_parse_value` cannot
+     round-trip — caught by the exactfour multiseed stress at seed 84001 and
+     replaced with `u·sinα/g` (time-to-peak with untilted g; provably distinct
+     from the key and the other distractors for β∈{30,45}). Bank rebuilt;
+     a follow-up sweep of all 36 templates × 300 seeds (10,316 questions)
+     parsed and SPEC-derived with **0 bad**.
+
+### Step 5 — gate suite
+
+| Gate | Result |
+|---|---|
+| `verify_bank.py --all` | **PASS** — 42 files, 3,180 questions, **0 failures** |
+| `scripts/render_check.py` | **PASS** — 3,180 questions, **0 errors** |
+| `calibration_report.py --check` | **PASS** — `[ok] CALIBRATION_REPORT.md is in sync` (report regenerated for P02: unlimited=3,180, after_full=12,536, all_ge_40=True, capacity=15,717) |
+| `verify_corpus.py` | **PASS** — 400/400 questions, 109 figures, 42 units |
+| `verify_solutions_sympy.py` | **PASS** — 400/400 solutions |
+| `scripts/check_tokens_and_links.mjs` | **PASS** — 627 files, 0 token/link findings (626 + the new `test_p02_exactfour.py`) |
+| `bump_version.py --check` | **PASS** — in sync `2026-11-29-57943ab` (SW `jelet-v3-sw-35`) |
+| `check_practice_matrix.py` | **SKIPPED** — `puppeteer-core` absent (no browser env; identical to the P01 cycle, acknowledged) |
+| `node --test tests/*.test.mjs` | **PASS** — **271/271** tests, 0 fail, exit 0 (47 min: phase18 freshness gate re-runs `calibration --check` twice) |
+| `scripts/generators/test_p02_exactfour.py` | **PASS** — 10/10 (exact-four counts + id order, retained-legacy SHA256 + seed traces, deterministic rebuild, SPEC re-derivation of all 128 new questions, option uniqueness/no floats, tab/doubled-backslash scan, multiseed stress 32×200 seeds, leak scan with P02 allow-set {a,b,g,m,s,t,w}, tier tags 28/4, tampered-stem rejection ×3) |
+
+(CALIBRATION_REPORT.md regenerated for the new P02 distribution — allowed path
+per reviewer-prompt criterion 10. The report's inputs (per-unit question counts,
+difficulty/category splits, repo totals, and the sample-based capacity metric
+whose key is `(stem, sorted option-latex)`) are invariant under the
+`projectile_incline_range` distractor swap — distinctness is preserved — so the
+`--check` PASS above holds for the final committed tree.
+`tests/phase17-qa-harness.test.mjs` count assertions updated `3076 → 3180`
+(allowed by reviewer-prompt criterion 10.)
