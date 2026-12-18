@@ -1196,6 +1196,39 @@ def _p01_compute_accuracy(p, opts):
     return {o["id"] for o in opts if _norm_txt(o["latex"]) == want}
 
 
+# P02 text-SPEC judges — independent copies of the generator's rule tables
+# (authoring guide: verify_bank never imports from unit modules).
+_P02_MOTION_CASES = {
+    "uniform velocity": "\\text{its acceleration is zero}",
+    "constant non-zero acceleration":
+        "\\text{its acceleration does not change with time}",
+    "rest": "\\text{its velocity and acceleration are both zero}",
+    "uniform retardation": "\\text{its acceleration is opposite to its velocity}",
+    "uniform circular motion":
+        "\\text{its acceleration is perpendicular to its velocity}",
+}
+
+
+def _p02_compute_vt_graph(p, opts):
+    n = int(p["n"])
+    want = _norm_txt(f"v = t^{{{n}}}")
+    ids = {o["id"] for o in opts if _norm_txt(o["latex"]) == want}
+    if not ids:
+        raise AssertionError(f"v_t_graph_validity: no option {want!r}")
+    return ids
+
+
+def _p02_compute_uniform_motion(p, opts):
+    label = p["label"]
+    if label not in _P02_MOTION_CASES:
+        raise AssertionError(f"uniform_motion_concept: unknown state {label!r}")
+    want = _norm_txt(_P02_MOTION_CASES[label])
+    ids = {o["id"] for o in opts if _norm_txt(o["latex"]) == want}
+    if not ids:
+        raise AssertionError(f"uniform_motion_concept: no option {want!r}")
+    return ids
+
+
 SPECS = {
     # E07
     "inverting_gain": {
@@ -4868,6 +4901,148 @@ SPECS = {
     "kinematics_avg_velocity": {
         "params": {"u": r"\$u=(\d+)", "v": r"\$v=(\d+)"},
         "compute": lambda p: (p["u"] + p["v"]) / 2,
+    },
+    # P02 Phase 20 — 28 tier-1 PYQ-backed + 4 tier-2 canonical templates.
+    "nth_second_displacement": {
+        "params": {"u": r"\$u=(\d+)", "a": r"\$a=(\d+)", "n": r"\$n=(\d+)"},
+        "compute": lambda p: p["u"] + p["a"] * (2 * p["n"] - 1) / 2,
+    },
+    "x_of_t_analysis": {
+        "params": {"p": r"\$p=(\d+)", "q": r"\$q=(\d+)", "t0": r"t_0=(\d+)"},
+        "compute": lambda p: 6 * p["p"] * p["t0"] + 2 * p["q"],
+    },
+    "turning_point_time": {
+        "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)"},
+        "compute": lambda p: p["b"] / (2 * p["a"]),
+    },
+    "stopping_distance": {
+        "params": {"u": r"\$u=(\d+)", "a": r"\$a=(\d+)"},
+        "compute": lambda p: p["u"] ** 2 / (2 * p["a"]),
+    },
+    "vertical_throw_height": {
+        "params": {"u": r"\$u=(\d+)"},
+        "compute": lambda p: p["u"] ** 2 / 20,
+    },
+    "free_fall_speed_height": {
+        "params": {"H": r"\$H=(\d+)", "v": r"\$v=(\d+)"},
+        "compute": lambda p: p["H"] - p["v"] ** 2 / 20,
+    },
+    "free_fall_from_carrier": {
+        "params": {"vb": r"\$v_b=(\d+)", "h0": r"\$h_0=(\d+)"},
+        "compute": lambda p: (p["h0"] + p["vb"] *
+                              (p["vb"] + sp.sqrt(p["vb"] ** 2 + 20 * p["h0"])) / 10),
+    },
+    "relative_velocity_pursuit": {
+        "params": {"uA": r"\$u_A=(\d+)", "uB": r"\$u_B=(\d+)", "v": r"\$v=(\d+)"},
+        "compute": lambda p: p["uB"] + p["v"] - p["uA"],
+    },
+    "two_phase_motion": {
+        "params": {"a": r"\$a=(\d+)", "t1": r"\$t_1=(\d+)", "t2": r"\$t_2=(\d+)"},
+        "compute": lambda p: p["a"] * p["t1"] ** 2 / 2 + p["a"] * p["t1"] * p["t2"],
+    },
+    "drop_chain_heights": {
+        "params": {"H": r"\$H=(\d+)", "dt": r"\\Delta t=([\d.]+)", "m": r"\$m=(\d+)"},
+        "compute": lambda p: p["H"] - 5 * (p["m"] - 1) ** 2 * p["dt"] ** 2,
+    },
+    "river_boat_crossing": {
+        "params": {"w": r"\$w=(\d+)", "vr": r"\$v_r=(\d+)", "vb": r"\$v_b=(\d+)"},
+        "compute": lambda p: p["vr"] * p["w"] / p["vb"],
+    },
+    "projectile_height_at_time": {
+        "params": {"u": r"\$u=(\d+)", "th": r"\\theta=(\d+)", "t": r"\$t=(\d+)"},
+        "compute": lambda p: (p["u"] * sp.sin(sp.pi * p["th"] / 180) * p["t"]
+                              - 5 * p["t"] ** 2),
+    },
+    "projectile_direction_angle": {
+        "params": {"u": r"\$u=(\d+)", "th": r"\\theta=(\d+)", "t": r"\$t=(\d+)"},
+        "compute": lambda p: ((p["u"] * sp.sin(sp.pi * p["th"] / 180) - 10 * p["t"])
+                              / (p["u"] * sp.cos(sp.pi * p["th"] / 180))),
+    },
+    "projectile_range_ratio": {
+        "params": {"t1": r"\\theta_1=(\d+)", "t2": r"\\theta_2=(\d+)"},
+        "compute": lambda p: (sp.sin(2 * sp.pi * p["t1"] / 180)
+                              / sp.sin(2 * sp.pi * p["t2"] / 180)),
+    },
+    "projectile_height_ratio": {
+        "params": {"t1": r"\\theta_1=(\d+)", "t2": r"\\theta_2=(\d+)"},
+        "compute": lambda p: (sp.sin(sp.pi * p["t1"] / 180) ** 2
+                              / sp.sin(sp.pi * p["t2"] / 180) ** 2),
+    },
+    "projectile_same_range_times": {
+        "params": {"T1": r"\$T_1=(\d+)", "T2": r"\$T_2=(\d+)"},
+        "compute": lambda p: 10 * p["T1"] * p["T2"] / 2,
+    },
+    "projectile_max_range": {
+        "params": {"R": r"\$R=(\d+)"},
+        "compute": lambda p: sp.sqrt(10 * p["R"]),
+    },
+    "projectile_ke_apex": {
+        "params": {"K": r"\$K=(\d+)", "th": r"\\theta=(\d+)"},
+        "compute": lambda p: p["K"] * sp.cos(sp.pi * p["th"] / 180) ** 2,
+    },
+    "projectile_incline_range": {
+        "params": {"u": r"\$u=(\d+)", "al": r"\\alpha=(\d+)", "be": r"\\beta=(\d+)"},
+        "compute": lambda p: (2 * p["u"] * sp.sin(sp.pi * p["al"] / 180)
+                              / (10 * sp.cos(sp.pi * p["be"] / 180))),
+    },
+    "projectile_angular_momentum": {
+        "params": {"m": r"\$m=(\d+)", "u": r"\$u=(\d+)", "th": r"\\theta=(\d+)"},
+        "compute": lambda p: (p["m"] * p["u"] ** 3
+                              * sp.sin(sp.pi * p["th"] / 180) ** 2
+                              * sp.cos(sp.pi * p["th"] / 180) / 20),
+    },
+    "angular_kinematics": {
+        "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)", "t": r"\$t=(\d+)"},
+        "compute": lambda p: 12 * p["a"] * p["t"] ** 2 - 6 * p["b"] * p["t"],
+    },
+    "vertical_circle_energy": {
+        "params": {"n": r"\$n=(\d+)"},
+        "compute": lambda p: 1 + sp.Rational(4, p["n"] ** 2),
+    },
+    "banked_road_friction": {
+        "params": {"r": r"\$r=(\d+)", "v": r"\$v=(\d+)",
+                   "tanth": r"\\tan\\theta = ([\d.]+)"},
+        "compute": lambda p: ((p["v"] ** 2 - 10 * p["r"] * p["tanth"])
+                              / (10 * p["r"] + p["v"] ** 2 * p["tanth"])),
+    },
+    "drum_wall_friction": {
+        "params": {"R": r"\$R=(\d+)", "w": r"\\omega=(\d+)"},
+        "compute": lambda p: 10 / (p["w"] ** 2 * p["R"]),
+    },
+    "turn_pendulum_angle": {
+        "params": {"v": r"\$v=(\d+)", "r": r"\$r=(\d+)"},
+        "compute": lambda p: p["v"] ** 2 / (10 * p["r"]),
+    },
+    "velocity_composition_absolute": {
+        "params": {"L": r"\$L=(\d+)", "v": r"\$v=(\d+)", "w": r"\\omega=(\d+)"},
+        "compute": lambda p: p["v"] + p["w"] * p["L"],
+    },
+    "v_t_graph_validity": {
+        "params": {"n": r"\$n=(\d+)"},
+        "text": True,
+        "compute": _p02_compute_vt_graph,
+    },
+    "uniform_motion_concept": {
+        "params": {"label": r"state of \$\\text\{([\w \-]+)\}\$"},
+        "strings": ("label",),
+        "text": True,
+        "compute": _p02_compute_uniform_motion,
+    },
+    "projectile_time_of_flight": {
+        "params": {"u": r"\$u=(\d+)", "th": r"\\theta=(\d+)"},
+        "compute": lambda p: 2 * p["u"] * sp.sin(sp.pi * p["th"] / 180) / 10,
+    },
+    "vertical_circle_min_velocity": {
+        "params": {"R": r"\$R=([\d.]+)"},
+        "compute": lambda p: sp.sqrt(10 * p["R"]),
+    },
+    "graph_reading_xt_vt": {
+        "params": {"v2": r"\$v_2=(\d+)", "t": r"\$t=(\d+)"},
+        "compute": lambda p: p["v2"] * p["t"] / 2,
+    },
+    "horizontal_projectile": {
+        "params": {"u": r"\$u=(\d+)", "H": r"\$H=(\d+)"},
+        "compute": lambda p: p["u"] * sp.sqrt(p["H"] / 5),
     },
     # P03
     "lnm_net_force": {

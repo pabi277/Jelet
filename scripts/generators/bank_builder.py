@@ -114,6 +114,26 @@ PER_TEMPLATE_TPL = {
     "vernier_zero_error": 4, "screw_reading": 4, "screw_lc": 4,
     "lc_inference": 4, "unit_convert_systems": 4, "dim_consistency": 4,
     "base_vs_derived": 4, "accuracy_precision_scenario": 4,
+    # Phase 20 P02 — exact-four for the four legacy kinematics types and
+    # all 32 new Kinematics templates (36 x 4 = 144).
+    "kinematics_final_velocity": 4, "kinematics_displacement": 4,
+    "kinematics_acceleration": 4, "kinematics_avg_velocity": 4,
+    "nth_second_displacement": 4, "x_of_t_analysis": 4,
+    "turning_point_time": 4, "stopping_distance": 4,
+    "vertical_throw_height": 4, "free_fall_speed_height": 4,
+    "free_fall_from_carrier": 4, "relative_velocity_pursuit": 4,
+    "two_phase_motion": 4, "drop_chain_heights": 4,
+    "river_boat_crossing": 4, "projectile_height_at_time": 4,
+    "projectile_direction_angle": 4, "projectile_range_ratio": 4,
+    "projectile_height_ratio": 4, "projectile_same_range_times": 4,
+    "projectile_max_range": 4, "projectile_ke_apex": 4,
+    "projectile_incline_range": 4, "projectile_angular_momentum": 4,
+    "angular_kinematics": 4, "vertical_circle_energy": 4,
+    "banked_road_friction": 4, "drum_wall_friction": 4,
+    "turn_pendulum_angle": 4, "velocity_composition_absolute": 4,
+    "v_t_graph_validity": 4, "uniform_motion_concept": 4,
+    "projectile_time_of_flight": 4, "vertical_circle_min_velocity": 4,
+    "graph_reading_xt_vt": 4, "horizontal_projectile": 4,
     # Phase 20 M02 — all 41 types, including the four legacy types, emit four.
     "det_infinite_params": 4,
     "det_inconsistent_param": 4,
@@ -305,7 +325,7 @@ MAX_RETRIES = 60
 
 # Units normalized to the owner's exact-four amendment: every type in these units
 # must emit exactly 4 questions and pool exhaustion below four is a hard failure.
-EXACT_FOUR_UNITS = {"M01", "M02", "M03", "M04", "M05", "M06", "M07", "M08", "M09", "M10", "M11", "P01"}
+EXACT_FOUR_UNITS = {"M01", "M02", "M03", "M04", "M05", "M06", "M07", "M08", "M09", "M10", "M11", "P01", "P02"}
 # Legacy types whose original 10-draw ID blocks are preserved when their unit is
 # normalized: only the first four draws keep their shipped IDs; the six surplus
 # slots per block become holes that are NEVER reassigned to different questions
@@ -334,6 +354,8 @@ LEGACY_ID_SLOTS = {
             "prob_and", "prob_or"},
     "P01": {"unit_km_to_m", "unit_g_to_kg",
             "unit_speed_ms", "unit_density"},
+    "P02": {"kinematics_final_velocity", "kinematics_displacement",
+            "kinematics_acceleration", "kinematics_avg_velocity"},
 }
 LEGACY_SLOT_WIDTH = 10
 # Templates in M04 whose original (ci, id_offset) slots from 7982ecf are pinned
