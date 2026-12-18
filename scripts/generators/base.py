@@ -121,6 +121,32 @@ def build_options_cat2(rng: SeededRNG, items):
     return options, correct
 
 
+def build_options_text(rng: SeededRNG, values, correct_indices):
+    """Cat-I option builder for TEXT-valued options (dimensional formulas,
+    unit names, quantity names, equations — P01 families whose keys are not
+    numbers). `values` are raw LaTeX bodies WITHOUT surrounding `$`; each is
+    wrapped as `$...$`. Mirrors `build_options`: shuffle, letter ids, and the
+    canonical positions whose text becomes the key. All values must be
+    distinct strings (numeric `assert_distinct` does not apply here; the
+    text uniqueness gate lives in `verify_bank.py` for `"text"` SPECs).
+    """
+    n = len(values)
+    if len(set(values)) != n:
+        raise AssertionError(f"Duplicate text option values: {values}")
+    perm = list(range(n))
+    rng.shuffle(perm)
+    letters = LETTERS[:n]
+    options = []
+    correct_letters = []
+    for pos, src in enumerate(perm):
+        options.append(
+            {"id": letters[pos], "latex": f"${values[src]}$", "figure": None}
+        )
+        if src in correct_indices:
+            correct_letters.append(letters[pos])
+    return options, correct_letters
+
+
 def verification(note: str) -> dict:
     return {"method": "sympy", "verifiedAt": "2026-11-28", "note": note}
 

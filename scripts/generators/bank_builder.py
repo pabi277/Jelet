@@ -102,6 +102,18 @@ PER_TEMPLATE_TPL = {
     "matrix_singular_param": 4, "matrix_rotation_power": 4,
     "matrix_unipotent_power_3x3": 4, "matrix_adj_scalar_det": 4,
     "matrix_involutory_idempotent": 4,
+    # Phase 20 P01 — exact-four for the four legacy conversion types and
+    # all 23 new Units/Dimensions & Measurement templates (27 x 4 = 108).
+    "unit_km_to_m": 4, "unit_g_to_kg": 4,
+    "unit_speed_ms": 4, "unit_density": 4,
+    "dim_params_equation": 4, "dim_match": 4, "dim_direct": 4,
+    "dim_same_as": 4, "dim_alt_base": 4, "dim_exponent_combo": 4,
+    "unit_of_expression": 4, "sigfig_sum": 4, "sigfig_count": 4,
+    "sigfig_product": 4, "error_pct": 4, "error_abs_lc": 4,
+    "error_relative_readings": 4, "vernier_lc": 4, "vernier_reading": 4,
+    "vernier_zero_error": 4, "screw_reading": 4, "screw_lc": 4,
+    "lc_inference": 4, "unit_convert_systems": 4, "dim_consistency": 4,
+    "base_vs_derived": 4, "accuracy_precision_scenario": 4,
     # Phase 20 M02 — all 41 types, including the four legacy types, emit four.
     "det_infinite_params": 4,
     "det_inconsistent_param": 4,
@@ -293,7 +305,7 @@ MAX_RETRIES = 60
 
 # Units normalized to the owner's exact-four amendment: every type in these units
 # must emit exactly 4 questions and pool exhaustion below four is a hard failure.
-EXACT_FOUR_UNITS = {"M01", "M02", "M03", "M04", "M05", "M06", "M07", "M08", "M09", "M10", "M11"}
+EXACT_FOUR_UNITS = {"M01", "M02", "M03", "M04", "M05", "M06", "M07", "M08", "M09", "M10", "M11", "P01"}
 # Legacy types whose original 10-draw ID blocks are preserved when their unit is
 # normalized: only the first four draws keep their shipped IDs; the six surplus
 # slots per block become holes that are NEVER reassigned to different questions
@@ -320,6 +332,8 @@ LEGACY_ID_SLOTS = {
             "ode_cubic_forcing", "ode_decay_poly"},
     "M11": {"prob_complement", "prob_combination",
             "prob_and", "prob_or"},
+    "P01": {"unit_km_to_m", "unit_g_to_kg",
+            "unit_speed_ms", "unit_density"},
 }
 LEGACY_SLOT_WIDTH = 10
 # Templates in M04 whose original (ci, id_offset) slots from 7982ecf are pinned

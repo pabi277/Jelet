@@ -9,10 +9,10 @@
   "unitIds": [
     "P01"
   ],
-  "questionCount": 40,
-  "maxTwelfths": 480,
-  "recommendedMinutes": 80,
-  "authoringNote": "Procedurally generated, 100% originally authored, SymPy-verified (40 questions).",
+  "questionCount": 108,
+  "maxTwelfths": 1296,
+  "recommendedMinutes": 216,
+  "authoringNote": "Procedurally generated, 100% originally authored, SymPy-verified (108 questions).",
   "questions": [
     {
       "id": "unlim-P01-q001",
@@ -203,290 +203,8 @@
       ]
     },
     {
-      "id": "unlim-P01-q005",
-      "qNumber": 5,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P01",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A distance of $2\\,\\text{km}$ with $n=2$ expressed in metres is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$20$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$2000$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$200$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$2$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "B"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator unit_km_to_m (seed=26404)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "units-dimensions",
-        "conversion"
-      ]
-    },
-    {
-      "id": "unlim-P01-q006",
-      "qNumber": 6,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P01",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A distance of $5\\,\\text{km}$ with $n=5$ expressed in metres is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$5000$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$5$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$500$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$50$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "A"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator unit_km_to_m (seed=26500)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "units-dimensions",
-        "conversion"
-      ]
-    },
-    {
-      "id": "unlim-P01-q007",
-      "qNumber": 7,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P01",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A distance of $8\\,\\text{km}$ with $n=8$ expressed in metres is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$8$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$80$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$800$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$8000$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "D"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator unit_km_to_m (seed=26603)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "units-dimensions",
-        "conversion"
-      ]
-    },
-    {
-      "id": "unlim-P01-q008",
-      "qNumber": 8,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P01",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A distance of $3\\,\\text{km}$ with $n=3$ expressed in metres is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$300$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$3$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$30$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$3000$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "D"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator unit_km_to_m (seed=26700)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "units-dimensions",
-        "conversion"
-      ]
-    },
-    {
-      "id": "unlim-P01-q009",
-      "qNumber": 9,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P01",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A distance of $7\\,\\text{km}$ with $n=7$ expressed in metres is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$7000$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$700$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$70$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$7$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "A"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator unit_km_to_m (seed=26802)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "units-dimensions",
-        "conversion"
-      ]
-    },
-    {
-      "id": "unlim-P01-q010",
-      "qNumber": 10,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P01",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A distance of $9\\,\\text{km}$ with $n=9$ expressed in metres is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$9000$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$900$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$90$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$9$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "A"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator unit_km_to_m (seed=26901)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "units-dimensions",
-        "conversion"
-      ]
-    },
-    {
       "id": "unlim-P01-q011",
-      "qNumber": 11,
+      "qNumber": 5,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P01",
@@ -533,7 +251,7 @@
     },
     {
       "id": "unlim-P01-q012",
-      "qNumber": 12,
+      "qNumber": 6,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P01",
@@ -580,7 +298,7 @@
     },
     {
       "id": "unlim-P01-q013",
-      "qNumber": 13,
+      "qNumber": 7,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P01",
@@ -627,7 +345,7 @@
     },
     {
       "id": "unlim-P01-q014",
-      "qNumber": 14,
+      "qNumber": 8,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P01",
@@ -673,290 +391,8 @@
       ]
     },
     {
-      "id": "unlim-P01-q015",
-      "qNumber": 15,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P01",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A mass of $10000\\,\\text{g}$ with $n=10000$ expressed in kilograms is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$1000$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$10000$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$10$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$100$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "C"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator unit_g_to_kg (seed=27403)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "units-dimensions",
-        "conversion"
-      ]
-    },
-    {
-      "id": "unlim-P01-q016",
-      "qNumber": 16,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P01",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A mass of $3000\\,\\text{g}$ with $n=3000$ expressed in kilograms is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$3000$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$30$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$3$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$300$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "C"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator unit_g_to_kg (seed=27501)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "units-dimensions",
-        "conversion"
-      ]
-    },
-    {
-      "id": "unlim-P01-q017",
-      "qNumber": 17,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P01",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A mass of $9000\\,\\text{g}$ with $n=9000$ expressed in kilograms is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$9000$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$9$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$900$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$90$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "B"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator unit_g_to_kg (seed=27600)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "units-dimensions",
-        "conversion"
-      ]
-    },
-    {
-      "id": "unlim-P01-q018",
-      "qNumber": 18,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P01",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A mass of $5000\\,\\text{g}$ with $n=5000$ expressed in kilograms is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$500$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$50$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$5000$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$5$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "D"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator unit_g_to_kg (seed=27703)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "units-dimensions",
-        "conversion"
-      ]
-    },
-    {
-      "id": "unlim-P01-q019",
-      "qNumber": 19,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P01",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A mass of $8000\\,\\text{g}$ with $n=8000$ expressed in kilograms is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$8000$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$800$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$8$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$80$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "C"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator unit_g_to_kg (seed=27800)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "units-dimensions",
-        "conversion"
-      ]
-    },
-    {
-      "id": "unlim-P01-q020",
-      "qNumber": 20,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P01",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A mass of $7000\\,\\text{g}$ with $n=7000$ expressed in kilograms is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$7$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$70$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$700$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$7000$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "A"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator unit_g_to_kg (seed=27910)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "units-dimensions",
-        "conversion"
-      ]
-    },
-    {
       "id": "unlim-P01-q021",
-      "qNumber": 21,
+      "qNumber": 9,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P01",
@@ -1003,7 +439,7 @@
     },
     {
       "id": "unlim-P01-q022",
-      "qNumber": 22,
+      "qNumber": 10,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P01",
@@ -1050,7 +486,7 @@
     },
     {
       "id": "unlim-P01-q023",
-      "qNumber": 23,
+      "qNumber": 11,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P01",
@@ -1097,7 +533,7 @@
     },
     {
       "id": "unlim-P01-q024",
-      "qNumber": 24,
+      "qNumber": 12,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P01",
@@ -1143,290 +579,8 @@
       ]
     },
     {
-      "id": "unlim-P01-q025",
-      "qNumber": 25,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P01",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A speed of $72\\,\\text{km/h}$ with $n=72$ expressed in m/s is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$\\frac{36}{5}$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$20$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$24$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$21$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "B"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator unit_speed_ms (seed=28403)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "units-dimensions",
-        "conversion"
-      ]
-    },
-    {
-      "id": "unlim-P01-q026",
-      "qNumber": 26,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P01",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A speed of $54\\,\\text{km/h}$ with $n=54$ expressed in m/s is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$\\frac{27}{5}$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$18$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$16$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$15$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "D"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator unit_speed_ms (seed=28501)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "units-dimensions",
-        "conversion"
-      ]
-    },
-    {
-      "id": "unlim-P01-q027",
-      "qNumber": 27,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P01",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A speed of $144\\,\\text{km/h}$ with $n=144$ expressed in m/s is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$41$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$40$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$\\frac{72}{5}$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$48$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "B"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator unit_speed_ms (seed=28601)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "units-dimensions",
-        "conversion"
-      ]
-    },
-    {
-      "id": "unlim-P01-q028",
-      "qNumber": 28,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P01",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A speed of $18\\,\\text{km/h}$ with $n=18$ expressed in m/s is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$4$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$7$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$5$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$6$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "C"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator unit_speed_ms (seed=28704)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "units-dimensions",
-        "conversion"
-      ]
-    },
-    {
-      "id": "unlim-P01-q029",
-      "qNumber": 29,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P01",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A speed of $180\\,\\text{km/h}$ with $n=180$ expressed in m/s is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$18$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$51$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$60$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$50$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "D"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator unit_speed_ms (seed=28801)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "units-dimensions",
-        "conversion"
-      ]
-    },
-    {
-      "id": "unlim-P01-q030",
-      "qNumber": 30,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P01",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A speed of $36\\,\\text{km/h}$ with $n=36$ expressed in m/s is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$11$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$10$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$\\frac{18}{5}$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$12$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "B"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator unit_speed_ms (seed=28906)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "units-dimensions",
-        "conversion"
-      ]
-    },
-    {
       "id": "unlim-P01-q031",
-      "qNumber": 31,
+      "qNumber": 13,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P01",
@@ -1473,7 +627,7 @@
     },
     {
       "id": "unlim-P01-q032",
-      "qNumber": 32,
+      "qNumber": 14,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P01",
@@ -1520,7 +674,7 @@
     },
     {
       "id": "unlim-P01-q033",
-      "qNumber": 33,
+      "qNumber": 15,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P01",
@@ -1567,7 +721,7 @@
     },
     {
       "id": "unlim-P01-q034",
-      "qNumber": 34,
+      "qNumber": 16,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P01",
@@ -1613,82 +767,82 @@
       ]
     },
     {
-      "id": "unlim-P01-q035",
-      "qNumber": 35,
+      "id": "unlim-P01-q041",
+      "qNumber": 17,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P01",
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "A mass of $700\\,\\text{g}$ occupies a volume of $25\\,\\text{cm}^3$ with $m=700$, $V=25$. The density is",
+      "stemLatex": "The physical relation $P + \\dfrac{1}{2} \\rho v^{2} + \\rho g h = \\text{constant}$ holds between the quantities involved. The dimensions of $P$ (in terms of $M$, $L$ and $T$) are",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$28$",
+          "latex": "$MLT^{-1}$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$17500$",
+          "latex": "$L$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$\\frac{1}{28}$",
+          "latex": "$ML^{-1}T^{-2}$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$29$",
+          "latex": "$MLT^{-2}$",
           "figure": null
         }
       ],
       "key": {
         "status": "active",
         "correct": [
-          "A"
+          "C"
         ],
         "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator unit_density (seed=29400)"
+        "sourceRef": "Unlimited generator dim_params_equation (seed=30000)"
       },
-      "difficulty": "easy",
+      "difficulty": "medium",
       "tags": [
         "units-dimensions",
-        "density"
+        "dimensional-analysis"
       ]
     },
     {
-      "id": "unlim-P01-q036",
-      "qNumber": 36,
+      "id": "unlim-P01-q042",
+      "qNumber": 18,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P01",
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "A mass of $100\\,\\text{g}$ occupies a volume of $80\\,\\text{cm}^3$ with $m=100$, $V=80$. The density is",
+      "stemLatex": "The physical relation $E = \\dfrac{p^{2}}{2 m}$ holds between the quantities involved. The dimensions of $p$ (in terms of $M$, $L$ and $T$) are",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$8000$",
+          "latex": "$M^{2}LT^{-2}$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$\\frac{9}{4}$",
+          "latex": "$T^{-1}$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$\\frac{4}{5}$",
+          "latex": "$L^{2}T^{-1}$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$\\frac{5}{4}$",
+          "latex": "$MLT^{-1}$",
           "figure": null
         }
       ],
@@ -1698,91 +852,44 @@
           "D"
         ],
         "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator unit_density (seed=29500)"
+        "sourceRef": "Unlimited generator dim_params_equation (seed=30100)"
       },
-      "difficulty": "easy",
+      "difficulty": "medium",
       "tags": [
         "units-dimensions",
-        "density"
+        "dimensional-analysis"
       ]
     },
     {
-      "id": "unlim-P01-q037",
-      "qNumber": 37,
+      "id": "unlim-P01-q043",
+      "qNumber": 19,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P01",
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "A mass of $100\\,\\text{g}$ occupies a volume of $40\\,\\text{cm}^3$ with $m=100$, $V=40$. The density is",
+      "stemLatex": "The physical relation $F = \\dfrac{G m_{1} m_{2}}{r^{2}}$ holds between the quantities involved. The dimensions of $G$ (in terms of $M$, $L$ and $T$) are",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$\\frac{5}{2}$",
+          "latex": "$ML^{-1}T^{-2}$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$4000$",
+          "latex": "$ML^{-3}$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$\\frac{7}{2}$",
+          "latex": "$M^{-1}L^{3}T^{-2}$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$\\frac{2}{5}$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "A"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator unit_density (seed=29600)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "units-dimensions",
-        "density"
-      ]
-    },
-    {
-      "id": "unlim-P01-q038",
-      "qNumber": 38,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P01",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A mass of $300\\,\\text{g}$ occupies a volume of $80\\,\\text{cm}^3$ with $m=300$, $V=80$. The density is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$\\frac{19}{4}$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$24000$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$\\frac{15}{4}$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$\\frac{4}{15}$",
+          "latex": "$LT^{-2}$",
           "figure": null
         }
       ],
@@ -1792,44 +899,138 @@
           "C"
         ],
         "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator unit_density (seed=29700)"
+        "sourceRef": "Unlimited generator dim_params_equation (seed=30200)"
       },
-      "difficulty": "easy",
+      "difficulty": "medium",
       "tags": [
         "units-dimensions",
-        "density"
+        "dimensional-analysis"
       ]
     },
     {
-      "id": "unlim-P01-q039",
-      "qNumber": 39,
+      "id": "unlim-P01-q044",
+      "qNumber": 20,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P01",
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "A mass of $700\\,\\text{g}$ occupies a volume of $40\\,\\text{cm}^3$ with $m=700$, $V=40$. The density is",
+      "stemLatex": "The physical relation $v = u + a t$ holds between the quantities involved. The dimensions of $a$ (in terms of $M$, $L$ and $T$) are",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$28000$",
+          "latex": "$L$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$\\frac{35}{2}$",
+          "latex": "$M$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$\\frac{2}{35}$",
+          "latex": "$ML^{2}T^{-3}$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$\\frac{37}{2}$",
+          "latex": "$LT^{-2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dim_params_equation (seed=30302)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "units-dimensions",
+        "dimensional-analysis"
+      ]
+    },
+    {
+      "id": "unlim-P01-q045",
+      "qNumber": 21,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Match the quantities in List-I with their dimensional formulae in List-II. List-I: $\\text{I. angular momentum} \\quad \\text{II. acceleration} \\quad \\text{III. velocity} \\quad \\text{IV. force}$ List-II: $\\text{I.} LT^{-2} \\quad \\text{II.} ML^{2}T^{-1} \\quad \\text{III.} MLT^{-2} \\quad \\text{IV.} LT^{-1}$",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$I-II, II-IV, III-I, IV-III$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$I-II, II-I, III-III, IV-IV$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$I-I, II-II, III-IV, IV-III$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$I-II, II-I, III-IV, IV-III$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dim_match (seed=31000)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "units-dimensions",
+        "matching"
+      ]
+    },
+    {
+      "id": "unlim-P01-q046",
+      "qNumber": 22,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Match the quantities in List-I with their dimensional formulae in List-II. List-I: $\\text{I. acceleration} \\quad \\text{II. velocity} \\quad \\text{III. impulse} \\quad \\text{IV. frequency}$ List-II: $\\text{I.} LT^{-1} \\quad \\text{II.} MLT^{-1} \\quad \\text{III.} LT^{-2} \\quad \\text{IV.} T^{-1}$",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$I-I, II-III, III-II, IV-IV$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$I-III, II-I, III-II, IV-IV$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$I-III, II-II, III-I, IV-IV$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$I-III, II-I, III-IV, IV-II$",
           "figure": null
         }
       ],
@@ -1839,44 +1040,138 @@
           "B"
         ],
         "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator unit_density (seed=29800)"
+        "sourceRef": "Unlimited generator dim_match (seed=31100)"
       },
-      "difficulty": "easy",
+      "difficulty": "hard",
       "tags": [
         "units-dimensions",
-        "density"
+        "matching"
       ]
     },
     {
-      "id": "unlim-P01-q040",
-      "qNumber": 40,
+      "id": "unlim-P01-q047",
+      "qNumber": 23,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P01",
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "A mass of $500\\,\\text{g}$ occupies a volume of $25\\,\\text{cm}^3$ with $m=500$, $V=25$. The density is",
+      "stemLatex": "Match the quantities in List-I with their dimensional formulae in List-II. List-I: $\\text{I. angular momentum} \\quad \\text{II. acceleration} \\quad \\text{III. surface tension} \\quad \\text{IV. energy}$ List-II: $\\text{I.} LT^{-2} \\quad \\text{II.} MT^{-2} \\quad \\text{III.} ML^{2}T^{-1} \\quad \\text{IV.} ML^{2}T^{-2}$",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$21$",
+          "latex": "$I-III, II-II, III-I, IV-IV$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$\\frac{1}{20}$",
+          "latex": "$I-I, II-III, III-II, IV-IV$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$20$",
+          "latex": "$I-III, II-I, III-IV, IV-II$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$12500$",
+          "latex": "$I-III, II-I, III-II, IV-IV$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dim_match (seed=31200)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "units-dimensions",
+        "matching"
+      ]
+    },
+    {
+      "id": "unlim-P01-q048",
+      "qNumber": 24,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Match the quantities in List-I with their dimensional formulae in List-II. List-I: $\\text{I. energy} \\quad \\text{II. acceleration} \\quad \\text{III. angular momentum} \\quad \\text{IV. velocity}$ List-II: $\\text{I.} ML^{2}T^{-2} \\quad \\text{II.} LT^{-1} \\quad \\text{III.} ML^{2}T^{-1} \\quad \\text{IV.} LT^{-2}$",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$I-I, II-IV, III-III, IV-II$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$I-I, II-IV, III-II, IV-III$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$I-IV, II-I, III-III, IV-II$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$I-I, II-III, III-IV, IV-II$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dim_match (seed=31300)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "units-dimensions",
+        "matching"
+      ]
+    },
+    {
+      "id": "unlim-P01-q049",
+      "qNumber": 25,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The dimensions of $\\text{impulse}$ (in terms of $M$, $L$ and $T$) are",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$ML^{-1}T^{-2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$L$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$MLT^{-1}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$ML^{2}T^{-3}$",
           "figure": null
         }
       ],
@@ -1886,12 +1181,3913 @@
           "C"
         ],
         "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator unit_density (seed=29900)"
+        "sourceRef": "Unlimited generator dim_direct (seed=32000)"
       },
       "difficulty": "easy",
       "tags": [
         "units-dimensions",
-        "density"
+        "dimensional-analysis"
+      ]
+    },
+    {
+      "id": "unlim-P01-q050",
+      "qNumber": 26,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The dimensions of $\\text{velocity}$ (in terms of $M$, $L$ and $T$) are",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$LT^{-1}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$M^{2}LT^{-2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$ML^{2}T^{-2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$M$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dim_direct (seed=32100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "units-dimensions",
+        "dimensional-analysis"
+      ]
+    },
+    {
+      "id": "unlim-P01-q051",
+      "qNumber": 27,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The dimensions of $\\text{acceleration}$ (in terms of $M$, $L$ and $T$) are",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$M^{2}LT^{-2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$LT^{-2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$M$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$ML^{-2}T^{-2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dim_direct (seed=32200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "units-dimensions",
+        "dimensional-analysis"
+      ]
+    },
+    {
+      "id": "unlim-P01-q052",
+      "qNumber": 28,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The dimensions of $\\text{tension}$ (in terms of $M$, $L$ and $T$) are",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$T$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$MLT^{-2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$M$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$ML^{2}T^{-2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dim_direct (seed=32300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "units-dimensions",
+        "dimensional-analysis"
+      ]
+    },
+    {
+      "id": "unlim-P01-q053",
+      "qNumber": 29,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The dimensions of $\\text{angular velocity}$ are the same as those of",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{tension}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{acceleration}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{velocity}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{frequency}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dim_same_as (seed=33000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "units-dimensions",
+        "dimensional-analysis"
+      ]
+    },
+    {
+      "id": "unlim-P01-q054",
+      "qNumber": 30,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The dimensions of $\\text{momentum}$ are the same as those of",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{angular momentum}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{heat}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{density}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{impulse}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dim_same_as (seed=33100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "units-dimensions",
+        "dimensional-analysis"
+      ]
+    },
+    {
+      "id": "unlim-P01-q055",
+      "qNumber": 31,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The dimensions of $\\text{tension}$ are $\\text{NOT}$ the same as those of",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{thrust}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{acceleration}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{force}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{weight}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dim_same_as (seed=33200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "units-dimensions",
+        "dimensional-analysis"
+      ]
+    },
+    {
+      "id": "unlim-P01-q056",
+      "qNumber": 32,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The dimensions of $\\text{pressure}$ are the same as those of",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{heat}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{viscosity}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{stress}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{energy}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dim_same_as (seed=33300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "units-dimensions",
+        "dimensional-analysis"
+      ]
+    },
+    {
+      "id": "unlim-P01-q057",
+      "qNumber": 33,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Which of the following expresses $P$ in terms of $E$ and $t$?",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$E^{3} t^{-1}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$E^{-1} t^{-1}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$E t^{-1}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$E^{2} t^{-1}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dim_alt_base (seed=34000)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "units-dimensions",
+        "dimensional-analysis"
+      ]
+    },
+    {
+      "id": "unlim-P01-q058",
+      "qNumber": 34,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Which of the following expresses $E$ in terms of $m$ and $v$?",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$m^{3} v^{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$m^{-1} v^{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$m^{2} v^{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$m v^{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dim_alt_base (seed=34100)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "units-dimensions",
+        "dimensional-analysis"
+      ]
+    },
+    {
+      "id": "unlim-P01-q059",
+      "qNumber": 35,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Which of the following expresses $F$ in terms of $m$ and $a$?",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$a^{2} m$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$a^{3} m$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$a^{-1} m$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$m a$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dim_alt_base (seed=34201)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "units-dimensions",
+        "dimensional-analysis"
+      ]
+    },
+    {
+      "id": "unlim-P01-q060",
+      "qNumber": 36,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Which of the following expresses $P$ in terms of $F$ and $v$?",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$F^{3} v$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$F^{2} v$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$F v$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$F^{-1} v$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dim_alt_base (seed=34300)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "units-dimensions",
+        "dimensional-analysis"
+      ]
+    },
+    {
+      "id": "unlim-P01-q061",
+      "qNumber": 37,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The quantity $F v$ has dimensions $M^{a}L^{b}T^{c}$. If $k = a + 2b + c$, then $k$ equals",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$1$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dim_exponent_combo (seed=35000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "units-dimensions",
+        "dimensional-analysis"
+      ]
+    },
+    {
+      "id": "unlim-P01-q062",
+      "qNumber": 38,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The quantity $E t^{-1}$ has dimensions $M^{a}L^{b}T^{c}$. If $k = 2a - b + c$, then $k$ equals",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-2$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-3$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-4$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-1$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dim_exponent_combo (seed=35100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "units-dimensions",
+        "dimensional-analysis"
+      ]
+    },
+    {
+      "id": "unlim-P01-q063",
+      "qNumber": 39,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The quantity $\\dfrac{m v}{t}$ has dimensions $M^{a}L^{b}T^{c}$. If $k = a + 2b + c$, then $k$ equals",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$0$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$3$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dim_exponent_combo (seed=35200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "units-dimensions",
+        "dimensional-analysis"
+      ]
+    },
+    {
+      "id": "unlim-P01-q064",
+      "qNumber": 40,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The quantity $m g h$ has dimensions $M^{a}L^{b}T^{c}$. If $k = a + 2b + c$, then $k$ equals",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$2$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dim_exponent_combo (seed=35300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "units-dimensions",
+        "dimensional-analysis"
+      ]
+    },
+    {
+      "id": "unlim-P01-q065",
+      "qNumber": 41,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The SI unit of $F s$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{N}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{s}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{J}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{kg}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator unit_of_expression (seed=36000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "units-dimensions",
+        "si-units"
+      ]
+    },
+    {
+      "id": "unlim-P01-q066",
+      "qNumber": 42,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The SI unit of $t$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{N}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{J}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{s}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{m}/\\text{s}^{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator unit_of_expression (seed=36100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "units-dimensions",
+        "si-units"
+      ]
+    },
+    {
+      "id": "unlim-P01-q067",
+      "qNumber": 43,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The SI unit of $F m^{-1}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{Hz}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{W}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{m}/\\text{s}^{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{Pa}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator unit_of_expression (seed=36200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "units-dimensions",
+        "si-units"
+      ]
+    },
+    {
+      "id": "unlim-P01-q068",
+      "qNumber": 44,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The SI unit of $v^{2} a^{-1}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{m}/\\text{s}^{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{W}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{Hz}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{m}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator unit_of_expression (seed=36300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "units-dimensions",
+        "si-units"
+      ]
+    },
+    {
+      "id": "unlim-P01-q069",
+      "qNumber": 45,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The result of $0.45 + 2.30$ (same unit), rounded to the correct number of significant figures, has how many significant figures?",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$2$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator sigfig_sum (seed=37000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "units-dimensions",
+        "significant-figures"
+      ]
+    },
+    {
+      "id": "unlim-P01-q070",
+      "qNumber": 46,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The result of $1.234 + 5.60$ (same unit), rounded to the correct number of significant figures, has how many significant figures?",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$5$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator sigfig_sum (seed=37100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "units-dimensions",
+        "significant-figures"
+      ]
+    },
+    {
+      "id": "unlim-P01-q071",
+      "qNumber": 47,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The result of $3.1415 + 0.07$ (same unit), rounded to the correct number of significant figures, has how many significant figures?",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$5$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator sigfig_sum (seed=37200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "units-dimensions",
+        "significant-figures"
+      ]
+    },
+    {
+      "id": "unlim-P01-q072",
+      "qNumber": 48,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The result of $9.8765 + 1.2$ (same unit), rounded to the correct number of significant figures, has how many significant figures?",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$5$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator sigfig_sum (seed=37300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "units-dimensions",
+        "significant-figures"
+      ]
+    },
+    {
+      "id": "unlim-P01-q073",
+      "qNumber": 49,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The number of significant figures in $0.500$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$5$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator sigfig_count (seed=38000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "units-dimensions",
+        "significant-figures"
+      ]
+    },
+    {
+      "id": "unlim-P01-q074",
+      "qNumber": 50,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The number of significant figures in $12.40$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator sigfig_count (seed=38100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "units-dimensions",
+        "significant-figures"
+      ]
+    },
+    {
+      "id": "unlim-P01-q075",
+      "qNumber": 51,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The number of significant figures in $7.00$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$2$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator sigfig_count (seed=38200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "units-dimensions",
+        "significant-figures"
+      ]
+    },
+    {
+      "id": "unlim-P01-q076",
+      "qNumber": 52,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The number of significant figures in $3.050$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$5$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator sigfig_count (seed=38300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "units-dimensions",
+        "significant-figures"
+      ]
+    },
+    {
+      "id": "unlim-P01-q077",
+      "qNumber": 53,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The product $0.25 \\times 8.4$, rounded to the correct number of significant figures, equals",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{11}{10}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{41}{10}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{21}{10}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{31}{10}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator sigfig_product (seed=39000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "units-dimensions",
+        "significant-figures"
+      ]
+    },
+    {
+      "id": "unlim-P01-q078",
+      "qNumber": 54,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The product $4.2 \\times 1.5$, rounded to the correct number of significant figures, equals",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{73}{10}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{53}{10}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{83}{10}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{63}{10}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator sigfig_product (seed=39100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "units-dimensions",
+        "significant-figures"
+      ]
+    },
+    {
+      "id": "unlim-P01-q079",
+      "qNumber": 55,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The product $2.4 \\times 1.35$, rounded to the correct number of significant figures, equals",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{26}{5}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{16}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{21}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{11}{5}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator sigfig_product (seed=39200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "units-dimensions",
+        "significant-figures"
+      ]
+    },
+    {
+      "id": "unlim-P01-q080",
+      "qNumber": 56,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The product $2.5 \\times 3.16$, rounded to the correct number of significant figures, equals",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{99}{10}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{89}{10}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{69}{10}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{79}{10}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator sigfig_product (seed=39300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "units-dimensions",
+        "significant-figures"
+      ]
+    },
+    {
+      "id": "unlim-P01-q081",
+      "qNumber": 57,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "In the expression $X = \\dfrac{\\sqrt{a} b}{c^{2}}$, the percentage errors in $a$, $b$ and $c$ are $8\\%$, $10\\%$ and $3\\%$ respectively. The percentage error in $X$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$22$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$21$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$19$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator error_pct (seed=40000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "units-dimensions",
+        "errors"
+      ]
+    },
+    {
+      "id": "unlim-P01-q082",
+      "qNumber": 58,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "In the expression $X = a b^{2} c^{-1}$, the percentage errors in $a$, $b$ and $c$ are $6\\%$, $6\\%$ and $2\\%$ respectively. The percentage error in $X$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$19$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$21$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$22$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$20$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator error_pct (seed=40100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "units-dimensions",
+        "errors"
+      ]
+    },
+    {
+      "id": "unlim-P01-q083",
+      "qNumber": 59,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "In the expression $X = \\dfrac{\\sqrt{a} b}{c^{2}}$, the percentage errors in $a$, $b$ and $c$ are $8\\%$, $8\\%$ and $8\\%$ respectively. The percentage error in $X$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$29$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$30$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$27$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$28$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator error_pct (seed=40200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "units-dimensions",
+        "errors"
+      ]
+    },
+    {
+      "id": "unlim-P01-q084",
+      "qNumber": 60,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "In the expression $X = \\dfrac{\\sqrt{a} b}{c^{2}}$, the percentage errors in $a$, $b$ and $c$ are $4\\%$, $5\\%$ and $3\\%$ respectively. The percentage error in $X$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$12$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$14$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$15$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$13$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator error_pct (seed=40300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "units-dimensions",
+        "errors"
+      ]
+    },
+    {
+      "id": "unlim-P01-q085",
+      "qNumber": 61,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A wire of length $L$ and cross-section $A$ is pulled by a force $F$, and $E = \\dfrac{F L}{A}$. The readings are $F = 150$ N with least count $1$ N, $L = 1.2$ m with least count $0.02$ m, and $A = 0.08$ $\\text{m}^{2}$ with least count $0.002$ $\\text{m}^{2}$. The absolute error in $E$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{435}{4}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{285}{4}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{375}{4}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{105}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator error_abs_lc (seed=41000)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "units-dimensions",
+        "errors"
+      ]
+    },
+    {
+      "id": "unlim-P01-q086",
+      "qNumber": 62,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A wire of length $L$ and cross-section $A$ is pulled by a force $F$, and $E = \\dfrac{F L}{A}$. The readings are $F = 150$ N with least count $1$ N, $L = 0.4$ m with least count $0.05$ m, and $A = 0.08$ $\\text{m}^{2}$ with least count $0.001$ $\\text{m}^{2}$. The absolute error in $E$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{115}{8}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{395}{4}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{865}{8}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{825}{8}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator error_abs_lc (seed=41100)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "units-dimensions",
+        "errors"
+      ]
+    },
+    {
+      "id": "unlim-P01-q087",
+      "qNumber": 63,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A wire of length $L$ and cross-section $A$ is pulled by a force $F$, and $E = \\dfrac{F L}{A}$. The readings are $F = 200$ N with least count $0.5$ N, $L = 0.5$ m with least count $0.05$ m, and $A = 0.02$ $\\text{m}^{2}$ with least count $0.002$ $\\text{m}^{2}$. The absolute error in $E$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1000$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$500$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1025}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{2025}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator error_abs_lc (seed=41200)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "units-dimensions",
+        "errors"
+      ]
+    },
+    {
+      "id": "unlim-P01-q088",
+      "qNumber": 64,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A wire of length $L$ and cross-section $A$ is pulled by a force $F$, and $E = \\dfrac{F L}{A}$. The readings are $F = 100$ N with least count $2$ N, $L = 0.5$ m with least count $0.02$ m, and $A = 0.02$ $\\text{m}^{2}$ with least count $0.002$ $\\text{m}^{2}$. The absolute error in $E$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$350$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$300$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$150$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$400$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator error_abs_lc (seed=41300)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "units-dimensions",
+        "errors"
+      ]
+    },
+    {
+      "id": "unlim-P01-q089",
+      "qNumber": 65,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Four measurements of a length are $x_{1} = 4.7$, $x_{2} = 4.8$, $x_{3} = 4.6$ and $x_{4} = 4.9$ cm. The relative error in the mean (mean absolute deviation divided by the mean) is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{4}{95}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{95}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{10}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{2}{95}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator error_relative_readings (seed=42000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "units-dimensions",
+        "errors"
+      ]
+    },
+    {
+      "id": "unlim-P01-q090",
+      "qNumber": 66,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Four measurements of a length are $x_{1} = 1.85$, $x_{2} = 1.9$, $x_{3} = 2$ and $x_{4} = 1.95$ cm. The relative error in the mean (mean absolute deviation divided by the mean) is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{20}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{4}{77}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{77}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{2}{77}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator error_relative_readings (seed=42100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "units-dimensions",
+        "errors"
+      ]
+    },
+    {
+      "id": "unlim-P01-q091",
+      "qNumber": 67,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Four measurements of a length are $x_{1} = 5.42$, $x_{2} = 5.44$, $x_{3} = 5.4$ and $x_{4} = 5.46$ cm. The relative error in the mean (mean absolute deviation divided by the mean) is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{4}{543}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{543}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{50}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{2}{543}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator error_relative_readings (seed=42200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "units-dimensions",
+        "errors"
+      ]
+    },
+    {
+      "id": "unlim-P01-q092",
+      "qNumber": 68,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Four measurements of a length are $x_{1} = 5.55$, $x_{2} = 5.5$, $x_{3} = 5.45$ and $x_{4} = 5.4$ cm. The relative error in the mean (mean absolute deviation divided by the mean) is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{20}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{2}{219}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{219}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{4}{219}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator error_relative_readings (seed=42300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "units-dimensions",
+        "errors"
+      ]
+    },
+    {
+      "id": "unlim-P01-q093",
+      "qNumber": 69,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "On a vernier caliper, $20$ vernier scale divisions coincide with $19$ main scale divisions, the main scale being divided into $0.5$ mm parts. The least count of the vernier is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{19}{40}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{4}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{40}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vernier_lc (seed=43000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "units-dimensions",
+        "vernier"
+      ]
+    },
+    {
+      "id": "unlim-P01-q094",
+      "qNumber": 70,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "On a vernier caliper, $10$ vernier scale divisions coincide with $9$ main scale divisions, the main scale being divided into $1$ mm parts. The least count of the vernier is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{10}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{9}{10}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vernier_lc (seed=43100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "units-dimensions",
+        "vernier"
+      ]
+    },
+    {
+      "id": "unlim-P01-q095",
+      "qNumber": 71,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "On a vernier caliper, $100$ vernier scale divisions coincide with $99$ main scale divisions, the main scale being divided into $1$ mm parts. The least count of the vernier is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{99}{100}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{100}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vernier_lc (seed=43200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "units-dimensions",
+        "vernier"
+      ]
+    },
+    {
+      "id": "unlim-P01-q096",
+      "qNumber": 72,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "On a vernier caliper, $50$ vernier scale divisions coincide with $49$ main scale divisions, the main scale being divided into $0.5$ mm parts. The least count of the vernier is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{49}{100}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{100}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{4}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vernier_lc (seed=43301)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "units-dimensions",
+        "vernier"
+      ]
+    },
+    {
+      "id": "unlim-P01-q097",
+      "qNumber": 73,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A vernier caliper has least count $0.1$ mm. Its main scale reads $30$ mm and the $3$-th vernier division coincides with a main scale division. The zero error is $-0.03$ mm. The measured length is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{303}{10}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{759}{25}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{3027}{100}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{3033}{100}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vernier_reading (seed=44000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "units-dimensions",
+        "vernier"
+      ]
+    },
+    {
+      "id": "unlim-P01-q098",
+      "qNumber": 74,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A vernier caliper has least count $0.05$ mm. Its main scale reads $5$ mm and the $7$-th vernier division coincides with a main scale division. The zero error is $0.06$ mm. The measured length is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{107}{20}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{541}{100}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{529}{100}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{523}{100}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vernier_reading (seed=44100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "units-dimensions",
+        "vernier"
+      ]
+    },
+    {
+      "id": "unlim-P01-q099",
+      "qNumber": 75,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A vernier caliper has least count $0.01$ mm. Its main scale reads $12$ mm and the $7$-th vernier division coincides with a main scale division. The zero error is $0.10$ mm. The measured length is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1217}{100}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1207}{100}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1187}{100}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1197}{100}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vernier_reading (seed=44200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "units-dimensions",
+        "vernier"
+      ]
+    },
+    {
+      "id": "unlim-P01-q100",
+      "qNumber": 76,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A vernier caliper has least count $0.1$ mm. Its main scale reads $41$ mm and the $5$-th vernier division coincides with a main scale division. The zero error is $-0.03$ mm. The measured length is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1039}{25}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{4153}{100}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{4147}{100}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{83}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vernier_reading (seed=44300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "units-dimensions",
+        "vernier"
+      ]
+    },
+    {
+      "id": "unlim-P01-q101",
+      "qNumber": 77,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "With the jaws closed, the zero of the vernier scale lies $0.08$ mm to the $\\text{left}$ of the main scale zero. The zero error of the caliper is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{2}{25}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{25}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$- \\frac{1}{25}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$- \\frac{2}{25}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vernier_zero_error (seed=45000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "units-dimensions",
+        "vernier"
+      ]
+    },
+    {
+      "id": "unlim-P01-q102",
+      "qNumber": 78,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "With the jaws closed, the zero of the vernier scale lies $0.06$ mm to the $\\text{left}$ of the main scale zero. The zero error of the caliper is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$- \\frac{3}{50}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{3}{100}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$- \\frac{3}{100}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{3}{50}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vernier_zero_error (seed=45100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "units-dimensions",
+        "vernier"
+      ]
+    },
+    {
+      "id": "unlim-P01-q103",
+      "qNumber": 79,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "With the jaws closed, the zero of the vernier scale lies $0.04$ mm to the $\\text{left}$ of the main scale zero. The zero error of the caliper is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{50}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$- \\frac{1}{50}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{25}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$- \\frac{1}{25}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vernier_zero_error (seed=45200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "units-dimensions",
+        "vernier"
+      ]
+    },
+    {
+      "id": "unlim-P01-q104",
+      "qNumber": 80,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "With the jaws closed, the zero of the vernier scale lies $0.15$ mm to the $\\text{right}$ of the main scale zero. The zero error of the caliper is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{3}{20}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{3}{40}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$- \\frac{3}{20}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$- \\frac{3}{40}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vernier_zero_error (seed=45301)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "units-dimensions",
+        "vernier"
+      ]
+    },
+    {
+      "id": "unlim-P01-q105",
+      "qNumber": 81,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A screw gauge has pitch $0.5$ mm and $200$ circular divisions. The main scale reads $23$ mm (the half-millimetre mark is $\\text{visible}$), the $25$-th circular division coincides, and the zero error is $0.03$ mm. The reading is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{9437}{400}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{9413}{400}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{377}{16}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{9401}{400}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator screw_reading (seed=46000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "units-dimensions",
+        "screw-gauge"
+      ]
+    },
+    {
+      "id": "unlim-P01-q106",
+      "qNumber": 82,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A screw gauge has pitch $0.5$ mm and $50$ circular divisions. The main scale reads $10$ mm (the half-millimetre mark is $\\text{visible}$), the $25$-th circular division coincides, and the zero error is $0.02$ mm. The reading is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{43}{4}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1073}{100}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1077}{100}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1071}{100}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator screw_reading (seed=46100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "units-dimensions",
+        "screw-gauge"
+      ]
+    },
+    {
+      "id": "unlim-P01-q107",
+      "qNumber": 83,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A screw gauge has pitch $0.5$ mm and $100$ circular divisions. The main scale reads $7$ mm (the half-millimetre mark is $\\text{visible}$), the $12$-th circular division coincides, and the zero error is $0.03$ mm. The reading is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{15}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{189}{25}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{753}{100}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{759}{100}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator screw_reading (seed=46200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "units-dimensions",
+        "screw-gauge"
+      ]
+    },
+    {
+      "id": "unlim-P01-q108",
+      "qNumber": 84,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A screw gauge has pitch $0.5$ mm and $200$ circular divisions. The main scale reads $12$ mm (the half-millimetre mark is $\\text{visible}$), the $12$-th circular division coincides, and the zero error is $0.02$ mm. The reading is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{251}{20}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1249}{100}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1253}{100}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1251}{100}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator screw_reading (seed=46300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "units-dimensions",
+        "screw-gauge"
+      ]
+    },
+    {
+      "id": "unlim-P01-q109",
+      "qNumber": 85,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The spindle of a screw gauge advances $5$ mm in $5$ complete rotations, and the circular scale has $100$ divisions. The least count of the gauge is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{20}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{100}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{200}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator screw_lc (seed=47000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "units-dimensions",
+        "screw-gauge"
+      ]
+    },
+    {
+      "id": "unlim-P01-q110",
+      "qNumber": 86,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The spindle of a screw gauge advances $2$ mm in $10$ complete rotations, and the circular scale has $100$ divisions. The least count of the gauge is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{500}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{50}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{1000}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator screw_lc (seed=47100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "units-dimensions",
+        "screw-gauge"
+      ]
+    },
+    {
+      "id": "unlim-P01-q111",
+      "qNumber": 87,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The spindle of a screw gauge advances $2$ mm in $2$ complete rotations, and the circular scale has $50$ divisions. The least count of the gauge is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{100}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{25}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{50}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator screw_lc (seed=47200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "units-dimensions",
+        "screw-gauge"
+      ]
+    },
+    {
+      "id": "unlim-P01-q112",
+      "qNumber": 88,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The spindle of a screw gauge advances $1.5$ mm in $4$ complete rotations, and the circular scale has $100$ divisions. The least count of the gauge is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{3}{1600}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{3}{200}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{3}{8}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{3}{800}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator screw_lc (seed=47300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "units-dimensions",
+        "screw-gauge"
+      ]
+    },
+    {
+      "id": "unlim-P01-q113",
+      "qNumber": 89,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An instrument gives the readings $2.5$, $2.55$, $2.6$, $2.75$ mm. The least count of the instrument is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{20}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{10}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{40}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{4}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator lc_inference (seed=48000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "units-dimensions",
+        "measurement"
+      ]
+    },
+    {
+      "id": "unlim-P01-q114",
+      "qNumber": 90,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An instrument gives the readings $2.5$, $2.54$, $2.56$, $2.6$ mm. The least count of the instrument is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{10}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{50}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{25}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{100}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator lc_inference (seed=48100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "units-dimensions",
+        "measurement"
+      ]
+    },
+    {
+      "id": "unlim-P01-q115",
+      "qNumber": 91,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An instrument gives the readings $0.75$, $0.8$, $0.9$, $0.95$ mm. The least count of the instrument is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{40}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{20}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{4}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{10}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator lc_inference (seed=48200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "units-dimensions",
+        "measurement"
+      ]
+    },
+    {
+      "id": "unlim-P01-q116",
+      "qNumber": 92,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An instrument gives the readings $5$, $5.01$, $5.04$, $5.06$ mm. The least count of the instrument is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{200}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{20}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{100}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{50}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator lc_inference (seed=48300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "units-dimensions",
+        "measurement"
+      ]
+    },
+    {
+      "id": "unlim-P01-q117",
+      "qNumber": 93,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "$2$ $\\text{dyne}$ expressed in $\\text{newton}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{500000}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{50000}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{5000}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator unit_convert_systems (seed=49000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "units-dimensions",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unlim-P01-q118",
+      "qNumber": 94,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "$2$ $\\text{bar}$ expressed in $\\text{pascal}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$200000$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$2000000$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$20000$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator unit_convert_systems (seed=49100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "units-dimensions",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unlim-P01-q119",
+      "qNumber": 95,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "$4$ $\\text{dyne}$ expressed in $\\text{newton}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{250000}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{25000}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{2500}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator unit_convert_systems (seed=49200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "units-dimensions",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unlim-P01-q120",
+      "qNumber": 96,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "$3$ $\\text{gauss}$ expressed in $\\text{tesla}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{3}{100000}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{3}{1000}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{3}{10000}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$3$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator unit_convert_systems (seed=49300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "units-dimensions",
+        "conversion"
+      ]
+    },
+    {
+      "id": "unlim-P01-q121",
+      "qNumber": 97,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Which of the following relations between the quantities $E$, $F$, $a$, $m$, $p$, $t$, $v$ is dimensionally consistent?",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$F = p t^{-1}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$F = m v$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$p = m a$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$E = m v$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dim_consistency (seed=50000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "units-dimensions",
+        "dimensional-analysis"
+      ]
+    },
+    {
+      "id": "unlim-P01-q122",
+      "qNumber": 98,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Which of the following relations between the quantities $F$, $P$, $V$, $a$, $d$, $m$, $p$, $v$ is dimensionally consistent?",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$P = F v^{-1}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$p = m a$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$d = m V^{-1}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$F = p v$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dim_consistency (seed=50100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "units-dimensions",
+        "dimensional-analysis"
+      ]
+    },
+    {
+      "id": "unlim-P01-q123",
+      "qNumber": 99,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Which of the following relations between the quantities $E$, $F$, $m$, $s$, $t$, $v$ is dimensionally consistent?",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$E = m v$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$E = m v^{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$E = F v$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$s = v t^{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dim_consistency (seed=50200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "units-dimensions",
+        "dimensional-analysis"
+      ]
+    },
+    {
+      "id": "unlim-P01-q124",
+      "qNumber": 100,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Which of the following relations between the quantities $E$, $F$, $P$, $p$, $s$, $t$, $v$ is dimensionally consistent?",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$P = F s$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$F = p v$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$s = v t$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$E = F v$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator dim_consistency (seed=50300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "units-dimensions",
+        "dimensional-analysis"
+      ]
+    },
+    {
+      "id": "unlim-P01-q125",
+      "qNumber": 101,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Which of the following is a $\\text{derived}$ SI unit? Candidates: $\\text{metre, mole, second, watt}$",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{metre}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{mole}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{watt}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{second}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator base_vs_derived (seed=51000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "units-dimensions",
+        "si-units"
+      ]
+    },
+    {
+      "id": "unlim-P01-q126",
+      "qNumber": 102,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Which of the following is a $\\text{base}$ SI unit? Candidates: $\\text{ampere, coulomb, hertz, joule}$",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{coulomb}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{ampere}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{hertz}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{joule}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator base_vs_derived (seed=51100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "units-dimensions",
+        "si-units"
+      ]
+    },
+    {
+      "id": "unlim-P01-q127",
+      "qNumber": 103,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Which of the following is a $\\text{base}$ SI unit? Candidates: $\\text{coulomb, joule, kelvin, ohm}$",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{coulomb}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{kelvin}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{ohm}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{joule}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator base_vs_derived (seed=51200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "units-dimensions",
+        "si-units"
+      ]
+    },
+    {
+      "id": "unlim-P01-q128",
+      "qNumber": 104,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Which of the following is a $\\text{derived}$ SI unit? Candidates: $\\text{candela, kilogram, mole, watt}$",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{mole}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{candela}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{kilogram}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{watt}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator base_vs_derived (seed=51300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "units-dimensions",
+        "si-units"
+      ]
+    },
+    {
+      "id": "unlim-P01-q129",
+      "qNumber": 105,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Instrument $A$ and instrument $B$ measure a length whose true value is $100$ mm. Instrument $A$ has least count $0.1$ mm, mean reading $100.3$ mm and spread $0.2$ mm; instrument $B$ has least count $0.1$ mm, mean reading $100.6$ mm and spread $0.2$ mm. Which statement is correct?",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{A is more precise than B}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{B is more precise than A}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{A is more accurate than B}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{A has better resolution than B}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator accuracy_precision_scenario (seed=52000)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "units-dimensions",
+        "measurement"
+      ]
+    },
+    {
+      "id": "unlim-P01-q130",
+      "qNumber": 106,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Instrument $A$ and instrument $B$ measure a length whose true value is $50$ mm. Instrument $A$ has least count $0.05$ mm, mean reading $50.6$ mm and spread $0.1$ mm; instrument $B$ has least count $0.1$ mm, mean reading $50.2$ mm and spread $0.1$ mm. Which statement is correct?",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{A is more accurate than B}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{A has better resolution than B}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{A is more precise than B}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{B is more precise than A}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator accuracy_precision_scenario (seed=52100)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "units-dimensions",
+        "measurement"
+      ]
+    },
+    {
+      "id": "unlim-P01-q131",
+      "qNumber": 107,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Instrument $A$ and instrument $B$ measure a length whose true value is $200$ mm. Instrument $A$ has least count $0.1$ mm, mean reading $200.8$ mm and spread $0.05$ mm; instrument $B$ has least count $0.1$ mm, mean reading $200.3$ mm and spread $0.8$ mm. Which statement is correct?",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{A is more precise than B}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{A is more accurate than B}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{B is more precise than A}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{A has better resolution than B}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator accuracy_precision_scenario (seed=52200)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "units-dimensions",
+        "measurement"
+      ]
+    },
+    {
+      "id": "unlim-P01-q132",
+      "qNumber": 108,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P01",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Instrument $A$ and instrument $B$ measure a length whose true value is $100$ mm. Instrument $A$ has least count $0.05$ mm, mean reading $101$ mm and spread $0.2$ mm; instrument $B$ has least count $0.1$ mm, mean reading $100.2$ mm and spread $0.2$ mm. Which statement is correct?",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{A has better resolution than B}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{A is more accurate than B}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{A is more precise than B}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{B is more precise than A}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator accuracy_precision_scenario (seed=52300)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "units-dimensions",
+        "measurement"
       ]
     }
   ]
