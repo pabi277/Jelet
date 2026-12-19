@@ -4315,3 +4315,12 @@ recreated first).
 
 `tests/phase17-qa-harness.test.mjs` totals updated `3180 → 3276`
 (allowed by reviewer-prompt criterion 10).
+
+### Step 8 — review requested (2026-12-18)
+
+- **Step 8:** reviewer prompt written out in full in chat; tracker P03 row
+  set to `GATES GREEN — Step 8 re-review pending` (verdict pending — no
+  self-approval, no DONE without the reviewer). PR **#36** opened with the
+  full gate table. Not merged (no owner sign-off for P03 yet).
+- **Mail system section included in the prompt** (file part DONE at
+  `006829e`); status email actually sent via the Gmail connector each reply.
