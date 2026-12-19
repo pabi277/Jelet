@@ -61,96 +61,6 @@
         "note": "sympy: v = u + a*t = 20."
       }
     },
-    "unlim-P02-q005": {
-      "conceptSummary": "$v=u+at$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Apply v = u + at",
-          "bodyLatex": "$v = 10 + 3\\cdot4 = 22\\,\\text{m/s}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: v = u + a*t = 22."
-      }
-    },
-    "unlim-P02-q006": {
-      "conceptSummary": "$v=u+at$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Apply v = u + at",
-          "bodyLatex": "$v = 10 + 3\\cdot3 = 19\\,\\text{m/s}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: v = u + a*t = 19."
-      }
-    },
-    "unlim-P02-q007": {
-      "conceptSummary": "$v=u+at$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Apply v = u + at",
-          "bodyLatex": "$v = 8 + 3\\cdot2 = 14\\,\\text{m/s}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: v = u + a*t = 14."
-      }
-    },
-    "unlim-P02-q008": {
-      "conceptSummary": "$v=u+at$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Apply v = u + at",
-          "bodyLatex": "$v = 2 + 3\\cdot2 = 8\\,\\text{m/s}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: v = u + a*t = 8."
-      }
-    },
-    "unlim-P02-q009": {
-      "conceptSummary": "$v=u+at$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Apply v = u + at",
-          "bodyLatex": "$v = 2 + 1\\cdot3 = 5\\,\\text{m/s}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: v = u + a*t = 5."
-      }
-    },
-    "unlim-P02-q010": {
-      "conceptSummary": "$v=u+at$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Apply v = u + at",
-          "bodyLatex": "$v = 10 + 1\\cdot5 = 15\\,\\text{m/s}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: v = u + a*t = 15."
-      }
-    },
     "unlim-P02-q011": {
       "conceptSummary": "$s=ut+\\dfrac{1}{2}at^2$.",
       "steps": [
@@ -209,96 +119,6 @@
         "method": "sympy",
         "verifiedAt": "2026-11-28",
         "note": "sympy: s = u*t + a*t^2/2 = 21."
-      }
-    },
-    "unlim-P02-q015": {
-      "conceptSummary": "$s=ut+\\dfrac{1}{2}at^2$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Apply s = ut + at²/2",
-          "bodyLatex": "$s = 4\\cdot4 + \\frac{a\\cdot t^2}{2} = 32\\,\\text{m}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: s = u*t + a*t^2/2 = 32."
-      }
-    },
-    "unlim-P02-q016": {
-      "conceptSummary": "$s=ut+\\dfrac{1}{2}at^2$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Apply s = ut + at²/2",
-          "bodyLatex": "$s = 4\\cdot4 + \\frac{a\\cdot t^2}{2} = 40\\,\\text{m}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: s = u*t + a*t^2/2 = 40."
-      }
-    },
-    "unlim-P02-q017": {
-      "conceptSummary": "$s=ut+\\dfrac{1}{2}at^2$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Apply s = ut + at²/2",
-          "bodyLatex": "$s = 6\\cdot2 + \\frac{a\\cdot t^2}{2} = 16\\,\\text{m}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: s = u*t + a*t^2/2 = 16."
-      }
-    },
-    "unlim-P02-q018": {
-      "conceptSummary": "$s=ut+\\dfrac{1}{2}at^2$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Apply s = ut + at²/2",
-          "bodyLatex": "$s = 2\\cdot4 + \\frac{a\\cdot t^2}{2} = 32\\,\\text{m}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: s = u*t + a*t^2/2 = 32."
-      }
-    },
-    "unlim-P02-q019": {
-      "conceptSummary": "$s=ut+\\dfrac{1}{2}at^2$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Apply s = ut + at²/2",
-          "bodyLatex": "$s = 2\\cdot3 + \\frac{a\\cdot t^2}{2} = \\frac{21}{2}\\,\\text{m}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: s = u*t + a*t^2/2 = 21/2."
-      }
-    },
-    "unlim-P02-q020": {
-      "conceptSummary": "$s=ut+\\dfrac{1}{2}at^2$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Apply s = ut + at²/2",
-          "bodyLatex": "$s = 4\\cdot2 + \\frac{a\\cdot t^2}{2} = 14\\,\\text{m}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: s = u*t + a*t^2/2 = 14."
       }
     },
     "unlim-P02-q021": {
@@ -361,96 +181,6 @@
         "note": "sympy: a = (v-u)/t = 1."
       }
     },
-    "unlim-P02-q025": {
-      "conceptSummary": "$a=\\dfrac{v-u}{t}$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Apply a = (v-u)/t",
-          "bodyLatex": "$a = \\frac{16-10}{5} = \\frac{6}{5}\\,\\text{m/s}^2$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: a = (v-u)/t = 6/5."
-      }
-    },
-    "unlim-P02-q026": {
-      "conceptSummary": "$a=\\dfrac{v-u}{t}$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Apply a = (v-u)/t",
-          "bodyLatex": "$a = \\frac{10-8}{5} = \\frac{2}{5}\\,\\text{m/s}^2$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: a = (v-u)/t = 2/5."
-      }
-    },
-    "unlim-P02-q027": {
-      "conceptSummary": "$a=\\dfrac{v-u}{t}$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Apply a = (v-u)/t",
-          "bodyLatex": "$a = \\frac{20-10}{5} = 2\\,\\text{m/s}^2$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: a = (v-u)/t = 2."
-      }
-    },
-    "unlim-P02-q028": {
-      "conceptSummary": "$a=\\dfrac{v-u}{t}$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Apply a = (v-u)/t",
-          "bodyLatex": "$a = \\frac{12-10}{5} = \\frac{2}{5}\\,\\text{m/s}^2$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: a = (v-u)/t = 2/5."
-      }
-    },
-    "unlim-P02-q029": {
-      "conceptSummary": "$a=\\dfrac{v-u}{t}$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Apply a = (v-u)/t",
-          "bodyLatex": "$a = \\frac{16-2}{5} = \\frac{14}{5}\\,\\text{m/s}^2$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: a = (v-u)/t = 14/5."
-      }
-    },
-    "unlim-P02-q030": {
-      "conceptSummary": "$a=\\dfrac{v-u}{t}$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Apply a = (v-u)/t",
-          "bodyLatex": "$a = \\frac{20-6}{2} = 7\\,\\text{m/s}^2$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: a = (v-u)/t = 7."
-      }
-    },
     "unlim-P02-q031": {
       "conceptSummary": "For uniform acceleration, $v_{avg}=\\dfrac{u+v}{2}$.",
       "steps": [
@@ -511,94 +241,2444 @@
         "note": "sympy: v_avg = (u+v)/2 = 8."
       }
     },
-    "unlim-P02-q035": {
-      "conceptSummary": "For uniform acceleration, $v_{avg}=\\dfrac{u+v}{2}$.",
+    "unlim-P02-q041": {
+      "conceptSummary": "$S_n = u + \\dfrac{a}{2}(2n-1)$ (nth-second formula).",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Average of initial and final",
-          "bodyLatex": "$v_{avg} = \\frac{4+14}{2} = 9\\,\\text{m/s}$."
+          "title": "Apply the nth-second formula",
+          "bodyLatex": "$S_n = 8 + \\dfrac{6}{2}\\cdot(18 - 1) = 59\\,\\text{m}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: v_avg = (u+v)/2 = 9."
+        "note": "sympy: S_n = u + a(2n-1)/2 = 59."
       }
     },
-    "unlim-P02-q036": {
-      "conceptSummary": "For uniform acceleration, $v_{avg}=\\dfrac{u+v}{2}$.",
+    "unlim-P02-q042": {
+      "conceptSummary": "$S_n = u + \\dfrac{a}{2}(2n-1)$ (nth-second formula).",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Average of initial and final",
-          "bodyLatex": "$v_{avg} = \\frac{2+16}{2} = 9\\,\\text{m/s}$."
+          "title": "Apply the nth-second formula",
+          "bodyLatex": "$S_n = 10 + \\dfrac{6}{2}\\cdot(20 - 1) = 67\\,\\text{m}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: v_avg = (u+v)/2 = 9."
+        "note": "sympy: S_n = u + a(2n-1)/2 = 67."
       }
     },
-    "unlim-P02-q037": {
-      "conceptSummary": "For uniform acceleration, $v_{avg}=\\dfrac{u+v}{2}$.",
+    "unlim-P02-q043": {
+      "conceptSummary": "$S_n = u + \\dfrac{a}{2}(2n-1)$ (nth-second formula).",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Average of initial and final",
-          "bodyLatex": "$v_{avg} = \\frac{6+12}{2} = 9\\,\\text{m/s}$."
+          "title": "Apply the nth-second formula",
+          "bodyLatex": "$S_n = 8 + \\dfrac{6}{2}\\cdot(14 - 1) = 47\\,\\text{m}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: v_avg = (u+v)/2 = 9."
+        "note": "sympy: S_n = u + a(2n-1)/2 = 47."
       }
     },
-    "unlim-P02-q038": {
-      "conceptSummary": "For uniform acceleration, $v_{avg}=\\dfrac{u+v}{2}$.",
+    "unlim-P02-q044": {
+      "conceptSummary": "$S_n = u + \\dfrac{a}{2}(2n-1)$ (nth-second formula).",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Average of initial and final",
-          "bodyLatex": "$v_{avg} = \\frac{8+16}{2} = 12\\,\\text{m/s}$."
+          "title": "Apply the nth-second formula",
+          "bodyLatex": "$S_n = 6 + \\dfrac{6}{2}\\cdot(14 - 1) = 45\\,\\text{m}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: v_avg = (u+v)/2 = 12."
+        "note": "sympy: S_n = u + a(2n-1)/2 = 45."
       }
     },
-    "unlim-P02-q039": {
-      "conceptSummary": "For uniform acceleration, $v_{avg}=\\dfrac{u+v}{2}$.",
+    "unlim-P02-q045": {
+      "conceptSummary": "$a(t) = \\dfrac{d^2 x}{dt^2} = 6pt + 2q$.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Average of initial and final",
-          "bodyLatex": "$v_{avg} = \\frac{8+10}{2} = 9\\,\\text{m/s}$."
+          "title": "Differentiate twice",
+          "bodyLatex": "$v = 3p t^2 + 2q t$ and $a = 6p t + 2q$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate at the given time",
+          "bodyLatex": "$a(4) = 6\\cdot3\\cdot4 + 2\\cdot2 = 76\\,\\text{m/s}^2$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: v_avg = (u+v)/2 = 9."
+        "note": "sympy: a(t0) = 6*p*t0 + 2*q = 76."
       }
     },
-    "unlim-P02-q040": {
-      "conceptSummary": "For uniform acceleration, $v_{avg}=\\dfrac{u+v}{2}$.",
+    "unlim-P02-q046": {
+      "conceptSummary": "$a(t) = \\dfrac{d^2 x}{dt^2} = 6pt + 2q$.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Average of initial and final",
-          "bodyLatex": "$v_{avg} = \\frac{2+10}{2} = 6\\,\\text{m/s}$."
+          "title": "Differentiate twice",
+          "bodyLatex": "$v = 3p t^2 + 2q t$ and $a = 6p t + 2q$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate at the given time",
+          "bodyLatex": "$a(5) = 6\\cdot1\\cdot5 + 2\\cdot8 = 46\\,\\text{m/s}^2$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: v_avg = (u+v)/2 = 6."
+        "note": "sympy: a(t0) = 6*p*t0 + 2*q = 46."
+      }
+    },
+    "unlim-P02-q047": {
+      "conceptSummary": "$a(t) = \\dfrac{d^2 x}{dt^2} = 6pt + 2q$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Differentiate twice",
+          "bodyLatex": "$v = 3p t^2 + 2q t$ and $a = 6p t + 2q$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate at the given time",
+          "bodyLatex": "$a(5) = 6\\cdot4\\cdot5 + 2\\cdot10 = 140\\,\\text{m/s}^2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: a(t0) = 6*p*t0 + 2*q = 140."
+      }
+    },
+    "unlim-P02-q048": {
+      "conceptSummary": "$a(t) = \\dfrac{d^2 x}{dt^2} = 6pt + 2q$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Differentiate twice",
+          "bodyLatex": "$v = 3p t^2 + 2q t$ and $a = 6p t + 2q$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate at the given time",
+          "bodyLatex": "$a(5) = 6\\cdot1\\cdot5 + 2\\cdot10 = 50\\,\\text{m/s}^2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: a(t0) = 6*p*t0 + 2*q = 50."
+      }
+    },
+    "unlim-P02-q049": {
+      "conceptSummary": "$v = \\dfrac{dx}{dt} = 2at - b$; the turning point solves $v = 0$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Set the velocity to zero",
+          "bodyLatex": "$2a t - b = 0 \\Rightarrow t = \\dfrac{b}{2a}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Substitute the values",
+          "bodyLatex": "$t = \\dfrac{12}{2\\cdot1} = 6\\,\\text{s}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: t = b/(2a) = 6."
+      }
+    },
+    "unlim-P02-q050": {
+      "conceptSummary": "$v = \\dfrac{dx}{dt} = 2at - b$; the turning point solves $v = 0$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Set the velocity to zero",
+          "bodyLatex": "$2a t - b = 0 \\Rightarrow t = \\dfrac{b}{2a}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Substitute the values",
+          "bodyLatex": "$t = \\dfrac{6}{2\\cdot1} = 3\\,\\text{s}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: t = b/(2a) = 3."
+      }
+    },
+    "unlim-P02-q051": {
+      "conceptSummary": "$v = \\dfrac{dx}{dt} = 2at - b$; the turning point solves $v = 0$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Set the velocity to zero",
+          "bodyLatex": "$2a t - b = 0 \\Rightarrow t = \\dfrac{b}{2a}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Substitute the values",
+          "bodyLatex": "$t = \\dfrac{6}{2\\cdot5} = \\frac{3}{5}\\,\\text{s}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: t = b/(2a) = 3/5."
+      }
+    },
+    "unlim-P02-q052": {
+      "conceptSummary": "$v = \\dfrac{dx}{dt} = 2at - b$; the turning point solves $v = 0$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Set the velocity to zero",
+          "bodyLatex": "$2a t - b = 0 \\Rightarrow t = \\dfrac{b}{2a}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Substitute the values",
+          "bodyLatex": "$t = \\dfrac{10}{2\\cdot2} = \\frac{5}{2}\\,\\text{s}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: t = b/(2a) = 5/2."
+      }
+    },
+    "unlim-P02-q053": {
+      "conceptSummary": "$v^2 = u^2 - 2as$ with $v = 0$ gives $s = \\dfrac{u^2}{2a}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply v^2 = u^2 - 2as",
+          "bodyLatex": "$0 = 40^2 - 2\\cdot10\\cdot s \\Rightarrow s = \\dfrac{40^2}{2\\cdot10} = 80\\,\\text{m}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: s = u^2/(2a) = 80."
+      }
+    },
+    "unlim-P02-q054": {
+      "conceptSummary": "$v^2 = u^2 - 2as$ with $v = 0$ gives $s = \\dfrac{u^2}{2a}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply v^2 = u^2 - 2as",
+          "bodyLatex": "$0 = 30^2 - 2\\cdot2\\cdot s \\Rightarrow s = \\dfrac{30^2}{2\\cdot2} = 225\\,\\text{m}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: s = u^2/(2a) = 225."
+      }
+    },
+    "unlim-P02-q055": {
+      "conceptSummary": "$v^2 = u^2 - 2as$ with $v = 0$ gives $s = \\dfrac{u^2}{2a}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply v^2 = u^2 - 2as",
+          "bodyLatex": "$0 = 30^2 - 2\\cdot4\\cdot s \\Rightarrow s = \\dfrac{30^2}{2\\cdot4} = \\frac{225}{2}\\,\\text{m}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: s = u^2/(2a) = 225/2."
+      }
+    },
+    "unlim-P02-q056": {
+      "conceptSummary": "$v^2 = u^2 - 2as$ with $v = 0$ gives $s = \\dfrac{u^2}{2a}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply v^2 = u^2 - 2as",
+          "bodyLatex": "$0 = 60^2 - 2\\cdot2\\cdot s \\Rightarrow s = \\dfrac{60^2}{2\\cdot2} = 900\\,\\text{m}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: s = u^2/(2a) = 900."
+      }
+    },
+    "unlim-P02-q057": {
+      "conceptSummary": "At the top $v = 0$, so $v^2 = u^2 - 2gH$ gives $H = \\dfrac{u^2}{2g}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply v^2 = u^2 - 2gH",
+          "bodyLatex": "$0 = 20^2 - 2\\cdot10\\cdot H \\Rightarrow H = \\dfrac{20^2}{20} = 20\\,\\text{m}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: H = u^2/(2g) = 20."
+      }
+    },
+    "unlim-P02-q058": {
+      "conceptSummary": "At the top $v = 0$, so $v^2 = u^2 - 2gH$ gives $H = \\dfrac{u^2}{2g}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply v^2 = u^2 - 2gH",
+          "bodyLatex": "$0 = 80^2 - 2\\cdot10\\cdot H \\Rightarrow H = \\dfrac{80^2}{20} = 320\\,\\text{m}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: H = u^2/(2g) = 320."
+      }
+    },
+    "unlim-P02-q059": {
+      "conceptSummary": "At the top $v = 0$, so $v^2 = u^2 - 2gH$ gives $H = \\dfrac{u^2}{2g}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply v^2 = u^2 - 2gH",
+          "bodyLatex": "$0 = 50^2 - 2\\cdot10\\cdot H \\Rightarrow H = \\dfrac{50^2}{20} = 125\\,\\text{m}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: H = u^2/(2g) = 125."
+      }
+    },
+    "unlim-P02-q060": {
+      "conceptSummary": "At the top $v = 0$, so $v^2 = u^2 - 2gH$ gives $H = \\dfrac{u^2}{2g}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply v^2 = u^2 - 2gH",
+          "bodyLatex": "$0 = 30^2 - 2\\cdot10\\cdot H \\Rightarrow H = \\dfrac{30^2}{20} = 45\\,\\text{m}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: H = u^2/(2g) = 45."
+      }
+    },
+    "unlim-P02-q061": {
+      "conceptSummary": "$v^2 = 2gy$ for the fall from rest, so the height above ground is $H - v^2/2g$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Distance already fallen",
+          "bodyLatex": "$y = \\dfrac{v^2}{2g} = \\dfrac{30^2}{20} = 45\\,\\text{m}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Height above ground",
+          "bodyLatex": "$h = H - y = 100 - 45 = 55\\,\\text{m}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: h = H - v^2/(2g) = 55."
+      }
+    },
+    "unlim-P02-q062": {
+      "conceptSummary": "$v^2 = 2gy$ for the fall from rest, so the height above ground is $H - v^2/2g$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Distance already fallen",
+          "bodyLatex": "$y = \\dfrac{v^2}{2g} = \\dfrac{30^2}{20} = 45\\,\\text{m}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Height above ground",
+          "bodyLatex": "$h = H - y = 200 - 45 = 155\\,\\text{m}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: h = H - v^2/(2g) = 155."
+      }
+    },
+    "unlim-P02-q063": {
+      "conceptSummary": "$v^2 = 2gy$ for the fall from rest, so the height above ground is $H - v^2/2g$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Distance already fallen",
+          "bodyLatex": "$y = \\dfrac{v^2}{2g} = \\dfrac{20^2}{20} = 20\\,\\text{m}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Height above ground",
+          "bodyLatex": "$h = H - y = 100 - 20 = 80\\,\\text{m}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: h = H - v^2/(2g) = 80."
+      }
+    },
+    "unlim-P02-q064": {
+      "conceptSummary": "$v^2 = 2gy$ for the fall from rest, so the height above ground is $H - v^2/2g$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Distance already fallen",
+          "bodyLatex": "$y = \\dfrac{v^2}{2g} = \\dfrac{20^2}{20} = 20\\,\\text{m}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Height above ground",
+          "bodyLatex": "$h = H - y = 50 - 20 = 30\\,\\text{m}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: h = H - v^2/(2g) = 30."
+      }
+    },
+    "unlim-P02-q065": {
+      "conceptSummary": "The stone keeps the upward speed $v_b$; the fall time solves $-h_0 = v_b t - \\tfrac{1}{2} g t^2$, then the balloon rises $v_b t$ more.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Time of flight of the stone",
+          "bodyLatex": "$-\\!30 = 25\\,t - 5t^2 \\Rightarrow t = \\dfrac{25 + \\sqrt{25^2 + 20\\cdot30}}{10} = 6\\,\\text{s}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Balloon's rise in that time",
+          "bodyLatex": "$h = h_0 + v_b t = 30 + 25\\cdot6 = 180\\,\\text{m}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: t = (v_b + sqrt(v_b^2+20 h0))/10 = 6; h = 180."
+      }
+    },
+    "unlim-P02-q066": {
+      "conceptSummary": "The stone keeps the upward speed $v_b$; the fall time solves $-h_0 = v_b t - \\tfrac{1}{2} g t^2$, then the balloon rises $v_b t$ more.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Time of flight of the stone",
+          "bodyLatex": "$-\\!20 = 15\\,t - 5t^2 \\Rightarrow t = \\dfrac{15 + \\sqrt{15^2 + 20\\cdot20}}{10} = 4\\,\\text{s}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Balloon's rise in that time",
+          "bodyLatex": "$h = h_0 + v_b t = 20 + 15\\cdot4 = 80\\,\\text{m}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: t = (v_b + sqrt(v_b^2+20 h0))/10 = 4; h = 80."
+      }
+    },
+    "unlim-P02-q067": {
+      "conceptSummary": "The stone keeps the upward speed $v_b$; the fall time solves $-h_0 = v_b t - \\tfrac{1}{2} g t^2$, then the balloon rises $v_b t$ more.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Time of flight of the stone",
+          "bodyLatex": "$-\\!60 = 5\\,t - 5t^2 \\Rightarrow t = \\dfrac{5 + \\sqrt{5^2 + 20\\cdot60}}{10} = 4\\,\\text{s}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Balloon's rise in that time",
+          "bodyLatex": "$h = h_0 + v_b t = 60 + 5\\cdot4 = 80\\,\\text{m}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: t = (v_b + sqrt(v_b^2+20 h0))/10 = 4; h = 80."
+      }
+    },
+    "unlim-P02-q068": {
+      "conceptSummary": "The stone keeps the upward speed $v_b$; the fall time solves $-h_0 = v_b t - \\tfrac{1}{2} g t^2$, then the balloon rises $v_b t$ more.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Time of flight of the stone",
+          "bodyLatex": "$-\\!40 = 10\\,t - 5t^2 \\Rightarrow t = \\dfrac{10 + \\sqrt{10^2 + 20\\cdot40}}{10} = 4\\,\\text{s}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Balloon's rise in that time",
+          "bodyLatex": "$h = h_0 + v_b t = 40 + 10\\cdot4 = 80\\,\\text{m}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: t = (v_b + sqrt(v_b^2+20 h0))/10 = 4; h = 80."
+      }
+    },
+    "unlim-P02-q069": {
+      "conceptSummary": "Speed relative to the ground is $u_B + v$; subtract $u_A$ for the speed relative to car $A$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Ground speed of the stone",
+          "bodyLatex": "$v_{\\text{ground}} = u_B + v = 10 + 50 = 60\\,\\text{m/s}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Go to car A's frame",
+          "bodyLatex": "$v_{A} = v_{\\text{ground}} - u_A = 60 - 30 = 30\\,\\text{m/s}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: v_A = u_B + v - u_A = 30."
+      }
+    },
+    "unlim-P02-q070": {
+      "conceptSummary": "Speed relative to the ground is $u_B + v$; subtract $u_A$ for the speed relative to car $A$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Ground speed of the stone",
+          "bodyLatex": "$v_{\\text{ground}} = u_B + v = 10 + 30 = 40\\,\\text{m/s}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Go to car A's frame",
+          "bodyLatex": "$v_{A} = v_{\\text{ground}} - u_A = 40 - 30 = 10\\,\\text{m/s}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: v_A = u_B + v - u_A = 10."
+      }
+    },
+    "unlim-P02-q071": {
+      "conceptSummary": "Speed relative to the ground is $u_B + v$; subtract $u_A$ for the speed relative to car $A$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Ground speed of the stone",
+          "bodyLatex": "$v_{\\text{ground}} = u_B + v = 5 + 60 = 65\\,\\text{m/s}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Go to car A's frame",
+          "bodyLatex": "$v_{A} = v_{\\text{ground}} - u_A = 65 - 30 = 35\\,\\text{m/s}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: v_A = u_B + v - u_A = 35."
+      }
+    },
+    "unlim-P02-q072": {
+      "conceptSummary": "Speed relative to the ground is $u_B + v$; subtract $u_A$ for the speed relative to car $A$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Ground speed of the stone",
+          "bodyLatex": "$v_{\\text{ground}} = u_B + v = 5 + 30 = 35\\,\\text{m/s}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Go to car A's frame",
+          "bodyLatex": "$v_{A} = v_{\\text{ground}} - u_A = 35 - 25 = 10\\,\\text{m/s}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: v_A = u_B + v - u_A = 10."
+      }
+    },
+    "unlim-P02-q073": {
+      "conceptSummary": "Distance = acceleration-phase distance $\\tfrac{1}{2}at_1^2$ plus cruise-phase distance $(at_1)t_2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Acceleration phase",
+          "bodyLatex": "$s_1 = \\tfrac{1}{2}\\cdot2\\cdot10^2 = 100\\,\\text{m}$; final speed $v = 2\\cdot10 = 20\\,\\text{m/s}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Cruise phase and total",
+          "bodyLatex": "$s_2 = 20\\cdot10 = 200\\,\\text{m}$; $s = 100 + 200 = 300\\,\\text{m}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: s = a t1^2/2 + a t1 t2 = 300."
+      }
+    },
+    "unlim-P02-q074": {
+      "conceptSummary": "Distance = acceleration-phase distance $\\tfrac{1}{2}at_1^2$ plus cruise-phase distance $(at_1)t_2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Acceleration phase",
+          "bodyLatex": "$s_1 = \\tfrac{1}{2}\\cdot2\\cdot5^2 = 25\\,\\text{m}$; final speed $v = 2\\cdot5 = 10\\,\\text{m/s}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Cruise phase and total",
+          "bodyLatex": "$s_2 = 10\\cdot10 = 100\\,\\text{m}$; $s = 25 + 100 = 125\\,\\text{m}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: s = a t1^2/2 + a t1 t2 = 125."
+      }
+    },
+    "unlim-P02-q075": {
+      "conceptSummary": "Distance = acceleration-phase distance $\\tfrac{1}{2}at_1^2$ plus cruise-phase distance $(at_1)t_2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Acceleration phase",
+          "bodyLatex": "$s_1 = \\tfrac{1}{2}\\cdot3\\cdot20^2 = 600\\,\\text{m}$; final speed $v = 3\\cdot20 = 60\\,\\text{m/s}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Cruise phase and total",
+          "bodyLatex": "$s_2 = 60\\cdot30 = 1800\\,\\text{m}$; $s = 600 + 1800 = 2400\\,\\text{m}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: s = a t1^2/2 + a t1 t2 = 2400."
+      }
+    },
+    "unlim-P02-q076": {
+      "conceptSummary": "Distance = acceleration-phase distance $\\tfrac{1}{2}at_1^2$ plus cruise-phase distance $(at_1)t_2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Acceleration phase",
+          "bodyLatex": "$s_1 = \\tfrac{1}{2}\\cdot4\\cdot5^2 = 50\\,\\text{m}$; final speed $v = 4\\cdot5 = 20\\,\\text{m/s}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Cruise phase and total",
+          "bodyLatex": "$s_2 = 20\\cdot30 = 600\\,\\text{m}$; $s = 50 + 600 = 650\\,\\text{m}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: s = a t1^2/2 + a t1 t2 = 650."
+      }
+    },
+    "unlim-P02-q077": {
+      "conceptSummary": "Every drop falls the same way, spaced $\\Delta t$ apart; the $m$-th drop has been falling $(m-1)\\Delta t$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Time already fallen by drop m",
+          "bodyLatex": "$t_m = (m - 1)\\Delta t = 2 \\times 1.5 = 3\\,\\text{s}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Its height above the floor",
+          "bodyLatex": "$h = H - \\tfrac{1}{2} g t_m^2 = 180 - 5\\cdot3^2 = 135\\,\\text{m}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: h = H - 5 (m-1)^2 dt^2 = 135 (H = 5 (k dt)^2 = 180)."
+      }
+    },
+    "unlim-P02-q078": {
+      "conceptSummary": "Every drop falls the same way, spaced $\\Delta t$ apart; the $m$-th drop has been falling $(m-1)\\Delta t$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Time already fallen by drop m",
+          "bodyLatex": "$t_m = (m - 1)\\Delta t = 3 \\times 1 = 3\\,\\text{s}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Its height above the floor",
+          "bodyLatex": "$h = H - \\tfrac{1}{2} g t_m^2 = 320 - 5\\cdot3^2 = 275\\,\\text{m}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: h = H - 5 (m-1)^2 dt^2 = 275 (H = 5 (k dt)^2 = 320)."
+      }
+    },
+    "unlim-P02-q079": {
+      "conceptSummary": "Every drop falls the same way, spaced $\\Delta t$ apart; the $m$-th drop has been falling $(m-1)\\Delta t$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Time already fallen by drop m",
+          "bodyLatex": "$t_m = (m - 1)\\Delta t = 3 \\times 0.5 = \\frac{3}{2}\\,\\text{s}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Its height above the floor",
+          "bodyLatex": "$h = H - \\tfrac{1}{2} g t_m^2 = 45 - 5\\cdot\\frac{3}{2}^2 = \\frac{135}{4}\\,\\text{m}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: h = H - 5 (m-1)^2 dt^2 = 135/4 (H = 5 (k dt)^2 = 45)."
+      }
+    },
+    "unlim-P02-q080": {
+      "conceptSummary": "Every drop falls the same way, spaced $\\Delta t$ apart; the $m$-th drop has been falling $(m-1)\\Delta t$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Time already fallen by drop m",
+          "bodyLatex": "$t_m = (m - 1)\\Delta t = 2 \\times 0.5 = 1\\,\\text{s}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Its height above the floor",
+          "bodyLatex": "$h = H - \\tfrac{1}{2} g t_m^2 = 20 - 5\\cdot1^2 = 15\\,\\text{m}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: h = H - 5 (m-1)^2 dt^2 = 15 (H = 5 (k dt)^2 = 20)."
+      }
+    },
+    "unlim-P02-q081": {
+      "conceptSummary": "Minimum time means heading perpendicular: $t = w/v_b$; the river carries the boat $v_r t$ downstream.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Crossing time",
+          "bodyLatex": "$t = \\dfrac{w}{v_b} = \\dfrac{200}{30} = \\frac{20}{3}\\,\\text{s}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Downstream drift",
+          "bodyLatex": "$d = v_r t = 5 \\times \\frac{20}{3} = \\frac{100}{3}\\,\\text{m}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: d = v_r w / v_b = 100/3."
+      }
+    },
+    "unlim-P02-q082": {
+      "conceptSummary": "Minimum time means heading perpendicular: $t = w/v_b$; the river carries the boat $v_r t$ downstream.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Crossing time",
+          "bodyLatex": "$t = \\dfrac{w}{v_b} = \\dfrac{200}{15} = \\frac{40}{3}\\,\\text{s}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Downstream drift",
+          "bodyLatex": "$d = v_r t = 6 \\times \\frac{40}{3} = 80\\,\\text{m}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: d = v_r w / v_b = 80."
+      }
+    },
+    "unlim-P02-q083": {
+      "conceptSummary": "Minimum time means heading perpendicular: $t = w/v_b$; the river carries the boat $v_r t$ downstream.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Crossing time",
+          "bodyLatex": "$t = \\dfrac{w}{v_b} = \\dfrac{300}{20} = 15\\,\\text{s}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Downstream drift",
+          "bodyLatex": "$d = v_r t = 4 \\times 15 = 60\\,\\text{m}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: d = v_r w / v_b = 60."
+      }
+    },
+    "unlim-P02-q084": {
+      "conceptSummary": "Minimum time means heading perpendicular: $t = w/v_b$; the river carries the boat $v_r t$ downstream.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Crossing time",
+          "bodyLatex": "$t = \\dfrac{w}{v_b} = \\dfrac{150}{20} = \\frac{15}{2}\\,\\text{s}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Downstream drift",
+          "bodyLatex": "$d = v_r t = 10 \\times \\frac{15}{2} = 75\\,\\text{m}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: d = v_r w / v_b = 75."
+      }
+    },
+    "unlim-P02-q085": {
+      "conceptSummary": "$y = u\\sin\\theta\\, t - \\tfrac{1}{2} g t^2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Vertical component",
+          "bodyLatex": "$u_y = u\\sin\\theta = 50\\sin60^\\circ = 25 \\cdot \\sqrt{3}\\,\\text{m/s}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Height at time t",
+          "bodyLatex": "$y = 25 \\cdot \\sqrt{3}\\cdot3 - 5\\cdot3^2 = -45 + 75 \\cdot \\sqrt{3}\\,\\text{m}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: y = u sin(theta) t - 5 t^2 = -45 + 75*sqrt(3)."
+      }
+    },
+    "unlim-P02-q086": {
+      "conceptSummary": "$y = u\\sin\\theta\\, t - \\tfrac{1}{2} g t^2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Vertical component",
+          "bodyLatex": "$u_y = u\\sin\\theta = 60\\sin60^\\circ = 30 \\cdot \\sqrt{3}\\,\\text{m/s}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Height at time t",
+          "bodyLatex": "$y = 30 \\cdot \\sqrt{3}\\cdot3 - 5\\cdot3^2 = -45 + 90 \\cdot \\sqrt{3}\\,\\text{m}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: y = u sin(theta) t - 5 t^2 = -45 + 90*sqrt(3)."
+      }
+    },
+    "unlim-P02-q087": {
+      "conceptSummary": "$y = u\\sin\\theta\\, t - \\tfrac{1}{2} g t^2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Vertical component",
+          "bodyLatex": "$u_y = u\\sin\\theta = 30\\sin60^\\circ = 15 \\cdot \\sqrt{3}\\,\\text{m/s}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Height at time t",
+          "bodyLatex": "$y = 15 \\cdot \\sqrt{3}\\cdot1 - 5\\cdot1^2 = -5 + 15 \\cdot \\sqrt{3}\\,\\text{m}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: y = u sin(theta) t - 5 t^2 = -5 + 15*sqrt(3)."
+      }
+    },
+    "unlim-P02-q088": {
+      "conceptSummary": "$y = u\\sin\\theta\\, t - \\tfrac{1}{2} g t^2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Vertical component",
+          "bodyLatex": "$u_y = u\\sin\\theta = 30\\sin60^\\circ = 15 \\cdot \\sqrt{3}\\,\\text{m/s}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Height at time t",
+          "bodyLatex": "$y = 15 \\cdot \\sqrt{3}\\cdot2 - 5\\cdot2^2 = -20 + 30 \\cdot \\sqrt{3}\\,\\text{m}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: y = u sin(theta) t - 5 t^2 = -20 + 30*sqrt(3)."
+      }
+    },
+    "unlim-P02-q089": {
+      "conceptSummary": "$v_x = u\\cos\\theta$ is constant, $v_y = u\\sin\\theta - gt$; $\\tan\\phi = v_y/v_x$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Velocity components at t",
+          "bodyLatex": "$v_x = 50\\,\\text{m/s}$, $v_y = 50 \\cdot \\sqrt{3} - 20 = -20 + 50 \\cdot \\sqrt{3}\\,\\text{m/s}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Divide for the tangent",
+          "bodyLatex": "$\\tan\\phi = \\dfrac{v_y}{v_x} = - \\frac{2}{5} + \\sqrt{3}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: tan(phi) = (u sin(theta) - g t)/(u cos(theta)) = -2/5 + sqrt(3)."
+      }
+    },
+    "unlim-P02-q090": {
+      "conceptSummary": "$v_x = u\\cos\\theta$ is constant, $v_y = u\\sin\\theta - gt$; $\\tan\\phi = v_y/v_x$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Velocity components at t",
+          "bodyLatex": "$v_x = 50 \\cdot \\sqrt{3}\\,\\text{m/s}$, $v_y = 50 - 30 = 20\\,\\text{m/s}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Divide for the tangent",
+          "bodyLatex": "$\\tan\\phi = \\dfrac{v_y}{v_x} = \\frac{2 \\cdot \\sqrt{3}}{15}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: tan(phi) = (u sin(theta) - g t)/(u cos(theta)) = 2*sqrt(3)/15."
+      }
+    },
+    "unlim-P02-q091": {
+      "conceptSummary": "$v_x = u\\cos\\theta$ is constant, $v_y = u\\sin\\theta - gt$; $\\tan\\phi = v_y/v_x$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Velocity components at t",
+          "bodyLatex": "$v_x = 40 \\cdot \\sqrt{3}\\,\\text{m/s}$, $v_y = 40 - 10 = 30\\,\\text{m/s}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Divide for the tangent",
+          "bodyLatex": "$\\tan\\phi = \\dfrac{v_y}{v_x} = \\frac{\\sqrt{3}}{4}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: tan(phi) = (u sin(theta) - g t)/(u cos(theta)) = sqrt(3)/4."
+      }
+    },
+    "unlim-P02-q092": {
+      "conceptSummary": "$v_x = u\\cos\\theta$ is constant, $v_y = u\\sin\\theta - gt$; $\\tan\\phi = v_y/v_x$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Velocity components at t",
+          "bodyLatex": "$v_x = 50 \\cdot \\sqrt{3}\\,\\text{m/s}$, $v_y = 50 - 40 = 10\\,\\text{m/s}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Divide for the tangent",
+          "bodyLatex": "$\\tan\\phi = \\dfrac{v_y}{v_x} = \\frac{\\sqrt{3}}{15}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: tan(phi) = (u sin(theta) - g t)/(u cos(theta)) = sqrt(3)/15."
+      }
+    },
+    "unlim-P02-q093": {
+      "conceptSummary": "$R = \\dfrac{u^2 \\sin 2\\theta}{g}$, so $R_1/R_2 = \\sin 2\\theta_1 / \\sin 2\\theta_2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Cancel the common factors",
+          "bodyLatex": "$\\dfrac{R_1}{R_2} = \\dfrac{\\sin(2\\cdot75^\\circ)}{\\sin(2\\cdot45^\\circ)}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate",
+          "bodyLatex": "$= \\dfrac{\\frac{1}{2}}{1} = \\frac{1}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: R1/R2 = sin(2 t1)/sin(2 t2) = 1/2."
+      }
+    },
+    "unlim-P02-q094": {
+      "conceptSummary": "$R = \\dfrac{u^2 \\sin 2\\theta}{g}$, so $R_1/R_2 = \\sin 2\\theta_1 / \\sin 2\\theta_2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Cancel the common factors",
+          "bodyLatex": "$\\dfrac{R_1}{R_2} = \\dfrac{\\sin(2\\cdot45^\\circ)}{\\sin(2\\cdot75^\\circ)}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate",
+          "bodyLatex": "$= \\dfrac{1}{\\frac{1}{2}} = 2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: R1/R2 = sin(2 t1)/sin(2 t2) = 2."
+      }
+    },
+    "unlim-P02-q095": {
+      "conceptSummary": "$R = \\dfrac{u^2 \\sin 2\\theta}{g}$, so $R_1/R_2 = \\sin 2\\theta_1 / \\sin 2\\theta_2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Cancel the common factors",
+          "bodyLatex": "$\\dfrac{R_1}{R_2} = \\dfrac{\\sin(2\\cdot15^\\circ)}{\\sin(2\\cdot45^\\circ)}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate",
+          "bodyLatex": "$= \\dfrac{\\frac{1}{2}}{1} = \\frac{1}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: R1/R2 = sin(2 t1)/sin(2 t2) = 1/2."
+      }
+    },
+    "unlim-P02-q096": {
+      "conceptSummary": "$R = \\dfrac{u^2 \\sin 2\\theta}{g}$, so $R_1/R_2 = \\sin 2\\theta_1 / \\sin 2\\theta_2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Cancel the common factors",
+          "bodyLatex": "$\\dfrac{R_1}{R_2} = \\dfrac{\\sin(2\\cdot60^\\circ)}{\\sin(2\\cdot15^\\circ)}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate",
+          "bodyLatex": "$= \\dfrac{\\frac{\\sqrt{3}}{2}}{\\frac{1}{2}} = \\sqrt{3}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: R1/R2 = sin(2 t1)/sin(2 t2) = sqrt(3)."
+      }
+    },
+    "unlim-P02-q097": {
+      "conceptSummary": "$H = \\dfrac{u^2 \\sin^2\\theta}{2g}$, so $H_1/H_2 = \\sin^2\\theta_1 / \\sin^2\\theta_2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Cancel the common factors",
+          "bodyLatex": "$\\dfrac{H_1}{H_2} = \\dfrac{\\sin^2(15^\\circ)}{\\sin^2(45^\\circ)}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate",
+          "bodyLatex": "$= \\dfrac{\\frac{1}{2} - \\frac{\\sqrt{3}}{4}}{\\frac{1}{2}} = 1 - \\frac{\\sqrt{3}}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: H1/H2 = sin^2(t1)/sin^2(t2) = 1 - sqrt(3)/2."
+      }
+    },
+    "unlim-P02-q098": {
+      "conceptSummary": "$H = \\dfrac{u^2 \\sin^2\\theta}{2g}$, so $H_1/H_2 = \\sin^2\\theta_1 / \\sin^2\\theta_2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Cancel the common factors",
+          "bodyLatex": "$\\dfrac{H_1}{H_2} = \\dfrac{\\sin^2(45^\\circ)}{\\sin^2(60^\\circ)}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate",
+          "bodyLatex": "$= \\dfrac{\\frac{1}{2}}{\\frac{3}{4}} = \\frac{2}{3}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: H1/H2 = sin^2(t1)/sin^2(t2) = 2/3."
+      }
+    },
+    "unlim-P02-q099": {
+      "conceptSummary": "$H = \\dfrac{u^2 \\sin^2\\theta}{2g}$, so $H_1/H_2 = \\sin^2\\theta_1 / \\sin^2\\theta_2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Cancel the common factors",
+          "bodyLatex": "$\\dfrac{H_1}{H_2} = \\dfrac{\\sin^2(45^\\circ)}{\\sin^2(30^\\circ)}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate",
+          "bodyLatex": "$= \\dfrac{\\frac{1}{2}}{\\frac{1}{4}} = 2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: H1/H2 = sin^2(t1)/sin^2(t2) = 2."
+      }
+    },
+    "unlim-P02-q100": {
+      "conceptSummary": "$H = \\dfrac{u^2 \\sin^2\\theta}{2g}$, so $H_1/H_2 = \\sin^2\\theta_1 / \\sin^2\\theta_2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Cancel the common factors",
+          "bodyLatex": "$\\dfrac{H_1}{H_2} = \\dfrac{\\sin^2(60^\\circ)}{\\sin^2(45^\\circ)}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate",
+          "bodyLatex": "$= \\dfrac{\\frac{3}{4}}{\\frac{1}{2}} = \\frac{3}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: H1/H2 = sin^2(t1)/sin^2(t2) = 3/2."
+      }
+    },
+    "unlim-P02-q101": {
+      "conceptSummary": "$T_1 T_2 = \\dfrac{4u^2\\sin\\theta\\cos\\theta}{g^2} = \\dfrac{2u^2\\sin2\\theta}{g^2}$, hence $R = \\dfrac{g T_1 T_2}{2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Product of the times",
+          "bodyLatex": "$T_1 T_2 = 5\\cdot10 = 50\\,\\text{s}^2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Recover the range",
+          "bodyLatex": "$R = \\dfrac{g T_1 T_2}{2} = \\dfrac{10 \\times 50}{2} = 250\\,\\text{m}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: R = g T1 T2 / 2 = 250."
+      }
+    },
+    "unlim-P02-q102": {
+      "conceptSummary": "$T_1 T_2 = \\dfrac{4u^2\\sin\\theta\\cos\\theta}{g^2} = \\dfrac{2u^2\\sin2\\theta}{g^2}$, hence $R = \\dfrac{g T_1 T_2}{2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Product of the times",
+          "bodyLatex": "$T_1 T_2 = 3\\cdot2 = 6\\,\\text{s}^2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Recover the range",
+          "bodyLatex": "$R = \\dfrac{g T_1 T_2}{2} = \\dfrac{10 \\times 6}{2} = 30\\,\\text{m}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: R = g T1 T2 / 2 = 30."
+      }
+    },
+    "unlim-P02-q103": {
+      "conceptSummary": "$T_1 T_2 = \\dfrac{4u^2\\sin\\theta\\cos\\theta}{g^2} = \\dfrac{2u^2\\sin2\\theta}{g^2}$, hence $R = \\dfrac{g T_1 T_2}{2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Product of the times",
+          "bodyLatex": "$T_1 T_2 = 4\\cdot6 = 24\\,\\text{s}^2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Recover the range",
+          "bodyLatex": "$R = \\dfrac{g T_1 T_2}{2} = \\dfrac{10 \\times 24}{2} = 120\\,\\text{m}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: R = g T1 T2 / 2 = 120."
+      }
+    },
+    "unlim-P02-q104": {
+      "conceptSummary": "$T_1 T_2 = \\dfrac{4u^2\\sin\\theta\\cos\\theta}{g^2} = \\dfrac{2u^2\\sin2\\theta}{g^2}$, hence $R = \\dfrac{g T_1 T_2}{2}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Product of the times",
+          "bodyLatex": "$T_1 T_2 = 2\\cdot6 = 12\\,\\text{s}^2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Recover the range",
+          "bodyLatex": "$R = \\dfrac{g T_1 T_2}{2} = \\dfrac{10 \\times 12}{2} = 60\\,\\text{m}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: R = g T1 T2 / 2 = 60."
+      }
+    },
+    "unlim-P02-q105": {
+      "conceptSummary": "$R_{\\max} = \\dfrac{u^2}{g}$ at $\\theta = 45^\\circ$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Invert the maximum-range formula",
+          "bodyLatex": "$u = \\sqrt{gR} = \\sqrt{10\\cdot90} = 30\\,\\text{m/s}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: u = sqrt(g R) = 30."
+      }
+    },
+    "unlim-P02-q106": {
+      "conceptSummary": "$R_{\\max} = \\dfrac{u^2}{g}$ at $\\theta = 45^\\circ$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Invert the maximum-range formula",
+          "bodyLatex": "$u = \\sqrt{gR} = \\sqrt{10\\cdot360} = 60\\,\\text{m/s}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: u = sqrt(g R) = 60."
+      }
+    },
+    "unlim-P02-q107": {
+      "conceptSummary": "$R_{\\max} = \\dfrac{u^2}{g}$ at $\\theta = 45^\\circ$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Invert the maximum-range formula",
+          "bodyLatex": "$u = \\sqrt{gR} = \\sqrt{10\\cdot490} = 70\\,\\text{m/s}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: u = sqrt(g R) = 70."
+      }
+    },
+    "unlim-P02-q108": {
+      "conceptSummary": "$R_{\\max} = \\dfrac{u^2}{g}$ at $\\theta = 45^\\circ$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Invert the maximum-range formula",
+          "bodyLatex": "$u = \\sqrt{gR} = \\sqrt{10\\cdot250} = 50\\,\\text{m/s}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: u = sqrt(g R) = 50."
+      }
+    },
+    "unlim-P02-q109": {
+      "conceptSummary": "At the apex only the horizontal component $u\\cos\\theta$ survives, so $K_{\\text{top}} = K\\cos^2\\theta$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Speed at the apex",
+          "bodyLatex": "$v_{\\text{top}} = u\\cos\\theta = \\dfrac{v_0}{2}$ for $\\theta=45^\\circ$ in general: keep $\\cos45^\\circ$ of the speed."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Scale the energy",
+          "bodyLatex": "$K_{\\text{top}} = K\\cos^245^\\circ = 100\\cdot\\frac{1}{2} = 50\\,\\text{J}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: K_top = K cos^2(theta) = 50."
+      }
+    },
+    "unlim-P02-q110": {
+      "conceptSummary": "At the apex only the horizontal component $u\\cos\\theta$ survives, so $K_{\\text{top}} = K\\cos^2\\theta$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Speed at the apex",
+          "bodyLatex": "$v_{\\text{top}} = u\\cos\\theta = \\dfrac{v_0}{2}$ for $\\theta=30^\\circ$ in general: keep $\\cos30^\\circ$ of the speed."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Scale the energy",
+          "bodyLatex": "$K_{\\text{top}} = K\\cos^230^\\circ = 100\\cdot\\frac{3}{4} = 75\\,\\text{J}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: K_top = K cos^2(theta) = 75."
+      }
+    },
+    "unlim-P02-q111": {
+      "conceptSummary": "At the apex only the horizontal component $u\\cos\\theta$ survives, so $K_{\\text{top}} = K\\cos^2\\theta$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Speed at the apex",
+          "bodyLatex": "$v_{\\text{top}} = u\\cos\\theta = \\dfrac{v_0}{2}$ for $\\theta=45^\\circ$ in general: keep $\\cos45^\\circ$ of the speed."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Scale the energy",
+          "bodyLatex": "$K_{\\text{top}} = K\\cos^245^\\circ = 200\\cdot\\frac{1}{2} = 100\\,\\text{J}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: K_top = K cos^2(theta) = 100."
+      }
+    },
+    "unlim-P02-q112": {
+      "conceptSummary": "At the apex only the horizontal component $u\\cos\\theta$ survives, so $K_{\\text{top}} = K\\cos^2\\theta$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Speed at the apex",
+          "bodyLatex": "$v_{\\text{top}} = u\\cos\\theta = \\dfrac{v_0}{2}$ for $\\theta=30^\\circ$ in general: keep $\\cos30^\\circ$ of the speed."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Scale the energy",
+          "bodyLatex": "$K_{\\text{top}} = K\\cos^230^\\circ = 120\\cdot\\frac{3}{4} = 90\\,\\text{J}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: K_top = K cos^2(theta) = 90."
+      }
+    },
+    "unlim-P02-q113": {
+      "conceptSummary": "In the tilted frame the plane is horizontal with effective $g\\cos\\beta$ and launch angle $\\alpha$: $T = \\dfrac{2u\\sin\\alpha}{g\\cos\\beta}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Tilted-frame flight time",
+          "bodyLatex": "$T = \\dfrac{2\\cdot20\\cdot\\sin30^\\circ}{10\\cos45^\\circ}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate",
+          "bodyLatex": "$T = 2 \\cdot \\sqrt{2}\\,\\text{s}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: T = 2 u sin(alpha)/(g cos(beta)) = 2*sqrt(2)."
+      }
+    },
+    "unlim-P02-q114": {
+      "conceptSummary": "In the tilted frame the plane is horizontal with effective $g\\cos\\beta$ and launch angle $\\alpha$: $T = \\dfrac{2u\\sin\\alpha}{g\\cos\\beta}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Tilted-frame flight time",
+          "bodyLatex": "$T = \\dfrac{2\\cdot40\\cdot\\sin60^\\circ}{10\\cos30^\\circ}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate",
+          "bodyLatex": "$T = 8\\,\\text{s}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: T = 2 u sin(alpha)/(g cos(beta)) = 8."
+      }
+    },
+    "unlim-P02-q115": {
+      "conceptSummary": "In the tilted frame the plane is horizontal with effective $g\\cos\\beta$ and launch angle $\\alpha$: $T = \\dfrac{2u\\sin\\alpha}{g\\cos\\beta}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Tilted-frame flight time",
+          "bodyLatex": "$T = \\dfrac{2\\cdot20\\cdot\\sin60^\\circ}{10\\cos30^\\circ}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate",
+          "bodyLatex": "$T = 4\\,\\text{s}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: T = 2 u sin(alpha)/(g cos(beta)) = 4."
+      }
+    },
+    "unlim-P02-q116": {
+      "conceptSummary": "In the tilted frame the plane is horizontal with effective $g\\cos\\beta$ and launch angle $\\alpha$: $T = \\dfrac{2u\\sin\\alpha}{g\\cos\\beta}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Tilted-frame flight time",
+          "bodyLatex": "$T = \\dfrac{2\\cdot50\\cdot\\sin60^\\circ}{10\\cos30^\\circ}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate",
+          "bodyLatex": "$T = 10\\,\\text{s}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: T = 2 u sin(alpha)/(g cos(beta)) = 10."
+      }
+    },
+    "unlim-P02-q117": {
+      "conceptSummary": "At the apex $\\vec r = (R/2, H)$ and $\\vec p = (mu\\cos\\theta, 0)$, so $L = m u\\cos\\theta \\cdot H = \\dfrac{m u^3\\sin^2\\theta\\cos\\theta}{2g}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Height and horizontal momentum",
+          "bodyLatex": "$H = \\dfrac{u^2\\sin^2\\theta}{2g}$, $p_x = m u\\cos\\theta$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Multiply lever arm by momentum",
+          "bodyLatex": "$L = p_x H = 25 \\cdot \\sqrt{3}\\,\\text{kg}\\cdot\\text{m}^2/\\text{s}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: L = m u^3 sin^2(theta) cos(theta)/(2g) = 25*sqrt(3)."
+      }
+    },
+    "unlim-P02-q118": {
+      "conceptSummary": "At the apex $\\vec r = (R/2, H)$ and $\\vec p = (mu\\cos\\theta, 0)$, so $L = m u\\cos\\theta \\cdot H = \\dfrac{m u^3\\sin^2\\theta\\cos\\theta}{2g}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Height and horizontal momentum",
+          "bodyLatex": "$H = \\dfrac{u^2\\sin^2\\theta}{2g}$, $p_x = m u\\cos\\theta$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Multiply lever arm by momentum",
+          "bodyLatex": "$L = p_x H = \\frac{375}{4}\\,\\text{kg}\\cdot\\text{m}^2/\\text{s}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: L = m u^3 sin^2(theta) cos(theta)/(2g) = 375/4."
+      }
+    },
+    "unlim-P02-q119": {
+      "conceptSummary": "At the apex $\\vec r = (R/2, H)$ and $\\vec p = (mu\\cos\\theta, 0)$, so $L = m u\\cos\\theta \\cdot H = \\dfrac{m u^3\\sin^2\\theta\\cos\\theta}{2g}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Height and horizontal momentum",
+          "bodyLatex": "$H = \\dfrac{u^2\\sin^2\\theta}{2g}$, $p_x = m u\\cos\\theta$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Multiply lever arm by momentum",
+          "bodyLatex": "$L = p_x H = 200 \\cdot \\sqrt{2}\\,\\text{kg}\\cdot\\text{m}^2/\\text{s}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: L = m u^3 sin^2(theta) cos(theta)/(2g) = 200*sqrt(2)."
+      }
+    },
+    "unlim-P02-q120": {
+      "conceptSummary": "At the apex $\\vec r = (R/2, H)$ and $\\vec p = (mu\\cos\\theta, 0)$, so $L = m u\\cos\\theta \\cdot H = \\dfrac{m u^3\\sin^2\\theta\\cos\\theta}{2g}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Height and horizontal momentum",
+          "bodyLatex": "$H = \\dfrac{u^2\\sin^2\\theta}{2g}$, $p_x = m u\\cos\\theta$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Multiply lever arm by momentum",
+          "bodyLatex": "$L = p_x H = \\frac{6075}{4}\\,\\text{kg}\\cdot\\text{m}^2/\\text{s}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: L = m u^3 sin^2(theta) cos(theta)/(2g) = 6075/4."
+      }
+    },
+    "unlim-P02-q121": {
+      "conceptSummary": "$\\omega = \\dfrac{d\\theta}{dt} = 4at^3 - 3bt^2$, $\\alpha = \\dfrac{d\\omega}{dt} = 12at^2 - 6bt$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Differentiate twice",
+          "bodyLatex": "$\\alpha = 12a t^2 - 6b t$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate at t",
+          "bodyLatex": "$\\alpha = 12\\cdot4\\cdot3^2 - 6\\cdot10\\cdot3 = 252\\,\\text{rad/s}^2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: alpha = 12 a t^2 - 6 b t = 252."
+      }
+    },
+    "unlim-P02-q122": {
+      "conceptSummary": "$\\omega = \\dfrac{d\\theta}{dt} = 4at^3 - 3bt^2$, $\\alpha = \\dfrac{d\\omega}{dt} = 12at^2 - 6bt$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Differentiate twice",
+          "bodyLatex": "$\\alpha = 12a t^2 - 6b t$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate at t",
+          "bodyLatex": "$\\alpha = 12\\cdot5\\cdot4^2 - 6\\cdot10\\cdot4 = 720\\,\\text{rad/s}^2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: alpha = 12 a t^2 - 6 b t = 720."
+      }
+    },
+    "unlim-P02-q123": {
+      "conceptSummary": "$\\omega = \\dfrac{d\\theta}{dt} = 4at^3 - 3bt^2$, $\\alpha = \\dfrac{d\\omega}{dt} = 12at^2 - 6bt$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Differentiate twice",
+          "bodyLatex": "$\\alpha = 12a t^2 - 6b t$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate at t",
+          "bodyLatex": "$\\alpha = 12\\cdot4\\cdot4^2 - 6\\cdot10\\cdot4 = 528\\,\\text{rad/s}^2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: alpha = 12 a t^2 - 6 b t = 528."
+      }
+    },
+    "unlim-P02-q124": {
+      "conceptSummary": "$\\omega = \\dfrac{d\\theta}{dt} = 4at^3 - 3bt^2$, $\\alpha = \\dfrac{d\\omega}{dt} = 12at^2 - 6bt$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Differentiate twice",
+          "bodyLatex": "$\\alpha = 12a t^2 - 6b t$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate at t",
+          "bodyLatex": "$\\alpha = 12\\cdot2\\cdot2^2 - 6\\cdot4\\cdot2 = 48\\,\\text{rad/s}^2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: alpha = 12 a t^2 - 6 b t = 48."
+      }
+    },
+    "unlim-P02-q125": {
+      "conceptSummary": "Energy conservation: $v_b^2 = v_t^2 + 4gR = gR(n^2 + 4)$, so $K_b/K_t = v_b^2/v_t^2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Bottom speed squared",
+          "bodyLatex": "$v_b^2 = gR(n^2 + 4)$ with $v_t^2 = gR\\cdot2^2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Form the ratio",
+          "bodyLatex": "$\\dfrac{K_b}{K_t} = \\dfrac{n^2 + 4}{n^2} = 2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: K_b/K_t = 1 + 4/n^2 = 2."
+      }
+    },
+    "unlim-P02-q126": {
+      "conceptSummary": "Energy conservation: $v_b^2 = v_t^2 + 4gR = gR(n^2 + 4)$, so $K_b/K_t = v_b^2/v_t^2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Bottom speed squared",
+          "bodyLatex": "$v_b^2 = gR(n^2 + 4)$ with $v_t^2 = gR\\cdot10^2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Form the ratio",
+          "bodyLatex": "$\\dfrac{K_b}{K_t} = \\dfrac{n^2 + 4}{n^2} = \\frac{26}{25}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: K_b/K_t = 1 + 4/n^2 = 26/25."
+      }
+    },
+    "unlim-P02-q127": {
+      "conceptSummary": "Energy conservation: $v_b^2 = v_t^2 + 4gR = gR(n^2 + 4)$, so $K_b/K_t = v_b^2/v_t^2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Bottom speed squared",
+          "bodyLatex": "$v_b^2 = gR(n^2 + 4)$ with $v_t^2 = gR\\cdot5^2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Form the ratio",
+          "bodyLatex": "$\\dfrac{K_b}{K_t} = \\dfrac{n^2 + 4}{n^2} = \\frac{29}{25}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: K_b/K_t = 1 + 4/n^2 = 29/25."
+      }
+    },
+    "unlim-P02-q128": {
+      "conceptSummary": "Energy conservation: $v_b^2 = v_t^2 + 4gR = gR(n^2 + 4)$, so $K_b/K_t = v_b^2/v_t^2$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Bottom speed squared",
+          "bodyLatex": "$v_b^2 = gR(n^2 + 4)$ with $v_t^2 = gR\\cdot4^2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Form the ratio",
+          "bodyLatex": "$\\dfrac{K_b}{K_t} = \\dfrac{n^2 + 4}{n^2} = \\frac{5}{4}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: K_b/K_t = 1 + 4/n^2 = 5/4."
+      }
+    },
+    "unlim-P02-q129": {
+      "conceptSummary": "At the maximum safe speed with friction acting down the slope, $\\mu = \\dfrac{v^2 - rg\\tan\\theta}{rg + v^2\\tan\\theta}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Radial balance terms",
+          "bodyLatex": "Numerator $v^2 - rg\\tan\\theta = 25^2 - 200\\cdot0.5 = 525$; denominator $rg + v^2\\tan\\theta = 200 + 25^2\\cdot0.5 = \\frac{1025}{2}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Divide",
+          "bodyLatex": "$\\mu = \\frac{42}{41}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: mu = (v^2 - r g tan)/(r g + v^2 tan) = 42/41."
+      }
+    },
+    "unlim-P02-q130": {
+      "conceptSummary": "At the maximum safe speed with friction acting down the slope, $\\mu = \\dfrac{v^2 - rg\\tan\\theta}{rg + v^2\\tan\\theta}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Radial balance terms",
+          "bodyLatex": "Numerator $v^2 - rg\\tan\\theta = 15^2 - 100\\cdot0.5 = 175$; denominator $rg + v^2\\tan\\theta = 100 + 15^2\\cdot0.5 = \\frac{425}{2}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Divide",
+          "bodyLatex": "$\\mu = \\frac{14}{17}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: mu = (v^2 - r g tan)/(r g + v^2 tan) = 14/17."
+      }
+    },
+    "unlim-P02-q131": {
+      "conceptSummary": "At the maximum safe speed with friction acting down the slope, $\\mu = \\dfrac{v^2 - rg\\tan\\theta}{rg + v^2\\tan\\theta}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Radial balance terms",
+          "bodyLatex": "Numerator $v^2 - rg\\tan\\theta = 30^2 - 250\\cdot2 = 400$; denominator $rg + v^2\\tan\\theta = 250 + 30^2\\cdot2 = 2050$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Divide",
+          "bodyLatex": "$\\mu = \\frac{8}{41}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: mu = (v^2 - r g tan)/(r g + v^2 tan) = 8/41."
+      }
+    },
+    "unlim-P02-q132": {
+      "conceptSummary": "At the maximum safe speed with friction acting down the slope, $\\mu = \\dfrac{v^2 - rg\\tan\\theta}{rg + v^2\\tan\\theta}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Radial balance terms",
+          "bodyLatex": "Numerator $v^2 - rg\\tan\\theta = 30^2 - 500\\cdot0.25 = 775$; denominator $rg + v^2\\tan\\theta = 500 + 30^2\\cdot0.25 = 725$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Divide",
+          "bodyLatex": "$\\mu = \\frac{31}{29}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: mu = (v^2 - r g tan)/(r g + v^2 tan) = 31/29."
+      }
+    },
+    "unlim-P02-q133": {
+      "conceptSummary": "The normal force $N = m\\omega^2 R$ provides friction $\\mu N = mg$, so $\\mu = g/(\\omega^2 R)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Balance the forces",
+          "bodyLatex": "$\\mu\\, m\\omega^2 R = m g \\Rightarrow \\mu = \\dfrac{g}{\\omega^2 R}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Substitute",
+          "bodyLatex": "$\\mu = \\dfrac{10}{2^2\\cdot2} = \\frac{5}{4}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: mu = g/(omega^2 R) = 5/4."
+      }
+    },
+    "unlim-P02-q134": {
+      "conceptSummary": "The normal force $N = m\\omega^2 R$ provides friction $\\mu N = mg$, so $\\mu = g/(\\omega^2 R)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Balance the forces",
+          "bodyLatex": "$\\mu\\, m\\omega^2 R = m g \\Rightarrow \\mu = \\dfrac{g}{\\omega^2 R}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Substitute",
+          "bodyLatex": "$\\mu = \\dfrac{10}{10^2\\cdot2} = \\frac{1}{20}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: mu = g/(omega^2 R) = 1/20."
+      }
+    },
+    "unlim-P02-q135": {
+      "conceptSummary": "The normal force $N = m\\omega^2 R$ provides friction $\\mu N = mg$, so $\\mu = g/(\\omega^2 R)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Balance the forces",
+          "bodyLatex": "$\\mu\\, m\\omega^2 R = m g \\Rightarrow \\mu = \\dfrac{g}{\\omega^2 R}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Substitute",
+          "bodyLatex": "$\\mu = \\dfrac{10}{10^2\\cdot5} = \\frac{1}{50}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: mu = g/(omega^2 R) = 1/50."
+      }
+    },
+    "unlim-P02-q136": {
+      "conceptSummary": "The normal force $N = m\\omega^2 R$ provides friction $\\mu N = mg$, so $\\mu = g/(\\omega^2 R)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Balance the forces",
+          "bodyLatex": "$\\mu\\, m\\omega^2 R = m g \\Rightarrow \\mu = \\dfrac{g}{\\omega^2 R}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Substitute",
+          "bodyLatex": "$\\mu = \\dfrac{10}{5^2\\cdot5} = \\frac{2}{25}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: mu = g/(omega^2 R) = 2/25."
+      }
+    },
+    "unlim-P02-q137": {
+      "conceptSummary": "The horizontal resultant $mv^2/r$ tilts the string: $\\tan\\phi = v^2/(rg)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Force balance",
+          "bodyLatex": "$T\\sin\\phi = mv^2/r$, $T\\cos\\phi = mg$ so $\\tan\\phi = v^2/(rg)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Substitute",
+          "bodyLatex": "$\\tan\\phi = \\dfrac{15^2}{10\\cdot20} = \\frac{9}{8}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: tan(phi) = v^2/(r g) = 9/8."
+      }
+    },
+    "unlim-P02-q138": {
+      "conceptSummary": "The horizontal resultant $mv^2/r$ tilts the string: $\\tan\\phi = v^2/(rg)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Force balance",
+          "bodyLatex": "$T\\sin\\phi = mv^2/r$, $T\\cos\\phi = mg$ so $\\tan\\phi = v^2/(rg)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Substitute",
+          "bodyLatex": "$\\tan\\phi = \\dfrac{10^2}{10\\cdot5} = 2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: tan(phi) = v^2/(r g) = 2."
+      }
+    },
+    "unlim-P02-q139": {
+      "conceptSummary": "The horizontal resultant $mv^2/r$ tilts the string: $\\tan\\phi = v^2/(rg)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Force balance",
+          "bodyLatex": "$T\\sin\\phi = mv^2/r$, $T\\cos\\phi = mg$ so $\\tan\\phi = v^2/(rg)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Substitute",
+          "bodyLatex": "$\\tan\\phi = \\dfrac{15^2}{10\\cdot5} = \\frac{9}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: tan(phi) = v^2/(r g) = 9/2."
+      }
+    },
+    "unlim-P02-q140": {
+      "conceptSummary": "The horizontal resultant $mv^2/r$ tilts the string: $\\tan\\phi = v^2/(rg)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Force balance",
+          "bodyLatex": "$T\\sin\\phi = mv^2/r$, $T\\cos\\phi = mg$ so $\\tan\\phi = v^2/(rg)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Substitute",
+          "bodyLatex": "$\\tan\\phi = \\dfrac{10^2}{10\\cdot50} = \\frac{1}{5}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: tan(phi) = v^2/(r g) = 1/5."
+      }
+    },
+    "unlim-P02-q141": {
+      "conceptSummary": "Along the barrel the transport speed is $\\omega L$; add it to the relative speed for the absolute speed.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Transport speed",
+          "bodyLatex": "$v_{\\text{tr}} = \\omega L = 4\\cdot5 = 20\\,\\text{m/s}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Add the relative speed",
+          "bodyLatex": "$v_{\\text{abs}} = v + \\omega L = 20 + 20 = 40\\,\\text{m/s}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: v_abs = v + omega L = 40."
+      }
+    },
+    "unlim-P02-q142": {
+      "conceptSummary": "Along the barrel the transport speed is $\\omega L$; add it to the relative speed for the absolute speed.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Transport speed",
+          "bodyLatex": "$v_{\\text{tr}} = \\omega L = 4\\cdot2 = 8\\,\\text{m/s}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Add the relative speed",
+          "bodyLatex": "$v_{\\text{abs}} = v + \\omega L = 30 + 8 = 38\\,\\text{m/s}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: v_abs = v + omega L = 38."
+      }
+    },
+    "unlim-P02-q143": {
+      "conceptSummary": "Along the barrel the transport speed is $\\omega L$; add it to the relative speed for the absolute speed.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Transport speed",
+          "bodyLatex": "$v_{\\text{tr}} = \\omega L = 2\\cdot4 = 8\\,\\text{m/s}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Add the relative speed",
+          "bodyLatex": "$v_{\\text{abs}} = v + \\omega L = 60 + 8 = 68\\,\\text{m/s}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: v_abs = v + omega L = 68."
+      }
+    },
+    "unlim-P02-q144": {
+      "conceptSummary": "Along the barrel the transport speed is $\\omega L$; add it to the relative speed for the absolute speed.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Transport speed",
+          "bodyLatex": "$v_{\\text{tr}} = \\omega L = 2\\cdot8 = 16\\,\\text{m/s}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Add the relative speed",
+          "bodyLatex": "$v_{\\text{abs}} = v + \\omega L = 40 + 16 = 56\\,\\text{m/s}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: v_abs = v + omega L = 56."
+      }
+    },
+    "unlim-P02-q145": {
+      "conceptSummary": "A motion graph must give exactly one velocity for each instant: $v$ must be a function of $t$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Test the candidates",
+          "bodyLatex": "$v = t^{6}$ assigns one $v$ to each $t$, while $v^{6} = t$ (even $n$) gives $\\pm$ branches, $t = v^{2} + 6$ gives $v = \\pm\\sqrt{t - 6}$, and $v^{2} + t^{2} = 6$ is a circle."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Pick the function",
+          "bodyLatex": "Only $v = t^{6}$ is single-valued in $t$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "only 'v = t^{6}' is single-valued in t; the other three relations give two v-values for some t."
+      }
+    },
+    "unlim-P02-q146": {
+      "conceptSummary": "A motion graph must give exactly one velocity for each instant: $v$ must be a function of $t$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Test the candidates",
+          "bodyLatex": "$v = t^{2}$ assigns one $v$ to each $t$, while $v^{2} = t$ (even $n$) gives $\\pm$ branches, $t = v^{2} + 2$ gives $v = \\pm\\sqrt{t - 2}$, and $v^{2} + t^{2} = 2$ is a circle."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Pick the function",
+          "bodyLatex": "Only $v = t^{2}$ is single-valued in $t$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "only 'v = t^{2}' is single-valued in t; the other three relations give two v-values for some t."
+      }
+    },
+    "unlim-P02-q147": {
+      "conceptSummary": "A motion graph must give exactly one velocity for each instant: $v$ must be a function of $t$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Test the candidates",
+          "bodyLatex": "$v = t^{10}$ assigns one $v$ to each $t$, while $v^{10} = t$ (even $n$) gives $\\pm$ branches, $t = v^{2} + 10$ gives $v = \\pm\\sqrt{t - 10}$, and $v^{2} + t^{2} = 10$ is a circle."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Pick the function",
+          "bodyLatex": "Only $v = t^{10}$ is single-valued in $t$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "only 'v = t^{10}' is single-valued in t; the other three relations give two v-values for some t."
+      }
+    },
+    "unlim-P02-q148": {
+      "conceptSummary": "A motion graph must give exactly one velocity for each instant: $v$ must be a function of $t$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Test the candidates",
+          "bodyLatex": "$v = t^{8}$ assigns one $v$ to each $t$, while $v^{8} = t$ (even $n$) gives $\\pm$ branches, $t = v^{2} + 8$ gives $v = \\pm\\sqrt{t - 8}$, and $v^{2} + t^{2} = 8$ is a circle."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Pick the function",
+          "bodyLatex": "Only $v = t^{8}$ is single-valued in $t$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "only 'v = t^{8}' is single-valued in t; the other three relations give two v-values for some t."
+      }
+    },
+    "unlim-P02-q149": {
+      "conceptSummary": "Uniform velocity means $\\Delta v = 0$ ($a = 0$); constant non-zero acceleration changes $v$ linearly; rest means $v = 0$ and $a = 0$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Read the state",
+          "bodyLatex": "The state is $\\text{constant non-zero acceleration}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Judge the statements",
+          "bodyLatex": "Exactly one statement follows: $\\text{its acceleration does not change with time}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "rule table: state 'constant non-zero acceleration' -> key \\text{its acceleration does not change with time}; other three statements are false for this state."
+      }
+    },
+    "unlim-P02-q150": {
+      "conceptSummary": "Uniform velocity means $\\Delta v = 0$ ($a = 0$); constant non-zero acceleration changes $v$ linearly; rest means $v = 0$ and $a = 0$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Read the state",
+          "bodyLatex": "The state is $\\text{uniform retardation}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Judge the statements",
+          "bodyLatex": "Exactly one statement follows: $\\text{its acceleration is opposite to its velocity}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "rule table: state 'uniform retardation' -> key \\text{its acceleration is opposite to its velocity}; other three statements are false for this state."
+      }
+    },
+    "unlim-P02-q151": {
+      "conceptSummary": "Uniform velocity means $\\Delta v = 0$ ($a = 0$); constant non-zero acceleration changes $v$ linearly; rest means $v = 0$ and $a = 0$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Read the state",
+          "bodyLatex": "The state is $\\text{rest}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Judge the statements",
+          "bodyLatex": "Exactly one statement follows: $\\text{its velocity and acceleration are both zero}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "rule table: state 'rest' -> key \\text{its velocity and acceleration are both zero}; other three statements are false for this state."
+      }
+    },
+    "unlim-P02-q152": {
+      "conceptSummary": "Uniform velocity means $\\Delta v = 0$ ($a = 0$); constant non-zero acceleration changes $v$ linearly; rest means $v = 0$ and $a = 0$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Read the state",
+          "bodyLatex": "The state is $\\text{uniform velocity}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Judge the statements",
+          "bodyLatex": "Exactly one statement follows: $\\text{its acceleration is zero}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "rule table: state 'uniform velocity' -> key \\text{its acceleration is zero}; other three statements are false for this state."
+      }
+    },
+    "unlim-P02-q153": {
+      "conceptSummary": "$T = \\dfrac{2u\\sin\\theta}{g}$ (flight between equal heights).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the time-of-flight formula",
+          "bodyLatex": "$T = \\dfrac{2\\cdot20\\sin45^\\circ}{10} = 2 \\cdot \\sqrt{2}\\,\\text{s}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: T = 2 u sin(theta)/g = 2*sqrt(2)."
+      }
+    },
+    "unlim-P02-q154": {
+      "conceptSummary": "$T = \\dfrac{2u\\sin\\theta}{g}$ (flight between equal heights).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the time-of-flight formula",
+          "bodyLatex": "$T = \\dfrac{2\\cdot60\\sin30^\\circ}{10} = 6\\,\\text{s}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: T = 2 u sin(theta)/g = 6."
+      }
+    },
+    "unlim-P02-q155": {
+      "conceptSummary": "$T = \\dfrac{2u\\sin\\theta}{g}$ (flight between equal heights).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the time-of-flight formula",
+          "bodyLatex": "$T = \\dfrac{2\\cdot60\\sin60^\\circ}{10} = 6 \\cdot \\sqrt{3}\\,\\text{s}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: T = 2 u sin(theta)/g = 6*sqrt(3)."
+      }
+    },
+    "unlim-P02-q156": {
+      "conceptSummary": "$T = \\dfrac{2u\\sin\\theta}{g}$ (flight between equal heights).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apply the time-of-flight formula",
+          "bodyLatex": "$T = \\dfrac{2\\cdot20\\sin60^\\circ}{10} = 2 \\cdot \\sqrt{3}\\,\\text{s}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: T = 2 u sin(theta)/g = 2*sqrt(3)."
+      }
+    },
+    "unlim-P02-q157": {
+      "conceptSummary": "At the top the limiting case is tension zero: $mg = mv^2/R \\Rightarrow v = \\sqrt{gR}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Limiting tension condition",
+          "bodyLatex": "$T = 0$ at the top gives $v_{\\min} = \\sqrt{gR}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Substitute",
+          "bodyLatex": "$v_{\\min} = \\sqrt{10\\cdot4.9} = 7\\,\\text{m/s}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: v_min = sqrt(g R) = 7."
+      }
+    },
+    "unlim-P02-q158": {
+      "conceptSummary": "At the top the limiting case is tension zero: $mg = mv^2/R \\Rightarrow v = \\sqrt{gR}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Limiting tension condition",
+          "bodyLatex": "$T = 0$ at the top gives $v_{\\min} = \\sqrt{gR}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Substitute",
+          "bodyLatex": "$v_{\\min} = \\sqrt{10\\cdot0.4} = 2\\,\\text{m/s}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: v_min = sqrt(g R) = 2."
+      }
+    },
+    "unlim-P02-q159": {
+      "conceptSummary": "At the top the limiting case is tension zero: $mg = mv^2/R \\Rightarrow v = \\sqrt{gR}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Limiting tension condition",
+          "bodyLatex": "$T = 0$ at the top gives $v_{\\min} = \\sqrt{gR}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Substitute",
+          "bodyLatex": "$v_{\\min} = \\sqrt{10\\cdot1.6} = 4\\,\\text{m/s}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: v_min = sqrt(g R) = 4."
+      }
+    },
+    "unlim-P02-q160": {
+      "conceptSummary": "At the top the limiting case is tension zero: $mg = mv^2/R \\Rightarrow v = \\sqrt{gR}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Limiting tension condition",
+          "bodyLatex": "$T = 0$ at the top gives $v_{\\min} = \\sqrt{gR}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Substitute",
+          "bodyLatex": "$v_{\\min} = \\sqrt{10\\cdot3.6} = 6\\,\\text{m/s}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: v_min = sqrt(g R) = 6."
+      }
+    },
+    "unlim-P02-q161": {
+      "conceptSummary": "Displacement = area under the v-t graph = area of the triangle $\\tfrac{1}{2}\\times\\text{base}\\times\\text{height}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Read the area",
+          "bodyLatex": "$s = \\tfrac{1}{2} v_2 t = \\tfrac{1}{2}\\cdot10\\cdot4 = 20\\,\\text{m}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: s = v2 t / 2 = 20."
+      }
+    },
+    "unlim-P02-q162": {
+      "conceptSummary": "Displacement = area under the v-t graph = area of the triangle $\\tfrac{1}{2}\\times\\text{base}\\times\\text{height}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Read the area",
+          "bodyLatex": "$s = \\tfrac{1}{2} v_2 t = \\tfrac{1}{2}\\cdot20\\cdot6 = 60\\,\\text{m}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: s = v2 t / 2 = 60."
+      }
+    },
+    "unlim-P02-q163": {
+      "conceptSummary": "Displacement = area under the v-t graph = area of the triangle $\\tfrac{1}{2}\\times\\text{base}\\times\\text{height}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Read the area",
+          "bodyLatex": "$s = \\tfrac{1}{2} v_2 t = \\tfrac{1}{2}\\cdot8\\cdot4 = 16\\,\\text{m}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: s = v2 t / 2 = 16."
+      }
+    },
+    "unlim-P02-q164": {
+      "conceptSummary": "Displacement = area under the v-t graph = area of the triangle $\\tfrac{1}{2}\\times\\text{base}\\times\\text{height}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Read the area",
+          "bodyLatex": "$s = \\tfrac{1}{2} v_2 t = \\tfrac{1}{2}\\cdot10\\cdot6 = 30\\,\\text{m}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: s = v2 t / 2 = 30."
+      }
+    },
+    "unlim-P02-q165": {
+      "conceptSummary": "Fall time $T = \\sqrt{2H/g}$ sets the range $R = uT$ (horizontal speed is constant).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Time to fall",
+          "bodyLatex": "$T = \\sqrt{\\dfrac{2H}{g}} = \\sqrt{\\dfrac{2\\cdot80}{10}} = 4\\,\\text{s}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Horizontal range",
+          "bodyLatex": "$R = uT = 30\\cdot4 = 120\\,\\text{m}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: R = u sqrt(2H/g) = 120."
+      }
+    },
+    "unlim-P02-q166": {
+      "conceptSummary": "Fall time $T = \\sqrt{2H/g}$ sets the range $R = uT$ (horizontal speed is constant).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Time to fall",
+          "bodyLatex": "$T = \\sqrt{\\dfrac{2H}{g}} = \\sqrt{\\dfrac{2\\cdot245}{10}} = 7\\,\\text{s}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Horizontal range",
+          "bodyLatex": "$R = uT = 5\\cdot7 = 35\\,\\text{m}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: R = u sqrt(2H/g) = 35."
+      }
+    },
+    "unlim-P02-q167": {
+      "conceptSummary": "Fall time $T = \\sqrt{2H/g}$ sets the range $R = uT$ (horizontal speed is constant).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Time to fall",
+          "bodyLatex": "$T = \\sqrt{\\dfrac{2H}{g}} = \\sqrt{\\dfrac{2\\cdot180}{10}} = 6\\,\\text{s}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Horizontal range",
+          "bodyLatex": "$R = uT = 5\\cdot6 = 30\\,\\text{m}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: R = u sqrt(2H/g) = 30."
+      }
+    },
+    "unlim-P02-q168": {
+      "conceptSummary": "Fall time $T = \\sqrt{2H/g}$ sets the range $R = uT$ (horizontal speed is constant).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Time to fall",
+          "bodyLatex": "$T = \\sqrt{\\dfrac{2H}{g}} = \\sqrt{\\dfrac{2\\cdot20}{10}} = 2\\,\\text{s}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Horizontal range",
+          "bodyLatex": "$R = uT = 10\\cdot2 = 20\\,\\text{m}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: R = u sqrt(2H/g) = 20."
       }
     }
   }

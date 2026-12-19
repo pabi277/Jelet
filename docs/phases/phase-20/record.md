@@ -3931,3 +3931,186 @@ end: unit **4 → 27 templates**, bank **40 → 108 questions** (repo
   noise (gate green either way).
 - **Disposition: APPROVED.** Step 8 is complete; Step 9 marks P01 **DONE
   (exact-four)** in the tracker.
+
+#### Merge to `main` — owner sign-off and PR #34 (`2026-12-18`)
+
+- **Owner instruction:** *"Complete docs and merged"* — recorded as the
+  AGENTS §5.5 **owner sign-off** for this branch. Branch delta vs `main`
+  (GitHub compare: ahead 4) = `e84d68f` (unit) → `006829e` (mail-system
+  docs) → `269e6d6` (Round-1 remediation) → `0ad7b00` (Round-2 APPROVE +
+  tracker DONE) — content already covered by the two independent unit
+  reviews above with all Step-5 gates green on `269e6d6`.
+- **PR #34** *"Phase 20 P01 (Units, Dimensions & Measurement): +23
+  templates, bank 3,008→3,076 Q"* opened with the full gate table and
+  review history in the body, then merged with `gh pr merge 34 --merge`
+  → **merge commit `dcfee46`** (`main`, 2026-12-18 19:11 UTC).
+- **P01 is fully closed** (inventory → authoring → registration → SPECs →
+  exact-four rebuild → gates → record → two-round reviewer gate → tracker
+  DONE → merge). Next unit per `units-tracker.md` stays unclaimed until
+  the owner starts it.
+
+---
+
+### P02 Step 0 — unit survey and inventory (2026-12-18, owner order "Continue to next unit")
+
+**Scope:** P02 = PHYS "Kinematics" (plan.md unit loop lines 143–159; tracker
+line 68 `NOT STARTED`). HEAD at entry `13afe35` (clean), main `dcfee46`.
+
+**Infra note (3rd/4th env wipe cycle):** `/tmp/pyq_work` and the workspace
+`google_drive/` staging dir were both wiped between turns — venv recreated
+(`python3 -m venv /tmp/pyq_work/venv && pip install sympy==1.14.0`) and all
+seven corpora re-staged via the google_drive connector (ids re-resolved by
+search; never committed — `.gitignore` guard intact).
+
+#### Baseline (Step 1 runs next)
+
+- 4 legacy templates → `kinematics_final_velocity`, `kinematics_displacement`,
+  `kinematics_acceleration`, `kinematics_avg_velocity`
+  (`scripts/generators/units/P02.py`, 133 lines).
+- Legacy bank **40 Q** (q001–q040, 10 draws each); seed bases
+  27000/28000/29000/30000 → **`seed_offset = 27000`** (REGISTRY idx 18, the
+  slot after P01's 17/26000); **new P02 slots start at base 31000**.
+
+#### Pool — 42-unit index matrix, unit `P02` row
+
+| Source | Count | Where |
+| :--- | ---: | :--- |
+| Repo `2022–25` | 15 reconciles to 4 legacy tpls / 40 Q | `units/P02.py` + bank |
+| JELET 2026 Official | 1 | `Q67` Cat-II (projectile 30° vs 30°-from-vertical, R/h ratios) |
+| JELET Legacy 2017–21 Engg | 10 | `JELET-2021 Q77/81/82/83/85`, `JELET-2018 Q78/79/81`, `JELET-2017 Q79/81` |
+| WBJEE 2015–26 | 21 | topicwise 10 (SOLVED-011/091/121/271/112/272/145/116/108/100) + official 2023 PC Q1/Q28/Q31, 2026 PC Q4/Q11/Q18/Q19/Q37/Q39, 2025 PC Q23/Q29 |
+| JEE Main 2019–26 (Vol2 curated) | 22 curated / 216 mapped | `P02-JEE-001…022` |
+| **Combined pool** | **263** | — |
+
+JEE curated topic split: Motion in a Straight Line ×8, Motion in a Plane ×9,
+Circular Motion ×5.
+
+#### Trace survey — problem families observed (with exemplar ids)
+
+**Straight line:** `x(t)` polynomial analysis incl. turning point / return to
+origin (JEE-001, JEE-022) · nth-second displacement + momentum ratio (JEE-006)
+· stopping distance `v²=u²−2as` (WBJEE-SOLVED-091) · vertical throw max
+height `u²/2g` and `v=g` height condition (WBJEE-SOLVED-108, JEE-005) · stone
+dropped from rising balloon (JEE-004) · relative-velocity pursuit between
+cars (JEE-003) · two-phase motion accel→constant (WBJEE-SOLVED-271) ·
+paratrooper multi-phase descent (JEE-009) · water-drop chain at regular
+intervals (JEE-011) · uniform-velocity concept (WBJEE-SOLVED-121).
+
+**Plane / projectile:** river-boat round trip min-time + drift (JEE-007) ·
+height at time `t` / roof landing (JEE-010) · projectile direction angle from
+speed or parametric x(t),y(t) (JEE-008, JEE-013) · range/height ratios across
+angles (JEE-014 15°/30°, JEE-020 45°±α, JELET'26 Q67) · same range two
+times-of-flight (JEE-016) · max-range `u²/g` and H:R at 45° (JEE-017,
+WBJEE-SOLVED-145) · KE fraction at apex / KE min at half range (JEE-018,
+JELET legacy line 1386) · projectile on inclined plane (JELET-2018 Q78) ·
+angular momentum at max height ∝sin²θcosθ (WBJEE-2023 PC Q1).
+
+**Circular:** angular kinematics θ(t)→α (JEE-002) · vertical-circle string
+KE ratio top/bottom with `n√(gR)` (JEE-021) · banked road with friction max
+speed (JEE-019) · rotating drum wall friction (JEE-012) · car-turn pendulum
+angle `tanθ=v²/rg` (JEE-015) · rotating-ceiling-fan angular-velocity
+fraction (WBJEE-2023 PC Q28) · absolute velocity = relative + transport
+(barrel swing, JELET-2021 Q83).
+
+**Graphs:** v-t graph single-valuedness / possible-representation (WBJEE-2026
+PC Q37, Cat-3).
+
+**Cross-mapped or mistagged — NOT authored into P02** (same policy as P01):
+WBJEE-SOLVED-112 (F=ma → P03), SOLVED-100 (magnetism), SOLVED-116 (SHM),
+SOLVED-272 (laws of motion) · WBJEE-2023 PC Q31 (elastic collision chain) ·
+WBJEE-2026 PC Q39 (displacement current) · JELET'26 Q25 areal velocity
+(tagged M03) · JELET legacy cross-radial acceleration item (line 5168).
+
+#### Tier plan (design floor; exact list fixed at Step 2)
+
+- **Tier 1 (PYQ-backed, ≥1 exemplar above):** ~22 candidate templates —
+  `nth_second_displacement`, `x_of_t_analysis`, `stopping_distance`,
+  `vertical_throw_height`, `free_fall_from_carrier`,
+  `relative_velocity_pursuit`, `two_phase_motion`, `drop_chain_heights`,
+  `river_boat_crossing`, `projectile_height_at_time`,
+  `projectile_direction_angle`, `projectile_range_ratio`,
+  `projectile_same_range_times`, `projectile_max_range`,
+  `projectile_ke_apex`, `projectile_incline_range`,
+  `projectile_angular_momentum`, `angular_kinematics`,
+  `vertical_circle_energy`, `banked_road_friction`, `drum_wall_friction`,
+  `turn_pendulum_angle`, `velocity_composition_absolute`,
+  `v_t_graph_validity`.
+- **Tier 2 (canonical, no direct trace):** `projectile_time_of_flight`,
+  `vertical_circle_min_velocity`, `graph_reading_xt_vt`,
+  `horizontal_projectile`.
+- Legacy4 retained under the exact-four rule (first four seeded draws
+  byte-identical; surplus ids dropped, never reused). Pool 263 ≫ target —
+  no exhaustion risk expected.
+
+**Next:** Step 1 — pre-flight baseline via `unit-workflow.md` step-3 script
+(both directions), then Step 2 authoring.
+
+## P02 — Kinematics (Phys-A) — execution record (2026-12-18, owner order "Done the full process upto reviewer check")
+
+### Steps 1–4 — authoring, registry, SPECs, rebuild
+
+- **Step 1** — `scripts/generators/units/P02.py`: **36 classes**, parse-clean —
+  local helpers (`p02_values`: truncates option lists to 4, TypeError-guarded
+  comparisons, positive/negative guards against zoo), the **4 legacy** classes
+  re-inserted byte-identical from HEAD, and **32 new** (28 tier-1 PYQ-backed +
+  4 tier-2 canonical). Tier/exclusion mapping follows the P02 Step-0 inventory above.
+- **Step 2** — `scripts/generators/registry.py`: import + **36 entries appended at
+  the END** of the P02 block (0 duplicate template names, order append-only).
+  `bank_builder.py`: `EXACT_FOUR_UNITS` + P02, `PER_TEMPLATE_TPL[<name>] = 4` for
+  all 36 P02 templates (legacy normalized from 6→4), `LEGACY_ID_SLOTS["P02"]`
+  = the 4 legacy names, pool-exhaustion raise at line 471.
+- **Step 3** — `scripts/generators/verify_bank.py`: `_P02_MOTION_CASES` (5 labels),
+  `_p02_compute_vt_graph`, `_p02_compute_uniform_motion` + **32 SPECs** after
+  `kinematics_avg_velocity`.
+- **Step 4 rebuild** — `_data/practice-sets/unlimited-P02.json` +
+  `_data/solutions/practice-unlimited-P02.solutions.json` regenerated:
+  **144 questions (36 templates × 4)**, ids `unlim-P02-q001..q168` unique,
+  **24 surplus legacy ids removed** (q005–010, q015–020, q025–030, q035–040 —
+  never reused), **128 added** (q041–q168); the **16 retained legacy questions
+  byte-identical** (only display `qNumber` renumbered q011→5 … q034→16).
+  Manifest P02 entry: `questionCount 144`, `maxTwelfths 1728`. The 8 foreign
+  newline-only files (M06/M07/M09/P01 banks+solutions) were restored to their
+  committed state after every build and the P01 manifest newline preserved —
+  the diff is exactly the 7 P02-scoped files.
+- **Build fixes made during Step 4 (all pre-gate):**
+  1. `uniform_motion_concept` pool exhaustion (<4 distinct stems) → **+2 labels**
+     (`uniform retardation`, `uniform circular motion`) mirrored into
+     `_P02_MOTION_CASES` (text templates need ≥5 labels for a 4-draw margin).
+  2. `v_t_graph_validity` n-pool extended to {2,4,6,8,10} (≥4 distinct n).
+  3. Nested-radical distractors on q096 (`\sqrt{3\sqrt3+6}`, `\sqrt{2-\sqrt3}`
+     — `_latex_num` cannot round-trip) → range/height-ratio distractors restricted
+     to single-level forms (`1/r`, `sin²θ₁/sin²θ₂`, `r/2`, `cos²θ₁/cos²θ₂`);
+     exhaustive all-pairs × parse pre-check: **0 bad**.
+  4. `p02_values`: truncates to 4 options; try/except TypeError on zoo comparisons
+     (protects `cos2θ` distractors at θ₂=45°).
+  5. `projectile_incline_range` third distractor `2u·sin(α+β)/(g·cosβ)` printed a
+     nested radical (`\sqrt{3\sqrt3+6}` for α+β=75°) that `_parse_value` cannot
+     round-trip — caught by the exactfour multiseed stress at seed 84001 and
+     replaced with `u·sinα/g` (time-to-peak with untilted g; provably distinct
+     from the key and the other distractors for β∈{30,45}). Bank rebuilt;
+     a follow-up sweep of all 36 templates × 300 seeds (10,316 questions)
+     parsed and SPEC-derived with **0 bad**.
+
+### Step 5 — gate suite
+
+| Gate | Result |
+|---|---|
+| `verify_bank.py --all` | **PASS** — 42 files, 3,180 questions, **0 failures** |
+| `scripts/render_check.py` | **PASS** — 3,180 questions, **0 errors** |
+| `calibration_report.py --check` | **PASS** — `[ok] CALIBRATION_REPORT.md is in sync` (report regenerated for P02: unlimited=3,180, after_full=12,536, all_ge_40=True, capacity=15,717) |
+| `verify_corpus.py` | **PASS** — 400/400 questions, 109 figures, 42 units |
+| `verify_solutions_sympy.py` | **PASS** — 400/400 solutions |
+| `scripts/check_tokens_and_links.mjs` | **PASS** — 627 files, 0 token/link findings (626 + the new `test_p02_exactfour.py`) |
+| `bump_version.py --check` | **PASS** — in sync `2026-11-29-57943ab` (SW `jelet-v3-sw-35`) |
+| `check_practice_matrix.py` | **SKIPPED** — `puppeteer-core` absent (no browser env; identical to the P01 cycle, acknowledged) |
+| `node --test tests/*.test.mjs` | **PASS** — **271/271** tests, 0 fail, exit 0 (47 min: phase18 freshness gate re-runs `calibration --check` twice) |
+| `scripts/generators/test_p02_exactfour.py` | **PASS** — 10/10 (exact-four counts + id order, retained-legacy SHA256 + seed traces, deterministic rebuild, SPEC re-derivation of all 128 new questions, option uniqueness/no floats, tab/doubled-backslash scan, multiseed stress 32×200 seeds, leak scan with P02 allow-set {a,b,g,m,s,t,w}, tier tags 28/4, tampered-stem rejection ×3) |
+
+(CALIBRATION_REPORT.md regenerated for the new P02 distribution — allowed path
+per reviewer-prompt criterion 10. The report's inputs (per-unit question counts,
+difficulty/category splits, repo totals, and the sample-based capacity metric
+whose key is `(stem, sorted option-latex)`) are invariant under the
+`projectile_incline_range` distractor swap — distinctness is preserved — so the
+`--check` PASS above holds for the final committed tree.
+`tests/phase17-qa-harness.test.mjs` count assertions updated `3076 → 3180`
+(allowed by reviewer-prompt criterion 10.)

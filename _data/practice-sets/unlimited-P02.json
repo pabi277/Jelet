@@ -9,10 +9,10 @@
   "unitIds": [
     "P02"
   ],
-  "questionCount": 40,
-  "maxTwelfths": 480,
-  "recommendedMinutes": 80,
-  "authoringNote": "Procedurally generated, 100% originally authored, SymPy-verified (40 questions).",
+  "questionCount": 144,
+  "maxTwelfths": 1728,
+  "recommendedMinutes": 288,
+  "authoringNote": "Procedurally generated, 100% originally authored, SymPy-verified (144 questions).",
   "questions": [
     {
       "id": "unlim-P02-q001",
@@ -203,290 +203,8 @@
       ]
     },
     {
-      "id": "unlim-P02-q005",
-      "qNumber": 5,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P02",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A body starts with velocity $u=10\\,\\text{m/s}$ and accelerates at $a=3\\,\\text{m/s}^2$ for $t=4\\,\\text{s}$. Its final velocity $v$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$22$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$12$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$-2$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$23$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "A"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator kinematics_final_velocity (seed=27400)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "kinematics",
-        "velocity"
-      ]
-    },
-    {
-      "id": "unlim-P02-q006",
-      "qNumber": 6,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P02",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A body starts with velocity $u=10\\,\\text{m/s}$ and accelerates at $a=3\\,\\text{m/s}^2$ for $t=3\\,\\text{s}$. Its final velocity $v$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$1$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$9$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$20$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$19$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "D"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator kinematics_final_velocity (seed=27500)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "kinematics",
-        "velocity"
-      ]
-    },
-    {
-      "id": "unlim-P02-q007",
-      "qNumber": 7,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P02",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A body starts with velocity $u=8\\,\\text{m/s}$ and accelerates at $a=3\\,\\text{m/s}^2$ for $t=2\\,\\text{s}$. Its final velocity $v$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$14$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$2$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$15$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$6$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "A"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator kinematics_final_velocity (seed=27600)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "kinematics",
-        "velocity"
-      ]
-    },
-    {
-      "id": "unlim-P02-q008",
-      "qNumber": 8,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P02",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A body starts with velocity $u=2\\,\\text{m/s}$ and accelerates at $a=3\\,\\text{m/s}^2$ for $t=2\\,\\text{s}$. Its final velocity $v$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$6$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$-4$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$9$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$8$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "D"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator kinematics_final_velocity (seed=27700)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "kinematics",
-        "velocity"
-      ]
-    },
-    {
-      "id": "unlim-P02-q009",
-      "qNumber": 9,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P02",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A body starts with velocity $u=2\\,\\text{m/s}$ and accelerates at $a=1\\,\\text{m/s}^2$ for $t=3\\,\\text{s}$. Its final velocity $v$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$6$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$3$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$-1$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$5$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "D"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator kinematics_final_velocity (seed=27801)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "kinematics",
-        "velocity"
-      ]
-    },
-    {
-      "id": "unlim-P02-q010",
-      "qNumber": 10,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P02",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A body starts with velocity $u=10\\,\\text{m/s}$ and accelerates at $a=1\\,\\text{m/s}^2$ for $t=5\\,\\text{s}$. Its final velocity $v$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$17$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$14$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$16$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$15$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "D"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator kinematics_final_velocity (seed=27900)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "kinematics",
-        "velocity"
-      ]
-    },
-    {
       "id": "unlim-P02-q011",
-      "qNumber": 11,
+      "qNumber": 5,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P02",
@@ -533,7 +251,7 @@
     },
     {
       "id": "unlim-P02-q012",
-      "qNumber": 12,
+      "qNumber": 6,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P02",
@@ -580,7 +298,7 @@
     },
     {
       "id": "unlim-P02-q013",
-      "qNumber": 13,
+      "qNumber": 7,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P02",
@@ -627,7 +345,7 @@
     },
     {
       "id": "unlim-P02-q014",
-      "qNumber": 14,
+      "qNumber": 8,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P02",
@@ -673,290 +391,8 @@
       ]
     },
     {
-      "id": "unlim-P02-q015",
-      "qNumber": 15,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P02",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A body starts with velocity $u=4\\,\\text{m/s}$ and accelerates at $a=2\\,\\text{m/s}^2$ for $t=4\\,\\text{s}$. Its displacement $s$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$34$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$32$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$31$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$33$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "B"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator kinematics_displacement (seed=28400)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "kinematics",
-        "displacement"
-      ]
-    },
-    {
-      "id": "unlim-P02-q016",
-      "qNumber": 16,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P02",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A body starts with velocity $u=4\\,\\text{m/s}$ and accelerates at $a=3\\,\\text{m/s}^2$ for $t=4\\,\\text{s}$. Its displacement $s$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$48$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$16$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$41$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$40$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "D"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator kinematics_displacement (seed=28500)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "kinematics",
-        "displacement"
-      ]
-    },
-    {
-      "id": "unlim-P02-q017",
-      "qNumber": 17,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P02",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A body starts with velocity $u=6\\,\\text{m/s}$ and accelerates at $a=2\\,\\text{m/s}^2$ for $t=2\\,\\text{s}$. Its displacement $s$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$12$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$17$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$16$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$8$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "C"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator kinematics_displacement (seed=28600)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "kinematics",
-        "displacement"
-      ]
-    },
-    {
-      "id": "unlim-P02-q018",
-      "qNumber": 18,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P02",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A body starts with velocity $u=2\\,\\text{m/s}$ and accelerates at $a=3\\,\\text{m/s}^2$ for $t=4\\,\\text{s}$. Its displacement $s$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$8$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$48$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$33$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$32$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "D"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator kinematics_displacement (seed=28700)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "kinematics",
-        "displacement"
-      ]
-    },
-    {
-      "id": "unlim-P02-q019",
-      "qNumber": 19,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P02",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A body starts with velocity $u=2\\,\\text{m/s}$ and accelerates at $a=1\\,\\text{m/s}^2$ for $t=3\\,\\text{s}$. Its displacement $s$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$\\frac{23}{2}$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$9$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$6$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$\\frac{21}{2}$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "D"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator kinematics_displacement (seed=28800)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "kinematics",
-        "displacement"
-      ]
-    },
-    {
-      "id": "unlim-P02-q020",
-      "qNumber": 20,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P02",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A body starts with velocity $u=4\\,\\text{m/s}$ and accelerates at $a=3\\,\\text{m/s}^2$ for $t=2\\,\\text{s}$. Its displacement $s$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$15$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$8$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$12$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$14$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "D"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator kinematics_displacement (seed=28902)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "kinematics",
-        "displacement"
-      ]
-    },
-    {
       "id": "unlim-P02-q021",
-      "qNumber": 21,
+      "qNumber": 9,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P02",
@@ -1003,7 +439,7 @@
     },
     {
       "id": "unlim-P02-q022",
-      "qNumber": 22,
+      "qNumber": 10,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P02",
@@ -1050,7 +486,7 @@
     },
     {
       "id": "unlim-P02-q023",
-      "qNumber": 23,
+      "qNumber": 11,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P02",
@@ -1097,7 +533,7 @@
     },
     {
       "id": "unlim-P02-q024",
-      "qNumber": 24,
+      "qNumber": 12,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P02",
@@ -1143,290 +579,8 @@
       ]
     },
     {
-      "id": "unlim-P02-q025",
-      "qNumber": 25,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P02",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A body accelerates uniformly from $u=10\\,\\text{m/s}$ to $v=16\\,\\text{m/s}$ in $t=5\\,\\text{s}$. Its acceleration $a$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$6$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$\\frac{11}{5}$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$\\frac{6}{5}$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$\\frac{26}{5}$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "C"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator kinematics_acceleration (seed=29401)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "kinematics",
-        "acceleration"
-      ]
-    },
-    {
-      "id": "unlim-P02-q026",
-      "qNumber": 26,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P02",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A body accelerates uniformly from $u=8\\,\\text{m/s}$ to $v=10\\,\\text{m/s}$ in $t=5\\,\\text{s}$. Its acceleration $a$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$2$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$\\frac{7}{5}$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$\\frac{18}{5}$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$\\frac{2}{5}$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "D"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator kinematics_acceleration (seed=29500)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "kinematics",
-        "acceleration"
-      ]
-    },
-    {
-      "id": "unlim-P02-q027",
-      "qNumber": 27,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P02",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A body accelerates uniformly from $u=10\\,\\text{m/s}$ to $v=20\\,\\text{m/s}$ in $t=5\\,\\text{s}$. Its acceleration $a$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$6$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$10$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$3$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$2$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "D"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator kinematics_acceleration (seed=29600)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "kinematics",
-        "acceleration"
-      ]
-    },
-    {
-      "id": "unlim-P02-q028",
-      "qNumber": 28,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P02",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A body accelerates uniformly from $u=10\\,\\text{m/s}$ to $v=12\\,\\text{m/s}$ in $t=5\\,\\text{s}$. Its acceleration $a$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$\\frac{22}{5}$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$2$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$\\frac{2}{5}$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$\\frac{7}{5}$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "C"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator kinematics_acceleration (seed=29700)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "kinematics",
-        "acceleration"
-      ]
-    },
-    {
-      "id": "unlim-P02-q029",
-      "qNumber": 29,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P02",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A body accelerates uniformly from $u=2\\,\\text{m/s}$ to $v=16\\,\\text{m/s}$ in $t=5\\,\\text{s}$. Its acceleration $a$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$14$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$\\frac{19}{5}$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$\\frac{18}{5}$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$\\frac{14}{5}$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "D"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator kinematics_acceleration (seed=29803)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "kinematics",
-        "acceleration"
-      ]
-    },
-    {
-      "id": "unlim-P02-q030",
-      "qNumber": 30,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P02",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A body accelerates uniformly from $u=6\\,\\text{m/s}$ to $v=20\\,\\text{m/s}$ in $t=2\\,\\text{s}$. Its acceleration $a$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$8$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$13$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$7$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$14$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "C"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator kinematics_acceleration (seed=29900)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "kinematics",
-        "acceleration"
-      ]
-    },
-    {
       "id": "unlim-P02-q031",
-      "qNumber": 31,
+      "qNumber": 13,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P02",
@@ -1473,7 +627,7 @@
     },
     {
       "id": "unlim-P02-q032",
-      "qNumber": 32,
+      "qNumber": 14,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P02",
@@ -1520,7 +674,7 @@
     },
     {
       "id": "unlim-P02-q033",
-      "qNumber": 33,
+      "qNumber": 15,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P02",
@@ -1567,7 +721,7 @@
     },
     {
       "id": "unlim-P02-q034",
-      "qNumber": 34,
+      "qNumber": 16,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P02",
@@ -1613,35 +767,35 @@
       ]
     },
     {
-      "id": "unlim-P02-q035",
-      "qNumber": 35,
+      "id": "unlim-P02-q041",
+      "qNumber": 17,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P02",
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "A body moves with uniform acceleration from $u=4\\,\\text{m/s}$ to $v=14\\,\\text{m/s}$. Its average velocity is",
+      "stemLatex": "A particle starts with velocity $u=8\\,\\text{m/s}$ and accelerates uniformly at $a=6\\,\\text{m/s}^2$. The distance it covers during the $n$-th second ($n=9$) is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$9$",
+          "latex": "$59$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$11$",
+          "latex": "$62$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$10$",
+          "latex": "$56$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$8$",
+          "latex": "$110$",
           "figure": null
         }
       ],
@@ -1651,44 +805,91 @@
           "A"
         ],
         "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator kinematics_avg_velocity (seed=30400)"
+        "sourceRef": "Unlimited generator nth_second_displacement (seed=31000)"
       },
-      "difficulty": "easy",
+      "difficulty": "medium",
       "tags": [
         "kinematics",
-        "velocity"
+        "equations-of-motion"
       ]
     },
     {
-      "id": "unlim-P02-q036",
-      "qNumber": 36,
+      "id": "unlim-P02-q042",
+      "qNumber": 18,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P02",
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "A body moves with uniform acceleration from $u=2\\,\\text{m/s}$ to $v=16\\,\\text{m/s}$. Its average velocity is",
+      "stemLatex": "A particle starts with velocity $u=10\\,\\text{m/s}$ and accelerates uniformly at $a=6\\,\\text{m/s}^2$. The distance it covers during the $n$-th second ($n=10$) is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$10$",
+          "latex": "$124$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$9$",
+          "latex": "$64$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$14$",
+          "latex": "$67$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$18$",
+          "latex": "$70$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator nth_second_displacement (seed=31100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "kinematics",
+        "equations-of-motion"
+      ]
+    },
+    {
+      "id": "unlim-P02-q043",
+      "qNumber": 19,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A particle starts with velocity $u=8\\,\\text{m/s}$ and accelerates uniformly at $a=6\\,\\text{m/s}^2$. The distance it covers during the $n$-th second ($n=7$) is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$44$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$47$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$50$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$86$",
           "figure": null
         }
       ],
@@ -1698,44 +899,185 @@
           "B"
         ],
         "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator kinematics_avg_velocity (seed=30500)"
+        "sourceRef": "Unlimited generator nth_second_displacement (seed=31200)"
       },
-      "difficulty": "easy",
+      "difficulty": "medium",
       "tags": [
         "kinematics",
-        "velocity"
+        "equations-of-motion"
       ]
     },
     {
-      "id": "unlim-P02-q037",
-      "qNumber": 37,
+      "id": "unlim-P02-q044",
+      "qNumber": 20,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P02",
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "A body moves with uniform acceleration from $u=6\\,\\text{m/s}$ to $v=12\\,\\text{m/s}$. Its average velocity is",
+      "stemLatex": "A particle starts with velocity $u=6\\,\\text{m/s}$ and accelerates uniformly at $a=6\\,\\text{m/s}^2$. The distance it covers during the $n$-th second ($n=7$) is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$10$",
+          "latex": "$84$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$9$",
+          "latex": "$48$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$6$",
+          "latex": "$45$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$18$",
+          "latex": "$42$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator nth_second_displacement (seed=31300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "kinematics",
+        "equations-of-motion"
+      ]
+    },
+    {
+      "id": "unlim-P02-q045",
+      "qNumber": 21,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A particle moves along the $x$-axis with $x(t) = p t^{3} + q t^{2}$ where $p=3$ and $q=2$ (SI). Its acceleration at $t=t_0=4\\,\\text{s}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$40$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$160$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$72$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$76$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator x_of_t_analysis (seed=32000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "kinematics",
+        "graphs"
+      ]
+    },
+    {
+      "id": "unlim-P02-q046",
+      "qNumber": 22,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A particle moves along the $x$-axis with $x(t) = p t^{3} + q t^{2}$ where $p=1$ and $q=8$ (SI). Its acceleration at $t=t_0=5\\,\\text{s}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$46$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$30$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$155$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$31$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator x_of_t_analysis (seed=32100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "kinematics",
+        "graphs"
+      ]
+    },
+    {
+      "id": "unlim-P02-q047",
+      "qNumber": 23,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A particle moves along the $x$-axis with $x(t) = p t^{3} + q t^{2}$ where $p=4$ and $q=10$ (SI). Its acceleration at $t=t_0=5\\,\\text{s}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$120$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$140$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$80$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$400$",
           "figure": null
         }
       ],
@@ -1745,24 +1087,71 @@
           "B"
         ],
         "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator kinematics_avg_velocity (seed=30601)"
+        "sourceRef": "Unlimited generator x_of_t_analysis (seed=32200)"
       },
-      "difficulty": "easy",
+      "difficulty": "medium",
       "tags": [
         "kinematics",
-        "velocity"
+        "graphs"
       ]
     },
     {
-      "id": "unlim-P02-q038",
-      "qNumber": 38,
+      "id": "unlim-P02-q048",
+      "qNumber": 24,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P02",
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "A body moves with uniform acceleration from $u=8\\,\\text{m/s}$ to $v=16\\,\\text{m/s}$. Its average velocity is",
+      "stemLatex": "A particle moves along the $x$-axis with $x(t) = p t^{3} + q t^{2}$ where $p=1$ and $q=10$ (SI). Its acceleration at $t=t_0=5\\,\\text{s}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$35$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$175$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$30$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$50$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator x_of_t_analysis (seed=32300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "kinematics",
+        "graphs"
+      ]
+    },
+    {
+      "id": "unlim-P02-q049",
+      "qNumber": 25,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A particle moves along the $x$-axis with $x(t) = a t^{2} - b t$ where $a=1$ and $b=12$ (SI). The time at which the particle momentarily comes to rest (turning point) is",
       "stemFigure": null,
       "options": [
         {
@@ -1772,17 +1161,158 @@
         },
         {
           "id": "B",
-          "latex": "$8$",
+          "latex": "$24$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$13$",
+          "latex": "$3$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$24$",
+          "latex": "$6$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator turning_point_time (seed=33000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "kinematics",
+        "graphs"
+      ]
+    },
+    {
+      "id": "unlim-P02-q050",
+      "qNumber": 26,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A particle moves along the $x$-axis with $x(t) = a t^{2} - b t$ where $a=1$ and $b=6$ (SI). The time at which the particle momentarily comes to rest (turning point) is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{3}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$12$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator turning_point_time (seed=33100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "kinematics",
+        "graphs"
+      ]
+    },
+    {
+      "id": "unlim-P02-q051",
+      "qNumber": 27,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A particle moves along the $x$-axis with $x(t) = a t^{2} - b t$ where $a=5$ and $b=6$ (SI). The time at which the particle momentarily comes to rest (turning point) is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{12}{5}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{3}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{6}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{3}{10}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator turning_point_time (seed=33200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "kinematics",
+        "graphs"
+      ]
+    },
+    {
+      "id": "unlim-P02-q052",
+      "qNumber": 28,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A particle moves along the $x$-axis with $x(t) = a t^{2} - b t$ where $a=2$ and $b=10$ (SI). The time at which the particle momentarily comes to rest (turning point) is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{5}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{5}{4}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$5$",
           "figure": null
         }
       ],
@@ -1792,16 +1322,486 @@
           "A"
         ],
         "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator kinematics_avg_velocity (seed=30700)"
+        "sourceRef": "Unlimited generator turning_point_time (seed=33300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "kinematics",
+        "graphs"
+      ]
+    },
+    {
+      "id": "unlim-P02-q053",
+      "qNumber": 29,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A vehicle moving at $u=40\\,\\text{m/s}$ brakes with a deceleration of $a=10\\,\\text{m/s}^2$. The distance covered before it comes to rest is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$40$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$80$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$160$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator stopping_distance (seed=34000)"
       },
       "difficulty": "easy",
       "tags": [
         "kinematics",
-        "velocity"
+        "equations-of-motion"
       ]
     },
     {
-      "id": "unlim-P02-q039",
+      "id": "unlim-P02-q054",
+      "qNumber": 30,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A vehicle moving at $u=30\\,\\text{m/s}$ brakes with a deceleration of $a=2\\,\\text{m/s}^2$. The distance covered before it comes to rest is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$15$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$450$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$225$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{225}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator stopping_distance (seed=34100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "kinematics",
+        "equations-of-motion"
+      ]
+    },
+    {
+      "id": "unlim-P02-q055",
+      "qNumber": 31,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A vehicle moving at $u=30\\,\\text{m/s}$ brakes with a deceleration of $a=4\\,\\text{m/s}^2$. The distance covered before it comes to rest is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$225$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{225}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{225}{4}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{15}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator stopping_distance (seed=34200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "kinematics",
+        "equations-of-motion"
+      ]
+    },
+    {
+      "id": "unlim-P02-q056",
+      "qNumber": 32,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A vehicle moving at $u=60\\,\\text{m/s}$ brakes with a deceleration of $a=2\\,\\text{m/s}^2$. The distance covered before it comes to rest is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$30$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$1800$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$900$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$450$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator stopping_distance (seed=34300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "kinematics",
+        "equations-of-motion"
+      ]
+    },
+    {
+      "id": "unlim-P02-q057",
+      "qNumber": 33,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A ball is thrown vertically upward with speed $u=20\\,\\text{m/s}$ (take $g = 10\\,\\text{m/s}^2$). The maximum height it reaches is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$40$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$21$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$10$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vertical_throw_height (seed=35000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "kinematics",
+        "vertical-motion"
+      ]
+    },
+    {
+      "id": "unlim-P02-q058",
+      "qNumber": 34,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A ball is thrown vertically upward with speed $u=80\\,\\text{m/s}$ (take $g = 10\\,\\text{m/s}^2$). The maximum height it reaches is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$160$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$40$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$640$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$320$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vertical_throw_height (seed=35100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "kinematics",
+        "vertical-motion"
+      ]
+    },
+    {
+      "id": "unlim-P02-q059",
+      "qNumber": 35,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A ball is thrown vertically upward with speed $u=50\\,\\text{m/s}$ (take $g = 10\\,\\text{m/s}^2$). The maximum height it reaches is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{125}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$125$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$250$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$25$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vertical_throw_height (seed=35200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "kinematics",
+        "vertical-motion"
+      ]
+    },
+    {
+      "id": "unlim-P02-q060",
+      "qNumber": 36,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A ball is thrown vertically upward with speed $u=30\\,\\text{m/s}$ (take $g = 10\\,\\text{m/s}^2$). The maximum height it reaches is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$15$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$90$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$45$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{45}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vertical_throw_height (seed=35300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "kinematics",
+        "vertical-motion"
+      ]
+    },
+    {
+      "id": "unlim-P02-q061",
+      "qNumber": 37,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A ball is dropped from rest from a height $H=100\\,\\text{m}$ (take $g = 10\\,\\text{m/s}^2$). The height above the ground at which its speed is $v=30\\,\\text{m/s}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$145$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{155}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$55$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$45$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator free_fall_speed_height (seed=36000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "kinematics",
+        "vertical-motion"
+      ]
+    },
+    {
+      "id": "unlim-P02-q062",
+      "qNumber": 38,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A ball is dropped from rest from a height $H=200\\,\\text{m}$ (take $g = 10\\,\\text{m/s}^2$). The height above the ground at which its speed is $v=30\\,\\text{m/s}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$155$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{355}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$45$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$245$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator free_fall_speed_height (seed=36100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "kinematics",
+        "vertical-motion"
+      ]
+    },
+    {
+      "id": "unlim-P02-q063",
       "qNumber": 39,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
@@ -1809,12 +1809,2366 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "A body moves with uniform acceleration from $u=8\\,\\text{m/s}$ to $v=10\\,\\text{m/s}$. Its average velocity is",
+      "stemLatex": "A ball is dropped from rest from a height $H=100\\,\\text{m}$ (take $g = 10\\,\\text{m/s}^2$). The height above the ground at which its speed is $v=20\\,\\text{m/s}$ is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$18$",
+          "latex": "$80$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$90$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$120$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator free_fall_speed_height (seed=36201)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "kinematics",
+        "vertical-motion"
+      ]
+    },
+    {
+      "id": "unlim-P02-q064",
+      "qNumber": 40,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A ball is dropped from rest from a height $H=50\\,\\text{m}$ (take $g = 10\\,\\text{m/s}^2$). The height above the ground at which its speed is $v=20\\,\\text{m/s}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$70$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$40$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$30$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator free_fall_speed_height (seed=36300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "kinematics",
+        "vertical-motion"
+      ]
+    },
+    {
+      "id": "unlim-P02-q065",
+      "qNumber": 41,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A balloon rises vertically with constant speed $v_b=25\\,\\text{m/s}$. When it is at a height $h_0=30\\,\\text{m}$ a stone is dropped from it (take $g = 10\\,\\text{m/s}^2$). The height of the balloon from the ground at the instant the stone strikes the ground is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$60$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$30$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$180$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$30 + 25 \\cdot \\sqrt{6}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator free_fall_from_carrier (seed=37000)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "kinematics",
+        "vertical-motion",
+        "relative-motion"
+      ]
+    },
+    {
+      "id": "unlim-P02-q066",
+      "qNumber": 42,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A balloon rises vertically with constant speed $v_b=15\\,\\text{m/s}$. When it is at a height $h_0=20\\,\\text{m}$ a stone is dropped from it (take $g = 10\\,\\text{m/s}^2$). The height of the balloon from the ground at the instant the stone strikes the ground is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$50$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$80$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$40$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator free_fall_from_carrier (seed=37102)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "kinematics",
+        "vertical-motion",
+        "relative-motion"
+      ]
+    },
+    {
+      "id": "unlim-P02-q067",
+      "qNumber": 43,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A balloon rises vertically with constant speed $v_b=5\\,\\text{m/s}$. When it is at a height $h_0=60\\,\\text{m}$ a stone is dropped from it (take $g = 10\\,\\text{m/s}^2$). The height of the balloon from the ground at the instant the stone strikes the ground is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$60$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$10 \\cdot \\sqrt{3} + 60$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$120$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$80$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator free_fall_from_carrier (seed=37201)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "kinematics",
+        "vertical-motion",
+        "relative-motion"
+      ]
+    },
+    {
+      "id": "unlim-P02-q068",
+      "qNumber": 44,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A balloon rises vertically with constant speed $v_b=10\\,\\text{m/s}$. When it is at a height $h_0=40\\,\\text{m}$ a stone is dropped from it (take $g = 10\\,\\text{m/s}^2$). The height of the balloon from the ground at the instant the stone strikes the ground is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$80$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$81$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$40$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$20 \\cdot \\sqrt{2} + 40$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator free_fall_from_carrier (seed=37302)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "kinematics",
+        "vertical-motion",
+        "relative-motion"
+      ]
+    },
+    {
+      "id": "unlim-P02-q069",
+      "qNumber": 45,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Car $A$ moves ahead at $u_A=30\\,\\text{m/s}$ and car $B$ follows at $u_B=10\\,\\text{m/s}$, both along the same straight line. A stone projected forward from $B$ leaves it with speed $v=50\\,\\text{m/s}$ relative to $B$. The speed of the stone relative to car $A$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$30$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$80$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$50$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$60$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator relative_velocity_pursuit (seed=38000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "kinematics",
+        "relative-velocity"
+      ]
+    },
+    {
+      "id": "unlim-P02-q070",
+      "qNumber": 46,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Car $A$ moves ahead at $u_A=30\\,\\text{m/s}$ and car $B$ follows at $u_B=10\\,\\text{m/s}$, both along the same straight line. A stone projected forward from $B$ leaves it with speed $v=30\\,\\text{m/s}$ relative to $B$. The speed of the stone relative to car $A$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$40$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$30$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$60$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator relative_velocity_pursuit (seed=38101)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "kinematics",
+        "relative-velocity"
+      ]
+    },
+    {
+      "id": "unlim-P02-q071",
+      "qNumber": 47,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Car $A$ moves ahead at $u_A=30\\,\\text{m/s}$ and car $B$ follows at $u_B=5\\,\\text{m/s}$, both along the same straight line. A stone projected forward from $B$ leaves it with speed $v=60\\,\\text{m/s}$ relative to $B$. The speed of the stone relative to car $A$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$65$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$60$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$90$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$35$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator relative_velocity_pursuit (seed=38200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "kinematics",
+        "relative-velocity"
+      ]
+    },
+    {
+      "id": "unlim-P02-q072",
+      "qNumber": 48,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Car $A$ moves ahead at $u_A=25\\,\\text{m/s}$ and car $B$ follows at $u_B=5\\,\\text{m/s}$, both along the same straight line. A stone projected forward from $B$ leaves it with speed $v=30\\,\\text{m/s}$ relative to $B$. The speed of the stone relative to car $A$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$35$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$30$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$55$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator relative_velocity_pursuit (seed=38300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "kinematics",
+        "relative-velocity"
+      ]
+    },
+    {
+      "id": "unlim-P02-q073",
+      "qNumber": 49,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A car starts from rest and accelerates at $a=2\\,\\text{m/s}^2$ for $t_1=10\\,\\text{s}$, then continues at the attained speed for $t_2=10\\,\\text{s}$. The total distance covered is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$300$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$200$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$301$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$400$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator two_phase_motion (seed=39000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "kinematics",
+        "equations-of-motion"
+      ]
+    },
+    {
+      "id": "unlim-P02-q074",
+      "qNumber": 50,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A car starts from rest and accelerates at $a=2\\,\\text{m/s}^2$ for $t_1=5\\,\\text{s}$, then continues at the attained speed for $t_2=10\\,\\text{s}$. The total distance covered is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$125$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$75$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$225$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$100$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator two_phase_motion (seed=39100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "kinematics",
+        "equations-of-motion"
+      ]
+    },
+    {
+      "id": "unlim-P02-q075",
+      "qNumber": 51,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A car starts from rest and accelerates at $a=3\\,\\text{m/s}^2$ for $t_1=20\\,\\text{s}$, then continues at the attained speed for $t_2=30\\,\\text{s}$. The total distance covered is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1800$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2400$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$1200$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$3750$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator two_phase_motion (seed=39200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "kinematics",
+        "equations-of-motion"
+      ]
+    },
+    {
+      "id": "unlim-P02-q076",
+      "qNumber": 52,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A car starts from rest and accelerates at $a=4\\,\\text{m/s}^2$ for $t_1=5\\,\\text{s}$, then continues at the attained speed for $t_2=30\\,\\text{s}$. The total distance covered is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$650$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$200$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$2450$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$600$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator two_phase_motion (seed=39300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "kinematics",
+        "equations-of-motion"
+      ]
+    },
+    {
+      "id": "unlim-P02-q077",
+      "qNumber": 53,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Water drops detach from a tap at fixed intervals of $\\Delta t=1.5\\,\\text{s}$ from a height $H=180\\,\\text{m}$ above the floor ($g = 10\\,\\text{m/s}^2$). The first drop strikes the floor exactly when the $k$-th drop ($k=4$) begins to fall. At that instant, the height of the $m$-th drop ($m=3$) above the floor is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{315}{4}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$135$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{315}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$180$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator drop_chain_heights (seed=40000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "kinematics",
+        "vertical-motion"
+      ]
+    },
+    {
+      "id": "unlim-P02-q078",
+      "qNumber": 54,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Water drops detach from a tap at fixed intervals of $\\Delta t=1\\,\\text{s}$ from a height $H=320\\,\\text{m}$ above the floor ($g = 10\\,\\text{m/s}^2$). The first drop strikes the floor exactly when the $k$-th drop ($k=8$) begins to fall. At that instant, the height of the $m$-th drop ($m=4$) above the floor is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$320$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$240$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$305$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$275$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator drop_chain_heights (seed=40100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "kinematics",
+        "vertical-motion"
+      ]
+    },
+    {
+      "id": "unlim-P02-q079",
+      "qNumber": 55,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Water drops detach from a tap at fixed intervals of $\\Delta t=0.5\\,\\text{s}$ from a height $H=45\\,\\text{m}$ above the floor ($g = 10\\,\\text{m/s}^2$). The first drop strikes the floor exactly when the $k$-th drop ($k=6$) begins to fall. At that instant, the height of the $m$-th drop ($m=4$) above the floor is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$45$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{165}{4}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$25$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{135}{4}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator drop_chain_heights (seed=40200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "kinematics",
+        "vertical-motion"
+      ]
+    },
+    {
+      "id": "unlim-P02-q080",
+      "qNumber": 56,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Water drops detach from a tap at fixed intervals of $\\Delta t=0.5\\,\\text{s}$ from a height $H=20\\,\\text{m}$ above the floor ($g = 10\\,\\text{m/s}^2$). The first drop strikes the floor exactly when the $k$-th drop ($k=4$) begins to fall. At that instant, the height of the $m$-th drop ($m=3$) above the floor is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{35}{4}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$15$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{35}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator drop_chain_heights (seed=40300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "kinematics",
+        "vertical-motion"
+      ]
+    },
+    {
+      "id": "unlim-P02-q081",
+      "qNumber": 57,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A river $w=200\\,\\text{m}$ wide flows at $v_r=5\\,\\text{m/s}$. A boat heads straight across (perpendicular to the bank) with speed $v_b=30\\,\\text{m/s}$ in still water — the minimum-time crossing. The drift downstream when it reaches the opposite bank is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{100}{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{200}{3}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{20}{3}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{50}{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator river_boat_crossing (seed=41000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "kinematics",
+        "relative-velocity"
+      ]
+    },
+    {
+      "id": "unlim-P02-q082",
+      "qNumber": 58,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A river $w=200\\,\\text{m}$ wide flows at $v_r=6\\,\\text{m/s}$. A boat heads straight across (perpendicular to the bank) with speed $v_b=15\\,\\text{m/s}$ in still water — the minimum-time crossing. The drift downstream when it reaches the opposite bank is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{40}{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$40$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$80$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$160$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator river_boat_crossing (seed=41100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "kinematics",
+        "relative-velocity"
+      ]
+    },
+    {
+      "id": "unlim-P02-q083",
+      "qNumber": 59,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A river $w=300\\,\\text{m}$ wide flows at $v_r=4\\,\\text{m/s}$. A boat heads straight across (perpendicular to the bank) with speed $v_b=20\\,\\text{m/s}$ in still water — the minimum-time crossing. The drift downstream when it reaches the opposite bank is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$30$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$120$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$15$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$60$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator river_boat_crossing (seed=41200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "kinematics",
+        "relative-velocity"
+      ]
+    },
+    {
+      "id": "unlim-P02-q084",
+      "qNumber": 60,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A river $w=150\\,\\text{m}$ wide flows at $v_r=10\\,\\text{m/s}$. A boat heads straight across (perpendicular to the bank) with speed $v_b=20\\,\\text{m/s}$ in still water — the minimum-time crossing. The drift downstream when it reaches the opposite bank is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{15}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$75$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$150$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{75}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator river_boat_crossing (seed=41300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "kinematics",
+        "relative-velocity"
+      ]
+    },
+    {
+      "id": "unlim-P02-q085",
+      "qNumber": 61,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A projectile is launched with speed $u=50\\,\\text{m/s}$ at $\\theta=60^\\circ$ to the horizontal (take $g = 10\\,\\text{m/s}^2$). Its height above the launch level at $t=3\\,\\text{s}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-45 + 75 \\cdot \\sqrt{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$45 + 75 \\cdot \\sqrt{3}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$105$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$75 \\cdot \\sqrt{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator projectile_height_at_time (seed=42000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "kinematics",
+        "projectile"
+      ]
+    },
+    {
+      "id": "unlim-P02-q086",
+      "qNumber": 62,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A projectile is launched with speed $u=60\\,\\text{m/s}$ at $\\theta=60^\\circ$ to the horizontal (take $g = 10\\,\\text{m/s}^2$). Its height above the launch level at $t=3\\,\\text{s}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-45 + 90 \\cdot \\sqrt{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$90 \\cdot \\sqrt{3}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$45 + 90 \\cdot \\sqrt{3}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$135$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator projectile_height_at_time (seed=42100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "kinematics",
+        "projectile"
+      ]
+    },
+    {
+      "id": "unlim-P02-q087",
+      "qNumber": 63,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A projectile is launched with speed $u=30\\,\\text{m/s}$ at $\\theta=60^\\circ$ to the horizontal (take $g = 10\\,\\text{m/s}^2$). Its height above the launch level at $t=1\\,\\text{s}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$5 + 15 \\cdot \\sqrt{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$25$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-5 + 15 \\cdot \\sqrt{3}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$15 \\cdot \\sqrt{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator projectile_height_at_time (seed=42200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "kinematics",
+        "projectile"
+      ]
+    },
+    {
+      "id": "unlim-P02-q088",
+      "qNumber": 64,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A projectile is launched with speed $u=30\\,\\text{m/s}$ at $\\theta=60^\\circ$ to the horizontal (take $g = 10\\,\\text{m/s}^2$). Its height above the launch level at $t=2\\,\\text{s}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$30 \\cdot \\sqrt{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$40$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$20 + 30 \\cdot \\sqrt{3}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-20 + 30 \\cdot \\sqrt{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator projectile_height_at_time (seed=42300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "kinematics",
+        "projectile"
+      ]
+    },
+    {
+      "id": "unlim-P02-q089",
+      "qNumber": 65,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A projectile is launched with speed $u=100\\,\\text{m/s}$ at $\\theta=60^\\circ$ to the horizontal (take $g = 10\\,\\text{m/s}^2$). At $t=2\\,\\text{s}$, the tangent of the angle its velocity makes with the horizontal is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$- \\frac{2}{5} + \\sqrt{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\sqrt{3}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$1 - \\frac{2 \\cdot \\sqrt{3}}{15}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{2}{5} + \\sqrt{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator projectile_direction_angle (seed=43001)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "kinematics",
+        "projectile"
+      ]
+    },
+    {
+      "id": "unlim-P02-q090",
+      "qNumber": 66,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A projectile is launched with speed $u=100\\,\\text{m/s}$ at $\\theta=30^\\circ$ to the horizontal (take $g = 10\\,\\text{m/s}^2$). At $t=3\\,\\text{s}$, the tangent of the angle its velocity makes with the horizontal is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{\\sqrt{3}}{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{2 \\cdot \\sqrt{3}}{15}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{2}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{8 \\cdot \\sqrt{3}}{15}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator projectile_direction_angle (seed=43100)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "kinematics",
+        "projectile"
+      ]
+    },
+    {
+      "id": "unlim-P02-q091",
+      "qNumber": 67,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A projectile is launched with speed $u=80\\,\\text{m/s}$ at $\\theta=30^\\circ$ to the horizontal (take $g = 10\\,\\text{m/s}^2$). At $t=1\\,\\text{s}$, the tangent of the angle its velocity makes with the horizontal is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{\\sqrt{3}}{4}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{3}{4}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{5 \\cdot \\sqrt{3}}{12}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{\\sqrt{3}}{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator projectile_direction_angle (seed=43200)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "kinematics",
+        "projectile"
+      ]
+    },
+    {
+      "id": "unlim-P02-q092",
+      "qNumber": 68,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A projectile is launched with speed $u=100\\,\\text{m/s}$ at $\\theta=30^\\circ$ to the horizontal (take $g = 10\\,\\text{m/s}^2$). At $t=4\\,\\text{s}$, the tangent of the angle its velocity makes with the horizontal is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{5}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{3 \\cdot \\sqrt{3}}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{\\sqrt{3}}{3}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{\\sqrt{3}}{15}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator projectile_direction_angle (seed=43301)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "kinematics",
+        "projectile"
+      ]
+    },
+    {
+      "id": "unlim-P02-q093",
+      "qNumber": 69,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Two projectiles are launched with the same speed at $\\theta_1=75^\\circ$ and $\\theta_2=45^\\circ$ to the horizontal. The ratio $R_1/R_2$ of their ranges is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{\\sqrt{3}}{2} + 1$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{4}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator projectile_range_ratio (seed=44000)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "kinematics",
+        "projectile"
+      ]
+    },
+    {
+      "id": "unlim-P02-q094",
+      "qNumber": 70,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Two projectiles are launched with the same speed at $\\theta_1=45^\\circ$ and $\\theta_2=75^\\circ$ to the horizontal. The ratio $R_1/R_2$ of their ranges is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4 - 2 \\cdot \\sqrt{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$2$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator projectile_range_ratio (seed=44100)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "kinematics",
+        "projectile"
+      ]
+    },
+    {
+      "id": "unlim-P02-q095",
+      "qNumber": 71,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Two projectiles are launched with the same speed at $\\theta_1=15^\\circ$ and $\\theta_2=45^\\circ$ to the horizontal. The ratio $R_1/R_2$ of their ranges is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{4}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$1 - \\frac{\\sqrt{3}}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator projectile_range_ratio (seed=44200)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "kinematics",
+        "projectile"
+      ]
+    },
+    {
+      "id": "unlim-P02-q096",
+      "qNumber": 72,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Two projectiles are launched with the same speed at $\\theta_1=60^\\circ$ and $\\theta_2=15^\\circ$ to the horizontal. The ratio $R_1/R_2$ of their ranges is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$3 \\cdot \\sqrt{3} + 6$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\sqrt{3}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{\\sqrt{3}}{3}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{\\sqrt{3}}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator projectile_range_ratio (seed=44300)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "kinematics",
+        "projectile"
+      ]
+    },
+    {
+      "id": "unlim-P02-q097",
+      "qNumber": 73,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Two projectiles are launched with the same speed at $\\theta_1=15^\\circ$ and $\\theta_2=45^\\circ$ to the horizontal. The ratio $H_1/H_2$ of their maximum heights is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$2 \\cdot \\sqrt{3} + 4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{\\sqrt{3}}{2} + 1$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$1 - \\frac{\\sqrt{3}}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator projectile_height_ratio (seed=45000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "kinematics",
+        "projectile"
+      ]
+    },
+    {
+      "id": "unlim-P02-q098",
+      "qNumber": 74,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Two projectiles are launched with the same speed at $\\theta_1=45^\\circ$ and $\\theta_2=60^\\circ$ to the horizontal. The ratio $H_1/H_2$ of their maximum heights is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{2}{3}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{2 \\cdot \\sqrt{3}}{3}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{3}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator projectile_height_ratio (seed=45100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "kinematics",
+        "projectile"
+      ]
+    },
+    {
+      "id": "unlim-P02-q099",
+      "qNumber": 75,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Two projectiles are launched with the same speed at $\\theta_1=45^\\circ$ and $\\theta_2=30^\\circ$ to the horizontal. The ratio $H_1/H_2$ of their maximum heights is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{2 \\cdot \\sqrt{3}}{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{2}{3}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator projectile_height_ratio (seed=45200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "kinematics",
+        "projectile"
+      ]
+    },
+    {
+      "id": "unlim-P02-q100",
+      "qNumber": 76,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Two projectiles are launched with the same speed at $\\theta_1=60^\\circ$ and $\\theta_2=45^\\circ$ to the horizontal. The ratio $H_1/H_2$ of their maximum heights is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{\\sqrt{3}}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{3}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{2}{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator projectile_height_ratio (seed=45300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "kinematics",
+        "projectile"
+      ]
+    },
+    {
+      "id": "unlim-P02-q101",
+      "qNumber": 77,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Two projectiles launched with the same speed at complementary angles have times of flight $T_1=5\\,\\text{s}$ and $T_2=10\\,\\text{s}$ (take $g = 10\\,\\text{m/s}^2$). Their common range is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{625}{4}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$250$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$50$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1125}{4}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator projectile_same_range_times (seed=46000)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "kinematics",
+        "projectile"
+      ]
+    },
+    {
+      "id": "unlim-P02-q102",
+      "qNumber": 78,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Two projectiles launched with the same speed at complementary angles have times of flight $T_1=3\\,\\text{s}$ and $T_2=2\\,\\text{s}$ (take $g = 10\\,\\text{m/s}^2$). Their common range is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{65}{4}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$30$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{125}{4}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$6$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator projectile_same_range_times (seed=46100)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "kinematics",
+        "projectile"
+      ]
+    },
+    {
+      "id": "unlim-P02-q103",
+      "qNumber": 79,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Two projectiles launched with the same speed at complementary angles have times of flight $T_1=4\\,\\text{s}$ and $T_2=6\\,\\text{s}$ (take $g = 10\\,\\text{m/s}^2$). Their common range is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$120$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$24$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$125$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$65$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator projectile_same_range_times (seed=46201)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "kinematics",
+        "projectile"
+      ]
+    },
+    {
+      "id": "unlim-P02-q104",
+      "qNumber": 80,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Two projectiles launched with the same speed at complementary angles have times of flight $T_1=2\\,\\text{s}$ and $T_2=6\\,\\text{s}$ (take $g = 10\\,\\text{m/s}^2$). Their common range is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$12$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$60$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$80$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$50$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator projectile_same_range_times (seed=46300)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "kinematics",
+        "projectile"
+      ]
+    },
+    {
+      "id": "unlim-P02-q105",
+      "qNumber": 81,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A projectile fired from level ground has a maximum horizontal range $R=90\\,\\text{m}$ (take $g = 10\\,\\text{m/s}^2$). Its launch speed is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$30 \\cdot \\sqrt{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$3 \\cdot \\sqrt{10}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{45}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$30$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator projectile_max_range (seed=47000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "kinematics",
+        "projectile"
+      ]
+    },
+    {
+      "id": "unlim-P02-q106",
+      "qNumber": 82,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A projectile fired from level ground has a maximum horizontal range $R=360\\,\\text{m}$ (take $g = 10\\,\\text{m/s}^2$). Its launch speed is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$60 \\cdot \\sqrt{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$90$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$60$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$6 \\cdot \\sqrt{10}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator projectile_max_range (seed=47100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "kinematics",
+        "projectile"
+      ]
+    },
+    {
+      "id": "unlim-P02-q107",
+      "qNumber": 83,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A projectile fired from level ground has a maximum horizontal range $R=490\\,\\text{m}$ (take $g = 10\\,\\text{m/s}^2$). Its launch speed is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$70 \\cdot \\sqrt{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$70$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$7 \\cdot \\sqrt{10}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{245}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator projectile_max_range (seed=47200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "kinematics",
+        "projectile"
+      ]
+    },
+    {
+      "id": "unlim-P02-q108",
+      "qNumber": 84,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A projectile fired from level ground has a maximum horizontal range $R=250\\,\\text{m}$ (take $g = 10\\,\\text{m/s}^2$). Its launch speed is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$5 \\cdot \\sqrt{10}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{125}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$50$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$50 \\cdot \\sqrt{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator projectile_max_range (seed=47300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "kinematics",
+        "projectile"
+      ]
+    },
+    {
+      "id": "unlim-P02-q109",
+      "qNumber": 85,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A ball with kinetic energy $K=100\\,\\text{J}$ is projected at $\\theta=45^\\circ$ to the horizontal. Its kinetic energy at the highest point of the flight is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$50$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$51$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$52$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$50 \\cdot \\sqrt{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator projectile_ke_apex (seed=48000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "kinematics",
+        "projectile"
+      ]
+    },
+    {
+      "id": "unlim-P02-q110",
+      "qNumber": 86,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A ball with kinetic energy $K=100\\,\\text{J}$ is projected at $\\theta=30^\\circ$ to the horizontal. Its kinetic energy at the highest point of the flight is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$50 \\cdot \\sqrt{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$50$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$75$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$25$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator projectile_ke_apex (seed=48100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "kinematics",
+        "projectile"
+      ]
+    },
+    {
+      "id": "unlim-P02-q111",
+      "qNumber": 87,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A ball with kinetic energy $K=200\\,\\text{J}$ is projected at $\\theta=45^\\circ$ to the horizontal. Its kinetic energy at the highest point of the flight is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$101$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$102$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$100 \\cdot \\sqrt{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$100$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator projectile_ke_apex (seed=48200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "kinematics",
+        "projectile"
+      ]
+    },
+    {
+      "id": "unlim-P02-q112",
+      "qNumber": 88,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A ball with kinetic energy $K=120\\,\\text{J}$ is projected at $\\theta=30^\\circ$ to the horizontal. Its kinetic energy at the highest point of the flight is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$90$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$60 \\cdot \\sqrt{3}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$30$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$60$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator projectile_ke_apex (seed=48300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "kinematics",
+        "projectile"
+      ]
+    },
+    {
+      "id": "unlim-P02-q113",
+      "qNumber": 89,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A projectile is fired up an incline of slope $\\beta=45^\\circ$ with speed $u=20\\,\\text{m/s}$ at an angle $\\alpha=30^\\circ$ above the incline (take $g = 10\\,\\text{m/s}^2$). The time taken to strike the incline is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\sqrt{2}$",
           "figure": null
         },
         {
@@ -1824,44 +4178,45 @@
         },
         {
           "id": "C",
-          "latex": "$10$",
+          "latex": "$2 \\cdot \\sqrt{2}$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$9$",
+          "latex": "$1$",
           "figure": null
         }
       ],
       "key": {
         "status": "active",
         "correct": [
-          "D"
+          "C"
         ],
         "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator kinematics_avg_velocity (seed=30803)"
+        "sourceRef": "Unlimited generator projectile_incline_range (seed=49000)"
       },
-      "difficulty": "easy",
+      "difficulty": "hard",
       "tags": [
         "kinematics",
-        "velocity"
+        "projectile",
+        "incline"
       ]
     },
     {
-      "id": "unlim-P02-q040",
-      "qNumber": 40,
+      "id": "unlim-P02-q114",
+      "qNumber": 90,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P02",
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "A body moves with uniform acceleration from $u=2\\,\\text{m/s}$ to $v=10\\,\\text{m/s}$. Its average velocity is",
+      "stemLatex": "A projectile is fired up an incline of slope $\\beta=30^\\circ$ with speed $u=40\\,\\text{m/s}$ at an angle $\\alpha=60^\\circ$ above the incline (take $g = 10\\,\\text{m/s}^2$). The time taken to strike the incline is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$12$",
+          "latex": "$4 \\cdot \\sqrt{3}$",
           "figure": null
         },
         {
@@ -1871,12 +4226,489 @@
         },
         {
           "id": "C",
-          "latex": "$7$",
+          "latex": "$6$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$6$",
+          "latex": "$2 \\cdot \\sqrt{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator projectile_incline_range (seed=49100)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "kinematics",
+        "projectile",
+        "incline"
+      ]
+    },
+    {
+      "id": "unlim-P02-q115",
+      "qNumber": 91,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A projectile is fired up an incline of slope $\\beta=30^\\circ$ with speed $u=20\\,\\text{m/s}$ at an angle $\\alpha=60^\\circ$ above the incline (take $g = 10\\,\\text{m/s}^2$). The time taken to strike the incline is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\sqrt{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$2 \\cdot \\sqrt{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator projectile_incline_range (seed=49200)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "kinematics",
+        "projectile",
+        "incline"
+      ]
+    },
+    {
+      "id": "unlim-P02-q116",
+      "qNumber": 92,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A projectile is fired up an incline of slope $\\beta=30^\\circ$ with speed $u=50\\,\\text{m/s}$ at an angle $\\alpha=60^\\circ$ above the incline (take $g = 10\\,\\text{m/s}^2$). The time taken to strike the incline is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{5 \\cdot \\sqrt{3}}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{15}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$5 \\cdot \\sqrt{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator projectile_incline_range (seed=49300)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "kinematics",
+        "projectile",
+        "incline"
+      ]
+    },
+    {
+      "id": "unlim-P02-q117",
+      "qNumber": 93,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A projectile of mass $m=4\\,\\text{kg}$ is launched at $\\theta=30^\\circ$ with speed $u=10\\,\\text{m/s}$ (take $g = 10\\,\\text{m/s}^2$). The magnitude of its angular momentum about the launch point at the highest point of the flight is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$25 \\cdot \\sqrt{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$75$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$50 \\cdot \\sqrt{3}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{5 \\cdot \\sqrt{3}}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator projectile_angular_momentum (seed=50000)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "kinematics",
+        "projectile",
+        "angular-momentum"
+      ]
+    },
+    {
+      "id": "unlim-P02-q118",
+      "qNumber": 94,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A projectile of mass $m=5\\,\\text{kg}$ is launched at $\\theta=60^\\circ$ with speed $u=10\\,\\text{m/s}$ (take $g = 10\\,\\text{m/s}^2$). The magnitude of its angular momentum about the launch point at the highest point of the flight is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{375}{4}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{375}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{125 \\cdot \\sqrt{3}}{4}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{75}{8}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator projectile_angular_momentum (seed=50100)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "kinematics",
+        "projectile",
+        "angular-momentum"
+      ]
+    },
+    {
+      "id": "unlim-P02-q119",
+      "qNumber": 95,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A projectile of mass $m=2\\,\\text{kg}$ is launched at $\\theta=45^\\circ$ with speed $u=20\\,\\text{m/s}$ (take $g = 10\\,\\text{m/s}^2$). The magnitude of its angular momentum about the launch point at the highest point of the flight is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1 + 200 \\cdot \\sqrt{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$10 \\cdot \\sqrt{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$200 \\cdot \\sqrt{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$400 \\cdot \\sqrt{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator projectile_angular_momentum (seed=50200)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "kinematics",
+        "projectile",
+        "angular-momentum"
+      ]
+    },
+    {
+      "id": "unlim-P02-q120",
+      "qNumber": 96,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A projectile of mass $m=3\\,\\text{kg}$ is launched at $\\theta=60^\\circ$ with speed $u=30\\,\\text{m/s}$ (take $g = 10\\,\\text{m/s}^2$). The magnitude of its angular momentum about the launch point at the highest point of the flight is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{6075}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{6075}{4}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{2025 \\cdot \\sqrt{3}}{4}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{405}{8}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator projectile_angular_momentum (seed=50300)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "kinematics",
+        "projectile",
+        "angular-momentum"
+      ]
+    },
+    {
+      "id": "unlim-P02-q121",
+      "qNumber": 97,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The angular position of a wheel is $\\theta = a t^{4} - b t^{3}$ with $a=4$ and $b=10$ (SI). Its angular acceleration at $t=3\\,\\text{s}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$162$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$252$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$126$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$84$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator angular_kinematics (seed=51001)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "kinematics",
+        "circular-motion"
+      ]
+    },
+    {
+      "id": "unlim-P02-q122",
+      "qNumber": 98,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The angular position of a wheel is $\\theta = a t^{4} - b t^{3}$ with $a=5$ and $b=10$ (SI). Its angular acceleration at $t=4\\,\\text{s}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$800$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$180$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$720$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$360$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator angular_kinematics (seed=51100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "kinematics",
+        "circular-motion"
+      ]
+    },
+    {
+      "id": "unlim-P02-q123",
+      "qNumber": 99,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The angular position of a wheel is $\\theta = a t^{4} - b t^{3}$ with $a=4$ and $b=10$ (SI). Its angular acceleration at $t=4\\,\\text{s}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$528$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$264$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$132$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$544$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator angular_kinematics (seed=51200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "kinematics",
+        "circular-motion"
+      ]
+    },
+    {
+      "id": "unlim-P02-q124",
+      "qNumber": 100,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The angular position of a wheel is $\\theta = a t^{4} - b t^{3}$ with $a=2$ and $b=4$ (SI). Its angular acceleration at $t=2\\,\\text{s}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$24$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$16$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$49$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$48$",
           "figure": null
         }
       ],
@@ -1886,12 +4718,2084 @@
           "D"
         ],
         "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator kinematics_avg_velocity (seed=30903)"
+        "sourceRef": "Unlimited generator angular_kinematics (seed=51300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "kinematics",
+        "circular-motion"
+      ]
+    },
+    {
+      "id": "unlim-P02-q125",
+      "qNumber": 101,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A bob tied to a string moves in a vertical circle of radius $R$ under gravity. Its speed at the top is $v_t = n\\sqrt{gR}$ with $n=2$. The ratio of its kinetic energy at the bottom to that at the top is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\sqrt{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vertical_circle_energy (seed=52000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "kinematics",
+        "circular-motion"
+      ]
+    },
+    {
+      "id": "unlim-P02-q126",
+      "qNumber": 102,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A bob tied to a string moves in a vertical circle of radius $R$ under gravity. Its speed at the top is $v_t = n\\sqrt{gR}$ with $n=10$. The ratio of its kinetic energy at the bottom to that at the top is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{7}{5}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{\\sqrt{26}}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{25}{26}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{26}{25}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vertical_circle_energy (seed=52100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "kinematics",
+        "circular-motion"
+      ]
+    },
+    {
+      "id": "unlim-P02-q127",
+      "qNumber": 103,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A bob tied to a string moves in a vertical circle of radius $R$ under gravity. Its speed at the top is $v_t = n\\sqrt{gR}$ with $n=5$. The ratio of its kinetic energy at the bottom to that at the top is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{25}{29}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{9}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{29}{25}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{\\sqrt{29}}{5}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vertical_circle_energy (seed=52201)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "kinematics",
+        "circular-motion"
+      ]
+    },
+    {
+      "id": "unlim-P02-q128",
+      "qNumber": 104,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A bob tied to a string moves in a vertical circle of radius $R$ under gravity. Its speed at the top is $v_t = n\\sqrt{gR}$ with $n=4$. The ratio of its kinetic energy at the bottom to that at the top is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{5}{4}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{\\sqrt{5}}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{4}{5}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vertical_circle_energy (seed=52302)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "kinematics",
+        "circular-motion"
+      ]
+    },
+    {
+      "id": "unlim-P02-q129",
+      "qNumber": 105,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A car travels on a banked road of radius $r=20\\,\\text{m}$ at a speed $v=25\\,\\text{m/s}$; the banking angle satisfies $\\tan\\theta = 0.5$ (take $g = 10\\,\\text{m/s}^2$). The minimum coefficient of friction required so the car does not slip is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{42}{41}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{124}{41}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{58}{41}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{83}{41}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator banked_road_friction (seed=53001)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "kinematics",
+        "circular-motion",
+        "banking"
+      ]
+    },
+    {
+      "id": "unlim-P02-q130",
+      "qNumber": 106,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A car travels on a banked road of radius $r=10\\,\\text{m}$ at a speed $v=15\\,\\text{m/s}$; the banking angle satisfies $\\tan\\theta = 0.5$ (take $g = 10\\,\\text{m/s}^2$). The minimum coefficient of friction required so the car does not slip is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{22}{17}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{14}{17}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{31}{17}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{48}{17}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator banked_road_friction (seed=53100)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "kinematics",
+        "circular-motion",
+        "banking"
+      ]
+    },
+    {
+      "id": "unlim-P02-q131",
+      "qNumber": 107,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A car travels on a banked road of radius $r=25\\,\\text{m}$ at a speed $v=30\\,\\text{m/s}$; the banking angle satisfies $\\tan\\theta = 2$ (take $g = 10\\,\\text{m/s}^2$). The minimum coefficient of friction required so the car does not slip is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{90}{41}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{28}{41}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{49}{41}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{8}{41}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator banked_road_friction (seed=53200)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "kinematics",
+        "circular-motion",
+        "banking"
+      ]
+    },
+    {
+      "id": "unlim-P02-q132",
+      "qNumber": 108,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A car travels on a banked road of radius $r=50\\,\\text{m}$ at a speed $v=30\\,\\text{m/s}$; the banking angle satisfies $\\tan\\theta = 0.25$ (take $g = 10\\,\\text{m/s}^2$). The minimum coefficient of friction required so the car does not slip is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{31}{11}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{60}{29}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{41}{29}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{31}{29}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator banked_road_friction (seed=53304)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "kinematics",
+        "circular-motion",
+        "banking"
+      ]
+    },
+    {
+      "id": "unlim-P02-q133",
+      "qNumber": 109,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A mass is held against the inner wall of a drum of radius $R=2\\,\\text{m}$ rotating about its vertical axis at $\\omega=2\\,\\text{rad/s}$ (take $g = 10\\,\\text{m/s}^2$). The minimum coefficient of friction between the wall and the mass so that it does not slide down is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{5}{4}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{5}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{4}{5}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator drum_wall_friction (seed=54000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "kinematics",
+        "circular-motion"
+      ]
+    },
+    {
+      "id": "unlim-P02-q134",
+      "qNumber": 110,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A mass is held against the inner wall of a drum of radius $R=2\\,\\text{m}$ rotating about its vertical axis at $\\omega=10\\,\\text{rad/s}$ (take $g = 10\\,\\text{m/s}^2$). The minimum coefficient of friction between the wall and the mass so that it does not slide down is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{20}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator drum_wall_friction (seed=54100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "kinematics",
+        "circular-motion"
+      ]
+    },
+    {
+      "id": "unlim-P02-q135",
+      "qNumber": 111,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A mass is held against the inner wall of a drum of radius $R=5\\,\\text{m}$ rotating about its vertical axis at $\\omega=10\\,\\text{rad/s}$ (take $g = 10\\,\\text{m/s}^2$). The minimum coefficient of friction between the wall and the mass so that it does not slide down is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{5}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{50}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$50$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator drum_wall_friction (seed=54200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "kinematics",
+        "circular-motion"
+      ]
+    },
+    {
+      "id": "unlim-P02-q136",
+      "qNumber": 112,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A mass is held against the inner wall of a drum of radius $R=5\\,\\text{m}$ rotating about its vertical axis at $\\omega=5\\,\\text{rad/s}$ (take $g = 10\\,\\text{m/s}^2$). The minimum coefficient of friction between the wall and the mass so that it does not slide down is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{2}{25}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{2}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{25}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator drum_wall_friction (seed=54300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "kinematics",
+        "circular-motion"
+      ]
+    },
+    {
+      "id": "unlim-P02-q137",
+      "qNumber": 113,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A car moves along a turn of radius $r=20\\,\\text{m}$ at a steady speed $v=15\\,\\text{m/s}$. A pendulum suspended from the ceiling of the car makes an angle with the vertical; the tangent of this angle (take $g = 10\\,\\text{m/s}^2$) is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{45}{4}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{8}{9}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{9}{8}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{3}{40}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator turn_pendulum_angle (seed=55000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "kinematics",
+        "circular-motion"
+      ]
+    },
+    {
+      "id": "unlim-P02-q138",
+      "qNumber": 114,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A car moves along a turn of radius $r=5\\,\\text{m}$ at a steady speed $v=10\\,\\text{m/s}$. A pendulum suspended from the ceiling of the car makes an angle with the vertical; the tangent of this angle (take $g = 10\\,\\text{m/s}^2$) is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator turn_pendulum_angle (seed=55101)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "kinematics",
+        "circular-motion"
+      ]
+    },
+    {
+      "id": "unlim-P02-q139",
+      "qNumber": 115,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A car moves along a turn of radius $r=5\\,\\text{m}$ at a steady speed $v=15\\,\\text{m/s}$. A pendulum suspended from the ceiling of the car makes an angle with the vertical; the tangent of this angle (take $g = 10\\,\\text{m/s}^2$) is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{9}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{3}{10}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$45$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{2}{9}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator turn_pendulum_angle (seed=55200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "kinematics",
+        "circular-motion"
+      ]
+    },
+    {
+      "id": "unlim-P02-q140",
+      "qNumber": 116,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A car moves along a turn of radius $r=50\\,\\text{m}$ at a steady speed $v=10\\,\\text{m/s}$. A pendulum suspended from the ceiling of the car makes an angle with the vertical; the tangent of this angle (take $g = 10\\,\\text{m/s}^2$) is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{50}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator turn_pendulum_angle (seed=55300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "kinematics",
+        "circular-motion"
+      ]
+    },
+    {
+      "id": "unlim-P02-q141",
+      "qNumber": 117,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A shell leaves a barrel of length $L=5\\,\\text{m}$ with speed $v=20\\,\\text{m/s}$ relative to the barrel at the instant the barrel swings about its base with angular velocity $\\omega=4\\,\\text{rad/s}$. The absolute speed of the shell along the barrel at that instant is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$41$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$40$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$20 \\cdot \\sqrt{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$20$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator velocity_composition_absolute (seed=56000)"
       },
       "difficulty": "easy",
       "tags": [
         "kinematics",
-        "velocity"
+        "relative-velocity"
+      ]
+    },
+    {
+      "id": "unlim-P02-q142",
+      "qNumber": 118,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A shell leaves a barrel of length $L=2\\,\\text{m}$ with speed $v=30\\,\\text{m/s}$ relative to the barrel at the instant the barrel swings about its base with angular velocity $\\omega=4\\,\\text{rad/s}$. The absolute speed of the shell along the barrel at that instant is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$38$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2 \\cdot \\sqrt{241}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$30$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator velocity_composition_absolute (seed=56100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "kinematics",
+        "relative-velocity"
+      ]
+    },
+    {
+      "id": "unlim-P02-q143",
+      "qNumber": 119,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A shell leaves a barrel of length $L=4\\,\\text{m}$ with speed $v=60\\,\\text{m/s}$ relative to the barrel at the instant the barrel swings about its base with angular velocity $\\omega=2\\,\\text{rad/s}$. The absolute speed of the shell along the barrel at that instant is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$60$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$68$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$4 \\cdot \\sqrt{229}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator velocity_composition_absolute (seed=56200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "kinematics",
+        "relative-velocity"
+      ]
+    },
+    {
+      "id": "unlim-P02-q144",
+      "qNumber": 120,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A shell leaves a barrel of length $L=8\\,\\text{m}$ with speed $v=40\\,\\text{m/s}$ relative to the barrel at the instant the barrel swings about its base with angular velocity $\\omega=2\\,\\text{rad/s}$. The absolute speed of the shell along the barrel at that instant is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$8 \\cdot \\sqrt{29}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$40$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$16$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$56$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator velocity_composition_absolute (seed=56300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "kinematics",
+        "relative-velocity"
+      ]
+    },
+    {
+      "id": "unlim-P02-q145",
+      "qNumber": 121,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Which of the following relations can represent the velocity $v$ of a particle in one-dimensional motion as a single-valued function of time $t$? The shared parameter is $n=6$.",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$v^{6} = t$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$t = v^{2} + 6$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$v^{2} + t^{2} = 6$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$v = t^{6}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator v_t_graph_validity (seed=57000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "kinematics",
+        "graphs"
+      ]
+    },
+    {
+      "id": "unlim-P02-q146",
+      "qNumber": 122,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Which of the following relations can represent the velocity $v$ of a particle in one-dimensional motion as a single-valued function of time $t$? The shared parameter is $n=2$.",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$t = v^{2} + 2$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$v^{2} + t^{2} = 2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$v^{2} = t$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$v = t^{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator v_t_graph_validity (seed=57100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "kinematics",
+        "graphs"
+      ]
+    },
+    {
+      "id": "unlim-P02-q147",
+      "qNumber": 123,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Which of the following relations can represent the velocity $v$ of a particle in one-dimensional motion as a single-valued function of time $t$? The shared parameter is $n=10$.",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$v = t^{10}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$t = v^{2} + 10$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$v^{10} = t$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$v^{2} + t^{2} = 10$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator v_t_graph_validity (seed=57200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "kinematics",
+        "graphs"
+      ]
+    },
+    {
+      "id": "unlim-P02-q148",
+      "qNumber": 124,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Which of the following relations can represent the velocity $v$ of a particle in one-dimensional motion as a single-valued function of time $t$? The shared parameter is $n=8$.",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$v^{8} = t$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$v = t^{8}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$v^{2} + t^{2} = 8$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$t = v^{2} + 8$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator v_t_graph_validity (seed=57302)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "kinematics",
+        "graphs"
+      ]
+    },
+    {
+      "id": "unlim-P02-q149",
+      "qNumber": 125,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A body is in the state of $\\text{constant non-zero acceleration}$. Which of the following statements about it is correct?",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{its acceleration is zero}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{its velocity does not change with time}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{its acceleration does not change with time}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{its displacement is proportional to }t$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator uniform_motion_concept (seed=58000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "kinematics",
+        "concepts"
+      ]
+    },
+    {
+      "id": "unlim-P02-q150",
+      "qNumber": 126,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A body is in the state of $\\text{uniform retardation}$. Which of the following statements about it is correct?",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{its acceleration is opposite to its velocity}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{its speed is constant}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{its acceleration is zero}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{its velocity is constant}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator uniform_motion_concept (seed=58100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "kinematics",
+        "concepts"
+      ]
+    },
+    {
+      "id": "unlim-P02-q151",
+      "qNumber": 127,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A body is in the state of $\\text{rest}$. Which of the following statements about it is correct?",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{it moves with uniform velocity}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{its speed keeps increasing}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{its velocity is zero but its acceleration is non-zero}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{its velocity and acceleration are both zero}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator uniform_motion_concept (seed=58201)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "kinematics",
+        "concepts"
+      ]
+    },
+    {
+      "id": "unlim-P02-q152",
+      "qNumber": 128,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A body is in the state of $\\text{uniform velocity}$. Which of the following statements about it is correct?",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{its displacement is proportional to }t^{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{its acceleration is a non-zero constant}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{its acceleration is zero}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{an unbalanced net force acts on it}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator uniform_motion_concept (seed=58300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "kinematics",
+        "concepts"
+      ]
+    },
+    {
+      "id": "unlim-P02-q153",
+      "qNumber": 129,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A projectile is launched with speed $u=20\\,\\text{m/s}$ at $\\theta=45^\\circ$ to the horizontal (take $g = 10\\,\\text{m/s}^2$). Its time of flight is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2 \\cdot \\sqrt{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\sqrt{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator projectile_time_of_flight (seed=59000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "kinematics",
+        "projectile"
+      ]
+    },
+    {
+      "id": "unlim-P02-q154",
+      "qNumber": 130,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A projectile is launched with speed $u=60\\,\\text{m/s}$ at $\\theta=30^\\circ$ to the horizontal (take $g = 10\\,\\text{m/s}^2$). Its time of flight is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$7$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$12$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$3$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator projectile_time_of_flight (seed=59100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "kinematics",
+        "projectile"
+      ]
+    },
+    {
+      "id": "unlim-P02-q155",
+      "qNumber": 131,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A projectile is launched with speed $u=60\\,\\text{m/s}$ at $\\theta=60^\\circ$ to the horizontal (take $g = 10\\,\\text{m/s}^2$). Its time of flight is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$12$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$3 \\cdot \\sqrt{3}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$6 \\cdot \\sqrt{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator projectile_time_of_flight (seed=59200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "kinematics",
+        "projectile"
+      ]
+    },
+    {
+      "id": "unlim-P02-q156",
+      "qNumber": 132,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A projectile is launched with speed $u=20\\,\\text{m/s}$ at $\\theta=60^\\circ$ to the horizontal (take $g = 10\\,\\text{m/s}^2$). Its time of flight is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$2 \\cdot \\sqrt{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\sqrt{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator projectile_time_of_flight (seed=59301)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "kinematics",
+        "projectile"
+      ]
+    },
+    {
+      "id": "unlim-P02-q157",
+      "qNumber": 133,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A bob tied to a string moves in a vertical circle of radius $R=4.9\\,\\text{m}$ (take $g = 10\\,\\text{m/s}^2$). The minimum speed it must have at the highest point so that the string stays taut is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$7 \\cdot \\sqrt{5}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$7$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$49$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$7 \\cdot \\sqrt{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vertical_circle_min_velocity (seed=60000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "kinematics",
+        "circular-motion"
+      ]
+    },
+    {
+      "id": "unlim-P02-q158",
+      "qNumber": 134,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A bob tied to a string moves in a vertical circle of radius $R=0.4\\,\\text{m}$ (take $g = 10\\,\\text{m/s}^2$). The minimum speed it must have at the highest point so that the string stays taut is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$2 \\cdot \\sqrt{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$2 \\cdot \\sqrt{5}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vertical_circle_min_velocity (seed=60100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "kinematics",
+        "circular-motion"
+      ]
+    },
+    {
+      "id": "unlim-P02-q159",
+      "qNumber": 135,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A bob tied to a string moves in a vertical circle of radius $R=1.6\\,\\text{m}$ (take $g = 10\\,\\text{m/s}^2$). The minimum speed it must have at the highest point so that the string stays taut is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4 \\cdot \\sqrt{5}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$16$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$4 \\cdot \\sqrt{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vertical_circle_min_velocity (seed=60202)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "kinematics",
+        "circular-motion"
+      ]
+    },
+    {
+      "id": "unlim-P02-q160",
+      "qNumber": 136,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A bob tied to a string moves in a vertical circle of radius $R=3.6\\,\\text{m}$ (take $g = 10\\,\\text{m/s}^2$). The minimum speed it must have at the highest point so that the string stays taut is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$36$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$6 \\cdot \\sqrt{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$6 \\cdot \\sqrt{5}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vertical_circle_min_velocity (seed=60300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "kinematics",
+        "circular-motion"
+      ]
+    },
+    {
+      "id": "unlim-P02-q161",
+      "qNumber": 137,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The velocity-time graph of a particle is a straight line rising from $v_1=0$ to $v_2=10\\,\\text{m/s}$ over $t=4\\,\\text{s}$. The displacement of the particle during this interval is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{40}{3}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$40$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator graph_reading_xt_vt (seed=61000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "kinematics",
+        "graphs"
+      ]
+    },
+    {
+      "id": "unlim-P02-q162",
+      "qNumber": 138,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The velocity-time graph of a particle is a straight line rising from $v_1=0$ to $v_2=20\\,\\text{m/s}$ over $t=6\\,\\text{s}$. The displacement of the particle during this interval is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$40$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$30$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$60$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$120$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator graph_reading_xt_vt (seed=61100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "kinematics",
+        "graphs"
+      ]
+    },
+    {
+      "id": "unlim-P02-q163",
+      "qNumber": 139,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The velocity-time graph of a particle is a straight line rising from $v_1=0$ to $v_2=8\\,\\text{m/s}$ over $t=4\\,\\text{s}$. The displacement of the particle during this interval is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{32}{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$16$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$32$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator graph_reading_xt_vt (seed=61200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "kinematics",
+        "graphs"
+      ]
+    },
+    {
+      "id": "unlim-P02-q164",
+      "qNumber": 140,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The velocity-time graph of a particle is a straight line rising from $v_1=0$ to $v_2=10\\,\\text{m/s}$ over $t=6\\,\\text{s}$. The displacement of the particle during this interval is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$60$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$15$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$30$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator graph_reading_xt_vt (seed=61300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "kinematics",
+        "graphs"
+      ]
+    },
+    {
+      "id": "unlim-P02-q165",
+      "qNumber": 141,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A projectile is launched horizontally with speed $u=30\\,\\text{m/s}$ from a height $H=80\\,\\text{m}$ (take $g = 10\\,\\text{m/s}^2$). Its horizontal range on the ground below the launch point is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$240$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$120 \\cdot \\sqrt{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$120$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$480$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator horizontal_projectile (seed=62000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "kinematics",
+        "projectile"
+      ]
+    },
+    {
+      "id": "unlim-P02-q166",
+      "qNumber": 142,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A projectile is launched horizontally with speed $u=5\\,\\text{m/s}$ from a height $H=245\\,\\text{m}$ (take $g = 10\\,\\text{m/s}^2$). Its horizontal range on the ground below the launch point is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$35$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$35 \\cdot \\sqrt{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$245$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$70$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator horizontal_projectile (seed=62100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "kinematics",
+        "projectile"
+      ]
+    },
+    {
+      "id": "unlim-P02-q167",
+      "qNumber": 143,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A projectile is launched horizontally with speed $u=5\\,\\text{m/s}$ from a height $H=180\\,\\text{m}$ (take $g = 10\\,\\text{m/s}^2$). Its horizontal range on the ground below the launch point is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$60$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$30$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$180$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$30 \\cdot \\sqrt{5}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator horizontal_projectile (seed=62200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "kinematics",
+        "projectile"
+      ]
+    },
+    {
+      "id": "unlim-P02-q168",
+      "qNumber": 144,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P02",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A projectile is launched horizontally with speed $u=10\\,\\text{m/s}$ from a height $H=20\\,\\text{m}$ (take $g = 10\\,\\text{m/s}^2$). Its horizontal range on the ground below the launch point is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$20 \\cdot \\sqrt{5}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$21$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$40$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator horizontal_projectile (seed=62300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "kinematics",
+        "projectile"
       ]
     }
   ]
