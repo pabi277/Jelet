@@ -317,6 +317,19 @@ PER_TEMPLATE_TPL = {
     "prob_none_independent": 4, "prob_system_unique_count": 4, "prob_urn_recolor_draw": 4,
     "prob_union_general": 4, "prob_conditional_value": 4,
     "prob_binomial_n_from_moments": 4,
+    # Phase-20 P03 · Laws of Motion — exactly four questions per template
+    "lnm_net_force": 4, "lnm_acceleration": 4, "lnm_weight": 4,
+    "lnm_friction": 4, "angular_momentum_magnitude": 4, "cm_rod_distribution": 4,
+    "cm_velocity_two_particles": 4, "collision_1d_elastic": 4, "collision_oblique_2d": 4,
+    "constraint_movable_pulley": 4, "explosion_momentum": 4, "force_time_integration": 4,
+    "friction_angle_plane": 4, "friction_pole_slide": 4, "friction_vertical_plate": 4,
+    "impulse_momentum_change": 4, "incline_friction_acceleration": 4, "inelastic_embedded": 4,
+    "moment_of_inertia": 4, "net_force_from_motion": 4, "pendulum_energy_max": 4,
+    "pendulum_period_ratio": 4, "pseudo_force_utube": 4, "pulley_atwood": 4,
+    "resultant_two_forces": 4, "rolling_energy": 4, "shm_energy_fraction": 4,
+    "shm_phase_velocity": 4, "shm_superposition": 4, "spring_force_amplitude": 4,
+    "table_friction_pulley": 4, "table_pulley_hanging_mass": 4, "tension_string_limit": 4,
+    "torque_angular_acceleration": 4,
 }
 SEED_BASE = 9000
 SEED_STRIDE_TEMPLATE = 1000   # separate seed windows per template
@@ -325,7 +338,7 @@ MAX_RETRIES = 60
 
 # Units normalized to the owner's exact-four amendment: every type in these units
 # must emit exactly 4 questions and pool exhaustion below four is a hard failure.
-EXACT_FOUR_UNITS = {"M01", "M02", "M03", "M04", "M05", "M06", "M07", "M08", "M09", "M10", "M11", "P01", "P02"}
+EXACT_FOUR_UNITS = {"M01", "M02", "M03", "M04", "M05", "M06", "M07", "M08", "M09", "M10", "M11", "P01", "P02", "P03"}
 # Legacy types whose original 10-draw ID blocks are preserved when their unit is
 # normalized: only the first four draws keep their shipped IDs; the six surplus
 # slots per block become holes that are NEVER reassigned to different questions
@@ -356,6 +369,7 @@ LEGACY_ID_SLOTS = {
             "unit_speed_ms", "unit_density"},
     "P02": {"kinematics_final_velocity", "kinematics_displacement",
             "kinematics_acceleration", "kinematics_avg_velocity"},
+    "P03": {"lnm_net_force", "lnm_acceleration", "lnm_weight", "lnm_friction"},
 }
 LEGACY_SLOT_WIDTH = 10
 # Templates in M04 whose original (ci, id_offset) slots from 7982ecf are pinned
