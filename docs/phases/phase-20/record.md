@@ -4114,3 +4114,213 @@ whose key is `(stem, sorted option-latex)`) are invariant under the
 `--check` PASS above holds for the final committed tree.
 `tests/phase17-qa-harness.test.mjs` count assertions updated `3076 → 3180`
 (allowed by reviewer-prompt criterion 10.)
+
+#### Merge to main — owner sign-off and PR #35 (`2026-12-18`)
+
+- **Owner instruction:** *"Merge and start next unit"* — recorded as the
+  AGENTS §5.5 **owner sign-off** for this branch.
+- **PR #35** *"Phase 20 P02 (Kinematics): +32 templates, bank 40→144 Qs"* opened
+  with the full gate table and review status in the body, then merged with
+  `gh pr merge 35 --merge` → **merge commit `0d76b66`** (`main`). Branch delta
+  merged: `13afe35` (P01 merge record) → `3e391d3` (P02 Step-0 survey) →
+  `25a7811` (P02 unit) → `bba22e7` (P02 docs + calibration report) → `50f2179`
+  (tracker pending state).
+- **P02 Round-1 review still pending at merge time** — merged on explicit owner
+  sign-off while the Step-8 reviewer prompt stands; the tracker row stays
+  `GATES GREEN — Step 8 re-review pending` until the reviewer's verdict
+  (no self-approval, no DONE without the reviewer).
+- **Next unit started:** P03 — Laws of Motion (Phys-A), Step 0 survey.
+
+### P03 Step 0 — unit survey and inventory (2026-12-18, owner order "Merge and start next unit")
+
+**Scope:** P03 = PHYS "Laws of Motion" (plan.md unit loop lines 143–159; tracker
+line 69 `NOT STARTED`). HEAD at entry `50f2179` (clean), main `0d76b66`
+(PR #35 merged this session). Plan note: the loop's "next unit only after
+APPROVED" sequencing was explicitly overridden by the owner's
+"Merge and start next unit"; P02's tracker row stays pending its verdict.
+
+**Infra note (5th wipe cycle):** between turns the workspace was re-cloned
+(reflog restarted at `clone`, HEAD reset to the branch base with the session's
+files restored as one uncommitted diff) — recovered with
+`git fetch` + `git reset --hard origin/arena/ad6d271b-jelet` → `bba22e7`
+(all pushed commits were on origin; verified P02 bank 144 Q intact).
+The re-clone wiped `google_drive/` and `/tmp/pyq_work` again: all **seven
+corpora re-downloaded** via the connector's `download_file` (which now stages
+straight into the workspace — metadata-only results, no content through
+context) — ids re-resolved, never committed (`.gitignore` guard verified).
+The sympy venv is recreated at Step 2 (gates/authoring need it; Step 0 is
+grep-only).
+
+#### Baseline (Step 1 runs next)
+
+- 4 legacy templates → `lnm_net_force`, `lnm_acceleration`, `lnm_weight`,
+  `lnm_friction` (`scripts/generators/units/P03.py`, 126 lines; docstring:
+  g = 10 m/s² throughout).
+- Legacy bank **40 Q** (q001–q040, 10 draws each); seed bases
+  28000/29000/30000/31000 → **`seed_offset = 28000`** (REGISTRY idx 19, the
+  slot after P02's 18/27000); **new P03 slots start at base 32000**.
+
+#### Pool — 42-unit index matrix, unit `P03` row (index file line 40)
+
+| Source | Count | Notes |
+| :--- | ---: | :--- |
+| Repo `2022–25` | 16 | the 16 `pyqIds` in `units/P03.json`, texts in `_data/papers/*.json` |
+| JELET 2026 Official | 6 | `Q41` (pendulum dimensional analysis), `Q42` (vector angle), `Q46` (pole-slide friction μ), `Q47` (wire-loop CM/tangent), `Q53` (angular-momentum direction), `Q63` (radiation — **mistag**) |
+| JELET Legacy 2017–21 Engg | 48 | tagged `[Engineering Mechanics -> P03]` / `[Strength of Materials -> P03]` (e.g. `JELET-2021 Q71–84, Q96, Q98`, `JELET-2019 Q71…`) |
+| WBJEE 2015–26 | 152 | topicwise 54 + official 98 `Unit P03` tags — **heavily mistagged** (topic filter: real mechanics ≈ 12 topicwise + the genuine official subset); cross-mapped real items also sit under `Unit P02` tags (`WBJEE-SOLVED-112` F=ma, `SOLVED-272` laws of motion — both noted in P02's survey) |
+| JEE Main 2019–26 (Vol2 curated) | 22 curated / 381 mapped | section at Vol2 line 1841 `## Unit P03: Laws of Motion (22 Curated / 381 Total Mapped)` |
+| **Combined pool** | **603** | + current bank 40 → 643 |
+
+JEE curated topic split: Laws of Motion ×3 (`P03-JEE-002` time-dependent
+vector force → v,r; `-003`, `-009`), Rotational Motion ×8 (`-006, -008, -010,
+-011, -015, -016, -019, -021`), Simple Harmonic Motion ×8 (`-001, -004, -005,
+-007, -012, -014, -017, -018`), Center of Mass ×3 (`-013`, `-020`, `-022`
+three-fragment explosion).
+
+**Scope note (index mapping):** the authoritative index maps Rotational
+Motion, SHM and Center-of-Mass items into `P03` — the 42-unit map has **no
+separate SHM/rotation unit** (P05–P15 titles: Gravitation … Photoelectricity),
+so those families are **in-scope for coverage** under P03. Genuine mistags
+(radiation `Q63`, EM/optics/thermo items carrying `Unit P03` tags in the
+WBJEE files) are excluded with this recorded reason. `Strength of Materials`
+statics cross-refs (truss/couple/rod-equilibrium) stay in scope as force
+equilibrium; stress–strain proper belongs to P06.
+
+#### Trace survey — problem families observed (with exemplar ids)
+
+**Newton's laws & constraints:** net force from motion diagrams
+(`jelet-2023-q042`) · time-dependent F(t) integration to v(t), r(t)
+(`P03-JEE-002`) · F=ma ratio reasoning (`WBJEE-SOLVED-002`, `-092`) · string
+max-mass under upward acceleration (`jelet-2023-q045`) · pulley statement
+set (`jelet-2024-q054`) · pulley + constant force transient (`jelet-2025-q067`
+Cat-II) · inclined-plane hanging-mass tension (`JELET-2021` legacy, incline
+α) · accelerating-frame U-tube height difference (WBJEE official) · spring
+force → oscillation amplitude (`jelet-2022-q046`).
+
+**Friction:** block on accelerating rough vertical plate → μ
+(`jelet-2024-q067` Cat-II) · boy sliding pole, a = g − μF/m
+(`JELET'26 Q46`) · angle-of-friction minimum slide force (legacy) · rod on
+rough table pulled at centre vs end, ratio (legacy).
+
+**Collisions & momentum:** oblique equal-mass collision at 30°
+(`jelet-2022-q061`) · bullet embedded in block (`jelet-2025-q052`) ·
+three-fragment bomb explosion (`jelet-2025-q050`, `P03-JEE-022`) · elastic
+stone–stick impact at distance h from CM (`jelet-2022-q068` Cat-II) ·
+elastic collision chain (`WBJEE-2023 PC Q31`, noted in P02's survey) ·
+centre-of-mass velocity of two particles (`jelet-2023-q046`).
+
+**Center of mass & rotation:** rod density → CM position (`jelet-2025-q053`)
+· wire loop CM/tangent moment (`JELET'26 Q47`) · angular momentum about C vs
+O ratio (`jelet-2024-q045`) · angular-momentum direction (`JELET'26 Q53`) ·
+rotational dynamics set from Vol2 (`P03-JEE-006/008/010/011/015/016/019/021`)
+· `WBJEE-SOLVED-012`/`-094` rotational hard · truss member force & couple
+from triangle of forces (legacy engineering mechanics).
+
+**SHM (index-mapped into P03):** pendulum period vs mass (`jelet-2024-q064`),
+dimensional analysis of T (`JELET'26 Q41`) · phase difference at half
+amplitude (`jelet-2023-q054`, `jelet-2025-q059`) · Vol2 set
+(`P03-JEE-001/004/005/007/012/014/017/018`) · `WBJEE-SOLVED-014`, `-149`.
+
+**Excluded (not authored into P03):** radiation `JELET'26 Q63` (thermal —
+mistag) · WBJEE `Unit P03` tags whose topic is EM/optics/thermo/nuclear
+(`SOLVED-111` AC, `-102` EM induction, `-005` waves, `-146` current, … —
+recorded as mistags) · kinematics-tagged cross-maps (`SOLVED-001`, `-131`)
+that belong to P02 · stress–strain SoM items (P06).
+
+#### Tier plan (design floor; exact list fixed at Step 2)
+
+- **Tier 1 (PYQ-backed, ≥1 exemplar above):** ~26 candidate templates —
+  `net_force_from_motion`, `force_time_integration`, `tension_string_limit`,
+  `pulley_atwood`, `incline_hanging_tension`, `friction_vertical_plate`,
+  `friction_pole_slide`, `friction_angle_plane`, `spring_force_amplitude`,
+  `pseudo_force_utube`, `collision_1d_elastic`, `inelastic_embedded`,
+  `collision_oblique_2d`, `explosion_momentum`, `cm_velocity_two_particles`,
+  `cm_rod_distribution`, `angular_momentum_ratio`, `moment_of_inertia`,
+  `torque_angular_acceleration`, `rolling_condition`, `shm_energy_fraction`,
+  `shm_phase_velocity`, `pendulum_period_ratio`, `pendulum_dimensional`,
+  `truss_force_equilibrium`, `couple_triangle_forces`.
+- **Tier 2 (canonical, no direct trace):** ~4–6 candidates — e.g.
+  `restitution_relative_speed`, `constraint_pulley_acceleration`,
+  `rocket_variable_mass` (if SymPy-clean), `shm_superposition`,
+  `combining_forces_3vectors`, `equilibrium_three_forces`.
+- Legacy 4 retained under the exact-four rule (first four seeded draws
+  byte-identical; surplus ids dropped, never reused). Pool 603 ≫ target —
+  no exhaustion risk expected (text/label templates to keep ≥5 labels per
+  the P02 lesson).
+
+**Next:** Step 1 — pre-flight baseline via `unit-workflow.md` (registry
+position, PER_TEMPLATE/EXACT_FOUR sites), then Step 2 authoring (venv
+recreated first).
+
+## P03 — Laws of Motion (Phys-A) — execution record (2026-12-18, owner order "Go ahed" — full Steps 1→8 cycle)
+
+### Steps 1–4 — authoring, registry, SPECs, rebuild
+
+- **Step 1** — `scripts/generators/units/P03.py`: **34 classes**, parse-clean —
+  local helpers (`p03_values`: dedup + fallback pad to ≥5 distinct labels,
+  `p03_fmt` truncation to 4 options, assertion guards — never `return None`),
+  the **4 legacy** classes byte-identical from HEAD (retained seed traces
+  `lnm_net_force` [28000,28100,28201,28300], `lnm_acceleration`
+  [29000..29300], `lnm_weight` [30000..30300], `lnm_friction` [31000..31300]),
+  and **30 new** (26 tier-1 PYQ-backed + 4 tier-2 canonical) per the Step-0
+  tier plan (`rocket_variable_mass`, `truss_force_equilibrium`,
+  `couple_triangle_forces`, `pendulum_dimensional` dropped as planned).
+- **Step 2** — `scripts/generators/registry.py`: import + **30 entries** at the
+  end of the P03 block (34 total, alphabetical T30 order, 0 duplicates).
+  `bank_builder.py`: `EXACT_FOUR_UNITS` + P03, `LEGACY_ID_SLOTS["P03"]` = the
+  4 legacy names, `PER_TEMPLATE_TPL[<name>] = 4` for all 34 (120 slot asserts).
+- **Step 3** — `scripts/generators/verify_bank.py`: **30 SPECs** after
+  `lnm_friction` — full-phrase captured-value string maps for MOI k
+  {ring:1, disc:1/2, solid:2/5, hollow:2/3, rod-end:1/3, rod-centre:1/12},
+  rolling (1+k)/2·mv², torque F·R/(k·MR²); numeric keys verified equal to
+  option text after `_latex_num` round-trip; harness run **120/120**.
+- **Step 4 rebuild** — `_data/practice-sets/unlimited-P03.json` +
+  `_data/solutions/practice-unlimited-P03.solutions.json` regenerated:
+  **136 questions (34 × 4)**, ids `unlim-P03-q001..q160` unique, **24 surplus
+  legacy ids removed** (q005–010, q015–020, q025–030, q035–040 — never
+  reused), **120 added** (q041–q160), **16 retained legacy byte-identical**
+  (display qNumber renumbered q011→5 … q034→16). Manifest P03 entry:
+  `questionCount 136`, `maxTwelfths 1632`. After every build the 8 foreign
+  newline-only files (M06/M07/M09/P01 banks+solutions) restored via
+  `git checkout --` and the manifest trailing newline re-appended — final
+  `git status --porcelain` = exactly the 8 P03 files + untracked test.
+- **Build fixes made during Step 4 (all pre-gate):**
+  1. Ten source lines with doubled backslash runs before latex commands
+     (lines 819/833/834/835/837/939/940/946/949/951) — python patch with
+     byte-exact old/new asserts; r-string lines (`MOI._SHAPES`,
+     `rolling._BODIES`) correctly left untouched; runtime smoke over all 30
+     classes × build windows = 0 TAB, 0 doubled backslashes.
+  2. `friction_angle_plane` seed trace `attempt+1` on stem collision
+     (28200 duplicate at baseline) — same pattern as P01/P02.
+  3. Docstring year ranges added (WBJEE official 2017–2024, JELET legacy
+     2017–2021) after the first patch pass asserted pre-write on a stale
+     pattern (grep-then-replace discipline).
+  4. `p03_values` fallback pad (dedup + assert ≥5 distinct) after the first
+     rebuild hit a duplicate-stem pool-exhaustion raise.
+
+### Step 5 — gate suite
+
+| Gate | Result |
+|---|---|
+| `verify_bank.py --all` | **PASS** — 42 files, 3,276 questions, **0 failures** |
+| `render_check.mjs` | **PASS** — 42 files, 3,276 questions, 0 errors |
+| `calibration_report.py` REGEN + `--check` | **PASS** — report rewritten for P03 then `[ok] … in sync` (matrix_total=9,356, repo=400, unlimited=3,276, after_repo=3,676, after_full=12,632, scarce_units=6, all_ge_40=True, capacity=16,458) |
+| `verify_corpus.py` | **PASS** — 400/400 questions, 109 figures, 42 units |
+| `verify_solutions_sympy.py` | **PASS** — 400/400 solutions (3 pre-existing interpretation warnings) |
+| `check_tokens_and_links.mjs` | **PASS** — 628 files, 0 findings (621 + 7 re-staged google_drive corpora, gitignored) |
+| `bump_version.mjs --check` | **PASS** — in sync `2026-11-29-57943ab` (SW `jelet-v3-sw-35`) |
+| `check_practice_matrix.py` | **SKIPPED** — `puppeteer-core` absent (no browser env; identical to P01/P02 cycles, acknowledged) |
+| `node --test tests/*.test.mjs` | **PASS** — **271/271** tests, 0 fail, exit 0 (47 min: phase18 freshness gate re-runs `calibration --check` twice) |
+| `test_p03_exactfour.py` | **PASS** — 10/10 (exact-four counts + id order, retained-legacy SHA256 + seed traces, deterministic rebuild, SPEC re-derivation of all 120 new questions, option uniqueness/no floats, tab/doubled-backslash scan, multiseed stress 32×200 seeds, leak scan with P03 allow-set {g,m,n,s,t}, tier tags 26/4, tampered-stem rejection ×3) |
+
+`tests/phase17-qa-harness.test.mjs` totals updated `3180 → 3276`
+(allowed by reviewer-prompt criterion 10).
+
+### Step 8 — review requested (2026-12-18)
+
+- **Step 8:** reviewer prompt written out in full in chat; tracker P03 row
+  set to `GATES GREEN — Step 8 re-review pending` (verdict pending — no
+  self-approval, no DONE without the reviewer). PR **#36** opened with the
+  full gate table. Not merged (no owner sign-off for P03 yet).
+- **Mail system section included in the prompt** (file part DONE at
+  `006829e`); status email actually sent via the Gmail connector each reply.

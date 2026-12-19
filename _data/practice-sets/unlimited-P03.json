@@ -9,10 +9,10 @@
   "unitIds": [
     "P03"
   ],
-  "questionCount": 40,
-  "maxTwelfths": 480,
-  "recommendedMinutes": 80,
-  "authoringNote": "Procedurally generated, 100% originally authored, SymPy-verified (40 questions).",
+  "questionCount": 136,
+  "maxTwelfths": 1632,
+  "recommendedMinutes": 272,
+  "authoringNote": "Procedurally generated, 100% originally authored, SymPy-verified (136 questions).",
   "questions": [
     {
       "id": "unlim-P03-q001",
@@ -203,290 +203,8 @@
       ]
     },
     {
-      "id": "unlim-P03-q005",
-      "qNumber": 5,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P03",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A body of mass $m=6\\,\\text{kg}$ accelerates at $a=4\\,\\text{m/s}^2$. The net force $F$ acting on it is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$11$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$10$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$26$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$24$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "D"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator lnm_net_force (seed=28401)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "laws-of-motion",
-        "force"
-      ]
-    },
-    {
-      "id": "unlim-P03-q006",
-      "qNumber": 6,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P03",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A body of mass $m=3\\,\\text{kg}$ accelerates at $a=2\\,\\text{m/s}^2$. The net force $F$ acting on it is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$6$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$8$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$5$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$7$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "A"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator lnm_net_force (seed=28501)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "laws-of-motion",
-        "force"
-      ]
-    },
-    {
-      "id": "unlim-P03-q007",
-      "qNumber": 7,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P03",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A body of mass $m=5\\,\\text{kg}$ accelerates at $a=2\\,\\text{m/s}^2$. The net force $F$ acting on it is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$7$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$12$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$10$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$8$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "C"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator lnm_net_force (seed=28600)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "laws-of-motion",
-        "force"
-      ]
-    },
-    {
-      "id": "unlim-P03-q008",
-      "qNumber": 8,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P03",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A body of mass $m=6\\,\\text{kg}$ accelerates at $a=3\\,\\text{m/s}^2$. The net force $F$ acting on it is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$9$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$18$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$20$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$10$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "B"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator lnm_net_force (seed=28703)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "laws-of-motion",
-        "force"
-      ]
-    },
-    {
-      "id": "unlim-P03-q009",
-      "qNumber": 9,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P03",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A body of mass $m=2\\,\\text{kg}$ accelerates at $a=2\\,\\text{m/s}^2$. The net force $F$ acting on it is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$6$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$5$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$4$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$3$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "C"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator lnm_net_force (seed=28800)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "laws-of-motion",
-        "force"
-      ]
-    },
-    {
-      "id": "unlim-P03-q010",
-      "qNumber": 10,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P03",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A body of mass $m=4\\,\\text{kg}$ accelerates at $a=3\\,\\text{m/s}^2$. The net force $F$ acting on it is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$14$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$7$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$8$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$12$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "D"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator lnm_net_force (seed=28902)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "laws-of-motion",
-        "force"
-      ]
-    },
-    {
       "id": "unlim-P03-q011",
-      "qNumber": 11,
+      "qNumber": 5,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P03",
@@ -533,7 +251,7 @@
     },
     {
       "id": "unlim-P03-q012",
-      "qNumber": 12,
+      "qNumber": 6,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P03",
@@ -580,7 +298,7 @@
     },
     {
       "id": "unlim-P03-q013",
-      "qNumber": 13,
+      "qNumber": 7,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P03",
@@ -627,7 +345,7 @@
     },
     {
       "id": "unlim-P03-q014",
-      "qNumber": 14,
+      "qNumber": 8,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P03",
@@ -673,290 +391,8 @@
       ]
     },
     {
-      "id": "unlim-P03-q015",
-      "qNumber": 15,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P03",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A net force $F=40\\,\\text{N}$ acts on a body of mass $m=5\\,\\text{kg}$. The acceleration $a$ produced is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$35$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$9$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$8$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$200$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "C"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator lnm_acceleration (seed=29401)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "laws-of-motion",
-        "force"
-      ]
-    },
-    {
-      "id": "unlim-P03-q016",
-      "qNumber": 16,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P03",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A net force $F=10\\,\\text{N}$ acts on a body of mass $m=4\\,\\text{kg}$. The acceleration $a$ produced is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$6$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$\\frac{7}{2}$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$40$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$\\frac{5}{2}$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "D"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator lnm_acceleration (seed=29500)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "laws-of-motion",
-        "force"
-      ]
-    },
-    {
-      "id": "unlim-P03-q017",
-      "qNumber": 17,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P03",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A net force $F=60\\,\\text{N}$ acts on a body of mass $m=5\\,\\text{kg}$. The acceleration $a$ produced is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$300$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$55$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$13$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$12$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "D"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator lnm_acceleration (seed=29600)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "laws-of-motion",
-        "force"
-      ]
-    },
-    {
-      "id": "unlim-P03-q018",
-      "qNumber": 18,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P03",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A net force $F=40\\,\\text{N}$ acts on a body of mass $m=4\\,\\text{kg}$. The acceleration $a$ produced is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$10$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$160$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$11$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$36$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "A"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator lnm_acceleration (seed=29703)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "laws-of-motion",
-        "force"
-      ]
-    },
-    {
-      "id": "unlim-P03-q019",
-      "qNumber": 19,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P03",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A net force $F=50\\,\\text{N}$ acts on a body of mass $m=2\\,\\text{kg}$. The acceleration $a$ produced is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$25$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$48$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$26$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$100$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "A"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator lnm_acceleration (seed=29804)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "laws-of-motion",
-        "force"
-      ]
-    },
-    {
-      "id": "unlim-P03-q020",
-      "qNumber": 20,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P03",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A net force $F=60\\,\\text{N}$ acts on a body of mass $m=4\\,\\text{kg}$. The acceleration $a$ produced is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$15$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$16$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$56$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$240$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "A"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator lnm_acceleration (seed=29900)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "laws-of-motion",
-        "force"
-      ]
-    },
-    {
       "id": "unlim-P03-q021",
-      "qNumber": 21,
+      "qNumber": 9,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P03",
@@ -1003,7 +439,7 @@
     },
     {
       "id": "unlim-P03-q022",
-      "qNumber": 22,
+      "qNumber": 10,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P03",
@@ -1050,7 +486,7 @@
     },
     {
       "id": "unlim-P03-q023",
-      "qNumber": 23,
+      "qNumber": 11,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P03",
@@ -1097,7 +533,7 @@
     },
     {
       "id": "unlim-P03-q024",
-      "qNumber": 24,
+      "qNumber": 12,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P03",
@@ -1143,290 +579,8 @@
       ]
     },
     {
-      "id": "unlim-P03-q025",
-      "qNumber": 25,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P03",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "The weight of a body of mass $m=2\\,\\text{kg}$ with $g=10\\,\\text{m/s}^2$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$20$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$10$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$21$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$2$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "A"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator lnm_weight (seed=30401)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "laws-of-motion",
-        "gravity"
-      ]
-    },
-    {
-      "id": "unlim-P03-q026",
-      "qNumber": 26,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P03",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "The weight of a body of mass $m=3\\,\\text{kg}$ with $g=10\\,\\text{m/s}^2$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$30$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$15$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$3$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$31$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "A"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator lnm_weight (seed=30500)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "laws-of-motion",
-        "gravity"
-      ]
-    },
-    {
-      "id": "unlim-P03-q027",
-      "qNumber": 27,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P03",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "The weight of a body of mass $m=9\\,\\text{kg}$ with $g=10\\,\\text{m/s}^2$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$9$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$45$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$91$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$90$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "D"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator lnm_weight (seed=30604)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "laws-of-motion",
-        "gravity"
-      ]
-    },
-    {
-      "id": "unlim-P03-q028",
-      "qNumber": 28,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P03",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "The weight of a body of mass $m=11\\,\\text{kg}$ with $g=10\\,\\text{m/s}^2$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$11$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$55$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$111$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$110$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "D"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator lnm_weight (seed=30702)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "laws-of-motion",
-        "gravity"
-      ]
-    },
-    {
-      "id": "unlim-P03-q029",
-      "qNumber": 29,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P03",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "The weight of a body of mass $m=10\\,\\text{kg}$ with $g=10\\,\\text{m/s}^2$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$50$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$101$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$10$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$100$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "D"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator lnm_weight (seed=30808)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "laws-of-motion",
-        "gravity"
-      ]
-    },
-    {
-      "id": "unlim-P03-q030",
-      "qNumber": 30,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P03",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "The weight of a body of mass $m=7\\,\\text{kg}$ with $g=10\\,\\text{m/s}^2$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$70$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$35$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$71$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$7$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "A"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator lnm_weight (seed=30921)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "laws-of-motion",
-        "gravity"
-      ]
-    },
-    {
       "id": "unlim-P03-q031",
-      "qNumber": 31,
+      "qNumber": 13,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P03",
@@ -1473,7 +627,7 @@
     },
     {
       "id": "unlim-P03-q032",
-      "qNumber": 32,
+      "qNumber": 14,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P03",
@@ -1520,7 +674,7 @@
     },
     {
       "id": "unlim-P03-q033",
-      "qNumber": 33,
+      "qNumber": 15,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P03",
@@ -1567,7 +721,7 @@
     },
     {
       "id": "unlim-P03-q034",
-      "qNumber": 34,
+      "qNumber": 16,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P03",
@@ -1613,35 +767,35 @@
       ]
     },
     {
-      "id": "unlim-P03-q035",
-      "qNumber": 35,
+      "id": "unlim-P03-q041",
+      "qNumber": 17,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P03",
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "A body of mass $m=2\\,\\text{kg}$ rests on a surface with coefficient of friction $\\mu=0.3$ and $g=10\\,\\text{m/s}^2$. The limiting friction $f$ is",
+      "stemLatex": "A particle of mass $m=6\\,\\text{kg}$ moves with speed $v=2\\,\\text{m/s}$. Its position vector from the origin has magnitude $r=4\\,\\text{m}$ and makes an angle $\\theta=30^\\circ$ with the velocity vector. The magnitude of its angular momentum about the origin is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$7$",
+          "latex": "$24 \\cdot \\sqrt{3}$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$20$",
+          "latex": "$48$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$6$",
+          "latex": "$24$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$\\frac{3}{5}$",
+          "latex": "$12$",
           "figure": null
         }
       ],
@@ -1651,44 +805,45 @@
           "C"
         ],
         "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator lnm_friction (seed=31400)"
+        "sourceRef": "Unlimited generator angular_momentum_magnitude (seed=32000)"
       },
       "difficulty": "medium",
       "tags": [
         "laws-of-motion",
-        "friction"
+        "angular-momentum",
+        "rotation"
       ]
     },
     {
-      "id": "unlim-P03-q036",
-      "qNumber": 36,
+      "id": "unlim-P03-q042",
+      "qNumber": 18,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P03",
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "A body of mass $m=5\\,\\text{kg}$ rests on a surface with coefficient of friction $\\mu=0.4$ and $g=10\\,\\text{m/s}^2$. The limiting friction $f$ is",
+      "stemLatex": "A particle of mass $m=2\\,\\text{kg}$ moves with speed $v=12\\,\\text{m/s}$. Its position vector from the origin has magnitude $r=5\\,\\text{m}$ and makes an angle $\\theta=60^\\circ$ with the velocity vector. The magnitude of its angular momentum about the origin is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$2$",
+          "latex": "$30$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$20$",
+          "latex": "$60 \\cdot \\sqrt{3}$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$21$",
+          "latex": "$60$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$50$",
+          "latex": "$120$",
           "figure": null
         }
       ],
@@ -1698,44 +853,141 @@
           "B"
         ],
         "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator lnm_friction (seed=31500)"
+        "sourceRef": "Unlimited generator angular_momentum_magnitude (seed=32100)"
       },
       "difficulty": "medium",
       "tags": [
         "laws-of-motion",
-        "friction"
+        "angular-momentum",
+        "rotation"
       ]
     },
     {
-      "id": "unlim-P03-q037",
-      "qNumber": 37,
+      "id": "unlim-P03-q043",
+      "qNumber": 19,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P03",
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "A body of mass $m=2\\,\\text{kg}$ rests on a surface with coefficient of friction $\\mu=0.2$ and $g=10\\,\\text{m/s}^2$. The limiting friction $f$ is",
+      "stemLatex": "A particle of mass $m=8\\,\\text{kg}$ moves with speed $v=20\\,\\text{m/s}$. Its position vector from the origin has magnitude $r=5\\,\\text{m}$ and makes an angle $\\theta=30^\\circ$ with the velocity vector. The magnitude of its angular momentum about the origin is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$5$",
+          "latex": "$800$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$\\frac{2}{5}$",
+          "latex": "$400 \\cdot \\sqrt{3}$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$20$",
+          "latex": "$400$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$4$",
+          "latex": "$200$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator angular_momentum_magnitude (seed=32200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "laws-of-motion",
+        "angular-momentum",
+        "rotation"
+      ]
+    },
+    {
+      "id": "unlim-P03-q044",
+      "qNumber": 20,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A particle of mass $m=2\\,\\text{kg}$ moves with speed $v=20\\,\\text{m/s}$. Its position vector from the origin has magnitude $r=5\\,\\text{m}$ and makes an angle $\\theta=30^\\circ$ with the velocity vector. The magnitude of its angular momentum about the origin is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$100 \\cdot \\sqrt{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$100$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$50$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$200$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator angular_momentum_magnitude (seed=32300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "laws-of-motion",
+        "angular-momentum",
+        "rotation"
+      ]
+    },
+    {
+      "id": "unlim-P03-q045",
+      "qNumber": 21,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A uniform rod AB of mass $M$ and length $L=12\\,\\text{cm}$ lies along the x-axis with end A at the origin. Point masses, each equal to $M/2$, are attached at end B; their number is $n=2$. The x-coordinate of the centre of mass of the whole system is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$12$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$9$",
           "figure": null
         }
       ],
@@ -1745,24 +997,457 @@
           "D"
         ],
         "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator lnm_friction (seed=31600)"
+        "sourceRef": "Unlimited generator cm_rod_distribution (seed=33000)"
       },
       "difficulty": "medium",
       "tags": [
         "laws-of-motion",
-        "friction"
+        "centre-of-mass",
+        "rod"
       ]
     },
     {
-      "id": "unlim-P03-q038",
-      "qNumber": 38,
+      "id": "unlim-P03-q046",
+      "qNumber": 22,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P03",
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "A body of mass $m=4\\,\\text{kg}$ rests on a surface with coefficient of friction $\\mu=0.5$ and $g=10\\,\\text{m/s}^2$. The limiting friction $f$ is",
+      "stemLatex": "A uniform rod AB of mass $M$ and length $L=12\\,\\text{cm}$ lies along the x-axis with end A at the origin. Point masses, each equal to $M/2$, are attached at end B; their number is $n=1$. The x-coordinate of the centre of mass of the whole system is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$12$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator cm_rod_distribution (seed=33100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "laws-of-motion",
+        "centre-of-mass",
+        "rod"
+      ]
+    },
+    {
+      "id": "unlim-P03-q047",
+      "qNumber": 23,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A uniform rod AB of mass $M$ and length $L=18\\,\\text{cm}$ lies along the x-axis with end A at the origin. Point masses, each equal to $M/2$, are attached at end B; their number is $n=2$. The x-coordinate of the centre of mass of the whole system is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{27}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{9}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$18$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$9$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator cm_rod_distribution (seed=33201)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "laws-of-motion",
+        "centre-of-mass",
+        "rod"
+      ]
+    },
+    {
+      "id": "unlim-P03-q048",
+      "qNumber": 24,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A uniform rod AB of mass $M$ and length $L=24\\,\\text{cm}$ lies along the x-axis with end A at the origin. Point masses, each equal to $M/2$, are attached at end B; their number is $n=2$. The x-coordinate of the centre of mass of the whole system is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$18$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$24$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$12$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator cm_rod_distribution (seed=33300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "laws-of-motion",
+        "centre-of-mass",
+        "rod"
+      ]
+    },
+    {
+      "id": "unlim-P03-q049",
+      "qNumber": 25,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Two particles of masses $m_1=4\\,\\text{kg}$ and $m_2=6\\,\\text{kg}$ move along the same line with speeds $v_1=4\\,\\text{m/s}$ and $v_2=10\\,\\text{m/s}$ in the same direction. The speed of their centre of mass is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{43}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{38}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$7$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator cm_velocity_two_particles (seed=34000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "laws-of-motion",
+        "centre-of-mass",
+        "momentum"
+      ]
+    },
+    {
+      "id": "unlim-P03-q050",
+      "qNumber": 26,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Two particles of masses $m_1=3\\,\\text{kg}$ and $m_2=4\\,\\text{kg}$ move along the same line with speeds $v_1=12\\,\\text{m/s}$ and $v_2=6\\,\\text{m/s}$ in the same direction. The speed of their centre of mass is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{12}{7}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$9$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{60}{7}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator cm_velocity_two_particles (seed=34100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "laws-of-motion",
+        "centre-of-mass",
+        "momentum"
+      ]
+    },
+    {
+      "id": "unlim-P03-q051",
+      "qNumber": 27,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Two particles of masses $m_1=6\\,\\text{kg}$ and $m_2=4\\,\\text{kg}$ move along the same line with speeds $v_1=3\\,\\text{m/s}$ and $v_2=12\\,\\text{m/s}$ in the same direction. The speed of their centre of mass is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{15}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$12$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{38}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{33}{5}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator cm_velocity_two_particles (seed=34201)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "laws-of-motion",
+        "centre-of-mass",
+        "momentum"
+      ]
+    },
+    {
+      "id": "unlim-P03-q052",
+      "qNumber": 28,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Two particles of masses $m_1=8\\,\\text{kg}$ and $m_2=5\\,\\text{kg}$ move along the same line with speeds $v_1=6\\,\\text{m/s}$ and $v_2=10\\,\\text{m/s}$ in the same direction. The speed of their centre of mass is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{111}{13}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{98}{13}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator cm_velocity_two_particles (seed=34300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "laws-of-motion",
+        "centre-of-mass",
+        "momentum"
+      ]
+    },
+    {
+      "id": "unlim-P03-q053",
+      "qNumber": 29,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A body of mass $m_1=9\\,\\text{kg}$ moving with speed $u_1=30\\,\\text{m/s}$ strikes a stationary body of mass $m_2=3\\,\\text{kg}$ ($m_1>m_2$). The collision is perfectly elastic. The speed of $m_2$ just after impact is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$15$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$30$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{45}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$45$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator collision_1d_elastic (seed=35000)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "laws-of-motion",
+        "collision",
+        "elastic"
+      ]
+    },
+    {
+      "id": "unlim-P03-q054",
+      "qNumber": 30,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A body of mass $m_1=6\\,\\text{kg}$ moving with speed $u_1=40\\,\\text{m/s}$ strikes a stationary body of mass $m_2=2\\,\\text{kg}$ ($m_1>m_2$). The collision is perfectly elastic. The speed of $m_2$ just after impact is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$60$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$30$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$40$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$20$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator collision_1d_elastic (seed=35100)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "laws-of-motion",
+        "collision",
+        "elastic"
+      ]
+    },
+    {
+      "id": "unlim-P03-q055",
+      "qNumber": 31,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A body of mass $m_1=18\\,\\text{kg}$ moving with speed $u_1=40\\,\\text{m/s}$ strikes a stationary body of mass $m_2=6\\,\\text{kg}$ ($m_1>m_2$). The collision is perfectly elastic. The speed of $m_2$ just after impact is",
       "stemFigure": null,
       "options": [
         {
@@ -1772,12 +1457,492 @@
         },
         {
           "id": "B",
-          "latex": "$21$",
+          "latex": "$30$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$2$",
+          "latex": "$60$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$40$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator collision_1d_elastic (seed=35200)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "laws-of-motion",
+        "collision",
+        "elastic"
+      ]
+    },
+    {
+      "id": "unlim-P03-q056",
+      "qNumber": 32,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A body of mass $m_1=8\\,\\text{kg}$ moving with speed $u_1=30\\,\\text{m/s}$ strikes a stationary body of mass $m_2=4\\,\\text{kg}$ ($m_1>m_2$). The collision is perfectly elastic. The speed of $m_2$ just after impact is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$30$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$40$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator collision_1d_elastic (seed=35300)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "laws-of-motion",
+        "collision",
+        "elastic"
+      ]
+    },
+    {
+      "id": "unlim-P03-q057",
+      "qNumber": 33,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Two equal masses undergo a perfectly elastic oblique collision; the target is initially at rest and the incident speed is $u=30\\,\\text{m/s}$. If the incident mass is scattered through $\\theta=30^\\circ$ to the original direction, its speed after the collision is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$15 \\cdot \\sqrt{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$15 \\cdot \\sqrt{3}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$30$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$15$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator collision_oblique_2d (seed=36000)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "laws-of-motion",
+        "collision",
+        "oblique"
+      ]
+    },
+    {
+      "id": "unlim-P03-q058",
+      "qNumber": 34,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Two equal masses undergo a perfectly elastic oblique collision; the target is initially at rest and the incident speed is $u=30\\,\\text{m/s}$. If the incident mass is scattered through $\\theta=60^\\circ$ to the original direction, its speed after the collision is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$15$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$15 \\cdot \\sqrt{3}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$15 \\cdot \\sqrt{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$30$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator collision_oblique_2d (seed=36100)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "laws-of-motion",
+        "collision",
+        "oblique"
+      ]
+    },
+    {
+      "id": "unlim-P03-q059",
+      "qNumber": 35,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Two equal masses undergo a perfectly elastic oblique collision; the target is initially at rest and the incident speed is $u=60\\,\\text{m/s}$. If the incident mass is scattered through $\\theta=60^\\circ$ to the original direction, its speed after the collision is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$30 \\cdot \\sqrt{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$60$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$30$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$30 \\cdot \\sqrt{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator collision_oblique_2d (seed=36200)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "laws-of-motion",
+        "collision",
+        "oblique"
+      ]
+    },
+    {
+      "id": "unlim-P03-q060",
+      "qNumber": 36,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Two equal masses undergo a perfectly elastic oblique collision; the target is initially at rest and the incident speed is $u=10\\,\\text{m/s}$. If the incident mass is scattered through $\\theta=30^\\circ$ to the original direction, its speed after the collision is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$5 \\cdot \\sqrt{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$5 \\cdot \\sqrt{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator collision_oblique_2d (seed=36300)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "laws-of-motion",
+        "collision",
+        "oblique"
+      ]
+    },
+    {
+      "id": "unlim-P03-q061",
+      "qNumber": 37,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A light rope is fixed at one end, passes under a movable pulley carrying a block of mass $m=2\\,\\text{kg}$, and its free end is pulled upward with force $F=30\\,\\text{N}$ (take $g=10\\,\\text{m/s}^2$). The upward acceleration of the block is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$30$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$15$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator constraint_movable_pulley (seed=37001)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "laws-of-motion",
+        "pulley",
+        "constraint"
+      ]
+    },
+    {
+      "id": "unlim-P03-q062",
+      "qNumber": 38,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A light rope is fixed at one end, passes under a movable pulley carrying a block of mass $m=4\\,\\text{kg}$, and its free end is pulled upward with force $F=30\\,\\text{N}$ (take $g=10\\,\\text{m/s}^2$). The upward acceleration of the block is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{15}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$15$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator constraint_movable_pulley (seed=37102)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "laws-of-motion",
+        "pulley",
+        "constraint"
+      ]
+    },
+    {
+      "id": "unlim-P03-q063",
+      "qNumber": 39,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A light rope is fixed at one end, passes under a movable pulley carrying a block of mass $m=4\\,\\text{kg}$, and its free end is pulled upward with force $F=36\\,\\text{N}$ (take $g=10\\,\\text{m/s}^2$). The upward acceleration of the block is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$18$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$9$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$8$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator constraint_movable_pulley (seed=37201)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "laws-of-motion",
+        "pulley",
+        "constraint"
+      ]
+    },
+    {
+      "id": "unlim-P03-q064",
+      "qNumber": 40,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A light rope is fixed at one end, passes under a movable pulley carrying a block of mass $m=4\\,\\text{kg}$, and its free end is pulled upward with force $F=25\\,\\text{N}$ (take $g=10\\,\\text{m/s}^2$). The upward acceleration of the block is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{25}{4}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{5}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{25}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator constraint_movable_pulley (seed=37308)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "laws-of-motion",
+        "pulley",
+        "constraint"
+      ]
+    },
+    {
+      "id": "unlim-P03-q065",
+      "qNumber": 41,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A body at rest explodes into two fragments of masses $m_1=4\\,\\text{kg}$ and $m_2=12\\,\\text{kg}$. The first flies off with speed $v_1=10\\,\\text{m/s}$. The speed of the second fragment is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{10}{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$30$",
           "figure": null
         },
         {
@@ -1792,39 +1957,280 @@
           "A"
         ],
         "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator lnm_friction (seed=31701)"
+        "sourceRef": "Unlimited generator explosion_momentum (seed=38000)"
       },
       "difficulty": "medium",
       "tags": [
         "laws-of-motion",
-        "friction"
+        "explosion",
+        "momentum"
       ]
     },
     {
-      "id": "unlim-P03-q039",
-      "qNumber": 39,
+      "id": "unlim-P03-q066",
+      "qNumber": 42,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P03",
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "A body of mass $m=4\\,\\text{kg}$ rests on a surface with coefficient of friction $\\mu=0.2$ and $g=10\\,\\text{m/s}^2$. The limiting friction $f$ is",
+      "stemLatex": "A body at rest explodes into two fragments of masses $m_1=6\\,\\text{kg}$ and $m_2=3\\,\\text{kg}$. The first flies off with speed $v_1=4\\,\\text{m/s}$. The speed of the second fragment is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$\\frac{4}{5}$",
+          "latex": "$2$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$40$",
+          "latex": "$6$",
           "figure": null
         },
         {
           "id": "C",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "D",
           "latex": "$8$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator explosion_momentum (seed=38100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "laws-of-motion",
+        "explosion",
+        "momentum"
+      ]
+    },
+    {
+      "id": "unlim-P03-q067",
+      "qNumber": 43,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A body at rest explodes into two fragments of masses $m_1=9\\,\\text{kg}$ and $m_2=3\\,\\text{kg}$. The first flies off with speed $v_1=8\\,\\text{m/s}$. The speed of the second fragment is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{32}{3}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{8}{3}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$24$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator explosion_momentum (seed=38200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "laws-of-motion",
+        "explosion",
+        "momentum"
+      ]
+    },
+    {
+      "id": "unlim-P03-q068",
+      "qNumber": 44,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A body at rest explodes into two fragments of masses $m_1=3\\,\\text{kg}$ and $m_2=9\\,\\text{kg}$. The first flies off with speed $v_1=6\\,\\text{m/s}$. The speed of the second fragment is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$18$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$24$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$6$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator explosion_momentum (seed=38300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "laws-of-motion",
+        "explosion",
+        "momentum"
+      ]
+    },
+    {
+      "id": "unlim-P03-q069",
+      "qNumber": 45,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A body of mass $m=3\\,\\text{kg}$ starts from rest under the time-dependent force $F(t)=12+4t\\,\\text{N}$ ($t$ in seconds). The speed at $t=4\\,\\text{s}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{80}{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{160}{3}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{83}{3}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$16$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator force_time_integration (seed=39000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "laws-of-motion",
+        "force",
+        "impulse"
+      ]
+    },
+    {
+      "id": "unlim-P03-q070",
+      "qNumber": 46,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A body of mass $m=3\\,\\text{kg}$ starts from rest under the time-dependent force $F(t)=6+4t\\,\\text{N}$ ($t$ in seconds). The speed at $t=3\\,\\text{s}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$12$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$24$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$13$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator force_time_integration (seed=39100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "laws-of-motion",
+        "force",
+        "impulse"
+      ]
+    },
+    {
+      "id": "unlim-P03-q071",
+      "qNumber": 47,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A body of mass $m=4\\,\\text{kg}$ starts from rest under the time-dependent force $F(t)=18+8t\\,\\text{N}$ ($t$ in seconds). The speed at $t=2\\,\\text{s}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$14$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$13$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$26$",
           "figure": null
         },
         {
@@ -1836,42 +2242,2635 @@
       "key": {
         "status": "active",
         "correct": [
-          "C"
+          "B"
         ],
         "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator lnm_friction (seed=31800)"
+        "sourceRef": "Unlimited generator force_time_integration (seed=39200)"
       },
       "difficulty": "medium",
       "tags": [
         "laws-of-motion",
-        "friction"
+        "force",
+        "impulse"
       ]
     },
     {
-      "id": "unlim-P03-q040",
-      "qNumber": 40,
+      "id": "unlim-P03-q072",
+      "qNumber": 48,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P03",
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "A body of mass $m=6\\,\\text{kg}$ rests on a surface with coefficient of friction $\\mu=0.3$ and $g=10\\,\\text{m/s}^2$. The limiting friction $f$ is",
+      "stemLatex": "A body of mass $m=6\\,\\text{kg}$ starts from rest under the time-dependent force $F(t)=6+12t\\,\\text{N}$ ($t$ in seconds). The speed at $t=4\\,\\text{s}$ is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$19$",
+          "latex": "$20$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$\\frac{9}{5}$",
+          "latex": "$4$",
           "figure": null
         },
         {
           "id": "C",
+          "latex": "$21$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$40$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator force_time_integration (seed=39300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "laws-of-motion",
+        "force",
+        "impulse"
+      ]
+    },
+    {
+      "id": "unlim-P03-q073",
+      "qNumber": 49,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A body of weight $W=400\\,\\text{N}$ rests on a rough horizontal surface. The angle of friction is $\\theta=30^\\circ$, so that $\\mu=\\tan\\theta$. The minimum horizontal force $P$ needed to just move the body is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$400$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$200$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{400 \\cdot \\sqrt{3}}{3}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$200 \\cdot \\sqrt{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator friction_angle_plane (seed=40000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "laws-of-motion",
+        "friction",
+        "angle"
+      ]
+    },
+    {
+      "id": "unlim-P03-q074",
+      "qNumber": 50,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A body of weight $W=240\\,\\text{N}$ rests on a rough horizontal surface. The angle of friction is $\\theta=30^\\circ$, so that $\\mu=\\tan\\theta$. The minimum horizontal force $P$ needed to just move the body is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$120 \\cdot \\sqrt{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$120$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$240$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$80 \\cdot \\sqrt{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator friction_angle_plane (seed=40100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "laws-of-motion",
+        "friction",
+        "angle"
+      ]
+    },
+    {
+      "id": "unlim-P03-q075",
+      "qNumber": 51,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A body of weight $W=500\\,\\text{N}$ rests on a rough horizontal surface. The angle of friction is $\\theta=30^\\circ$, so that $\\mu=\\tan\\theta$. The minimum horizontal force $P$ needed to just move the body is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$250 \\cdot \\sqrt{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{500 \\cdot \\sqrt{3}}{3}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$500$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$250$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator friction_angle_plane (seed=40200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "laws-of-motion",
+        "friction",
+        "angle"
+      ]
+    },
+    {
+      "id": "unlim-P03-q076",
+      "qNumber": 52,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A body of weight $W=400\\,\\text{N}$ rests on a rough horizontal surface. The angle of friction is $\\theta=60^\\circ$, so that $\\mu=\\tan\\theta$. The minimum horizontal force $P$ needed to just move the body is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$200 \\cdot \\sqrt{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$200$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$400 \\cdot \\sqrt{3}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$400$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator friction_angle_plane (seed=40300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "laws-of-motion",
+        "friction",
+        "angle"
+      ]
+    },
+    {
+      "id": "unlim-P03-q077",
+      "qNumber": 53,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A worker of mass $m=8\\,\\text{kg}$ grips a vertical pole with a horizontal press of force $F=24\\,\\text{N}$. He slides down with coefficient of friction $\\mu=2$ (take $g=10\\,\\text{m/s}^2$). His downward acceleration is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$16$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$10$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator friction_pole_slide (seed=41000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "laws-of-motion",
+        "friction",
+        "pole"
+      ]
+    },
+    {
+      "id": "unlim-P03-q078",
+      "qNumber": 54,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A worker of mass $m=4\\,\\text{kg}$ grips a vertical pole with a horizontal press of force $F=18\\,\\text{N}$. He slides down with coefficient of friction $\\mu=2$ (take $g=10\\,\\text{m/s}^2$). His downward acceleration is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$19$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$5$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator friction_pole_slide (seed=41100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "laws-of-motion",
+        "friction",
+        "pole"
+      ]
+    },
+    {
+      "id": "unlim-P03-q079",
+      "qNumber": 55,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A worker of mass $m=7\\,\\text{kg}$ grips a vertical pole with a horizontal press of force $F=21\\,\\text{N}$. He slides down with coefficient of friction $\\mu=2$ (take $g=10\\,\\text{m/s}^2$). His downward acceleration is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$16$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator friction_pole_slide (seed=41200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "laws-of-motion",
+        "friction",
+        "pole"
+      ]
+    },
+    {
+      "id": "unlim-P03-q080",
+      "qNumber": 56,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A worker of mass $m=6\\,\\text{kg}$ grips a vertical pole with a horizontal press of force $F=6\\,\\text{N}$. He slides down with coefficient of friction $\\mu=2$ (take $g=10\\,\\text{m/s}^2$). His downward acceleration is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$12$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$10$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator friction_pole_slide (seed=41300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "laws-of-motion",
+        "friction",
+        "pole"
+      ]
+    },
+    {
+      "id": "unlim-P03-q081",
+      "qNumber": 57,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A block is held pressed against a vertical plate; the plate accelerates horizontally with $a=50\\,\\text{m/s}^2$ so that the block neither slides down nor moves up (take $g=10\\,\\text{m/s}^2$). If the coefficient of friction between block and plate is $\\mu$, then",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{5}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$6$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator friction_vertical_plate (seed=42000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "laws-of-motion",
+        "friction",
+        "vertical"
+      ]
+    },
+    {
+      "id": "unlim-P03-q082",
+      "qNumber": 58,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A block is held pressed against a vertical plate; the plate accelerates horizontally with $a=30\\,\\text{m/s}^2$ so that the block neither slides down nor moves up (take $g=10\\,\\text{m/s}^2$). If the coefficient of friction between block and plate is $\\mu$, then",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{3}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$6$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator friction_vertical_plate (seed=42100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "laws-of-motion",
+        "friction",
+        "vertical"
+      ]
+    },
+    {
+      "id": "unlim-P03-q083",
+      "qNumber": 59,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A block is held pressed against a vertical plate; the plate accelerates horizontally with $a=20\\,\\text{m/s}^2$ so that the block neither slides down nor moves up (take $g=10\\,\\text{m/s}^2$). If the coefficient of friction between block and plate is $\\mu$, then",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$2$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator friction_vertical_plate (seed=42200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "laws-of-motion",
+        "friction",
+        "vertical"
+      ]
+    },
+    {
+      "id": "unlim-P03-q084",
+      "qNumber": 60,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A block is held pressed against a vertical plate; the plate accelerates horizontally with $a=25\\,\\text{m/s}^2$ so that the block neither slides down nor moves up (take $g=10\\,\\text{m/s}^2$). If the coefficient of friction between block and plate is $\\mu$, then",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{7}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{5}{4}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{5}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$5$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator friction_vertical_plate (seed=42300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "laws-of-motion",
+        "friction",
+        "vertical"
+      ]
+    },
+    {
+      "id": "unlim-P03-q085",
+      "qNumber": 61,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A constant force $F=10\\,\\text{N}$ acts on a body of mass $m=2\\,\\text{kg}$ initially at rest for $t=3\\,\\text{s}$. The change in its speed is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$15$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$30$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$17$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$5$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator impulse_momentum_change (seed=43000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "laws-of-motion",
+        "impulse",
+        "momentum"
+      ]
+    },
+    {
+      "id": "unlim-P03-q086",
+      "qNumber": 62,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A constant force $F=50\\,\\text{N}$ acts on a body of mass $m=5\\,\\text{kg}$ initially at rest for $t=3\\,\\text{s}$. The change in its speed is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$30$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$32$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$150$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator impulse_momentum_change (seed=43100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "laws-of-motion",
+        "impulse",
+        "momentum"
+      ]
+    },
+    {
+      "id": "unlim-P03-q087",
+      "qNumber": 63,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A constant force $F=60\\,\\text{N}$ acts on a body of mass $m=2\\,\\text{kg}$ initially at rest for $t=5\\,\\text{s}$. The change in its speed is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$152$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$30$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$300$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$150$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator impulse_momentum_change (seed=43200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "laws-of-motion",
+        "impulse",
+        "momentum"
+      ]
+    },
+    {
+      "id": "unlim-P03-q088",
+      "qNumber": 64,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A constant force $F=60\\,\\text{N}$ acts on a body of mass $m=10\\,\\text{kg}$ initially at rest for $t=6\\,\\text{s}$. The change in its speed is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$38$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$36$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$360$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator impulse_momentum_change (seed=43300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "laws-of-motion",
+        "impulse",
+        "momentum"
+      ]
+    },
+    {
+      "id": "unlim-P03-q089",
+      "qNumber": 65,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A block slides down a rough incline of inclination $\\theta$ with $\\sin\\theta=0.8$ and $\\cos\\theta=0.6$. The coefficient of kinetic friction is $\\mu=\\frac{1}{4}$ (take $g=10\\,\\text{m/s}^2$). Its acceleration down the incline is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{19}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{13}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator incline_friction_acceleration (seed=44000)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "laws-of-motion",
+        "friction",
+        "incline"
+      ]
+    },
+    {
+      "id": "unlim-P03-q090",
+      "qNumber": 66,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A block slides down a rough incline of inclination $\\theta$ with $\\sin\\theta=0.8$ and $\\cos\\theta=0.6$. The coefficient of kinetic friction is $\\mu=\\frac{1}{2}$ (take $g=10\\,\\text{m/s}^2$). Its acceleration down the incline is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$11$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator incline_friction_acceleration (seed=44101)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "laws-of-motion",
+        "friction",
+        "incline"
+      ]
+    },
+    {
+      "id": "unlim-P03-q091",
+      "qNumber": 67,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A block slides down a rough incline of inclination $\\theta$ with $\\sin\\theta=0.6$ and $\\cos\\theta=0.8$. The coefficient of kinetic friction is $\\mu=\\frac{1}{2}$ (take $g=10\\,\\text{m/s}^2$). Its acceleration down the incline is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$10$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator incline_friction_acceleration (seed=44200)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "laws-of-motion",
+        "friction",
+        "incline"
+      ]
+    },
+    {
+      "id": "unlim-P03-q092",
+      "qNumber": 68,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A block slides down a rough incline of inclination $\\theta$ with $\\sin\\theta=0.8$ and $\\cos\\theta=0.6$. The coefficient of kinetic friction is $\\mu=\\frac{2}{3}$ (take $g=10\\,\\text{m/s}^2$). Its acceleration down the incline is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{16}{3}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$12$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator incline_friction_acceleration (seed=44300)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "laws-of-motion",
+        "friction",
+        "incline"
+      ]
+    },
+    {
+      "id": "unlim-P03-q093",
+      "qNumber": 69,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A bullet of mass $m=2\\,\\text{g}$ moving at $v=4\\,\\text{m/s}$ embeds itself in a block of mass $M=6\\,\\text{g}$ at rest. The common speed of the composite just after impact is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{4}{3}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$1$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator inelastic_embedded (seed=45000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "laws-of-motion",
+        "collision",
+        "inelastic"
+      ]
+    },
+    {
+      "id": "unlim-P03-q094",
+      "qNumber": 70,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A bullet of mass $m=2\\,\\text{g}$ moving at $v=6\\,\\text{m/s}$ embeds itself in a block of mass $M=8\\,\\text{g}$ at rest. The common speed of the composite just after impact is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{6}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{3}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator inelastic_embedded (seed=45102)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "laws-of-motion",
+        "collision",
+        "inelastic"
+      ]
+    },
+    {
+      "id": "unlim-P03-q095",
+      "qNumber": 71,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A bullet of mass $m=6\\,\\text{g}$ moving at $v=6\\,\\text{m/s}$ embeds itself in a block of mass $M=9\\,\\text{g}$ at rest. The common speed of the composite just after impact is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{12}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$6$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator inelastic_embedded (seed=45202)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "laws-of-motion",
+        "collision",
+        "inelastic"
+      ]
+    },
+    {
+      "id": "unlim-P03-q096",
+      "qNumber": 72,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A bullet of mass $m=4\\,\\text{g}$ moving at $v=8\\,\\text{m/s}$ embeds itself in a block of mass $M=12\\,\\text{g}$ at rest. The common speed of the composite just after impact is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{8}{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator inelastic_embedded (seed=45300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "laws-of-motion",
+        "collision",
+        "inelastic"
+      ]
+    },
+    {
+      "id": "unlim-P03-q097",
+      "qNumber": 73,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A body of mass $M=12\\,\\text{kg}$ and radius/length $R=4\\,\\text{m}$ is a thin hollow sphere about any diameter. Its moment of inertia $I$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$96$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{384}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$128$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$192$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator moment_of_inertia (seed=46000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "laws-of-motion",
+        "moment-of-inertia",
+        "rotation"
+      ]
+    },
+    {
+      "id": "unlim-P03-q098",
+      "qNumber": 74,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A body of mass $M=2\\,\\text{kg}$ and radius/length $R=3\\,\\text{m}$ is a uniform circular disc about its central axis. Its moment of inertia $I$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$18$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$9$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{36}{5}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator moment_of_inertia (seed=46100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "laws-of-motion",
+        "moment-of-inertia",
+        "rotation"
+      ]
+    },
+    {
+      "id": "unlim-P03-q099",
+      "qNumber": 75,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A body of mass $M=8\\,\\text{kg}$ and radius/length $R=5\\,\\text{m}$ is a uniform rod about an axis through its centre perpendicular to it. Its moment of inertia $I$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$200$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$100$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{50}{3}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{200}{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator moment_of_inertia (seed=46200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "laws-of-motion",
+        "moment-of-inertia",
+        "rotation"
+      ]
+    },
+    {
+      "id": "unlim-P03-q100",
+      "qNumber": 76,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A body of mass $M=8\\,\\text{kg}$ and radius/length $R=3\\,\\text{m}$ is a thin circular ring about its central axis. Its moment of inertia $I$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$24$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$72$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{144}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$36$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator moment_of_inertia (seed=46300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "laws-of-motion",
+        "moment-of-inertia",
+        "rotation"
+      ]
+    },
+    {
+      "id": "unlim-P03-q101",
+      "qNumber": 77,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A body of mass $m=4\\,\\text{kg}$ moves along the x-axis so that its position (in metres) at time $t$ (seconds) is $x = 2t^2 + 3t + 5$. The net force acting on it is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$16$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$32$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$8$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator net_force_from_motion (seed=47000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "laws-of-motion",
+        "force",
+        "kinematics"
+      ]
+    },
+    {
+      "id": "unlim-P03-q102",
+      "qNumber": 78,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A body of mass $m=3\\,\\text{kg}$ moves along the x-axis so that its position (in metres) at time $t$ (seconds) is $x = 3t^2 + 5t + 7$. The net force acting on it is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$18$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$9$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$24$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$36$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator net_force_from_motion (seed=47100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "laws-of-motion",
+        "force",
+        "kinematics"
+      ]
+    },
+    {
+      "id": "unlim-P03-q103",
+      "qNumber": 79,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A body of mass $m=10\\,\\text{kg}$ moves along the x-axis so that its position (in metres) at time $t$ (seconds) is $x = 5t^2 + 8t + 7$. The net force acting on it is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$130$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$200$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$50$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$100$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator net_force_from_motion (seed=47200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "laws-of-motion",
+        "force",
+        "kinematics"
+      ]
+    },
+    {
+      "id": "unlim-P03-q104",
+      "qNumber": 80,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A body of mass $m=10\\,\\text{kg}$ moves along the x-axis so that its position (in metres) at time $t$ (seconds) is $x = 4t^2 + 8t + 1$. The net force acting on it is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$120$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$40$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$160$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$80$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator net_force_from_motion (seed=47300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "laws-of-motion",
+        "force",
+        "kinematics"
+      ]
+    },
+    {
+      "id": "unlim-P03-q105",
+      "qNumber": 81,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A simple pendulum is released from rest with its bob raised through a vertical height $h=0.2\\,\\text{m}$ above the lowest point (take $g=10\\,\\text{m/s}^2$). The maximum speed of the bob during the swing is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\sqrt{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$2 \\cdot \\sqrt{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator pendulum_energy_max (seed=48000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "laws-of-motion",
+        "pendulum",
+        "energy"
+      ]
+    },
+    {
+      "id": "unlim-P03-q106",
+      "qNumber": 82,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A simple pendulum is released from rest with its bob raised through a vertical height $h=0.5\\,\\text{m}$ above the lowest point (take $g=10\\,\\text{m/s}^2$). The maximum speed of the bob during the swing is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$2 \\cdot \\sqrt{10}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\sqrt{10}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$2 \\cdot \\sqrt{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\sqrt{5}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator pendulum_energy_max (seed=48101)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "laws-of-motion",
+        "pendulum",
+        "energy"
+      ]
+    },
+    {
+      "id": "unlim-P03-q107",
+      "qNumber": 83,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A simple pendulum is released from rest with its bob raised through a vertical height $h=1.6\\,\\text{m}$ above the lowest point (take $g=10\\,\\text{m/s}^2$). The maximum speed of the bob during the swing is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$4 \\cdot \\sqrt{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$8 \\cdot \\sqrt{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$8$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator pendulum_energy_max (seed=48200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "laws-of-motion",
+        "pendulum",
+        "energy"
+      ]
+    },
+    {
+      "id": "unlim-P03-q108",
+      "qNumber": 84,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A simple pendulum is released from rest with its bob raised through a vertical height $h=0.8\\,\\text{m}$ above the lowest point (take $g=10\\,\\text{m/s}^2$). The maximum speed of the bob during the swing is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2 \\cdot \\sqrt{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$4 \\cdot \\sqrt{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator pendulum_energy_max (seed=48300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "laws-of-motion",
+        "pendulum",
+        "energy"
+      ]
+    },
+    {
+      "id": "unlim-P03-q109",
+      "qNumber": 85,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The lengths of two simple pendulums are $L_1=4\\,\\text{cm}$ and $L_2=16\\,\\text{cm}$. The ratio of their time periods $T_1/T_2$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{4}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator pendulum_period_ratio (seed=49000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "laws-of-motion",
+        "pendulum",
+        "shm"
+      ]
+    },
+    {
+      "id": "unlim-P03-q110",
+      "qNumber": 86,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The lengths of two simple pendulums are $L_1=64\\,\\text{cm}$ and $L_2=9\\,\\text{cm}$. The ratio of their time periods $T_1/T_2$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{3}{8}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{8}{3}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{9}{64}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{64}{9}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator pendulum_period_ratio (seed=49100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "laws-of-motion",
+        "pendulum",
+        "shm"
+      ]
+    },
+    {
+      "id": "unlim-P03-q111",
+      "qNumber": 87,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The lengths of two simple pendulums are $L_1=16\\,\\text{cm}$ and $L_2=4\\,\\text{cm}$. The ratio of their time periods $T_1/T_2$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{4}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator pendulum_period_ratio (seed=49200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "laws-of-motion",
+        "pendulum",
+        "shm"
+      ]
+    },
+    {
+      "id": "unlim-P03-q112",
+      "qNumber": 88,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The lengths of two simple pendulums are $L_1=16\\,\\text{cm}$ and $L_2=36\\,\\text{cm}$. The ratio of their time periods $T_1/T_2$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{3}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{4}{9}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{9}{4}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{2}{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator pendulum_period_ratio (seed=49300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "laws-of-motion",
+        "pendulum",
+        "shm"
+      ]
+    },
+    {
+      "id": "unlim-P03-q113",
+      "qNumber": 89,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An open U-tube has its two limbs separated by $d=40\\,\\text{cm}$ and contains liquid of density $\\rho$. The tube is carried in a car accelerating horizontally with $a=2\\,\\text{m/s}^2$; the liquid settles with a level difference $\\Delta h$ between the limbs (take $g=10\\,\\text{m/s}^2$). Then $\\Delta h$ equals",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$40$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$200$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator pseudo_force_utube (seed=50000)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "laws-of-motion",
+        "pseudo-force",
+        "fluid"
+      ]
+    },
+    {
+      "id": "unlim-P03-q114",
+      "qNumber": 90,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An open U-tube has its two limbs separated by $d=50\\,\\text{cm}$ and contains liquid of density $\\rho$. The tube is carried in a car accelerating horizontally with $a=4\\,\\text{m/s}^2$; the liquid settles with a level difference $\\Delta h$ between the limbs (take $g=10\\,\\text{m/s}^2$). Then $\\Delta h$ equals",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$125$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$50$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator pseudo_force_utube (seed=50100)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "laws-of-motion",
+        "pseudo-force",
+        "fluid"
+      ]
+    },
+    {
+      "id": "unlim-P03-q115",
+      "qNumber": 91,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An open U-tube has its two limbs separated by $d=20\\,\\text{cm}$ and contains liquid of density $\\rho$. The tube is carried in a car accelerating horizontally with $a=6\\,\\text{m/s}^2$; the liquid settles with a level difference $\\Delta h$ between the limbs (take $g=10\\,\\text{m/s}^2$). Then $\\Delta h$ equals",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{100}{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$12$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$20$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator pseudo_force_utube (seed=50200)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "laws-of-motion",
+        "pseudo-force",
+        "fluid"
+      ]
+    },
+    {
+      "id": "unlim-P03-q116",
+      "qNumber": 92,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An open U-tube has its two limbs separated by $d=30\\,\\text{cm}$ and contains liquid of density $\\rho$. The tube is carried in a car accelerating horizontally with $a=12\\,\\text{m/s}^2$; the liquid settles with a level difference $\\Delta h$ between the limbs (take $g=10\\,\\text{m/s}^2$). Then $\\Delta h$ equals",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$18$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$36$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$25$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$30$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator pseudo_force_utube (seed=50300)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "laws-of-motion",
+        "pseudo-force",
+        "fluid"
+      ]
+    },
+    {
+      "id": "unlim-P03-q117",
+      "qNumber": 93,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Two masses $m_1=3\\,\\text{kg}$ and $m_2=1\\,\\text{kg}$ hang over a light frictionless pulley (take $g=10\\,\\text{m/s}^2$). The tension $T$ in the string is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$30$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$15$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$40$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator pulley_atwood (seed=51000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "laws-of-motion",
+        "pulley",
+        "atwood"
+      ]
+    },
+    {
+      "id": "unlim-P03-q118",
+      "qNumber": 94,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Two masses $m_1=10\\,\\text{kg}$ and $m_2=2\\,\\text{kg}$ hang over a light frictionless pulley (take $g=10\\,\\text{m/s}^2$). The tension $T$ in the string is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$120$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$80$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{100}{3}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$100$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator pulley_atwood (seed=51100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "laws-of-motion",
+        "pulley",
+        "atwood"
+      ]
+    },
+    {
+      "id": "unlim-P03-q119",
+      "qNumber": 95,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Two masses $m_1=9\\,\\text{kg}$ and $m_2=3\\,\\text{kg}$ hang over a light frictionless pulley (take $g=10\\,\\text{m/s}^2$). The tension $T$ in the string is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$120$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$45$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$90$",
+          "figure": null
+        },
+        {
+          "id": "D",
           "latex": "$60$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator pulley_atwood (seed=51202)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "laws-of-motion",
+        "pulley",
+        "atwood"
+      ]
+    },
+    {
+      "id": "unlim-P03-q120",
+      "qNumber": 96,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Two masses $m_1=7\\,\\text{kg}$ and $m_2=3\\,\\text{kg}$ hang over a light frictionless pulley (take $g=10\\,\\text{m/s}^2$). The tension $T$ in the string is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$70$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$100$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$42$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$40$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator pulley_atwood (seed=51301)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "laws-of-motion",
+        "pulley",
+        "atwood"
+      ]
+    },
+    {
+      "id": "unlim-P03-q121",
+      "qNumber": 97,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Two forces of magnitudes $F_1=5\\,\\text{N}$ and $F_2=12\\,\\text{N}$ act at a point at right angles to each other. The magnitude of their resultant is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$17$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$13$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$12$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$7$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator resultant_two_forces (seed=52000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "laws-of-motion",
+        "force",
+        "resultant"
+      ]
+    },
+    {
+      "id": "unlim-P03-q122",
+      "qNumber": 98,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Two forces of magnitudes $F_1=3\\,\\text{N}$ and $F_2=4\\,\\text{N}$ act at a point at right angles to each other. The magnitude of their resultant is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$7$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator resultant_two_forces (seed=52100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "laws-of-motion",
+        "force",
+        "resultant"
+      ]
+    },
+    {
+      "id": "unlim-P03-q123",
+      "qNumber": 99,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Two forces of magnitudes $F_1=11\\,\\text{N}$ and $F_2=60\\,\\text{N}$ act at a point at right angles to each other. The magnitude of their resultant is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$71$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$49$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$61$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$60$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator resultant_two_forces (seed=52200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "laws-of-motion",
+        "force",
+        "resultant"
+      ]
+    },
+    {
+      "id": "unlim-P03-q124",
+      "qNumber": 100,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Two forces of magnitudes $F_1=9\\,\\text{N}$ and $F_2=12\\,\\text{N}$ act at a point at right angles to each other. The magnitude of their resultant is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$15$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$21$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$12$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator resultant_two_forces (seed=52300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "laws-of-motion",
+        "force",
+        "resultant"
+      ]
+    },
+    {
+      "id": "unlim-P03-q125",
+      "qNumber": 101,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A uniform disc of mass $m=3\\,\\text{kg}$ rolls without slipping on a horizontal floor with speed $v=10\\,\\text{m/s}$. Its total kinetic energy is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$150$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$300$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$210$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$225$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator rolling_energy (seed=53000)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "laws-of-motion",
+        "rolling",
+        "energy"
+      ]
+    },
+    {
+      "id": "unlim-P03-q126",
+      "qNumber": 102,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A thin hollow sphere of mass $m=1\\,\\text{kg}$ rolls without slipping on a horizontal floor with speed $v=6\\,\\text{m/s}$. Its total kinetic energy is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$27$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$30$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{126}{5}$",
           "figure": null
         },
         {
@@ -1883,15 +4882,1648 @@
       "key": {
         "status": "active",
         "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator rolling_energy (seed=53100)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "laws-of-motion",
+        "rolling",
+        "energy"
+      ]
+    },
+    {
+      "id": "unlim-P03-q127",
+      "qNumber": 103,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A uniform disc of mass $m=1\\,\\text{kg}$ rolls without slipping on a horizontal floor with speed $v=10\\,\\text{m/s}$. Its total kinetic energy is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$100$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$50$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$75$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$70$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator rolling_energy (seed=53200)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "laws-of-motion",
+        "rolling",
+        "energy"
+      ]
+    },
+    {
+      "id": "unlim-P03-q128",
+      "qNumber": 104,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A uniform disc of mass $m=6\\,\\text{kg}$ rolls without slipping on a horizontal floor with speed $v=12\\,\\text{m/s}$. Its total kinetic energy is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$432$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{3024}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$648$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$864$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator rolling_energy (seed=53300)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "laws-of-motion",
+        "rolling",
+        "energy"
+      ]
+    },
+    {
+      "id": "unlim-P03-q129",
+      "qNumber": 105,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A particle executes SHM of amplitude $A=6\\,\\text{cm}$. At displacement $x=3\\,\\text{cm}$ from equilibrium its kinetic energy is a fraction of the total energy equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{16}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{4}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{3}{4}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
           "D"
         ],
         "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator lnm_friction (seed=31900)"
+        "sourceRef": "Unlimited generator shm_energy_fraction (seed=54002)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "laws-of-motion",
+        "shm",
+        "energy"
+      ]
+    },
+    {
+      "id": "unlim-P03-q130",
+      "qNumber": 106,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A particle executes SHM of amplitude $A=24\\,\\text{cm}$. At displacement $x=16\\,\\text{cm}$ from equilibrium its kinetic energy is a fraction of the total energy equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{2}{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{4}{9}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{16}{81}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{5}{9}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator shm_energy_fraction (seed=54100)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "laws-of-motion",
+        "shm",
+        "energy"
+      ]
+    },
+    {
+      "id": "unlim-P03-q131",
+      "qNumber": 107,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A particle executes SHM of amplitude $A=24\\,\\text{cm}$. At displacement $x=6\\,\\text{cm}$ from equilibrium its kinetic energy is a fraction of the total energy equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{256}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{15}{16}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{16}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{4}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator shm_energy_fraction (seed=54201)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "laws-of-motion",
+        "shm",
+        "energy"
+      ]
+    },
+    {
+      "id": "unlim-P03-q132",
+      "qNumber": 108,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A particle executes SHM of amplitude $A=30\\,\\text{cm}$. At displacement $x=6\\,\\text{cm}$ from equilibrium its kinetic energy is a fraction of the total energy equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{5}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{25}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{625}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{24}{25}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator shm_energy_fraction (seed=54302)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "laws-of-motion",
+        "shm",
+        "energy"
+      ]
+    },
+    {
+      "id": "unlim-P03-q133",
+      "qNumber": 109,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A particle executes SHM. Between two instants its displacement changes by $\\Delta x = 9\\,\\text{cm}$ (magnitudes of the two displacements differ by this) and its speed changes by $\\Delta v = 16\\,\\text{cm/s}$. The time period of the SHM is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{9 \\cdot \\pi}{16}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{9 \\cdot \\pi}{4}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{9 \\cdot \\pi}{8}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{27 \\cdot \\pi}{16}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator shm_phase_velocity (seed=55000)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "laws-of-motion",
+        "shm",
+        "phase"
+      ]
+    },
+    {
+      "id": "unlim-P03-q134",
+      "qNumber": 110,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A particle executes SHM. Between two instants its displacement changes by $\\Delta x = 4\\,\\text{cm}$ (magnitudes of the two displacements differ by this) and its speed changes by $\\Delta v = 4\\,\\text{cm/s}$. The time period of the SHM is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\pi$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2 \\cdot \\pi$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$3 \\cdot \\pi$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$4 \\cdot \\pi$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator shm_phase_velocity (seed=55101)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "laws-of-motion",
+        "shm",
+        "phase"
+      ]
+    },
+    {
+      "id": "unlim-P03-q135",
+      "qNumber": 111,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A particle executes SHM. Between two instants its displacement changes by $\\Delta x = 9\\,\\text{cm}$ (magnitudes of the two displacements differ by this) and its speed changes by $\\Delta v = 4\\,\\text{cm/s}$. The time period of the SHM is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{9 \\cdot \\pi}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{27 \\cdot \\pi}{4}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{9 \\cdot \\pi}{4}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$9 \\cdot \\pi$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator shm_phase_velocity (seed=55200)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "laws-of-motion",
+        "shm",
+        "phase"
+      ]
+    },
+    {
+      "id": "unlim-P03-q136",
+      "qNumber": 112,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A particle executes SHM. Between two instants its displacement changes by $\\Delta x = 4\\,\\text{cm}$ (magnitudes of the two displacements differ by this) and its speed changes by $\\Delta v = 25\\,\\text{cm/s}$. The time period of the SHM is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{8 \\cdot \\pi}{25}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{12 \\cdot \\pi}{25}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{16 \\cdot \\pi}{25}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{4 \\cdot \\pi}{25}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator shm_phase_velocity (seed=55300)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "laws-of-motion",
+        "shm",
+        "phase"
+      ]
+    },
+    {
+      "id": "unlim-P03-q137",
+      "qNumber": 113,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Two simple harmonic motions along the same line have amplitudes $A_1=7\\,\\text{cm}$ and $A_2=8\\,\\text{cm}$ with a phase difference of $60^\\circ$. The amplitude of the resultant motion is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$13$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$15$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\sqrt{113}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator shm_superposition (seed=56000)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "laws-of-motion",
+        "shm",
+        "superposition"
+      ]
+    },
+    {
+      "id": "unlim-P03-q138",
+      "qNumber": 114,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Two simple harmonic motions along the same line have amplitudes $A_1=5\\,\\text{cm}$ and $A_2=16\\,\\text{cm}$ with a phase difference of $60^\\circ$. The amplitude of the resultant motion is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$11$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$21$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$19$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\sqrt{281}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator shm_superposition (seed=56100)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "laws-of-motion",
+        "shm",
+        "superposition"
+      ]
+    },
+    {
+      "id": "unlim-P03-q139",
+      "qNumber": 115,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Two simple harmonic motions along the same line have amplitudes $A_1=8\\,\\text{cm}$ and $A_2=7\\,\\text{cm}$ with a phase difference of $60^\\circ$. The amplitude of the resultant motion is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\sqrt{113}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$13$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$15$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator shm_superposition (seed=56200)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "laws-of-motion",
+        "shm",
+        "superposition"
+      ]
+    },
+    {
+      "id": "unlim-P03-q140",
+      "qNumber": 116,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Two simple harmonic motions along the same line have amplitudes $A_1=15\\,\\text{cm}$ and $A_2=9\\,\\text{cm}$ with a phase difference of $60^\\circ$. The amplitude of the resultant motion is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$21$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$3 \\cdot \\sqrt{34}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$24$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator shm_superposition (seed=56300)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "laws-of-motion",
+        "shm",
+        "superposition"
+      ]
+    },
+    {
+      "id": "unlim-P03-q141",
+      "qNumber": 117,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A spring of stiffness $k=15\\,\\text{N/m}$ is pulled by a steady force $F=60\\,\\text{N}$ applied at its free end. The extension produced is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$2 \\cdot \\sqrt{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator spring_force_amplitude (seed=57000)"
       },
       "difficulty": "medium",
       "tags": [
         "laws-of-motion",
+        "spring",
+        "hooke"
+      ]
+    },
+    {
+      "id": "unlim-P03-q142",
+      "qNumber": 118,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A spring of stiffness $k=5\\,\\text{N/m}$ is pulled by a steady force $F=200\\,\\text{N}$ applied at its free end. The extension produced is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$4 \\cdot \\sqrt{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$40$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator spring_force_amplitude (seed=57100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "laws-of-motion",
+        "spring",
+        "hooke"
+      ]
+    },
+    {
+      "id": "unlim-P03-q143",
+      "qNumber": 119,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A spring of stiffness $k=25\\,\\text{N/m}$ is pulled by a steady force $F=1000\\,\\text{N}$ applied at its free end. The extension produced is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$40$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$4 \\cdot \\sqrt{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$10$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator spring_force_amplitude (seed=57200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "laws-of-motion",
+        "spring",
+        "hooke"
+      ]
+    },
+    {
+      "id": "unlim-P03-q144",
+      "qNumber": 120,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A spring of stiffness $k=5\\,\\text{N/m}$ is pulled by a steady force $F=50\\,\\text{N}$ applied at its free end. The extension produced is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2 \\cdot \\sqrt{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{5}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator spring_force_amplitude (seed=57300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "laws-of-motion",
+        "spring",
+        "hooke"
+      ]
+    },
+    {
+      "id": "unlim-P03-q145",
+      "qNumber": 121,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A block of mass $m_1=10\\,\\text{kg}$ on a rough horizontal table ($\\mu=\\frac{1}{4}$) is joined by a light string over a frictionless pulley to a hanging mass $m_2=4\\,\\text{kg}$ (take $g=10\\,\\text{m/s}^2$). The common acceleration of the system is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{20}{7}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{15}{14}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{65}{14}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator table_friction_pulley (seed=58000)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "laws-of-motion",
+        "pulley",
         "friction"
+      ]
+    },
+    {
+      "id": "unlim-P03-q146",
+      "qNumber": 122,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A block of mass $m_1=15\\,\\text{kg}$ on a rough horizontal table ($\\mu=\\frac{1}{4}$) is joined by a light string over a frictionless pulley to a hanging mass $m_2=5\\,\\text{kg}$ (take $g=10\\,\\text{m/s}^2$). The common acceleration of the system is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{5}{8}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{35}{8}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{5}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$10$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator table_friction_pulley (seed=58100)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "laws-of-motion",
+        "pulley",
+        "friction"
+      ]
+    },
+    {
+      "id": "unlim-P03-q147",
+      "qNumber": 123,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A block of mass $m_1=12\\,\\text{kg}$ on a rough horizontal table ($\\mu=\\frac{1}{4}$) is joined by a light string over a frictionless pulley to a hanging mass $m_2=6\\,\\text{kg}$ (take $g=10\\,\\text{m/s}^2$). The common acceleration of the system is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{5}{3}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{10}{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator table_friction_pulley (seed=58200)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "laws-of-motion",
+        "pulley",
+        "friction"
+      ]
+    },
+    {
+      "id": "unlim-P03-q148",
+      "qNumber": 124,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A block of mass $m_1=6\\,\\text{kg}$ on a rough horizontal table ($\\mu=\\frac{1}{3}$) is joined by a light string over a frictionless pulley to a hanging mass $m_2=4\\,\\text{kg}$ (take $g=10\\,\\text{m/s}^2$). The common acceleration of the system is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$10$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator table_friction_pulley (seed=58300)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "laws-of-motion",
+        "pulley",
+        "friction"
+      ]
+    },
+    {
+      "id": "unlim-P03-q149",
+      "qNumber": 125,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A block of mass $m_1=4\\,\\text{kg}$ rests on a smooth horizontal table and is connected by a light string over a frictionless pulley to a hanging mass $m_2=6\\,\\text{kg}$ (take $g=10\\,\\text{m/s}^2$). The magnitude of the common acceleration is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$15$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$10$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator table_pulley_hanging_mass (seed=59000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "laws-of-motion",
+        "pulley",
+        "constraint"
+      ]
+    },
+    {
+      "id": "unlim-P03-q150",
+      "qNumber": 126,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A block of mass $m_1=6\\,\\text{kg}$ rests on a smooth horizontal table and is connected by a light string over a frictionless pulley to a hanging mass $m_2=4\\,\\text{kg}$ (take $g=10\\,\\text{m/s}^2$). The magnitude of the common acceleration is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{20}{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator table_pulley_hanging_mass (seed=59100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "laws-of-motion",
+        "pulley",
+        "constraint"
+      ]
+    },
+    {
+      "id": "unlim-P03-q151",
+      "qNumber": 127,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A block of mass $m_1=6\\,\\text{kg}$ rests on a smooth horizontal table and is connected by a light string over a frictionless pulley to a hanging mass $m_2=14\\,\\text{kg}$ (take $g=10\\,\\text{m/s}^2$). The magnitude of the common acceleration is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{70}{3}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$7$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator table_pulley_hanging_mass (seed=59200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "laws-of-motion",
+        "pulley",
+        "constraint"
+      ]
+    },
+    {
+      "id": "unlim-P03-q152",
+      "qNumber": 128,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A block of mass $m_1=9\\,\\text{kg}$ rests on a smooth horizontal table and is connected by a light string over a frictionless pulley to a hanging mass $m_2=1\\,\\text{kg}$ (take $g=10\\,\\text{m/s}^2$). The magnitude of the common acceleration is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{10}{9}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$9$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator table_pulley_hanging_mass (seed=59300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "laws-of-motion",
+        "pulley",
+        "constraint"
+      ]
+    },
+    {
+      "id": "unlim-P03-q153",
+      "qNumber": 129,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A light string can bear a maximum tension $T_{max}=75\\,\\text{N}$. It pulls a load upward with acceleration $a=15\\,\\text{m/s}^2$ (take $g=10\\,\\text{m/s}^2$). The maximum load mass it can carry is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{15}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$3$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tension_string_limit (seed=60000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "laws-of-motion",
+        "tension",
+        "string"
+      ]
+    },
+    {
+      "id": "unlim-P03-q154",
+      "qNumber": 130,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A light string can bear a maximum tension $T_{max}=36\\,\\text{N}$. It pulls a load upward with acceleration $a=2\\,\\text{m/s}^2$ (take $g=10\\,\\text{m/s}^2$). The maximum load mass it can carry is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{18}{5}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$18$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$3$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tension_string_limit (seed=60100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "laws-of-motion",
+        "tension",
+        "string"
+      ]
+    },
+    {
+      "id": "unlim-P03-q155",
+      "qNumber": 131,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A light string can bear a maximum tension $T_{max}=48\\,\\text{N}$. It pulls a load upward with acceleration $a=2\\,\\text{m/s}^2$ (take $g=10\\,\\text{m/s}^2$). The maximum load mass it can carry is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$24$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{24}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$5$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tension_string_limit (seed=60200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "laws-of-motion",
+        "tension",
+        "string"
+      ]
+    },
+    {
+      "id": "unlim-P03-q156",
+      "qNumber": 132,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A light string can bear a maximum tension $T_{max}=60\\,\\text{N}$. It pulls a load upward with acceleration $a=5\\,\\text{m/s}^2$ (take $g=10\\,\\text{m/s}^2$). The maximum load mass it can carry is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$12$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tension_string_limit (seed=60300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "laws-of-motion",
+        "tension",
+        "string"
+      ]
+    },
+    {
+      "id": "unlim-P03-q157",
+      "qNumber": 133,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A constant force $F=60\\,\\text{N}$ acts tangentially at the rim (radius $R=3\\,\\text{m}$) of a uniform rod about its centre of mass $M=6\\,\\text{kg}$. The angular acceleration produced is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{20}{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{10}{3}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$40$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{5}{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator torque_angular_acceleration (seed=61000)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "laws-of-motion",
+        "torque",
+        "rotation"
+      ]
+    },
+    {
+      "id": "unlim-P03-q158",
+      "qNumber": 134,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A constant force $F=48\\,\\text{N}$ acts tangentially at the rim (radius $R=3\\,\\text{m}$) of a hollow sphere of mass $M=6\\,\\text{kg}$. The angular acceleration produced is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{8}{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{16}{3}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{4}{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator torque_angular_acceleration (seed=61100)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "laws-of-motion",
+        "torque",
+        "rotation"
+      ]
+    },
+    {
+      "id": "unlim-P03-q159",
+      "qNumber": 135,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A constant force $F=30\\,\\text{N}$ acts tangentially at the rim (radius $R=3\\,\\text{m}$) of a solid sphere of mass $M=6\\,\\text{kg}$. The angular acceleration produced is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{5}{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{10}{3}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{5}{6}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{25}{6}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator torque_angular_acceleration (seed=61200)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "laws-of-motion",
+        "torque",
+        "rotation"
+      ]
+    },
+    {
+      "id": "unlim-P03-q160",
+      "qNumber": 136,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P03",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A constant force $F=48\\,\\text{N}$ acts tangentially at the rim (radius $R=2\\,\\text{m}$) of a rod about its end of mass $M=12\\,\\text{kg}$. The angular acceleration produced is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$1$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator torque_angular_acceleration (seed=61300)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "laws-of-motion",
+        "torque",
+        "rotation"
       ]
     }
   ]
