@@ -4251,3 +4251,67 @@ that belong to P02 · stress–strain SoM items (P06).
 **Next:** Step 1 — pre-flight baseline via `unit-workflow.md` (registry
 position, PER_TEMPLATE/EXACT_FOUR sites), then Step 2 authoring (venv
 recreated first).
+
+## P03 — Laws of Motion (Phys-A) — execution record (2026-12-18, owner order "Go ahed" — full Steps 1→8 cycle)
+
+### Steps 1–4 — authoring, registry, SPECs, rebuild
+
+- **Step 1** — `scripts/generators/units/P03.py`: **34 classes**, parse-clean —
+  local helpers (`p03_values`: dedup + fallback pad to ≥5 distinct labels,
+  `p03_fmt` truncation to 4 options, assertion guards — never `return None`),
+  the **4 legacy** classes byte-identical from HEAD (retained seed traces
+  `lnm_net_force` [28000,28100,28201,28300], `lnm_acceleration`
+  [29000..29300], `lnm_weight` [30000..30300], `lnm_friction` [31000..31300]),
+  and **30 new** (26 tier-1 PYQ-backed + 4 tier-2 canonical) per the Step-0
+  tier plan (`rocket_variable_mass`, `truss_force_equilibrium`,
+  `couple_triangle_forces`, `pendulum_dimensional` dropped as planned).
+- **Step 2** — `scripts/generators/registry.py`: import + **30 entries** at the
+  end of the P03 block (34 total, alphabetical T30 order, 0 duplicates).
+  `bank_builder.py`: `EXACT_FOUR_UNITS` + P03, `LEGACY_ID_SLOTS["P03"]` = the
+  4 legacy names, `PER_TEMPLATE_TPL[<name>] = 4` for all 34 (120 slot asserts).
+- **Step 3** — `scripts/generators/verify_bank.py`: **30 SPECs** after
+  `lnm_friction` — full-phrase captured-value string maps for MOI k
+  {ring:1, disc:1/2, solid:2/5, hollow:2/3, rod-end:1/3, rod-centre:1/12},
+  rolling (1+k)/2·mv², torque F·R/(k·MR²); numeric keys verified equal to
+  option text after `_latex_num` round-trip; harness run **120/120**.
+- **Step 4 rebuild** — `_data/practice-sets/unlimited-P03.json` +
+  `_data/solutions/practice-unlimited-P03.solutions.json` regenerated:
+  **136 questions (34 × 4)**, ids `unlim-P03-q001..q160` unique, **24 surplus
+  legacy ids removed** (q005–010, q015–020, q025–030, q035–040 — never
+  reused), **120 added** (q041–q160), **16 retained legacy byte-identical**
+  (display qNumber renumbered q011→5 … q034→16). Manifest P03 entry:
+  `questionCount 136`, `maxTwelfths 1632`. After every build the 8 foreign
+  newline-only files (M06/M07/M09/P01 banks+solutions) restored via
+  `git checkout --` and the manifest trailing newline re-appended — final
+  `git status --porcelain` = exactly the 8 P03 files + untracked test.
+- **Build fixes made during Step 4 (all pre-gate):**
+  1. Ten source lines with doubled backslash runs before latex commands
+     (lines 819/833/834/835/837/939/940/946/949/951) — python patch with
+     byte-exact old/new asserts; r-string lines (`MOI._SHAPES`,
+     `rolling._BODIES`) correctly left untouched; runtime smoke over all 30
+     classes × build windows = 0 TAB, 0 doubled backslashes.
+  2. `friction_angle_plane` seed trace `attempt+1` on stem collision
+     (28200 duplicate at baseline) — same pattern as P01/P02.
+  3. Docstring year ranges added (WBJEE official 2017–2024, JELET legacy
+     2017–2021) after the first patch pass asserted pre-write on a stale
+     pattern (grep-then-replace discipline).
+  4. `p03_values` fallback pad (dedup + assert ≥5 distinct) after the first
+     rebuild hit a duplicate-stem pool-exhaustion raise.
+
+### Step 5 — gate suite
+
+| Gate | Result |
+|---|---|
+| `verify_bank.py --all` | **PASS** — 42 files, 3,276 questions, **0 failures** |
+| `render_check.mjs` | **PASS** — 42 files, 3,276 questions, 0 errors |
+| `calibration_report.py` REGEN + `--check` | **PASS** — report rewritten for P03 then `[ok] … in sync` (matrix_total=9,356, repo=400, unlimited=3,276, after_repo=3,676, after_full=12,632, scarce_units=6, all_ge_40=True, capacity=16,458) |
+| `verify_corpus.py` | **PASS** — 400/400 questions, 109 figures, 42 units |
+| `verify_solutions_sympy.py` | **PASS** — 400/400 solutions (3 pre-existing interpretation warnings) |
+| `check_tokens_and_links.mjs` | **PASS** — 628 files, 0 findings (621 + 7 re-staged google_drive corpora, gitignored) |
+| `bump_version.mjs --check` | **PASS** — in sync `2026-11-29-57943ab` (SW `jelet-v3-sw-35`) |
+| `check_practice_matrix.py` | **SKIPPED** — `puppeteer-core` absent (no browser env; identical to P01/P02 cycles, acknowledged) |
+| `node --test tests/*.test.mjs` | **PASS** — **271/271** tests, 0 fail, exit 0 (47 min: phase18 freshness gate re-runs `calibration --check` twice) |
+| `test_p03_exactfour.py` | **PASS** — 10/10 (exact-four counts + id order, retained-legacy SHA256 + seed traces, deterministic rebuild, SPEC re-derivation of all 120 new questions, option uniqueness/no floats, tab/doubled-backslash scan, multiseed stress 32×200 seeds, leak scan with P03 allow-set {g,m,n,s,t}, tier tags 26/4, tampered-stem rejection ×3) |
+
+`tests/phase17-qa-harness.test.mjs` totals updated `3180 → 3276`
+(allowed by reviewer-prompt criterion 10).
