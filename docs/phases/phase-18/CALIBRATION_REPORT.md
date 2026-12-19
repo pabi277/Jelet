@@ -219,7 +219,7 @@ produce, not a proven upper or lower bound on its true parameter space.
 | M11 | 220 | 1,538 | ✅ |
 | P01 | 108 | 892 | ✅ |
 | P02 | 144 | 834 | ✅ |
-| P03 | 136 | 803 | ✅ |
+| P03 | 136 | 807 | ✅ |
 | P04 | 40 | 76 | ✅ |
 | P05 | 40 | 69 | ✅ |
 | P06 | 40 | 80 | ✅ |
@@ -248,7 +248,7 @@ produce, not a proven upper or lower bound on its true parameter space.
 | E06 | 40 | 50 | ✅ |
 | E07 | 40 | 127 | ✅ |
 | E08 | 44 | 44 | ✅ |
-| **Total** | **3,276** | **16,458** | |
+| **Total** | **3,276** | **16,462** | |
 
 **Limitations:** the sample covers only seeds 0–49 per generator class. The
 true number of producible distinct items is **at least** this sample and

@@ -4257,8 +4257,9 @@ recreated first).
 ### Steps 1–4 — authoring, registry, SPECs, rebuild
 
 - **Step 1** — `scripts/generators/units/P03.py`: **34 classes**, parse-clean —
-  local helpers (`p03_values`: dedup + fallback pad to ≥5 distinct labels,
-  `p03_fmt` truncation to 4 options, assertion guards — never `return None`),
+  local helpers (`p03_values`: dedup + fallback pad to ≥5 distinct labels
+  and truncation to exactly four options, assertion guards — never
+  `return None`),
   the **4 legacy** classes byte-identical from HEAD (retained seed traces
   `lnm_net_force` [28000,28100,28201,28300], `lnm_acceleration`
   [29000..29300], `lnm_weight` [30000..30300], `lnm_friction` [31000..31300]),
@@ -4306,7 +4307,7 @@ recreated first).
 | `render_check.mjs` | **PASS** — 42 files, 3,276 questions, 0 errors |
 | `calibration_report.py` REGEN + `--check` | **PASS** — report rewritten for P03 then `[ok] … in sync` (matrix_total=9,356, repo=400, unlimited=3,276, after_repo=3,676, after_full=12,632, scarce_units=6, all_ge_40=True, capacity=16,458) |
 | `verify_corpus.py` | **PASS** — 400/400 questions, 109 figures, 42 units |
-| `verify_solutions_sympy.py` | **PASS** — 400/400 solutions (3 pre-existing interpretation warnings) |
+| `verify_solutions_sympy.py` | **PASS** — 400/400 solutions (32 pre-existing ⚠️ interpretation warning lines, all paper-item notes) |
 | `check_tokens_and_links.mjs` | **PASS** — 628 files, 0 findings (621 + 7 re-staged google_drive corpora, gitignored) |
 | `bump_version.mjs --check` | **PASS** — in sync `2026-11-29-57943ab` (SW `jelet-v3-sw-35`) |
 | `check_practice_matrix.py` | **SKIPPED** — `puppeteer-core` absent (no browser env; identical to P01/P02 cycles, acknowledged) |
@@ -4324,3 +4325,68 @@ recreated first).
   full gate table. Not merged (no owner sign-off for P03 yet).
 - **Mail system section included in the prompt** (file part DONE at
   `006829e`); status email actually sent via the Gmail connector each reply.
+
+### Step 8 Round-1 review — CHANGES REQUIRED and remediation (2026-12-18)
+
+- **Verdict (reviewer, on `b48ea26`, full tree re-run):** CHANGES REQUIRED —
+  2 BLOCKER + 4 MINOR + 2 NIT. Criteria passed: exactly-four, legacy
+  byte-identity, registry append-only, SPEC regex/compute == key for all 136
+  (consistency, not physics correctness — the two blockers mirrored into the
+  SPECs), distractor distinctness, guards, schema, tier census 26/4/0,
+  originality, commit discipline, stop-rule. Housekeeping: P01 Round-2 was
+  APPROVED (the request's "CHANGES REQUESTED" line was stale); P02 Round-1
+  remains open.
+- **Finding 1 (BLOCKER) `friction_vertical_plate` key inverted:** physics is
+  N = ma, μN = mg ⇒ **μ = g/a** (the repo's own 2024 Q67 corpus note states
+  μ = g/a as the keeping condition). Fixed generator (docstring, comment,
+  concept summary, step 2, verification note), pool pruned to
+  {12,15,20,25,30,40,50} → keys {5/6,2/3,1/2,2/5,1/3,1/4,1/5} (reviewer's
+  set), distractors = three other g/a′ pool values (all a/g-valued options
+  removed), SPEC compute → `sp.Rational(10, a)` (exact). Shipped q081–q084
+  regenerated; SPEC re-derivation checked for every pool value pre-rebuild.
+- **Finding 2 (BLOCKER) `shm_phase_velocity` under-determined:** Δv/Δx = ω
+  only for the equilibrium↔extreme pair; stem now states the two instants
+  explicitly ("from the equilibrium position to the nearest extreme
+  position"), concept summary + step 1 rewritten (v_eq = ωA, v_ext = 0 ⇒
+  ω = Δv/Δx). `\Delta x`/`\Delta v` latics kept → SPEC regex unchanged.
+  Shipped q133–q136 regenerated.
+- **Finding 3 (MINOR) pendulum raw floats:** `v = sqrt(2·G·nsimplify(h))` —
+  solutions print exact (2, √2, 4√2, …); options unchanged (they were already
+  nsimplified by `p03_values`).
+- **Finding 4 (MINOR) explosion subscript:** step 1 `m2` → `m_2`.
+- **Finding 5 (MINOR) record inaccuracies:** `p03_fmt` claim removed (only
+  `p03_values` exists); solutions-gate row corrected to "32 pre-existing ⚠️
+  interpretation warning lines" (count verified this cycle).
+- **Finding 6 (MINOR) incline comment:** corrected to (sin, cos) =
+  (0.6, 0.8)/(0.8, 0.6) — comment only; the code (pairs 3/5,4/5 and
+  4/5,3/5) was already correct. The Round-1 request's chat text repeated the
+  wrong pairs — corrected in the Round-2 request.
+- **Finding 7 (NIT) dead pool entries pruned:** `inelastic_embedded` −4
+  triples (M = 2m always raised), `table_friction_pulley` −(16,4,1/4)
+  (μm1 = m2), `constraint_movable_pulley` m −{8, 10} (m = 8 is dead by the
+  same F > 5m argument the reviewer applied to m = 10 — verified no pool F
+  gives a > 0 for either).
+- **Finding 8 (NIT) undefined φ:** oblique step 1 restated with β defined
+  inline ("the target's deflection angle") in the momentum component equation.
+
+#### Round-1 remediation gate suite (fixed tree)
+
+| Gate | Result |
+|---|---|
+| `test_p03_exactfour.py` | **PASS** — 10/10 (12.1 s) |
+| `verify_bank.py --all` | **PASS** — 42 files, **3,276**, 0 failures |
+| `render_check.mjs` | **PASS** — 42 files, **3,276**, 0 errors |
+| `verify_corpus.py` | **PASS** — 400/400, 109 figures, 42 units |
+| `verify_solutions_sympy.py` | **PASS** — 400/400 (32 pre-existing ⚠️ lines) |
+| `check_tokens_and_links.mjs` | **PASS** — **628** files, 0 findings (7 google_drive corpora re-staged after an infra wipe, gitignored) |
+| `bump_version.mjs --check` | **PASS** — `2026-11-29-57943ab` / SW `jelet-v3-sw-35` in sync |
+| `calibration_report.py` REGEN + `--check` | **PASS** — report rewritten (capacity 16,462) then `[ok] … in sync` (matrix 9,356; unlimited 3,276; after_full 12,632; all_ge_40=True) |
+| `git diff --check` | **PASS** — clean |
+| `check_practice_matrix.py` | **SKIPPED** — no `puppeteer-core` (P01/P02 precedent) |
+| `node --test tests/*.test.mjs` | **PASS** — **271/271** tests, 0 fail, exit 0 (46 min) |
+
+Infra note (7th wipe mid-remediation): HEAD reset to base `eb70457` with the
+branch work uncommitted — recovered with `git fetch` + mixed
+`git reset origin/arena/ad6d271b-jelet` (worktree untouched; tree = `b48ea26`
+exactly), venv recreated (`sympy==1.14.0`), 7 corpora re-downloaded via the
+google_drive connector (auto-written to `google_drive/`, never committed).
