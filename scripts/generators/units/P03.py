@@ -363,17 +363,19 @@ class P03TablePulleyHanging(BaseGenerator):
 
 class P03FrictionVerticalPlate(BaseGenerator):
     """Tier 1 — PYQ-backed (JELET-2024 Q67: block against a vertical plate
-    with horizontal acceleration; friction balance with $\\mu g = a$)."""
+    with horizontal acceleration; friction balance with $\\mu a = g$)."""
 
     unit_id = "P03"; subject_id = "PHYS"; template = "friction_vertical_plate"
     difficulty = "medium"; tags = ["laws-of-motion", "friction", "vertical"]
 
     def make(self, rng: SeededRNG):
         # Block pressed against a vertical plate held at horizontal
-        # acceleration a; it neither slides nor drops when mu*g = a.
-        a = sp.Integer(rng.choice([12, 15, 20, 25, 30, 40, 50, 60]))
-        mu = sp.simplify(a / G)   # at most one decimal (pool multiples of 5)
-        values = p03_values(mu, [a / (2 * G), 2 * a / G, mu / 2], positive=True)
+        # acceleration a; it neither slides nor drops when mu*a = g.
+        pool = (12, 15, 20, 25, 30, 40, 50)
+        a = sp.Integer(rng.choice(list(pool)))
+        mu = sp.simplify(G / a)   # exact g/a over the pool (single-level fractions)
+        others = [sp.simplify(G / a2) for a2 in pool if a2 != a][:3]
+        values = p03_values(mu, others, positive=True)
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
@@ -387,15 +389,15 @@ class P03FrictionVerticalPlate(BaseGenerator):
             "correct_letters": correct,
             "solution": {
                 "conceptSummary": ("Normal reaction $N=ma$ supplies the limiting "
-                                   "friction $\\mu N=mg$, hence $\\mu g = a$."),
+                                   "friction $\\mu N=mg$, hence $\\mu a = g$."),
                 "steps": [
                     {"stepNumber": 1, "title": "Balance the vertical forces",
                      "bodyLatex": (f"$\\mu N = mg$ with $N = ma$, so "
                                    f"$\\mu\\,ma = mg$.")},
                     {"stepNumber": 2, "title": "Solve for $\\mu$",
-                     "bodyLatex": f"$\\mu = a/g = {latex_expr(mu)}$."},
+                     "bodyLatex": f"$\\mu = g/a = {latex_expr(mu)}$."},
                 ],
-                "verification_note": f"sympy: mu = a/g = {mu}.",
+                "verification_note": f"sympy: mu = g/a = {mu}.",
             },
         }
 
@@ -628,9 +630,9 @@ class P03InelasticEmbedded(BaseGenerator):
     def make(self, rng: SeededRNG):
         # V = m*v/(m+M). Pairs chosen so V is integral and M != 2m (would
         # collide with v/2 distractor).
-        triples = [(5, 10, 10), (5, 20, 20), (2, 8, 6), (3, 6, 6), (4, 12, 8),
-                   (5, 15, 10), (2, 6, 4), (3, 12, 6), (4, 8, 12), (6, 9, 6),
-                   (8, 12, 4), (10, 15, 5), (6, 24, 6), (7, 21, 7), (9, 18, 9)]
+        triples = [(5, 20, 20), (2, 8, 6), (4, 12, 8),
+                   (5, 15, 10), (2, 6, 4), (3, 12, 6), (6, 9, 6),
+                   (8, 12, 4), (10, 15, 5), (6, 24, 6), (7, 21, 7)]
         m, M, v = rng.choice(triples)
         m, M, v = sp.Integer(m), sp.Integer(M), sp.Integer(v)
         if M == 2 * m:
@@ -696,7 +698,8 @@ class P03CollisionOblique2D(BaseGenerator):
                                    "velocities become perpendicular)."),
                 "steps": [
                     {"stepNumber": 1, "title": "Momentum components",
-                     "bodyLatex": (f"$u = v_1\\cos\\theta + v_2\\sin\\phi$, "
+                     "bodyLatex": (f"$u = v_1\\cos\\theta + v_2\\cos\\beta$ with "
+                                   f"$\\beta$ the target's deflection angle; "
                                    f"energy gives $v_1^2+v_2^2=u^2$.")},
                     {"stepNumber": 2, "title": "Equal-mass result",
                      "bodyLatex": (f"$v_1 = u\\cos\\theta = {latex_expr(v2)}"
@@ -742,7 +745,7 @@ class P03ExplosionMomentum(BaseGenerator):
                                    "$m_1v_1 = m_2v_2$."),
                 "steps": [
                     {"stepNumber": 1, "title": "Momentum balance",
-                     "bodyLatex": (f"$v_2 = \\dfrac{{m_1v_1}}{{m2}} = "
+                     "bodyLatex": (f"$v_2 = \\dfrac{{m_1v_1}}{{m_2}} = "
                                    f"\\dfrac{{{m1}\\cdot{v1}}}{{{m2}}}$.")},
                     {"stepNumber": 2, "title": "Evaluate",
                      "bodyLatex": f"$v_2 = {latex_expr(v2)}\\,\\text{{m/s}}$."},
@@ -1116,8 +1119,8 @@ class P03SHMPhaseVelocity(BaseGenerator):
     difficulty = "hard"; tags = ["laws-of-motion", "shm", "phase"]
 
     def make(self, rng: SeededRNG):
-        # two states: |x1 - x2| = dx, |v1 - v2| = dv with dx, dv perfect
-        # squares -> omega = dv/dx, T = 2*pi*dx/dv.
+        # equilibrium -> nearest extreme: |x| runs 0 -> A (= dx) and the
+        # speed runs omega*A -> 0 (= dv), so omega = dv/dx, T = 2*pi*dx/dv.
         dx = sp.Integer(rng.choice([1, 4, 9, 16, 25]))
         dv = sp.Integer(rng.choice([4, 9, 16, 25]))
         w = sp.simplify(dv / dx)             # may be fractional
@@ -1127,20 +1130,23 @@ class P03SHMPhaseVelocity(BaseGenerator):
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
-                f"A particle executes SHM. Between two instants its displacement "
-                f"changes by $\\Delta x = {dx}\\,\\text{{cm}}$ (magnitudes of the "
-                f"two displacements differ by this) and its speed changes by "
+                f"A particle executes SHM. As it moves from the equilibrium "
+                f"position to the nearest extreme position, the magnitude of "
+                f"its displacement from equilibrium changes by "
+                f"$\\Delta x = {dx}\\,\\text{{cm}}$ and its speed changes by "
                 f"$\\Delta v = {dv}\\,\\text{{cm/s}}$. The time period of the SHM is"
             ),
             "options": options,
             "correct_letters": correct,
             "solution": {
-                "conceptSummary": ("Velocity-displacement consistency: "
-                                   "$\\omega = \\Delta v/\\Delta x$, "
+                "conceptSummary": ("Between equilibrium and an extreme: "
+                                   "$\\Delta x = A$, $\\Delta v = \\omega A$, "
+                                   "so $\\omega = \\Delta v/\\Delta x$; "
                                    "$T = 2\\pi/\\omega$."),
                 "steps": [
                     {"stepNumber": 1, "title": "Extract omega",
-                     "bodyLatex": (f"$\\omega = \\dfrac{{\\Delta v}}{{\\Delta x}} = "
+                     "bodyLatex": (f"$v_{{eq}}=\\omega A$, $v_{{ext}}=0$, so "
+                                   f"$\\omega = \\dfrac{{\\Delta v}}{{\\Delta x}} = "
                                    f"\\dfrac{{{dv}}}{{{dx}}}\\,\\text{{rad/s}}$.")},
                     {"stepNumber": 2, "title": "Period",
                      "bodyLatex": (f"$T = \\dfrac{{2\\pi}}{{\\omega}} = "
@@ -1206,7 +1212,7 @@ class P03TableFrictionPulley(BaseGenerator):
         # (m2+mu*m1)g/S, g — all distinct (mu in (0,1), m1 != m2 guards).
         combos = [(6, 4, "1/3"), (6, 4, "1/2"), (8, 4, "1/4"), (9, 4, "1/3"),
                   (9, 6, "1/3"), (10, 4, "1/4"), (12, 6, "1/6"), (12, 6, "1/4"),
-                  (9, 3, "1/4"), (8, 6, "1/4"), (14, 4, "1/6"), (16, 4, "1/4"),
+                  (9, 3, "1/4"), (8, 6, "1/4"), (14, 4, "1/6"),
                   (10, 6, "1/5"), (15, 6, "1/6"), (15, 5, "1/4"), (12, 4, "1/6")]
         m1, m2, mu_s = rng.choice(combos)
         m1, m2 = sp.Integer(m1), sp.Integer(m2)
@@ -1291,8 +1297,8 @@ class P03InclineFrictionAccel(BaseGenerator):
     difficulty = "hard"; tags = ["laws-of-motion", "friction", "incline"]
 
     def make(self, rng: SeededRNG):
-        # a = g(sin t - mu cos t) > 0 with (sin, cos) = (0.6, 0.4) or
-        # (0.4, 0.6) — printed as decimals so the SPEC can read them.
+        # a = g(sin t - mu cos t) > 0 with (sin, cos) = (0.6, 0.8) or
+        # (0.8, 0.6) — printed as decimals so the SPEC can read them.
         mu_pool = [sp.Rational(1, 4), sp.Rational(1, 3),
                    sp.Rational(1, 2), sp.Rational(2, 3), sp.Rational(3, 4)]
         pair = rng.choice([(sp.Rational(3, 5), sp.Rational(4, 5)),
@@ -1345,7 +1351,7 @@ class P03PendulumEnergyMax(BaseGenerator):
         # released from rest at height h: v_max = sqrt(2*g*h); factors
         # {1, 1/sqrt(2), sqrt(2), 2} on sqrt(2gh) never collide for h > 0.
         h = rng.choice([0.05, 0.1, 0.2, 0.4, 0.5, 0.8, 1.0, 1.6, 2.0, 3.2])
-        v = sp.sqrt(2 * G * h)
+        v = sp.sqrt(2 * G * sp.nsimplify(h))   # exact; stem keeps decimal h
         values = p03_values(v, [v / sp.sqrt(2), v * sp.sqrt(2), 2 * v],
                             positive=True)
         options, correct = build_options(rng, values, [0])
@@ -1430,7 +1436,7 @@ class P03ConstraintMovablePulley(BaseGenerator):
         # F pulls one end; pulley carries mass m: 2F - mg = m*a when
         # a = 2F/m - g > 0. Pools avoid F = mg/2 and F = mg (options equal
         # g and key equal F/m respectively in those degenerate cases).
-        m = sp.Integer(rng.choice([2, 4, 5, 6, 8, 10]))
+        m = sp.Integer(rng.choice([2, 4, 5, 6]))
         Fs = [F for F in (6, 8, 9, 10, 12, 15, 16, 18, 20, 24, 25, 30, 36, 40)
               if F not in (m * G // 2, m * G)]
         F = sp.Integer(rng.choice(Fs))

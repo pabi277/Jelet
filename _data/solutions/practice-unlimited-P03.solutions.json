@@ -567,7 +567,7 @@
         {
           "stepNumber": 1,
           "title": "Momentum components",
-          "bodyLatex": "$u = v_1\\cos\\theta + v_2\\sin\\phi$, energy gives $v_1^2+v_2^2=u^2$."
+          "bodyLatex": "$u = v_1\\cos\\theta + v_2\\cos\\beta$ with $\\beta$ the target's deflection angle; energy gives $v_1^2+v_2^2=u^2$."
         },
         {
           "stepNumber": 2,
@@ -587,7 +587,7 @@
         {
           "stepNumber": 1,
           "title": "Momentum components",
-          "bodyLatex": "$u = v_1\\cos\\theta + v_2\\sin\\phi$, energy gives $v_1^2+v_2^2=u^2$."
+          "bodyLatex": "$u = v_1\\cos\\theta + v_2\\cos\\beta$ with $\\beta$ the target's deflection angle; energy gives $v_1^2+v_2^2=u^2$."
         },
         {
           "stepNumber": 2,
@@ -607,7 +607,7 @@
         {
           "stepNumber": 1,
           "title": "Momentum components",
-          "bodyLatex": "$u = v_1\\cos\\theta + v_2\\sin\\phi$, energy gives $v_1^2+v_2^2=u^2$."
+          "bodyLatex": "$u = v_1\\cos\\theta + v_2\\cos\\beta$ with $\\beta$ the target's deflection angle; energy gives $v_1^2+v_2^2=u^2$."
         },
         {
           "stepNumber": 2,
@@ -627,7 +627,7 @@
         {
           "stepNumber": 1,
           "title": "Momentum components",
-          "bodyLatex": "$u = v_1\\cos\\theta + v_2\\sin\\phi$, energy gives $v_1^2+v_2^2=u^2$."
+          "bodyLatex": "$u = v_1\\cos\\theta + v_2\\cos\\beta$ with $\\beta$ the target's deflection angle; energy gives $v_1^2+v_2^2=u^2$."
         },
         {
           "stepNumber": 2,
@@ -667,18 +667,18 @@
         {
           "stepNumber": 1,
           "title": "Constraint and Newton's law",
-          "bodyLatex": "$ma = 2F - mg \\Rightarrow a = \\dfrac{2\\cdot30}{4} - 10$."
+          "bodyLatex": "$ma = 2F - mg \\Rightarrow a = \\dfrac{2\\cdot36}{2} - 10$."
         },
         {
           "stepNumber": 2,
           "title": "Evaluate",
-          "bodyLatex": "$a = 5\\,\\text{m/s}^2$."
+          "bodyLatex": "$a = 26\\,\\text{m/s}^2$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: a = 2*F/m - g = 5."
+        "note": "sympy: a = 2*F/m - g = 26."
       }
     },
     "unlim-P03-q063": {
@@ -707,18 +707,18 @@
         {
           "stepNumber": 1,
           "title": "Constraint and Newton's law",
-          "bodyLatex": "$ma = 2F - mg \\Rightarrow a = \\dfrac{2\\cdot25}{4} - 10$."
+          "bodyLatex": "$ma = 2F - mg \\Rightarrow a = \\dfrac{2\\cdot24}{2} - 10$."
         },
         {
           "stepNumber": 2,
           "title": "Evaluate",
-          "bodyLatex": "$a = \\frac{5}{2}\\,\\text{m/s}^2$."
+          "bodyLatex": "$a = 14\\,\\text{m/s}^2$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: a = 2*F/m - g = 5/2."
+        "note": "sympy: a = 2*F/m - g = 14."
       }
     },
     "unlim-P03-q065": {
@@ -727,7 +727,7 @@
         {
           "stepNumber": 1,
           "title": "Momentum balance",
-          "bodyLatex": "$v_2 = \\dfrac{m_1v_1}{m2} = \\dfrac{4\\cdot10}{12}$."
+          "bodyLatex": "$v_2 = \\dfrac{m_1v_1}{m_2} = \\dfrac{4\\cdot10}{12}$."
         },
         {
           "stepNumber": 2,
@@ -747,7 +747,7 @@
         {
           "stepNumber": 1,
           "title": "Momentum balance",
-          "bodyLatex": "$v_2 = \\dfrac{m_1v_1}{m2} = \\dfrac{6\\cdot4}{3}$."
+          "bodyLatex": "$v_2 = \\dfrac{m_1v_1}{m_2} = \\dfrac{6\\cdot4}{3}$."
         },
         {
           "stepNumber": 2,
@@ -767,7 +767,7 @@
         {
           "stepNumber": 1,
           "title": "Momentum balance",
-          "bodyLatex": "$v_2 = \\dfrac{m_1v_1}{m2} = \\dfrac{9\\cdot8}{3}$."
+          "bodyLatex": "$v_2 = \\dfrac{m_1v_1}{m_2} = \\dfrac{9\\cdot8}{3}$."
         },
         {
           "stepNumber": 2,
@@ -787,7 +787,7 @@
         {
           "stepNumber": 1,
           "title": "Momentum balance",
-          "bodyLatex": "$v_2 = \\dfrac{m_1v_1}{m2} = \\dfrac{3\\cdot6}{9}$."
+          "bodyLatex": "$v_2 = \\dfrac{m_1v_1}{m_2} = \\dfrac{3\\cdot6}{9}$."
         },
         {
           "stepNumber": 2,
@@ -1042,7 +1042,7 @@
       }
     },
     "unlim-P03-q081": {
-      "conceptSummary": "Normal reaction $N=ma$ supplies the limiting friction $\\mu N=mg$, hence $\\mu g = a$.",
+      "conceptSummary": "Normal reaction $N=ma$ supplies the limiting friction $\\mu N=mg$, hence $\\mu a = g$.",
       "steps": [
         {
           "stepNumber": 1,
@@ -1052,17 +1052,17 @@
         {
           "stepNumber": 2,
           "title": "Solve for $\\mu$",
-          "bodyLatex": "$\\mu = a/g = 5$."
+          "bodyLatex": "$\\mu = g/a = \\frac{2}{5}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: mu = a/g = 5."
+        "note": "sympy: mu = g/a = 2/5."
       }
     },
     "unlim-P03-q082": {
-      "conceptSummary": "Normal reaction $N=ma$ supplies the limiting friction $\\mu N=mg$, hence $\\mu g = a$.",
+      "conceptSummary": "Normal reaction $N=ma$ supplies the limiting friction $\\mu N=mg$, hence $\\mu a = g$.",
       "steps": [
         {
           "stepNumber": 1,
@@ -1072,17 +1072,17 @@
         {
           "stepNumber": 2,
           "title": "Solve for $\\mu$",
-          "bodyLatex": "$\\mu = a/g = 3$."
+          "bodyLatex": "$\\mu = g/a = \\frac{1}{4}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: mu = a/g = 3."
+        "note": "sympy: mu = g/a = 1/4."
       }
     },
     "unlim-P03-q083": {
-      "conceptSummary": "Normal reaction $N=ma$ supplies the limiting friction $\\mu N=mg$, hence $\\mu g = a$.",
+      "conceptSummary": "Normal reaction $N=ma$ supplies the limiting friction $\\mu N=mg$, hence $\\mu a = g$.",
       "steps": [
         {
           "stepNumber": 1,
@@ -1092,17 +1092,17 @@
         {
           "stepNumber": 2,
           "title": "Solve for $\\mu$",
-          "bodyLatex": "$\\mu = a/g = 2$."
+          "bodyLatex": "$\\mu = g/a = \\frac{2}{3}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: mu = a/g = 2."
+        "note": "sympy: mu = g/a = 2/3."
       }
     },
     "unlim-P03-q084": {
-      "conceptSummary": "Normal reaction $N=ma$ supplies the limiting friction $\\mu N=mg$, hence $\\mu g = a$.",
+      "conceptSummary": "Normal reaction $N=ma$ supplies the limiting friction $\\mu N=mg$, hence $\\mu a = g$.",
       "steps": [
         {
           "stepNumber": 1,
@@ -1112,13 +1112,13 @@
         {
           "stepNumber": 2,
           "title": "Solve for $\\mu$",
-          "bodyLatex": "$\\mu = a/g = \\frac{5}{2}$."
+          "bodyLatex": "$\\mu = g/a = \\frac{5}{6}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: mu = a/g = 5/2."
+        "note": "sympy: mu = g/a = 5/6."
       }
     },
     "unlim-P03-q085": {
@@ -1287,18 +1287,18 @@
         {
           "stepNumber": 1,
           "title": "Momentum conservation",
-          "bodyLatex": "$V = \\dfrac{2\\cdot4}{8}$."
+          "bodyLatex": "$V = \\dfrac{6\\cdot6}{15}$."
         },
         {
           "stepNumber": 2,
           "title": "Evaluate",
-          "bodyLatex": "$V = 1\\,\\text{m/s}$."
+          "bodyLatex": "$V = \\frac{12}{5}\\,\\text{m/s}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: V = m*v/(m+M) = 1."
+        "note": "sympy: V = m*v/(m+M) = 12/5."
       }
     },
     "unlim-P03-q094": {
@@ -1307,7 +1307,7 @@
         {
           "stepNumber": 1,
           "title": "Momentum conservation",
-          "bodyLatex": "$V = \\dfrac{2\\cdot6}{10}$."
+          "bodyLatex": "$V = \\dfrac{3\\cdot6}{15}$."
         },
         {
           "stepNumber": 2,
@@ -1327,26 +1327,6 @@
         {
           "stepNumber": 1,
           "title": "Momentum conservation",
-          "bodyLatex": "$V = \\dfrac{6\\cdot6}{15}$."
-        },
-        {
-          "stepNumber": 2,
-          "title": "Evaluate",
-          "bodyLatex": "$V = \\frac{12}{5}\\,\\text{m/s}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: V = m*v/(m+M) = 12/5."
-      }
-    },
-    "unlim-P03-q096": {
-      "conceptSummary": "Perfectly inelastic impact: momentum $mv = (m+M)V$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Momentum conservation",
           "bodyLatex": "$V = \\dfrac{4\\cdot8}{16}$."
         },
         {
@@ -1359,6 +1339,26 @@
         "method": "sympy",
         "verifiedAt": "2026-11-28",
         "note": "sympy: V = m*v/(m+M) = 2."
+      }
+    },
+    "unlim-P03-q096": {
+      "conceptSummary": "Perfectly inelastic impact: momentum $mv = (m+M)V$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Momentum conservation",
+          "bodyLatex": "$V = \\dfrac{2\\cdot4}{8}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate",
+          "bodyLatex": "$V = 1\\,\\text{m/s}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: V = m*v/(m+M) = 1."
       }
     },
     "unlim-P03-q097": {
@@ -1532,13 +1532,13 @@
         {
           "stepNumber": 2,
           "title": "Evaluate",
-          "bodyLatex": "$v = 2.0\\,\\text{m/s}$."
+          "bodyLatex": "$v = 2\\,\\text{m/s}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: v = sqrt(2*g*h) = 2.00000000000000."
+        "note": "sympy: v = sqrt(2*g*h) = 2."
       }
     },
     "unlim-P03-q106": {
@@ -1552,13 +1552,13 @@
         {
           "stepNumber": 2,
           "title": "Evaluate",
-          "bodyLatex": "$v = 3.16227766016838\\,\\text{m/s}$."
+          "bodyLatex": "$v = \\sqrt{10}\\,\\text{m/s}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: v = sqrt(2*g*h) = 3.16227766016838."
+        "note": "sympy: v = sqrt(2*g*h) = sqrt(10)."
       }
     },
     "unlim-P03-q107": {
@@ -1572,13 +1572,13 @@
         {
           "stepNumber": 2,
           "title": "Evaluate",
-          "bodyLatex": "$v = 5.65685424949238\\,\\text{m/s}$."
+          "bodyLatex": "$v = 4 \\cdot \\sqrt{2}\\,\\text{m/s}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: v = sqrt(2*g*h) = 5.65685424949238."
+        "note": "sympy: v = sqrt(2*g*h) = 4*sqrt(2)."
       }
     },
     "unlim-P03-q108": {
@@ -1592,13 +1592,13 @@
         {
           "stepNumber": 2,
           "title": "Evaluate",
-          "bodyLatex": "$v = 4.0\\,\\text{m/s}$."
+          "bodyLatex": "$v = 4\\,\\text{m/s}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: v = sqrt(2*g*h) = 4.00000000000000."
+        "note": "sympy: v = sqrt(2*g*h) = 4."
       }
     },
     "unlim-P03-q109": {
@@ -2082,12 +2082,12 @@
       }
     },
     "unlim-P03-q133": {
-      "conceptSummary": "Velocity-displacement consistency: $\\omega = \\Delta v/\\Delta x$, $T = 2\\pi/\\omega$.",
+      "conceptSummary": "Between equilibrium and an extreme: $\\Delta x = A$, $\\Delta v = \\omega A$, so $\\omega = \\Delta v/\\Delta x$; $T = 2\\pi/\\omega$.",
       "steps": [
         {
           "stepNumber": 1,
           "title": "Extract omega",
-          "bodyLatex": "$\\omega = \\dfrac{\\Delta v}{\\Delta x} = \\dfrac{16}{9}\\,\\text{rad/s}$."
+          "bodyLatex": "$v_{eq}=\\omega A$, $v_{ext}=0$, so $\\omega = \\dfrac{\\Delta v}{\\Delta x} = \\dfrac{16}{9}\\,\\text{rad/s}$."
         },
         {
           "stepNumber": 2,
@@ -2102,12 +2102,12 @@
       }
     },
     "unlim-P03-q134": {
-      "conceptSummary": "Velocity-displacement consistency: $\\omega = \\Delta v/\\Delta x$, $T = 2\\pi/\\omega$.",
+      "conceptSummary": "Between equilibrium and an extreme: $\\Delta x = A$, $\\Delta v = \\omega A$, so $\\omega = \\Delta v/\\Delta x$; $T = 2\\pi/\\omega$.",
       "steps": [
         {
           "stepNumber": 1,
           "title": "Extract omega",
-          "bodyLatex": "$\\omega = \\dfrac{\\Delta v}{\\Delta x} = \\dfrac{4}{4}\\,\\text{rad/s}$."
+          "bodyLatex": "$v_{eq}=\\omega A$, $v_{ext}=0$, so $\\omega = \\dfrac{\\Delta v}{\\Delta x} = \\dfrac{4}{4}\\,\\text{rad/s}$."
         },
         {
           "stepNumber": 2,
@@ -2122,12 +2122,12 @@
       }
     },
     "unlim-P03-q135": {
-      "conceptSummary": "Velocity-displacement consistency: $\\omega = \\Delta v/\\Delta x$, $T = 2\\pi/\\omega$.",
+      "conceptSummary": "Between equilibrium and an extreme: $\\Delta x = A$, $\\Delta v = \\omega A$, so $\\omega = \\Delta v/\\Delta x$; $T = 2\\pi/\\omega$.",
       "steps": [
         {
           "stepNumber": 1,
           "title": "Extract omega",
-          "bodyLatex": "$\\omega = \\dfrac{\\Delta v}{\\Delta x} = \\dfrac{4}{9}\\,\\text{rad/s}$."
+          "bodyLatex": "$v_{eq}=\\omega A$, $v_{ext}=0$, so $\\omega = \\dfrac{\\Delta v}{\\Delta x} = \\dfrac{4}{9}\\,\\text{rad/s}$."
         },
         {
           "stepNumber": 2,
@@ -2142,12 +2142,12 @@
       }
     },
     "unlim-P03-q136": {
-      "conceptSummary": "Velocity-displacement consistency: $\\omega = \\Delta v/\\Delta x$, $T = 2\\pi/\\omega$.",
+      "conceptSummary": "Between equilibrium and an extreme: $\\Delta x = A$, $\\Delta v = \\omega A$, so $\\omega = \\Delta v/\\Delta x$; $T = 2\\pi/\\omega$.",
       "steps": [
         {
           "stepNumber": 1,
           "title": "Extract omega",
-          "bodyLatex": "$\\omega = \\dfrac{\\Delta v}{\\Delta x} = \\dfrac{25}{4}\\,\\text{rad/s}$."
+          "bodyLatex": "$v_{eq}=\\omega A$, $v_{ext}=0$, so $\\omega = \\dfrac{\\Delta v}{\\Delta x} = \\dfrac{25}{4}\\,\\text{rad/s}$."
         },
         {
           "stepNumber": 2,
@@ -2327,26 +2327,6 @@
         {
           "stepNumber": 1,
           "title": "Net driving force",
-          "bodyLatex": "$a = \\dfrac{(m_2 - \\mu m_1)g}{14}$."
-        },
-        {
-          "stepNumber": 2,
-          "title": "Evaluate",
-          "bodyLatex": "$a = \\frac{15}{14}\\,\\text{m/s}^2$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: a = (m2 - mu*m1)*g/S = 15/14."
-      }
-    },
-    "unlim-P03-q146": {
-      "conceptSummary": "Driving weight $m_2g$ minus friction $\\mu m_1 g$ over the total mass.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Net driving force",
           "bodyLatex": "$a = \\dfrac{(m_2 - \\mu m_1)g}{20}$."
         },
         {
@@ -2361,7 +2341,7 @@
         "note": "sympy: a = (m2 - mu*m1)*g/S = 5/8."
       }
     },
-    "unlim-P03-q147": {
+    "unlim-P03-q146": {
       "conceptSummary": "Driving weight $m_2g$ minus friction $\\mu m_1 g$ over the total mass.",
       "steps": [
         {
@@ -2379,6 +2359,26 @@
         "method": "sympy",
         "verifiedAt": "2026-11-28",
         "note": "sympy: a = (m2 - mu*m1)*g/S = 5/3."
+      }
+    },
+    "unlim-P03-q147": {
+      "conceptSummary": "Driving weight $m_2g$ minus friction $\\mu m_1 g$ over the total mass.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Net driving force",
+          "bodyLatex": "$a = \\dfrac{(m_2 - \\mu m_1)g}{13}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Evaluate",
+          "bodyLatex": "$a = \\frac{10}{13}\\,\\text{m/s}^2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: a = (m2 - mu*m1)*g/S = 10/13."
       }
     },
     "unlim-P03-q148": {

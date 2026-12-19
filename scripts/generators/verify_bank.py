@@ -5085,7 +5085,7 @@ SPECS = {
     },
     "friction_vertical_plate": {
         "params": {"a": r"\$a=(\d+)"},
-        "compute": lambda p: p["a"] / 10,
+        "compute": lambda p: sp.Rational(10, p["a"]),
     },
     "friction_pole_slide": {
         "params": {"m": r"\$m=(\d+)", "F": r"\$F=(\d+)",
