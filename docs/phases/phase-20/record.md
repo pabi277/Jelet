@@ -4096,13 +4096,13 @@ WBJEE-2026 PC Q39 (displacement current) · JELET'26 Q25 areal velocity
 | Gate | Result |
 |---|---|
 | `verify_bank.py --all` | **PASS** — 42 files, 3,180 questions, **0 failures** |
-| `scripts/render_check.py` | **PASS** — 3,180 questions, **0 errors** |
+| `scripts/generators/render_check.mjs` | **PASS** — 3,180 questions, **0 errors** |
 | `calibration_report.py --check` | **PASS** — `[ok] CALIBRATION_REPORT.md is in sync` (report regenerated for P02: unlimited=3,180, after_full=12,536, all_ge_40=True, capacity=15,717) |
 | `verify_corpus.py` | **PASS** — 400/400 questions, 109 figures, 42 units |
 | `verify_solutions_sympy.py` | **PASS** — 400/400 solutions |
-| `scripts/check_tokens_and_links.mjs` | **PASS** — 627 files, 0 token/link findings (626 + the new `test_p02_exactfour.py`) |
-| `bump_version.py --check` | **PASS** — in sync `2026-11-29-57943ab` (SW `jelet-v3-sw-35`) |
-| `check_practice_matrix.py` | **SKIPPED** — `puppeteer-core` absent (no browser env; identical to the P01 cycle, acknowledged) |
+| `scripts/check_tokens_and_links.mjs` | **PASS** — 0 token/link findings; **628** files scanned = **621** tracked + 7 staged gitignored google_drive corpora (the originally cited 627 was a miscount; the reviewer measured 622 on their clean tree — the invariant is 0 findings) |
+| `scripts/bump_version.mjs --check` | **PASS** — in sync `2026-11-29-57943ab` (SW `jelet-v3-sw-35`) |
+| `scripts/generators/check_practice_matrix.mjs` | **SKIPPED** — `puppeteer-core` absent (no browser env; identical to the P01 cycle, acknowledged) |
 | `node --test tests/*.test.mjs` | **PASS** — **271/271** tests, 0 fail, exit 0 (47 min: phase18 freshness gate re-runs `calibration --check` twice) |
 | `scripts/generators/test_p02_exactfour.py` | **PASS** — 10/10 (exact-four counts + id order, retained-legacy SHA256 + seed traces, deterministic rebuild, SPEC re-derivation of all 128 new questions, option uniqueness/no floats, tab/doubled-backslash scan, multiseed stress 32×200 seeds, leak scan with P02 allow-set {a,b,g,m,s,t,w}, tier tags 28/4, tampered-stem rejection ×3) |
 
@@ -4414,3 +4414,62 @@ google_drive connector (auto-written to `google_drive/`, never committed).
   (tracker updated to `DONE (exact-four)`). Awaiting the reviewer's
   **separate merge sign-off for PR #36** — no merge without it. P02
   Round-1 (`bba22e7`) remains open in parallel.
+
+### P02 Step 8 Round-1 review — CHANGES REQUIRED and remediation (2026-12-18)
+
+- **Verdict (reviewer, on `bba22e7`, range base `3e391d3`):** CHANGES
+  REQUIRED — 1 BLOCKER + 1 MAJOR + 3 MINOR (5 findings). Everything else
+  passed: all gates green as tabled (verify_bank/render 3,180/0, exactfour
+  10/10, corpus 400/109/42, solutions 400/400, calibration in sync capacity
+  15,717, bump in sync, node 271/271, compileall + diff --check clean,
+  matrix SKIPPED). `git diff bba22e7..HEAD` touches zero P02 files between
+  verdict and remediation (only `50f2179` tracker + P03 commits followed).
+- **Finding 1 (BLOCKER) `projectile_ke_apex` q109–q112:** solution step 1
+  shipped the false equality `v_top = u cosθ = v₀/2` (v₀ never defined;
+  wrong for θ ∈ {30°, 45°, 60°}). Fixed: step 1 now states
+  `v_top = u cosθ` only ("i.e. keep cos θ of the launch speed"). Key
+  `K cos²θ` untouched — options/keys unchanged, solutions regenerated.
+- **Finding 2 (MAJOR) `drop_chain_heights` q077–q080:** stem's drop
+  indexing contradicted the solution's `(m−1)Δt` fallen-time convention and
+  the `H = 5(kΔt)²` fall time. Restemmed consistently: first drop falls
+  `kΔt` and strikes "exactly when the (k+1)-th drop begins to fall"; the
+  asked drop is identified by "has been falling (m−1)Δt". Key, options and
+  SPEC prints (`$H=`, `$\Delta t=`, `$m=`) unchanged — SPEC still
+  re-derives `H − 5(m−1)²dt²`; concept summary and step-1 title reworded to
+  match. Stems regenerated for q077–q080.
+- **Finding 3 (MINOR) q150:** `uniform_motion_concept` conceptSummary now
+  covers all five shipped states (adds uniform retardation and uniform
+  circular motion to the original three).
+- **Finding 4 (MINOR) tracker:** P02 row note updated from its pre-verdict
+  text to record Round-1 CHANGES REQUIRED + this remediation (status stays
+  `GATES GREEN — Step 8 re-review pending` until the Round-2 verdict).
+- **Finding 5 (MINOR) record gate-table citations:** `scripts/render_check.py`
+  → `scripts/generators/render_check.mjs`; `bump_version.py --check` →
+  `scripts/bump_version.mjs --check`; `check_practice_matrix.py` →
+  `scripts/generators/check_practice_matrix.mjs`; tokens row corrected —
+  **0 findings; 628 scanned = 621 tracked + 7 staged gitignored google_drive
+  corpora** (the cited 627 was a miscount; the reviewer measured 622 on
+  their clean tree — the invariant is 0 findings).
+
+#### Round-1 remediation gate suite (fixed tree, unit commit `3cbd630`)
+
+| Gate | Result |
+|---|---|
+| `scripts/generators/test_p02_exactfour.py` | **PASS** — 10/10 (22.6 s) |
+| `verify_bank.py --all` | **PASS** — 42 files, **3,276**, 0 failures |
+| `scripts/generators/render_check.mjs` | **PASS** — 42 files, **3,276**, 0 errors |
+| `verify_corpus.py` | **PASS** — 400/400, 109 figures, 42 units |
+| `verify_solutions_sympy.py` | **PASS** — 400/400 |
+| `scripts/check_tokens_and_links.mjs` | **PASS** — **628** files (621 tracked + 7 staged corpora), 0 findings |
+| `scripts/bump_version.mjs --check` | **PASS** — `2026-11-29-57943ab` / SW `jelet-v3-sw-35` in sync |
+| `calibration_report.py` REGEN + `--check` | **PASS** — rewritten then `[ok] … in sync` (matrix 9,356; unlimited 3,276; capacity 16,462; all_ge_40=True) |
+| `git diff --check` | **PASS** — clean |
+| `scripts/generators/check_practice_matrix.mjs` | **SKIPPED** — no `puppeteer-core` (precedent) |
+| `node --test tests/*.test.mjs` | **PASS** — **271/271**, 0 fail, exit 0 (46 min) |
+
+Diff scope: 4 stems (q077–q080) + 12 solutions (q077–080, q109–112, q150)
++ 3 code fixes; P03 and foreign bank files byte-identical after the restore
+ritual (bank totals unchanged: 42 files / 3,276; manifest P02 144/1728
+untouched). Infra: 9th wipe mid-cycle (HEAD → base) — recovered with
+`git fetch` + mixed reset to `9e84b78`, venv recreated, 7 corpora
+re-staged (never committed).
