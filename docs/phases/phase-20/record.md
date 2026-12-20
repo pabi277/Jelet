@@ -4625,3 +4625,18 @@ with ≥4 distinct stems (verified in `test_p04_exactfour.py`).
   commit: see the commit message below.
 - **Mail system section included in the prompt** (file part DONE at
   `006829e`); status email actually sent via the Gmail connector each reply.
+
+#### Step 8 Round-1 verdict — NEEDS DISCUSSION (2026-12-20, procedural only)
+
+- **Verdict (reviewer, on `e48c6f6`): NEEDS DISCUSSION** — no code findings;
+  the review could not run because the reviewer checkout was on
+  `arena/4623ebc0-jelet` at base `49c43b0` without commit `e48c6f6`.
+  Author-side verification: this session's branch is
+  `arena/66b577ec-jelet` (fixed; cannot switch/push other branches), HEAD =
+  `e48c6f6`, and `origin/arena/66b577ec-jelet` = `e48c6f6` — the commit is
+  available on the remote; the reviewer session must fetch/check out that
+  branch (or detach at `e48c6f6`) and re-run. Mail rule confirmed present
+  (`reviewer-prompt.md` lines 15–22; status email sent id
+  `1a29333525da7944`). Tracker stays `GATES GREEN — Step 8 review pending`;
+  P04 is **not** DONE. Re-review requested on range `49c43b0..e48c6f6`
+  (+ this docs-only verdict commit).
