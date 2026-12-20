@@ -4511,3 +4511,117 @@ re-staged (never committed).
 - **Execution:** `gh pr merge 36 --merge` on the owner's instruction —
   no self-approval (the owner is the approver here); PR #4 remains
   untouched; no other PRs open.
+
+## P04 — Work, Power & Energy (Phys-D) — execution record (2026-12-20, owner order "Start p04" — full Steps 1→8 cycle)
+
+### Step 0 — survey and inventory
+
+- **Unit** `_data/units/P04.json` (official code `Phys-D`, 13 `pyqIds`); syllabus
+  `docs/01-PRODUCT-AND-EXAM-SPEC.md:142`; F01 `W=∫F·dr=ΔK`, `K=p²/2m`; F02
+  `Fx=−dU/dx`, spring `½kx²`, `P=F·v`; F03 loop string `√(gR)`/`√(5gR)`, rod
+  `√(4gR)`, `e=(v2−v1)/(u1−u2)`, `hₙ=e²ⁿh₀`. Study anchors: momentum +50% ⇒ KE
+  +125%; `h₀=16, e=0.5`, 2nd bounce `=1 m`.
+- **Combined P04 pool 129** (repo 13 + JELET2026 1 + legacy 8 + WBJEE 15 +
+  JEE 92). Inventory frozen at **31 new templates (27 Tier-1 PYQ-backed + 4
+  Tier-2 canonical) + 4 legacy = 35 templates × 4 = 140 Qs**.
+- **Tier-3 exclusions (recorded):** electrostatics potential-gradient forms
+  (WBJEE solved 144/119; repo `2023q050`, `2024q057/061/065` `U(x)` figure
+  items) — outside Phys-D `F(x)/U(x)` mechanics scope and figure-dependent;
+  rolling-disc energy (repo `2025q054`) — figure-dependent, already covered by
+  P03 `rolling_energy`; disc-rotation figure item (repo `2022q048`) —
+  figure-dependent; internally inconsistent corpus items JEE P04-011 /
+  P04-018 (stated data contradicts the corpus solution) — not templated;
+  WBJEE 2025Q30 corpus key for total bounce distance is **wrong** — the correct
+  formula `h(1+e²)/(1−e²)` was authored instead.
+
+### Steps 1–4 — authoring, registry, SPECs, rebuild
+
+- **Step 1** — `scripts/generators/units/P04.py` (~1,379 lines): helpers
+  `p04_values` (dedup + fallback pad) and `p04_cos_deg`; the **4 legacy**
+  classes (`wpe_work`, `wpe_kinetic`, `wpe_power`, `wpe_potential`) untouched
+  (retained seed traces work `[29000,29101,29200,29300]`, kinetic
+  `[30000,30100,30201,30300]`, power `[31000,31100,31200,31300]`, potential
+  `[32000,32100,32200,32300]`), and **31 new** classes appended (all
+  designed `g=10`, plain numeric Category-I options via
+  `build_options(rng, values, [0])`):
+  `work_energy_x_of_t` (ΔK from `x(t)=αt²+βt`), `sand_penetration_force`
+  (`mg(h+d)/d`), `v_of_x_work` (`½m(ax_f²)²`), `zero_work_coefficient`
+  (solve `b=−(Fx·dx+Fz·dz)/dy`), `vector_force_work` (`F·Δr`),
+  `time_force_power` (`Fx=at, Fy=bt²`, `P=F·v` at `T`), `poly_force_work`
+  (`∫₀ᴸ(α+βx²)dx`), `linear_force_rest_distance` (`2A/B`),
+  `friction_work_distance` (`μmg·s`), `angled_force_work` (`Fd·cosθ`,
+  θ∈{60°,120°}), `incline_friction_work` (`μmg·cos60°·s`),
+  `spring_potential_energy` (`½kx²`), `spring_release_speed` (`x√(k/m)`,
+  curated pairs), `spring_constant_force_max` (`2F/k`),
+  `potential_gradient_force` (`−(2ax₀+b)`), `bounce_height_after_n`
+  (`h₀e²ⁿ`), `bounce_total_distance` (`h(1+e²)/(1−e²)`, corrected key),
+  `groove_restitution_interval` (`t/e`), `pendulum_max_ke`
+  (`mgl(1−cosθ)`), `ke_pe_ratio_height` (`S/(r+1)`), `fall_speed_height`
+  (`√(20(S−h))`, curated drops), `bullet_penetration_extra` (`4s/5`),
+  `chain_table_work` (`m_h·gL/2`), `drag_work_drop` (`½mv²−mgH`),
+  `drilling_power_heating` (`ηPt/(100Ms)`), `constant_power_speed`
+  (`√(2Pt/m)`), `conservative_work_potential_diff` (`Ui−Uf`),
+  `momentum_ke_value` (`p²/2m`), `ke_gain_percent` (`((1+q/100)²−1)·100`),
+  `equal_momentum_ke_ratio` (`m₂/m₁`), `vertical_loop_bottom_speed`
+  (`√(5gR)=√(50R)`, perfect-square radii).
+- **Step 2** — `scripts/generators/registry.py`: 31 imports + **31 entries**
+  appended at the end of the P04 block (35 total, alphabetical order, 0
+  duplicates; no name collisions with existing templates).
+  `bank_builder.py`: `LEGACY_ID_SLOTS["P04"] = {wpe_work, wpe_kinetic,
+  wpe_power, wpe_potential}`, `EXACT_FOUR_UNITS` += `P04`, `PER_TEMPLATE_TPL
+  = 4` for all 35 templates.
+- **Step 3** — `scripts/generators/verify_bank.py`: **31 SPECs** inserted
+  before `# P05` — every `compute` independently re-derives the keyed option
+  from the stem's printed parameters (multi-seed sweep: 8-ok threshold,
+  seeds 84000+, 0 regex/float/match errors, ≥4 distinct stems per template).
+- **Step 4 rebuild** — `_data/practice-sets/unlimited-P04.json` +
+  `_data/solutions/practice-unlimited-P04.solutions.json`: **140 questions
+  (35 × 4)**, `qNumber` 1..140, ids retain legacy slots (tail `q162–q164`),
+  `maxTwelfths 1680`. Manifest P04 entry: `questionCount 40→140`,
+  `maxTwelfths 480→1680`. After every build the 8 foreign newline-only
+  files (M06/M07/M09/P01 banks+solutions) are restored via `git checkout --`
+  and the manifest trailing newline re-appended — final worktree = exactly
+  the 9 P04-scope files + untracked test.
+- **Pre-gate build fixes (recorded):** (1) negative-factor presentation in
+  solution bodies (`(…)` parenthesised after `\cdot`/`+`) in
+  `zero_work_coefficient`/`potential_gradient_force` steps;
+  (2) `\cdots` in `bounce_total_distance` conceptSummary trips verify_bank's
+  `\cdot<letter>` broken-macro scan — replaced with `\ldots`;
+  (3) `drilling_power_heating` infinite redraw loop (time pool never
+  divisible for some `(P,M,s,η)`) — replaced with a gcd-multiple time
+  choice guaranteeing an integral ΔT; (4) `constant_power_speed` duplicate
+  distractor (`√(2Pt/(2m))` = the key) replaced with `ans/2`.
+
+### Step 5 — gate suite
+
+| Gate | Result |
+|---|---|
+| `verify_bank.py --all` | **PASS** — 42 files, 3,376 questions, **0 failures** |
+| `render_check.mjs` | **PASS** — 42 files, 3,376 questions, 0 errors |
+| `calibration_report.py` REGEN + `--check` | **PASS** — report rewritten for P04 then `[ok] … in sync` (matrix_total=9,356, repo=400, unlimited=3,376, after_repo=3,776, after_full=12,732, scarce_units=6, all_ge_40=True, generator_capacity_total=17,203) |
+| `verify_corpus.py` | **PASS** — 400/400 questions, 109 figures, 42 units |
+| `verify_solutions_sympy.py` | **PASS** — 400/400 solutions (pre-existing ⚠️ interpretation warning lines, all paper-item notes) |
+| `check_tokens_and_links.mjs` | **PASS** — 629 files (622 tracked + 7 staged gitignored `google_drive/` corpora), **0 findings** |
+| `bump_version.mjs --check` | **PASS** — in sync `2026-11-29-57943ab` (SW `jelet-v3-sw-35`) |
+| `check_practice_matrix.mjs` | **SKIPPED** — no `puppeteer-core` (precedent P01–P03, acknowledged) |
+| `node --test tests/*.test.mjs` | **PASS** — **271/271** tests, 0 fail, exit 0 |
+| `test_p04_exactfour.py` | **PASS** — 10/10 (exact-four counts + id order incl. retained/tail slots, retained-legacy SHA256 pinned ×16 + seed traces, deterministic rebuild equals bank+solutions, SPEC re-derivation of all 124 new questions, option parse/uniqueness/no floats, stem LaTeX sanity, multiseed stress ≥12 gens/template with ≥4 distinct stems, solution-text leak scan with P04 allow-set `{a,m,r,s,t,v}`, tier tags 27/4 with exam years, tampered-stem rejection ×3) |
+
+`tests/phase17-qa-harness.test.mjs` totals updated `3276 → 3376`
+(lines 62, 75; allowed by reviewer-prompt criterion 10).
+
+### The 4 rule
+
+Every existing and new template yields **exactly 4 questions**: 4 legacy +
+31 new = 35 templates × 4 = **140** (bank was 40). Pool exhaustion below
+four: none — every template's multi-seed stress produced ≥12 generations
+with ≥4 distinct stems (verified in `test_p04_exactfour.py`).
+
+### Step 8 — review requested (2026-12-20)
+
+- **Step 8:** reviewer prompt written out in full in chat; tracker P04 row
+  set to `GATES GREEN — Step 8 review pending` (verdict pending — no
+  self-approval, no DONE without the reviewer). Template names in the
+  commit: see the commit message below.
+- **Mail system section included in the prompt** (file part DONE at
+  `006829e`); status email actually sent via the Gmail connector each reply.

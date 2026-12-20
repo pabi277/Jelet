@@ -5240,6 +5240,131 @@ SPECS = {
         "params": {"m": r"\$m=(\d+)", "h": r"\$h=(\d+)"},
         "compute": lambda p: p["m"] * 10 * p["h"],
     },
+    # Phase-20 P04 additions — 31 Work/Power/Energy SPECs
+    "angled_force_work": {
+        "params": {"F": r"\$F=(\d+)", "d": r"\$d=(\d+)", "th": r"\\theta=(\d+)"},
+        "compute": lambda p: p["F"] * p["d"] * sp.cos(sp.pi * p["th"] / 180),
+    },
+    "bounce_height_after_n": {
+        "params": {"h0": r"h_0=(\d+)", "e": r"\$e=(\d+/\d+)", "n": r"\$n=(\d+)"},
+        "compute": lambda p: p["h0"] * p["e"] ** (2 * p["n"]),
+    },
+    "bounce_total_distance": {
+        "params": {"h": r"\$h=(\d+)", "e": r"\$e=(\d+/\d+)"},
+        "compute": lambda p: p["h"] * (1 + p["e"] ** 2) / (1 - p["e"] ** 2),
+    },
+    "bullet_penetration_extra": {
+        "params": {"s": r"\$s=(\d+)"},
+        "compute": lambda p: 4 * p["s"] / 5,
+    },
+    "chain_table_work": {
+        "params": {"mh": r"m_h=(\d+)", "L": r"\$L=(\d+)"},
+        "compute": lambda p: p["mh"] * 10 * p["L"] / 2,
+    },
+    "constant_power_speed": {
+        "params": {"P": r"\$P=(\d+)", "t": r"\$t=(\d+)", "m": r"\$m=(\d+)"},
+        "compute": lambda p: sp.sqrt(2 * p["P"] * p["t"] / p["m"]),
+    },
+    "conservative_work_potential_diff": {
+        "params": {"Ui": r"U_i=(\d+)", "Uf": r"U_f=(\d+)"},
+        "compute": lambda p: p["Ui"] - p["Uf"],
+    },
+    "drag_work_drop": {
+        "params": {"m": r"\$m=(\d+)", "H": r"\$H=(\d+)", "v": r"\$v=(\d+)"},
+        "compute": lambda p: p["m"] * p["v"] ** 2 / 2 - p["m"] * 10 * p["H"],
+    },
+    "drilling_power_heating": {
+        "params": {"P": r"\$P=(\d+)", "t": r"\$t=(\d+)", "M": r"\$M=(\d+)", "s": r"\$s=(\d+)", "eta": r"\\eta=(\d+)"},
+        "compute": lambda p: p["eta"] * p["P"] * p["t"] / (100 * p["M"] * p["s"]),
+    },
+    "equal_momentum_ke_ratio": {
+        "params": {"m1": r"m_1=(\d+)", "m2": r"m_2=(\d+)"},
+        "compute": lambda p: p["m2"] / p["m1"],
+    },
+    "fall_speed_height": {
+        "params": {"S": r"\$S=(\d+)", "h": r"\$h=(\d+)"},
+        "compute": lambda p: sp.sqrt(20 * (p["S"] - p["h"])),
+    },
+    "friction_work_distance": {
+        "params": {"m": r"\$m=(\d+)", "mu": r"\\mu=(\d+/\d+|\d+\.\d+)", "s": r"\$s=(\d+)"},
+        "compute": lambda p: p["mu"] * p["m"] * 10 * p["s"],
+    },
+    "groove_restitution_interval": {
+        "params": {"t": r"\$t=(\d+)", "e": r"\$e=(\d+/\d+)"},
+        "compute": lambda p: p["t"] / p["e"],
+    },
+    "incline_friction_work": {
+        "params": {"m": r"\$m=(\d+)", "s": r"\$s=(\d+)", "th": r"\\theta=(\d+)", "mu": r"\\mu=(\d+/\d+|\d+\.\d+)"},
+        "compute": lambda p: p["mu"] * p["m"] * 10 * sp.cos(sp.pi * p["th"] / 180) * p["s"],
+    },
+    "ke_gain_percent": {
+        "params": {"q": r"\$q=(\d+)"},
+        "compute": lambda p: ((1 + p["q"] / 100) ** 2 - 1) * 100,
+    },
+    "ke_pe_ratio_height": {
+        "params": {"S": r"\$S=(\d+)", "r": r"\$r=(\d+)"},
+        "compute": lambda p: p["S"] / (p["r"] + 1),
+    },
+    "linear_force_rest_distance": {
+        "params": {"A": r"\$A=(\d+)", "B": r"\$B=(\d+)"},
+        "compute": lambda p: 2 * p["A"] / p["B"],
+    },
+    "momentum_ke_value": {
+        "params": {"m": r"\$m=(\d+)", "p": r"\$p=(\d+)"},
+        "compute": lambda p: p["p"] ** 2 / (2 * p["m"]),
+    },
+    "pendulum_max_ke": {
+        "params": {"l": r"\$l=(\d+)", "m": r"\$m=(\d+)", "th": r"\\theta=(\d+)"},
+        "compute": lambda p: p["m"] * 10 * p["l"] * (1 - sp.cos(sp.pi * p["th"] / 180)),
+    },
+    "poly_force_work": {
+        "params": {"al": r"\\alpha=(\d+)", "be": r"\\beta=(\d+)", "L": r"\$L=(\d+)"},
+        "compute": lambda p: p["al"] * p["L"] + p["be"] * p["L"] ** 3 / 3,
+    },
+    "potential_gradient_force": {
+        "params": {"a": r"\$a=(-?\d+)", "b": r"\$b=(-?\d+)", "x0": r"x_0=(\d+)"},
+        "compute": lambda p: -(2 * p["a"] * p["x0"] + p["b"]),
+    },
+    "sand_penetration_force": {
+        "params": {"m": r"\$m=(\d+)", "h": r"\$h=(\d+)", "D": r"\$s=(\d+)"},
+        "compute": lambda p: 10 * p["m"] * (p["h"] + p["D"] / 100) / (p["D"] / 100),
+    },
+    "spring_constant_force_max": {
+        "params": {"k": r"\$k=(\d+)", "F": r"\$F=(\d+)"},
+        "compute": lambda p: 2 * p["F"] / p["k"],
+    },
+    "spring_potential_energy": {
+        "params": {"k": r"\$k=(\d+)", "x": r"\$x=(\d+\.\d+)"},
+        "compute": lambda p: p["k"] * p["x"] ** 2 / 2,
+    },
+    "spring_release_speed": {
+        "params": {"m": r"\$m=(\d+)", "k": r"\$k=(\d+)", "x": r"\$x=(\d+\.\d+)"},
+        "compute": lambda p: p["x"] * sp.sqrt(p["k"] / p["m"]),
+    },
+    "time_force_power": {
+        "params": {"m": r"\$m=(\d+)", "a": r"F_x=(\d+)t", "b": r"F_y=(\d+)t\^2", "T": r"\$T=(\d+)"},
+        "compute": lambda p: p["a"] * p["T"] * (p["a"] * p["T"] ** 2 / (2 * p["m"])) + p["b"] * p["T"] ** 2 * (p["b"] * p["T"] ** 3 / (3 * p["m"])),
+    },
+    "v_of_x_work": {
+        "params": {"m": r"\$m=(\d+)", "coef": r"\$v=(\d+)x\^2", "xf": r"x_f=(\d+)"},
+        "compute": lambda p: p["m"] * (p["coef"] * p["xf"] ** 2) ** 2 / 2,
+    },
+    "vector_force_work": {
+        "params": {"Fx": r"F_x=(-?\d+)", "Fy": r"F_y=(-?\d+)", "x1": r"x_1=(-?\d+)", "y1": r"y_1=(-?\d+)", "x2": r"x_2=(-?\d+)", "y2": r"y_2=(-?\d+)"},
+        "compute": lambda p: p["Fx"] * (p["x2"] - p["x1"]) + p["Fy"] * (p["y2"] - p["y1"]),
+    },
+    "vertical_loop_bottom_speed": {
+        "params": {"R": r"\$R=(\d+\.\d+)"},
+        "compute": lambda p: sp.sqrt(50 * p["R"]),
+    },
+    "work_energy_x_of_t": {
+        "params": {"m": r"\$m=(\d+)", "al": r"\\alpha=(\d+)", "be": r"\\beta=(\d+)", "t1": r"t_1=(\d+)", "t2": r"t_2=(\d+)"},
+        "compute": lambda p: p["m"] * ((2 * p["al"] * p["t2"] + p["be"]) ** 2 - (2 * p["al"] * p["t1"] + p["be"]) ** 2) / 2,
+    },
+    "zero_work_coefficient": {
+        "params": {"Fx": r"F_x=(-?\d+)", "Fz": r"F_z=(-?\d+)", "dx": r"d_x=(-?\d+)", "dy": r"d_y=(-?\d+)", "dz": r"d_z=(-?\d+)"},
+        "compute": lambda p: -(p["Fx"] * p["dx"] + p["Fz"] * p["dz"]) / p["dy"],
+    },
     # P05
     "grav_force": {
         "params": {"GM": r"\$GM=(\d+)", "m": r"\$m=(\d+)", "r": r"\$r=(\d+)"},
