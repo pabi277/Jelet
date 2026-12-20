@@ -4511,3 +4511,14 @@ re-staged (never committed).
 - **Execution:** `gh pr merge 36 --merge` on the owner's instruction —
   no self-approval (the owner is the approver here); PR #4 remains
   untouched; no other PRs open.
+
+#### PR #36 merged — Phase 20 branch → main (2026-12-18)
+
+- Owner sign-off executed: `gh pr merge 36 --merge` → **main =
+  `49c43b0`** ("Merge pull request #36 …"; parents `0d76b66` +
+  `202aaff`). GitHub compare: branch **behind 0** — every branch
+  commit (through `202aaff`, including this record's sign-off entries)
+  is on main.
+- Post-merge bookkeeping note written on the branch after the merge
+  (P01's `13afe35` pattern); PR #4 remains untouched and is the only
+  other open PR.
