@@ -4467,9 +4467,31 @@ google_drive connector (auto-written to `google_drive/`, never committed).
 | `scripts/generators/check_practice_matrix.mjs` | **SKIPPED** — no `puppeteer-core` (precedent) |
 | `node --test tests/*.test.mjs` | **PASS** — **271/271**, 0 fail, exit 0 (46 min) |
 
-Diff scope: 4 stems (q077–q080) + 12 solutions (q077–080, q109–112, q150)
+Diff scope: 4 stems (q077–q080) + 12 solutions (q077–080, q109–112, q149–152)
 + 3 code fixes; P03 and foreign bank files byte-identical after the restore
 ritual (bank totals unchanged: 42 files / 3,276; manifest P02 144/1728
 untouched). Infra: 9th wipe mid-cycle (HEAD → base) — recovered with
 `git fetch` + mixed reset to `9e84b78`, venv recreated, 7 corpora
 re-staged (never committed).
+
+#### P02 Step 8 Round-2 verdict — APPROVE; Step 9 closure (2026-12-18)
+
+- **Round-2 verdict (reviewer, on `9068e42`, base `9e84b78`): APPROVE** —
+  all 5 Round-1 findings verified RESOLVED with no new findings; independent
+  full gate re-run green (exactfour 10/10 · verify_bank 42/3,276/0 ·
+  render 3,276/0 · corpus 400/109/42 · solutions 400/400 · tokens 0
+  findings (622 clean-tree / 628 with staged corpora) · bump in sync ·
+  calibration in sync, capacity 16,462 · node 271/271 exit 0 ·
+  compileall + `git diff --check` clean · matrix SKIPPED · worktree clean).
+  k-consistency of the drop-chain restem proven from the generator
+  (`H = 5(k·Δt)²` computed from k and Δt ⇒ strike at kΔt = (k+1)-th detach);
+  q149–q152 carry the five-state conceptSummary.
+- **Non-blocking enumeration correction:** the remediation entry's diff-scope
+  line listed only nine solution ids — the twelve are q077–q080,
+  q109–q112, and **q149–q152** (the `uniform_motion_concept` siblings of
+  the q150 fix; line corrected above).
+- **Disposition: APPROVED.** Step 8 is complete; **P02 marked DONE**
+  (tracker updated to `DONE (exact-four)`). Awaiting the reviewer's
+  **separate merge sign-off for the remediation commits `3cbd630` +
+  `9068e42`** (PR #35 already stands as merged on owner sign-off; P03's
+  PR #36 sign-off is separate; PR #4 untouched).
