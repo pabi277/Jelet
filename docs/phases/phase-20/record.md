@@ -4495,3 +4495,19 @@ re-staged (never committed).
   **separate merge sign-off for the remediation commits `3cbd630` +
   `9068e42`** (PR #35 already stands as merged on owner sign-off; P03's
   PR #36 sign-off is separate; PR #4 untouched).
+
+#### Owner merge sign-off received — merging branch to main via PR #36 (2026-12-18)
+
+- **Owner instruction (chat): "Merge this branch with main push all
+  contents."** This is the explicit merge sign-off the P02 and P03 Step-9
+  entries were parked on: it authorizes merging `arena/ad6d271b-jelet`
+  (tip `2c95a5f`) into `main` (tip `0d76b66`, which already carries
+  PR #35's sign-off-merged content through `50f2179`).
+- **Scope of this merge (PR #36, base `main`):** everything not yet on
+  main — Phase 20 P03 build + all P03 review/remediation/Step-9 docs,
+  the P02 Round-1 remediation (`3cbd630`) + its docs (`9068e42`) and
+  Step-9 record/tracker (`2c95a5f`). GitHub reports PR #36
+  **MERGEABLE / CLEAN** (15 files, +9,531 / −600 vs main).
+- **Execution:** `gh pr merge 36 --merge` on the owner's instruction —
+  no self-approval (the owner is the approver here); PR #4 remains
+  untouched; no other PRs open.
