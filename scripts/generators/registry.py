@@ -241,7 +241,8 @@ from .units.P04 import (
     P04BulletPenetrationExtra, P04ChainTableWork, P04ConstantPowerSpeed,
     P04ConservativeWorkPotentialDiff, P04DragWorkDrop, P04DrillingPowerHeating,
     P04EqualMomentumKERatio, P04FallSpeedHeight, P04FrictionWorkDistance,
-    P04GrooveRestitutionInterval, P04InclineFrictionWork, P04KEGainPercent,
+    P04GrooveRestitutionInterval, P04InclineFrictionWork, P04InverseForceWork,
+    P04KEGainPercent,
     P04KEPERatioHeight, P04LinearForceRestDistance, P04MomentumKEValue,
     P04PendulumMaxKE, P04PolyForceWork, P04PotentialGradientForce,
     P04SandPenetrationForce, P04SpringConstantForceMax, P04SpringPotentialEnergy,
@@ -940,6 +941,7 @@ REGISTRY = [
     (P04VerticalLoopBottomSpeed, "vertical_loop_bottom_speed"),
     (P04WorkEnergyXOfT, "work_energy_x_of_t"),
     (P04ZeroWorkCoefficient, "zero_work_coefficient"),
+    (P04InverseForceWork, "inverse_force_work"),  # Round-3 remediation (JELET 2022 q047)
     # P05 · Gravitation
     (P05GravForce, "grav_force"),
     (P05GravAccel, "grav_accel"),

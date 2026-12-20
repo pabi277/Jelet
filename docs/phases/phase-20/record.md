@@ -4671,3 +4671,113 @@ with ≥4 distinct stems (verified in `test_p04_exactfour.py`).
   plus the reviewer's own individually-passed gates, or re-run the
   recipe above. Tracker stays `GATES GREEN — Step 8 review pending`;
   P04 is **not** DONE.
+
+#### Step 8 Round-3 verdict — CHANGES REQUIRED + remediation (2026-12-20)
+
+- **Verdict (reviewer, correct-environment session on `7488699`):
+  CHANGES REQUIRED** — 1 MAJOR + 5 MINOR, 0 blockers. The reviewer
+  confirmed the full node suite independently (**271/271, exit 0**, per-file,
+  `JELET_PYTHON` set; phase18 2/2 green), verify_bank/render 3,376/0,
+  exact-four rule, retained-legacy identity (own diff, 0 mismatches),
+  schema, LaTeX scan (1,080 strings clean), originality, and commit
+  discipline. Matrix not run (no puppeteer-core, acknowledged). Tokens
+  622 files here vs 629 recorded — gitignored corpora variance, 0 findings.
+- **Finding 1 (MAJOR) — RESOLVED by authoring:** `jelet-2022-q047`
+  (in `_data/units/P04.json` pyqIds + practiceQuestions; retarding force
+  `F=-k/x`, `k=0.5 J`, 1 kg at 2 m/s, `x:10→100 m`, `ln10=2.3` →
+  `KE=0.85 J`, corpus key D) was unaccounted in Step 0. Remediation:
+  new Tier-1 template **`inverse_force_work`** (textbook PYQ values are
+  one of 12 curated `(m,v,k,ratio)` cases; all draws positive, exact
+  Rational keys, SPEC re-derives `½mv² − k·ln(x2/x1)`), registered
+  append-only, SPEC added, bank rebuilt **140→144 Qs** (36 templates),
+  harness totals `3376→3380`, calibration regenerated (capacity 17,255).
+  Repo pool now fully accounted: 13 = 7 templated
+  (q047→`inverse_force_work`, q067, 2023q044, 2023q066, 2023q067,
+  2024q047, 2025q045) + 6 excluded with recorded reasons.
+- **Finding 2 (MINOR) — duplicate JEE-015 trace:** both
+  `ke_pe_ratio_height` and `fall_speed_height` docstrings now explicitly
+  state the shared single-item backing (JEE Main 2025, P04-JEE-015; the
+  fall-speed docstring defers to the ke/pe docstring as primary trace).
+- **Finding 3 (MINOR) — record inventory:** frozen per-template
+  `template | tier | trace | yield` table appended below.
+- **Finding 4 (MINOR) — dead draw removed:** `P04DrillingPowerHeating`
+  no longer draws `t` before overwriting it with the gcd-multiple
+  assignment (comment retained). Note: removing the draw shifts that
+  template's RNG stream — its four draws regenerated (keys unchanged in
+  kind, SPEC-verified).
+- **Finding 5 (MINOR) — `constant_power_speed` invariant enforced:**
+  parameter selection rewritten as a deterministic perfect-square
+  construction (target speed chosen first; `(P,t,m)` with `2Pt/m=v²`
+  exactly; `assert is_integer`). Its four draws regenerated clean.
+- **Finding 6 (observations) — recorded:** Round-2 question resolved by
+  the Round-3 reviewer's own 271/271 run. `bounce_total_distance` draws
+  are the parameterized pairs `(h,e)` = (18, 1/2), (24, 1/2), (18, 1/3),
+  (24, 1/3) — four distinct pairs, no single verbatim constant pair.
+  Remaining observations accepted as-is (no action).
+
+##### P04 frozen inventory (Step 6 evidence, post-remediation)
+
+| Template | Tier | Trace | Yield |
+|---|---|---|---:|
+| `wpe_work` | legacy | retained seeded draws | 4 |
+| `wpe_kinetic` | legacy | retained seeded draws | 4 |
+| `wpe_power` | legacy | retained seeded draws | 4 |
+| `wpe_potential` | legacy | retained seeded draws | 4 |
+| `angled_force_work` | Tier 1 | PYQ-backed (JEE Main 2025, P04-JEE-019: work done by a | 4 |
+| `bounce_height_after_n` | Tier 1 | PYQ-backed (WBJEE 2025 PC Q30 bounce family, and the P04 | 4 |
+| `bounce_total_distance` | Tier 1 | PYQ-backed (WBJEE 2025 PC Q30: total distance covered by | 4 |
+| `bullet_penetration_extra` | Tier 1 | PYQ-backed (JEE Main 2024, P04-JEE-021: further penetration | 4 |
+| `chain_table_work` | Tier 1 | PYQ-backed (WBJEE 2023 PC Q30: work to pull a hanging | 4 |
+| `constant_power_speed` | Tier 1 | PYQ-backed (JELET 2023 q044: constant power supplied to a | 4 |
+| `conservative_work_potential_diff` | Tier 1 | PYQ-backed (JEE Main 2026, P04-JEE-002, and JEE Main 2025, | 4 |
+| `drag_work_drop` | Tier 1 | PYQ-backed (JEE Main 2026, P04-JEE-008: work done by an | 4 |
+| `drilling_power_heating` | Tier 1 | PYQ-backed (JELET 2024 q047: temperature rise from a | 4 |
+| `equal_momentum_ke_ratio` | Tier 2 | canonical gap-fill (P04 unit scope section 1: at equal | 4 |
+| `fall_speed_height` | Tier 1 | PYQ-backed (JEE Main 2025, P04-JEE-015: speed at a given | 4 |
+| `friction_work_distance` | Tier 1 | PYQ-backed (JEE Main 2024, P04-JEE-022: work against | 4 |
+| `groove_restitution_interval` | Tier 1 | PYQ-backed (JELET legacy 2019 Q83: second impact interval | 4 |
+| `incline_friction_work` | Tier 1 | PYQ-backed (JEE Main 2026, P04-JEE-007: work done by | 4 |
+| `ke_gain_percent` | Tier 2 | canonical gap-fill (P04 unit scope section 1: percentage | 4 |
+| `ke_pe_ratio_height` | Tier 1 | PYQ-backed (JEE Main 2025, P04-JEE-015: height where the | 4 |
+| `linear_force_rest_distance` | Tier 1 | PYQ-backed (JELET 2022 q067: particle from rest under | 4 |
+| `momentum_ke_value` | Tier 2 | canonical gap-fill (P04 unit scope section 1: the | 4 |
+| `pendulum_max_ke` | Tier 1 | PYQ-backed (JELET 2026 Q54: maximum kinetic energy of a | 4 |
+| `poly_force_work` | Tier 1 | PYQ-backed (JEE Main 2025, P04-JEE-010: work of | 4 |
+| `potential_gradient_force` | Tier 1 | PYQ-backed (JELET 2023 q067: force from a quadratic | 4 |
+| `sand_penetration_force` | Tier 1 | PYQ-backed (JEE Main 2026, P04-JEE-003: average resistive | 4 |
+| `spring_constant_force_max` | Tier 1 | PYQ-backed (JELET 2023 q066: constant horizontal force on | 4 |
+| `spring_potential_energy` | Tier 1 | PYQ-backed (WBJEE 2022, WBJEE-SOLVED-093: elastic | 4 |
+| `spring_release_speed` | Tier 1 | PYQ-backed (JEE Main 2026, P04-JEE-020: speed of a | 4 |
+| `time_force_power` | Tier 1 | PYQ-backed (JEE Main 2026, P04-JEE-006, and JEE Main 2025, | 4 |
+| `v_of_x_work` | Tier 1 | PYQ-backed (JEE Main 2026, P04-JEE-004: work from a | 4 |
+| `vector_force_work` | Tier 1 | PYQ-backed (JEE Main 2026, P04-JEE-005, and JELET 2025 | 4 |
+| `vertical_loop_bottom_speed` | Tier 2 | canonical gap-fill (P04 unit scope section 3: minimum | 4 |
+| `work_energy_x_of_t` | Tier 1 | PYQ-backed (JEE Main 2026, P04-JEE-001: work between two | 4 |
+| `zero_work_coefficient` | Tier 1 | PYQ-backed (JEE Main 2025, P04-JEE-009: value of a force | 4 |
+| `inverse_force_work` | Tier 1 | PYQ-backed (JELET 2022 q047: retarding force F = -k/x acting | 4 |
+
+#### Round-3 remediation gate suite (fixed tree)
+
+| Gate | Result |
+|---|---|
+| `scripts/generators/test_p04_exactfour.py` | **PASS** — 10/10 (counts now 36 templates / 144 Qs; tiers 28/4) |
+| `verify_bank.py --all` | **PASS** — 42 files, **3,380**, 0 failures |
+| `scripts/generators/render_check.mjs` | **PASS** — 42 files, **3,380**, 0 errors |
+| `verify_corpus.py` | **PASS** — 400/400, 109 figures, 42 units |
+| `verify_solutions_sympy.py` | **PASS** — 400/400 |
+| `check_tokens_and_links.mjs` | **PASS** — **622** files (corpora not staged in this sandbox), 0 findings |
+| `bump_version.mjs --check` | **PASS** — in sync `2026-11-29-57943ab` / SW `jelet-v3-sw-35` |
+| `calibration_report.py` REGEN + `--check` | **PASS** — rewritten then `[ok] … in sync` (unlimited 3,380; capacity 17,255; all_ge_40=True) |
+| `git diff --check` | **PASS** — clean |
+| `node --test tests/phase17-qa-harness.test.mjs tests/phase18-calibration.test.mjs` | **PASS** — **42/42**, exit 0 (affected-gate rerun; full suite 271/271 confirmed by Round-3 reviewer on the pre-remediation tree and unaffected apart from totals/calibration) |
+| `scripts/generators/check_practice_matrix.mjs` | **SKIPPED** — no `puppeteer-core` (precedent, acknowledged) |
+
+Infra: sandbox wipe at cycle start (HEAD → base `49c43b0`, venv lost) —
+recovered via fetch + mixed reset to `7488699` + venv recreation
+(sympy 1.14.0); worktree verified clean before edits. One authoring
+defect caught pre-commit by the exact-four suite (quadrupled backslashes
+in the new class from the heredoc) — fixed and rebuilt before gates.
+**Focused delta re-review requested** (range `7488699..<this commit>`):
+`inverse_force_work` template/SPEC/registration, q047 accounting,
+MINOR 2–5 fixes, inventory table, regenerated bank/calibration.
+Tracker stays `GATES GREEN — Step 8 re-review pending`; P04 not DONE.

@@ -919,7 +919,8 @@ class P04PendulumMaxKE(BaseGenerator):
 
 class P04KEPERatioHeight(BaseGenerator):
     """Tier 1 — PYQ-backed (JEE Main 2025, P04-JEE-015: height where the
-    kinetic energy is a given multiple of the potential energy)."""
+    kinetic energy is a given multiple of the potential energy; this single
+    PYQ item also backs `fall_speed_height`, whose docstring says so)."""
 
     unit_id = "P04"; subject_id = "PHYS"; template = "ke_pe_ratio_height"
     difficulty = "medium"; tags = ["work-power-energy", "conservation"]
@@ -957,7 +958,8 @@ class P04KEPERatioHeight(BaseGenerator):
 
 class P04FallSpeedHeight(BaseGenerator):
     """Tier 1 — PYQ-backed (JEE Main 2025, P04-JEE-015: speed at a given
-    height in free fall from rest, by energy conservation)."""
+    height in free fall from rest, by energy conservation; same single PYQ
+    item as `ke_pe_ratio_height`, which carries the primary trace)."""
 
     unit_id = "P04"; subject_id = "PHYS"; template = "fall_speed_height"
     difficulty = "easy"; tags = ["work-power-energy", "conservation"]
@@ -1116,7 +1118,6 @@ class P04DrillingPowerHeating(BaseGenerator):
 
     def make(self, rng: SeededRNG):
         P = sp.Integer(rng.choice([500, 1000, 2000]))
-        t = sp.Integer(rng.choice([10, 20, 30]))
         M = sp.Integer(rng.choice([2, 4, 5]))
         s = sp.Integer(rng.choice([100, 250, 500]))
         eta = sp.Integer(rng.choice([50, 75, 80]))
@@ -1163,19 +1164,21 @@ class P04ConstantPowerSpeed(BaseGenerator):
     difficulty = "medium"; tags = ["work-power-energy", "power"]
 
     def make(self, rng: SeededRNG):
-        P = sp.Integer(rng.choice([500, 1000, 2000, 4000]))
-        t = sp.Integer(rng.choice([2, 4, 5, 10]))
-        m = sp.Integer(rng.choice([1, 2, 4]))
-        def _ok():
-            val = 2 * P * t / m
-            r = sp.sqrt(val)
-            return bool(r.is_integer)
-        tries = 0
-        while not _ok() and tries < 20:
-            t = sp.Integer(rng.choice([2, 4, 5, 8, 10, 20]))
-            m = sp.Integer(rng.choice([1, 2, 4, 5, 8]))
-            tries += 1
-        ans = sp.simplify(sp.sqrt(2 * P * t / m))
+        # Deterministic perfect-square construction: pick the target speed
+        # first, then a (P, t, m) triple with 2Pt/m = v^2 exactly, so the
+        # key is always an integer (no best-effort redraw loop).
+        _cands = []
+        for _m in (1, 2, 4, 5, 8):
+            for _v in (4, 6, 8, 10, 12, 15, 20, 25, 30):
+                for _t in (2, 4, 5, 8, 10, 20):
+                    if (_m * _v * _v) % (2 * _t) == 0:
+                        _P = (_m * _v * _v) // (2 * _t)
+                        if 100 <= _P <= 4000:
+                            _cands.append((_P, _t, _m, _v))
+        P_i, t_i, m_i, v_i = rng.choice(_cands)
+        P = sp.Integer(P_i); t = sp.Integer(t_i); m = sp.Integer(m_i)
+        ans = sp.Integer(v_i)
+        assert bool(sp.sqrt(2 * P * t / m).is_integer)
         values = p04_values(ans, [sp.sqrt(P * t / m), P * t / m, ans / 2], positive=True)
         options, correct = build_options(rng, values, [0])
         return {
@@ -1375,5 +1378,64 @@ class P04VerticalLoopBottomSpeed(BaseGenerator):
                                    f"= {latex_expr(ans**2)}$, so $v_{{\\text{{bot}}}}={latex_expr(ans)}\\,\\text{{m/s}}$.")},
                 ],
                 "verification_note": f"sympy: v_bot = sqrt(5*g*R) = {ans}.",
+            },
+        }
+
+
+class P04InverseForceWork(BaseGenerator):
+    """Tier 1 — PYQ-backed (JELET 2022 q047: retarding force F = -k/x acting
+    between x1 and x2 on a moving block; kinetic energy at x2 from the
+    work-energy theorem with ln(x2/x1) supplied)."""
+
+    unit_id = "P04"; subject_id = "PHYS"; template = "inverse_force_work"
+    difficulty = "medium"; tags = ["work-power-energy", "work-energy-theorem", "variable-force"]
+
+    def make(self, rng: SeededRNG):
+        m_i, v_i, k, ratio = rng.choice([
+            (1, 2, sp.Rational(1, 2), 10), (2, 3, sp.Integer(1), 10),
+            (1, 4, sp.Integer(2), 10), (2, 2, sp.Rational(1, 2), 100),
+            (4, 3, sp.Integer(1), 100), (1, 5, sp.Integer(1), 10),
+            (2, 4, sp.Integer(2), 100), (4, 2, sp.Rational(1, 2), 10),
+            (1, 3, sp.Rational(1, 2), 100), (2, 5, sp.Integer(2), 10),
+            (4, 4, sp.Integer(1), 10), (1, 6, sp.Integer(2), 100),
+        ])
+        m = sp.Integer(m_i); v = sp.Integer(v_i); k = sp.Rational(k)
+        x1 = sp.Integer(rng.choice([5, 10, 20, 25, 50]))
+        x2 = x1 * ratio
+        ln_val = sp.Rational(23, 10) if ratio == 10 else sp.Rational(46, 10)
+        ke1 = sp.simplify(m * v ** 2 / 2)
+        work = sp.simplify(-k * ln_val)
+        ans = sp.simplify(ke1 + work)
+        assert ans > 0
+        values = p04_values(ans, [ke1, ke1 - work, ke1 + k], positive=True)
+        options, correct = build_options(rng, values, [0])
+        k_str = "0.5" if k == sp.Rational(1, 2) else str(int(k))
+        ln_str = "2.3" if ratio == 10 else "4.6"
+        return {
+            "stem": (
+                f"A block of mass $m={m}\\,\\text{{kg}}$ moves on a smooth horizontal "
+                f"surface with speed $v={v}\\,\\text{{m/s}}$ at $x_1={x1}\\,\\text{{m}}$. "
+                f"A retarding force $F_r=-k/x$ acts on the block between $x_1$ and "
+                f"$x_2={x2}\\,\\text{{m}}$, where $k={k_str}\\,\\text{{J}}$. Given "
+                f"$\\ln(x_2/x_1)={ln_str}$, the kinetic energy of the block at $x_2$ is"
+            ),
+            "options": options,
+            "correct_letters": correct,
+            "solution": {
+                "conceptSummary": ("By the work-energy theorem the change in kinetic energy "
+                                   "equals the work of the retarding force: "
+                                   "$W=\\int_{x_1}^{x_2}(-k/x)\\,dx=-k\\ln(x_2/x_1)$."),
+                "steps": [
+                    {"stepNumber": 1, "title": "Initial kinetic energy",
+                     "bodyLatex": (f"$KE_1 = \\dfrac{{1}}{{2}}mv^2 = \\dfrac{{1}}{{2}}\\cdot{m}\\cdot{v}^2 "
+                                   f"= {latex_expr(ke1)}\\,\\text{{J}}$.")},
+                    {"stepNumber": 2, "title": "Work of the retarding force",
+                     "bodyLatex": (f"$W = -{k_str}\\cdot\\ln\\dfrac{{{x2}}}{{{x1}}} "
+                                   f"= -{k_str}\\times{ln_str} = {latex_expr(work)}\\,\\text{{J}}$.")},
+                    {"stepNumber": 3, "title": "Final kinetic energy",
+                     "bodyLatex": (f"$KE_2 = KE_1 + W = {latex_expr(ke1)}+({latex_expr(work)}) "
+                                   f"= {latex_expr(ans)}\\,\\text{{J}}$.")},
+                ],
+                "verification_note": f"sympy: KE2 = m*v^2/2 - k*ln(x2/x1) = {ans}.",
             },
         }

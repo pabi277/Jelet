@@ -335,7 +335,7 @@ PER_TEMPLATE_TPL = {
     "angled_force_work": 4, "bounce_height_after_n": 4, "bounce_total_distance": 4, "bullet_penetration_extra": 4,
     "chain_table_work": 4, "constant_power_speed": 4, "conservative_work_potential_diff": 4, "drag_work_drop": 4,
     "drilling_power_heating": 4, "equal_momentum_ke_ratio": 4, "fall_speed_height": 4, "friction_work_distance": 4,
-    "groove_restitution_interval": 4, "incline_friction_work": 4, "ke_gain_percent": 4, "ke_pe_ratio_height": 4,
+    "groove_restitution_interval": 4, "incline_friction_work": 4, "inverse_force_work": 4, "ke_gain_percent": 4, "ke_pe_ratio_height": 4,
     "linear_force_rest_distance": 4, "momentum_ke_value": 4, "pendulum_max_ke": 4, "poly_force_work": 4,
     "potential_gradient_force": 4, "sand_penetration_force": 4, "spring_constant_force_max": 4, "spring_potential_energy": 4,
     "spring_release_speed": 4, "time_force_power": 4, "v_of_x_work": 4, "vector_force_work": 4,

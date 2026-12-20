@@ -5365,6 +5365,10 @@ SPECS = {
         "params": {"Fx": r"F_x=(-?\d+)", "Fz": r"F_z=(-?\d+)", "dx": r"d_x=(-?\d+)", "dy": r"d_y=(-?\d+)", "dz": r"d_z=(-?\d+)"},
         "compute": lambda p: -(p["Fx"] * p["dx"] + p["Fz"] * p["dz"]) / p["dy"],
     },
+    "inverse_force_work": {
+        "params": {"m": r"\$m=(\d+)", "v": r"\$v=(\d+)", "k": r"\$k=([0-9]+(?:\.[0-9]+)?)", "x1": r"x_1=(\d+)", "x2": r"x_2=(\d+)", "L": r"\\ln\(x_2/x_1\)=([0-9]+(?:\.[0-9]+)?)"},
+        "compute": lambda p: p["m"] * p["v"] ** 2 / 2 - sp.Rational(str(p["k"])) * sp.Rational(str(p["L"])),
+    },
     # P05
     "grav_force": {
         "params": {"GM": r"\$GM=(\d+)", "m": r"\$m=(\d+)", "r": r"\$r=(\d+)"},

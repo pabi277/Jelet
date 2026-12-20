@@ -9,10 +9,10 @@
   "unitIds": [
     "P04"
   ],
-  "questionCount": 140,
-  "maxTwelfths": 1680,
-  "recommendedMinutes": 280,
-  "authoringNote": "Procedurally generated, 100% originally authored, SymPy-verified (140 questions).",
+  "questionCount": 144,
+  "maxTwelfths": 1728,
+  "recommendedMinutes": 288,
+  "authoringNote": "Procedurally generated, 100% originally authored, SymPy-verified (144 questions).",
   "questions": [
     {
       "id": "unlim-P04-q001",
@@ -1719,27 +1719,27 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "A machine of constant power $P=2000\\,\\text{W}$ drives a body of mass $m=4\\,\\text{kg}$ starting from rest. After $t=10\\,\\text{s}$ of motion, the speed of the body is",
+      "stemLatex": "A machine of constant power $P=360\\,\\text{W}$ drives a body of mass $m=4\\,\\text{kg}$ starting from rest. After $t=5\\,\\text{s}$ of motion, the speed of the body is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$100$",
+          "latex": "$30$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$50 \\cdot \\sqrt{2}$",
+          "latex": "$15 \\cdot \\sqrt{2}$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$5000$",
+          "latex": "$450$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$50$",
+          "latex": "$15$",
           "figure": null
         }
       ],
@@ -1766,34 +1766,34 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "A machine of constant power $P=4000\\,\\text{W}$ drives a body of mass $m=2\\,\\text{kg}$ starting from rest. After $t=10\\,\\text{s}$ of motion, the speed of the body is",
+      "stemLatex": "A machine of constant power $P=500\\,\\text{W}$ drives a body of mass $m=5\\,\\text{kg}$ starting from rest. After $t=2\\,\\text{s}$ of motion, the speed of the body is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$100$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$100 \\cdot \\sqrt{2}$",
-          "figure": null
-        },
-        {
-          "id": "C",
           "latex": "$200$",
           "figure": null
         },
         {
+          "id": "B",
+          "latex": "$10 \\cdot \\sqrt{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
           "id": "D",
-          "latex": "$20000$",
+          "latex": "$20$",
           "figure": null
         }
       ],
       "key": {
         "status": "active",
         "correct": [
-          "C"
+          "D"
         ],
         "keyTier": "sympy-verified-original",
         "sourceRef": "Unlimited generator constant_power_speed (seed=38100)"
@@ -1813,34 +1813,34 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "A machine of constant power $P=2000\\,\\text{W}$ drives a body of mass $m=2\\,\\text{kg}$ starting from rest. After $t=5\\,\\text{s}$ of motion, the speed of the body is",
+      "stemLatex": "A machine of constant power $P=225\\,\\text{W}$ drives a body of mass $m=5\\,\\text{kg}$ starting from rest. After $t=10\\,\\text{s}$ of motion, the speed of the body is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$100$",
+          "latex": "$15 \\cdot \\sqrt{2}$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$50 \\cdot \\sqrt{2}$",
+          "latex": "$15$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$5000$",
+          "latex": "$30$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$50$",
+          "latex": "$450$",
           "figure": null
         }
       ],
       "key": {
         "status": "active",
         "correct": [
-          "A"
+          "C"
         ],
         "keyTier": "sympy-verified-original",
         "sourceRef": "Unlimited generator constant_power_speed (seed=38200)"
@@ -1860,34 +1860,34 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "A machine of constant power $P=1000\\,\\text{W}$ drives a body of mass $m=5\\,\\text{kg}$ starting from rest. After $t=4\\,\\text{s}$ of motion, the speed of the body is",
+      "stemLatex": "A machine of constant power $P=625\\,\\text{W}$ drives a body of mass $m=4\\,\\text{kg}$ starting from rest. After $t=2\\,\\text{s}$ of motion, the speed of the body is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$20 \\cdot \\sqrt{2}$",
+          "latex": "$\\frac{25}{2}$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$800$",
+          "latex": "$25$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$40$",
+          "latex": "$\\frac{625}{2}$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$20$",
+          "latex": "$\\frac{25 \\cdot \\sqrt{2}}{2}$",
           "figure": null
         }
       ],
       "key": {
         "status": "active",
         "correct": [
-          "C"
+          "B"
         ],
         "keyTier": "sympy-verified-original",
         "sourceRef": "Unlimited generator constant_power_speed (seed=38300)"
@@ -2287,7 +2287,7 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "A drilling machine of power $P=1000\\,\\text{W}$ works for $t=10\\,\\text{s}$ on a block of mass $M=5\\,\\text{kg}$ with specific heat $s=250$ in SI units. The machine delivers a fraction $\\eta=75\\%$ of its power to heating the block. The rise in temperature of the block is",
+      "stemLatex": "A drilling machine of power $P=1000\\,\\text{W}$ works for $t=16\\,\\text{s}$ on a block of mass $M=4\\,\\text{kg}$ with specific heat $s=500$ in SI units. The machine delivers a fraction $\\eta=75\\%$ of its power to heating the block. The rise in temperature of the block is",
       "stemFigure": null,
       "options": [
         {
@@ -2297,12 +2297,12 @@
         },
         {
           "id": "B",
-          "latex": "$600$",
+          "latex": "$8$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$8$",
+          "latex": "$600$",
           "figure": null
         },
         {
@@ -2334,27 +2334,27 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "A drilling machine of power $P=1000\\,\\text{W}$ works for $t=10\\,\\text{s}$ on a block of mass $M=2\\,\\text{kg}$ with specific heat $s=500$ in SI units. The machine delivers a fraction $\\eta=80\\%$ of its power to heating the block. The rise in temperature of the block is",
+      "stemLatex": "A drilling machine of power $P=1000\\,\\text{W}$ works for $t=2\\,\\text{s}$ on a block of mass $M=4\\,\\text{kg}$ with specific heat $s=100$ in SI units. The machine delivers a fraction $\\eta=80\\%$ of its power to heating the block. The rise in temperature of the block is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$4$",
+          "latex": "$2$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$8$",
+          "latex": "$4$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$800$",
+          "latex": "$400$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$10$",
+          "latex": "$5$",
           "figure": null
         }
       ],
@@ -2381,34 +2381,34 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "A drilling machine of power $P=1000\\,\\text{W}$ works for $t=8\\,\\text{s}$ on a block of mass $M=4\\,\\text{kg}$ with specific heat $s=500$ in SI units. The machine delivers a fraction $\\eta=50\\%$ of its power to heating the block. The rise in temperature of the block is",
+      "stemLatex": "A drilling machine of power $P=1000\\,\\text{W}$ works for $t=5\\,\\text{s}$ on a block of mass $M=2\\,\\text{kg}$ with specific heat $s=250$ in SI units. The machine delivers a fraction $\\eta=80\\%$ of its power to heating the block. The rise in temperature of the block is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$4$",
+          "latex": "$10$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$1$",
+          "latex": "$8$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$200$",
+          "latex": "$800$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$2$",
+          "latex": "$4$",
           "figure": null
         }
       ],
       "key": {
         "status": "active",
         "correct": [
-          "D"
+          "B"
         ],
         "keyTier": "sympy-verified-original",
         "sourceRef": "Unlimited generator drilling_power_heating (seed=41200)"
@@ -2428,27 +2428,27 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "A drilling machine of power $P=500\\,\\text{W}$ works for $t=5\\,\\text{s}$ on a block of mass $M=4\\,\\text{kg}$ with specific heat $s=250$ in SI units. The machine delivers a fraction $\\eta=80\\%$ of its power to heating the block. The rise in temperature of the block is",
+      "stemLatex": "A drilling machine of power $P=500\\,\\text{W}$ works for $t=10\\,\\text{s}$ on a block of mass $M=5\\,\\text{kg}$ with specific heat $s=250$ in SI units. The machine delivers a fraction $\\eta=75\\%$ of its power to heating the block. The rise in temperature of the block is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$\\frac{5}{2}$",
+          "latex": "$4$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$2$",
+          "latex": "$3$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$1$",
+          "latex": "$\\frac{3}{2}$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$200$",
+          "latex": "$300$",
           "figure": null
         }
       ],
@@ -6636,6 +6636,198 @@
       "tags": [
         "work-power-energy",
         "dot-product"
+      ]
+    },
+    {
+      "id": "unlim-P04-q165",
+      "qNumber": 141,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A block of mass $m=1\\,\\text{kg}$ moves on a smooth horizontal surface with speed $v=5\\,\\text{m/s}$ at $x_1=10\\,\\text{m}$. A retarding force $F_r=-k/x$ acts on the block between $x_1$ and $x_2=100\\,\\text{m}$, where $k=1\\,\\text{J}$. Given $\\ln(x_2/x_1)=2.3$, the kinetic energy of the block at $x_2$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{74}{5}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{27}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{25}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{51}{5}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator inverse_force_work (seed=64000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "work-power-energy",
+        "work-energy-theorem",
+        "variable-force"
+      ]
+    },
+    {
+      "id": "unlim-P04-q166",
+      "qNumber": 142,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A block of mass $m=2\\,\\text{kg}$ moves on a smooth horizontal surface with speed $v=3\\,\\text{m/s}$ at $x_1=50\\,\\text{m}$. A retarding force $F_r=-k/x$ acts on the block between $x_1$ and $x_2=500\\,\\text{m}$, where $k=1\\,\\text{J}$. Given $\\ln(x_2/x_1)=2.3$, the kinetic energy of the block at $x_2$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{67}{10}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$9$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{113}{10}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator inverse_force_work (seed=64100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "work-power-energy",
+        "work-energy-theorem",
+        "variable-force"
+      ]
+    },
+    {
+      "id": "unlim-P04-q167",
+      "qNumber": 143,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A block of mass $m=1\\,\\text{kg}$ moves on a smooth horizontal surface with speed $v=3\\,\\text{m/s}$ at $x_1=5\\,\\text{m}$. A retarding force $F_r=-k/x$ acts on the block between $x_1$ and $x_2=500\\,\\text{m}$, where $k=0.5\\,\\text{J}$. Given $\\ln(x_2/x_1)=4.6$, the kinetic energy of the block at $x_2$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{9}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{34}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{11}{5}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator inverse_force_work (seed=64200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "work-power-energy",
+        "work-energy-theorem",
+        "variable-force"
+      ]
+    },
+    {
+      "id": "unlim-P04-q168",
+      "qNumber": 144,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A block of mass $m=1\\,\\text{kg}$ moves on a smooth horizontal surface with speed $v=4\\,\\text{m/s}$ at $x_1=5\\,\\text{m}$. A retarding force $F_r=-k/x$ acts on the block between $x_1$ and $x_2=50\\,\\text{m}$, where $k=2\\,\\text{J}$. Given $\\ln(x_2/x_1)=2.3$, the kinetic energy of the block at $x_2$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{63}{5}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{17}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$8$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator inverse_force_work (seed=64300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "work-power-energy",
+        "work-energy-theorem",
+        "variable-force"
       ]
     }
   ]

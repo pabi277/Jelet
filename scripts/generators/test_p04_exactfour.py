@@ -2,8 +2,8 @@
 
 Run: python scripts/generators/test_p04_exactfour.py
 
-The 4 legacy templates and 31 new Work/Power/Energy templates each emit
-exactly four questions (35 * 4 = 140). The first four legacy draws retain
+The 4 legacy templates and 32 new Work/Power/Energy templates each emit
+exactly four questions (36 * 4 = 144). The first four legacy draws retain
 their shipped IDs and payloads; retired legacy slots are never reused.
 Every new template's answer is re-derived from its own printed stem
 through the SPEC, never from the generator's private parameters. All 31
@@ -108,22 +108,22 @@ class P04ExactFourRegression(unittest.TestCase):
         self.assertEqual(LEGACY_ID_SLOTS.get("P04"), set(LEGACY_P04))
         entries = unit_classes("P04")
         self.assertEqual([tpl for _, tpl in entries[:4]], LEGACY_P04)
-        self.assertEqual(len(entries), 35)
-        self.assertEqual(len({tpl for _, tpl in entries}), 35)
+        self.assertEqual(len(entries), 36)
+        self.assertEqual(len({tpl for _, tpl in entries}), 36)
         counts = Counter(_tpl_of(q) for q in self.bank["questions"])
-        self.assertEqual(len(counts), 35)
+        self.assertEqual(len(counts), 36)
         self.assertEqual(set(counts.values()), {4}, dict(counts))
         self.assertEqual(dict(counts), {tpl: 4 for _, tpl in entries})
         ids = [q["id"] for q in self.bank["questions"]]
         retained = [f"unlim-P04-q{i:03d}"
                     for i in (1, 2, 3, 4, 11, 12, 13, 14, 21, 22, 23, 24, 31, 32, 33, 34)]
-        expected_ids = retained + [f"unlim-P04-q{i:03d}" for i in range(41, 165)]
+        expected_ids = retained + [f"unlim-P04-q{i:03d}" for i in range(41, 169)]
         self.assertEqual(ids, expected_ids)
         self.assertEqual([q["qNumber"] for q in self.bank["questions"]],
-                         list(range(1, 141)))
+                         list(range(1, 145)))
         self.assertFalse(set(ids) & REMOVED_LEGACY_IDS)
-        self.assertEqual(self.bank["questionCount"], 140)
-        self.assertEqual(self.bank["maxTwelfths"], 1680)
+        self.assertEqual(self.bank["questionCount"], 144)
+        self.assertEqual(self.bank["maxTwelfths"], 1728)
         self.assertEqual(set(self.sols), set(ids))
 
     def test_retained_legacy_draws_byte_identical_and_seed_traces(self):
@@ -248,7 +248,7 @@ class P04ExactFourRegression(unittest.TestCase):
                 t2 += 1
             else:
                 self.fail(f"{tpl} missing tier tag")
-        self.assertEqual((t1, t2), (27, 4))
+        self.assertEqual((t1, t2), (28, 4))
 
     def test_verify_bank_rejects_tampered_stems(self):
         first = {}
