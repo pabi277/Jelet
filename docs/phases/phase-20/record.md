@@ -4781,3 +4781,31 @@ in the new class from the heredoc) — fixed and rebuilt before gates.
 `inverse_force_work` template/SPEC/registration, q047 accounting,
 MINOR 2–5 fixes, inventory table, regenerated bank/calibration.
 Tracker stays `GATES GREEN — Step 8 re-review pending`; P04 not DONE.
+
+#### Step 8 delta re-review verdict — APPROVE; Step 9 closure (2026-12-20)
+
+- **Delta re-review verdict (reviewer, range `7488699..cc3e07c`, correct
+  environment, extracted-tree read-only review): APPROVE** — no blocking
+  findings. Round-3 MAJOR properly remediated by authoring
+  `inverse_force_work` (all 12 curated cases key-checked; q165–q168
+  re-derived A/D/D/B; distractors unique; SPEC independent); repo pool
+  now accounts 13 = 7 templated + 6 excluded with recorded reasons.
+  MINOR 2–5 verified fixed (shared JEE-015 backing stated; 36-row
+  inventory parses 28 Tier-1 / 4 Tier-2 / 4 legacy, all yields 4;
+  drilling gcd-multiple `t` with regenerated q073–q076 re-derived;
+  constant-power perfect-square construction with q061–q064
+  re-derived). Bank integrity verified: 144 Qs, ids/qNumbers exact,
+  retained content byte-identical except the 8 expected RNG-shift draws
+  (q061–q064, q073–q076) + 4 additions; calibration P04 capacity
+  independently recomputed (869). Independent gate re-run green:
+  verify_bank 42/3,380/0 · render 3,380/0 · phase17 40/40 + phase18 2/2 ·
+  exactfour 10/10 · corpus 400/400 · solutions 400/400 · tokens 0
+  findings · bump in sync · matrix SKIPPED (no puppeteer-core,
+  acknowledged). Non-blocking observations noted (verdict-line
+  MINOR/observation labelling cosmetic; tokens file-count variance from
+  gitignored corpora; calibration regen wall-time expected).
+- **Disposition: APPROVED.** Step 8 is complete; **P04 marked DONE
+  (exact-four)** — 32 new templates (28 Tier-1 + 4 Tier-2), bank
+  40→144 Qs, unlimited total 3,380. No merge without owner sign-off.
+  Infra: sandbox wipe at closure start (HEAD → base) — recovered via
+  fetch + mixed reset to `cc3e07c`; worktree clean, docs-only closure.
