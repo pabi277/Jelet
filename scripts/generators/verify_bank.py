@@ -5061,6 +5061,168 @@ SPECS = {
         "params": {"mu": r"\\mu=([\d.]+)", "m": r"\$m=(\d+)"},
         "compute": lambda p: p["mu"] * p["m"] * 10,
     },
+    # P03 additions — Phase-20 procedural templates (30)
+    "force_time_integration": {
+        "params": {"m": r"\$m=(\d+)", "F0": r"F\(t\)=(\d+)\+",
+                   "c": r"F\(t\)=\d+\+(\d+)t", "T": r"at \$t=(\d+)"},
+        "compute": lambda p: (p["F0"] * p["T"] + p["c"] * p["T"] ** 2 / 2) / p["m"],
+    },
+    "impulse_momentum_change": {
+        "params": {"F": r"\$F=(\d+)", "m": r"\$m=(\d+)", "t": r"for \$t=(\d+)"},
+        "compute": lambda p: p["F"] * p["t"] / p["m"],
+    },
+    "tension_string_limit": {
+        "params": {"S": r"T_\{max\}=(\d+)", "a": r"\$a=(\d+)"},
+        "compute": lambda p: p["S"] / (10 + p["a"]),
+    },
+    "pulley_atwood": {
+        "params": {"m1": r"m_1=(\d+)", "m2": r"m_2=(\d+)"},
+        "compute": lambda p: 2 * p["m1"] * p["m2"] * 10 / (p["m1"] + p["m2"]),
+    },
+    "table_pulley_hanging_mass": {
+        "params": {"m1": r"m_1=(\d+)", "m2": r"m_2=(\d+)"},
+        "compute": lambda p: p["m2"] * 10 / (p["m1"] + p["m2"]),
+    },
+    "friction_vertical_plate": {
+        "params": {"a": r"\$a=(\d+)"},
+        "compute": lambda p: sp.Rational(10, p["a"]),
+    },
+    "friction_pole_slide": {
+        "params": {"m": r"\$m=(\d+)", "F": r"\$F=(\d+)",
+                   "mu": r"\\mu=(\d+)"},
+        "compute": lambda p: 10 - p["mu"] * p["F"] / p["m"],
+    },
+    "friction_angle_plane": {
+        "params": {"W": r"\$W=(\d+)", "th": r"\\theta=(\d+)"},
+        "compute": lambda p: p["W"] * sp.tan(sp.pi * p["th"] / 180),
+    },
+    "spring_force_amplitude": {
+        "params": {"k": r"\$k=(\d+)", "F": r"\$F=(\d+)"},
+        "compute": lambda p: p["F"] / p["k"],
+    },
+    "pseudo_force_utube": {
+        "params": {"d": r"\$d=(\d+)", "a": r"\$a=(\d+)"},
+        "compute": lambda p: p["d"] * p["a"] / 10,
+    },
+    "collision_1d_elastic": {
+        "params": {"m1": r"m_1=(\d+)", "m2": r"m_2=(\d+)",
+                   "u1": r"u_1=(\d+)"},
+        "compute": lambda p: 2 * p["m1"] * p["u1"] / (p["m1"] + p["m2"]),
+    },
+    "inelastic_embedded": {
+        "params": {"m": r"\$m=(\d+)", "v": r"\$v=(\d+)", "M": r"\$M=(\d+)"},
+        "compute": lambda p: p["m"] * p["v"] / (p["m"] + p["M"]),
+    },
+    "collision_oblique_2d": {
+        "params": {"u": r"\$u=(\d+)", "th": r"\\theta=(\d+)"},
+        "compute": lambda p: p["u"] * sp.cos(sp.pi * p["th"] / 180),
+    },
+    "explosion_momentum": {
+        "params": {"m1": r"m_1=(\d+)", "m2": r"m_2=(\d+)",
+                   "v1": r"v_1=(\d+)"},
+        "compute": lambda p: p["m1"] * p["v1"] / p["m2"],
+    },
+    "cm_velocity_two_particles": {
+        "params": {"m1": r"m_1=(\d+)", "m2": r"m_2=(\d+)",
+                   "v1": r"v_1=(\d+)", "v2": r"v_2=(\d+)"},
+        "compute": lambda p: (p["m1"] * p["v1"] + p["m2"] * p["v2"])
+                             / (p["m1"] + p["m2"]),
+    },
+    "cm_rod_distribution": {
+        "params": {"L": r"\$L=(\d+)", "n": r"\$n=(\d+)"},
+        "compute": lambda p: p["L"] * (p["n"] + 1) / (p["n"] + 2),
+    },
+    "angular_momentum_magnitude": {
+        "params": {"m": r"\$m=(\d+)", "v": r"\$v=(\d+)", "r": r"\$r=(\d+)",
+                   "th": r"\\theta=(\d+)"},
+        "compute": lambda p: p["m"] * p["v"] * p["r"] * sp.sin(sp.pi * p["th"] / 180),
+    },
+    "moment_of_inertia": {
+        "params": {"M": r"\$M=(\d+)", "R": r"\$R=(\d+)",
+                   "shape": r"is a (.+?)\."},
+        "strings": ["shape"],
+        "compute": lambda p: ({
+            "thin circular ring about its central axis": sp.Integer(1),
+            "uniform circular disc about its central axis": sp.Rational(1, 2),
+            "solid sphere about any diameter": sp.Rational(2, 5),
+            "thin hollow sphere about any diameter": sp.Rational(2, 3),
+            "uniform rod about an axis through one end perpendicular to it":
+                sp.Rational(1, 3),
+            "uniform rod about an axis through its centre perpendicular to it":
+                sp.Rational(1, 12),
+        }[p["shape"]]) * p["M"] * p["R"] ** 2,
+    },
+    "net_force_from_motion": {
+        "params": {"m": r"\$m=(\d+)", "p": r"x = (\d+)t\^2",
+                   "q": r"t\^2 \+ (\d+)t"},
+        "compute": lambda p: 2 * p["m"] * p["p"],
+    },
+    "pendulum_energy_max": {
+        "params": {"h": r"\$h=([\d.]+)"},
+        "compute": lambda p: sp.sqrt(2 * 10 * p["h"]),
+    },
+    "pendulum_period_ratio": {
+        "params": {"L1": r"L_1=(\d+)", "L2": r"L_2=(\d+)"},
+        "compute": lambda p: sp.sqrt(p["L1"] / p["L2"]),
+    },
+        "resultant_two_forces": {
+        "params": {"F1": r"F_1=(\d+)", "F2": r"F_2=(\d+)"},
+        "compute": lambda p: sp.sqrt(p["F1"] ** 2 + p["F2"] ** 2),
+    },
+    "rolling_energy": {
+        "params": {"m": r"\$m=(\d+)", "v": r"\$v=(\d+)",
+                   "body": r"A (.+?) of mass"},
+        "strings": ["body"],
+        "compute": lambda p: ({
+            "solid sphere": sp.Rational(7, 10),
+            "uniform disc": sp.Rational(3, 4),
+            "thin hollow sphere": sp.Rational(5, 6),
+        }[p["body"]]) * p["m"] * p["v"] ** 2,
+    },
+    "shm_energy_fraction": {
+        "params": {"A": r"\$A=(\d+)", "x": r"\$x=(\d+)"},
+        "compute": lambda p: 1 - p["x"] ** 2 / p["A"] ** 2,
+    },
+    "shm_phase_velocity": {
+        "params": {"dx": r"\\Delta x = (\d+)", "dv": r"\\Delta v = (\d+)"},
+        "compute": lambda p: 2 * sp.pi * p["dx"] / p["dv"],
+    },
+    "shm_superposition": {
+        "params": {"A1": r"A_1=(\d+)", "A2": r"A_2=(\d+)"},
+        "compute": lambda p: sp.sqrt(p["A1"] ** 2 + p["A2"] ** 2
+                                     + p["A1"] * p["A2"]),
+    },
+        "table_friction_pulley": {
+        "params": {"m1": r"m_1=(\d+)", "m2": r"m_2=(\d+)",
+                   "mu_n": r"\\mu=\\frac\{(\d+)\}",
+                   "mu_d": r"\\mu=\\frac\{\d+\}\{(\d+)\}"},
+        "compute": lambda p: (p["m2"] - sp.Rational(p["mu_n"], p["mu_d"])
+                              * p["m1"]) * 10 / (p["m1"] + p["m2"]),
+    },
+            "torque_angular_acceleration": {
+        "params": {"F": r"\$F=(\d+)", "R": r"radius \$R=(\d+)",
+                   "M": r"\$M=(\d+)", "shape": r"of a (.+?) of mass"},
+        "strings": ["shape"],
+        "compute": lambda p: p["F"] * p["R"] / ({
+            "solid sphere": sp.Rational(2, 5),
+            "hollow sphere": sp.Rational(2, 3),
+            "rod about its end": sp.Rational(1, 3),
+            "uniform rod about its centre": sp.Rational(1, 12),
+        }[p["shape"]] * p["M"] * p["R"] ** 2),
+    },
+    "incline_friction_acceleration": {
+        "params": {"sin_t": r"\\sin\\theta=([\d.]+)",
+                   "cos_t": r"\\cos\\theta=([\d.]+)",
+                   "mu_n": r"\\mu=\\frac\{(\d+)\}",
+                   "mu_d": r"\\mu=\\frac\{\d+\}\{(\d+)\}"},
+        "compute": lambda p: 10 * (p["sin_t"]
+                                   - sp.Rational(p["mu_n"], p["mu_d"])
+                                   * p["cos_t"]),
+    },
+    "constraint_movable_pulley": {
+        "params": {"m": r"\$m=(\d+)", "F": r"\$F=(\d+)"},
+        "compute": lambda p: 2 * p["F"] / p["m"] - 10,
+    },
     # P04
     "wpe_work": {
         "params": {"F": r"\$F=(\d+)", "d": r"\$d=(\d+)"},

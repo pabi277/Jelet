@@ -4096,13 +4096,13 @@ WBJEE-2026 PC Q39 (displacement current) · JELET'26 Q25 areal velocity
 | Gate | Result |
 |---|---|
 | `verify_bank.py --all` | **PASS** — 42 files, 3,180 questions, **0 failures** |
-| `scripts/render_check.py` | **PASS** — 3,180 questions, **0 errors** |
+| `scripts/generators/render_check.mjs` | **PASS** — 3,180 questions, **0 errors** |
 | `calibration_report.py --check` | **PASS** — `[ok] CALIBRATION_REPORT.md is in sync` (report regenerated for P02: unlimited=3,180, after_full=12,536, all_ge_40=True, capacity=15,717) |
 | `verify_corpus.py` | **PASS** — 400/400 questions, 109 figures, 42 units |
 | `verify_solutions_sympy.py` | **PASS** — 400/400 solutions |
-| `scripts/check_tokens_and_links.mjs` | **PASS** — 627 files, 0 token/link findings (626 + the new `test_p02_exactfour.py`) |
-| `bump_version.py --check` | **PASS** — in sync `2026-11-29-57943ab` (SW `jelet-v3-sw-35`) |
-| `check_practice_matrix.py` | **SKIPPED** — `puppeteer-core` absent (no browser env; identical to the P01 cycle, acknowledged) |
+| `scripts/check_tokens_and_links.mjs` | **PASS** — 0 token/link findings; **628** files scanned = **621** tracked + 7 staged gitignored google_drive corpora (the originally cited 627 was a miscount; the reviewer measured 622 on their clean tree — the invariant is 0 findings) |
+| `scripts/bump_version.mjs --check` | **PASS** — in sync `2026-11-29-57943ab` (SW `jelet-v3-sw-35`) |
+| `scripts/generators/check_practice_matrix.mjs` | **SKIPPED** — `puppeteer-core` absent (no browser env; identical to the P01 cycle, acknowledged) |
 | `node --test tests/*.test.mjs` | **PASS** — **271/271** tests, 0 fail, exit 0 (47 min: phase18 freshness gate re-runs `calibration --check` twice) |
 | `scripts/generators/test_p02_exactfour.py` | **PASS** — 10/10 (exact-four counts + id order, retained-legacy SHA256 + seed traces, deterministic rebuild, SPEC re-derivation of all 128 new questions, option uniqueness/no floats, tab/doubled-backslash scan, multiseed stress 32×200 seeds, leak scan with P02 allow-set {a,b,g,m,s,t,w}, tier tags 28/4, tampered-stem rejection ×3) |
 
@@ -4114,3 +4114,400 @@ whose key is `(stem, sorted option-latex)`) are invariant under the
 `--check` PASS above holds for the final committed tree.
 `tests/phase17-qa-harness.test.mjs` count assertions updated `3076 → 3180`
 (allowed by reviewer-prompt criterion 10.)
+
+#### Merge to main — owner sign-off and PR #35 (`2026-12-18`)
+
+- **Owner instruction:** *"Merge and start next unit"* — recorded as the
+  AGENTS §5.5 **owner sign-off** for this branch.
+- **PR #35** *"Phase 20 P02 (Kinematics): +32 templates, bank 40→144 Qs"* opened
+  with the full gate table and review status in the body, then merged with
+  `gh pr merge 35 --merge` → **merge commit `0d76b66`** (`main`). Branch delta
+  merged: `13afe35` (P01 merge record) → `3e391d3` (P02 Step-0 survey) →
+  `25a7811` (P02 unit) → `bba22e7` (P02 docs + calibration report) → `50f2179`
+  (tracker pending state).
+- **P02 Round-1 review still pending at merge time** — merged on explicit owner
+  sign-off while the Step-8 reviewer prompt stands; the tracker row stays
+  `GATES GREEN — Step 8 re-review pending` until the reviewer's verdict
+  (no self-approval, no DONE without the reviewer).
+- **Next unit started:** P03 — Laws of Motion (Phys-A), Step 0 survey.
+
+### P03 Step 0 — unit survey and inventory (2026-12-18, owner order "Merge and start next unit")
+
+**Scope:** P03 = PHYS "Laws of Motion" (plan.md unit loop lines 143–159; tracker
+line 69 `NOT STARTED`). HEAD at entry `50f2179` (clean), main `0d76b66`
+(PR #35 merged this session). Plan note: the loop's "next unit only after
+APPROVED" sequencing was explicitly overridden by the owner's
+"Merge and start next unit"; P02's tracker row stays pending its verdict.
+
+**Infra note (5th wipe cycle):** between turns the workspace was re-cloned
+(reflog restarted at `clone`, HEAD reset to the branch base with the session's
+files restored as one uncommitted diff) — recovered with
+`git fetch` + `git reset --hard origin/arena/ad6d271b-jelet` → `bba22e7`
+(all pushed commits were on origin; verified P02 bank 144 Q intact).
+The re-clone wiped `google_drive/` and `/tmp/pyq_work` again: all **seven
+corpora re-downloaded** via the connector's `download_file` (which now stages
+straight into the workspace — metadata-only results, no content through
+context) — ids re-resolved, never committed (`.gitignore` guard verified).
+The sympy venv is recreated at Step 2 (gates/authoring need it; Step 0 is
+grep-only).
+
+#### Baseline (Step 1 runs next)
+
+- 4 legacy templates → `lnm_net_force`, `lnm_acceleration`, `lnm_weight`,
+  `lnm_friction` (`scripts/generators/units/P03.py`, 126 lines; docstring:
+  g = 10 m/s² throughout).
+- Legacy bank **40 Q** (q001–q040, 10 draws each); seed bases
+  28000/29000/30000/31000 → **`seed_offset = 28000`** (REGISTRY idx 19, the
+  slot after P02's 18/27000); **new P03 slots start at base 32000**.
+
+#### Pool — 42-unit index matrix, unit `P03` row (index file line 40)
+
+| Source | Count | Notes |
+| :--- | ---: | :--- |
+| Repo `2022–25` | 16 | the 16 `pyqIds` in `units/P03.json`, texts in `_data/papers/*.json` |
+| JELET 2026 Official | 6 | `Q41` (pendulum dimensional analysis), `Q42` (vector angle), `Q46` (pole-slide friction μ), `Q47` (wire-loop CM/tangent), `Q53` (angular-momentum direction), `Q63` (radiation — **mistag**) |
+| JELET Legacy 2017–21 Engg | 48 | tagged `[Engineering Mechanics -> P03]` / `[Strength of Materials -> P03]` (e.g. `JELET-2021 Q71–84, Q96, Q98`, `JELET-2019 Q71…`) |
+| WBJEE 2015–26 | 152 | topicwise 54 + official 98 `Unit P03` tags — **heavily mistagged** (topic filter: real mechanics ≈ 12 topicwise + the genuine official subset); cross-mapped real items also sit under `Unit P02` tags (`WBJEE-SOLVED-112` F=ma, `SOLVED-272` laws of motion — both noted in P02's survey) |
+| JEE Main 2019–26 (Vol2 curated) | 22 curated / 381 mapped | section at Vol2 line 1841 `## Unit P03: Laws of Motion (22 Curated / 381 Total Mapped)` |
+| **Combined pool** | **603** | + current bank 40 → 643 |
+
+JEE curated topic split: Laws of Motion ×3 (`P03-JEE-002` time-dependent
+vector force → v,r; `-003`, `-009`), Rotational Motion ×8 (`-006, -008, -010,
+-011, -015, -016, -019, -021`), Simple Harmonic Motion ×8 (`-001, -004, -005,
+-007, -012, -014, -017, -018`), Center of Mass ×3 (`-013`, `-020`, `-022`
+three-fragment explosion).
+
+**Scope note (index mapping):** the authoritative index maps Rotational
+Motion, SHM and Center-of-Mass items into `P03` — the 42-unit map has **no
+separate SHM/rotation unit** (P05–P15 titles: Gravitation … Photoelectricity),
+so those families are **in-scope for coverage** under P03. Genuine mistags
+(radiation `Q63`, EM/optics/thermo items carrying `Unit P03` tags in the
+WBJEE files) are excluded with this recorded reason. `Strength of Materials`
+statics cross-refs (truss/couple/rod-equilibrium) stay in scope as force
+equilibrium; stress–strain proper belongs to P06.
+
+#### Trace survey — problem families observed (with exemplar ids)
+
+**Newton's laws & constraints:** net force from motion diagrams
+(`jelet-2023-q042`) · time-dependent F(t) integration to v(t), r(t)
+(`P03-JEE-002`) · F=ma ratio reasoning (`WBJEE-SOLVED-002`, `-092`) · string
+max-mass under upward acceleration (`jelet-2023-q045`) · pulley statement
+set (`jelet-2024-q054`) · pulley + constant force transient (`jelet-2025-q067`
+Cat-II) · inclined-plane hanging-mass tension (`JELET-2021` legacy, incline
+α) · accelerating-frame U-tube height difference (WBJEE official) · spring
+force → oscillation amplitude (`jelet-2022-q046`).
+
+**Friction:** block on accelerating rough vertical plate → μ
+(`jelet-2024-q067` Cat-II) · boy sliding pole, a = g − μF/m
+(`JELET'26 Q46`) · angle-of-friction minimum slide force (legacy) · rod on
+rough table pulled at centre vs end, ratio (legacy).
+
+**Collisions & momentum:** oblique equal-mass collision at 30°
+(`jelet-2022-q061`) · bullet embedded in block (`jelet-2025-q052`) ·
+three-fragment bomb explosion (`jelet-2025-q050`, `P03-JEE-022`) · elastic
+stone–stick impact at distance h from CM (`jelet-2022-q068` Cat-II) ·
+elastic collision chain (`WBJEE-2023 PC Q31`, noted in P02's survey) ·
+centre-of-mass velocity of two particles (`jelet-2023-q046`).
+
+**Center of mass & rotation:** rod density → CM position (`jelet-2025-q053`)
+· wire loop CM/tangent moment (`JELET'26 Q47`) · angular momentum about C vs
+O ratio (`jelet-2024-q045`) · angular-momentum direction (`JELET'26 Q53`) ·
+rotational dynamics set from Vol2 (`P03-JEE-006/008/010/011/015/016/019/021`)
+· `WBJEE-SOLVED-012`/`-094` rotational hard · truss member force & couple
+from triangle of forces (legacy engineering mechanics).
+
+**SHM (index-mapped into P03):** pendulum period vs mass (`jelet-2024-q064`),
+dimensional analysis of T (`JELET'26 Q41`) · phase difference at half
+amplitude (`jelet-2023-q054`, `jelet-2025-q059`) · Vol2 set
+(`P03-JEE-001/004/005/007/012/014/017/018`) · `WBJEE-SOLVED-014`, `-149`.
+
+**Excluded (not authored into P03):** radiation `JELET'26 Q63` (thermal —
+mistag) · WBJEE `Unit P03` tags whose topic is EM/optics/thermo/nuclear
+(`SOLVED-111` AC, `-102` EM induction, `-005` waves, `-146` current, … —
+recorded as mistags) · kinematics-tagged cross-maps (`SOLVED-001`, `-131`)
+that belong to P02 · stress–strain SoM items (P06).
+
+#### Tier plan (design floor; exact list fixed at Step 2)
+
+- **Tier 1 (PYQ-backed, ≥1 exemplar above):** ~26 candidate templates —
+  `net_force_from_motion`, `force_time_integration`, `tension_string_limit`,
+  `pulley_atwood`, `incline_hanging_tension`, `friction_vertical_plate`,
+  `friction_pole_slide`, `friction_angle_plane`, `spring_force_amplitude`,
+  `pseudo_force_utube`, `collision_1d_elastic`, `inelastic_embedded`,
+  `collision_oblique_2d`, `explosion_momentum`, `cm_velocity_two_particles`,
+  `cm_rod_distribution`, `angular_momentum_ratio`, `moment_of_inertia`,
+  `torque_angular_acceleration`, `rolling_condition`, `shm_energy_fraction`,
+  `shm_phase_velocity`, `pendulum_period_ratio`, `pendulum_dimensional`,
+  `truss_force_equilibrium`, `couple_triangle_forces`.
+- **Tier 2 (canonical, no direct trace):** ~4–6 candidates — e.g.
+  `restitution_relative_speed`, `constraint_pulley_acceleration`,
+  `rocket_variable_mass` (if SymPy-clean), `shm_superposition`,
+  `combining_forces_3vectors`, `equilibrium_three_forces`.
+- Legacy 4 retained under the exact-four rule (first four seeded draws
+  byte-identical; surplus ids dropped, never reused). Pool 603 ≫ target —
+  no exhaustion risk expected (text/label templates to keep ≥5 labels per
+  the P02 lesson).
+
+**Next:** Step 1 — pre-flight baseline via `unit-workflow.md` (registry
+position, PER_TEMPLATE/EXACT_FOUR sites), then Step 2 authoring (venv
+recreated first).
+
+## P03 — Laws of Motion (Phys-A) — execution record (2026-12-18, owner order "Go ahed" — full Steps 1→8 cycle)
+
+### Steps 1–4 — authoring, registry, SPECs, rebuild
+
+- **Step 1** — `scripts/generators/units/P03.py`: **34 classes**, parse-clean —
+  local helpers (`p03_values`: dedup + fallback pad to ≥5 distinct labels
+  and truncation to exactly four options, assertion guards — never
+  `return None`),
+  the **4 legacy** classes byte-identical from HEAD (retained seed traces
+  `lnm_net_force` [28000,28100,28201,28300], `lnm_acceleration`
+  [29000..29300], `lnm_weight` [30000..30300], `lnm_friction` [31000..31300]),
+  and **30 new** (26 tier-1 PYQ-backed + 4 tier-2 canonical) per the Step-0
+  tier plan (`rocket_variable_mass`, `truss_force_equilibrium`,
+  `couple_triangle_forces`, `pendulum_dimensional` dropped as planned).
+- **Step 2** — `scripts/generators/registry.py`: import + **30 entries** at the
+  end of the P03 block (34 total, alphabetical T30 order, 0 duplicates).
+  `bank_builder.py`: `EXACT_FOUR_UNITS` + P03, `LEGACY_ID_SLOTS["P03"]` = the
+  4 legacy names, `PER_TEMPLATE_TPL[<name>] = 4` for all 34 (120 slot asserts).
+- **Step 3** — `scripts/generators/verify_bank.py`: **30 SPECs** after
+  `lnm_friction` — full-phrase captured-value string maps for MOI k
+  {ring:1, disc:1/2, solid:2/5, hollow:2/3, rod-end:1/3, rod-centre:1/12},
+  rolling (1+k)/2·mv², torque F·R/(k·MR²); numeric keys verified equal to
+  option text after `_latex_num` round-trip; harness run **120/120**.
+- **Step 4 rebuild** — `_data/practice-sets/unlimited-P03.json` +
+  `_data/solutions/practice-unlimited-P03.solutions.json` regenerated:
+  **136 questions (34 × 4)**, ids `unlim-P03-q001..q160` unique, **24 surplus
+  legacy ids removed** (q005–010, q015–020, q025–030, q035–040 — never
+  reused), **120 added** (q041–q160), **16 retained legacy byte-identical**
+  (display qNumber renumbered q011→5 … q034→16). Manifest P03 entry:
+  `questionCount 136`, `maxTwelfths 1632`. After every build the 8 foreign
+  newline-only files (M06/M07/M09/P01 banks+solutions) restored via
+  `git checkout --` and the manifest trailing newline re-appended — final
+  `git status --porcelain` = exactly the 8 P03 files + untracked test.
+- **Build fixes made during Step 4 (all pre-gate):**
+  1. Ten source lines with doubled backslash runs before latex commands
+     (lines 819/833/834/835/837/939/940/946/949/951) — python patch with
+     byte-exact old/new asserts; r-string lines (`MOI._SHAPES`,
+     `rolling._BODIES`) correctly left untouched; runtime smoke over all 30
+     classes × build windows = 0 TAB, 0 doubled backslashes.
+  2. `friction_angle_plane` seed trace `attempt+1` on stem collision
+     (28200 duplicate at baseline) — same pattern as P01/P02.
+  3. Docstring year ranges added (WBJEE official 2017–2024, JELET legacy
+     2017–2021) after the first patch pass asserted pre-write on a stale
+     pattern (grep-then-replace discipline).
+  4. `p03_values` fallback pad (dedup + assert ≥5 distinct) after the first
+     rebuild hit a duplicate-stem pool-exhaustion raise.
+
+### Step 5 — gate suite
+
+| Gate | Result |
+|---|---|
+| `verify_bank.py --all` | **PASS** — 42 files, 3,276 questions, **0 failures** |
+| `render_check.mjs` | **PASS** — 42 files, 3,276 questions, 0 errors |
+| `calibration_report.py` REGEN + `--check` | **PASS** — report rewritten for P03 then `[ok] … in sync` (matrix_total=9,356, repo=400, unlimited=3,276, after_repo=3,676, after_full=12,632, scarce_units=6, all_ge_40=True, capacity=16,458) |
+| `verify_corpus.py` | **PASS** — 400/400 questions, 109 figures, 42 units |
+| `verify_solutions_sympy.py` | **PASS** — 400/400 solutions (32 pre-existing ⚠️ interpretation warning lines, all paper-item notes) |
+| `check_tokens_and_links.mjs` | **PASS** — 628 files, 0 findings (621 + 7 re-staged google_drive corpora, gitignored) |
+| `bump_version.mjs --check` | **PASS** — in sync `2026-11-29-57943ab` (SW `jelet-v3-sw-35`) |
+| `check_practice_matrix.py` | **SKIPPED** — `puppeteer-core` absent (no browser env; identical to P01/P02 cycles, acknowledged) |
+| `node --test tests/*.test.mjs` | **PASS** — **271/271** tests, 0 fail, exit 0 (47 min: phase18 freshness gate re-runs `calibration --check` twice) |
+| `test_p03_exactfour.py` | **PASS** — 10/10 (exact-four counts + id order, retained-legacy SHA256 + seed traces, deterministic rebuild, SPEC re-derivation of all 120 new questions, option uniqueness/no floats, tab/doubled-backslash scan, multiseed stress 32×200 seeds, leak scan with P03 allow-set {g,m,n,s,t}, tier tags 26/4, tampered-stem rejection ×3) |
+
+`tests/phase17-qa-harness.test.mjs` totals updated `3180 → 3276`
+(allowed by reviewer-prompt criterion 10).
+
+### Step 8 — review requested (2026-12-18)
+
+- **Step 8:** reviewer prompt written out in full in chat; tracker P03 row
+  set to `GATES GREEN — Step 8 re-review pending` (verdict pending — no
+  self-approval, no DONE without the reviewer). PR **#36** opened with the
+  full gate table. Not merged (no owner sign-off for P03 yet).
+- **Mail system section included in the prompt** (file part DONE at
+  `006829e`); status email actually sent via the Gmail connector each reply.
+
+### Step 8 Round-1 review — CHANGES REQUIRED and remediation (2026-12-18)
+
+- **Verdict (reviewer, on `b48ea26`, full tree re-run):** CHANGES REQUIRED —
+  2 BLOCKER + 4 MINOR + 2 NIT. Criteria passed: exactly-four, legacy
+  byte-identity, registry append-only, SPEC regex/compute == key for all 136
+  (consistency, not physics correctness — the two blockers mirrored into the
+  SPECs), distractor distinctness, guards, schema, tier census 26/4/0,
+  originality, commit discipline, stop-rule. Housekeeping: P01 Round-2 was
+  APPROVED (the request's "CHANGES REQUESTED" line was stale); P02 Round-1
+  remains open.
+- **Finding 1 (BLOCKER) `friction_vertical_plate` key inverted:** physics is
+  N = ma, μN = mg ⇒ **μ = g/a** (the repo's own 2024 Q67 corpus note states
+  μ = g/a as the keeping condition). Fixed generator (docstring, comment,
+  concept summary, step 2, verification note), pool pruned to
+  {12,15,20,25,30,40,50} → keys {5/6,2/3,1/2,2/5,1/3,1/4,1/5} (reviewer's
+  set), distractors = three other g/a′ pool values (all a/g-valued options
+  removed), SPEC compute → `sp.Rational(10, a)` (exact). Shipped q081–q084
+  regenerated; SPEC re-derivation checked for every pool value pre-rebuild.
+- **Finding 2 (BLOCKER) `shm_phase_velocity` under-determined:** Δv/Δx = ω
+  only for the equilibrium↔extreme pair; stem now states the two instants
+  explicitly ("from the equilibrium position to the nearest extreme
+  position"), concept summary + step 1 rewritten (v_eq = ωA, v_ext = 0 ⇒
+  ω = Δv/Δx). `\Delta x`/`\Delta v` latics kept → SPEC regex unchanged.
+  Shipped q133–q136 regenerated.
+- **Finding 3 (MINOR) pendulum raw floats:** `v = sqrt(2·G·nsimplify(h))` —
+  solutions print exact (2, √2, 4√2, …); options unchanged (they were already
+  nsimplified by `p03_values`).
+- **Finding 4 (MINOR) explosion subscript:** step 1 `m2` → `m_2`.
+- **Finding 5 (MINOR) record inaccuracies:** `p03_fmt` claim removed (only
+  `p03_values` exists); solutions-gate row corrected to "32 pre-existing ⚠️
+  interpretation warning lines" (count verified this cycle).
+- **Finding 6 (MINOR) incline comment:** corrected to (sin, cos) =
+  (0.6, 0.8)/(0.8, 0.6) — comment only; the code (pairs 3/5,4/5 and
+  4/5,3/5) was already correct. The Round-1 request's chat text repeated the
+  wrong pairs — corrected in the Round-2 request.
+- **Finding 7 (NIT) dead pool entries pruned:** `inelastic_embedded` −4
+  triples (M = 2m always raised), `table_friction_pulley` −(16,4,1/4)
+  (μm1 = m2), `constraint_movable_pulley` m −{8, 10} (m = 8 is dead by the
+  same F > 5m argument the reviewer applied to m = 10 — verified no pool F
+  gives a > 0 for either).
+- **Finding 8 (NIT) undefined φ:** oblique step 1 restated with β defined
+  inline ("the target's deflection angle") in the momentum component equation.
+
+#### Round-1 remediation gate suite (fixed tree)
+
+| Gate | Result |
+|---|---|
+| `test_p03_exactfour.py` | **PASS** — 10/10 (12.1 s) |
+| `verify_bank.py --all` | **PASS** — 42 files, **3,276**, 0 failures |
+| `render_check.mjs` | **PASS** — 42 files, **3,276**, 0 errors |
+| `verify_corpus.py` | **PASS** — 400/400, 109 figures, 42 units |
+| `verify_solutions_sympy.py` | **PASS** — 400/400 (32 pre-existing ⚠️ lines) |
+| `check_tokens_and_links.mjs` | **PASS** — **628** files, 0 findings (7 google_drive corpora re-staged after an infra wipe, gitignored) |
+| `bump_version.mjs --check` | **PASS** — `2026-11-29-57943ab` / SW `jelet-v3-sw-35` in sync |
+| `calibration_report.py` REGEN + `--check` | **PASS** — report rewritten (capacity 16,462) then `[ok] … in sync` (matrix 9,356; unlimited 3,276; after_full 12,632; all_ge_40=True) |
+| `git diff --check` | **PASS** — clean |
+| `check_practice_matrix.py` | **SKIPPED** — no `puppeteer-core` (P01/P02 precedent) |
+| `node --test tests/*.test.mjs` | **PASS** — **271/271** tests, 0 fail, exit 0 (46 min) |
+
+Infra note (7th wipe mid-remediation): HEAD reset to base `eb70457` with the
+branch work uncommitted — recovered with `git fetch` + mixed
+`git reset origin/arena/ad6d271b-jelet` (worktree untouched; tree = `b48ea26`
+exactly), venv recreated (`sympy==1.14.0`), 7 corpora re-downloaded via the
+google_drive connector (auto-written to `google_drive/`, never committed).
+
+#### Step 8 Round-2 verdict — APPROVE; Step 9 closure (2026-12-18)
+
+- **Round-2 verdict (reviewer, on `6efaa9f`): APPROVE** — all 8 Round-1
+  findings verified RESOLVED with no new findings; independent full gate
+  re-run on the remediation range green (exactfour 10/10 · verify_bank
+  42/3,276/0 · render 3,276/0 · corpus 400/109/42 · solutions 400/400 with
+  exactly 32 ⚠️ lines · tokens 0 findings — 622 clean-tree / 628 with the
+  7 staged gitignored corpora · bump in sync · calibration in sync,
+  capacity 16,462 · node 271/271 exit 0 · compileall + `git diff --check`
+  clean · matrix SKIPPED, acknowledged).
+- **Delta-scope correction (reviewer, recorded):** the bank diff touches
+  **17** questions — q062/q064 (constraint), q065–068 (explosion),
+  q081–084 (plate), q093–096 (inelastic), q105–108 (pendulum),
+  q133–136 (shm), q145–147 (table) — the five beyond the request's named
+  set are legitimate finding-7 pool-pruning regenerations, spot-checked
+  correct. Solutions changed for 29 (those 17 + oblique β text).
+  Retained-16 vs base `03b013e` still qNumber-only/byte-identical; shape
+  unchanged **136 Q / 34 templates / maxTwelfths 1632 / q001–q160**;
+  CALIBRATION capacity 16,458 → 16,462 (+4; P03 sample 803 → 807).
+- **Disposition: APPROVED.** Step 8 is complete; **P03 marked DONE**
+  (tracker updated to `DONE (exact-four)`). Awaiting the reviewer's
+  **separate merge sign-off for PR #36** — no merge without it. P02
+  Round-1 (`bba22e7`) remains open in parallel.
+
+### P02 Step 8 Round-1 review — CHANGES REQUIRED and remediation (2026-12-18)
+
+- **Verdict (reviewer, on `bba22e7`, range base `3e391d3`):** CHANGES
+  REQUIRED — 1 BLOCKER + 1 MAJOR + 3 MINOR (5 findings). Everything else
+  passed: all gates green as tabled (verify_bank/render 3,180/0, exactfour
+  10/10, corpus 400/109/42, solutions 400/400, calibration in sync capacity
+  15,717, bump in sync, node 271/271, compileall + diff --check clean,
+  matrix SKIPPED). `git diff bba22e7..HEAD` touches zero P02 files between
+  verdict and remediation (only `50f2179` tracker + P03 commits followed).
+- **Finding 1 (BLOCKER) `projectile_ke_apex` q109–q112:** solution step 1
+  shipped the false equality `v_top = u cosθ = v₀/2` (v₀ never defined;
+  wrong for θ ∈ {30°, 45°, 60°}). Fixed: step 1 now states
+  `v_top = u cosθ` only ("i.e. keep cos θ of the launch speed"). Key
+  `K cos²θ` untouched — options/keys unchanged, solutions regenerated.
+- **Finding 2 (MAJOR) `drop_chain_heights` q077–q080:** stem's drop
+  indexing contradicted the solution's `(m−1)Δt` fallen-time convention and
+  the `H = 5(kΔt)²` fall time. Restemmed consistently: first drop falls
+  `kΔt` and strikes "exactly when the (k+1)-th drop begins to fall"; the
+  asked drop is identified by "has been falling (m−1)Δt". Key, options and
+  SPEC prints (`$H=`, `$\Delta t=`, `$m=`) unchanged — SPEC still
+  re-derives `H − 5(m−1)²dt²`; concept summary and step-1 title reworded to
+  match. Stems regenerated for q077–q080.
+- **Finding 3 (MINOR) q150:** `uniform_motion_concept` conceptSummary now
+  covers all five shipped states (adds uniform retardation and uniform
+  circular motion to the original three).
+- **Finding 4 (MINOR) tracker:** P02 row note updated from its pre-verdict
+  text to record Round-1 CHANGES REQUIRED + this remediation (status stays
+  `GATES GREEN — Step 8 re-review pending` until the Round-2 verdict).
+- **Finding 5 (MINOR) record gate-table citations:** `scripts/render_check.py`
+  → `scripts/generators/render_check.mjs`; `bump_version.py --check` →
+  `scripts/bump_version.mjs --check`; `check_practice_matrix.py` →
+  `scripts/generators/check_practice_matrix.mjs`; tokens row corrected —
+  **0 findings; 628 scanned = 621 tracked + 7 staged gitignored google_drive
+  corpora** (the cited 627 was a miscount; the reviewer measured 622 on
+  their clean tree — the invariant is 0 findings).
+
+#### Round-1 remediation gate suite (fixed tree, unit commit `3cbd630`)
+
+| Gate | Result |
+|---|---|
+| `scripts/generators/test_p02_exactfour.py` | **PASS** — 10/10 (22.6 s) |
+| `verify_bank.py --all` | **PASS** — 42 files, **3,276**, 0 failures |
+| `scripts/generators/render_check.mjs` | **PASS** — 42 files, **3,276**, 0 errors |
+| `verify_corpus.py` | **PASS** — 400/400, 109 figures, 42 units |
+| `verify_solutions_sympy.py` | **PASS** — 400/400 |
+| `scripts/check_tokens_and_links.mjs` | **PASS** — **628** files (621 tracked + 7 staged corpora), 0 findings |
+| `scripts/bump_version.mjs --check` | **PASS** — `2026-11-29-57943ab` / SW `jelet-v3-sw-35` in sync |
+| `calibration_report.py` REGEN + `--check` | **PASS** — rewritten then `[ok] … in sync` (matrix 9,356; unlimited 3,276; capacity 16,462; all_ge_40=True) |
+| `git diff --check` | **PASS** — clean |
+| `scripts/generators/check_practice_matrix.mjs` | **SKIPPED** — no `puppeteer-core` (precedent) |
+| `node --test tests/*.test.mjs` | **PASS** — **271/271**, 0 fail, exit 0 (46 min) |
+
+Diff scope: 4 stems (q077–q080) + 12 solutions (q077–080, q109–112, q149–152)
++ 3 code fixes; P03 and foreign bank files byte-identical after the restore
+ritual (bank totals unchanged: 42 files / 3,276; manifest P02 144/1728
+untouched). Infra: 9th wipe mid-cycle (HEAD → base) — recovered with
+`git fetch` + mixed reset to `9e84b78`, venv recreated, 7 corpora
+re-staged (never committed).
+
+#### P02 Step 8 Round-2 verdict — APPROVE; Step 9 closure (2026-12-18)
+
+- **Round-2 verdict (reviewer, on `9068e42`, base `9e84b78`): APPROVE** —
+  all 5 Round-1 findings verified RESOLVED with no new findings; independent
+  full gate re-run green (exactfour 10/10 · verify_bank 42/3,276/0 ·
+  render 3,276/0 · corpus 400/109/42 · solutions 400/400 · tokens 0
+  findings (622 clean-tree / 628 with staged corpora) · bump in sync ·
+  calibration in sync, capacity 16,462 · node 271/271 exit 0 ·
+  compileall + `git diff --check` clean · matrix SKIPPED · worktree clean).
+  k-consistency of the drop-chain restem proven from the generator
+  (`H = 5(k·Δt)²` computed from k and Δt ⇒ strike at kΔt = (k+1)-th detach);
+  q149–q152 carry the five-state conceptSummary.
+- **Non-blocking enumeration correction:** the remediation entry's diff-scope
+  line listed only nine solution ids — the twelve are q077–q080,
+  q109–q112, and **q149–q152** (the `uniform_motion_concept` siblings of
+  the q150 fix; line corrected above).
+- **Disposition: APPROVED.** Step 8 is complete; **P02 marked DONE**
+  (tracker updated to `DONE (exact-four)`). Awaiting the reviewer's
+  **separate merge sign-off for the remediation commits `3cbd630` +
+  `9068e42`** (PR #35 already stands as merged on owner sign-off; P03's
+  PR #36 sign-off is separate; PR #4 untouched).
+
+#### Owner merge sign-off received — merging branch to main via PR #36 (2026-12-18)
+
+- **Owner instruction (chat): "Merge this branch with main push all
+  contents."** This is the explicit merge sign-off the P02 and P03 Step-9
+  entries were parked on: it authorizes merging `arena/ad6d271b-jelet`
+  (tip `2c95a5f`) into `main` (tip `0d76b66`, which already carries
+  PR #35's sign-off-merged content through `50f2179`).
+- **Scope of this merge (PR #36, base `main`):** everything not yet on
+  main — Phase 20 P03 build + all P03 review/remediation/Step-9 docs,
+  the P02 Round-1 remediation (`3cbd630`) + its docs (`9068e42`) and
+  Step-9 record/tracker (`2c95a5f`). GitHub reports PR #36
+  **MERGEABLE / CLEAN** (15 files, +9,531 / −600 vs main).
+- **Execution:** `gh pr merge 36 --merge` on the owner's instruction —
+  no self-approval (the owner is the approver here); PR #4 remains
+  untouched; no other PRs open.

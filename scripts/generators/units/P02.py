@@ -594,18 +594,19 @@ class P02DropChainHeights(BaseGenerator):
                 f"$\\Delta t={dt_str}\\,\\text{{s}}$ from a height "
                 f"$H={H}\\,\\text{{m}}$ above the floor ($g = 10\\,"
                 f"\\text{{m/s}}^2$). The first drop strikes the floor "
-                f"exactly when the $k$-th drop ($k={k}$) begins to fall. At "
-                f"that instant, the height of the $m$-th drop ($m={m}$) "
-                f"above the floor is"
+                f"$k\\Delta t$ after it detaches ($k={k}$) — exactly when "
+                f"the $(k+1)$-th drop begins to fall. At that instant, the "
+                f"height above the floor of the drop that has been falling "
+                f"for $(m-1)\\Delta t$ ($m={m}$) is"
             ),
             "options": options,
             "correct_letters": correct,
             "solution": {
                 "conceptSummary": ("Every drop falls the same way, spaced "
-                                   "$\\Delta t$ apart; the $m$-th drop has "
-                                   "been falling $(m-1)\\Delta t$."),
+                                   "$\\Delta t$ apart; the drop asked about "
+                                   "has been falling $(m-1)\\Delta t$."),
                 "steps": [
-                    {"stepNumber": 1, "title": "Time already fallen by drop m",
+                    {"stepNumber": 1, "title": "Time already fallen",
                      "bodyLatex": (f"$t_m = (m - 1)\\Delta t = {m - 1} \\times "
                                    f"{dt_str} = {latex_expr((m - 1) * dt)}\\,"
                                    f"\\text{{s}}$.")},
@@ -960,10 +961,9 @@ class P02ProjectileKeApex(BaseGenerator):
                                    "$K_{\\text{top}} = K\\cos^2\\theta$."),
                 "steps": [
                     {"stepNumber": 1, "title": "Speed at the apex",
-                     "bodyLatex": (f"$v_{{\\text{{top}}}} = u\\cos\\theta = "
-                                   f"\\dfrac{{v_0}}{{2}}$ for "
-                                   f"$\\theta={th}^\\circ$ in general: keep "
-                                   f"$\\cos{th}^\\circ$ of the speed.")},
+                     "bodyLatex": (f"$v_{{\\text{{top}}}} = u\\cos\\theta$, "
+                                   f"i.e. keep $\\cos{th}^\\circ$ of the "
+                                   f"launch speed.")},
                     {"stepNumber": 2, "title": "Scale the energy",
                      "bodyLatex": (f"$K_{{\\text{{top}}}} = K\\cos^2"
                                    f"{th}^\\circ = {K}\\cdot"
@@ -1441,10 +1441,12 @@ class P02UniformMotionConcept(BaseGenerator):
             "options": options,
             "correct_letters": letters,
             "solution": {
-                "conceptSummary": ("Uniform velocity means $\\Delta v = 0$ "
-                                   "($a = 0$); constant non-zero acceleration "
-                                   "changes $v$ linearly; rest means "
-                                   "$v = 0$ and $a = 0$."),
+                "conceptSummary": ("Uniform velocity: $\\Delta v = 0$ "
+                                   "($a = 0$); constant non-zero acceleration: "
+                                   "$a$ constant, $v$ changes linearly; rest: "
+                                   "$v = 0$, $a = 0$; uniform retardation: "
+                                   "$a$ opposite to $v$; uniform circular "
+                                   "motion: $a \\perp v$."),
                 "steps": [
                     {"stepNumber": 1, "title": "Read the state",
                      "bodyLatex": (f"The state is $\\text{{{label}}}$.")},
