@@ -4390,3 +4390,27 @@ branch work uncommitted — recovered with `git fetch` + mixed
 `git reset origin/arena/ad6d271b-jelet` (worktree untouched; tree = `b48ea26`
 exactly), venv recreated (`sympy==1.14.0`), 7 corpora re-downloaded via the
 google_drive connector (auto-written to `google_drive/`, never committed).
+
+#### Step 8 Round-2 verdict — APPROVE; Step 9 closure (2026-12-18)
+
+- **Round-2 verdict (reviewer, on `6efaa9f`): APPROVE** — all 8 Round-1
+  findings verified RESOLVED with no new findings; independent full gate
+  re-run on the remediation range green (exactfour 10/10 · verify_bank
+  42/3,276/0 · render 3,276/0 · corpus 400/109/42 · solutions 400/400 with
+  exactly 32 ⚠️ lines · tokens 0 findings — 622 clean-tree / 628 with the
+  7 staged gitignored corpora · bump in sync · calibration in sync,
+  capacity 16,462 · node 271/271 exit 0 · compileall + `git diff --check`
+  clean · matrix SKIPPED, acknowledged).
+- **Delta-scope correction (reviewer, recorded):** the bank diff touches
+  **17** questions — q062/q064 (constraint), q065–068 (explosion),
+  q081–084 (plate), q093–096 (inelastic), q105–108 (pendulum),
+  q133–136 (shm), q145–147 (table) — the five beyond the request's named
+  set are legitimate finding-7 pool-pruning regenerations, spot-checked
+  correct. Solutions changed for 29 (those 17 + oblique β text).
+  Retained-16 vs base `03b013e` still qNumber-only/byte-identical; shape
+  unchanged **136 Q / 34 templates / maxTwelfths 1632 / q001–q160**;
+  CALIBRATION capacity 16,458 → 16,462 (+4; P03 sample 803 → 807).
+- **Disposition: APPROVED.** Step 8 is complete; **P03 marked DONE**
+  (tracker updated to `DONE (exact-four)`). Awaiting the reviewer's
+  **separate merge sign-off for PR #36** — no merge without it. P02
+  Round-1 (`bba22e7`) remains open in parallel.
