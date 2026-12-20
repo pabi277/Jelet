@@ -4809,3 +4809,116 @@ Tracker stays `GATES GREEN — Step 8 re-review pending`; P04 not DONE.
   40→144 Qs, unlimited total 3,380. No merge without owner sign-off.
   Infra: sandbox wipe at closure start (HEAD → base) — recovered via
   fetch + mixed reset to `cc3e07c`; worktree clean, docs-only closure.
+
+#### P05 Gravitation — Step 6 evidence: gates green (2026-12-20)
+
+- **Unit/baseline:** P05 Gravitation (Phys-E), branch `arena/66b577ec-jelet`,
+  base `49c43b0`. Templates 4 → 39 (4 legacy + 35 new: 31 Tier-1 + 4 Tier-2);
+  bank 40 → 156 Qs; unlimited total 3,380 → 3,496; calibration capacity
+  17,255 → 17,507 (P05 sampled capacity 69 → 321).
+- **Type inventory (Step 0 survey; tier-tagged, 35 new templates):**
+
+  | # | Template | Tier | Primary source |
+  |---|----------|------|----------------|
+  | 1 | `escape_velocity_planet_scale` | 1 | JEE Main 2025 P05-JEE-012 |
+  | 2 | `escape_velocity_density_scale` | 1 | JEE Main 2026 P05-JEE-001 |
+  | 3 | `delta_u_height` | 1 | JEE Main 2026 P05-JEE-003; JELET 2024 q063 |
+  | 4 | `g_percent_depth_height` | 1 | JEE Main 2026 P05-JEE-004 |
+  | 5 | `orbit_transfer_energy` | 1 | JEE Main 2026 P05-JEE-005 |
+  | 6 | `kepler_period_ratio_stars` | 1 | JEE Main 2026 P05-JEE-008 |
+  | 7 | `height_for_g_fraction` | 1 | JEE Main 2026 P05-JEE-009 |
+  | 8 | `kepler_period_scale` | 1 | JEE Main 2025 P05-JEE-010; WBJEE-SOLVED-141 |
+  | 9 | `period_percent_increase` | 1 | JEE Main 2025 P05-JEE-011 |
+  | 10 | `escape_energy_infinity` | 1 | JEE Main 2025 P05-JEE-013; JEE-002 KE part |
+  | 11 | `orbital_angular_momentum` | 1 | JEE Main 2025 P05-JEE-015; JELET 2026 Q45 |
+  | 12 | `g_scale_mass_radius` | 1 | JEE Main 2025 P05-JEE-016 |
+  | 13 | `satellite_ke_gR` | 1 | JEE Main 2025 P05-JEE-017 |
+  | 14 | `collapse_time_scale` | 2 | JEE Main 2025 P05-JEE-018 |
+  | 15 | `escape_speed_at_height` | 1 | JEE Main 2025 P05-JEE-019 |
+  | 16 | `orbital_angular_momentum_ratio` | 1 | JEE Main 2025 P05-JEE-020 |
+  | 17 | `modified_force_period_exponent` | 2 | JEE Main 2024 P05-JEE-021 |
+  | 18 | `seconds_pendulum_height` | 2 | JEE Main 2024 P05-JEE-022 |
+  | 19 | `g_at_height_fraction` | 1 | WBJEE 2023 WBJEE-SOLVED-004 |
+  | 20 | `weight_on_planet` | 1 | WBJEE 2022 WBJEE-SOLVED-273 |
+  | 21 | `orbital_speed_surface` | 1 | WBJEE 2020 WBJEE-SOLVED-095 |
+  | 22 | `near_surface_period` | 1 | JEE Main 2026 P05-JEE-006 |
+  | 23 | `density_period_ratio` | 1 | WBJEE 2023 PC Q32 |
+  | 24 | `satellite_energy_relation` | 1 | JELET 2025 q049; WBJEE 2026 PC Q2 |
+  | 25 | `perihelion_speed_ratio` | 1 | JELET 2025 q068 |
+  | 26 | `two_mass_potential` | 1 | JELET 2022 q049 |
+  | 27 | `rotation_weightlessness_omega` | 1 | JELET 2026 Q44 |
+  | 28 | `g_depth_value` | 1 | JEE Main 2026 P05-JEE-004 (depth part) |
+  | 29 | `relative_angular_velocity` | 1 | JELET 2024 q059 |
+  | 30 | `height_for_g_percent_change` | 1 | JELET 2024 q058 |
+  | 31 | `binding_energy_satellite` | 1 | JEE Main 2025 P05-JEE-013 family |
+  | 32 | `orbital_speed_at_height` | 1 | WBJEE 2020 WBJEE-SOLVED-095 (height variant) |
+  | 33 | `work_infinity_centre` | 2 | JELET 2026 Q64 |
+  | 34 | `escape_velocity_density_ordering` | 1 | JELET 2022 q064 |
+  | 35 | `triangle_rearrangement_work` | 1 | JEE Main 2026 P05-JEE-007 |
+
+  Tier counts: 31 Tier-1 + 4 Tier-2 (`collapse_time_scale`,
+  `modified_force_period_exponent`, `seconds_pendulum_height`,
+  `work_infinity_centre`).
+
+- **Per-template yield:** every template exactly 4 (39 × 4 = 156); no pool
+  exhaustion (builder exact-four hard-fails otherwise).
+- **Retained legacy:** first-4 draws of `grav_force` / `grav_accel` /
+  `grav_escape` / `grav_period` byte-identical (SHA-256 pins + seed traces
+  in `scripts/generators/test_p05_exactfour.py`); surplus slots q005–q010,
+  q015–q020, q025–q030, q035–q040 remain permanent holes.
+- **Repo PYQ accounting (7/7 templated):** jelet-2022-q049 →
+  `two_mass_potential` (numeric on-axis form; the |V(x)| graph form is
+  figure-dependent); jelet-2022-q064 → `escape_velocity_density_ordering`
+  (numeric ratio form of the ordering item); jelet-2024-q058 →
+  `height_for_g_percent_change`; jelet-2024-q059 →
+  `relative_angular_velocity`; jelet-2024-q063 → `delta_u_height`;
+  jelet-2025-q049 → `satellite_energy_relation`; jelet-2025-q068 →
+  `perihelion_speed_ratio`.
+- **Survey exclusions with reasons:** WBJEE 2025 PC Q18 (corpus Official
+  Answer field contradicts its own worked derivation — internally
+  inconsistent; pendulum-at-height templated cleanly via
+  `seconds_pendulum_height`); WBJEE 2023 PC Q35 (dimension-tuple answer for
+  a modified potential — outside the numeric-key family); WBJEE 2020 PC Q28
+  (tagged P05, projectile-plane content — P02 scope); JEE P05-JEE-014
+  (assertion–reason text item — numeric scope excludes; angular-momentum
+  conservation templated via `perihelion_speed_ratio` /
+  `orbital_angular_momentum`); WBJEE-SOLVED-117 (PE = mgh small-height form
+  — h-limit of `delta_u_height`, duplicate family); WBJEE-SOLVED-127
+  (decimal recall value ~7.27e-5 rad/s — exact-rational option policy;
+  omega = 2pi/T exercised via `relative_angular_velocity`);
+  WBJEE-SOLVED-147 (qualitative more/less item — text-keyed, outside
+  numeric scope; rotation effect templated via
+  `rotation_weightlessness_omega`); JEE P05-JEE-002 (fall from infinity:
+  KE part = `escape_energy_infinity`, speed part = legacy `grav_escape`).
+- **Inventory extension note:** the Step-0 freeze was 34 new templates;
+  `triangle_rearrangement_work` (JEE Main 2026 P05-JEE-007) was added at
+  Step-6 coverage closure — a distinct, cleanly templatable family with no
+  valid exclusion. Final: 35 new (31 Tier-1 + 4 Tier-2), bank 156.
+- **Gate results:**
+  - verify_bank: 42 files, 3,496 questions, 0 failures
+  - render_check: 42 files, 3,496 questions, 0 failures
+  - calibration: regenerated; `--check` in sync (capacity 17,507)
+  - verify_corpus: 400/400 questions, 109 figures
+  - verify_solutions_sympy: 400/400
+  - tokens/links: 0 findings (629 files scanned)
+  - bump_version --check: in sync
+  - practice matrix: SKIPPED (no puppeteer-core in sandbox; acknowledged)
+  - node tests: 271/271
+  - P05 exact-four regression (`test_p05_exactfour.py`): 10/10
+- **Design decisions/caveats:** all 35 new templates are numeric Cat-I (no
+  text SPECs — this unit has no in-scope figure/text families);
+  deterministic curated tuple pools (6–8 per template) with modelled-slip
+  distractors via `p05_values`; linearised items worded "approximately"
+  (`g_percent_depth_height`, `height_for_g_percent_change`,
+  `period_percent_increase`); every SPEC re-derives the key from printed
+  stem parameters only.
+- **Fixes during authoring/gates:** `two_mass_potential` solution-step
+  brace balance (verify_bank caught 4 failures; fixed + rebuilt);
+  `g_percent_depth_height` SPEC backslash-run correction (caught by
+  pre-build SPEC validation); conceptSummary literal-brace leaks fixed
+  (generic-n in `g_at_height_fraction`, generic-k in
+  `height_for_g_fraction`); parallel-edit races on registry/bank_builder
+  recovered pre-rebuild (registrations and EXACT_FOUR_UNITS /
+  LEGACY_ID_SLOTS re-applied sequentially; verified via unit_classes = 39
+  and the retained-ID hole pattern in the rebuilt bank).
+- Tracker → **GATES GREEN — Step 8 review pending**. P05 is not DONE.

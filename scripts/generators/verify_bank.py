@@ -5386,6 +5386,146 @@ SPECS = {
         "params": {"GM": r"\$GM=(\d+)", "r": r"\$r=(\d+)"},
         "compute": lambda p: 2 * sp.pi * sp.sqrt(p["r"] ** 3 / p["GM"]),
     },
+    "escape_velocity_planet_scale": {
+        "params": {"vA": r"v_A=(\d+)", "mn": r"M_B/M_A=(\d+)", "md": r"M_B/M_A=\d+/(\d+)", "rn": r"R_B/R_A=(\d+)", "rd": r"R_B/R_A=\d+/(\d+)"},
+        "compute": lambda p: p["vA"] * sp.sqrt(sp.Rational(p["mn"] * p["rd"], p["md"] * p["rn"])),
+    },
+    "escape_velocity_density_scale": {
+        "params": {"vA": r"v_A=(\d+)", "rn": r"R_B/R_A=(\d+)", "rd": r"R_B/R_A=\d+/(\d+)", "dn": r"\\rho_B/\\rho_A=(\d+)", "dd": r"\\rho_B/\\rho_A=\d+/(\d+)"},
+        "compute": lambda p: p["vA"] * sp.Rational(p["rn"], p["rd"]) * sp.sqrt(sp.Rational(p["dn"], p["dd"])),
+    },
+    "delta_u_height": {
+        "params": {"m": r"\$m=(\d+)", "R": r"\$R=(\d+)", "g": r"\$g=(\d+)", "h": r"\$h=(\d+)"},
+        "compute": lambda p: sp.Rational(p["m"] * p["g"] * p["R"] * p["h"], p["R"] + p["h"]),
+    },
+    "g_percent_depth_height": {
+        "params": {"d": r"(\d+)\\,\\text\{km\}\$ below", "h": r"(\d+)\\,\\text\{km\}\$ above", "R": r"\$R=(\d+)"},
+        "compute": lambda p: sp.Rational(100 * (2 * p["h"] + p["d"]), p["R"]),
+    },
+    "orbit_transfer_energy": {
+        "params": {"m": r"\$m=(\d+)", "r1": r"r_1=(\d+)", "GM": r"\$GM=(\d+)", "r2": r"r_2=(\d+)"},
+        "compute": lambda p: sp.Rational(p["GM"] * p["m"], 2) * (sp.Rational(1, p["r1"]) - sp.Rational(1, p["r2"])),
+    },
+    "kepler_period_ratio_stars": {
+        "params": {"mn": r"M_2/M_1=(\d+)", "md": r"M_2/M_1=\d+/(\d+)", "rn": r"r_2/r_1=(\d+)", "rd": r"r_2/r_1=\d+/(\d+)"},
+        "compute": lambda p: sp.sqrt(sp.Rational(p["rn"] ** 3 * p["md"], p["rd"] ** 3 * p["mn"])),
+    },
+    "height_for_g_fraction": {
+        "params": {"R": r"\$R=(\d+)", "k": r"\$g/(\d+)"},
+        "compute": lambda p: p["R"] * (sp.sqrt(p["k"]) - 1),
+    },
+    "kepler_period_scale": {
+        "params": {"T1": r"T_1=(\d+)", "rn": r"r_2/r_1=(\d+)", "rd": r"r_2/r_1=\d+/(\d+)"},
+        "compute": lambda p: p["T1"] * sp.Rational(p["rn"], p["rd"]) ** sp.Rational(3, 2),
+    },
+    "period_percent_increase": {
+        "params": {"p": r"radius \$(\d+)\\%"},
+        "compute": lambda p: sp.Rational(3 * p["p"], 2),
+    },
+    "escape_energy_infinity": {
+        "params": {"m": r"\$m=(\d+)", "R": r"\$R=(\d+)", "g": r"\$g=(\d+)"},
+        "compute": lambda p: p["m"] * p["g"] * p["R"],
+    },
+    "orbital_angular_momentum": {
+        "params": {"m": r"\$m=(\d+)", "r": r"\$r=(\d+)", "GM": r"\$GM=(\d+)"},
+        "compute": lambda p: p["m"] * sp.sqrt(p["GM"] * p["r"]),
+    },
+    "g_scale_mass_radius": {
+        "params": {"g": r"g_1=(\d+)", "mn": r"M_2/M_1=(\d+)", "md": r"M_2/M_1=\d+/(\d+)", "rn": r"R_2/R_1=(\d+)", "rd": r"R_2/R_1=\d+/(\d+)"},
+        "compute": lambda p: sp.Rational(p["g"] * p["mn"] * p["rd"] ** 2, p["md"] * p["rn"] ** 2),
+    },
+    "satellite_ke_gR": {
+        "params": {"m": r"\$m=(\d+)", "r": r"\$r=(\d+)", "R": r"\$R=(\d+)", "g": r"\$g=(\d+)"},
+        "compute": lambda p: sp.Rational(p["m"] * p["g"] * p["R"] ** 2, 2 * p["r"]),
+    },
+    "collapse_time_scale": {
+        "params": {"t1": r"t_1=(\d+)", "an": r"a_2/a_1=(\d+)", "ad": r"a_2/a_1=\d+/(\d+)", "mn": r"m_2/m_1=(\d+)", "md": r"m_2/m_1=\d+/(\d+)"},
+        "compute": lambda p: p["t1"] * sp.sqrt(sp.Rational(p["an"] ** 3 * p["md"], p["ad"] ** 3 * p["mn"])),
+    },
+    "escape_speed_at_height": {
+        "params": {"n": r"\$h=(\d+)R", "R": r"\$R=(\d+)", "g": r"\$g=(\d+)"},
+        "compute": lambda p: sp.sqrt(sp.Rational(2 * p["g"] * p["R"], p["n"] + 1)),
+    },
+    "orbital_angular_momentum_ratio": {
+        "params": {"mn": r"m_B/m_A=(\d+)", "md": r"m_B/m_A=\d+/(\d+)", "rn": r"r_B/r_A=(\d+)", "rd": r"r_B/r_A=\d+/(\d+)"},
+        "compute": lambda p: sp.Rational(p["mn"], p["md"]) * sp.sqrt(sp.Rational(p["rn"], p["rd"])),
+    },
+    "modified_force_period_exponent": {
+        "params": {"pn": r"R\^\{-(\d+)/", "pd": r"R\^\{-\d+/(\d+)"},
+        "compute": lambda p: sp.Rational(p["pn"], p["pd"]) + 1,
+    },
+    "seconds_pendulum_height": {
+        "params": {"k": r"\$g=(\d+)\\pi", "n": r"\$h=(\d+)R"},
+        "compute": lambda p: sp.Rational(p["k"], (p["n"] + 1) ** 2),
+    },
+    "g_at_height_fraction": {
+        "params": {"g": r"planet is \$(\d+)", "n": r"\$h=(\d+)R"},
+        "compute": lambda p: sp.Rational(p["g"], (p["n"] + 1) ** 2),
+    },
+    "weight_on_planet": {
+        "params": {"W": r"\$W=(\d+)", "gd": r"=(\d+)/\d+\$, its weight", "gn": r"=\d+/(\d+)\$, its weight"},
+        "compute": lambda p: sp.Rational(p["W"] * p["gd"], p["gn"]),
+    },
+    "orbital_speed_surface": {
+        "params": {"g": r"\$g=(\d+)", "R": r"\$R=(\d+)"},
+        "compute": lambda p: sp.sqrt(sp.Rational(p["g"] * p["R"] * 1000)) / 1000,
+    },
+    "near_surface_period": {
+        "params": {"R": r"\$R=(\d+)", "g": r"\$g=(\d+)"},
+        "compute": lambda p: 2 * sp.pi * sp.sqrt(sp.Rational(p["R"], p["g"])),
+    },
+    "density_period_ratio": {
+        "params": {"T1": r"T_1=(\d+)", "T2": r"T_2=(\d+)"},
+        "compute": lambda p: sp.Rational(p["T1"] ** 2, p["T2"] ** 2),
+    },
+    "satellite_energy_relation": {
+        "params": {"E0": r"E_0=(-?\d+)"},
+        "compute": lambda p: 2 * p["E0"],
+    },
+    "perihelion_speed_ratio": {
+        "params": {"rp": r"r_p=(\d+)", "vp": r"v_p=(\d+)", "ra": r"r_a=(\d+)"},
+        "compute": lambda p: sp.Rational(p["vp"] * p["rp"], p["ra"]),
+    },
+    "two_mass_potential": {
+        "params": {"a": r"\$a=(\d+)", "GM": r"GM=(\d+)", "x": r"\$x=(\d+)"},
+        "compute": lambda p: sp.Rational(-2 * p["GM"]) / sp.sqrt(p["x"] ** 2 + p["a"] ** 2),
+    },
+    "rotation_weightlessness_omega": {
+        "params": {"R": r"\$R=(\d+)", "g": r"\$g=(\d+)"},
+        "compute": lambda p: sp.sqrt(sp.Rational(p["g"], p["R"])),
+    },
+    "g_depth_value": {
+        "params": {"g": r"\$g=(\d+)", "R": r"\$R=(\d+)", "d": r"\$d=(\d+)"},
+        "compute": lambda p: p["g"] * (1 - sp.Rational(p["d"], p["R"])),
+    },
+    "relative_angular_velocity": {
+        "params": {"T1": r"T_1=(\d+)", "T2": r"T_2=(\d+)"},
+        "compute": lambda p: 2 * sp.pi * abs(sp.Rational(1, p["T1"]) - sp.Rational(1, p["T2"])),
+    },
+    "height_for_g_percent_change": {
+        "params": {"pp": r"about \$(\d+)\\%", "R": r"\$R=(\d+)"},
+        "compute": lambda p: sp.Rational(p["pp"] * p["R"], 200),
+    },
+    "binding_energy_satellite": {
+        "params": {"m": r"\$m=(\d+)", "r": r"\$r=(\d+)", "GM": r"\$GM=(\d+)"},
+        "compute": lambda p: sp.Rational(p["GM"] * p["m"], 2 * p["r"]),
+    },
+    "orbital_speed_at_height": {
+        "params": {"r": r"\$r=(\d+)", "GM": r"\$GM=(\d+)"},
+        "compute": lambda p: sp.sqrt(sp.Rational(p["GM"], p["r"])),
+    },
+    "work_infinity_centre": {
+        "params": {"m": r"\$m=(\d+)", "R": r"\$R=(\d+)", "g": r"\$g=(\d+)"},
+        "compute": lambda p: sp.Rational(-3 * p["m"] * p["g"] * p["R"], 2),
+    },
+    "escape_velocity_density_ordering": {
+        "params": {"R1": r"R_A=(\d+)", "v1": r"v_A=(\d+)", "R2": r"R_B=(\d+)"},
+        "compute": lambda p: sp.Rational(p["v1"] * p["R2"], p["R1"]),
+    },
+    "triangle_rearrangement_work": {
+        "params": {"m1": r"m_1=(\d+)", "m2": r"m_2=(\d+)", "m3": r"m_3=(\d+)", "a1": r"a_1=(\d+)", "a2": r"a_2=(\d+)", "G": r"\$G=(\d+)"},
+        "compute": lambda p: p["G"] * (p["m1"] * p["m2"] + p["m2"] * p["m3"] + p["m3"] * p["m1"]) * (sp.Rational(1, p["a1"]) - sp.Rational(1, p["a2"])),
+    },
     # P06
     "elas_hooke_force": {
         "params": {"Y": r"\$Y=(\d+)", "A": r"\$A=(\d+)", "L0": r"\$L_0=(\d+)", "delta": r"\\Delta L=(\d+)"},
