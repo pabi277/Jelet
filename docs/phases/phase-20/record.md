@@ -4640,3 +4640,34 @@ with ≥4 distinct stems (verified in `test_p04_exactfour.py`).
   `1a29333525da7944`). Tracker stays `GATES GREEN — Step 8 review pending`;
   P04 is **not** DONE. Re-review requested on range `49c43b0..e48c6f6`
   (+ this docs-only verdict commit).
+
+#### Step 8 Round-2 verdict — NEEDS DISCUSSION + resolution evidence (2026-12-20)
+
+- **Verdict (reviewer, on `20f696b`): NEEDS DISCUSSION** — 1 MAJOR,
+  environment-only: the full `node --test tests/*.test.mjs` result could
+  not be independently confirmed in the reviewer environment (2
+  calibration freshness tests failed: no SymPy-capable interpreter found;
+  the `JELET_PYTHON` retry exceeded the execution window). No code defect
+  found; the reviewer independently passed `verify_bank` (42/3,376),
+  `render_check` (42/3,376), P04 exact-four (10/10), calibration
+  `--check`, corpus, solutions SymPy, tokens/links, and version;
+  `check_practice_matrix` not run (acknowledged).
+- **Resolution evidence (author environment; no code changed since the
+  green full run):** targeted re-run of exactly the affected files with
+  the interpreter discovery env var set —
+  `JELET_PYTHON=/tmp/pyq_work/venv/bin/python node --test
+  tests/phase17-qa-harness.test.mjs tests/phase18-calibration.test.mjs`
+  → **42 pass / 0 fail, exit 0** (incl. `calibration_report.py --check
+  passes on the committed report` and `…catches a tampered report`).
+  The full-suite author result stands as recorded in Step 5 above
+  (**271/271, exit 0**). Reproduction recipe for any environment lacking
+  sympy: `python3 -m venv /tmp/pyq_work/venv && /tmp/pyq_work/venv/bin/pip
+  install sympy==1.14.0`, then run the targeted command above (or split
+  the full suite into per-file batches to fit the execution window).
+- **Infra note:** sandbox wipe mid-cycle (HEAD → base, venv lost) —
+  recovered via fetch + mixed reset to `20f696b` + venv recreation;
+  worktree clean, zero code/content change.
+- **Re-review requested:** confirm acceptance of the targeted evidence
+  plus the reviewer's own individually-passed gates, or re-run the
+  recipe above. Tracker stays `GATES GREEN — Step 8 review pending`;
+  P04 is **not** DONE.
