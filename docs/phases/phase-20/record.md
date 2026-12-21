@@ -5083,3 +5083,53 @@ Tracker stays `GATES GREEN — Step 8 re-review pending`; P04 not DONE.
   - node tests: 271/271 pass, exit 0 (incl. phase17 harness at the 3,580 total and phase18 calibration freshness)
   - practice matrix: SKIPPED (no puppeteer-core in sandbox; acknowledged,
     same as P04/P05)
+
+#### Step 8 Round-1 verdict — CHANGES REQUIRED + remediation (2026-12-21)
+
+- **Verdict (independent reviewer session, range `e8239ba..8cd3d97`):
+  CHANGES REQUIRED** — 1 BLOCKER + 1 MINOR. The reviewer reproduced
+  green: verify_bank/render 42/3,580/0, corpus 400/400, solutions
+  400/400, exact-four 10/10, bump in sync, tokens 0 findings,
+  phase17+phase18 node 42/42 (incl. calibration `--check` on the
+  committed report and the tampered-fixture negative test), retained-16
+  byte-identical, originality scan max similarity 0.557 (0 ≥ 0.6), and a
+  full first-principles re-derivation of all 27 new templates — 24/27
+  correct, one wrong.
+- **BLOCKER (`elastic_moduli_relation` wrong physics) — RESOLVED.**
+  The template encoded ν = (n−2)/(2n) instead of ν = n/2 − 1 from
+  Y = 2G(1+ν) (the identity in its own concept note and in
+  `_data/units/P06.json`), with a pool (n up to 12) mostly violating
+  ν ≤ 0.5; all four emitted items (q049–q052) were wrongly keyed and
+  every automated gate was blind to it (SPEC↔emitter self-consistency
+  only). Fix in this commit: `ans = n/2 − 1`; pool restricted to the
+  physical isotropic range n ∈ (2, 3] (10 values, ν ∈ [0.05, 0.5]);
+  concept note corrected to ν = Y/2G − 1; SPEC `compute` corrected;
+  docstring trace corrected (JELET 2021 Q90 key B = 0.25,
+  corpus-verified during remediation — the shipped "0.1" was derived
+  from the same wrong formula). Bank diff vs `8cd3d97` touches **only**
+  q049–q052; new keys first-principles correct (n=2.8→2/5, 2.2→1/10,
+  2.3→3/20, 2.9→9/20) and solutions self-consistent. Authoring miss
+  acknowledged: the Step-5 suite proved the SPEC agrees with the
+  emitter, never that the physics is right — criterion 1
+  (first-principles re-derivation) is what caught it.
+- **MINOR (tokens file-count) — noted, no code impact:** Step-6's
+  "630 files scanned" was the author-environment count with all six
+  gitignored corpora present; the reviewer environment (corpora
+  absent) reported 624 and the remediation environment (one corpus)
+  625 — 0 findings everywhere; variance is corpora presence only
+  (same observation class as P04).
+- **Remediation gates:** verify_bank 42/3,580/0 · render 3,580/0 ·
+  corpus 400/400 · solutions 400/400 · tokens 0 findings · bump in
+  sync · exact-four 11/11 (incl. a new first-principles guard for
+  `elastic_moduli_relation`: expected ν derived in the test from
+  Y = 2G(1+ν), checked against both the SPEC compute and every shipped
+  keyed option) · 2,000-seed float sweep of
+  `elastic_moduli_relation` clean (10 distinct stems) · targeted node
+  phase17+phase18: 42/42 pass, exit 0. Calibration capacity unchanged (pool
+  cardinality and all counts unchanged; `CALIBRATION_REPORT.md`
+  untouched by this commit) — freshness proven by the phase18 gates
+  in the targeted run.
+- **Delta re-review requested** (range `8cd3d97..<this commit>`):
+  `elastic_moduli_relation` emitter/SPEC/docstring fix, q049–q052
+  regeneration, remediation gates. Tracker stays pending; P06 is
+  **not** DONE until delta APPROVE.

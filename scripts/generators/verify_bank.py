@@ -5564,7 +5564,7 @@ SPECS = {
     },
     "elastic_moduli_relation": {
         "params": {"n": r"is \$([\d.]+)\$ times"},
-        "compute": lambda p: (p["n"] - 2) / (2 * p["n"]),
+        "compute": lambda p: p["n"] / 2 - 1,
     },
     "elastic_stress_from_strain": {
         "params": {"Ym": r"Y=([\d.]+)\\times10", "Ye": r"Y=[\d.]+\\times10\^\{(\d+)\}", "eps": r"strain of \$([\d.]+)\$"},

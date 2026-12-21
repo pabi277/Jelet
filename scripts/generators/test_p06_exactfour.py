@@ -153,6 +153,30 @@ class P06ExactFourRegression(unittest.TestCase):
             self.assertIn(tpl, SPECS, tpl)
             self.assertEqual(_derive(q, tpl), q["key"]["correct"], q["id"])
 
+    def test_elastic_moduli_relation_first_principles(self):
+        """Step-8 Round-1 blocker guard: Y = 2G(1+nu) implies
+        nu = Y/(2G) - 1 = n/2 - 1 for Y/G = n (JELET 2021 Q90 anchor:
+        n = 2.5 -> nu = 1/4). The expected values below are derived from
+        that identity here, not from the emitter or the SPEC, so a shared
+        emitter/SPEC algebra error cannot pass by self-consistency."""
+        spec_compute = SPECS["elastic_moduli_relation"]["compute"]
+        for n in (sp.Rational(21, 10), sp.Rational(5, 2), sp.Rational(3, 1)):
+            expected = n / 2 - 1
+            self.assertEqual(sp.simplify(spec_compute({"n": n}) - expected), 0, f"SPEC n={n}")
+        for q in self.bank["questions"]:
+            if _tpl_of(q) != "elastic_moduli_relation":
+                continue
+            m = re.search(r"is \$([\d.]+)\$ times", q["stemLatex"])
+            self.assertIsNotNone(m, q["id"])
+            n = sp.Rational(m.group(1))
+            expected = n / 2 - 1
+            self.assertTrue(0 < expected <= sp.Rational(1, 2),
+                            f"{q['id']}: unphysical nu={expected} for n={n}")
+            keyed = [o for o in q["options"] if o["id"] in q["key"]["correct"]]
+            self.assertEqual(len(keyed), 1, q["id"])
+            self.assertEqual(sp.simplify(_parse_value(keyed[0]["latex"]) - expected), 0,
+                             f"{q['id']}: keyed option != first-principles nu")
+
     def test_every_option_parses_exactly_and_is_unique(self):
         """No decimal-leaking options and no duplicated distractors."""
         for q in self.bank["questions"]:

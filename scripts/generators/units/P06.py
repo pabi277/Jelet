@@ -246,16 +246,16 @@ class P06PoissonDiameterStrain(BaseGenerator):
 
 class P06ElasticModuliRelation(BaseGenerator):
     """Tier 1 — PYQ-backed (JELET 2021 Q90: Young's modulus 2.5 times the
-    shear modulus; Poisson ratio 0.1)."""
+    shear modulus; Poisson ratio 0.25)."""
 
     unit_id = "P06"; subject_id = "PHYS"; template = "elastic_moduli_relation"
     difficulty = "medium"; tags = ["elasticity", "moduli-relation"]
 
     def make(self, rng: SeededRNG):
-        n_s = rng.choice(["2.5", "3", "4", "5", "6", "8", "10", "12", "3.5", "4.5"])
+        n_s = rng.choice(["2.1", "2.2", "2.3", "2.4", "2.5", "2.6", "2.7", "2.8", "2.9", "3"])
         n = sp.Rational(n_s)
-        ans = sp.simplify((n - 2) / (2 * n))
-        values = _p06_distinct([ans, (n - 2) / n, ans / 2, 1 / (2 * n)])
+        ans = sp.simplify(n / 2 - 1)
+        values = _p06_distinct([ans, (n - 2) / (2 * n), 1 - ans, 2 * ans])
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
@@ -266,8 +266,8 @@ class P06ElasticModuliRelation(BaseGenerator):
             "correct_letters": correct,
             "solution": {
                 "conceptSummary": (
-                    "For an isotropic solid $Y=2G(1+\\nu)$, so with $Y/G=n$ one gets "
-                    "$\\nu=\\dfrac{n-2}{2n}$."
+                    "For an isotropic solid $Y=2G(1+\\nu)$, so "
+                    "$\\nu=\\dfrac{Y}{2G}-1$."
                 ),
                 "steps": [
                     {"stepNumber": 1, "title": "Relate the moduli",
@@ -277,7 +277,7 @@ class P06ElasticModuliRelation(BaseGenerator):
                     {"stepNumber": 2, "title": "Solve for Poisson ratio",
                      "bodyLatex": f"$\\nu = {latex_expr(ans)}$."},
                 ],
-                "verification_note": f"sympy: nu = (({n_s}) - 2)/(2*({n_s})) = {ans}.",
+                "verification_note": f"sympy: nu = ({n_s})/2 - 1 = {ans}.",
             },
         }
 
