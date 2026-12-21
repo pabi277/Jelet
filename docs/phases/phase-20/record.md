@@ -4511,3 +4511,480 @@ re-staged (never committed).
 - **Execution:** `gh pr merge 36 --merge` on the owner's instruction —
   no self-approval (the owner is the approver here); PR #4 remains
   untouched; no other PRs open.
+
+## P04 — Work, Power & Energy (Phys-D) — execution record (2026-12-20, owner order "Start p04" — full Steps 1→8 cycle)
+
+### Step 0 — survey and inventory
+
+- **Unit** `_data/units/P04.json` (official code `Phys-D`, 13 `pyqIds`); syllabus
+  `docs/01-PRODUCT-AND-EXAM-SPEC.md:142`; F01 `W=∫F·dr=ΔK`, `K=p²/2m`; F02
+  `Fx=−dU/dx`, spring `½kx²`, `P=F·v`; F03 loop string `√(gR)`/`√(5gR)`, rod
+  `√(4gR)`, `e=(v2−v1)/(u1−u2)`, `hₙ=e²ⁿh₀`. Study anchors: momentum +50% ⇒ KE
+  +125%; `h₀=16, e=0.5`, 2nd bounce `=1 m`.
+- **Combined P04 pool 129** (repo 13 + JELET2026 1 + legacy 8 + WBJEE 15 +
+  JEE 92). Inventory frozen at **31 new templates (27 Tier-1 PYQ-backed + 4
+  Tier-2 canonical) + 4 legacy = 35 templates × 4 = 140 Qs**.
+- **Tier-3 exclusions (recorded):** electrostatics potential-gradient forms
+  (WBJEE solved 144/119; repo `2023q050`, `2024q057/061/065` `U(x)` figure
+  items) — outside Phys-D `F(x)/U(x)` mechanics scope and figure-dependent;
+  rolling-disc energy (repo `2025q054`) — figure-dependent, already covered by
+  P03 `rolling_energy`; disc-rotation figure item (repo `2022q048`) —
+  figure-dependent; internally inconsistent corpus items JEE P04-011 /
+  P04-018 (stated data contradicts the corpus solution) — not templated;
+  WBJEE 2025Q30 corpus key for total bounce distance is **wrong** — the correct
+  formula `h(1+e²)/(1−e²)` was authored instead.
+
+### Steps 1–4 — authoring, registry, SPECs, rebuild
+
+- **Step 1** — `scripts/generators/units/P04.py` (~1,379 lines): helpers
+  `p04_values` (dedup + fallback pad) and `p04_cos_deg`; the **4 legacy**
+  classes (`wpe_work`, `wpe_kinetic`, `wpe_power`, `wpe_potential`) untouched
+  (retained seed traces work `[29000,29101,29200,29300]`, kinetic
+  `[30000,30100,30201,30300]`, power `[31000,31100,31200,31300]`, potential
+  `[32000,32100,32200,32300]`), and **31 new** classes appended (all
+  designed `g=10`, plain numeric Category-I options via
+  `build_options(rng, values, [0])`):
+  `work_energy_x_of_t` (ΔK from `x(t)=αt²+βt`), `sand_penetration_force`
+  (`mg(h+d)/d`), `v_of_x_work` (`½m(ax_f²)²`), `zero_work_coefficient`
+  (solve `b=−(Fx·dx+Fz·dz)/dy`), `vector_force_work` (`F·Δr`),
+  `time_force_power` (`Fx=at, Fy=bt²`, `P=F·v` at `T`), `poly_force_work`
+  (`∫₀ᴸ(α+βx²)dx`), `linear_force_rest_distance` (`2A/B`),
+  `friction_work_distance` (`μmg·s`), `angled_force_work` (`Fd·cosθ`,
+  θ∈{60°,120°}), `incline_friction_work` (`μmg·cos60°·s`),
+  `spring_potential_energy` (`½kx²`), `spring_release_speed` (`x√(k/m)`,
+  curated pairs), `spring_constant_force_max` (`2F/k`),
+  `potential_gradient_force` (`−(2ax₀+b)`), `bounce_height_after_n`
+  (`h₀e²ⁿ`), `bounce_total_distance` (`h(1+e²)/(1−e²)`, corrected key),
+  `groove_restitution_interval` (`t/e`), `pendulum_max_ke`
+  (`mgl(1−cosθ)`), `ke_pe_ratio_height` (`S/(r+1)`), `fall_speed_height`
+  (`√(20(S−h))`, curated drops), `bullet_penetration_extra` (`4s/5`),
+  `chain_table_work` (`m_h·gL/2`), `drag_work_drop` (`½mv²−mgH`),
+  `drilling_power_heating` (`ηPt/(100Ms)`), `constant_power_speed`
+  (`√(2Pt/m)`), `conservative_work_potential_diff` (`Ui−Uf`),
+  `momentum_ke_value` (`p²/2m`), `ke_gain_percent` (`((1+q/100)²−1)·100`),
+  `equal_momentum_ke_ratio` (`m₂/m₁`), `vertical_loop_bottom_speed`
+  (`√(5gR)=√(50R)`, perfect-square radii).
+- **Step 2** — `scripts/generators/registry.py`: 31 imports + **31 entries**
+  appended at the end of the P04 block (35 total, alphabetical order, 0
+  duplicates; no name collisions with existing templates).
+  `bank_builder.py`: `LEGACY_ID_SLOTS["P04"] = {wpe_work, wpe_kinetic,
+  wpe_power, wpe_potential}`, `EXACT_FOUR_UNITS` += `P04`, `PER_TEMPLATE_TPL
+  = 4` for all 35 templates.
+- **Step 3** — `scripts/generators/verify_bank.py`: **31 SPECs** inserted
+  before `# P05` — every `compute` independently re-derives the keyed option
+  from the stem's printed parameters (multi-seed sweep: 8-ok threshold,
+  seeds 84000+, 0 regex/float/match errors, ≥4 distinct stems per template).
+- **Step 4 rebuild** — `_data/practice-sets/unlimited-P04.json` +
+  `_data/solutions/practice-unlimited-P04.solutions.json`: **140 questions
+  (35 × 4)**, `qNumber` 1..140, ids retain legacy slots (tail `q162–q164`),
+  `maxTwelfths 1680`. Manifest P04 entry: `questionCount 40→140`,
+  `maxTwelfths 480→1680`. After every build the 8 foreign newline-only
+  files (M06/M07/M09/P01 banks+solutions) are restored via `git checkout --`
+  and the manifest trailing newline re-appended — final worktree = exactly
+  the 9 P04-scope files + untracked test.
+- **Pre-gate build fixes (recorded):** (1) negative-factor presentation in
+  solution bodies (`(…)` parenthesised after `\cdot`/`+`) in
+  `zero_work_coefficient`/`potential_gradient_force` steps;
+  (2) `\cdots` in `bounce_total_distance` conceptSummary trips verify_bank's
+  `\cdot<letter>` broken-macro scan — replaced with `\ldots`;
+  (3) `drilling_power_heating` infinite redraw loop (time pool never
+  divisible for some `(P,M,s,η)`) — replaced with a gcd-multiple time
+  choice guaranteeing an integral ΔT; (4) `constant_power_speed` duplicate
+  distractor (`√(2Pt/(2m))` = the key) replaced with `ans/2`.
+
+### Step 5 — gate suite
+
+| Gate | Result |
+|---|---|
+| `verify_bank.py --all` | **PASS** — 42 files, 3,376 questions, **0 failures** |
+| `render_check.mjs` | **PASS** — 42 files, 3,376 questions, 0 errors |
+| `calibration_report.py` REGEN + `--check` | **PASS** — report rewritten for P04 then `[ok] … in sync` (matrix_total=9,356, repo=400, unlimited=3,376, after_repo=3,776, after_full=12,732, scarce_units=6, all_ge_40=True, generator_capacity_total=17,203) |
+| `verify_corpus.py` | **PASS** — 400/400 questions, 109 figures, 42 units |
+| `verify_solutions_sympy.py` | **PASS** — 400/400 solutions (pre-existing ⚠️ interpretation warning lines, all paper-item notes) |
+| `check_tokens_and_links.mjs` | **PASS** — 629 files (622 tracked + 7 staged gitignored `google_drive/` corpora), **0 findings** |
+| `bump_version.mjs --check` | **PASS** — in sync `2026-11-29-57943ab` (SW `jelet-v3-sw-35`) |
+| `check_practice_matrix.mjs` | **SKIPPED** — no `puppeteer-core` (precedent P01–P03, acknowledged) |
+| `node --test tests/*.test.mjs` | **PASS** — **271/271** tests, 0 fail, exit 0 |
+| `test_p04_exactfour.py` | **PASS** — 10/10 (exact-four counts + id order incl. retained/tail slots, retained-legacy SHA256 pinned ×16 + seed traces, deterministic rebuild equals bank+solutions, SPEC re-derivation of all 124 new questions, option parse/uniqueness/no floats, stem LaTeX sanity, multiseed stress ≥12 gens/template with ≥4 distinct stems, solution-text leak scan with P04 allow-set `{a,m,r,s,t,v}`, tier tags 27/4 with exam years, tampered-stem rejection ×3) |
+
+`tests/phase17-qa-harness.test.mjs` totals updated `3276 → 3376`
+(lines 62, 75; allowed by reviewer-prompt criterion 10).
+
+### The 4 rule
+
+Every existing and new template yields **exactly 4 questions**: 4 legacy +
+31 new = 35 templates × 4 = **140** (bank was 40). Pool exhaustion below
+four: none — every template's multi-seed stress produced ≥12 generations
+with ≥4 distinct stems (verified in `test_p04_exactfour.py`).
+
+### Step 8 — review requested (2026-12-20)
+
+- **Step 8:** reviewer prompt written out in full in chat; tracker P04 row
+  set to `GATES GREEN — Step 8 review pending` (verdict pending — no
+  self-approval, no DONE without the reviewer). Template names in the
+  commit: see the commit message below.
+- **Mail system section included in the prompt** (file part DONE at
+  `006829e`); status email actually sent via the Gmail connector each reply.
+
+#### Step 8 Round-1 verdict — NEEDS DISCUSSION (2026-12-20, procedural only)
+
+- **Verdict (reviewer, on `e48c6f6`): NEEDS DISCUSSION** — no code findings;
+  the review could not run because the reviewer checkout was on
+  `arena/4623ebc0-jelet` at base `49c43b0` without commit `e48c6f6`.
+  Author-side verification: this session's branch is
+  `arena/66b577ec-jelet` (fixed; cannot switch/push other branches), HEAD =
+  `e48c6f6`, and `origin/arena/66b577ec-jelet` = `e48c6f6` — the commit is
+  available on the remote; the reviewer session must fetch/check out that
+  branch (or detach at `e48c6f6`) and re-run. Mail rule confirmed present
+  (`reviewer-prompt.md` lines 15–22; status email sent id
+  `1a29333525da7944`). Tracker stays `GATES GREEN — Step 8 review pending`;
+  P04 is **not** DONE. Re-review requested on range `49c43b0..e48c6f6`
+  (+ this docs-only verdict commit).
+
+#### Step 8 Round-2 verdict — NEEDS DISCUSSION + resolution evidence (2026-12-20)
+
+- **Verdict (reviewer, on `20f696b`): NEEDS DISCUSSION** — 1 MAJOR,
+  environment-only: the full `node --test tests/*.test.mjs` result could
+  not be independently confirmed in the reviewer environment (2
+  calibration freshness tests failed: no SymPy-capable interpreter found;
+  the `JELET_PYTHON` retry exceeded the execution window). No code defect
+  found; the reviewer independently passed `verify_bank` (42/3,376),
+  `render_check` (42/3,376), P04 exact-four (10/10), calibration
+  `--check`, corpus, solutions SymPy, tokens/links, and version;
+  `check_practice_matrix` not run (acknowledged).
+- **Resolution evidence (author environment; no code changed since the
+  green full run):** targeted re-run of exactly the affected files with
+  the interpreter discovery env var set —
+  `JELET_PYTHON=/tmp/pyq_work/venv/bin/python node --test
+  tests/phase17-qa-harness.test.mjs tests/phase18-calibration.test.mjs`
+  → **42 pass / 0 fail, exit 0** (incl. `calibration_report.py --check
+  passes on the committed report` and `…catches a tampered report`).
+  The full-suite author result stands as recorded in Step 5 above
+  (**271/271, exit 0**). Reproduction recipe for any environment lacking
+  sympy: `python3 -m venv /tmp/pyq_work/venv && /tmp/pyq_work/venv/bin/pip
+  install sympy==1.14.0`, then run the targeted command above (or split
+  the full suite into per-file batches to fit the execution window).
+- **Infra note:** sandbox wipe mid-cycle (HEAD → base, venv lost) —
+  recovered via fetch + mixed reset to `20f696b` + venv recreation;
+  worktree clean, zero code/content change.
+- **Re-review requested:** confirm acceptance of the targeted evidence
+  plus the reviewer's own individually-passed gates, or re-run the
+  recipe above. Tracker stays `GATES GREEN — Step 8 review pending`;
+  P04 is **not** DONE.
+
+#### Step 8 Round-3 verdict — CHANGES REQUIRED + remediation (2026-12-20)
+
+- **Verdict (reviewer, correct-environment session on `7488699`):
+  CHANGES REQUIRED** — 1 MAJOR + 5 MINOR, 0 blockers. The reviewer
+  confirmed the full node suite independently (**271/271, exit 0**, per-file,
+  `JELET_PYTHON` set; phase18 2/2 green), verify_bank/render 3,376/0,
+  exact-four rule, retained-legacy identity (own diff, 0 mismatches),
+  schema, LaTeX scan (1,080 strings clean), originality, and commit
+  discipline. Matrix not run (no puppeteer-core, acknowledged). Tokens
+  622 files here vs 629 recorded — gitignored corpora variance, 0 findings.
+- **Finding 1 (MAJOR) — RESOLVED by authoring:** `jelet-2022-q047`
+  (in `_data/units/P04.json` pyqIds + practiceQuestions; retarding force
+  `F=-k/x`, `k=0.5 J`, 1 kg at 2 m/s, `x:10→100 m`, `ln10=2.3` →
+  `KE=0.85 J`, corpus key D) was unaccounted in Step 0. Remediation:
+  new Tier-1 template **`inverse_force_work`** (textbook PYQ values are
+  one of 12 curated `(m,v,k,ratio)` cases; all draws positive, exact
+  Rational keys, SPEC re-derives `½mv² − k·ln(x2/x1)`), registered
+  append-only, SPEC added, bank rebuilt **140→144 Qs** (36 templates),
+  harness totals `3376→3380`, calibration regenerated (capacity 17,255).
+  Repo pool now fully accounted: 13 = 7 templated
+  (q047→`inverse_force_work`, q067, 2023q044, 2023q066, 2023q067,
+  2024q047, 2025q045) + 6 excluded with recorded reasons.
+- **Finding 2 (MINOR) — duplicate JEE-015 trace:** both
+  `ke_pe_ratio_height` and `fall_speed_height` docstrings now explicitly
+  state the shared single-item backing (JEE Main 2025, P04-JEE-015; the
+  fall-speed docstring defers to the ke/pe docstring as primary trace).
+- **Finding 3 (MINOR) — record inventory:** frozen per-template
+  `template | tier | trace | yield` table appended below.
+- **Finding 4 (MINOR) — dead draw removed:** `P04DrillingPowerHeating`
+  no longer draws `t` before overwriting it with the gcd-multiple
+  assignment (comment retained). Note: removing the draw shifts that
+  template's RNG stream — its four draws regenerated (keys unchanged in
+  kind, SPEC-verified).
+- **Finding 5 (MINOR) — `constant_power_speed` invariant enforced:**
+  parameter selection rewritten as a deterministic perfect-square
+  construction (target speed chosen first; `(P,t,m)` with `2Pt/m=v²`
+  exactly; `assert is_integer`). Its four draws regenerated clean.
+- **Finding 6 (observations) — recorded:** Round-2 question resolved by
+  the Round-3 reviewer's own 271/271 run. `bounce_total_distance` draws
+  are the parameterized pairs `(h,e)` = (18, 1/2), (24, 1/2), (18, 1/3),
+  (24, 1/3) — four distinct pairs, no single verbatim constant pair.
+  Remaining observations accepted as-is (no action).
+
+##### P04 frozen inventory (Step 6 evidence, post-remediation)
+
+| Template | Tier | Trace | Yield |
+|---|---|---|---:|
+| `wpe_work` | legacy | retained seeded draws | 4 |
+| `wpe_kinetic` | legacy | retained seeded draws | 4 |
+| `wpe_power` | legacy | retained seeded draws | 4 |
+| `wpe_potential` | legacy | retained seeded draws | 4 |
+| `angled_force_work` | Tier 1 | PYQ-backed (JEE Main 2025, P04-JEE-019: work done by a | 4 |
+| `bounce_height_after_n` | Tier 1 | PYQ-backed (WBJEE 2025 PC Q30 bounce family, and the P04 | 4 |
+| `bounce_total_distance` | Tier 1 | PYQ-backed (WBJEE 2025 PC Q30: total distance covered by | 4 |
+| `bullet_penetration_extra` | Tier 1 | PYQ-backed (JEE Main 2024, P04-JEE-021: further penetration | 4 |
+| `chain_table_work` | Tier 1 | PYQ-backed (WBJEE 2023 PC Q30: work to pull a hanging | 4 |
+| `constant_power_speed` | Tier 1 | PYQ-backed (JELET 2023 q044: constant power supplied to a | 4 |
+| `conservative_work_potential_diff` | Tier 1 | PYQ-backed (JEE Main 2026, P04-JEE-002, and JEE Main 2025, | 4 |
+| `drag_work_drop` | Tier 1 | PYQ-backed (JEE Main 2026, P04-JEE-008: work done by an | 4 |
+| `drilling_power_heating` | Tier 1 | PYQ-backed (JELET 2024 q047: temperature rise from a | 4 |
+| `equal_momentum_ke_ratio` | Tier 2 | canonical gap-fill (P04 unit scope section 1: at equal | 4 |
+| `fall_speed_height` | Tier 1 | PYQ-backed (JEE Main 2025, P04-JEE-015: speed at a given | 4 |
+| `friction_work_distance` | Tier 1 | PYQ-backed (JEE Main 2024, P04-JEE-022: work against | 4 |
+| `groove_restitution_interval` | Tier 1 | PYQ-backed (JELET legacy 2019 Q83: second impact interval | 4 |
+| `incline_friction_work` | Tier 1 | PYQ-backed (JEE Main 2026, P04-JEE-007: work done by | 4 |
+| `ke_gain_percent` | Tier 2 | canonical gap-fill (P04 unit scope section 1: percentage | 4 |
+| `ke_pe_ratio_height` | Tier 1 | PYQ-backed (JEE Main 2025, P04-JEE-015: height where the | 4 |
+| `linear_force_rest_distance` | Tier 1 | PYQ-backed (JELET 2022 q067: particle from rest under | 4 |
+| `momentum_ke_value` | Tier 2 | canonical gap-fill (P04 unit scope section 1: the | 4 |
+| `pendulum_max_ke` | Tier 1 | PYQ-backed (JELET 2026 Q54: maximum kinetic energy of a | 4 |
+| `poly_force_work` | Tier 1 | PYQ-backed (JEE Main 2025, P04-JEE-010: work of | 4 |
+| `potential_gradient_force` | Tier 1 | PYQ-backed (JELET 2023 q067: force from a quadratic | 4 |
+| `sand_penetration_force` | Tier 1 | PYQ-backed (JEE Main 2026, P04-JEE-003: average resistive | 4 |
+| `spring_constant_force_max` | Tier 1 | PYQ-backed (JELET 2023 q066: constant horizontal force on | 4 |
+| `spring_potential_energy` | Tier 1 | PYQ-backed (WBJEE 2022, WBJEE-SOLVED-093: elastic | 4 |
+| `spring_release_speed` | Tier 1 | PYQ-backed (JEE Main 2026, P04-JEE-020: speed of a | 4 |
+| `time_force_power` | Tier 1 | PYQ-backed (JEE Main 2026, P04-JEE-006, and JEE Main 2025, | 4 |
+| `v_of_x_work` | Tier 1 | PYQ-backed (JEE Main 2026, P04-JEE-004: work from a | 4 |
+| `vector_force_work` | Tier 1 | PYQ-backed (JEE Main 2026, P04-JEE-005, and JELET 2025 | 4 |
+| `vertical_loop_bottom_speed` | Tier 2 | canonical gap-fill (P04 unit scope section 3: minimum | 4 |
+| `work_energy_x_of_t` | Tier 1 | PYQ-backed (JEE Main 2026, P04-JEE-001: work between two | 4 |
+| `zero_work_coefficient` | Tier 1 | PYQ-backed (JEE Main 2025, P04-JEE-009: value of a force | 4 |
+| `inverse_force_work` | Tier 1 | PYQ-backed (JELET 2022 q047: retarding force F = -k/x acting | 4 |
+
+#### Round-3 remediation gate suite (fixed tree)
+
+| Gate | Result |
+|---|---|
+| `scripts/generators/test_p04_exactfour.py` | **PASS** — 10/10 (counts now 36 templates / 144 Qs; tiers 28/4) |
+| `verify_bank.py --all` | **PASS** — 42 files, **3,380**, 0 failures |
+| `scripts/generators/render_check.mjs` | **PASS** — 42 files, **3,380**, 0 errors |
+| `verify_corpus.py` | **PASS** — 400/400, 109 figures, 42 units |
+| `verify_solutions_sympy.py` | **PASS** — 400/400 |
+| `check_tokens_and_links.mjs` | **PASS** — **622** files (corpora not staged in this sandbox), 0 findings |
+| `bump_version.mjs --check` | **PASS** — in sync `2026-11-29-57943ab` / SW `jelet-v3-sw-35` |
+| `calibration_report.py` REGEN + `--check` | **PASS** — rewritten then `[ok] … in sync` (unlimited 3,380; capacity 17,255; all_ge_40=True) |
+| `git diff --check` | **PASS** — clean |
+| `node --test tests/phase17-qa-harness.test.mjs tests/phase18-calibration.test.mjs` | **PASS** — **42/42**, exit 0 (affected-gate rerun; full suite 271/271 confirmed by Round-3 reviewer on the pre-remediation tree and unaffected apart from totals/calibration) |
+| `scripts/generators/check_practice_matrix.mjs` | **SKIPPED** — no `puppeteer-core` (precedent, acknowledged) |
+
+Infra: sandbox wipe at cycle start (HEAD → base `49c43b0`, venv lost) —
+recovered via fetch + mixed reset to `7488699` + venv recreation
+(sympy 1.14.0); worktree verified clean before edits. One authoring
+defect caught pre-commit by the exact-four suite (quadrupled backslashes
+in the new class from the heredoc) — fixed and rebuilt before gates.
+**Focused delta re-review requested** (range `7488699..<this commit>`):
+`inverse_force_work` template/SPEC/registration, q047 accounting,
+MINOR 2–5 fixes, inventory table, regenerated bank/calibration.
+Tracker stays `GATES GREEN — Step 8 re-review pending`; P04 not DONE.
+
+#### Step 8 delta re-review verdict — APPROVE; Step 9 closure (2026-12-20)
+
+- **Delta re-review verdict (reviewer, range `7488699..cc3e07c`, correct
+  environment, extracted-tree read-only review): APPROVE** — no blocking
+  findings. Round-3 MAJOR properly remediated by authoring
+  `inverse_force_work` (all 12 curated cases key-checked; q165–q168
+  re-derived A/D/D/B; distractors unique; SPEC independent); repo pool
+  now accounts 13 = 7 templated + 6 excluded with recorded reasons.
+  MINOR 2–5 verified fixed (shared JEE-015 backing stated; 36-row
+  inventory parses 28 Tier-1 / 4 Tier-2 / 4 legacy, all yields 4;
+  drilling gcd-multiple `t` with regenerated q073–q076 re-derived;
+  constant-power perfect-square construction with q061–q064
+  re-derived). Bank integrity verified: 144 Qs, ids/qNumbers exact,
+  retained content byte-identical except the 8 expected RNG-shift draws
+  (q061–q064, q073–q076) + 4 additions; calibration P04 capacity
+  independently recomputed (869). Independent gate re-run green:
+  verify_bank 42/3,380/0 · render 3,380/0 · phase17 40/40 + phase18 2/2 ·
+  exactfour 10/10 · corpus 400/400 · solutions 400/400 · tokens 0
+  findings · bump in sync · matrix SKIPPED (no puppeteer-core,
+  acknowledged). Non-blocking observations noted (verdict-line
+  MINOR/observation labelling cosmetic; tokens file-count variance from
+  gitignored corpora; calibration regen wall-time expected).
+- **Disposition: APPROVED.** Step 8 is complete; **P04 marked DONE
+  (exact-four)** — 32 new templates (28 Tier-1 + 4 Tier-2), bank
+  40→144 Qs, unlimited total 3,380. No merge without owner sign-off.
+  Infra: sandbox wipe at closure start (HEAD → base) — recovered via
+  fetch + mixed reset to `cc3e07c`; worktree clean, docs-only closure.
+
+#### P05 Gravitation — Step 6 evidence: gates green (2026-12-20)
+
+- **Unit/baseline:** P05 Gravitation (Phys-E), branch `arena/66b577ec-jelet`,
+  base `49c43b0`. Templates 4 → 39 (4 legacy + 35 new: 35 Tier-1 + 0 Tier-2);
+  bank 40 → 156 Qs; unlimited total 3,380 → 3,496; calibration capacity
+  17,255 → 17,507 (P05 sampled capacity 69 → 321).
+- **Type inventory (Step 0 survey; tier-tagged, 35 new templates):**
+
+  | # | Template | Tier | Primary source |
+  |---|----------|------|----------------|
+  | 1 | `escape_velocity_planet_scale` | 1 | JEE Main 2025 P05-JEE-012 |
+  | 2 | `escape_velocity_density_scale` | 1 | JEE Main 2026 P05-JEE-001 |
+  | 3 | `delta_u_height` | 1 | JEE Main 2026 P05-JEE-003; JELET 2024 q063 |
+  | 4 | `g_percent_depth_height` | 1 | JEE Main 2026 P05-JEE-004 |
+  | 5 | `orbit_transfer_energy` | 1 | JEE Main 2026 P05-JEE-005 |
+  | 6 | `kepler_period_ratio_stars` | 1 | JEE Main 2026 P05-JEE-008 |
+  | 7 | `height_for_g_fraction` | 1 | JEE Main 2026 P05-JEE-009 |
+  | 8 | `kepler_period_scale` | 1 | JEE Main 2025 P05-JEE-010; WBJEE-SOLVED-141 |
+  | 9 | `period_percent_increase` | 1 | JEE Main 2025 P05-JEE-011 |
+  | 10 | `escape_energy_infinity` | 1 | JEE Main 2025 P05-JEE-013; JEE-002 KE part |
+  | 11 | `orbital_angular_momentum` | 1 | JEE Main 2025 P05-JEE-015; JELET 2026 Q45 |
+  | 12 | `g_scale_mass_radius` | 1 | JEE Main 2025 P05-JEE-016 |
+  | 13 | `satellite_ke_gR` | 1 | JEE Main 2025 P05-JEE-017 |
+  | 14 | `collapse_time_scale` | 1 | JEE Main 2025 P05-JEE-018 |
+  | 15 | `escape_speed_at_height` | 1 | JEE Main 2025 P05-JEE-019 |
+  | 16 | `orbital_angular_momentum_ratio` | 1 | JEE Main 2025 P05-JEE-020 |
+  | 17 | `modified_force_period_exponent` | 1 | JEE Main 2024 P05-JEE-021 |
+  | 18 | `seconds_pendulum_height` | 1 | JEE Main 2024 P05-JEE-022 |
+  | 19 | `g_at_height_fraction` | 1 | WBJEE 2023 WBJEE-SOLVED-004 |
+  | 20 | `weight_on_planet` | 1 | WBJEE 2022 WBJEE-SOLVED-273 |
+  | 21 | `orbital_speed_surface` | 1 | WBJEE 2020 WBJEE-SOLVED-095 |
+  | 22 | `near_surface_period` | 1 | JEE Main 2026 P05-JEE-006 |
+  | 23 | `density_period_ratio` | 1 | WBJEE 2023 PC Q32 |
+  | 24 | `satellite_energy_relation` | 1 | JELET 2025 q049; WBJEE 2026 PC Q2 |
+  | 25 | `perihelion_speed_ratio` | 1 | JELET 2025 q068 |
+  | 26 | `two_mass_potential` | 1 | JELET 2022 q049 |
+  | 27 | `rotation_weightlessness_omega` | 1 | JELET 2026 Q44 |
+  | 28 | `g_depth_value` | 1 | JEE Main 2026 P05-JEE-004 (depth part) |
+  | 29 | `relative_angular_velocity` | 1 | JELET 2024 q059 |
+  | 30 | `height_for_g_percent_change` | 1 | JELET 2024 q058 |
+  | 31 | `binding_energy_satellite` | 1 | JEE Main 2025 P05-JEE-013 family |
+  | 32 | `orbital_speed_at_height` | 1 | WBJEE 2020 WBJEE-SOLVED-095 (height variant) |
+  | 33 | `work_infinity_centre` | 1 | JELET 2026 Q64 |
+  | 34 | `escape_velocity_density_ordering` | 1 | JELET 2022 q064 |
+  | 35 | `triangle_rearrangement_work` | 1 | JEE Main 2026 P05-JEE-007 |
+
+  Tier counts: 35 Tier-1 + 0 Tier-2 (four templates initially tagged
+  Tier-2 were re-tagged Tier 1 at Step-8 Round-1 remediation — all 35
+  carry PYQ traces; see remediation note below).
+
+- **Per-template yield:** every template exactly 4 (39 × 4 = 156); no pool
+  exhaustion (builder exact-four hard-fails otherwise).
+- **Retained legacy:** first-4 draws of `grav_force` / `grav_accel` /
+  `grav_escape` / `grav_period` byte-identical (SHA-256 pins + seed traces
+  in `scripts/generators/test_p05_exactfour.py`); surplus slots q005–q010,
+  q015–q020, q025–q030, q035–q040 remain permanent holes.
+- **Repo PYQ accounting (7/7 templated):** jelet-2022-q049 →
+  `two_mass_potential` (numeric on-axis form; the |V(x)| graph form is
+  figure-dependent); jelet-2022-q064 → `escape_velocity_density_ordering`
+  (numeric ratio form of the ordering item); jelet-2024-q058 →
+  `height_for_g_percent_change`; jelet-2024-q059 →
+  `relative_angular_velocity`; jelet-2024-q063 → `delta_u_height`;
+  jelet-2025-q049 → `satellite_energy_relation`; jelet-2025-q068 →
+  `perihelion_speed_ratio`.
+- **Survey exclusions with reasons:** WBJEE 2025 PC Q18 (corpus Official
+  Answer field contradicts its own worked derivation — internally
+  inconsistent; pendulum-at-height templated cleanly via
+  `seconds_pendulum_height`); WBJEE 2023 PC Q35 (dimension-tuple answer for
+  a modified potential — outside the numeric-key family); WBJEE 2020 PC Q28
+  (tagged P05, projectile-plane content — P02 scope); JEE P05-JEE-014
+  (assertion–reason text item — numeric scope excludes; angular-momentum
+  conservation templated via `perihelion_speed_ratio` /
+  `orbital_angular_momentum`); WBJEE-SOLVED-117 (PE = mgh small-height form
+  — h-limit of `delta_u_height`, duplicate family); WBJEE-SOLVED-127
+  (decimal recall value ~7.27e-5 rad/s — exact-rational option policy;
+  omega = 2pi/T exercised via `relative_angular_velocity`);
+  WBJEE-SOLVED-147 (qualitative more/less item — text-keyed, outside
+  numeric scope; rotation effect templated via
+  `rotation_weightlessness_omega`); JEE P05-JEE-002 (fall from infinity:
+  KE part = `escape_energy_infinity`, speed part = legacy `grav_escape`).
+- **Inventory extension note:** the Step-0 freeze was 34 new templates;
+  `triangle_rearrangement_work` (JEE Main 2026 P05-JEE-007) was added at
+  Step-6 coverage closure — a distinct, cleanly templatable family with no
+  valid exclusion. Final: 35 new (35 Tier-1 + 0 Tier-2), bank 156.
+- **Gate results:**
+  - verify_bank: 42 files, 3,496 questions, 0 failures
+  - render_check: 42 files, 3,496 questions, 0 failures
+  - calibration: regenerated; `--check` in sync (capacity 17,507)
+  - verify_corpus: 400/400 questions, 109 figures
+  - verify_solutions_sympy: 400/400
+  - tokens/links: 0 findings (629 files scanned)
+  - bump_version --check: in sync
+  - practice matrix: SKIPPED (no puppeteer-core in sandbox; acknowledged)
+  - node tests: 271/271
+  - P05 exact-four regression (`test_p05_exactfour.py`): 10/10
+- **Design decisions/caveats:** all 35 new templates are numeric Cat-I (no
+  text SPECs — this unit has no in-scope figure/text families);
+  deterministic curated tuple pools (6–8 per template) with modelled-slip
+  distractors via `p05_values`; linearised items worded "approximately"
+  (`g_percent_depth_height`, `height_for_g_percent_change`,
+  `period_percent_increase`); every SPEC re-derives the key from printed
+  stem parameters only.
+- **Fixes during authoring/gates:** `two_mass_potential` solution-step
+  brace balance (verify_bank caught 4 failures; fixed + rebuilt);
+  `g_percent_depth_height` SPEC backslash-run correction (caught by
+  pre-build SPEC validation); conceptSummary literal-brace leaks fixed
+  (generic-n in `g_at_height_fraction`, generic-k in
+  `height_for_g_fraction`); parallel-edit races on registry/bank_builder
+  recovered pre-rebuild (registrations and EXACT_FOUR_UNITS /
+  LEGACY_ID_SLOTS re-applied sequentially; verified via unit_classes = 39
+  and the retained-ID hole pattern in the rebuilt bank).
+- Tracker → **GATES GREEN — Step 8 review pending**. P05 is not DONE.
+
+#### Step 8 Round-1 verdict — CHANGES REQUIRED; remediation (2026-12-20)
+
+- **Verdict (reviewer, range `1f5c179..614bdbe`): CHANGES REQUIRED** —
+  1 MAJOR + 2 MINOR. Reviewer independently re-ran the full gate suite
+  green on the committed tree (verify_bank 3,496/0; render 3,496/0;
+  corpus/solutions 400/400; tokens 0; bump in sync; full node suite
+  271/271 incl. phase18 calibration freshness + tamper tests; exact-four
+  10/10; matrix skipped acknowledged) and verified on the merits: exact-
+  four counts, retained byte-identity, all 140 new keys re-derived, no
+  distractor equal to its key, SPEC re-derivation, schema conformance,
+  7/7 repo-PYQ accounting, recorded exclusions, allowed-paths-only diff.
+  Status mail `1a2955b4eb7e4887`.
+- **MAJOR (fixed):** `g_percent_depth_height` stems (q053–q056) emitted
+  `N\,\text{km}` outside `$...$` — raw LaTeX shown in prose and the
+  following English clause typeset as inline math; silent under
+  KaTeX `throwOnError`. Stem fixed (both distances math-wrapped), SPEC
+  regexes moved in lockstep (`\$` anchor added), bank rebuilt — diff
+  limited to the 4 stems; solutions/manifest/calibration unchanged.
+  Author-side scratch check (not a committed gate): prose-backslash scan (split text on `$`; prose segments must
+  contain no backslash) over all P05 templates × 30 seeds: 0 violations.
+- **MINOR (fixed):** four templates were tagged Tier-2 despite PYQ traces
+  (`collapse_time_scale`, `modified_force_period_exponent`,
+  `seconds_pendulum_height`, `work_infinity_centre`). Per the rubric
+  (Tier 2 = never appeared in the collected PYQs), all four re-tagged
+  Tier 1 in docstrings; counts synchronised to 35 Tier-1 + 0 Tier-2 in
+  the Step-6 entry above, the tracker row and the regression assertion.
+- **MINOR (fixed):** `test_p05_exactfour.py` header said
+  "Work/Power/Energy" and its Run line pointed at the P04 file —
+  corrected to Gravitation / `test_p05_exactfour.py`.
+- **Remediation gates:** exact-four 10/10; verify_bank 42/3,496/0;
+  render 3,496/0; corpus 400/400; solutions 400/400; tokens 0 findings
+  (623 files on this tree); bump in sync; calibration `--check` in sync
+  (17,507 — report content unchanged by the remediation); targeted node
+  phase17+phase18 42/42 exit 0; matrix SKIPPED (no puppeteer-core,
+  acknowledged).
+- Tracker stays `GATES GREEN — Step 8 review pending`; P05 not DONE.
+  Awaiting focused delta re-review of the remediation commit.
+
+#### Step 8 delta re-review verdict — APPROVE; Step 9 closure (2026-12-20)
+
+- **Delta re-review verdict (reviewer, range `614bdbe..948b566`): APPROVE** —
+  no blockers/majors. F1 (MAJOR stem math-mode) verified resolved: the whole
+  156-question bank + 156 solutions tokenize clean (0 prose raw-backslash
+  leaks, 0 stray `$`, 0 English-in-math); q053–q056 keys unchanged/correct;
+  SPEC re-derives from the fixed stems; bank diff = exactly the 4 stem
+  lines; solutions/manifest/CALIBRATION_REPORT sha256-identical to
+  `614bdbe`. F2/F3 (MINORs) verified resolved (Tier-1 re-tags with traces
+  intact and counts synchronised everywhere; test header corrected).
+  Gates independently re-run green on the delta tree: verify_bank
+  42/3,496/0 · render 3,496/0 · corpus 400/400 · solutions 400/400 ·
+  tokens 0 findings (623 files) · bump in sync · exact-four 10/10 ·
+  targeted phase17+phase18 42/42 (phase18 freshness + tamper pass ⇒
+  calibration 17,507 re-verified); matrix SKIPPED (no puppeteer-core,
+  acknowledged). Status mail `1a2974b606ad90e8`.
+- **Two non-blocking MINORs from the delta review — fixed in this closure:**
+  the Step-6 inventory extension note now reads 35 Tier-1 + 0 Tier-2
+  (synchronised everywhere); the prose-backslash scan is reworded as an
+  author-side scratch check, not a committed gate (substance independently
+  corroborated by the reviewer's repo-wide scan: 0 leaks).
+- **Disposition: APPROVED.** Step 8 is complete; **P05 marked DONE
+  (exact-four)** — 35 new templates (35 Tier-1 + 0 Tier-2), bank 40→156 Qs,
+  unlimited total 3,496. Pull request opened at owner request; merge awaits
+  the owner's decision. Infra: sandbox wipe at closure start (HEAD → base)
+  — recovered via fetch + mixed reset to `948b566`; worktree clean,
+  docs-only closure.

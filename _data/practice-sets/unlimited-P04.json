@@ -9,10 +9,10 @@
   "unitIds": [
     "P04"
   ],
-  "questionCount": 40,
-  "maxTwelfths": 480,
-  "recommendedMinutes": 80,
-  "authoringNote": "Procedurally generated, 100% originally authored, SymPy-verified (40 questions).",
+  "questionCount": 144,
+  "maxTwelfths": 1728,
+  "recommendedMinutes": 288,
+  "authoringNote": "Procedurally generated, 100% originally authored, SymPy-verified (144 questions).",
   "questions": [
     {
       "id": "unlim-P04-q001",
@@ -203,290 +203,8 @@
       ]
     },
     {
-      "id": "unlim-P04-q005",
-      "qNumber": 5,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P04",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A constant force $F=6\\,\\text{N}$ acts over a displacement $d=2\\,\\text{m}$. The work done $W$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$13$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$11$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$12$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$14$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "C"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator wpe_work (seed=29402)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "work-power-energy",
-        "work"
-      ]
-    },
-    {
-      "id": "unlim-P04-q006",
-      "qNumber": 6,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P04",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A constant force $F=2\\,\\text{N}$ acts over a displacement $d=5\\,\\text{m}$. The work done $W$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$9$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$12$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$11$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$10$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "D"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator wpe_work (seed=29500)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "work-power-energy",
-        "work"
-      ]
-    },
-    {
-      "id": "unlim-P04-q007",
-      "qNumber": 7,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P04",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A constant force $F=2\\,\\text{N}$ acts over a displacement $d=4\\,\\text{m}$. The work done $W$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$8$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$7$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$9$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$10$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "A"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator wpe_work (seed=29601)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "work-power-energy",
-        "work"
-      ]
-    },
-    {
-      "id": "unlim-P04-q008",
-      "qNumber": 8,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P04",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A constant force $F=3\\,\\text{N}$ acts over a displacement $d=5\\,\\text{m}$. The work done $W$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$17$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$14$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$15$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$16$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "C"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator wpe_work (seed=29700)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "work-power-energy",
-        "work"
-      ]
-    },
-    {
-      "id": "unlim-P04-q009",
-      "qNumber": 9,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P04",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A constant force $F=6\\,\\text{N}$ acts over a displacement $d=4\\,\\text{m}$. The work done $W$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$24$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$26$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$23$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$25$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "A"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator wpe_work (seed=29801)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "work-power-energy",
-        "work"
-      ]
-    },
-    {
-      "id": "unlim-P04-q010",
-      "qNumber": 10,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P04",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A constant force $F=7\\,\\text{N}$ acts over a displacement $d=4\\,\\text{m}$. The work done $W$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$28$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$30$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$27$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$29$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "A"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator wpe_work (seed=29900)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "work-power-energy",
-        "work"
-      ]
-    },
-    {
       "id": "unlim-P04-q011",
-      "qNumber": 11,
+      "qNumber": 5,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P04",
@@ -533,7 +251,7 @@
     },
     {
       "id": "unlim-P04-q012",
-      "qNumber": 12,
+      "qNumber": 6,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P04",
@@ -580,7 +298,7 @@
     },
     {
       "id": "unlim-P04-q013",
-      "qNumber": 13,
+      "qNumber": 7,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P04",
@@ -627,7 +345,7 @@
     },
     {
       "id": "unlim-P04-q014",
-      "qNumber": 14,
+      "qNumber": 8,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P04",
@@ -673,290 +391,8 @@
       ]
     },
     {
-      "id": "unlim-P04-q015",
-      "qNumber": 15,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P04",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A body of mass $m=2\\,\\text{kg}$ moves at $v=7\\,\\text{m/s}$. Its kinetic energy $KE$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$49$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$50$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$14$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$98$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "A"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator wpe_kinetic (seed=30400)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "work-power-energy",
-        "kinetic"
-      ]
-    },
-    {
-      "id": "unlim-P04-q016",
-      "qNumber": 16,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P04",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A body of mass $m=6\\,\\text{kg}$ moves at $v=3\\,\\text{m/s}$. Its kinetic energy $KE$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$27$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$54$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$18$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$28$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "A"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator wpe_kinetic (seed=30500)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "work-power-energy",
-        "kinetic"
-      ]
-    },
-    {
-      "id": "unlim-P04-q017",
-      "qNumber": 17,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P04",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A body of mass $m=4\\,\\text{kg}$ moves at $v=5\\,\\text{m/s}$. Its kinetic energy $KE$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$51$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$50$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$20$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$100$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "B"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator wpe_kinetic (seed=30601)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "work-power-energy",
-        "kinetic"
-      ]
-    },
-    {
-      "id": "unlim-P04-q018",
-      "qNumber": 18,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P04",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A body of mass $m=4\\,\\text{kg}$ moves at $v=9\\,\\text{m/s}$. Its kinetic energy $KE$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$162$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$36$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$163$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$324$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "A"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator wpe_kinetic (seed=30700)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "work-power-energy",
-        "kinetic"
-      ]
-    },
-    {
-      "id": "unlim-P04-q019",
-      "qNumber": 19,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P04",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A body of mass $m=6\\,\\text{kg}$ moves at $v=5\\,\\text{m/s}$. Its kinetic energy $KE$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$76$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$30$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$75$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$150$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "C"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator wpe_kinetic (seed=30800)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "work-power-energy",
-        "kinetic"
-      ]
-    },
-    {
-      "id": "unlim-P04-q020",
-      "qNumber": 20,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P04",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A body of mass $m=2\\,\\text{kg}$ moves at $v=9\\,\\text{m/s}$. Its kinetic energy $KE$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$162$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$81$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$18$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$82$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "B"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator wpe_kinetic (seed=30901)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "work-power-energy",
-        "kinetic"
-      ]
-    },
-    {
       "id": "unlim-P04-q021",
-      "qNumber": 21,
+      "qNumber": 9,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P04",
@@ -1003,7 +439,7 @@
     },
     {
       "id": "unlim-P04-q022",
-      "qNumber": 22,
+      "qNumber": 10,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P04",
@@ -1050,7 +486,7 @@
     },
     {
       "id": "unlim-P04-q023",
-      "qNumber": 23,
+      "qNumber": 11,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P04",
@@ -1097,7 +533,7 @@
     },
     {
       "id": "unlim-P04-q024",
-      "qNumber": 24,
+      "qNumber": 12,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P04",
@@ -1143,290 +579,8 @@
       ]
     },
     {
-      "id": "unlim-P04-q025",
-      "qNumber": 25,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P04",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A work of $W=40\\,\\text{J}$ is done in $t=2\\,\\text{s}$. The power $P$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$21$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$38$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$20$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$80$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "C"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator wpe_power (seed=31400)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "work-power-energy",
-        "power"
-      ]
-    },
-    {
-      "id": "unlim-P04-q026",
-      "qNumber": 26,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P04",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A work of $W=140\\,\\text{J}$ is done in $t=5\\,\\text{s}$. The power $P$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$28$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$700$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$29$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$135$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "A"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator wpe_power (seed=31500)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "work-power-energy",
-        "power"
-      ]
-    },
-    {
-      "id": "unlim-P04-q027",
-      "qNumber": 27,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P04",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A work of $W=140\\,\\text{J}$ is done in $t=2\\,\\text{s}$. The power $P$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$280$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$71$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$138$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$70$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "D"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator wpe_power (seed=31600)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "work-power-energy",
-        "power"
-      ]
-    },
-    {
-      "id": "unlim-P04-q028",
-      "qNumber": 28,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P04",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A work of $W=100\\,\\text{J}$ is done in $t=4\\,\\text{s}$. The power $P$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$25$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$26$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$400$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$96$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "A"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator wpe_power (seed=31701)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "work-power-energy",
-        "power"
-      ]
-    },
-    {
-      "id": "unlim-P04-q029",
-      "qNumber": 29,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P04",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A work of $W=120\\,\\text{J}$ is done in $t=2\\,\\text{s}$. The power $P$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$118$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$60$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$61$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$240$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "B"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator wpe_power (seed=31800)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "work-power-energy",
-        "power"
-      ]
-    },
-    {
-      "id": "unlim-P04-q030",
-      "qNumber": 30,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P04",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A work of $W=40\\,\\text{J}$ is done in $t=5\\,\\text{s}$. The power $P$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$9$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$200$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$35$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$8$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "D"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator wpe_power (seed=31901)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "work-power-energy",
-        "power"
-      ]
-    },
-    {
       "id": "unlim-P04-q031",
-      "qNumber": 31,
+      "qNumber": 13,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P04",
@@ -1473,7 +627,7 @@
     },
     {
       "id": "unlim-P04-q032",
-      "qNumber": 32,
+      "qNumber": 14,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P04",
@@ -1520,7 +674,7 @@
     },
     {
       "id": "unlim-P04-q033",
-      "qNumber": 33,
+      "qNumber": 15,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P04",
@@ -1567,7 +721,7 @@
     },
     {
       "id": "unlim-P04-q034",
-      "qNumber": 34,
+      "qNumber": 16,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P04",
@@ -1613,166 +767,25 @@
       ]
     },
     {
-      "id": "unlim-P04-q035",
-      "qNumber": 35,
+      "id": "unlim-P04-q041",
+      "qNumber": 17,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P04",
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "A body of mass $m=6\\,\\text{kg}$ is raised to a height $h=4\\,\\text{m}$ with $g=10\\,\\text{m/s}^2$. Its gravitational potential energy $PE$ is",
+      "stemLatex": "A constant force $F=10\\,\\text{N}$ acts at an angle $\\theta=60^\\circ$ with the displacement. The work done by the force in a displacement of $d=10\\,\\text{m}$ along its direction of motion is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$241$",
+          "latex": "$50 \\cdot \\sqrt{3}$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$24$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$240$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$10$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "C"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator wpe_potential (seed=32400)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "work-power-energy",
-        "potential"
-      ]
-    },
-    {
-      "id": "unlim-P04-q036",
-      "qNumber": 36,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P04",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A body of mass $m=6\\,\\text{kg}$ is raised to a height $h=3\\,\\text{m}$ with $g=10\\,\\text{m/s}^2$. Its gravitational potential energy $PE$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$18$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$180$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$9$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$181$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "B"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator wpe_potential (seed=32501)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "work-power-energy",
-        "potential"
-      ]
-    },
-    {
-      "id": "unlim-P04-q037",
-      "qNumber": 37,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P04",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A body of mass $m=2\\,\\text{kg}$ is raised to a height $h=3\\,\\text{m}$ with $g=10\\,\\text{m/s}^2$. Its gravitational potential energy $PE$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$60$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$6$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$5$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$61$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "A"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator wpe_potential (seed=32600)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "work-power-energy",
-        "potential"
-      ]
-    },
-    {
-      "id": "unlim-P04-q038",
-      "qNumber": 38,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P04",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A body of mass $m=2\\,\\text{kg}$ is raised to a height $h=5\\,\\text{m}$ with $g=10\\,\\text{m/s}^2$. Its gravitational potential energy $PE$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$7$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$10$",
+          "latex": "$-50$",
           "figure": null
         },
         {
@@ -1782,54 +795,7 @@
         },
         {
           "id": "D",
-          "latex": "$101$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "C"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator wpe_potential (seed=32700)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "work-power-energy",
-        "potential"
-      ]
-    },
-    {
-      "id": "unlim-P04-q039",
-      "qNumber": 39,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P04",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A body of mass $m=3\\,\\text{kg}$ is raised to a height $h=3\\,\\text{m}$ with $g=10\\,\\text{m/s}^2$. Its gravitational potential energy $PE$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$91$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$9$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$6$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$90$",
+          "latex": "$50$",
           "figure": null
         }
       ],
@@ -1839,39 +805,39 @@
           "D"
         ],
         "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator wpe_potential (seed=32800)"
+        "sourceRef": "Unlimited generator angled_force_work (seed=33000)"
       },
       "difficulty": "easy",
       "tags": [
         "work-power-energy",
-        "potential"
+        "work"
       ]
     },
     {
-      "id": "unlim-P04-q040",
-      "qNumber": 40,
+      "id": "unlim-P04-q042",
+      "qNumber": 18,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P04",
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "A body of mass $m=3\\,\\text{kg}$ is raised to a height $h=5\\,\\text{m}$ with $g=10\\,\\text{m/s}^2$. Its gravitational potential energy $PE$ is",
+      "stemLatex": "A constant force $F=10\\,\\text{N}$ acts at an angle $\\theta=120^\\circ$ with the displacement. The work done by the force in a displacement of $d=3\\,\\text{m}$ along its direction of motion is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$151$",
+          "latex": "$30$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$8$",
+          "latex": "$-15$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$150$",
+          "latex": "$-14$",
           "figure": null
         },
         {
@@ -1883,15 +849,5985 @@
       "key": {
         "status": "active",
         "correct": [
-          "C"
+          "B"
         ],
         "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator wpe_potential (seed=32900)"
+        "sourceRef": "Unlimited generator angled_force_work (seed=33100)"
       },
       "difficulty": "easy",
       "tags": [
         "work-power-energy",
+        "work"
+      ]
+    },
+    {
+      "id": "unlim-P04-q043",
+      "qNumber": 19,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A constant force $F=10\\,\\text{N}$ acts at an angle $\\theta=120^\\circ$ with the displacement. The work done by the force in a displacement of $d=5\\,\\text{m}$ along its direction of motion is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$25$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-24$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-25$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$50$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator angled_force_work (seed=33200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "work-power-energy",
+        "work"
+      ]
+    },
+    {
+      "id": "unlim-P04-q044",
+      "qNumber": 20,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A constant force $F=20\\,\\text{N}$ acts at an angle $\\theta=60^\\circ$ with the displacement. The work done by the force in a displacement of $d=5\\,\\text{m}$ along its direction of motion is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$50 \\cdot \\sqrt{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$50$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$100$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-50$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator angled_force_work (seed=33300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "work-power-energy",
+        "work"
+      ]
+    },
+    {
+      "id": "unlim-P04-q045",
+      "qNumber": 21,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A ball dropped from a height $h_0=80\\,\\text{m}$ rebounds from a floor with coefficient of restitution $e=2/3$. The height it reaches after the $n$-th bounce, with $n=3$, is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{20480}{6561}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{3645}{4}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{5120}{729}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{640}{27}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator bounce_height_after_n (seed=34000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "work-power-energy",
+        "restitution"
+      ]
+    },
+    {
+      "id": "unlim-P04-q046",
+      "qNumber": 22,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A ball dropped from a height $h_0=80\\,\\text{m}$ rebounds from a floor with coefficient of restitution $e=2/3$. The height it reaches after the $n$-th bounce, with $n=1$, is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1280}{81}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{160}{3}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{320}{9}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$180$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator bounce_height_after_n (seed=34100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "work-power-energy",
+        "restitution"
+      ]
+    },
+    {
+      "id": "unlim-P04-q047",
+      "qNumber": 23,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A ball dropped from a height $h_0=27\\,\\text{m}$ rebounds from a floor with coefficient of restitution $e=2/3$. The height it reaches after the $n$-th bounce, with $n=2$, is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$12$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{64}{27}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{2187}{16}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{16}{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator bounce_height_after_n (seed=34200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "work-power-energy",
+        "restitution"
+      ]
+    },
+    {
+      "id": "unlim-P04-q048",
+      "qNumber": 24,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A ball dropped from a height $h_0=64\\,\\text{m}$ rebounds from a floor with coefficient of restitution $e=1/2$. The height it reaches after the $n$-th bounce, with $n=2$, is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1024$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$16$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator bounce_height_after_n (seed=34300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "work-power-energy",
+        "restitution"
+      ]
+    },
+    {
+      "id": "unlim-P04-q049",
+      "qNumber": 25,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A ball dropped from a height $h=18\\,\\text{m}$ bounces on a floor with coefficient of restitution $e=1/2$ until it comes to rest. The total distance covered by the ball is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$24$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{54}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$54$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$30$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator bounce_total_distance (seed=35000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "work-power-energy",
+        "restitution"
+      ]
+    },
+    {
+      "id": "unlim-P04-q050",
+      "qNumber": 26,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A ball dropped from a height $h=24\\,\\text{m}$ bounces on a floor with coefficient of restitution $e=1/2$ until it comes to rest. The total distance covered by the ball is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$40$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$72$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{72}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$32$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator bounce_total_distance (seed=35100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "work-power-energy",
+        "restitution"
+      ]
+    },
+    {
+      "id": "unlim-P04-q051",
+      "qNumber": 27,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A ball dropped from a height $h=18\\,\\text{m}$ bounces on a floor with coefficient of restitution $e=1/3$ until it comes to rest. The total distance covered by the ball is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{81}{4}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{72}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$36$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{45}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator bounce_total_distance (seed=35200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "work-power-energy",
+        "restitution"
+      ]
+    },
+    {
+      "id": "unlim-P04-q052",
+      "qNumber": 28,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A ball dropped from a height $h=24\\,\\text{m}$ bounces on a floor with coefficient of restitution $e=1/3$ until it comes to rest. The total distance covered by the ball is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$27$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$30$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$48$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{96}{5}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator bounce_total_distance (seed=35304)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "work-power-energy",
+        "restitution"
+      ]
+    },
+    {
+      "id": "unlim-P04-q053",
+      "qNumber": 29,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A bullet fired into a fixed target loses one third of its velocity after travelling $s=50\\,\\text{mm}$. Against a constant resistive force, the further distance it travels before coming to rest is, in mm,",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$25$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$40$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$50$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{100}{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator bullet_penetration_extra (seed=36000)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "work-power-energy",
+        "work-energy-theorem",
+        "resistance"
+      ]
+    },
+    {
+      "id": "unlim-P04-q054",
+      "qNumber": 30,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A bullet fired into a fixed target loses one third of its velocity after travelling $s=60\\,\\text{mm}$. Against a constant resistive force, the further distance it travels before coming to rest is, in mm,",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$48$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$60$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$30$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$40$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator bullet_penetration_extra (seed=36100)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "work-power-energy",
+        "work-energy-theorem",
+        "resistance"
+      ]
+    },
+    {
+      "id": "unlim-P04-q055",
+      "qNumber": 31,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A bullet fired into a fixed target loses one third of its velocity after travelling $s=30\\,\\text{mm}$. Against a constant resistive force, the further distance it travels before coming to rest is, in mm,",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$24$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$15$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$30$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator bullet_penetration_extra (seed=36200)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "work-power-energy",
+        "work-energy-theorem",
+        "resistance"
+      ]
+    },
+    {
+      "id": "unlim-P04-q056",
+      "qNumber": 32,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A bullet fired into a fixed target loses one third of its velocity after travelling $s=20\\,\\text{mm}$. Against a constant resistive force, the further distance it travels before coming to rest is, in mm,",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$16$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{40}{3}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$10$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator bullet_penetration_extra (seed=36300)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "work-power-energy",
+        "work-energy-theorem",
+        "resistance"
+      ]
+    },
+    {
+      "id": "unlim-P04-q057",
+      "qNumber": 33,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A uniform rope lies partly on a frictionless horizontal table with a hanging portion of mass $m_h=6\\,\\text{kg}$ and length $L=4\\,\\text{m}$ over the edge. Taking $g=10\\,\\text{m/s}^2$, the work done in pulling the hanging portion onto the table is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$60$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$24$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$120$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$240$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator chain_table_work (seed=37000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "work-power-energy",
         "potential"
+      ]
+    },
+    {
+      "id": "unlim-P04-q058",
+      "qNumber": 34,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A uniform rope lies partly on a frictionless horizontal table with a hanging portion of mass $m_h=1\\,\\text{kg}$ and length $L=6\\,\\text{m}$ over the edge. Taking $g=10\\,\\text{m/s}^2$, the work done in pulling the hanging portion onto the table is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$30$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$15$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$60$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator chain_table_work (seed=37100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "work-power-energy",
+        "potential"
+      ]
+    },
+    {
+      "id": "unlim-P04-q059",
+      "qNumber": 35,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A uniform rope lies partly on a frictionless horizontal table with a hanging portion of mass $m_h=2\\,\\text{kg}$ and length $L=6\\,\\text{m}$ over the edge. Taking $g=10\\,\\text{m/s}^2$, the work done in pulling the hanging portion onto the table is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$12$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$30$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$120$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$60$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator chain_table_work (seed=37200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "work-power-energy",
+        "potential"
+      ]
+    },
+    {
+      "id": "unlim-P04-q060",
+      "qNumber": 36,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A uniform rope lies partly on a frictionless horizontal table with a hanging portion of mass $m_h=2\\,\\text{kg}$ and length $L=3\\,\\text{m}$ over the edge. Taking $g=10\\,\\text{m/s}^2$, the work done in pulling the hanging portion onto the table is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$30$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$15$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$60$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator chain_table_work (seed=37302)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "work-power-energy",
+        "potential"
+      ]
+    },
+    {
+      "id": "unlim-P04-q061",
+      "qNumber": 37,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A machine of constant power $P=360\\,\\text{W}$ drives a body of mass $m=4\\,\\text{kg}$ starting from rest. After $t=5\\,\\text{s}$ of motion, the speed of the body is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$30$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$15 \\cdot \\sqrt{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$450$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$15$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator constant_power_speed (seed=38000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "work-power-energy",
+        "power"
+      ]
+    },
+    {
+      "id": "unlim-P04-q062",
+      "qNumber": 38,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A machine of constant power $P=500\\,\\text{W}$ drives a body of mass $m=5\\,\\text{kg}$ starting from rest. After $t=2\\,\\text{s}$ of motion, the speed of the body is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$200$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$10 \\cdot \\sqrt{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$20$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator constant_power_speed (seed=38100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "work-power-energy",
+        "power"
+      ]
+    },
+    {
+      "id": "unlim-P04-q063",
+      "qNumber": 39,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A machine of constant power $P=225\\,\\text{W}$ drives a body of mass $m=5\\,\\text{kg}$ starting from rest. After $t=10\\,\\text{s}$ of motion, the speed of the body is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$15 \\cdot \\sqrt{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$15$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$30$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$450$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator constant_power_speed (seed=38200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "work-power-energy",
+        "power"
+      ]
+    },
+    {
+      "id": "unlim-P04-q064",
+      "qNumber": 40,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A machine of constant power $P=625\\,\\text{W}$ drives a body of mass $m=4\\,\\text{kg}$ starting from rest. After $t=2\\,\\text{s}$ of motion, the speed of the body is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{25}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$25$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{625}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{25 \\cdot \\sqrt{2}}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator constant_power_speed (seed=38300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "work-power-energy",
+        "power"
+      ]
+    },
+    {
+      "id": "unlim-P04-q065",
+      "qNumber": 41,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A particle moves under a conservative force from a point where the potential energy is $U_i=50\\,\\text{J}$ to a point where it is $U_f=20\\,\\text{J}$, along any path. The work done by the conservative force is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$31$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$50$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$70$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$30$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator conservative_work_potential_diff (seed=39000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "work-power-energy",
+        "conservative",
+        "potential"
+      ]
+    },
+    {
+      "id": "unlim-P04-q066",
+      "qNumber": 42,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A particle moves under a conservative force from a point where the potential energy is $U_i=50\\,\\text{J}$ to a point where it is $U_f=10\\,\\text{J}$, along any path. The work done by the conservative force is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$50$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$60$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$41$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$40$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator conservative_work_potential_diff (seed=39100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "work-power-energy",
+        "conservative",
+        "potential"
+      ]
+    },
+    {
+      "id": "unlim-P04-q067",
+      "qNumber": 43,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A particle moves under a conservative force from a point where the potential energy is $U_i=80\\,\\text{J}$ to a point where it is $U_f=40\\,\\text{J}$, along any path. The work done by the conservative force is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$120$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$40$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$80$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$41$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator conservative_work_potential_diff (seed=39200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "work-power-energy",
+        "conservative",
+        "potential"
+      ]
+    },
+    {
+      "id": "unlim-P04-q068",
+      "qNumber": 44,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A particle moves under a conservative force from a point where the potential energy is $U_i=120\\,\\text{J}$ to a point where it is $U_f=10\\,\\text{J}$, along any path. The work done by the conservative force is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$130$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$110$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$111$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$120$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator conservative_work_potential_diff (seed=39300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "work-power-energy",
+        "conservative",
+        "potential"
+      ]
+    },
+    {
+      "id": "unlim-P04-q069",
+      "qNumber": 45,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A body of mass $m=2\\,\\text{kg}$ starts from rest and falls through $H=45\\,\\text{m}$, hitting the ground with speed $v=10\\,\\text{m/s}$. Taking $g=10\\,\\text{m/s}^2$, the work done by the resistive force during the fall is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-900$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$1000$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$800$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-800$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator drag_work_drop (seed=40000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "work-power-energy",
+        "work-energy-theorem"
+      ]
+    },
+    {
+      "id": "unlim-P04-q070",
+      "qNumber": 46,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A body of mass $m=2\\,\\text{kg}$ starts from rest and falls through $H=20\\,\\text{m}$, hitting the ground with speed $v=5\\,\\text{m/s}$. Taking $g=10\\,\\text{m/s}^2$, the work done by the resistive force during the fall is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-400$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$375$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$425$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-375$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator drag_work_drop (seed=40100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "work-power-energy",
+        "work-energy-theorem"
+      ]
+    },
+    {
+      "id": "unlim-P04-q071",
+      "qNumber": 47,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A body of mass $m=2\\,\\text{kg}$ starts from rest and falls through $H=80\\,\\text{m}$, hitting the ground with speed $v=5\\,\\text{m/s}$. Taking $g=10\\,\\text{m/s}^2$, the work done by the resistive force during the fall is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1575$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$1625$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-1575$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-1600$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator drag_work_drop (seed=40202)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "work-power-energy",
+        "work-energy-theorem"
+      ]
+    },
+    {
+      "id": "unlim-P04-q072",
+      "qNumber": 48,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A body of mass $m=2\\,\\text{kg}$ starts from rest and falls through $H=80\\,\\text{m}$, hitting the ground with speed $v=10\\,\\text{m/s}$. Taking $g=10\\,\\text{m/s}^2$, the work done by the resistive force during the fall is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-1600$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$1700$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-1500$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$1500$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator drag_work_drop (seed=40300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "work-power-energy",
+        "work-energy-theorem"
+      ]
+    },
+    {
+      "id": "unlim-P04-q073",
+      "qNumber": 49,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A drilling machine of power $P=1000\\,\\text{W}$ works for $t=16\\,\\text{s}$ on a block of mass $M=4\\,\\text{kg}$ with specific heat $s=500$ in SI units. The machine delivers a fraction $\\eta=75\\%$ of its power to heating the block. The rise in temperature of the block is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$600$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$3$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator drilling_power_heating (seed=41000)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "work-power-energy",
+        "power"
+      ]
+    },
+    {
+      "id": "unlim-P04-q074",
+      "qNumber": 50,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A drilling machine of power $P=1000\\,\\text{W}$ works for $t=2\\,\\text{s}$ on a block of mass $M=4\\,\\text{kg}$ with specific heat $s=100$ in SI units. The machine delivers a fraction $\\eta=80\\%$ of its power to heating the block. The rise in temperature of the block is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$400$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$5$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator drilling_power_heating (seed=41100)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "work-power-energy",
+        "power"
+      ]
+    },
+    {
+      "id": "unlim-P04-q075",
+      "qNumber": 51,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A drilling machine of power $P=1000\\,\\text{W}$ works for $t=5\\,\\text{s}$ on a block of mass $M=2\\,\\text{kg}$ with specific heat $s=250$ in SI units. The machine delivers a fraction $\\eta=80\\%$ of its power to heating the block. The rise in temperature of the block is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$800$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator drilling_power_heating (seed=41200)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "work-power-energy",
+        "power"
+      ]
+    },
+    {
+      "id": "unlim-P04-q076",
+      "qNumber": 52,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A drilling machine of power $P=500\\,\\text{W}$ works for $t=10\\,\\text{s}$ on a block of mass $M=5\\,\\text{kg}$ with specific heat $s=250$ in SI units. The machine delivers a fraction $\\eta=75\\%$ of its power to heating the block. The rise in temperature of the block is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{3}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$300$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator drilling_power_heating (seed=41300)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "work-power-energy",
+        "power"
+      ]
+    },
+    {
+      "id": "unlim-P04-q077",
+      "qNumber": 53,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Two particles have the same magnitude of linear momentum. Their masses are $m_1=4\\,\\text{kg}$ and $m_2=20\\,\\text{kg}$. The ratio of their kinetic energies, first particle to second, is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{5}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\sqrt{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$25$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator equal_momentum_ke_ratio (seed=42000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "work-power-energy",
+        "momentum"
+      ]
+    },
+    {
+      "id": "unlim-P04-q078",
+      "qNumber": 54,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Two particles have the same magnitude of linear momentum. Their masses are $m_1=3\\,\\text{kg}$ and $m_2=12\\,\\text{kg}$. The ratio of their kinetic energies, first particle to second, is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{4}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$16$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$2$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator equal_momentum_ke_ratio (seed=42100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "work-power-energy",
+        "momentum"
+      ]
+    },
+    {
+      "id": "unlim-P04-q079",
+      "qNumber": 55,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Two particles have the same magnitude of linear momentum. Their masses are $m_1=2\\,\\text{kg}$ and $m_2=4\\,\\text{kg}$. The ratio of their kinetic energies, first particle to second, is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\sqrt{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator equal_momentum_ke_ratio (seed=42200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "work-power-energy",
+        "momentum"
+      ]
+    },
+    {
+      "id": "unlim-P04-q080",
+      "qNumber": 56,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Two particles have the same magnitude of linear momentum. Their masses are $m_1=2\\,\\text{kg}$ and $m_2=8\\,\\text{kg}$. The ratio of their kinetic energies, first particle to second, is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$16$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{4}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator equal_momentum_ke_ratio (seed=42300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "work-power-energy",
+        "momentum"
+      ]
+    },
+    {
+      "id": "unlim-P04-q081",
+      "qNumber": 57,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A particle is released from rest at a height $S=25\\,\\text{m}$ above the ground. Taking $g=10\\,\\text{m/s}^2$, its speed at a height $h=5\\,\\text{m}$ above the ground is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$400$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$10 \\cdot \\sqrt{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$20$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator fall_speed_height (seed=43000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "work-power-energy",
+        "conservation"
+      ]
+    },
+    {
+      "id": "unlim-P04-q082",
+      "qNumber": 58,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A particle is released from rest at a height $S=55\\,\\text{m}$ above the ground. Taking $g=10\\,\\text{m/s}^2$, its speed at a height $h=10\\,\\text{m}$ above the ground is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$900$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$30$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$10 \\cdot \\sqrt{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$15 \\cdot \\sqrt{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator fall_speed_height (seed=43100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "work-power-energy",
+        "conservation"
+      ]
+    },
+    {
+      "id": "unlim-P04-q083",
+      "qNumber": 59,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A particle is released from rest at a height $S=25\\,\\text{m}$ above the ground. Taking $g=10\\,\\text{m/s}^2$, its speed at a height $h=20\\,\\text{m}$ above the ground is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$100$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$5 \\cdot \\sqrt{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$10$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator fall_speed_height (seed=43200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "work-power-energy",
+        "conservation"
+      ]
+    },
+    {
+      "id": "unlim-P04-q084",
+      "qNumber": 60,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A particle is released from rest at a height $S=30\\,\\text{m}$ above the ground. Taking $g=10\\,\\text{m/s}^2$, its speed at a height $h=10\\,\\text{m}$ above the ground is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$400$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$10 \\cdot \\sqrt{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$21$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator fall_speed_height (seed=43300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "work-power-energy",
+        "conservation"
+      ]
+    },
+    {
+      "id": "unlim-P04-q085",
+      "qNumber": 61,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A block of mass $m=50\\,\\text{kg}$ slides over a horizontal distance $s=5\\,\\text{m}$ where the coefficient of friction is $\\mu=1/4$ and $g=10\\,\\text{m/s}^2$. The work done against friction is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{125}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2500$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{625}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$625$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator friction_work_distance (seed=44000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "work-power-energy",
+        "friction"
+      ]
+    },
+    {
+      "id": "unlim-P04-q086",
+      "qNumber": 62,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A block of mass $m=2\\,\\text{kg}$ slides over a horizontal distance $s=10\\,\\text{m}$ where the coefficient of friction is $\\mu=3/10$ and $g=10\\,\\text{m/s}^2$. The work done against friction is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$60$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$30$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$200$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$6$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator friction_work_distance (seed=44100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "work-power-energy",
+        "friction"
+      ]
+    },
+    {
+      "id": "unlim-P04-q087",
+      "qNumber": 63,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A block of mass $m=25\\,\\text{kg}$ slides over a horizontal distance $s=20\\,\\text{m}$ where the coefficient of friction is $\\mu=1/5$ and $g=10\\,\\text{m/s}^2$. The work done against friction is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$500$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$1000$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$100$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$5000$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator friction_work_distance (seed=44200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "work-power-energy",
+        "friction"
+      ]
+    },
+    {
+      "id": "unlim-P04-q088",
+      "qNumber": 64,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A block of mass $m=20\\,\\text{kg}$ slides over a horizontal distance $s=10\\,\\text{m}$ where the coefficient of friction is $\\mu=1/4$ and $g=10\\,\\text{m/s}^2$. The work done against friction is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$50$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2000$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$250$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$500$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator friction_work_distance (seed=44300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "work-power-energy",
+        "friction"
+      ]
+    },
+    {
+      "id": "unlim-P04-q089",
+      "qNumber": 65,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Two equal smooth balls slide in a circular groove and collide after a time $t=2\\,\\text{s}$. If the coefficient of restitution is $e=2/3$, the time between this impact and the next impact is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{4}{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{8}{9}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$3$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator groove_restitution_interval (seed=45000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "work-power-energy",
+        "restitution",
+        "collision"
+      ]
+    },
+    {
+      "id": "unlim-P04-q090",
+      "qNumber": 66,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Two equal smooth balls slide in a circular groove and collide after a time $t=12\\,\\text{s}$. If the coefficient of restitution is $e=2/3$, the time between this impact and the next impact is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$36$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$18$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{16}{3}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$8$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator groove_restitution_interval (seed=45100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "work-power-energy",
+        "restitution",
+        "collision"
+      ]
+    },
+    {
+      "id": "unlim-P04-q091",
+      "qNumber": 67,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Two equal smooth balls slide in a circular groove and collide after a time $t=12\\,\\text{s}$. If the coefficient of restitution is $e=1/2$, the time between this impact and the next impact is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$48$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$24$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$6$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator groove_restitution_interval (seed=45200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "work-power-energy",
+        "restitution",
+        "collision"
+      ]
+    },
+    {
+      "id": "unlim-P04-q092",
+      "qNumber": 68,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Two equal smooth balls slide in a circular groove and collide after a time $t=8\\,\\text{s}$. If the coefficient of restitution is $e=2/3$, the time between this impact and the next impact is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{32}{9}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$12$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$24$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{16}{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator groove_restitution_interval (seed=45300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "work-power-energy",
+        "restitution",
+        "collision"
+      ]
+    },
+    {
+      "id": "unlim-P04-q093",
+      "qNumber": 69,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A block of mass $m=10\\,\\text{kg}$ is pushed a distance $s=5\\,\\text{m}$ up a plane inclined at $\\theta=60^\\circ$ to the horizontal, where the coefficient of friction is $\\mu=1/2$ and $g=10\\,\\text{m/s}^2$. The work done against friction is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$250$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$126$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$125$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$125 \\cdot \\sqrt{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator incline_friction_work (seed=46000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "work-power-energy",
+        "friction",
+        "incline"
+      ]
+    },
+    {
+      "id": "unlim-P04-q094",
+      "qNumber": 70,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A block of mass $m=2\\,\\text{kg}$ is pushed a distance $s=10\\,\\text{m}$ up a plane inclined at $\\theta=60^\\circ$ to the horizontal, where the coefficient of friction is $\\mu=1/4$ and $g=10\\,\\text{m/s}^2$. The work done against friction is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$25 \\cdot \\sqrt{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$25$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$100$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$50$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator incline_friction_work (seed=46100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "work-power-energy",
+        "friction",
+        "incline"
+      ]
+    },
+    {
+      "id": "unlim-P04-q095",
+      "qNumber": 71,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A block of mass $m=5\\,\\text{kg}$ is pushed a distance $s=10\\,\\text{m}$ up a plane inclined at $\\theta=60^\\circ$ to the horizontal, where the coefficient of friction is $\\mu=2/5$ and $g=10\\,\\text{m/s}^2$. The work done against friction is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$250$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$100 \\cdot \\sqrt{3}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$100$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$200$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator incline_friction_work (seed=46200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "work-power-energy",
+        "friction",
+        "incline"
+      ]
+    },
+    {
+      "id": "unlim-P04-q096",
+      "qNumber": 72,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A block of mass $m=10\\,\\text{kg}$ is pushed a distance $s=5\\,\\text{m}$ up a plane inclined at $\\theta=60^\\circ$ to the horizontal, where the coefficient of friction is $\\mu=1/5$ and $g=10\\,\\text{m/s}^2$. The work done against friction is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$250$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$50$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$50 \\cdot \\sqrt{3}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$100$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator incline_friction_work (seed=46300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "work-power-energy",
+        "friction",
+        "incline"
+      ]
+    },
+    {
+      "id": "unlim-P04-q097",
+      "qNumber": 73,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The linear momentum of a particle increases by $q=20\\%$. The percentage increase in its kinetic energy is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$40$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$120$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$44$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ke_gain_percent (seed=47000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "work-power-energy",
+        "momentum",
+        "percentage"
+      ]
+    },
+    {
+      "id": "unlim-P04-q098",
+      "qNumber": 74,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The linear momentum of a particle increases by $q=60\\%$. The percentage increase in its kinetic energy is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$60$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$160$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$156$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$120$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ke_gain_percent (seed=47100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "work-power-energy",
+        "momentum",
+        "percentage"
+      ]
+    },
+    {
+      "id": "unlim-P04-q099",
+      "qNumber": 75,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The linear momentum of a particle increases by $q=40\\%$. The percentage increase in its kinetic energy is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$40$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$96$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$80$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$140$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ke_gain_percent (seed=47200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "work-power-energy",
+        "momentum",
+        "percentage"
+      ]
+    },
+    {
+      "id": "unlim-P04-q100",
+      "qNumber": 76,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The linear momentum of a particle increases by $q=50\\%$. The percentage increase in its kinetic energy is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$100$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$150$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$125$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$50$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ke_gain_percent (seed=47300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "work-power-energy",
+        "momentum",
+        "percentage"
+      ]
+    },
+    {
+      "id": "unlim-P04-q101",
+      "qNumber": 77,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A particle is released from rest at a height $S=30\\,\\text{m}$ above the ground. At a certain height its kinetic energy is $r=4$ times its potential energy. That height above the ground is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$24$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{15}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ke_pe_ratio_height (seed=48000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "work-power-energy",
+        "conservation"
+      ]
+    },
+    {
+      "id": "unlim-P04-q102",
+      "qNumber": 78,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A particle is released from rest at a height $S=80\\,\\text{m}$ above the ground. At a certain height its kinetic energy is $r=3$ times its potential energy. That height above the ground is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$40$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$60$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{80}{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ke_pe_ratio_height (seed=48100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "work-power-energy",
+        "conservation"
+      ]
+    },
+    {
+      "id": "unlim-P04-q103",
+      "qNumber": 79,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A particle is released from rest at a height $S=60\\,\\text{m}$ above the ground. At a certain height its kinetic energy is $r=4$ times its potential energy. That height above the ground is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$48$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$15$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$12$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ke_pe_ratio_height (seed=48200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "work-power-energy",
+        "conservation"
+      ]
+    },
+    {
+      "id": "unlim-P04-q104",
+      "qNumber": 80,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A particle is released from rest at a height $S=40\\,\\text{m}$ above the ground. At a certain height its kinetic energy is $r=1$ times its potential energy. That height above the ground is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$40$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$21$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$22$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator ke_pe_ratio_height (seed=48300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "work-power-energy",
+        "conservation"
+      ]
+    },
+    {
+      "id": "unlim-P04-q105",
+      "qNumber": 81,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A particle starts at rest at $x=0$ under the force $F=A-Bx$ in SI units, with $A=6\\,\\text{N}$ and $B=2\\,\\text{N/m}$. The distance it travels before it comes to rest again is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$7$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$12$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator linear_force_rest_distance (seed=49000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "work-power-energy",
+        "variable-force"
+      ]
+    },
+    {
+      "id": "unlim-P04-q106",
+      "qNumber": 82,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A particle starts at rest at $x=0$ under the force $F=A-Bx$ in SI units, with $A=30\\,\\text{N}$ and $B=4\\,\\text{N/m}$. The distance it travels before it comes to rest again is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{15}{4}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$120$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{15}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$15$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator linear_force_rest_distance (seed=49100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "work-power-energy",
+        "variable-force"
+      ]
+    },
+    {
+      "id": "unlim-P04-q107",
+      "qNumber": 83,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A particle starts at rest at $x=0$ under the force $F=A-Bx$ in SI units, with $A=6\\,\\text{N}$ and $B=3\\,\\text{N/m}$. The distance it travels before it comes to rest again is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$18$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{4}{3}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$2$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator linear_force_rest_distance (seed=49200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "work-power-energy",
+        "variable-force"
+      ]
+    },
+    {
+      "id": "unlim-P04-q108",
+      "qNumber": 84,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A particle starts at rest at $x=0$ under the force $F=A-Bx$ in SI units, with $A=24\\,\\text{N}$ and $B=2\\,\\text{N/m}$. The distance it travels before it comes to rest again is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$25$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$48$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$24$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$12$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator linear_force_rest_distance (seed=49300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "work-power-energy",
+        "variable-force"
+      ]
+    },
+    {
+      "id": "unlim-P04-q109",
+      "qNumber": 85,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A particle of mass $m=18\\,\\text{kg}$ has linear momentum $p=6\\,\\text{kg m/s}$. Its kinetic energy is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$54$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{6}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$2$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator momentum_ke_value (seed=50000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "work-power-energy",
+        "momentum"
+      ]
+    },
+    {
+      "id": "unlim-P04-q110",
+      "qNumber": 86,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A particle of mass $m=2\\,\\text{kg}$ has linear momentum $p=60\\,\\text{kg m/s}$. Its kinetic energy is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$900$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$60$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$1800$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$15$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator momentum_ke_value (seed=50100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "work-power-energy",
+        "momentum"
+      ]
+    },
+    {
+      "id": "unlim-P04-q111",
+      "qNumber": 87,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A particle of mass $m=4\\,\\text{kg}$ has linear momentum $p=12\\,\\text{kg m/s}$. Its kinetic energy is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$36$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$24$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$18$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{3}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator momentum_ke_value (seed=50200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "work-power-energy",
+        "momentum"
+      ]
+    },
+    {
+      "id": "unlim-P04-q112",
+      "qNumber": 88,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A particle of mass $m=8\\,\\text{kg}$ has linear momentum $p=20\\,\\text{kg m/s}$. Its kinetic energy is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$80$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$25$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$50$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{5}{4}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator momentum_ke_value (seed=50300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "work-power-energy",
+        "momentum"
+      ]
+    },
+    {
+      "id": "unlim-P04-q113",
+      "qNumber": 89,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A simple pendulum of length $l=2\\,\\text{m}$ has a bob of mass $m=1\\,\\text{kg}$. Released from rest at an angular displacement $\\theta=60^\\circ$ from the vertical, the maximum kinetic energy of the bob (with $g=10\\,\\text{m/s}^2$) is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$11$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$30$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$10 \\cdot \\sqrt{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator pendulum_max_ke (seed=51000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "work-power-energy",
+        "conservation",
+        "pendulum"
+      ]
+    },
+    {
+      "id": "unlim-P04-q114",
+      "qNumber": 90,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A simple pendulum of length $l=10\\,\\text{m}$ has a bob of mass $m=5\\,\\text{kg}$. Released from rest at an angular displacement $\\theta=60^\\circ$ from the vertical, the maximum kinetic energy of the bob (with $g=10\\,\\text{m/s}^2$) is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$250 \\cdot \\sqrt{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$250$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$251$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$750$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator pendulum_max_ke (seed=51100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "work-power-energy",
+        "conservation",
+        "pendulum"
+      ]
+    },
+    {
+      "id": "unlim-P04-q115",
+      "qNumber": 91,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A simple pendulum of length $l=10\\,\\text{m}$ has a bob of mass $m=1\\,\\text{kg}$. Released from rest at an angular displacement $\\theta=60^\\circ$ from the vertical, the maximum kinetic energy of the bob (with $g=10\\,\\text{m/s}^2$) is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$50 \\cdot \\sqrt{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$51$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$150$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$50$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator pendulum_max_ke (seed=51201)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "work-power-energy",
+        "conservation",
+        "pendulum"
+      ]
+    },
+    {
+      "id": "unlim-P04-q116",
+      "qNumber": 92,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A simple pendulum of length $l=2\\,\\text{m}$ has a bob of mass $m=2\\,\\text{kg}$. Released from rest at an angular displacement $\\theta=60^\\circ$ from the vertical, the maximum kinetic energy of the bob (with $g=10\\,\\text{m/s}^2$) is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$20 \\cdot \\sqrt{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$60$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$21$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$20$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator pendulum_max_ke (seed=51300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "work-power-energy",
+        "conservation",
+        "pendulum"
+      ]
+    },
+    {
+      "id": "unlim-P04-q117",
+      "qNumber": 93,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A force $F(x)=\\alpha+\\beta x^2$ in newtons acts in the $x$-direction, where $\\alpha=2$ and $\\beta=9$. The work done as the point of application moves from $x=0$ to $L=3\\,\\text{m}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$88$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$87$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$249$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$33$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator poly_force_work (seed=52000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "work-power-energy",
+        "variable-force"
+      ]
+    },
+    {
+      "id": "unlim-P04-q118",
+      "qNumber": 94,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A force $F(x)=\\alpha+\\beta x^2$ in newtons acts in the $x$-direction, where $\\alpha=1$ and $\\beta=12$. The work done as the point of application moves from $x=0$ to $L=2\\,\\text{m}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$26$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$34$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$50$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$98$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator poly_force_work (seed=52100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "work-power-energy",
+        "variable-force"
+      ]
+    },
+    {
+      "id": "unlim-P04-q119",
+      "qNumber": 95,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A force $F(x)=\\alpha+\\beta x^2$ in newtons acts in the $x$-direction, where $\\alpha=4$ and $\\beta=3$. The work done as the point of application moves from $x=0$ to $L=1\\,\\text{m}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$7$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$3$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator poly_force_work (seed=52200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "work-power-energy",
+        "variable-force"
+      ]
+    },
+    {
+      "id": "unlim-P04-q120",
+      "qNumber": 96,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A force $F(x)=\\alpha+\\beta x^2$ in newtons acts in the $x$-direction, where $\\alpha=2$ and $\\beta=12$. The work done as the point of application moves from $x=0$ to $L=3\\,\\text{m}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$114$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$42$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$115$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$330$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator poly_force_work (seed=52300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "work-power-energy",
+        "variable-force"
+      ]
+    },
+    {
+      "id": "unlim-P04-q121",
+      "qNumber": 97,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The potential energy of a particle moving along a straight line is $U(x)=ax^2+bx$ in joules, where $a=2$ and $b=-2$. The force on the particle at $x_0=3\\,\\text{m}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$14$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-10$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator potential_gradient_force (seed=53000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "work-power-energy",
+        "potential",
+        "conservative"
+      ]
+    },
+    {
+      "id": "unlim-P04-q122",
+      "qNumber": 98,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The potential energy of a particle moving along a straight line is $U(x)=ax^2+bx$ in joules, where $a=3$ and $b=-5$. The force on the particle at $x_0=2\\,\\text{m}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$17$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-7$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$7$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator potential_gradient_force (seed=53100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "work-power-energy",
+        "potential",
+        "conservative"
+      ]
+    },
+    {
+      "id": "unlim-P04-q123",
+      "qNumber": 99,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The potential energy of a particle moving along a straight line is $U(x)=ax^2+bx$ in joules, where $a=2$ and $b=6$. The force on the particle at $x_0=1\\,\\text{m}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-10$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-2$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator potential_gradient_force (seed=53200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "work-power-energy",
+        "potential",
+        "conservative"
+      ]
+    },
+    {
+      "id": "unlim-P04-q124",
+      "qNumber": 100,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The potential energy of a particle moving along a straight line is $U(x)=ax^2+bx$ in joules, where $a=2$ and $b=3$. The force on the particle at $x_0=4\\,\\text{m}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$19$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$13$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-19$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$11$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator potential_gradient_force (seed=53300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "work-power-energy",
+        "potential",
+        "conservative"
+      ]
+    },
+    {
+      "id": "unlim-P04-q125",
+      "qNumber": 101,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A ball of mass $m=3\\,\\text{kg}$ falls from a height of $h=15\\,\\text{m}$ and is brought to rest after penetrating $s=50\\,\\text{cm}$ into sand. Taking $g=10\\,\\text{m/s}^2$, the average force exerted by the sand on the ball is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$930$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$465$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$900$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$60$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator sand_penetration_force (seed=54000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "work-power-energy",
+        "work-energy-theorem",
+        "resistance"
+      ]
+    },
+    {
+      "id": "unlim-P04-q126",
+      "qNumber": 102,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A ball of mass $m=4\\,\\text{kg}$ falls from a height of $h=5\\,\\text{m}$ and is brought to rest after penetrating $s=10\\,\\text{cm}$ into sand. Taking $g=10\\,\\text{m/s}^2$, the average force exerted by the sand on the ball is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$2040$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2000$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$400$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$204$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator sand_penetration_force (seed=54100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "work-power-energy",
+        "work-energy-theorem",
+        "resistance"
+      ]
+    },
+    {
+      "id": "unlim-P04-q127",
+      "qNumber": 103,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A ball of mass $m=4\\,\\text{kg}$ falls from a height of $h=15\\,\\text{m}$ and is brought to rest after penetrating $s=20\\,\\text{cm}$ into sand. Taking $g=10\\,\\text{m/s}^2$, the average force exerted by the sand on the ball is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$608$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$3000$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$200$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$3040$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator sand_penetration_force (seed=54200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "work-power-energy",
+        "work-energy-theorem",
+        "resistance"
+      ]
+    },
+    {
+      "id": "unlim-P04-q128",
+      "qNumber": 104,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A ball of mass $m=4\\,\\text{kg}$ falls from a height of $h=9\\,\\text{m}$ and is brought to rest after penetrating $s=25\\,\\text{cm}$ into sand. Taking $g=10\\,\\text{m/s}^2$, the average force exerted by the sand on the ball is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$370$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$1440$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$1480$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$160$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator sand_penetration_force (seed=54300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "work-power-energy",
+        "work-energy-theorem",
+        "resistance"
+      ]
+    },
+    {
+      "id": "unlim-P04-q129",
+      "qNumber": 105,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A block tied to a spring of spring constant $k=10\\,\\text{N/m}$ rests on a frictionless table with the spring unstretched. A constant horizontal force $F=30\\,\\text{N}$ is applied to the block. The maximum extension of the spring is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{3}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$12$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator spring_constant_force_max (seed=55000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "work-power-energy",
+        "spring"
+      ]
+    },
+    {
+      "id": "unlim-P04-q130",
+      "qNumber": 106,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A block tied to a spring of spring constant $k=5\\,\\text{N/m}$ rests on a frictionless table with the spring unstretched. A constant horizontal force $F=20\\,\\text{N}$ is applied to the block. The maximum extension of the spring is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$16$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$2$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator spring_constant_force_max (seed=55101)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "work-power-energy",
+        "spring"
+      ]
+    },
+    {
+      "id": "unlim-P04-q131",
+      "qNumber": 107,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A block tied to a spring of spring constant $k=5\\,\\text{N/m}$ rests on a frictionless table with the spring unstretched. A constant horizontal force $F=30\\,\\text{N}$ is applied to the block. The maximum extension of the spring is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$12$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$24$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$3$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator spring_constant_force_max (seed=55200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "work-power-energy",
+        "spring"
+      ]
+    },
+    {
+      "id": "unlim-P04-q132",
+      "qNumber": 108,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A block tied to a spring of spring constant $k=20\\,\\text{N/m}$ rests on a frictionless table with the spring unstretched. A constant horizontal force $F=20\\,\\text{N}$ is applied to the block. The maximum extension of the spring is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator spring_constant_force_max (seed=55300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "work-power-energy",
+        "spring"
+      ]
+    },
+    {
+      "id": "unlim-P04-q133",
+      "qNumber": 109,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A spring of spring constant $k=500\\,\\text{N/m}$ is compressed by $x=0.2\\,\\text{m}$. The elastic potential energy stored in it is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$11$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$100$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator spring_potential_energy (seed=56000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "work-power-energy",
+        "spring"
+      ]
+    },
+    {
+      "id": "unlim-P04-q134",
+      "qNumber": 110,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A spring of spring constant $k=800\\,\\text{N/m}$ is compressed by $x=0.2\\,\\text{m}$. The elastic potential energy stored in it is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$17$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$160$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$32$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$16$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator spring_potential_energy (seed=56100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "work-power-energy",
+        "spring"
+      ]
+    },
+    {
+      "id": "unlim-P04-q135",
+      "qNumber": 111,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A spring of spring constant $k=500\\,\\text{N/m}$ is compressed by $x=0.1\\,\\text{m}$. The elastic potential energy stored in it is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{7}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$50$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{5}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$5$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator spring_potential_energy (seed=56200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "work-power-energy",
+        "spring"
+      ]
+    },
+    {
+      "id": "unlim-P04-q136",
+      "qNumber": 112,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A spring of spring constant $k=1000\\,\\text{N/m}$ is compressed by $x=0.3\\,\\text{m}$. The elastic potential energy stored in it is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$45$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$46$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$300$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$90$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator spring_potential_energy (seed=56300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "work-power-energy",
+        "spring"
+      ]
+    },
+    {
+      "id": "unlim-P04-q137",
+      "qNumber": 113,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A block of mass $m=5\\,\\text{kg}$ attached to a spring of spring constant $k=500\\,\\text{N/m}$ on a frictionless table is released from rest with the spring compressed by $x=0.1\\,\\text{m}$. Its speed as the spring returns to its natural length is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{100}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$10$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator spring_release_speed (seed=57000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "work-power-energy",
+        "spring",
+        "conservation"
+      ]
+    },
+    {
+      "id": "unlim-P04-q138",
+      "qNumber": 114,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A block of mass $m=1\\,\\text{kg}$ attached to a spring of spring constant $k=100\\,\\text{N/m}$ on a frictionless table is released from rest with the spring compressed by $x=0.4\\,\\text{m}$. Its speed as the spring returns to its natural length is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{25}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$40$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator spring_release_speed (seed=57100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "work-power-energy",
+        "spring",
+        "conservation"
+      ]
+    },
+    {
+      "id": "unlim-P04-q139",
+      "qNumber": 115,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A block of mass $m=2\\,\\text{kg}$ attached to a spring of spring constant $k=450\\,\\text{N/m}$ on a frictionless table is released from rest with the spring compressed by $x=0.4\\,\\text{m}$. Its speed as the spring returns to its natural length is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$18$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$90$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{2}{75}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator spring_release_speed (seed=57200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "work-power-energy",
+        "spring",
+        "conservation"
+      ]
+    },
+    {
+      "id": "unlim-P04-q140",
+      "qNumber": 116,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A block of mass $m=1\\,\\text{kg}$ attached to a spring of spring constant $k=100\\,\\text{N/m}$ on a frictionless table is released from rest with the spring compressed by $x=0.2\\,\\text{m}$. Its speed as the spring returns to its natural length is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{50}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$3$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator spring_release_speed (seed=57300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "work-power-energy",
+        "spring",
+        "conservation"
+      ]
+    },
+    {
+      "id": "unlim-P04-q141",
+      "qNumber": 117,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A body of mass $m=1\\,\\text{kg}$ starts from rest under the time-dependent force with components $F_x=6t\\,\\text{N}$ and $F_y=3t^2\\,\\text{N}$ ($t$ in seconds). The instantaneous power delivered by the force at $T=2\\,\\text{s}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$241$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$96$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$144$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$240$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator time_force_power (seed=58000)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "work-power-energy",
+        "power",
+        "dot-product"
+      ]
+    },
+    {
+      "id": "unlim-P04-q142",
+      "qNumber": 118,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A body of mass $m=2\\,\\text{kg}$ starts from rest under the time-dependent force with components $F_x=8t\\,\\text{N}$ and $F_y=6t^2\\,\\text{N}$ ($t$ in seconds). The instantaneous power delivered by the force at $T=3\\,\\text{s}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1458$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$432$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$1890$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$1620$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator time_force_power (seed=58100)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "work-power-energy",
+        "power",
+        "dot-product"
+      ]
+    },
+    {
+      "id": "unlim-P04-q143",
+      "qNumber": 119,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A body of mass $m=1\\,\\text{kg}$ starts from rest under the time-dependent force with components $F_x=4t\\,\\text{N}$ and $F_y=3t^2\\,\\text{N}$ ($t$ in seconds). The instantaneous power delivered by the force at $T=3\\,\\text{s}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$945$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$216$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$729$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$810$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator time_force_power (seed=58200)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "work-power-energy",
+        "power",
+        "dot-product"
+      ]
+    },
+    {
+      "id": "unlim-P04-q144",
+      "qNumber": 120,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A body of mass $m=1\\,\\text{kg}$ starts from rest under the time-dependent force with components $F_x=8t\\,\\text{N}$ and $F_y=3t^2\\,\\text{N}$ ($t$ in seconds). The instantaneous power delivered by the force at $T=2\\,\\text{s}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$352$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$96$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$256$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$320$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator time_force_power (seed=58300)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "work-power-energy",
+        "power",
+        "dot-product"
+      ]
+    },
+    {
+      "id": "unlim-P04-q145",
+      "qNumber": 121,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A body of mass $m=1\\,\\text{kg}$ moves along a straight line with speed $v=2x^2$ in SI units. The work done on the body as it moves from $x=0$ to $x_f=3\\,\\text{m}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$324$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$18$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$9$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$162$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator v_of_x_work (seed=59000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "work-power-energy",
+        "work-energy-theorem"
+      ]
+    },
+    {
+      "id": "unlim-P04-q146",
+      "qNumber": 122,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A body of mass $m=1\\,\\text{kg}$ moves along a straight line with speed $v=1x^2$ in SI units. The work done on the body as it moves from $x=0$ to $x_f=2\\,\\text{m}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$16$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$9$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$2$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator v_of_x_work (seed=59100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "work-power-energy",
+        "work-energy-theorem"
+      ]
+    },
+    {
+      "id": "unlim-P04-q147",
+      "qNumber": 123,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A body of mass $m=1\\,\\text{kg}$ moves along a straight line with speed $v=2x^2$ in SI units. The work done on the body as it moves from $x=0$ to $x_f=4\\,\\text{m}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$16$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$1024$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$512$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$32$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator v_of_x_work (seed=59200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "work-power-energy",
+        "work-energy-theorem"
+      ]
+    },
+    {
+      "id": "unlim-P04-q148",
+      "qNumber": 124,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A body of mass $m=1\\,\\text{kg}$ moves along a straight line with speed $v=2x^2$ in SI units. The work done on the body as it moves from $x=0$ to $x_f=5\\,\\text{m}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1250$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$50$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$25$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$2500$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator v_of_x_work (seed=59300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "work-power-energy",
+        "work-energy-theorem"
+      ]
+    },
+    {
+      "id": "unlim-P04-q149",
+      "qNumber": 125,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A constant force has components $F_x=5\\,\\text{N}$ and $F_y=3\\,\\text{N}$. A particle moves from the point $x_1=2\\,\\text{m}$, $y_1=3\\,\\text{m}$ to the point $x_2=5\\,\\text{m}$, $y_2=1\\,\\text{m}$. The work done by the force is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-1$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$28$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$9$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$21$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vector_force_work (seed=60000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "work-power-energy",
+        "dot-product"
+      ]
+    },
+    {
+      "id": "unlim-P04-q150",
+      "qNumber": 126,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A constant force has components $F_x=2\\,\\text{N}$ and $F_y=3\\,\\text{N}$. A particle moves from the point $x_1=2\\,\\text{m}$, $y_1=3\\,\\text{m}$ to the point $x_2=5\\,\\text{m}$, $y_2=6\\,\\text{m}$. The work done by the force is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-3$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$15$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$16$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$28$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vector_force_work (seed=60100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "work-power-energy",
+        "dot-product"
+      ]
+    },
+    {
+      "id": "unlim-P04-q151",
+      "qNumber": 127,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A constant force has components $F_x=2\\,\\text{N}$ and $F_y=3\\,\\text{N}$. A particle moves from the point $x_1=2\\,\\text{m}$, $y_1=1\\,\\text{m}$ to the point $x_2=7\\,\\text{m}$, $y_2=4\\,\\text{m}$. The work done by the force is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$26$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$19$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$21$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vector_force_work (seed=60200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "work-power-energy",
+        "dot-product"
+      ]
+    },
+    {
+      "id": "unlim-P04-q152",
+      "qNumber": 128,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A constant force has components $F_x=3\\,\\text{N}$ and $F_y=1\\,\\text{N}$. A particle moves from the point $x_1=2\\,\\text{m}$, $y_1=0\\,\\text{m}$ to the point $x_2=4\\,\\text{m}$, $y_2=2\\,\\text{m}$. The work done by the force is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$9$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$14$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vector_force_work (seed=60300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "work-power-energy",
+        "dot-product"
+      ]
+    },
+    {
+      "id": "unlim-P04-q153",
+      "qNumber": 129,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A bob on a light string moves in a vertical circle of radius $R=2.5\\,\\text{m}$ with $g=10\\,\\text{m/s}^2$. The minimum speed it must have at the lowest point to complete the circle is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$5 \\cdot \\sqrt{6}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$5 \\cdot \\sqrt{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$5$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vertical_loop_bottom_speed (seed=61000)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "work-power-energy",
+        "conservation",
+        "vertical-circle"
+      ]
+    },
+    {
+      "id": "unlim-P04-q154",
+      "qNumber": 130,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A bob on a light string moves in a vertical circle of radius $R=4.9\\,\\text{m}$ with $g=10\\,\\text{m/s}^2$. The minimum speed it must have at the lowest point to complete the circle is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$7$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$14$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$7 \\cdot \\sqrt{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$7 \\cdot \\sqrt{6}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vertical_loop_bottom_speed (seed=61100)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "work-power-energy",
+        "conservation",
+        "vertical-circle"
+      ]
+    },
+    {
+      "id": "unlim-P04-q155",
+      "qNumber": 131,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A bob on a light string moves in a vertical circle of radius $R=1.6\\,\\text{m}$ with $g=10\\,\\text{m/s}^2$. The minimum speed it must have at the lowest point to complete the circle is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4 \\cdot \\sqrt{6}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$4 \\cdot \\sqrt{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vertical_loop_bottom_speed (seed=61200)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "work-power-energy",
+        "conservation",
+        "vertical-circle"
+      ]
+    },
+    {
+      "id": "unlim-P04-q156",
+      "qNumber": 132,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A bob on a light string moves in a vertical circle of radius $R=0.4\\,\\text{m}$ with $g=10\\,\\text{m/s}^2$. The minimum speed it must have at the lowest point to complete the circle is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$2 \\cdot \\sqrt{5}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$2 \\cdot \\sqrt{6}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator vertical_loop_bottom_speed (seed=61301)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "work-power-energy",
+        "conservation",
+        "vertical-circle"
+      ]
+    },
+    {
+      "id": "unlim-P04-q157",
+      "qNumber": 133,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A body of mass $m=3\\,\\text{kg}$ moves along a straight line with displacement $x(t)=\\alpha t^2+\\beta t$ in metres, where $\\alpha=1\\,\\text{m/s}^2$ and $\\beta=1\\,\\text{m/s}$. The work done on the body between $t_1=3\\,\\text{s}$ and $t_2=5\\,\\text{s}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$486$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$108$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$216$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$255$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator work_energy_x_of_t (seed=62000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "work-power-energy",
+        "work-energy-theorem"
+      ]
+    },
+    {
+      "id": "unlim-P04-q158",
+      "qNumber": 134,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A body of mass $m=1\\,\\text{kg}$ moves along a straight line with displacement $x(t)=\\alpha t^2+\\beta t$ in metres, where $\\alpha=3\\,\\text{m/s}^2$ and $\\beta=3\\,\\text{m/s}$. The work done on the body between $t_1=2\\,\\text{s}$ and $t_2=4\\,\\text{s}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$504$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$252$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$477$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$882$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator work_energy_x_of_t (seed=62100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "work-power-energy",
+        "work-energy-theorem"
+      ]
+    },
+    {
+      "id": "unlim-P04-q159",
+      "qNumber": 135,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A body of mass $m=1\\,\\text{kg}$ moves along a straight line with displacement $x(t)=\\alpha t^2+\\beta t$ in metres, where $\\alpha=3\\,\\text{m/s}^2$ and $\\beta=5\\,\\text{m/s}$. The work done on the body between $t_1=2\\,\\text{s}$ and $t_2=5\\,\\text{s}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$468$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$936$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$757$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$1352$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator work_energy_x_of_t (seed=62200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "work-power-energy",
+        "work-energy-theorem"
+      ]
+    },
+    {
+      "id": "unlim-P04-q160",
+      "qNumber": 136,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A body of mass $m=2\\,\\text{kg}$ moves along a straight line with displacement $x(t)=\\alpha t^2+\\beta t$ in metres, where $\\alpha=1\\,\\text{m/s}^2$ and $\\beta=2\\,\\text{m/s}$. The work done on the body between $t_1=1\\,\\text{s}$ and $t_2=3\\,\\text{s}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$80$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$48$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$144$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$96$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator work_energy_x_of_t (seed=62300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "work-power-energy",
+        "work-energy-theorem"
+      ]
+    },
+    {
+      "id": "unlim-P04-q161",
+      "qNumber": 137,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A force has components $F_x=3\\,\\text{N}$, $F_y=b\\,\\text{N}$ and $F_z=3\\,\\text{N}$. A particle undergoes the displacement $d_x=1\\,\\text{m}$, $d_y=4\\,\\text{m}$ and $d_z=1\\,\\text{m}$. If the work done by the force is zero, the value of $b$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{3}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-6$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$- \\frac{3}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator zero_work_coefficient (seed=63000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "work-power-energy",
+        "dot-product"
+      ]
+    },
+    {
+      "id": "unlim-P04-q162",
+      "qNumber": 138,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A force has components $F_x=4\\,\\text{N}$, $F_y=b\\,\\text{N}$ and $F_z=3\\,\\text{N}$. A particle undergoes the displacement $d_x=2\\,\\text{m}$, $d_y=4\\,\\text{m}$ and $d_z=-1\\,\\text{m}$. If the work done by the force is zero, the value of $b$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{5}{4}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$- \\frac{5}{4}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-5$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$5$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator zero_work_coefficient (seed=63100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "work-power-energy",
+        "dot-product"
+      ]
+    },
+    {
+      "id": "unlim-P04-q163",
+      "qNumber": 139,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A force has components $F_x=4\\,\\text{N}$, $F_y=b\\,\\text{N}$ and $F_z=3\\,\\text{N}$. A particle undergoes the displacement $d_x=1\\,\\text{m}$, $d_y=4\\,\\text{m}$ and $d_z=-1\\,\\text{m}$. If the work done by the force is zero, the value of $b$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{4}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$- \\frac{1}{4}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-1$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator zero_work_coefficient (seed=63200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "work-power-energy",
+        "dot-product"
+      ]
+    },
+    {
+      "id": "unlim-P04-q164",
+      "qNumber": 140,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A force has components $F_x=6\\,\\text{N}$, $F_y=b\\,\\text{N}$ and $F_z=1\\,\\text{N}$. A particle undergoes the displacement $d_x=1\\,\\text{m}$, $d_y=2\\,\\text{m}$ and $d_z=-1\\,\\text{m}$. If the work done by the force is zero, the value of $b$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{5}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$- \\frac{5}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-5$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator zero_work_coefficient (seed=63300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "work-power-energy",
+        "dot-product"
+      ]
+    },
+    {
+      "id": "unlim-P04-q165",
+      "qNumber": 141,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A block of mass $m=1\\,\\text{kg}$ moves on a smooth horizontal surface with speed $v=5\\,\\text{m/s}$ at $x_1=10\\,\\text{m}$. A retarding force $F_r=-k/x$ acts on the block between $x_1$ and $x_2=100\\,\\text{m}$, where $k=1\\,\\text{J}$. Given $\\ln(x_2/x_1)=2.3$, the kinetic energy of the block at $x_2$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{74}{5}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{27}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{25}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{51}{5}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator inverse_force_work (seed=64000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "work-power-energy",
+        "work-energy-theorem",
+        "variable-force"
+      ]
+    },
+    {
+      "id": "unlim-P04-q166",
+      "qNumber": 142,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A block of mass $m=2\\,\\text{kg}$ moves on a smooth horizontal surface with speed $v=3\\,\\text{m/s}$ at $x_1=50\\,\\text{m}$. A retarding force $F_r=-k/x$ acts on the block between $x_1$ and $x_2=500\\,\\text{m}$, where $k=1\\,\\text{J}$. Given $\\ln(x_2/x_1)=2.3$, the kinetic energy of the block at $x_2$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{67}{10}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$9$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{113}{10}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator inverse_force_work (seed=64100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "work-power-energy",
+        "work-energy-theorem",
+        "variable-force"
+      ]
+    },
+    {
+      "id": "unlim-P04-q167",
+      "qNumber": 143,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A block of mass $m=1\\,\\text{kg}$ moves on a smooth horizontal surface with speed $v=3\\,\\text{m/s}$ at $x_1=5\\,\\text{m}$. A retarding force $F_r=-k/x$ acts on the block between $x_1$ and $x_2=500\\,\\text{m}$, where $k=0.5\\,\\text{J}$. Given $\\ln(x_2/x_1)=4.6$, the kinetic energy of the block at $x_2$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{9}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{34}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{11}{5}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator inverse_force_work (seed=64200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "work-power-energy",
+        "work-energy-theorem",
+        "variable-force"
+      ]
+    },
+    {
+      "id": "unlim-P04-q168",
+      "qNumber": 144,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P04",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A block of mass $m=1\\,\\text{kg}$ moves on a smooth horizontal surface with speed $v=4\\,\\text{m/s}$ at $x_1=5\\,\\text{m}$. A retarding force $F_r=-k/x$ acts on the block between $x_1$ and $x_2=50\\,\\text{m}$, where $k=2\\,\\text{J}$. Given $\\ln(x_2/x_1)=2.3$, the kinetic energy of the block at $x_2$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{63}{5}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{17}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$8$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator inverse_force_work (seed=64300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "work-power-energy",
+        "work-energy-theorem",
+        "variable-force"
       ]
     }
   ]

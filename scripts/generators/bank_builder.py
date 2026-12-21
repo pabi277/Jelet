@@ -330,6 +330,35 @@ PER_TEMPLATE_TPL = {
     "shm_phase_velocity": 4, "shm_superposition": 4, "spring_force_amplitude": 4,
     "table_friction_pulley": 4, "table_pulley_hanging_mass": 4, "tension_string_limit": 4,
     "torque_angular_acceleration": 4,
+    # Phase-20 P04 · Work, Power & Energy — exactly four questions per template
+    "wpe_work": 4, "wpe_kinetic": 4, "wpe_power": 4, "wpe_potential": 4,
+    "angled_force_work": 4, "bounce_height_after_n": 4, "bounce_total_distance": 4, "bullet_penetration_extra": 4,
+    "chain_table_work": 4, "constant_power_speed": 4, "conservative_work_potential_diff": 4, "drag_work_drop": 4,
+    "drilling_power_heating": 4, "equal_momentum_ke_ratio": 4, "fall_speed_height": 4, "friction_work_distance": 4,
+    "groove_restitution_interval": 4, "incline_friction_work": 4, "inverse_force_work": 4, "ke_gain_percent": 4, "ke_pe_ratio_height": 4,
+    "linear_force_rest_distance": 4, "momentum_ke_value": 4, "pendulum_max_ke": 4, "poly_force_work": 4,
+    "potential_gradient_force": 4, "sand_penetration_force": 4, "spring_constant_force_max": 4, "spring_potential_energy": 4,
+    "spring_release_speed": 4, "time_force_power": 4, "v_of_x_work": 4, "vector_force_work": 4,
+    "vertical_loop_bottom_speed": 4, "work_energy_x_of_t": 4, "zero_work_coefficient": 4,
+    # Phase-20 P05 · Gravitation — exactly four questions per template
+    "grav_force": 4, "grav_accel": 4, "grav_escape": 4, "grav_period": 4,
+    "escape_velocity_planet_scale": 4, "escape_velocity_density_scale": 4,
+    "delta_u_height": 4, "g_percent_depth_height": 4, "orbit_transfer_energy": 4,
+    "kepler_period_ratio_stars": 4, "height_for_g_fraction": 4,
+    "kepler_period_scale": 4, "period_percent_increase": 4,
+    "escape_energy_infinity": 4, "orbital_angular_momentum": 4,
+    "g_scale_mass_radius": 4, "satellite_ke_gR": 4, "collapse_time_scale": 4,
+    "escape_speed_at_height": 4, "orbital_angular_momentum_ratio": 4,
+    "modified_force_period_exponent": 4, "seconds_pendulum_height": 4,
+    "g_at_height_fraction": 4, "weight_on_planet": 4,
+    "orbital_speed_surface": 4, "near_surface_period": 4,
+    "density_period_ratio": 4, "satellite_energy_relation": 4,
+    "perihelion_speed_ratio": 4, "two_mass_potential": 4,
+    "rotation_weightlessness_omega": 4, "g_depth_value": 4,
+    "relative_angular_velocity": 4, "height_for_g_percent_change": 4,
+    "binding_energy_satellite": 4, "orbital_speed_at_height": 4,
+    "work_infinity_centre": 4, "escape_velocity_density_ordering": 4,
+    "triangle_rearrangement_work": 4,
 }
 SEED_BASE = 9000
 SEED_STRIDE_TEMPLATE = 1000   # separate seed windows per template
@@ -338,7 +367,7 @@ MAX_RETRIES = 60
 
 # Units normalized to the owner's exact-four amendment: every type in these units
 # must emit exactly 4 questions and pool exhaustion below four is a hard failure.
-EXACT_FOUR_UNITS = {"M01", "M02", "M03", "M04", "M05", "M06", "M07", "M08", "M09", "M10", "M11", "P01", "P02", "P03"}
+EXACT_FOUR_UNITS = {"M01", "M02", "M03", "M04", "M05", "M06", "M07", "M08", "M09", "M10", "M11", "P01", "P02", "P03", "P04", "P05"}
 # Legacy types whose original 10-draw ID blocks are preserved when their unit is
 # normalized: only the first four draws keep their shipped IDs; the six surplus
 # slots per block become holes that are NEVER reassigned to different questions
@@ -370,6 +399,8 @@ LEGACY_ID_SLOTS = {
     "P02": {"kinematics_final_velocity", "kinematics_displacement",
             "kinematics_acceleration", "kinematics_avg_velocity"},
     "P03": {"lnm_net_force", "lnm_acceleration", "lnm_weight", "lnm_friction"},
+    "P04": {"wpe_work", "wpe_kinetic", "wpe_power", "wpe_potential"},
+    "P05": {"grav_force", "grav_accel", "grav_escape", "grav_period"},
 }
 LEGACY_SLOT_WIDTH = 10
 # Templates in M04 whose original (ci, id_offset) slots from 7982ecf are pinned
