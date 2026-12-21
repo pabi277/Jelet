@@ -4988,3 +4988,98 @@ Tracker stays `GATES GREEN — Step 8 re-review pending`; P04 not DONE.
   the owner's decision. Infra: sandbox wipe at closure start (HEAD → base)
   — recovered via fetch + mixed reset to `948b566`; worktree clean,
   docs-only closure.
+
+#### P06 Elasticity — Step 6 evidence: gates green (2026-12-21)
+
+- **Unit/baseline:** P06 Elasticity (Phys-F), branch `arena/66b577ec-jelet`,
+  base `49c43b0`. Templates 4 → 31 (4 legacy + 27 new: 27 Tier-1 + 0 Tier-2);
+  bank 40 → 124 Qs; unlimited total 3,496 → 3,580; calibration capacity
+  17,507 → 17,757 (P06 sampled capacity 80 → 330).
+- **Corpora restored first** (sandbox wipe had emptied `google_drive/`):
+  the 6 gitignored corpora re-downloaded from Drive (JEE Main Vol2,
+  WBJEE solved 2015–2024, WBJEE official 2017–2024 + 2025–2026, JELET 2026,
+  JELET legacy 2017–2021). Sizes match the pre-wipe downloads.
+- **Type inventory (Step 0 survey; tier-tagged, 27 new templates):**
+
+  | # | Template | Tier | Primary source |
+  |---|----------|------|----------------|
+  | 1 | `poisson_volume_strain` | 1 | JELET 2022 q050 |
+  | 2 | `poisson_diameter_strain` | 1 | JELET 2021 Q91 (legacy corpus) |
+  | 3 | `elastic_moduli_relation` | 1 | JELET 2021 Q90 (legacy corpus) |
+  | 4 | `elastic_stress_from_strain` | 1 | WBJEE 2022 WBJEE-SOLVED-023 |
+  | 5 | `wire_breaking_min_length` | 1 | JELET 2026 Q48 |
+  | 6 | `thermal_tension_ratio` | 1 | JEE Main 2026 P06-JEE-001 |
+  | 7 | `bulk_pressure_for_percent` | 1 | JEE Main 2025 P06-JEE-016 |
+  | 8 | `bulk_percent_decrease` | 1 | JEE Main 2026 P06-JEE-002 |
+  | 9 | `young_intrinsic_dimensions` | 1 | JEE Main 2026 P06-JEE-003 |
+  | 10 | `series_equal_elongation` | 1 | JEE Main 2026 P06-JEE-004 |
+  | 11 | `elastic_energy_stretched` | 1 | JEE Main 2026 P06-JEE-005 |
+  | 12 | `gas_compression_work` | 1 | JEE Main 2026 P06-JEE-006 |
+  | 13 | `same_extension_young_ratio` | 1 | JEE Main 2026 P06-JEE-007 |
+  | 14 | `stacked_strings_ratio` | 1 | JEE Main 2026 P06-JEE-008 |
+  | 15 | `series_strings_extension` | 1 | JEE Main 2026 P06-JEE-009 |
+  | 16 | `lift_max_acceleration` | 1 | JEE Main 2026 P06-JEE-010 |
+  | 17 | `shear_cube_displacement` | 1 | JEE Main 2026 P06-JEE-012 |
+  | 18 | `sea_depth_compression` | 1 | JEE Main 2025 P06-JEE-013 |
+  | 19 | `equal_force_elongation_ratio` | 1 | JEE Main 2025 P06-JEE-014 |
+  | 20 | `young_modulus_experiment` | 1 | JEE Main 2025 P06-JEE-015 |
+  | 21 | `elastic_energy_density` | 1 | JEE Main 2025 P06-JEE-019 |
+  | 22 | `bulk_initial_volume` | 1 | JEE Main 2025 P06-JEE-020 |
+  | 23 | `shear_angle_rod` | 1 | JEE Main 2025 P06-JEE-021 |
+  | 24 | `shear_slab_moduli` | 1 | JEE Main 2025 P06-JEE-022 |
+  | 25 | `hooke_natural_length` | 1 | JEE Main 2025 P06-JEE-018 |
+  | 26 | `wire_stress_height_fraction` | 1 | JEE Main 2026 P06-JEE-011 |
+  | 27 | `bulk_volume_contraction` | 1 | JEE Main 2025 P06-JEE-017 |
+
+  Tier counts: 27 Tier-1 + 0 Tier-2. JEE curated section 22/22 templated;
+  WBJEE-solved P06 1/1; JELET 2026 P06 1/1; WBJEE official 2017–2026
+  keyword survey (young/poisson/shear/bulk/rigidity) found no P06 items.
+
+- **Per-template yield:** every template exactly 4 (31 × 4 = 124); no pool
+  exhaustion (builder exact-four hard-fails otherwise).
+- **Retained legacy:** first-4 draws of `elas_hooke_force` / `elas_young` /
+  `elas_stress` / `elas_strain` byte-identical (SHA-256 pins + seed traces
+  in `scripts/generators/test_p06_exactfour.py`, captured from the pre-unit
+  bank and re-verified after rebuild, 16/16); surplus slots q005–q010,
+  q015–q020, q025–q030, q035–q040 remain permanent holes.
+- **Repo PYQ accounting (3/3):** jelet-2022-q050 → `poisson_volume_strain`;
+  jelet-2024-q044 → legacy `elas_stress` (independent re-derivation:
+  4 kg on radius 2 mm with g = 3.1π gives 3.1×10^6 N/m², corpus key A —
+  the σ = F/A operation is exactly the retained legacy template);
+  jelet-2025-q055 (extension–load graph figure; figure essential in repo
+  form — extension slopes exist only in the figure) → excluded as
+  figure-dependent, underlying equal-dimensions Y-comparison family
+  templated numerically by `same_extension_young_ratio`.
+- **Survey exclusions with reasons:** JEE P06-JEE-011 (corpus stem's
+  fractional stress form is OCR-truncated and its key 3 fits no readable
+  form — concept templated cleanly as `wire_stress_height_fraction` with a
+  self-derived coefficient, Tier-1 by JEE-011 concept trace); JELET legacy
+  2021 Strength-of-Materials items tagged P06 (Q86–Q88 torsion/principal
+  stress, Q92 beam transverse-shear distribution, Q97–Q98 Euler column /
+  slenderness — outside the P06 prelims syllabus scope in
+  `docs/references` / `_data/units/P06.json` study pack; excluded);
+  JELET-2021 Q75/Q89/Q93/Q94/Q95/Q99 (audit-note/figure items with no
+  usable stem or key in the corpus; excluded).
+- **Design notes:** all 27 templates Category-I numeric (no text-keyed
+  SPECs). `gas_compression_work` builds options from raw LaTeX via
+  `build_options_text` (`tex()` cannot render log values; the
+  `900\cdot\ln{3}` form parses exactly through `_parse_value`, and the
+  JEE-006 rounded key 989 is templated in exact form). Authoring fixes
+  found by the Step-5 gates and fixed before commit: four SPEC regex
+  anchors missing `\$` (shear-cube `ee`, sea-depth `g`, shear-rod `Fe`,
+  bulk-contraction `Pe`); `bulk_percent_decrease` SPEC missing `/Bm`;
+  Python-float `10**-3`/`10**-6` in two SPEC computes replaced with exact
+  Rationals; one `elastic_energy_stretched` pool tuple produced a 3-decimal
+  distractor (3.125) and was replaced (verified by a 2,000-seed sweep of
+  all 27 templates: zero float options); `{x}` brace in one solution step
+  reworded to `Y_A/Y_B`.
+- **Gate results:**
+  - verify_bank: 42 files, 3,580 questions, 0 failures
+  - render_check: 42 files, 3,580 questions, 0 failures
+  - calibration: regenerated; `--check` in sync (capacity 17,757)
+  - verify_corpus: 400/400 (109 figures); verify_solutions_sympy: 400/400
+  - tokens/links: 0 findings (630 files scanned); bump_version: in sync
+  - exact-four regression (`test_p06_exactfour.py`): 10/10
+  - node tests: 271/271 pass, exit 0 (incl. phase17 harness at the 3,580 total and phase18 calibration freshness)
+  - practice matrix: SKIPPED (no puppeteer-core in sandbox; acknowledged,
+    same as P04/P05)
