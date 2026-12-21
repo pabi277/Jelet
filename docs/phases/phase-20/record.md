@@ -4813,7 +4813,7 @@ Tracker stays `GATES GREEN — Step 8 re-review pending`; P04 not DONE.
 #### P05 Gravitation — Step 6 evidence: gates green (2026-12-20)
 
 - **Unit/baseline:** P05 Gravitation (Phys-E), branch `arena/66b577ec-jelet`,
-  base `49c43b0`. Templates 4 → 39 (4 legacy + 35 new: 31 Tier-1 + 4 Tier-2);
+  base `49c43b0`. Templates 4 → 39 (4 legacy + 35 new: 35 Tier-1 + 0 Tier-2);
   bank 40 → 156 Qs; unlimited total 3,380 → 3,496; calibration capacity
   17,255 → 17,507 (P05 sampled capacity 69 → 321).
 - **Type inventory (Step 0 survey; tier-tagged, 35 new templates):**
@@ -4833,11 +4833,11 @@ Tracker stays `GATES GREEN — Step 8 re-review pending`; P04 not DONE.
   | 11 | `orbital_angular_momentum` | 1 | JEE Main 2025 P05-JEE-015; JELET 2026 Q45 |
   | 12 | `g_scale_mass_radius` | 1 | JEE Main 2025 P05-JEE-016 |
   | 13 | `satellite_ke_gR` | 1 | JEE Main 2025 P05-JEE-017 |
-  | 14 | `collapse_time_scale` | 2 | JEE Main 2025 P05-JEE-018 |
+  | 14 | `collapse_time_scale` | 1 | JEE Main 2025 P05-JEE-018 |
   | 15 | `escape_speed_at_height` | 1 | JEE Main 2025 P05-JEE-019 |
   | 16 | `orbital_angular_momentum_ratio` | 1 | JEE Main 2025 P05-JEE-020 |
-  | 17 | `modified_force_period_exponent` | 2 | JEE Main 2024 P05-JEE-021 |
-  | 18 | `seconds_pendulum_height` | 2 | JEE Main 2024 P05-JEE-022 |
+  | 17 | `modified_force_period_exponent` | 1 | JEE Main 2024 P05-JEE-021 |
+  | 18 | `seconds_pendulum_height` | 1 | JEE Main 2024 P05-JEE-022 |
   | 19 | `g_at_height_fraction` | 1 | WBJEE 2023 WBJEE-SOLVED-004 |
   | 20 | `weight_on_planet` | 1 | WBJEE 2022 WBJEE-SOLVED-273 |
   | 21 | `orbital_speed_surface` | 1 | WBJEE 2020 WBJEE-SOLVED-095 |
@@ -4852,13 +4852,13 @@ Tracker stays `GATES GREEN — Step 8 re-review pending`; P04 not DONE.
   | 30 | `height_for_g_percent_change` | 1 | JELET 2024 q058 |
   | 31 | `binding_energy_satellite` | 1 | JEE Main 2025 P05-JEE-013 family |
   | 32 | `orbital_speed_at_height` | 1 | WBJEE 2020 WBJEE-SOLVED-095 (height variant) |
-  | 33 | `work_infinity_centre` | 2 | JELET 2026 Q64 |
+  | 33 | `work_infinity_centre` | 1 | JELET 2026 Q64 |
   | 34 | `escape_velocity_density_ordering` | 1 | JELET 2022 q064 |
   | 35 | `triangle_rearrangement_work` | 1 | JEE Main 2026 P05-JEE-007 |
 
-  Tier counts: 31 Tier-1 + 4 Tier-2 (`collapse_time_scale`,
-  `modified_force_period_exponent`, `seconds_pendulum_height`,
-  `work_infinity_centre`).
+  Tier counts: 35 Tier-1 + 0 Tier-2 (four templates initially tagged
+  Tier-2 were re-tagged Tier 1 at Step-8 Round-1 remediation — all 35
+  carry PYQ traces; see remediation note below).
 
 - **Per-template yield:** every template exactly 4 (39 × 4 = 156); no pool
   exhaustion (builder exact-four hard-fails otherwise).
@@ -4922,3 +4922,41 @@ Tracker stays `GATES GREEN — Step 8 re-review pending`; P04 not DONE.
   LEGACY_ID_SLOTS re-applied sequentially; verified via unit_classes = 39
   and the retained-ID hole pattern in the rebuilt bank).
 - Tracker → **GATES GREEN — Step 8 review pending**. P05 is not DONE.
+
+#### Step 8 Round-1 verdict — CHANGES REQUIRED; remediation (2026-12-20)
+
+- **Verdict (reviewer, range `1f5c179..614bdbe`): CHANGES REQUIRED** —
+  1 MAJOR + 2 MINOR. Reviewer independently re-ran the full gate suite
+  green on the committed tree (verify_bank 3,496/0; render 3,496/0;
+  corpus/solutions 400/400; tokens 0; bump in sync; full node suite
+  271/271 incl. phase18 calibration freshness + tamper tests; exact-four
+  10/10; matrix skipped acknowledged) and verified on the merits: exact-
+  four counts, retained byte-identity, all 140 new keys re-derived, no
+  distractor equal to its key, SPEC re-derivation, schema conformance,
+  7/7 repo-PYQ accounting, recorded exclusions, allowed-paths-only diff.
+  Status mail `1a2955b4eb7e4887`.
+- **MAJOR (fixed):** `g_percent_depth_height` stems (q053–q056) emitted
+  `N\,\text{km}` outside `$...$` — raw LaTeX shown in prose and the
+  following English clause typeset as inline math; silent under
+  KaTeX `throwOnError`. Stem fixed (both distances math-wrapped), SPEC
+  regexes moved in lockstep (`\$` anchor added), bank rebuilt — diff
+  limited to the 4 stems; solutions/manifest/calibration unchanged.
+  Added a prose-backslash scan (split text on `$`; prose segments must
+  contain no backslash) over all P05 templates × 30 seeds: 0 violations.
+- **MINOR (fixed):** four templates were tagged Tier-2 despite PYQ traces
+  (`collapse_time_scale`, `modified_force_period_exponent`,
+  `seconds_pendulum_height`, `work_infinity_centre`). Per the rubric
+  (Tier 2 = never appeared in the collected PYQs), all four re-tagged
+  Tier 1 in docstrings; counts synchronised to 35 Tier-1 + 0 Tier-2 in
+  the Step-6 entry above, the tracker row and the regression assertion.
+- **MINOR (fixed):** `test_p05_exactfour.py` header said
+  "Work/Power/Energy" and its Run line pointed at the P04 file —
+  corrected to Gravitation / `test_p05_exactfour.py`.
+- **Remediation gates:** exact-four 10/10; verify_bank 42/3,496/0;
+  render 3,496/0; corpus 400/400; solutions 400/400; tokens 0 findings
+  (623 files on this tree); bump in sync; calibration `--check` in sync
+  (17,507 — report content unchanged by the remediation); targeted node
+  phase17+phase18 42/42 exit 0; matrix SKIPPED (no puppeteer-core,
+  acknowledged).
+- Tracker stays `GATES GREEN — Step 8 review pending`; P05 not DONE.
+  Awaiting focused delta re-review of the remediation commit.

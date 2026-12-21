@@ -1,6 +1,6 @@
-"""Regression checks for the Phase-20 P05 exact-four Work/Power/Energy bank.
+"""Regression checks for the Phase-20 P05 exact-four Gravitation bank.
 
-Run: python scripts/generators/test_p04_exactfour.py
+Run: python scripts/generators/test_p05_exactfour.py
 
 The 4 legacy templates and 35 new Gravitation templates each emit
 exactly four questions (39 * 4 = 156). The first four legacy draws retain
@@ -248,7 +248,7 @@ class P05ExactFourRegression(unittest.TestCase):
                 t2 += 1
             else:
                 self.fail(f"{tpl} missing tier tag")
-        self.assertEqual((t1, t2), (31, 4))
+        self.assertEqual((t1, t2), (35, 0))
 
     def test_verify_bank_rejects_tampered_stems(self):
         first = {}

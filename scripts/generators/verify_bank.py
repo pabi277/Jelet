@@ -5399,7 +5399,7 @@ SPECS = {
         "compute": lambda p: sp.Rational(p["m"] * p["g"] * p["R"] * p["h"], p["R"] + p["h"]),
     },
     "g_percent_depth_height": {
-        "params": {"d": r"(\d+)\\,\\text\{km\}\$ below", "h": r"(\d+)\\,\\text\{km\}\$ above", "R": r"\$R=(\d+)"},
+        "params": {"d": r"\$(\d+)\\,\\text\{km\}\$ below", "h": r"\$(\d+)\\,\\text\{km\}\$ above", "R": r"\$R=(\d+)"},
         "compute": lambda p: sp.Rational(100 * (2 * p["h"] + p["d"]), p["R"]),
     },
     "orbit_transfer_energy": {

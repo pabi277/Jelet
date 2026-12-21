@@ -302,8 +302,8 @@ class P05GPercentDepthHeight(BaseGenerator):
         options, correct = build_options(rng, values, [0])
         return {
             "stem": (
-                f"When one moves from a point {d}\\,\\text{{km}}$ below the earth's surface to a "
-                f"point {h}\\,\\text{{km}}$ above the surface, the change in $g$ is approximately "
+                f"When one moves from a point ${d}\\,\\text{{km}}$ below the earth's surface to a "
+                f"point ${h}\\,\\text{{km}}$ above the surface, the change in $g$ is approximately "
                 f"$\\alpha\\%$. The value of $\\alpha$ is (radius of earth $R={R}\\,\\text{{km}}$)"
             ),
             "options": options,
@@ -649,7 +649,7 @@ class P05SatelliteKeGR(BaseGenerator):
 
 
 class P05CollapseTimeScale(BaseGenerator):
-    """Tier 2 — PYQ-backed (JEE Main 2025, P05-JEE-018: collision time of
+    """Tier 1 — PYQ-backed (JEE Main 2025, P05-JEE-018: collision time of
     three identical spheres released from an equilateral triangle, scaled
     by side length and mass)."""
 
@@ -765,7 +765,7 @@ class P05OrbitalAngularMomentumRatio(BaseGenerator):
 
 
 class P05ModifiedForcePeriodExponent(BaseGenerator):
-    """Tier 2 — PYQ-backed (JEE Main 2024, P05-JEE-021: period scaling when
+    """Tier 1 — PYQ-backed (JEE Main 2024, P05-JEE-021: period scaling when
     the force of attraction is proportional to R^{-3/2})."""
 
     unit_id = "P05"; subject_id = "PHYS"; template = "modified_force_period_exponent"
@@ -800,7 +800,7 @@ class P05ModifiedForcePeriodExponent(BaseGenerator):
 
 
 class P05SecondsPendulumHeight(BaseGenerator):
-    """Tier 2 — PYQ-backed (JEE Main 2024, P05-JEE-022: length of a seconds
+    """Tier 1 — PYQ-backed (JEE Main 2024, P05-JEE-022: length of a seconds
     pendulum at a height 2R, with surface g = π²)."""
 
     unit_id = "P05"; subject_id = "PHYS"; template = "seconds_pendulum_height"
@@ -1318,7 +1318,7 @@ class P05OrbitalSpeedAtHeight(BaseGenerator):
 
 
 class P05WorkInfinityCentre(BaseGenerator):
-    """Tier 2 — PYQ-backed (JELET 2026 Q64: work done in bringing a mass
+    """Tier 1 — PYQ-backed (JELET 2026 Q64: work done in bringing a mass
     from infinity to the centre of the earth; the centre potential of a
     uniform sphere is -3GM/2R, so an external agent gains 3mgR/2)."""
 
