@@ -4893,7 +4893,7 @@ Tracker stays `GATES GREEN — Step 8 re-review pending`; P04 not DONE.
 - **Inventory extension note:** the Step-0 freeze was 34 new templates;
   `triangle_rearrangement_work` (JEE Main 2026 P05-JEE-007) was added at
   Step-6 coverage closure — a distinct, cleanly templatable family with no
-  valid exclusion. Final: 35 new (31 Tier-1 + 4 Tier-2), bank 156.
+  valid exclusion. Final: 35 new (35 Tier-1 + 0 Tier-2), bank 156.
 - **Gate results:**
   - verify_bank: 42 files, 3,496 questions, 0 failures
   - render_check: 42 files, 3,496 questions, 0 failures
@@ -4941,7 +4941,7 @@ Tracker stays `GATES GREEN — Step 8 re-review pending`; P04 not DONE.
   KaTeX `throwOnError`. Stem fixed (both distances math-wrapped), SPEC
   regexes moved in lockstep (`\$` anchor added), bank rebuilt — diff
   limited to the 4 stems; solutions/manifest/calibration unchanged.
-  Added a prose-backslash scan (split text on `$`; prose segments must
+  Author-side scratch check (not a committed gate): prose-backslash scan (split text on `$`; prose segments must
   contain no backslash) over all P05 templates × 30 seeds: 0 violations.
 - **MINOR (fixed):** four templates were tagged Tier-2 despite PYQ traces
   (`collapse_time_scale`, `modified_force_period_exponent`,
@@ -4960,3 +4960,31 @@ Tracker stays `GATES GREEN — Step 8 re-review pending`; P04 not DONE.
   acknowledged).
 - Tracker stays `GATES GREEN — Step 8 review pending`; P05 not DONE.
   Awaiting focused delta re-review of the remediation commit.
+
+#### Step 8 delta re-review verdict — APPROVE; Step 9 closure (2026-12-20)
+
+- **Delta re-review verdict (reviewer, range `614bdbe..948b566`): APPROVE** —
+  no blockers/majors. F1 (MAJOR stem math-mode) verified resolved: the whole
+  156-question bank + 156 solutions tokenize clean (0 prose raw-backslash
+  leaks, 0 stray `$`, 0 English-in-math); q053–q056 keys unchanged/correct;
+  SPEC re-derives from the fixed stems; bank diff = exactly the 4 stem
+  lines; solutions/manifest/CALIBRATION_REPORT sha256-identical to
+  `614bdbe`. F2/F3 (MINORs) verified resolved (Tier-1 re-tags with traces
+  intact and counts synchronised everywhere; test header corrected).
+  Gates independently re-run green on the delta tree: verify_bank
+  42/3,496/0 · render 3,496/0 · corpus 400/400 · solutions 400/400 ·
+  tokens 0 findings (623 files) · bump in sync · exact-four 10/10 ·
+  targeted phase17+phase18 42/42 (phase18 freshness + tamper pass ⇒
+  calibration 17,507 re-verified); matrix SKIPPED (no puppeteer-core,
+  acknowledged). Status mail `1a2974b606ad90e8`.
+- **Two non-blocking MINORs from the delta review — fixed in this closure:**
+  the Step-6 inventory extension note now reads 35 Tier-1 + 0 Tier-2
+  (synchronised everywhere); the prose-backslash scan is reworded as an
+  author-side scratch check, not a committed gate (substance independently
+  corroborated by the reviewer's repo-wide scan: 0 leaks).
+- **Disposition: APPROVED.** Step 8 is complete; **P05 marked DONE
+  (exact-four)** — 35 new templates (35 Tier-1 + 0 Tier-2), bank 40→156 Qs,
+  unlimited total 3,496. Pull request opened at owner request; merge awaits
+  the owner's decision. Infra: sandbox wipe at closure start (HEAD → base)
+  — recovered via fetch + mixed reset to `948b566`; worktree clean,
+  docs-only closure.
