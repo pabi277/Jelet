@@ -5516,7 +5516,7 @@ Tracker stays `GATES GREEN — Step 8 re-review pending`; P04 not DONE.
 - **Originality:** no draw in a 250-seed sample of each template repeats the
   number set of its cited JEE item; highest word similarity to a cited JEE stem is
   0.71 (`flu_same_mass`, a short stem). Highest similarity of a shipped stem to a
-  JELET item is 0.60; the WBJEE items were read by eye, not scanned.
+  JELET item is 0.60 and to a WBJEE item 0.30.
 - **Gate results:**
   - verify_bank: 42 files, 4,020 questions, 0 failures
   - render_check: 42 files, 4,020 questions, 0 failures
@@ -5530,4 +5530,5 @@ Tracker stays `GATES GREEN — Step 8 re-review pending`; P04 not DONE.
   - node tests: 271/271 pass, exit 0 (run alone, after calibration; includes `--check`)
   - practice matrix: SKIPPED (no puppeteer-core in sandbox; acknowledged, same as
     P04–P07)
-- **Status at this commit:** awaiting independent Step 8 review.
+- **Unit commit:** `5f6c2a9` (pushed). Milestone (a) mail ID `1a2a42689148423b`.
+- **Status at that commit:** awaiting independent Step 8 review.
