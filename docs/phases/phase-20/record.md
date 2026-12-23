@@ -5348,4 +5348,36 @@ Tracker stays `GATES GREEN — Step 8 re-review pending`; P04 not DONE.
   - node tests: 271/271 pass, exit 0 (run alone, after calibration; includes `--check`)
   - practice matrix: SKIPPED (no puppeteer-core in sandbox; acknowledged)
 - **Remediation commit:** `3b22ea6` (pushed). Milestone (c) mail ID `1a2a2eb73cf636d0`.
-- **Status:** awaiting independent delta re-review. Not DONE.
+- **Status at that commit:** awaiting independent delta re-review.
+
+##### P07 Step 8 Round 2 — APPROVE, and Step 9 closure (2026-12-23)
+
+- **Verdict:** independent delta re-review of `222d419..557955e`: **APPROVE**,
+  0 blockers, 0 majors, 4 minors. Verdict mail ID `1a2a37f478321a31`.
+- **Round-1 findings:** 9 of 10 CLOSED. Finding 10 (source traces and the 0.69
+  similarity figure) stays UNCERTAIN for the reviewer, who had no source papers;
+  the author's check against the restored files is recorded above.
+- **Reviewer's own runs at `557955e`:** verify_bank and render_check 3,736 / 0;
+  exact-four 14/14; corpus and solutions 400/400; tokens/links 0 findings (626
+  files); bump in sync; node suite 271/271; calibration `--check` in sync
+  (18,972); 588 wrong keys all rejected; 5,321 seed draws, 0 failures. Practice
+  matrix skipped (acknowledged).
+- **Open minors (non-blocking, NOT fixed: the approved code and bank are left
+  as reviewed):**
+  1. SPECs still accept some changed conditions: radius/diameter in
+     `sft_split_work_symbolic`; "same tube/angle" in `sft_capillary_liquid_b`;
+     "same tube" in `sft_contact_cosine_ratio`; "same material" in
+     `sft_capillary_mass_scaling`; "same liquid/glass" in
+     `sft_capillary_height_radius`; merging in `sft_coalesce_energy_ratio`.
+     The shipped stems are correct; this is a guard gap.
+  2. In 19 numeric templates the key's size rank is fixed (12 second-smallest,
+     7 second-largest).
+  3. q228 (12 cm to 6 cm, radius doubled) is nearly the reverse of P07-EX02; the
+     pool excludes only the forward case.
+  4. q141 and q143 print surds as `\frac{8 \cdot \sqrt{2}}{5}` instead of
+     `\frac{8\sqrt{2}}{5}`.
+- **Disposition: APPROVED.** Step 8 is complete; **P07 marked DONE
+  (exact-four)**: 45 new templates (37 Tier-1 + 8 Tier-2), 49 in total, bank
+  40 → 196 Qs, unlimited total 3,736, calibration capacity 18,972. Docs-only
+  closure. No PR or merge performed; that remains the owner's decision.
+
