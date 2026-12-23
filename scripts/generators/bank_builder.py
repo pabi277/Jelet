@@ -359,6 +359,17 @@ PER_TEMPLATE_TPL = {
     "binding_energy_satellite": 4, "orbital_speed_at_height": 4,
     "work_infinity_centre": 4, "escape_velocity_density_ordering": 4,
     "triangle_rearrangement_work": 4,
+    # Phase-20 P06 · Elasticity — exactly four questions per template
+    "elas_hooke_force": 4, "elas_young": 4, "elas_stress": 4, "elas_strain": 4,
+    "poisson_volume_strain": 4, "poisson_diameter_strain": 4, "elastic_moduli_relation": 4,
+    "elastic_stress_from_strain": 4, "wire_breaking_min_length": 4, "thermal_tension_ratio": 4,
+    "bulk_pressure_for_percent": 4, "bulk_percent_decrease": 4, "young_intrinsic_dimensions": 4,
+    "series_equal_elongation": 4, "elastic_energy_stretched": 4, "gas_compression_work": 4,
+    "same_extension_young_ratio": 4, "stacked_strings_ratio": 4, "series_strings_extension": 4,
+    "lift_max_acceleration": 4, "shear_cube_displacement": 4, "sea_depth_compression": 4,
+    "equal_force_elongation_ratio": 4, "young_modulus_experiment": 4, "elastic_energy_density": 4,
+    "bulk_initial_volume": 4, "shear_angle_rod": 4, "shear_slab_moduli": 4,
+    "hooke_natural_length": 4, "wire_stress_height_fraction": 4, "bulk_volume_contraction": 4,
 }
 SEED_BASE = 9000
 SEED_STRIDE_TEMPLATE = 1000   # separate seed windows per template
@@ -367,7 +378,7 @@ MAX_RETRIES = 60
 
 # Units normalized to the owner's exact-four amendment: every type in these units
 # must emit exactly 4 questions and pool exhaustion below four is a hard failure.
-EXACT_FOUR_UNITS = {"M01", "M02", "M03", "M04", "M05", "M06", "M07", "M08", "M09", "M10", "M11", "P01", "P02", "P03", "P04", "P05"}
+EXACT_FOUR_UNITS = {"M01", "M02", "M03", "M04", "M05", "M06", "M07", "M08", "M09", "M10", "M11", "P01", "P02", "P03", "P04", "P05", "P06"}
 # Legacy types whose original 10-draw ID blocks are preserved when their unit is
 # normalized: only the first four draws keep their shipped IDs; the six surplus
 # slots per block become holes that are NEVER reassigned to different questions
@@ -401,6 +412,7 @@ LEGACY_ID_SLOTS = {
     "P03": {"lnm_net_force", "lnm_acceleration", "lnm_weight", "lnm_friction"},
     "P04": {"wpe_work", "wpe_kinetic", "wpe_power", "wpe_potential"},
     "P05": {"grav_force", "grav_accel", "grav_escape", "grav_period"},
+    "P06": {"elas_hooke_force", "elas_young", "elas_stress", "elas_strain"},
 }
 LEGACY_SLOT_WIDTH = 10
 # Templates in M04 whose original (ci, id_offset) slots from 7982ecf are pinned

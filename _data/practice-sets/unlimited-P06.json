@@ -9,10 +9,10 @@
   "unitIds": [
     "P06"
   ],
-  "questionCount": 40,
-  "maxTwelfths": 480,
-  "recommendedMinutes": 80,
-  "authoringNote": "Procedurally generated, 100% originally authored, SymPy-verified (40 questions).",
+  "questionCount": 124,
+  "maxTwelfths": 1488,
+  "recommendedMinutes": 248,
+  "authoringNote": "Procedurally generated, 100% originally authored, SymPy-verified (124 questions).",
   "questions": [
     {
       "id": "unlim-P06-q001",
@@ -203,290 +203,8 @@
       ]
     },
     {
-      "id": "unlim-P06-q005",
-      "qNumber": 5,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P06",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A wire has Young's modulus $Y=2$, cross-section $A=2$, length $L_0=2$ and is stretched by $\\Delta L=1$. The restoring force $F$ is (take all lengths in metres and forces in newtons)",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$1$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$4$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$2$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$3$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "C"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator elas_hooke_force (seed=31400)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "elasticity",
-        "hooke"
-      ]
-    },
-    {
-      "id": "unlim-P06-q006",
-      "qNumber": 6,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P06",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A wire has Young's modulus $Y=5$, cross-section $A=3$, length $L_0=3$ and is stretched by $\\Delta L=2$. The restoring force $F$ is (take all lengths in metres and forces in newtons)",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$11$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$9$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$12$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$10$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "D"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator elas_hooke_force (seed=31500)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "elasticity",
-        "hooke"
-      ]
-    },
-    {
-      "id": "unlim-P06-q007",
-      "qNumber": 7,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P06",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A wire has Young's modulus $Y=5$, cross-section $A=2$, length $L_0=2$ and is stretched by $\\Delta L=1$. The restoring force $F$ is (take all lengths in metres and forces in newtons)",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$5$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$7$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$6$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$4$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "A"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator elas_hooke_force (seed=31600)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "elasticity",
-        "hooke"
-      ]
-    },
-    {
-      "id": "unlim-P06-q008",
-      "qNumber": 8,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P06",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A wire has Young's modulus $Y=4$, cross-section $A=2$, length $L_0=3$ and is stretched by $\\Delta L=2$. The restoring force $F$ is (take all lengths in metres and forces in newtons)",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$\\frac{19}{3}$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$\\frac{22}{3}$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$\\frac{16}{3}$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$\\frac{13}{3}$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "C"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator elas_hooke_force (seed=31701)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "elasticity",
-        "hooke"
-      ]
-    },
-    {
-      "id": "unlim-P06-q009",
-      "qNumber": 9,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P06",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A wire has Young's modulus $Y=2$, cross-section $A=3$, length $L_0=4$ and is stretched by $\\Delta L=2$. The restoring force $F$ is (take all lengths in metres and forces in newtons)",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$5$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$3$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$2$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$4$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "B"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator elas_hooke_force (seed=31801)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "elasticity",
-        "hooke"
-      ]
-    },
-    {
-      "id": "unlim-P06-q010",
-      "qNumber": 10,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P06",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A wire has Young's modulus $Y=5$, cross-section $A=2$, length $L_0=3$ and is stretched by $\\Delta L=1$. The restoring force $F$ is (take all lengths in metres and forces in newtons)",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$\\frac{13}{3}$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$\\frac{10}{3}$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$\\frac{16}{3}$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$\\frac{7}{3}$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "B"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator elas_hooke_force (seed=31900)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "elasticity",
-        "hooke"
-      ]
-    },
-    {
       "id": "unlim-P06-q011",
-      "qNumber": 11,
+      "qNumber": 5,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P06",
@@ -533,7 +251,7 @@
     },
     {
       "id": "unlim-P06-q012",
-      "qNumber": 12,
+      "qNumber": 6,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P06",
@@ -580,7 +298,7 @@
     },
     {
       "id": "unlim-P06-q013",
-      "qNumber": 13,
+      "qNumber": 7,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P06",
@@ -627,7 +345,7 @@
     },
     {
       "id": "unlim-P06-q014",
-      "qNumber": 14,
+      "qNumber": 8,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P06",
@@ -673,290 +391,8 @@
       ]
     },
     {
-      "id": "unlim-P06-q015",
-      "qNumber": 15,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P06",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A wire of length $L_0=4$ and area $A=2$ is stretched by $\\Delta L=2$ under a load $F=30$. Young's modulus $Y$ is (take all lengths in metres and forces in newtons)",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$32$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$30$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$29$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$31$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "B"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator elas_young (seed=32400)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "elasticity",
-        "young"
-      ]
-    },
-    {
-      "id": "unlim-P06-q016",
-      "qNumber": 16,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P06",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A wire of length $L_0=2$ and area $A=2$ is stretched by $\\Delta L=1$ under a load $F=40$. Young's modulus $Y$ is (take all lengths in metres and forces in newtons)",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$40$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$42$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$41$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$39$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "A"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator elas_young (seed=32500)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "elasticity",
-        "young"
-      ]
-    },
-    {
-      "id": "unlim-P06-q017",
-      "qNumber": 17,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P06",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A wire of length $L_0=2$ and area $A=4$ is stretched by $\\Delta L=2$ under a load $F=10$. Young's modulus $Y$ is (take all lengths in metres and forces in newtons)",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$\\frac{9}{2}$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$\\frac{5}{2}$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$\\frac{3}{2}$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$\\frac{7}{2}$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "B"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator elas_young (seed=32600)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "elasticity",
-        "young"
-      ]
-    },
-    {
-      "id": "unlim-P06-q018",
-      "qNumber": 18,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P06",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A wire of length $L_0=4$ and area $A=4$ is stretched by $\\Delta L=1$ under a load $F=10$. Young's modulus $Y$ is (take all lengths in metres and forces in newtons)",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$11$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$12$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$10$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$9$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "C"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator elas_young (seed=32700)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "elasticity",
-        "young"
-      ]
-    },
-    {
-      "id": "unlim-P06-q019",
-      "qNumber": 19,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P06",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A wire of length $L_0=2$ and area $A=2$ is stretched by $\\Delta L=2$ under a load $F=20$. Young's modulus $Y$ is (take all lengths in metres and forces in newtons)",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$12$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$11$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$10$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$9$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "C"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator elas_young (seed=32800)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "elasticity",
-        "young"
-      ]
-    },
-    {
-      "id": "unlim-P06-q020",
-      "qNumber": 20,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P06",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A wire of length $L_0=4$ and area $A=2$ is stretched by $\\Delta L=1$ under a load $F=20$. Young's modulus $Y$ is (take all lengths in metres and forces in newtons)",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$39$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$42$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$41$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$40$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "D"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator elas_young (seed=32900)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "elasticity",
-        "young"
-      ]
-    },
-    {
       "id": "unlim-P06-q021",
-      "qNumber": 21,
+      "qNumber": 9,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P06",
@@ -1003,7 +439,7 @@
     },
     {
       "id": "unlim-P06-q022",
-      "qNumber": 22,
+      "qNumber": 10,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P06",
@@ -1050,7 +486,7 @@
     },
     {
       "id": "unlim-P06-q023",
-      "qNumber": 23,
+      "qNumber": 11,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P06",
@@ -1097,7 +533,7 @@
     },
     {
       "id": "unlim-P06-q024",
-      "qNumber": 24,
+      "qNumber": 12,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P06",
@@ -1143,290 +579,8 @@
       ]
     },
     {
-      "id": "unlim-P06-q025",
-      "qNumber": 25,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P06",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A force $F=20\\,\\text{N}$ acts on a cross-section $A=2\\,\\text{m}^2$. The stress $\\sigma$ is (take all lengths in metres and forces in newtons)",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$18$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$10$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$11$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$40$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "B"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator elas_stress (seed=33400)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "elasticity",
-        "stress"
-      ]
-    },
-    {
-      "id": "unlim-P06-q026",
-      "qNumber": 26,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P06",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A force $F=50\\,\\text{N}$ acts on a cross-section $A=4\\,\\text{m}^2$. The stress $\\sigma$ is (take all lengths in metres and forces in newtons)",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$200$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$\\frac{27}{2}$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$46$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$\\frac{25}{2}$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "D"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator elas_stress (seed=33500)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "elasticity",
-        "stress"
-      ]
-    },
-    {
-      "id": "unlim-P06-q027",
-      "qNumber": 27,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P06",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A force $F=40\\,\\text{N}$ acts on a cross-section $A=2\\,\\text{m}^2$. The stress $\\sigma$ is (take all lengths in metres and forces in newtons)",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$80$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$21$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$38$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$20$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "D"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator elas_stress (seed=33602)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "elasticity",
-        "stress"
-      ]
-    },
-    {
-      "id": "unlim-P06-q028",
-      "qNumber": 28,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P06",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A force $F=10\\,\\text{N}$ acts on a cross-section $A=5\\,\\text{m}^2$. The stress $\\sigma$ is (take all lengths in metres and forces in newtons)",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$50$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$5$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$2$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$3$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "C"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator elas_stress (seed=33700)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "elasticity",
-        "stress"
-      ]
-    },
-    {
-      "id": "unlim-P06-q029",
-      "qNumber": 29,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P06",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A force $F=30\\,\\text{N}$ acts on a cross-section $A=5\\,\\text{m}^2$. The stress $\\sigma$ is (take all lengths in metres and forces in newtons)",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$150$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$25$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$7$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$6$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "D"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator elas_stress (seed=33802)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "elasticity",
-        "stress"
-      ]
-    },
-    {
-      "id": "unlim-P06-q030",
-      "qNumber": 30,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P06",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A force $F=30\\,\\text{N}$ acts on a cross-section $A=4\\,\\text{m}^2$. The stress $\\sigma$ is (take all lengths in metres and forces in newtons)",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$\\frac{17}{2}$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$\\frac{15}{2}$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$26$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$120$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "B"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator elas_stress (seed=33900)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "elasticity",
-        "stress"
-      ]
-    },
-    {
       "id": "unlim-P06-q031",
-      "qNumber": 31,
+      "qNumber": 13,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P06",
@@ -1473,7 +627,7 @@
     },
     {
       "id": "unlim-P06-q032",
-      "qNumber": 32,
+      "qNumber": 14,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P06",
@@ -1520,7 +674,7 @@
     },
     {
       "id": "unlim-P06-q033",
-      "qNumber": 33,
+      "qNumber": 15,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P06",
@@ -1567,7 +721,7 @@
     },
     {
       "id": "unlim-P06-q034",
-      "qNumber": 34,
+      "qNumber": 16,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P06",
@@ -1613,35 +767,270 @@
       ]
     },
     {
-      "id": "unlim-P06-q035",
-      "qNumber": 35,
+      "id": "unlim-P06-q041",
+      "qNumber": 17,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P06",
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "A wire of original length $L_0=40$ is stretched to a change $\\Delta L=5$. The longitudinal strain $\\varepsilon$ is",
+      "stemLatex": "When a stress is applied along the length of a rod, its length increases by $1\\%$ while its volume decreases by $0.2\\%$. The Poisson ratio of the material of the rod is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$\\frac{1}{8}$",
+          "latex": "$\\frac{3}{5}$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$8$",
+          "latex": "$\\frac{2}{5}$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$\\frac{13}{100}$",
+          "latex": "$\\frac{1}{5}$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$\\frac{27}{200}$",
+          "latex": "$\\frac{1}{10}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator poisson_volume_strain (seed=35000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "elasticity",
+        "poisson"
+      ]
+    },
+    {
+      "id": "unlim-P06-q042",
+      "qNumber": 18,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "When a stress is applied along the length of a rod, its length increases by $2\\%$ while its volume decreases by $0.8\\%$. The Poisson ratio of the material of the rod is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{7}{10}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{3}{10}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{3}{20}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator poisson_volume_strain (seed=35100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "elasticity",
+        "poisson"
+      ]
+    },
+    {
+      "id": "unlim-P06-q043",
+      "qNumber": 19,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "When a stress is applied along the length of a rod, its length increases by $2.5\\%$ while its volume decreases by $0.5\\%$. The Poisson ratio of the material of the rod is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{10}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{2}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{3}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{5}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator poisson_volume_strain (seed=35200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "elasticity",
+        "poisson"
+      ]
+    },
+    {
+      "id": "unlim-P06-q044",
+      "qNumber": 20,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "When a stress is applied along the length of a rod, its length increases by $0.5\\%$ while its volume decreases by $0.3\\%$. The Poisson ratio of the material of the rod is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{10}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{4}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{3}{10}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator poisson_volume_strain (seed=35300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "elasticity",
+        "poisson"
+      ]
+    },
+    {
+      "id": "unlim-P06-q045",
+      "qNumber": 21,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A metallic rod has $L=800$ mm and diameter $d=80$ mm. Under a tensile force it increases in length by $\\Delta L=2.4$ mm and decreases in diameter by $\\Delta d=0.072$ mm. Poisson's ratio of the material is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{7}{10}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{3}{10}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{3}{20}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{10}{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator poisson_diameter_strain (seed=36000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "elasticity",
+        "poisson"
+      ]
+    },
+    {
+      "id": "unlim-P06-q046",
+      "qNumber": 22,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A metallic rod has $L=300$ mm and diameter $d=30$ mm. Under a tensile force it increases in length by $\\Delta L=0.9$ mm and decreases in diameter by $\\Delta d=0.045$ mm. Poisson's ratio of the material is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{4}$",
           "figure": null
         }
       ],
@@ -1651,39 +1040,321 @@
           "A"
         ],
         "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator elas_strain (seed=34400)"
+        "sourceRef": "Unlimited generator poisson_diameter_strain (seed=36100)"
       },
-      "difficulty": "easy",
+      "difficulty": "medium",
       "tags": [
         "elasticity",
-        "strain"
+        "poisson"
       ]
     },
     {
-      "id": "unlim-P06-q036",
-      "qNumber": 36,
+      "id": "unlim-P06-q047",
+      "qNumber": 23,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P06",
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "A wire of original length $L_0=20$ is stretched to a change $\\Delta L=10$. The longitudinal strain $\\varepsilon$ is",
+      "stemLatex": "A metallic rod has $L=1000$ mm and diameter $d=100$ mm. Under a tensile force it increases in length by $\\Delta L=2$ mm and decreases in diameter by $\\Delta d=0.04$ mm. Poisson's ratio of the material is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$\\frac{51}{100}$",
+          "latex": "$5$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$\\frac{101}{200}$",
+          "latex": "$\\frac{1}{5}$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$\\frac{1}{2}$",
+          "latex": "$\\frac{4}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{10}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator poisson_diameter_strain (seed=36200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "elasticity",
+        "poisson"
+      ]
+    },
+    {
+      "id": "unlim-P06-q048",
+      "qNumber": 24,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A metallic rod has $L=500$ mm and diameter $d=50$ mm. Under a tensile force it increases in length by $\\Delta L=0.5$ mm and decreases in diameter by $\\Delta d=0.015$ mm. Poisson's ratio of the material is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{3}{20}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{3}{10}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{10}{3}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{7}{10}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator poisson_diameter_strain (seed=36300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "elasticity",
+        "poisson"
+      ]
+    },
+    {
+      "id": "unlim-P06-q049",
+      "qNumber": 25,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The Young's modulus of an isotropic material is $2.8$ times its shear modulus. Poisson's ratio of the material is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{7}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{4}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{2}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{3}{5}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator elastic_moduli_relation (seed=37000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "elasticity",
+        "moduli-relation"
+      ]
+    },
+    {
+      "id": "unlim-P06-q050",
+      "qNumber": 26,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The Young's modulus of an isotropic material is $2.2$ times its shear modulus. Poisson's ratio of the material is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{9}{10}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{22}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{10}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{5}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator elastic_moduli_relation (seed=37100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "elasticity",
+        "moduli-relation"
+      ]
+    },
+    {
+      "id": "unlim-P06-q051",
+      "qNumber": 27,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The Young's modulus of an isotropic material is $2.3$ times its shear modulus. Poisson's ratio of the material is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{17}{20}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{3}{46}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{3}{20}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{3}{10}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator elastic_moduli_relation (seed=37200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "elasticity",
+        "moduli-relation"
+      ]
+    },
+    {
+      "id": "unlim-P06-q052",
+      "qNumber": 28,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The Young's modulus of an isotropic material is $2.9$ times its shear modulus. Poisson's ratio of the material is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{9}{20}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{9}{58}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{11}{20}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{9}{10}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator elastic_moduli_relation (seed=37300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "elasticity",
+        "moduli-relation"
+      ]
+    },
+    {
+      "id": "unlim-P06-q053",
+      "qNumber": 29,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A wire has Young's modulus $Y=2\\times10^{11}$ Pa and undergoes a strain of $0.0005$. The tensile stress in the wire is (in units of $10^8$ Pa)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{10}$",
           "figure": null
         },
         {
@@ -1695,19 +1366,352 @@
       "key": {
         "status": "active",
         "correct": [
-          "C"
+          "A"
         ],
         "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator elas_strain (seed=34500)"
+        "sourceRef": "Unlimited generator elastic_stress_from_strain (seed=38000)"
       },
       "difficulty": "easy",
       "tags": [
         "elasticity",
-        "strain"
+        "stress",
+        "young"
       ]
     },
     {
-      "id": "unlim-P06-q037",
+      "id": "unlim-P06-q054",
+      "qNumber": 30,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A wire has Young's modulus $Y=2\\times10^{10}$ Pa and undergoes a strain of $0.01$. The tensile stress in the wire is (in units of $10^8$ Pa)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{5}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$2$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator elastic_stress_from_strain (seed=38100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "elasticity",
+        "stress",
+        "young"
+      ]
+    },
+    {
+      "id": "unlim-P06-q055",
+      "qNumber": 31,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A wire has Young's modulus $Y=1\\times10^{12}$ Pa and undergoes a strain of $0.0001$. The tensile stress in the wire is (in units of $10^8$ Pa)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{10}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator elastic_stress_from_strain (seed=38200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "elasticity",
+        "stress",
+        "young"
+      ]
+    },
+    {
+      "id": "unlim-P06-q056",
+      "qNumber": 32,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A wire has Young's modulus $Y=3\\times10^{11}$ Pa and undergoes a strain of $0.001$. The tensile stress in the wire is (in units of $10^8$ Pa)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{3}{10}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$30$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator elastic_stress_from_strain (seed=38300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "elasticity",
+        "stress",
+        "young"
+      ]
+    },
+    {
+      "id": "unlim-P06-q057",
+      "qNumber": 33,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A wire breaks when subjected to a tensile stress of $S=9\\times10^{8}$ Pa. If $\\rho=8000$ kg/m$^3$ is the density of the material of the wire and $g=10$ m/s$^2$, the minimum length of the wire so that it just breaks by its own weight is (in metres)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$22500$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{80000}{9}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$11250$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$5625$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator wire_breaking_min_length (seed=39000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "elasticity",
+        "breaking-stress"
+      ]
+    },
+    {
+      "id": "unlim-P06-q058",
+      "qNumber": 34,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A wire breaks when subjected to a tensile stress of $S=6\\times10^{8}$ Pa. If $\\rho=8000$ kg/m$^3$ is the density of the material of the wire and $g=10$ m/s$^2$, the minimum length of the wire so that it just breaks by its own weight is (in metres)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$3750$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$15000$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{40000}{3}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$7500$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator wire_breaking_min_length (seed=39100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "elasticity",
+        "breaking-stress"
+      ]
+    },
+    {
+      "id": "unlim-P06-q059",
+      "qNumber": 35,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A wire breaks when subjected to a tensile stress of $S=5\\times10^{8}$ Pa. If $\\rho=5000$ kg/m$^3$ is the density of the material of the wire and $g=10$ m/s$^2$, the minimum length of the wire so that it just breaks by its own weight is (in metres)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$10001$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$10000$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$5000$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$20000$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator wire_breaking_min_length (seed=39200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "elasticity",
+        "breaking-stress"
+      ]
+    },
+    {
+      "id": "unlim-P06-q060",
+      "qNumber": 36,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A wire breaks when subjected to a tensile stress of $S=3\\times10^{8}$ Pa. If $\\rho=6000$ kg/m$^3$ is the density of the material of the wire and $g=10$ m/s$^2$, the minimum length of the wire so that it just breaks by its own weight is (in metres)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$20000$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2500$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$10000$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$5000$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator wire_breaking_min_length (seed=39300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "elasticity",
+        "breaking-stress"
+      ]
+    },
+    {
+      "id": "unlim-P06-q061",
       "qNumber": 37,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
@@ -1715,22 +1719,4112 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "A wire of original length $L_0=30$ is stretched to a change $\\Delta L=5$. The longitudinal strain $\\varepsilon$ is",
+      "stemLatex": "A brass wire is held taut between two rigid supports at $t_0=15^{\\circ}$C. It is cooled to $t_1=-35^{\\circ}$C, developing a tension $T$ in the wire. The temperature to which the wire must be cooled to increase the tension to $1.8T$ is (in $^{\\circ}$C)",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$\\frac{103}{600}$",
+          "latex": "$-125$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$\\frac{1}{6}$",
+          "latex": "$-75$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$\\frac{53}{300}$",
+          "latex": "$-35$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$- \\frac{115}{9}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thermal_tension_ratio (seed=40000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "elasticity",
+        "thermal-stress"
+      ]
+    },
+    {
+      "id": "unlim-P06-q062",
+      "qNumber": 38,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A brass wire is held taut between two rigid supports at $t_0=10^{\\circ}$C. It is cooled to $t_1=-40^{\\circ}$C, developing a tension $T$ in the wire. The temperature to which the wire must be cooled to increase the tension to $1.4T$ is (in $^{\\circ}$C)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$- \\frac{180}{7}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-110$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-40$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-60$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thermal_tension_ratio (seed=40100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "elasticity",
+        "thermal-stress"
+      ]
+    },
+    {
+      "id": "unlim-P06-q063",
+      "qNumber": 39,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A brass wire is held taut between two rigid supports at $t_0=40^{\\circ}$C. It is cooled to $t_1=-10^{\\circ}$C, developing a tension $T$ in the wire. The temperature to which the wire must be cooled to increase the tension to $1.5T$ is (in $^{\\circ}$C)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{20}{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-10$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-85$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-35$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thermal_tension_ratio (seed=40200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "elasticity",
+        "thermal-stress"
+      ]
+    },
+    {
+      "id": "unlim-P06-q064",
+      "qNumber": 40,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A brass wire is held taut between two rigid supports at $t_0=28^{\\circ}$C. It is cooled to $t_1=-32^{\\circ}$C, developing a tension $T$ in the wire. The temperature to which the wire must be cooled to increase the tension to $1.6T$ is (in $^{\\circ}$C)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-32$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-128$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-68$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$- \\frac{19}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thermal_tension_ratio (seed=40301)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "elasticity",
+        "thermal-stress"
+      ]
+    },
+    {
+      "id": "unlim-P06-q065",
+      "qNumber": 41,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The increase in pressure required to decrease the volume of a water sample by $0.3\\%$ is $P\\times10^5$ N/m$^2$. The bulk modulus of water is $B=1.6\\times10^{9}$ N/m$^2$. The value of $P$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$48$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$4800$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$96$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{24}{5}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator bulk_pressure_for_percent (seed=41000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "elasticity",
+        "bulk-modulus"
+      ]
+    },
+    {
+      "id": "unlim-P06-q066",
+      "qNumber": 42,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The increase in pressure required to decrease the volume of a water sample by $0.4\\%$ is $P\\times10^5$ N/m$^2$. The bulk modulus of water is $B=2.5\\times10^{9}$ N/m$^2$. The value of $P$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$10000$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$100$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$200$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator bulk_pressure_for_percent (seed=41100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "elasticity",
+        "bulk-modulus"
+      ]
+    },
+    {
+      "id": "unlim-P06-q067",
+      "qNumber": 43,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The increase in pressure required to decrease the volume of a water sample by $0.15\\%$ is $P\\times10^5$ N/m$^2$. The bulk modulus of water is $B=2.2\\times10^{9}$ N/m$^2$. The value of $P$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{33}{10}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$33$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$66$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$3300$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator bulk_pressure_for_percent (seed=41200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "elasticity",
+        "bulk-modulus"
+      ]
+    },
+    {
+      "id": "unlim-P06-q068",
+      "qNumber": 44,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The increase in pressure required to decrease the volume of a water sample by $0.2\\%$ is $P\\times10^5$ N/m$^2$. The bulk modulus of water is $B=2.1\\times10^{9}$ N/m$^2$. The value of $P$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$84$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$42$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$4200$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{21}{5}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator bulk_pressure_for_percent (seed=41300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "elasticity",
+        "bulk-modulus"
+      ]
+    },
+    {
+      "id": "unlim-P06-q069",
+      "qNumber": 45,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The increase in pressure required to decrease the volume of water is $\\Delta P=7\\times10^{7}$ N/m$^2$. The bulk modulus of water is $B=2\\times10^{9}$ N/m$^2$. The percentage decrease in the volume is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{7}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$35$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{7}{20}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{11}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator bulk_percent_decrease (seed=42000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "elasticity",
+        "bulk-modulus"
+      ]
+    },
+    {
+      "id": "unlim-P06-q070",
+      "qNumber": 46,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The increase in pressure required to decrease the volume of water is $\\Delta P=5\\times10^{7}$ N/m$^2$. The bulk modulus of water is $B=2.5\\times10^{9}$ N/m$^2$. The percentage decrease in the volume is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{5}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator bulk_percent_decrease (seed=42100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "elasticity",
+        "bulk-modulus"
+      ]
+    },
+    {
+      "id": "unlim-P06-q071",
+      "qNumber": 47,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The increase in pressure required to decrease the volume of water is $\\Delta P=3\\times10^{7}$ N/m$^2$. The bulk modulus of water is $B=1.5\\times10^{9}$ N/m$^2$. The percentage decrease in the volume is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{5}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$2$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator bulk_percent_decrease (seed=42200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "elasticity",
+        "bulk-modulus"
+      ]
+    },
+    {
+      "id": "unlim-P06-q072",
+      "qNumber": 48,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The increase in pressure required to decrease the volume of water is $\\Delta P=8\\times10^{7}$ N/m$^2$. The bulk modulus of water is $B=2\\times10^{9}$ N/m$^2$. The percentage decrease in the volume is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$40$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{2}{5}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator bulk_percent_decrease (seed=42300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "elasticity",
+        "bulk-modulus"
+      ]
+    },
+    {
+      "id": "unlim-P06-q073",
+      "qNumber": 49,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The Young's modulus of a steel wire of radius $r$ and length $L$ is $Y=1.5\\times10^{11}$ Pa. If the radius is made $3$ times and the length is made $3$ times, the new Young's modulus is (in units of $10^{11}$ Pa)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{27}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{3}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{9}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator young_intrinsic_dimensions (seed=43000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "elasticity",
+        "young",
+        "conceptual"
+      ]
+    },
+    {
+      "id": "unlim-P06-q074",
+      "qNumber": 50,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The Young's modulus of a steel wire of radius $r$ and length $L$ is $Y=2.8\\times10^{11}$ Pa. If the radius is made $5$ times and the length is made $2$ times, the new Young's modulus is (in units of $10^{11}$ Pa)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{28}{5}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{14}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$28$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$14$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator young_intrinsic_dimensions (seed=43100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "elasticity",
+        "young",
+        "conceptual"
+      ]
+    },
+    {
+      "id": "unlim-P06-q075",
+      "qNumber": 51,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The Young's modulus of a steel wire of radius $r$ and length $L$ is $Y=1.8\\times10^{11}$ Pa. If the radius is made $4$ times and the length is made $4$ times, the new Young's modulus is (in units of $10^{11}$ Pa)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{144}{5}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{36}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{18}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{9}{5}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator young_intrinsic_dimensions (seed=43200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "elasticity",
+        "young",
+        "conceptual"
+      ]
+    },
+    {
+      "id": "unlim-P06-q076",
+      "qNumber": 52,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The Young's modulus of a steel wire of radius $r$ and length $L$ is $Y=1.2\\times10^{11}$ Pa. If the radius is made $2$ times and the length is made $5$ times, the new Young's modulus is (in units of $10^{11}$ Pa)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$12$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{6}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{12}{5}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator young_intrinsic_dimensions (seed=43300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "elasticity",
+        "young",
+        "conceptual"
+      ]
+    },
+    {
+      "id": "unlim-P06-q077",
+      "qNumber": 53,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Two wires $A$ and $B$ of equal cross-section but of different materials are joined together. The ratio of the Young's modulus of wire $A$ to that of wire $B$ is $Y_A/Y_B=11/5$. When the joined wire is kept under a certain tension, the elongations in the wires $A$ and $B$ are equal. If the length of wire $A$ is $L_A=2.75$ m, then the length of wire $B$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{121}{20}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{3}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{5}{8}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{5}{4}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator series_equal_elongation (seed=44000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "elasticity",
+        "young",
+        "series-wires"
+      ]
+    },
+    {
+      "id": "unlim-P06-q078",
+      "qNumber": 54,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Two wires $A$ and $B$ of equal cross-section but of different materials are joined together. The ratio of the Young's modulus of wire $A$ to that of wire $B$ is $Y_A/Y_B=7/3$. When the joined wire is kept under a certain tension, the elongations in the wires $A$ and $B$ are equal. If the length of wire $A$ is $L_A=2.1$ m, then the length of wire $B$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{6}{5}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{9}{20}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{49}{10}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{9}{10}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator series_equal_elongation (seed=44100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "elasticity",
+        "young",
+        "series-wires"
+      ]
+    },
+    {
+      "id": "unlim-P06-q079",
+      "qNumber": 55,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Two wires $A$ and $B$ of equal cross-section but of different materials are joined together. The ratio of the Young's modulus of wire $A$ to that of wire $B$ is $Y_A/Y_B=5/4$. When the joined wire is kept under a certain tension, the elongations in the wires $A$ and $B$ are equal. If the length of wire $A$ is $L_A=2.5$ m, then the length of wire $B$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{25}{8}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator series_equal_elongation (seed=44200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "elasticity",
+        "young",
+        "series-wires"
+      ]
+    },
+    {
+      "id": "unlim-P06-q080",
+      "qNumber": 56,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Two wires $A$ and $B$ of equal cross-section but of different materials are joined together. The ratio of the Young's modulus of wire $A$ to that of wire $B$ is $Y_A/Y_B=13/4$. When the joined wire is kept under a certain tension, the elongations in the wires $A$ and $B$ are equal. If the length of wire $A$ is $L_A=3.25$ m, then the length of wire $B$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{9}{4}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{169}{16}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator series_equal_elongation (seed=44300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "elasticity",
+        "young",
+        "series-wires"
+      ]
+    },
+    {
+      "id": "unlim-P06-q081",
+      "qNumber": 57,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A wire of length $5$ m is stretched by $2.5$ mm by applying an external force. The volume of the wire is $640\\times10^{-6}$ m$^3$. If the Young's modulus of the material is $Y=2.5\\times10^{11}$ Pa, the elastic potential energy stored in the stretched wire is ____ J",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$40.0$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$10.0$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$40000.0$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$20.0$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator elastic_energy_stretched (seed=45000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "elasticity",
+        "elastic-energy"
+      ]
+    },
+    {
+      "id": "unlim-P06-q082",
+      "qNumber": 58,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A wire of length $3$ m is stretched by $3$ mm by applying an external force. The volume of the wire is $900\\times10^{-6}$ m$^3$. If the Young's modulus of the material is $Y=1.5\\times10^{11}$ Pa, the elastic potential energy stored in the stretched wire is ____ J",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$67500.0$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$67.5$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$33.75$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$135.0$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator elastic_energy_stretched (seed=45100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "elasticity",
+        "elastic-energy"
+      ]
+    },
+    {
+      "id": "unlim-P06-q083",
+      "qNumber": 59,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A wire of length $4$ m is stretched by $2$ mm by applying an external force. The volume of the wire is $800\\times10^{-6}$ m$^3$. If the Young's modulus of the material is $Y=1\\times10^{11}$ Pa, the elastic potential energy stored in the stretched wire is ____ J",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$5.0$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$20000.0$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$10.0$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$20.0$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator elastic_energy_stretched (seed=45200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "elasticity",
+        "elastic-energy"
+      ]
+    },
+    {
+      "id": "unlim-P06-q084",
+      "qNumber": 60,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A wire of length $2$ m is stretched by $1$ mm by applying an external force. The volume of the wire is $1000\\times10^{-6}$ m$^3$. If the Young's modulus of the material is $Y=0.8\\times10^{11}$ Pa, the elastic potential energy stored in the stretched wire is ____ J",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$5.0$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$10.0$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$20000.0$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$20.0$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator elastic_energy_stretched (seed=45300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "elasticity",
+        "elastic-energy"
+      ]
+    },
+    {
+      "id": "unlim-P06-q085",
+      "qNumber": 61,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A certain gas is isothermally compressed to $V_0/3$ of its initial volume $V_0=6$ litre. If the bulk modulus of the gas is $B=5\\times10^{5}$ N/m$^2$, the magnitude of the work done on the gas is ____ J",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1000\\cdot\\ln{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$3000\\cdot\\ln{3}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$3000$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$2000$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator gas_compression_work (seed=46000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "elasticity",
+        "bulk-modulus",
+        "work"
+      ]
+    },
+    {
+      "id": "unlim-P06-q086",
+      "qNumber": 62,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A certain gas is isothermally compressed to $V_0/4$ of its initial volume $V_0=3$ litre. If the bulk modulus of the gas is $B=4\\times10^{5}$ N/m$^2$, the magnitude of the work done on the gas is ____ J",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1200$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$900$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$300\\cdot\\ln{4}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$1200\\cdot\\ln{4}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator gas_compression_work (seed=46100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "elasticity",
+        "bulk-modulus",
+        "work"
+      ]
+    },
+    {
+      "id": "unlim-P06-q087",
+      "qNumber": 63,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A certain gas is isothermally compressed to $V_0/4$ of its initial volume $V_0=2$ litre. If the bulk modulus of the gas is $B=6\\times10^{5}$ N/m$^2$, the magnitude of the work done on the gas is ____ J",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1200$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$1200\\cdot\\ln{4}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$300\\cdot\\ln{4}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$900$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator gas_compression_work (seed=46200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "elasticity",
+        "bulk-modulus",
+        "work"
+      ]
+    },
+    {
+      "id": "unlim-P06-q088",
+      "qNumber": 64,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A certain gas is isothermally compressed to $V_0/3$ of its initial volume $V_0=3$ litre. If the bulk modulus of the gas is $B=3\\times10^{5}$ N/m$^2$, the magnitude of the work done on the gas is ____ J",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$900$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$900\\cdot\\ln{3}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$600$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$300\\cdot\\ln{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator gas_compression_work (seed=46300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "elasticity",
+        "bulk-modulus",
+        "work"
+      ]
+    },
+    {
+      "id": "unlim-P06-q089",
+      "qNumber": 65,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Two wires $A$ and $B$ made of different materials have $L_A=8$ cm and $L_B=3$ cm, and cross-sectional areas $A_A=4\\times10^{-5}$ m$^2$ and $A_B=6\\times10^{-5}$ m$^2$. They are stretched by the same extension under a given load. The ratio of the Young's moduli $Y_A/Y_B$ is $x/3$. The value of $x$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{3}{4}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$12$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator same_extension_young_ratio (seed=47000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "elasticity",
+        "young",
+        "ratio"
+      ]
+    },
+    {
+      "id": "unlim-P06-q090",
+      "qNumber": 66,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Two wires $A$ and $B$ made of different materials have $L_A=9$ cm and $L_B=4$ cm, and cross-sectional areas $A_A=3\\times10^{-5}$ m$^2$ and $A_B=8\\times10^{-5}$ m$^2$. They are stretched by the same extension under a given load. The ratio of the Young's moduli $Y_A/Y_B$ is $x/3$. The value of $x$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$18$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{27}{4}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{9}{8}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator same_extension_young_ratio (seed=47100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "elasticity",
+        "young",
+        "ratio"
+      ]
+    },
+    {
+      "id": "unlim-P06-q091",
+      "qNumber": 67,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Two wires $A$ and $B$ made of different materials have $L_A=7$ cm and $L_B=3$ cm, and cross-sectional areas $A_A=7\\times10^{-5}$ m$^2$ and $A_B=7\\times10^{-5}$ m$^2$. They are stretched by the same extension under a given load. The ratio of the Young's moduli $Y_A/Y_B$ is $x/3$. The value of $x$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{9}{7}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$7$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$14$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator same_extension_young_ratio (seed=47200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "elasticity",
+        "young",
+        "ratio"
+      ]
+    },
+    {
+      "id": "unlim-P06-q092",
+      "qNumber": 68,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Two wires $A$ and $B$ made of different materials have $L_A=4$ cm and $L_B=6$ cm, and cross-sectional areas $A_A=2\\times10^{-5}$ m$^2$ and $A_B=3\\times10^{-5}$ m$^2$. They are stretched by the same extension under a given load. The ratio of the Young's moduli $Y_A/Y_B$ is $x/3$. The value of $x$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$6$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator same_extension_young_ratio (seed=47301)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "elasticity",
+        "young",
+        "ratio"
+      ]
+    },
+    {
+      "id": "unlim-P06-q093",
+      "qNumber": 69,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A metal string $A$ is suspended from a rigid support and its free end is attached to a block of mass $M$. A second block of mass $2M$ is suspended at the bottom of the first block using a string $B$. The cross-sectional areas of strings $A$ and $B$ are the same. If $L_A/L_B=2$ and $Y_A/Y_B=0.25$, the ratio of the elongations in $A$ to $B$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$13$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$12$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{3}{8}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator stacked_strings_ratio (seed=48000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "elasticity",
+        "young",
+        "ratio"
+      ]
+    },
+    {
+      "id": "unlim-P06-q094",
+      "qNumber": 70,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A metal string $A$ is suspended from a rigid support and its free end is attached to a block of mass $M$. A second block of mass $2M$ is suspended at the bottom of the first block using a string $B$. The cross-sectional areas of strings $A$ and $B$ are the same. If $L_A/L_B=1.5$ and $Y_A/Y_B=0.5$, the ratio of the elongations in $A$ to $B$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{11}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{9}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$3$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator stacked_strings_ratio (seed=48101)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "elasticity",
+        "young",
+        "ratio"
+      ]
+    },
+    {
+      "id": "unlim-P06-q095",
+      "qNumber": 71,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A metal string $A$ is suspended from a rigid support and its free end is attached to a block of mass $M$. A second block of mass $2M$ is suspended at the bottom of the first block using a string $B$. The cross-sectional areas of strings $A$ and $B$ are the same. If $L_A/L_B=3$ and $Y_A/Y_B=1.5$, the ratio of the elongations in $A$ to $B$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{3}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator stacked_strings_ratio (seed=48200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "elasticity",
+        "young",
+        "ratio"
+      ]
+    },
+    {
+      "id": "unlim-P06-q096",
+      "qNumber": 72,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A metal string $A$ is suspended from a rigid support and its free end is attached to a block of mass $M$. A second block of mass $2M$ is suspended at the bottom of the first block using a string $B$. The cross-sectional areas of strings $A$ and $B$ are the same. If $L_A/L_B=4$ and $Y_A/Y_B=2$, the ratio of the elongations in $A$ to $B$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{3}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$3$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator stacked_strings_ratio (seed=48300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "elasticity",
+        "young",
+        "ratio"
+      ]
+    },
+    {
+      "id": "unlim-P06-q097",
+      "qNumber": 73,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A string $A$ of length $L_A=0.628$ m, Young's modulus $Y_A=2\\times10^{10}$ N/m$^2$ and radius $r=0.2$ mm is connected in series to a string $B$ whose length is $2$ times and Young's modulus is $2$ times those of $A$ (same radius). The combination is suspended from a rigid support with a load of mass $m=0.8$ kg at the free end. The net change in length of the combination is ____ mm (take $g=10$ m/s$^2$ and $\\pi=3.14$)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator series_strings_extension (seed=49000)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "elasticity",
+        "young",
+        "series-wires"
+      ]
+    },
+    {
+      "id": "unlim-P06-q098",
+      "qNumber": 74,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A string $A$ of length $L_A=0.314$ m, Young's modulus $Y_A=4\\times10^{10}$ N/m$^2$ and radius $r=0.2$ mm is connected in series to a string $B$ whose length is $4$ times and Young's modulus is $2$ times those of $A$ (same radius). The combination is suspended from a rigid support with a load of mass $m=1.6$ kg at the free end. The net change in length of the combination is ____ mm (take $g=10$ m/s$^2$ and $\\pi=3.14$)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$2$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator series_strings_extension (seed=49100)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "elasticity",
+        "young",
+        "series-wires"
+      ]
+    },
+    {
+      "id": "unlim-P06-q099",
+      "qNumber": 75,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A string $A$ of length $L_A=0.314$ m, Young's modulus $Y_A=2\\times10^{10}$ N/m$^2$ and radius $r=0.2$ mm is connected in series to a string $B$ whose length is $2$ times and Young's modulus is $2$ times those of $A$ (same radius). The combination is suspended from a rigid support with a load of mass $m=0.8$ kg at the free end. The net change in length of the combination is ____ mm (take $g=10$ m/s$^2$ and $\\pi=3.14$)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$1$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator series_strings_extension (seed=49200)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "elasticity",
+        "young",
+        "series-wires"
+      ]
+    },
+    {
+      "id": "unlim-P06-q100",
+      "qNumber": 76,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A string $A$ of length $L_A=0.314$ m, Young's modulus $Y_A=2\\times10^{10}$ N/m$^2$ and radius $r=0.4$ mm is connected in series to a string $B$ whose length is $2$ times and Young's modulus is $2$ times those of $A$ (same radius). The combination is suspended from a rigid support with a load of mass $m=0.8$ kg at the free end. The net change in length of the combination is ____ mm (take $g=10$ m/s$^2$ and $\\pi=3.14$)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{4}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{3}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator series_strings_extension (seed=49300)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "elasticity",
+        "young",
+        "series-wires"
+      ]
+    },
+    {
+      "id": "unlim-P06-q101",
+      "qNumber": 77,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A lift of mass $M=1400$ kg is supported by a thick iron wire of radius $r=4$ mm. If the maximum stress which the wire can withstand is $7\\times10^8$ N/m$^2$, the maximum acceleration the lift can take is ____ m/s$^2$ (take $g=10$ m/s$^2$ and $\\pi=3.14$)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{878}{25}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{628}{25}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{189}{25}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{378}{25}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator lift_max_acceleration (seed=50000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "elasticity",
+        "stress",
+        "application"
+      ]
+    },
+    {
+      "id": "unlim-P06-q102",
+      "qNumber": 78,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A lift of mass $M=1800$ kg is supported by a thick iron wire of radius $r=5$ mm. If the maximum stress which the wire can withstand is $9\\times10^8$ N/m$^2$, the maximum acceleration the lift can take is ____ m/s$^2$ (take $g=10$ m/s$^2$ and $\\pi=3.14$)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{117}{8}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{157}{4}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{197}{4}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{117}{4}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator lift_max_acceleration (seed=50100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "elasticity",
+        "stress",
+        "application"
+      ]
+    },
+    {
+      "id": "unlim-P06-q103",
+      "qNumber": 79,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A lift of mass $M=1600$ kg is supported by a thick iron wire of radius $r=5$ mm. If the maximum stress which the wire can withstand is $8\\times10^8$ N/m$^2$, the maximum acceleration the lift can take is ____ m/s$^2$ (take $g=10$ m/s$^2$ and $\\pi=3.14$)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{197}{4}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{117}{4}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{117}{8}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{157}{4}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator lift_max_acceleration (seed=50200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "elasticity",
+        "stress",
+        "application"
+      ]
+    },
+    {
+      "id": "unlim-P06-q104",
+      "qNumber": 80,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A lift of mass $M=1500$ kg is supported by a thick iron wire of radius $r=5$ mm. If the maximum stress which the wire can withstand is $6\\times10^8$ N/m$^2$, the maximum acceleration the lift can take is ____ m/s$^2$ (take $g=10$ m/s$^2$ and $\\pi=3.14$)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{107}{5}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{157}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{107}{10}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{207}{5}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator lift_max_acceleration (seed=50300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "elasticity",
+        "stress",
+        "application"
+      ]
+    },
+    {
+      "id": "unlim-P06-q105",
+      "qNumber": 81,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A cube has side length $5$ cm and modulus of rigidity $1\\times10^{5}$ N/m$^2$. The displacement produced by a force of $10$ N in the upper face of the cube is ____ mm",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{50}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$200$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator shear_cube_displacement (seed=51000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "elasticity",
+        "shear-modulus"
+      ]
+    },
+    {
+      "id": "unlim-P06-q106",
+      "qNumber": 82,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A cube has side length $8$ cm and modulus of rigidity $4\\times10^{5}$ N/m$^2$. The displacement produced by a force of $64$ N in the upper face of the cube is ____ mm",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$200$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{50}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator shear_cube_displacement (seed=51100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "elasticity",
+        "shear-modulus"
+      ]
+    },
+    {
+      "id": "unlim-P06-q107",
+      "qNumber": 83,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A cube has side length $10$ cm and modulus of rigidity $5\\times10^{5}$ N/m$^2$. The displacement produced by a force of $25$ N in the upper face of the cube is ____ mm",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$50$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{200}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator shear_cube_displacement (seed=51202)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "elasticity",
+        "shear-modulus"
+      ]
+    },
+    {
+      "id": "unlim-P06-q108",
+      "qNumber": 84,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A cube has side length $2$ cm and modulus of rigidity $1\\times10^{5}$ N/m$^2$. The displacement produced by a force of $6$ N in the upper face of the cube is ____ mm",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$300$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{3}{100}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator shear_cube_displacement (seed=51301)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "elasticity",
+        "shear-modulus"
+      ]
+    },
+    {
+      "id": "unlim-P06-q109",
+      "qNumber": 85,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The fractional compression of water at a depth of $3200$ m below the sea level is ____ %. Given the bulk modulus of water is $B=1.6\\times10^{9}$ N/m$^2$, the density of water is $\\rho=1000$ kg/m$^3$ and $g=10$ m/s$^2$",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{5}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator sea_depth_compression (seed=52000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "elasticity",
+        "bulk-modulus"
+      ]
+    },
+    {
+      "id": "unlim-P06-q110",
+      "qNumber": 86,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The fractional compression of water at a depth of $2500$ m below the sea level is ____ %. Given the bulk modulus of water is $B=2\\times10^{9}$ N/m$^2$, the density of water is $\\rho=1000$ kg/m$^3$ and $g=10$ m/s$^2$",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{5}{4}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{8}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{25}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{5}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator sea_depth_compression (seed=52100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "elasticity",
+        "bulk-modulus"
+      ]
+    },
+    {
+      "id": "unlim-P06-q111",
+      "qNumber": 87,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The fractional compression of water at a depth of $2700$ m below the sea level is ____ %. Given the bulk modulus of water is $B=1.5\\times10^{9}$ N/m$^2$, the density of water is $\\rho=1000$ kg/m$^3$ and $g=10$ m/s$^2$",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{9}{50}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$18$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{18}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{9}{5}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator sea_depth_compression (seed=52200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "elasticity",
+        "bulk-modulus"
+      ]
+    },
+    {
+      "id": "unlim-P06-q112",
+      "qNumber": 88,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The fractional compression of water at a depth of $5000$ m below the sea level is ____ %. Given the bulk modulus of water is $B=2.5\\times10^{9}$ N/m$^2$, the density of water is $\\rho=1000$ kg/m$^3$ and $g=10$ m/s$^2$",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator sea_depth_compression (seed=52300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "elasticity",
+        "bulk-modulus"
+      ]
+    },
+    {
+      "id": "unlim-P06-q113",
+      "qNumber": 89,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Two wires $A$ and $B$ are made of the same material having the ratio of lengths $L_A/L_B=1/2$ and the ratio of diameters $d_A/d_B=3/2$. If both wires are stretched using the same force, the ratio of their respective elongations $\\Delta L_A/\\Delta L_B$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{9}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{2}{9}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{9}{8}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator equal_force_elongation_ratio (seed=53000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "elasticity",
+        "young",
+        "ratio"
+      ]
+    },
+    {
+      "id": "unlim-P06-q114",
+      "qNumber": 90,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Two wires $A$ and $B$ are made of the same material having the ratio of lengths $L_A/L_B=1/3$ and the ratio of diameters $d_A/d_B=2/1$. If both wires are stretched using the same force, the ratio of their respective elongations $\\Delta L_A/\\Delta L_B$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$12$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{4}{3}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{12}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{6}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator equal_force_elongation_ratio (seed=53100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "elasticity",
+        "young",
+        "ratio"
+      ]
+    },
+    {
+      "id": "unlim-P06-q115",
+      "qNumber": 91,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Two wires $A$ and $B$ are made of the same material having the ratio of lengths $L_A/L_B=2/3$ and the ratio of diameters $d_A/d_B=2/1$. If both wires are stretched using the same force, the ratio of their respective elongations $\\Delta L_A/\\Delta L_B$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{3}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{6}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{8}{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator equal_force_elongation_ratio (seed=53201)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "elasticity",
+        "young",
+        "ratio"
+      ]
+    },
+    {
+      "id": "unlim-P06-q116",
+      "qNumber": 92,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Two wires $A$ and $B$ are made of the same material having the ratio of lengths $L_A/L_B=2/5$ and the ratio of diameters $d_A/d_B=2/1$. If both wires are stretched using the same force, the ratio of their respective elongations $\\Delta L_A/\\Delta L_B$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{10}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{8}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$10$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator equal_force_elongation_ratio (seed=53300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "elasticity",
+        "young",
+        "ratio"
+      ]
+    },
+    {
+      "id": "unlim-P06-q117",
+      "qNumber": 93,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A $3$ m long wire of radius $3$ mm shows an extension of $0.2$ mm when loaded vertically by a mass of $90$ kg in an experiment to determine Young's modulus. Taking $g=3\\pi$ m/s$^2$, the value of Young's modulus of the wire is $P\\times10^{11}$ Pa, where $P$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{9}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{9}{8}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$45$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{3}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator young_modulus_experiment (seed=54000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "elasticity",
+        "young",
+        "experiment"
+      ]
+    },
+    {
+      "id": "unlim-P06-q118",
+      "qNumber": 94,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A $5$ m long wire of radius $2$ mm shows an extension of $0.25$ mm when loaded vertically by a mass of $100$ kg in an experiment to determine Young's modulus. Taking $g=3\\pi$ m/s$^2$, the value of Young's modulus of the wire is $P\\times10^{11}$ Pa, where $P$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$150$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$15$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{15}{4}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator young_modulus_experiment (seed=54100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "elasticity",
+        "young",
+        "experiment"
+      ]
+    },
+    {
+      "id": "unlim-P06-q119",
+      "qNumber": 95,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A $3$ m long wire of radius $3$ mm shows an extension of $0.15$ mm when loaded vertically by a mass of $45$ kg in an experiment to determine Young's modulus. Taking $g=3\\pi$ m/s$^2$, the value of Young's modulus of the wire is $P\\times10^{11}$ Pa, where $P$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$30$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{3}{4}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator young_modulus_experiment (seed=54202)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "elasticity",
+        "young",
+        "experiment"
+      ]
+    },
+    {
+      "id": "unlim-P06-q120",
+      "qNumber": 96,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A $1$ m long wire of radius $2$ mm shows an extension of $0.1$ mm when loaded vertically by a mass of $20$ kg in an experiment to determine Young's modulus. Taking $g=3\\pi$ m/s$^2$, the value of Young's modulus of the wire is $P\\times10^{11}$ Pa, where $P$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{3}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$15$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{3}{8}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator young_modulus_experiment (seed=54300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "elasticity",
+        "young",
+        "experiment"
+      ]
+    },
+    {
+      "id": "unlim-P06-q121",
+      "qNumber": 97,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A steel wire has Young's modulus $Y=1.5\\times10^{11}$ Pa. It is stretched by a force so that the transverse strain for the wire is $0.003$ and the Poisson ratio is $0.3$. The elastic potential energy density of the wire is $P\\times10^5$ J/m$^3$ (in SI units). The value of $P$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$75$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{27}{4}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{75}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$150$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator elastic_energy_density (seed=55000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "elasticity",
+        "elastic-energy",
+        "poisson"
+      ]
+    },
+    {
+      "id": "unlim-P06-q122",
+      "qNumber": 98,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A steel wire has Young's modulus $Y=4\\times10^{11}$ Pa. It is stretched by a force so that the transverse strain for the wire is $0.001$ and the Poisson ratio is $0.2$. The elastic potential energy density of the wire is $P\\times10^5$ J/m$^3$ (in SI units). The value of $P$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$25$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$100$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$50$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator elastic_energy_density (seed=55101)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "elasticity",
+        "elastic-energy",
+        "poisson"
+      ]
+    },
+    {
+      "id": "unlim-P06-q123",
+      "qNumber": 99,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A steel wire has Young's modulus $Y=2\\times10^{11}$ Pa. It is stretched by a force so that the transverse strain for the wire is $0.0025$ and the Poisson ratio is $0.5$. The elastic potential energy density of the wire is $P\\times10^5$ J/m$^3$ (in SI units). The value of $P$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$25$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{25}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{25}{4}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$50$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator elastic_energy_density (seed=55201)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "elasticity",
+        "elastic-energy",
+        "poisson"
+      ]
+    },
+    {
+      "id": "unlim-P06-q124",
+      "qNumber": 100,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A steel wire has Young's modulus $Y=2\\times10^{11}$ Pa. It is stretched by a force so that the transverse strain for the wire is $0.002$ and the Poisson ratio is $0.4$. The elastic potential energy density of the wire is $P\\times10^5$ J/m$^3$ (in SI units). The value of $P$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$50$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$25$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{25}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator elastic_energy_density (seed=55300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "elasticity",
+        "elastic-energy",
+        "poisson"
+      ]
+    },
+    {
+      "id": "unlim-P06-q125",
+      "qNumber": 101,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A sample of a liquid is kept at $2$ atm. It is compressed to $5$ atm which leads to a change of volume of $0.9$ cm$^3$. If the bulk modulus of the liquid is $1.5$ GPa, the initial volume of the liquid was ____ litre (take $1$ atm $=10^5$ Pa)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{9}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{9}{20}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{27}{10}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$9$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator bulk_initial_volume (seed=56000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "elasticity",
+        "bulk-modulus"
+      ]
+    },
+    {
+      "id": "unlim-P06-q126",
+      "qNumber": 102,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A sample of a liquid is kept at $1$ atm. It is compressed to $4$ atm which leads to a change of volume of $0.45$ cm$^3$. If the bulk modulus of the liquid is $3$ GPa, the initial volume of the liquid was ____ litre (take $1$ atm $=10^5$ Pa)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{9}{20}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{27}{8}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{9}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$9$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator bulk_initial_volume (seed=56100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "elasticity",
+        "bulk-modulus"
+      ]
+    },
+    {
+      "id": "unlim-P06-q127",
+      "qNumber": 103,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A sample of a liquid is kept at $1$ atm. It is compressed to $6$ atm which leads to a change of volume of $1.2$ cm$^3$. If the bulk modulus of the liquid is $2.5$ GPa, the initial volume of the liquid was ____ litre (take $1$ atm $=10^5$ Pa)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$12$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{3}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$5$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator bulk_initial_volume (seed=56200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "elasticity",
+        "bulk-modulus"
+      ]
+    },
+    {
+      "id": "unlim-P06-q128",
+      "qNumber": 104,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A sample of a liquid is kept at $2$ atm. It is compressed to $6$ atm which leads to a change of volume of $1.0$ cm$^3$. If the bulk modulus of the liquid is $1.6$ GPa, the initial volume of the liquid was ____ litre (take $1$ atm $=10^5$ Pa)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{2}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{8}{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator bulk_initial_volume (seed=56300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "elasticity",
+        "bulk-modulus"
+      ]
+    },
+    {
+      "id": "unlim-P06-q129",
+      "qNumber": 105,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A cylindrical rod of length $1$ m and radius $5$ cm is mounted vertically. It is subjected to a tangential force of $3.5\\times10^{5}$ N at the top. Considering infinitesimally small displacement in the upper edge, the angular displacement $\\theta$ of the rod axis from its original position is (shear modulus $\\eta=7\\times10^{9}$ Pa)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{25 \\cdot \\pi}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{100 \\cdot \\pi}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{2}{25 \\cdot \\pi}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{50 \\cdot \\pi}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator shear_angle_rod (seed=57000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "elasticity",
+        "shear-modulus"
+      ]
+    },
+    {
+      "id": "unlim-P06-q130",
+      "qNumber": 106,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A cylindrical rod of length $1$ m and radius $4$ cm is mounted vertically. It is subjected to a tangential force of $1\\times10^{5}$ N at the top. Considering infinitesimally small displacement in the upper edge, the angular displacement $\\theta$ of the rod axis from its original position is (shear modulus $\\eta=1\\times10^{10}$ Pa)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{320 \\cdot \\pi}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{40 \\cdot \\pi}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{80 \\cdot \\pi}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{160 \\cdot \\pi}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator shear_angle_rod (seed=57100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "elasticity",
+        "shear-modulus"
+      ]
+    },
+    {
+      "id": "unlim-P06-q131",
+      "qNumber": 107,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A cylindrical rod of length $1$ m and radius $3$ cm is mounted vertically. It is subjected to a tangential force of $1.8\\times10^{5}$ N at the top. Considering infinitesimally small displacement in the upper edge, the angular displacement $\\theta$ of the rod axis from its original position is (shear modulus $\\eta=9\\times10^{9}$ Pa)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{45 \\cdot \\pi}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{2}{45 \\cdot \\pi}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{90 \\cdot \\pi}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{4}{45 \\cdot \\pi}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator shear_angle_rod (seed=57200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "elasticity",
+        "shear-modulus"
+      ]
+    },
+    {
+      "id": "unlim-P06-q132",
+      "qNumber": 108,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A cylindrical rod of length $1$ m and radius $2$ cm is mounted vertically. It is subjected to a tangential force of $1\\times10^{5}$ N at the top. Considering infinitesimally small displacement in the upper edge, the angular displacement $\\theta$ of the rod axis from its original position is (shear modulus $\\eta=5\\times10^{9}$ Pa)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{5 \\cdot \\pi}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{40 \\cdot \\pi}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{20 \\cdot \\pi}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{10 \\cdot \\pi}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator shear_angle_rod (seed=57301)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "elasticity",
+        "shear-modulus"
+      ]
+    },
+    {
+      "id": "unlim-P06-q133",
+      "qNumber": 109,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Two slabs with square cross section of different materials (1,2) have equal side $l$ and thicknesses $d_1$ and $d_2$ such that $d_2=2d_1$. The lower edges of these slabs are fixed to the floor, and equal shearing forces are applied on their narrow faces. The angle of deformation satisfies $\\theta_2=3\\theta_1$. If the shear modulus of material 1 is $\\eta_1=6\\times10^9$ N/m$^2$, then the shear modulus of material 2 is $x\\times10^9$ N/m$^2$, where the value of $x$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$0$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator shear_slab_moduli (seed=58000)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "elasticity",
+        "shear-modulus",
+        "ratio"
+      ]
+    },
+    {
+      "id": "unlim-P06-q134",
+      "qNumber": 110,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Two slabs with square cross section of different materials (1,2) have equal side $l$ and thicknesses $d_1$ and $d_2$ such that $d_2=2d_1$. The lower edges of these slabs are fixed to the floor, and equal shearing forces are applied on their narrow faces. The angle of deformation satisfies $\\theta_2=3.5\\theta_1$. If the shear modulus of material 1 is $\\eta_1=7\\times10^9$ N/m$^2$, then the shear modulus of material 2 is $x\\times10^9$ N/m$^2$, where the value of $x$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$0$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator shear_slab_moduli (seed=58100)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "elasticity",
+        "shear-modulus",
+        "ratio"
+      ]
+    },
+    {
+      "id": "unlim-P06-q135",
+      "qNumber": 111,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Two slabs with square cross section of different materials (1,2) have equal side $l$ and thicknesses $d_1$ and $d_2$ such that $d_2=2d_1$. The lower edges of these slabs are fixed to the floor, and equal shearing forces are applied on their narrow faces. The angle of deformation satisfies $\\theta_2=1.5\\theta_1$. If the shear modulus of material 1 is $\\eta_1=9\\times10^9$ N/m$^2$, then the shear modulus of material 2 is $x\\times10^9$ N/m$^2$, where the value of $x$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$12$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$6$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator shear_slab_moduli (seed=58200)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "elasticity",
+        "shear-modulus",
+        "ratio"
+      ]
+    },
+    {
+      "id": "unlim-P06-q136",
+      "qNumber": 112,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Two slabs with square cross section of different materials (1,2) have equal side $l$ and thicknesses $d_1$ and $d_2$ such that $d_2=2d_1$. The lower edges of these slabs are fixed to the floor, and equal shearing forces are applied on their narrow faces. The angle of deformation satisfies $\\theta_2=2\\theta_1$. If the shear modulus of material 1 is $\\eta_1=4\\times10^9$ N/m$^2$, then the shear modulus of material 2 is $x\\times10^9$ N/m$^2$, where the value of $x$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$0$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator shear_slab_moduli (seed=58300)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "elasticity",
+        "shear-modulus",
+        "ratio"
+      ]
+    },
+    {
+      "id": "unlim-P06-q137",
+      "qNumber": 113,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The length of a light string is $l_1=1.0$ m when the tension on it is $T_1=4$ N. If the tension increases to $T_2=6$ N, the length of the string is $l_2=1.1$ m. The original length of the string is ____ m",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{9}{10}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{3}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{4}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{21}{20}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator hooke_natural_length (seed=59000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "elasticity",
+        "hooke"
+      ]
+    },
+    {
+      "id": "unlim-P06-q138",
+      "qNumber": 114,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The length of a light string is $l_1=1.5$ m when the tension on it is $T_1=3$ N. If the tension increases to $T_2=5$ N, the length of the string is $l_2=1.7$ m. The original length of the string is ____ m",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{9}{10}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{8}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{6}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{13}{10}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator hooke_natural_length (seed=59100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "elasticity",
+        "hooke"
+      ]
+    },
+    {
+      "id": "unlim-P06-q139",
+      "qNumber": 115,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The length of a light string is $l_1=1.4$ m when the tension on it is $T_1=5$ N. If the tension increases to $T_2=7$ N, the length of the string is $l_2=1.56$ m. The original length of the string is ____ m",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{3}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{31}{25}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{37}{25}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator hooke_natural_length (seed=59200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "elasticity",
+        "hooke"
+      ]
+    },
+    {
+      "id": "unlim-P06-q140",
+      "qNumber": 116,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The length of a light string is $l_1=1.7$ m when the tension on it is $T_1=3$ N. If the tension increases to $T_2=6$ N, the length of the string is $l_2=1.9$ m. The original length of the string is ____ m",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{3}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{13}{10}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{9}{5}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator hooke_natural_length (seed=59301)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "elasticity",
+        "hooke"
+      ]
+    },
+    {
+      "id": "unlim-P06-q141",
+      "qNumber": 117,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A uniform wire of length $l$ of weight $w$ is suspended from the roof with a weight $W$ at the other end. The stress in the wire at a distance $\\dfrac{2}{3}l$ from the top is $(W+kw)/A$, where $A$ is the cross-sectional area of the wire. The value of $k$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{6}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$- \\frac{1}{3}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{3}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{2}{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator wire_stress_height_fraction (seed=60000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "elasticity",
+        "stress",
+        "self-weight"
+      ]
+    },
+    {
+      "id": "unlim-P06-q142",
+      "qNumber": 118,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A uniform wire of length $l$ of weight $w$ is suspended from the roof with a weight $W$ at the other end. The stress in the wire at a distance $\\dfrac{1}{3}l$ from the top is $(W+kw)/A$, where $A$ is the cross-sectional area of the wire. The value of $k$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{5}{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{4}{3}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{2}{3}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator wire_stress_height_fraction (seed=60100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "elasticity",
+        "stress",
+        "self-weight"
+      ]
+    },
+    {
+      "id": "unlim-P06-q143",
+      "qNumber": 119,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A uniform wire of length $l$ of weight $w$ is suspended from the roof with a weight $W$ at the other end. The stress in the wire at a distance $\\dfrac{1}{5}l$ from the top is $(W+kw)/A$, where $A$ is the cross-sectional area of the wire. The value of $k$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{5}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{2}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{4}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{3}{5}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator wire_stress_height_fraction (seed=60202)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "elasticity",
+        "stress",
+        "self-weight"
+      ]
+    },
+    {
+      "id": "unlim-P06-q144",
+      "qNumber": 120,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A uniform wire of length $l$ of weight $w$ is suspended from the roof with a weight $W$ at the other end. The stress in the wire at a distance $\\dfrac{2}{5}l$ from the top is $(W+kw)/A$, where $A$ is the cross-sectional area of the wire. The value of $k$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{2}{5}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{3}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{3}{10}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator wire_stress_height_fraction (seed=60300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "elasticity",
+        "stress",
+        "self-weight"
+      ]
+    },
+    {
+      "id": "unlim-P06-q145",
+      "qNumber": 121,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The volume contraction of a solid copper cube of edge length $20$ cm, when subjected to a hydraulic pressure of $3\\times10^{6}$ Pa, would be ____ mm$^3$. (Given bulk modulus of copper $B=2\\times10^{11}$ N/m$^2$)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$120$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$1200$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$12$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator bulk_volume_contraction (seed=61000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "elasticity",
+        "bulk-modulus"
+      ]
+    },
+    {
+      "id": "unlim-P06-q146",
+      "qNumber": 122,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The volume contraction of a solid copper cube of edge length $10$ cm, when subjected to a hydraulic pressure of $3.5\\times10^{6}$ Pa, would be ____ mm$^3$. (Given bulk modulus of copper $B=1.4\\times10^{11}$ N/m$^2$)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$50$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$250$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$25$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{5}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator bulk_volume_contraction (seed=61100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "elasticity",
+        "bulk-modulus"
+      ]
+    },
+    {
+      "id": "unlim-P06-q147",
+      "qNumber": 123,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P06",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The volume contraction of a solid copper cube of edge length $10$ cm, when subjected to a hydraulic pressure of $9\\times10^{6}$ Pa, would be ____ mm$^3$. (Given bulk modulus of copper $B=1.5\\times10^{11}$ N/m$^2$)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$120$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$60$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$600$",
           "figure": null
         },
         {
@@ -1745,44 +5839,44 @@
           "B"
         ],
         "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator elas_strain (seed=34601)"
+        "sourceRef": "Unlimited generator bulk_volume_contraction (seed=61200)"
       },
       "difficulty": "easy",
       "tags": [
         "elasticity",
-        "strain"
+        "bulk-modulus"
       ]
     },
     {
-      "id": "unlim-P06-q038",
-      "qNumber": 38,
+      "id": "unlim-P06-q148",
+      "qNumber": 124,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P06",
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "A wire of original length $L_0=40$ is stretched to a change $\\Delta L=2$. The longitudinal strain $\\varepsilon$ is",
+      "stemLatex": "The volume contraction of a solid copper cube of edge length $10$ cm, when subjected to a hydraulic pressure of $5\\times10^{6}$ Pa, would be ____ mm$^3$. (Given bulk modulus of copper $B=1\\times10^{11}$ N/m$^2$)",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$\\frac{1}{20}$",
+          "latex": "$50$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$\\frac{3}{50}$",
+          "latex": "$5$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$\\frac{11}{200}$",
+          "latex": "$100$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$20$",
+          "latex": "$500$",
           "figure": null
         }
       ],
@@ -1792,106 +5886,12 @@
           "A"
         ],
         "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator elas_strain (seed=34700)"
+        "sourceRef": "Unlimited generator bulk_volume_contraction (seed=61301)"
       },
       "difficulty": "easy",
       "tags": [
         "elasticity",
-        "strain"
-      ]
-    },
-    {
-      "id": "unlim-P06-q039",
-      "qNumber": 39,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P06",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A wire of original length $L_0=20$ is stretched to a change $\\Delta L=2$. The longitudinal strain $\\varepsilon$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$\\frac{11}{100}$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$\\frac{1}{10}$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$\\frac{21}{200}$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$10$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "B"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator elas_strain (seed=34800)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "elasticity",
-        "strain"
-      ]
-    },
-    {
-      "id": "unlim-P06-q040",
-      "qNumber": 40,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P06",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A wire of original length $L_0=10$ is stretched to a change $\\Delta L=5$. The longitudinal strain $\\varepsilon$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$\\frac{51}{100}$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$\\frac{1}{2}$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$2$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$\\frac{101}{200}$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "B"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator elas_strain (seed=34904)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "elasticity",
-        "strain"
+        "bulk-modulus"
       ]
     }
   ]

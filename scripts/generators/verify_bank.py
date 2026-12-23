@@ -1229,6 +1229,16 @@ def _p02_compute_uniform_motion(p, opts):
     return ids
 
 
+
+def _p06_series_strings_mm(p):
+    """Phase-20 P06 series_strings_extension: total extension (mm) of two
+    series strings from stem parameters (pi taken as 3.14, g = 10)."""
+    YA = p["YAm"] * 10**10
+    A = sp.Rational(314, 100) * (p["r"] / 1000) ** 2
+    F = p["m"] * 10
+    return F * (p["LA"] / YA + p["fL"] * p["LA"] / (p["fY"] * YA)) / A * 1000
+
+
 SPECS = {
     # E07
     "inverting_gain": {
@@ -5542,6 +5552,115 @@ SPECS = {
     "elas_strain": {
         "params": {"L0": r"\$L_0=(\d+)", "delta": r"\\Delta L=(\d+)"},
         "compute": lambda p: sp.Rational(p["delta"], p["L0"]),
+    },
+    # Phase-20 P06 · Elasticity new templates (all Category-I numeric)
+    "poisson_volume_strain": {
+        "params": {"pL": r"increases by \$([\d.]+)", "pV": r"decreases by \$([\d.]+)"},
+        "compute": lambda p: (1 - p["pV"] / p["pL"]) / 2,
+    },
+    "poisson_diameter_strain": {
+        "params": {"L": r"\$L=([\d.]+)", "dL": r"\\Delta L=([\d.]+)", "d": r"\$d=([\d.]+)", "dd": r"\\Delta d=([\d.]+)"},
+        "compute": lambda p: (p["dd"] / p["d"]) / (p["dL"] / p["L"]),
+    },
+    "elastic_moduli_relation": {
+        "params": {"n": r"is \$([\d.]+)\$ times"},
+        "compute": lambda p: p["n"] / 2 - 1,
+    },
+    "elastic_stress_from_strain": {
+        "params": {"Ym": r"Y=([\d.]+)\\times10", "Ye": r"Y=[\d.]+\\times10\^\{(\d+)\}", "eps": r"strain of \$([\d.]+)\$"},
+        "compute": lambda p: p["Ym"] * 10 ** (p["Ye"] - 8) * p["eps"],
+    },
+    "wire_breaking_min_length": {
+        "params": {"Sm": r"S=([\d.]+)\\times10", "Se": r"S=[\d.]+\\times10\^\{(\d+)\}", "rho": r"\\rho=(\d+)"},
+        "compute": lambda p: p["Sm"] * 10 ** p["Se"] / (p["rho"] * 10),
+    },
+    "thermal_tension_ratio": {
+        "params": {"t0": r"t_0=(-?\d+)", "t1": r"t_1=(-?\d+)", "r": r"to \$([\d.]+)T\$"},
+        "compute": lambda p: p["t0"] - p["r"] * (p["t0"] - p["t1"]),
+    },
+    "bulk_pressure_for_percent": {
+        "params": {"pct": r"by \$([\d.]+)\\%", "Bm": r"B=([\d.]+)\\times10", "Be": r"B=[\d.]+\\times10\^\{(\d+)\}"},
+        "compute": lambda p: p["Bm"] * 10 ** (p["Be"] - 5) * p["pct"] / 100,
+    },
+    "bulk_percent_decrease": {
+        "params": {"dPm": r"\\Delta P=([\d.]+)\\times10", "dPe": r"\\Delta P=[\d.]+\\times10\^\{(\d+)\}", "Bm": r"B=([\d.]+)\\times10", "Be": r"B=[\d.]+\\times10\^\{(\d+)\}"},
+        "compute": lambda p: p["dPm"] / p["Bm"] * 10 ** (p["dPe"] - p["Be"]) * 100,
+    },
+    "young_intrinsic_dimensions": {
+        "params": {"Ym": r"Y=([\d.]+)\\times10", "Ye": r"Y=[\d.]+\\times10\^\{(\d+)\}", "a": r"radius is made \$(\d+)\$", "b": r"length is made \$(\d+)\$"},
+        "compute": lambda p: p["Ym"] * 10 ** (p["Ye"] - 11),
+    },
+    "series_equal_elongation": {
+        "params": {"a1": r"Y_A/Y_B=(\d+)/", "a2": r"Y_A/Y_B=\d+/(\d+)", "LA": r"L_A=([\d.]+)"},
+        "compute": lambda p: p["LA"] * p["a2"] / p["a1"],
+    },
+    "elastic_energy_stretched": {
+        "params": {"L": r"length \$(\d+)\$ m", "dLmm": r"stretched by \$([\d.]+)\$", "Ym": r"Y=([\d.]+)\\times10", "Ye": r"Y=[\d.]+\\times10\^\{(\d+)\}", "V6": r"volume of the wire is \$(\d+)\\times10"},
+        "compute": lambda p: sp.Rational(1, 2) * p["Ym"] * 10 ** p["Ye"] * (p["dLmm"] / (1000 * p["L"])) ** 2 * p["V6"] * sp.Rational(1, 10 ** 6),
+    },
+    "gas_compression_work": {
+        "params": {"Bm": r"B=(\d+)\\times10", "Be": r"B=\d+\\times10\^\{(\d+)\}", "V0": r"V_0=(\d+)", "k": r"V_0/(\d+)"},
+        "compute": lambda p: p["Bm"] * 10 ** p["Be"] * p["V0"] * sp.Rational(1, 1000) * sp.log(p["k"]),
+    },
+    "same_extension_young_ratio": {
+        "params": {"LA": r"L_A=([\d.]+)", "LB": r"L_B=([\d.]+)", "AA": r"A_A=([\d.]+)", "AB": r"A_B=([\d.]+)"},
+        "compute": lambda p: 3 * (p["LA"] / p["AA"]) / (p["LB"] / p["AB"]),
+    },
+    "stacked_strings_ratio": {
+        "params": {"lr": r"L_A/L_B=([\d.]+)", "yr": r"Y_A/Y_B=([\d.]+)"},
+        "compute": lambda p: 3 * p["lr"] / (2 * p["yr"]),
+    },
+    "series_strings_extension": {
+        "params": {"LA": r"L_A=([\d.]+)", "YAm": r"Y_A=([\d.]+)\\times10\^\{10\}", "fL": r"whose length is \$(\d+)\$", "fY": r"Young's modulus is \$(\d+)\$", "r": r"radius \$r=([\d.]+)\$", "m": r"mass \$m=([\d.]+)\$"},
+        "compute": _p06_series_strings_mm,
+    },
+    "lift_max_acceleration": {
+        "params": {"s8": r"(\d+)\\times10\^8", "r": r"\$r=(\d+)\$ mm", "M": r"\$M=(\d+)\$"},
+        "compute": lambda p: p["s8"] * 10 ** 8 * sp.Rational(314, 100) * (p["r"] / 1000) ** 2 / p["M"] - 10,
+    },
+    "shear_cube_displacement": {
+        "params": {"s": r"side length \$(\d+)\$", "em": r"rigidity \$([\d.]+)\\times10", "ee": r"rigidity \$[\d.]+\\times10\^\{(\d+)\}", "F": r"force of \$(\d+)\$"},
+        "compute": lambda p: p["F"] / ((p["em"] * 10 ** p["ee"]) * (p["s"] / 100)) * 1000,
+    },
+    "sea_depth_compression": {
+        "params": {"h": r"depth of \$(\d+)\$ m", "Bm": r"B=([\d.]+)\\times10", "Be": r"B=[\d.]+\\times10\^\{(\d+)\}", "rho": r"\\rho=(\d+)", "g": r"\$g=(\d+)\$ m/s"},
+        "compute": lambda p: p["rho"] * p["g"] * p["h"] / (p["Bm"] * 10 ** p["Be"]) * 100,
+    },
+    "equal_force_elongation_ratio": {
+        "params": {"a1": r"L_A/L_B=(\d+)/", "a2": r"L_A/L_B=\d+/(\d+)", "c1": r"d_A/d_B=(\d+)/", "c2": r"d_A/d_B=\d+/(\d+)"},
+        "compute": lambda p: sp.Rational(p["a1"], p["a2"]) * (sp.Rational(p["c2"], p["c1"])) ** 2,
+    },
+    "young_modulus_experiment": {
+        "params": {"L": r"A \$(\d+)\$ m long", "r": r"radius \$(\d+)\$ mm", "dL": r"extension of \$([\d.]+)\$ mm", "m": r"mass of \$(\d+)\$ kg"},
+        "compute": lambda p: 3 * p["m"] * p["L"] / (100 * p["r"] ** 2 * p["dL"]),
+    },
+    "elastic_energy_density": {
+        "params": {"Ym": r"Y=([\d.]+)\\times10", "Ye": r"Y=[\d.]+\\times10\^\{(\d+)\}", "epsT": r"strain for the wire is \$([\d.]+)\$", "nu": r"Poisson ratio is \$([\d.]+)\$"},
+        "compute": lambda p: p["Ym"] * 10 ** (p["Ye"] - 5) * (p["epsT"] / p["nu"]) ** 2 / 2,
+    },
+    "bulk_initial_volume": {
+        "params": {"pi": r"kept at \$(\d+)\$ atm", "pf": r"compressed to \$(\d+)\$ atm", "dV": r"change of volume of \$([\d.]+)\$ cm", "Bg": r"is \$([\d.]+)\$ GPa"},
+        "compute": lambda p: p["Bg"] * 10 * p["dV"] / (p["pf"] - p["pi"]),
+    },
+    "shear_angle_rod": {
+        "params": {"r": r"radius \$(\d+)\$ cm", "Fm": r"force of \$([\d.]+)\\times10", "Fe": r"force of \$[\d.]+\\times10\^\{(\d+)\}", "em": r"\\eta=([\d.]+)\\times10", "ee": r"\\eta=[\d.]+\\times10\^\{(\d+)\}"},
+        "compute": lambda p: 1 / ((p["em"] * 10 ** p["ee"] * (p["r"] / 100) ** 2 / (p["Fm"] * 10 ** p["Fe"])) * sp.pi),
+    },
+    "shear_slab_moduli": {
+        "params": {"s": r"d_2=(\d+)d_1", "t": r"\\theta_2=([\d.]+)\\theta_1", "e1": r"\\eta_1=([\d.]+)"},
+        "compute": lambda p: p["e1"] / (p["s"] * p["t"]),
+    },
+    "hooke_natural_length": {
+        "params": {"l1": r"l_1=([\d.]+)", "T1": r"T_1=([\d.]+)", "l2": r"l_2=([\d.]+)", "T2": r"T_2=([\d.]+)"},
+        "compute": lambda p: (p["T2"] * p["l1"] - p["T1"] * p["l2"]) / (p["T2"] - p["T1"]),
+    },
+    "wire_stress_height_fraction": {
+        "params": {"fn": r"\\dfrac\{(\d+)\}", "fd": r"\\dfrac\{\d+\}\{(\d+)\}"},
+        "compute": lambda p: 1 - sp.Rational(p["fn"], p["fd"]),
+    },
+    "bulk_volume_contraction": {
+        "params": {"edge": r"edge length \$(\d+)\$", "Pm": r"pressure of \$([\d.]+)\\times10", "Pe": r"pressure of \$[\d.]+\\times10\^\{(\d+)\}", "Bm": r"B=([\d.]+)\\times10", "Be": r"B=[\d.]+\\times10\^\{(\d+)\}"},
+        "compute": lambda p: p["edge"] ** 3 * 1000 * (p["Pm"] * 10 ** p["Pe"]) / (p["Bm"] * 10 ** p["Be"]),
     },
     # P07
     "sft_bubble_pressure": {
