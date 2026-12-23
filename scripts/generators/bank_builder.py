@@ -384,7 +384,7 @@ PER_TEMPLATE_TPL = {
     "sft_capillary_mass_scaling": 4, "sft_utube_level_difference": 4, "sft_contact_cosine_ratio": 4,
     "sft_capillary_relation_set": 4, "sft_statement_pair": 4, "sft_statement_select": 4,
     "sft_assertion_reason": 4, "sft_unit_forms": 4, "sft_same_dimensions": 4,
-    "sft_series_capillary_pressure": 4, "sft_proportionality": 4, "sft_split_terminal_velocity": 4,
+    "sft_proportionality": 4, "sft_capillary_height_radius": 4,
     "sft_short_tube_meniscus": 4, "sft_film_slider_force": 4, "sft_ring_pull_force": 4,
     "sft_floating_needle": 4, "sft_film_area_work": 4, "sft_plates_film_force": 4,
     "sft_capillary_in_lift": 4, "sft_dropper_mass": 4,
@@ -440,6 +440,21 @@ LEGACY_SLOT_WIDTH = 10
 # retired), so every surviving unlim-M04-qNNN keeps its exact seed, stem,
 # options, key and solution and no retired ID is ever reassigned.
 PINNED_TEMPLATE_SLOTS = {
+    # Step-8 Round 1 removed two P08-scope templates (series capillary flow, q181-q184,
+    # and terminal velocity, q189-q192). Their slots stay empty and the later
+    # templates keep their seeds and IDs.
+    "P07": {
+        "sft_proportionality": (40, 184),
+        "sft_short_tube_meniscus": (42, 192),
+        "sft_film_slider_force": (43, 196),
+        "sft_ring_pull_force": (44, 200),
+        "sft_floating_needle": (45, 204),
+        "sft_film_area_work": (46, 208),
+        "sft_plates_film_force": (47, 212),
+        "sft_capillary_in_lift": (48, 216),
+        "sft_dropper_mass": (49, 220),
+        "sft_capillary_height_radius": (50, 224),
+    },
     "M04": {
         "coord_distance": (0, 0),
         "coord_slope": (1, 10),

@@ -132,7 +132,7 @@ class P07SurfaceEnergy(BaseGenerator):
 
 
 # --------------------------------------------------------------------------- #
-# Phase 20 — exact-four expansion (38 Tier-1 PYQ-backed + 8 Tier-2 canonical)
+# Phase 20 — exact-four expansion (37 Tier-1 PYQ-backed + 8 Tier-2 canonical)
 # --------------------------------------------------------------------------- #
 R = sp.Rational
 
@@ -248,7 +248,7 @@ class P07SplitWorkSymbolic(BaseGenerator):
         return _p07_out(
             rf"A liquid drop of {word} ${sym}$ and surface tension $T$ is divided into $n={m**3}$ identical drops. "
             rf"The work done is $k\pi {sym}^2T$. The value of $k$ is",
-            _p07_num(rng, [ans, full * m, full * (m**2 - 1), 2 * ans]),
+            _p07_num(rng, [ans] + rng.sample([full * m, full * (m**2 - 1), 2 * ans, ans / 2, ans / m, ans / m**2], 3)),
             r"$W=T(A_f-A_i)$ with volume conserved, so the total area is multiplied by $n^{1/3}$.",
             [("Initial area", rf"$A_i={'' if dia else 4}\pi {sym}^2$."),
              ("Final area", rf"Each new radius is $1/{m}$ of the old one, so $A_f={m**3}\cdot A_i/{m**2}={m}A_i$."),
@@ -390,7 +390,8 @@ class P07BubbleNewRadius(BaseGenerator):
             _p07_num(rng, [b, a + b, b + 1, 2 * b, b - a]),
             r"$W=8\pi T(r_2^2-r_1^2)$, because both surfaces of the film grow.",
             [("Increase of the squared radius",
-              rf"$r_2^2-r_1^2=\dfrac{{W}}{{8\pi T}}={latex_expr(b**2 - a**2)}\,\text{{cm}}^2$."),
+              rf"$r_2^2-r_1^2=\dfrac{{W}}{{8\pi T}}=\dfrac{{{w}\pi\times10^{{-6}}}}{{8\pi\cdot{Ts}}}\,\text{{m}}^2"
+              rf"={latex_expr(b**2 - a**2)}\times10^{{-4}}\,\text{{m}}^2={latex_expr(b**2 - a**2)}\,\text{{cm}}^2$."),
              ("New radius", rf"$r_2^2={a**2}+{b**2 - a**2}={b**2}$, so $r_2={b}\,\text{{cm}}$.")],
             f"sympy: r2 = sqrt(r1^2 + W/(8 pi T)) = {b}.")
 
@@ -632,7 +633,7 @@ class P07CoalesceEnergyPerVolume(BaseGenerator):
     difficulty = "hard"; tags = ["surface-tension", "surface-energy", "coalescence"]
 
     def make(self, rng: SeededRNG):
-        a, b = (sp.Integer(x) for x in rng.choice([(1, 2), (1, 3), (1, 5), (1, 10), (2, 4), (2, 6), (2, 10), (3, 6)]))
+        a, b = (sp.Integer(x) for x in rng.choice([(1, 5), (1, 6), (1, 8), (1, 10), (1, 12), (2, 10), (2, 12), (2, 16)]))
         Ts = rng.choice(["0.04", "0.05", "0.06", "0.07"])
         k = 3000 * R(Ts); ans = k * (1 / a - 1 / b)
         return _p07_out(
@@ -769,8 +770,9 @@ class P07DepressionRiseRadiusRatio(BaseGenerator):
     difficulty = "hard"; tags = ["surface-tension", "capillary", "contact-angle"]
 
     def make(self, rng: SeededRNG):
-        a = sp.Integer(rng.choice([4, 6, 8, 9])); b = sp.Integer(rng.choice([10, 12, 15]))
-        t1 = rng.choice([120, 135]); t2 = rng.choice([0, 60])
+        a = sp.Integer(rng.choice([2, 3, 6, 8, 9])); b = sp.Integer(rng.choice([4, 5, 10, 12]))
+        # (120, 60) is left out: the two cosines would cancel and hide the contact angles
+        t1, t2 = rng.choice([(120, 0), (135, 0), (135, 60)])
         c1 = -sp.cos(sp.pi * t1 / 180); c2 = sp.cos(sp.pi * t2 / 180)
         ans = a * c1 / (b * c2)
         return _p07_out(
@@ -820,11 +822,11 @@ class P07UTubeLevelDifference(BaseGenerator):
         k = 400 * R(Ts); ans = k * (R(1, a) - R(1, b))
         return _p07_out(
             rf"Two narrow bores of diameters $d_1={a}\,\text{{mm}}$ and $d_2={b}\,\text{{mm}}$ are joined to form a U-tube open at both ends. It "
-            rf"contains water of surface tension $T={Ts}\,\text{{N/m}}$, density $1000\,\text{{kg/m}}^3$ and angle of contact $0^\circ$. Taking "
-            r"$g=10\,\text{m/s}^2$, the difference of the water levels in the two limbs is (in mm)",
+            rf"contains a liquid of surface tension $T={Ts}\,\text{{N/m}}$, density $1000\,\text{{kg/m}}^3$ and angle of contact $0^\circ$. Taking "
+            r"$g=10\,\text{m/s}^2$, the difference of the liquid levels in the two limbs is (in mm)",
             _p07_num(rng, [ans, ans / 2, k * (R(1, a) + R(1, b)), k / a]),
             r"$\Delta h=\dfrac{2T}{\rho g}\left(\dfrac1{r_1}-\dfrac1{r_2}\right)$, with radii equal to half the diameters.",
-            [("Pressure just below each meniscus", r"$P_0-\dfrac{2T}{r_1}+\rho gh_1=P_0-\dfrac{2T}{r_2}+\rho gh_2$."),
+            [("Pressure at the common lower level", r"$P_0-\dfrac{2T}{r_1}+\rho gh_1=P_0-\dfrac{2T}{r_2}+\rho gh_2$."),
              ("Level difference",
               rf"$h_1-h_2=\dfrac{{4\cdot{Ts}}}{{1000\cdot10}}\left(\dfrac1{{{a}}}-\dfrac1{{{b}}}\right)\times10^3\,\text{{m}}={latex_expr(ans)}\,\text{{mm}}$.")],
             f"sympy: 4T/(rho g)(1/d1-1/d2) = {ans} mm.")
@@ -885,14 +887,24 @@ class P07CapillaryRelationSet(BaseGenerator):
         lab = lambda t: rf"h_1{self.REL[t[0]]}h_2\text{{ and }}{unknown}_1{self.REL[t[1]]}{unknown}_2"
         rel = rf"{given}_1={k}{given}_2" if s == 1 else rf"{given}_2={k}{given}_1"
         prod = rf"\dfrac{{h_1{given}_1}}{{h_2{given}_2}}=" + (r"\dfrac{T_1}{T_2}" if unknown == "T" else r"\dfrac{\rho_2}{\rho_1}")
+        side = {1: "greater than $1$", 0: "equal to $1$", -1: "less than $1$"}
+        # for every wrong pair the left side is fixed on side s of 1 and the right side is not
+        reject = [rf"For ${lab(t)}$ the left side is {side[s]} but the right side is {side[flip * t[1]]}, so it is impossible."
+                  for t in opts[1:]]
+        factor = str(k) if s == 1 else rf"\dfrac1{k}"
+        if pick[0] == -s:
+            accept = (rf"For ${lab(pick)}$ the left side is ${factor}$ times a number {side[-s]}. "
+                      rf"It can therefore be {side[flip * pick[1]]}, as the right side is, so this pair is possible.")
+        else:
+            accept = rf"For ${lab(pick)}$ both sides are {side[s]}, so this pair is possible."
         return _p07_out(
             rf"Two liquids rise to heights $h_1$ and $h_2$ in two capillary tubes with zero angle of contact. The {same} are equal in the "
             rf"two cases and ${rel}$. Which one of the following pairs of relations is possible?",
             build_options_text(rng, [lab(t) for t in opts], [0]),
             r"$h=\dfrac{2T}{\rho gr}$, so $\dfrac{h\rho r}{T}$ has the same value in both cases.",
             [("Relation between the two cases", rf"With equal {same}, ${prod}$, and ${rel}$."),
-             ("Test the pairs", rf"Only ${lab(pick)}$ can satisfy this equality. In each other pair the two sides lie on "
-                                r"different sides of $1$, or only one side equals $1$.")],
+             ("Rule out three pairs", " ".join(reject)),
+             ("Correct pair", accept)],
             "sympy: sign analysis of h*rho*r/T = const.")
 
 
@@ -1061,6 +1073,20 @@ class P07UnitForms(BaseGenerator):
         "excess pressure in a drop": "force per unit area", "surface energy per unit area": "work per unit area",
         "force due to surface tension": "surface tension multiplied by length",
     }
+    WORKING = {
+        ("g", r"\text{N m}^{-1}"): r"\dfrac{\text{N}}{\text{m}}=\text{N m}^{-1}",
+        ("g", r"\text{J m}^{-2}"): r"\dfrac{\text{N}}{\text{m}}=\dfrac{\text{N m}}{\text{m}^2}=\text{J m}^{-2}",
+        ("g", r"\text{kg s}^{-2}"): r"\dfrac{\text{N}}{\text{m}}=\dfrac{\text{kg m s}^{-2}}{\text{m}}=\text{kg s}^{-2}",
+        ("e", r"\text{N m}"): r"\text{N}\times\text{m}=\text{N m}",
+        ("e", r"\text{J}"): r"\text{N}\times\text{m}=\text{N m}=\text{J}",
+        ("e", r"\text{kg m}^{2}\text{ s}^{-2}"): r"\text{N}\times\text{m}=\text{kg m s}^{-2}\times\text{m}=\text{kg m}^{2}\text{ s}^{-2}",
+        ("p", r"\text{N m}^{-2}"): r"\dfrac{\text{N}}{\text{m}^2}=\text{N m}^{-2}",
+        ("p", r"\text{J m}^{-3}"): r"\dfrac{\text{N}}{\text{m}^2}=\dfrac{\text{N m}}{\text{m}^3}=\text{J m}^{-3}",
+        ("p", r"\text{kg m}^{-1}\text{ s}^{-2}"): r"\dfrac{\text{N}}{\text{m}^2}=\dfrac{\text{kg m s}^{-2}}{\text{m}^2}=\text{kg m}^{-1}\text{ s}^{-2}",
+        ("f", r"\text{N}"): r"\dfrac{\text{N}}{\text{m}}\times\text{m}=\text{N}",
+        ("f", r"\text{J m}^{-1}"): r"\dfrac{\text{N}}{\text{m}}\times\text{m}=\text{N}=\dfrac{\text{N m}}{\text{m}}=\text{J m}^{-1}",
+        ("f", r"\text{kg m s}^{-2}"): r"\dfrac{\text{N}}{\text{m}}\times\text{m}=\text{N}=\text{kg m s}^{-2}",
+    }
     CLASS = {"surface tension": "g", "surface energy per unit area": "g", "surface energy": "e",
              "excess pressure in a drop": "p", "force due to surface tension": "f"}
 
@@ -1069,13 +1095,15 @@ class P07UnitForms(BaseGenerator):
         gold = rng.choice(self.FORMS[name])
         others = [n for n in ("surface tension", "surface energy", "excess pressure in a drop", "force due to surface tension")
                   if self.CLASS[n] != self.CLASS[name]]
-        wrong = [rng.choice(self.FORMS[n]) for n in rng.sample(others, 3)]
+        names = rng.sample(others, 3)
+        wrong = [rng.choice(self.FORMS[n]) for n in names]
         return _p07_out(
             rf"Which of the following is a correct SI unit of $\text{{{name}}}$?",
             build_options_text(rng, [gold] + wrong, [0]),
             r"$1\,\text{N}=1\,\text{kg m s}^{-2}$ and $1\,\text{J}=1\,\text{N m}$.",
             [("Meaning of the quantity", f"The {name} is {self.BASIC[name]}."),
-             ("Unit", rf"Its SI unit can be written as ${gold}$.")],
+             ("Convert the unit", rf"${self.WORKING[self.CLASS[name], gold]}$."),
+             ("Other options", " ".join(rf"${w}$ is a unit of {n}." for w, n in zip(wrong, names)))],
             f"dimension class of {name}.")
 
 
@@ -1086,6 +1114,8 @@ class P07SameDimensions(BaseGenerator):
 
     unit_id = "P07"; subject_id = "PHYS"; template = "sft_same_dimensions"
     difficulty = "easy"; tags = ["surface-tension", "dimensions"]
+    # every item asks about a quantity of this unit
+    TARGETS = ["surface tension", "surface energy per unit area", "excess pressure", "surface energy", "angle of contact"]
     DIMS = {
         r"[MT^{-2}]": ["surface tension", "surface energy per unit area", "force constant of a spring"],
         r"[ML^{-1}T^{-2}]": ["excess pressure", "stress", "Young's modulus", "energy per unit volume"],
@@ -1097,8 +1127,9 @@ class P07SameDimensions(BaseGenerator):
     }
 
     def make(self, rng: SeededRNG):
-        dim = rng.choice(list(self.DIMS)[:4])
-        target, gold = rng.sample(self.DIMS[dim], 2)
+        target = rng.choice(self.TARGETS)
+        dim = next(d for d, names in self.DIMS.items() if target in names)
+        gold = rng.choice([x for x in self.DIMS[dim] if x != target])
         others = rng.sample([d for d in self.DIMS if d != dim], 3)
         wrong = [rng.choice(self.DIMS[d]) for d in others]
         return _p07_out(
@@ -1106,30 +1137,9 @@ class P07SameDimensions(BaseGenerator):
             build_options_text(rng, [rf"\text{{{x}}}" for x in [gold] + wrong], [0]),
             "Reduce each quantity to its base dimensions and compare.",
             [("Dimensions of the given quantity", rf"$\text{{{target}}}$ has dimensions ${dim}$."),
-             ("Match", rf"$\text{{{gold}}}$ also has dimensions ${dim}$, and the other three do not.")],
-            f"dimension table: {dim}.")
-
-
-class P07SeriesCapillaryPressure(BaseGenerator):
-    """Tier 1 — PYQ-backed (JELET 2026 Q49, mapped to P07: two capillary tubes
-    in series, length and radius of B twice those of A, pressure ratio 8)."""
-
-    unit_id = "P07"; subject_id = "PHYS"; template = "sft_series_capillary_pressure"
-    difficulty = "medium"; tags = ["capillary", "poiseuille", "ratio"]
-
-    def make(self, rng: SeededRNG):
-        p = sp.Integer(rng.choice([2, 3, 4, 5, 6, 8])); q = sp.Integer(rng.choice([2, 3]))
-        assert (p, q) != (2, 2)  # source-paper data
-        ans = q**4 / p
-        return _p07_out(
-            r"Capillary tubes $A$ and $B$ are joined end to end and carry the same streamline flow of a viscous liquid. Tube $B$ is "
-            rf"$p={p}$ times as long as $A$, and its bore radius is $q={q}$ times that of $A$. If the pressure drops across the tubes are "
-            r"$\Delta P_A$ and $\Delta P_B$, then $\dfrac{\Delta P_A}{\Delta P_B}$ equals",
-            _p07_num(rng, [ans, q**2 / p, p / q**4, q**4, q / p]),
-            r"In series the flow rate $Q=\dfrac{\pi\,\Delta P\,r^4}{8\eta L}$ is the same, so $\Delta P\propto\dfrac L{r^4}$.",
-            [("Write the ratio", r"$\dfrac{\Delta P_A}{\Delta P_B}=\dfrac{L_A}{L_B}\left(\dfrac{r_B}{r_A}\right)^4$."),
-             ("Substitute", rf"$\dfrac{{\Delta P_A}}{{\Delta P_B}}=\dfrac{{{q}^4}}{{{p}}}={latex_expr(ans)}$.")],
-            f"sympy: q^4/p = {ans}.")
+             ("Match", rf"$\text{{{gold}}}$ also has dimensions ${dim}$."),
+             ("Other options", " ".join(rf"$\text{{{w}}}$ has dimensions ${d}$." for w, d in zip(wrong, others)))],
+            f"dimension table: {dim}.") | {"dedup_key": tuple(sorted((target, gold)))}
 
 
 class P07Proportionality(BaseGenerator):
@@ -1155,7 +1165,8 @@ class P07Proportionality(BaseGenerator):
     }
 
     def make(self, rng: SeededRNG):
-        name = rng.choice(list(self.CASES)); way = rng.choice(["d", "i"])
+        # the capillary height is the cited family, so it is drawn most often
+        name = rng.choice(list(self.CASES)[:1] * 3 + list(self.CASES)[1:]); way = rng.choice(["d", "i"])
         formula, table, neither = self.CASES[name]
         gold = rng.choice(table[way])
         pool = table["i" if way == "d" else "d"] + neither
@@ -1173,35 +1184,15 @@ class P07Proportionality(BaseGenerator):
             f"exponent of {gold} in the formula.")
 
 
-class P07SplitTerminalVelocity(BaseGenerator):
-    """Tier 1 — PYQ-backed (JEE Main 2026 JEE-P07-0009: a drop broken into 64
-    droplets, ratio of terminal velocities 16)."""
-
-    unit_id = "P07"; subject_id = "PHYS"; template = "sft_split_terminal_velocity"
-    difficulty = "medium"; tags = ["droplet", "terminal-velocity"]
-
-    def make(self, rng: SeededRNG):
-        m = sp.Integer(rng.choice([2, 3, 5, 6])); w = sp.Integer(rng.choice([1, 2, 3, 4]))
-        v = w * m**2
-        return _p07_out(
-            rf"A spherical liquid drop falls through a gas with terminal velocity $v_1={v}\,\text{{cm/s}}$. It breaks into "
-            rf"$n={m**3}$ identical droplets, which fall through the same gas. Stokes' law holds for all of them. The terminal velocity "
-            r"of each droplet is (in cm/s)",
-            _p07_num(rng, [w, v / m, v / m**3, v * m**2, v]),
-            r"By Stokes' law the terminal velocity is proportional to the square of the radius.",
-            [("Droplet radius", rf"$r=\dfrac{{R}}{{{m}}}$ from conservation of volume."),
-             ("Terminal velocity", rf"$v_2=\dfrac{{{v}}}{{{m}^2}}={latex_expr(w)}\,\text{{cm/s}}$.")],
-            f"sympy: v1/m^2 = {w}.")
-
-
 class P07ShortTubeMeniscus(BaseGenerator):
     """Tier 2 — canonical in-scope gap (study pack section 3: capillary tube of
     insufficient length, meniscus radius R' = R h / l)."""
 
     unit_id = "P07"; subject_id = "PHYS"; template = "sft_short_tube_meniscus"
     difficulty = "hard"; tags = ["surface-tension", "capillary", "meniscus"]
-    POOL = [(r, h, l) for r in (100, 150, 200, 300) for h in (6, 8, 9, 10, 12, 15) for l in (4, 5, 6, 8)
-            if l < h and (r * h) % l == 0]
+    # r in micrometres, h in cm: 1200 <= r h <= 1500 means T = rho g r h/2 is 0.060 to 0.075 N/m, as for water
+    POOL = [(r, h, l) for r in (100, 120, 125, 140, 150, 160, 200, 240, 250, 300) for h in range(4, 16) for l in range(3, 13)
+            if l < h and (r * h) % l == 0 and 1200 <= r * h <= 1500]
 
     def make(self, rng: SeededRNG):
         r, h, l = (sp.Integer(x) for x in rng.choice(self.POOL))
@@ -1369,3 +1360,37 @@ class P07DropperMass(BaseGenerator):
             [("Surface-tension force", rf"$F=2\pi\cdot{r}\times10^{{-3}}\cdot{Ts}\,\text{{N}}$."),
              ("Mass", rf"$m=\dfrac Fg={latex_expr(ans)}\pi\times10^{{-6}}\,\text{{kg}}={latex_expr(ans)}\pi\,\text{{mg}}$.")],
             f"sympy: 2 pi r T/g = {ans} pi mg.")
+
+
+class P07CapillaryHeightRadius(BaseGenerator):
+    """Tier 1 — PYQ-backed (JELET 2026 Q70: the capillary height is inversely
+    proportional to the tube radius; study-pack P07-F03 and example P07-EX02:
+    h r is constant for one liquid and one tube material)."""
+
+    unit_id = "P07"; subject_id = "PHYS"; template = "sft_capillary_height_radius"
+    difficulty = "easy"; tags = ["surface-tension", "capillary", "ratio"]
+    # radii in micrometres, heights in cm; r h <= 1500 keeps T = rho g r h/2 at or below
+    # 0.075 N/m for a liquid as dense as water. The study-pack case (6 cm, half radius) is left out.
+    POOL = [(r1, C // r1, r2, C // r2) for C in (600, 800, 900, 1000, 1200, 1500)
+            for r1 in (100, 150, 200, 250, 300, 400, 500) for r2 in (100, 150, 200, 250, 300, 400, 500)
+            if r1 != r2 and C % r1 == 0 and C % r2 == 0 and (C // r1, 2 * r2) != (6, r1)]
+
+    def make(self, rng: SeededRNG):
+        r1, h1, r2, h2 = (sp.Integer(x) for x in rng.choice(self.POOL))
+        first = (rf"A liquid climbs to $h_1={h1}\,\text{{cm}}$ in a long glass capillary tube of bore radius $r_1={r1}\,\mu\text{{m}}$. ")
+        pair = tuple(sorted([(int(r1), int(h1)), (int(r2), int(h2))]))  # one tube pair is used only once
+        concept = r"For one liquid and one tube material $h=\dfrac{2T\cos\theta}{\rho gr}$, so $h_1r_1=h_2r_2$."
+        if rng.choice([True, False]):
+            return _p07_out(
+                first + rf"In a second tube of the same glass, of bore radius $r_2={r2}\,\mu\text{{m}}$, the same liquid climbs to (in cm)",
+                _p07_num(rng, [h2, h1 * r2 / r1, h1 * r1**2 / r2**2, h1]), concept,
+                [("Solve for the new height", r"$h_2=\dfrac{h_1r_1}{r_2}$."),
+                 ("Substitute", rf"$h_2=\dfrac{{{h1}\cdot{r1}}}{{{r2}}}={h2}\,\text{{cm}}$.")],
+                f"sympy: h1 r1/r2 = {h2} cm.") | {"dedup_key": pair}
+        return _p07_out(
+            first + rf"The same liquid climbs to $h_2={h2}\,\text{{cm}}$ in a second tube of the same glass. The bore radius of the "
+            r"second tube is (in $\mu\text{m}$)",
+            _p07_num(rng, [r2, r1 * h2 / h1, r1 * h1**2 / h2**2, r1]), concept,
+            [("Solve for the new radius", r"$r_2=\dfrac{h_1r_1}{h_2}$."),
+             ("Substitute", rf"$r_2=\dfrac{{{h1}\cdot{r1}}}{{{h2}}}={r2}\,\mu\text{{m}}$.")],
+            f"sympy: h1 r1/h2 = {r2} um.") | {"dedup_key": pair}

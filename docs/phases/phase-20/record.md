@@ -5287,4 +5287,64 @@ Tracker stays `GATES GREEN — Step 8 re-review pending`; P04 not DONE.
   - practice matrix: SKIPPED (no puppeteer-core in sandbox; acknowledged,
     same as P04–P06)
 - **Unit commit:** `b4b3576` (pushed). Milestone (a) mail ID `1a2a267003bf2e82`.
-- **Status:** awaiting independent Step 8 review. Not DONE.
+- **Status at that commit:** awaiting independent Step 8 review.
+
+##### P07 Step 8 Round 1 — CHANGES REQUIRED, and remediation (2026-12-23)
+
+- **Verdict:** independent review of `26a4ea1..222d419`: CHANGES REQUIRED,
+  0 blockers, 2 majors, 8 minors. Milestone (b) mail ID `1a2a2a3479b0293d`.
+- **This section supersedes the Step-6 counts above:** 49 templates (4 legacy
+  + 45 new: 37 Tier-1 + 8 Tier-2), 196 questions, maxTwelfths 2,352; unlimited
+  total 3,736; 791 templates overall; calibration capacity 18,972.
+
+  | # | Severity | Finding | Fix |
+  |--:|:--|:--|:--|
+  | 1 | MAJOR | Two templates teach P08 physics | `sft_series_capillary_pressure` (q181–q184) and `sft_split_terminal_velocity` (q189–q192) removed; IDs retired |
+  | 2 | MAJOR | h·r = constant had no template | `sft_capillary_height_radius` added (q225–q228); `sft_proportionality` now draws the capillary height most often |
+  | 3 | MINOR | SPECs ignored printed facts | density and contact angle are read from the stem; required-phrase checks (`_P07_STEM_FACTS`); tamper test on every shipped item |
+  | 4 | MINOR | `same_dimensions` could ask about a non-P07 quantity | the target is always a P07 quantity |
+  | 5 | MINOR | `short_tube_meniscus` data implied a tension unlike water | pool limited to T = 0.060–0.075 N/m |
+  | 6 | MINOR | "a large number of drops" was small | radius pairs now give at least 125 drops (512 or more in the shipped items) |
+  | 7 | MINOR | equal-cosine angle pair; key always the smallest option | (120°, 60°) removed; smaller distractors added in `split_work_symbolic` |
+  | 8 | MINOR | thin solution steps | fuller steps in `unit_forms`, `same_dimensions`, `capillary_relation_set`, `bubble_new_radius`, `utube_level_difference` |
+  | 9 | MINOR | `FORMULAS` called a first-principles guard | wording corrected: it is a second code path and cannot detect a wrong law shared by emitter, SPEC and test |
+  | 10 | uncertain | traces and similarity not checkable without the corpora | rechecked against the restored files, below |
+
+- **New exclusions (P08 scope; left for the P08 unit):** JELET 2026 Q49
+  (pressure drops across capillary tubes in series, Poiseuille flow) and
+  JEE-P07-0009 (terminal velocity of split droplets, Stokes' law). Both are
+  tagged P07 in the corpora, but docs/01 lists viscosity and flow under P08.
+- **PYQ accounting now:** 54 of the 56 JEE P07 items are cited in a template
+  docstring; JEE-P07-0009 is excluded above and JEE-P07-0025 is covered as
+  stated in the Step-6 text (accepted by the reviewer).
+- **JELET 2026 Q70 note:** the official key `ACD` counts the angle of contact as
+  an inverse factor. Strictly h ∝ cos θ, so `sft_proportionality` offers only
+  the cosine, never the angle.
+- **ID and seed stability:** the templates after the removed slots are pinned in
+  `PINNED_TEMPLATE_SLOTS["P07"]`. Against `222d419`: 8 IDs removed, 4 added,
+  25 items changed in templates touched by the fixes (q049–q052, q117,
+  q119–q120, q141–q144, q149–q152, q177–q180, q186–q187, q193–q196), 12 more
+  changed in solution text only (q073–q076, q157–q160, q173–q176); all others
+  identical apart from `qNumber`. The 16 legacy items match their SHA-256 pins.
+- **Traces and originality (finding 10):** all full JEE IDs cited in docstrings
+  resolve to the described item in the JEE JSON (SHA-256 `b678fadd…`); JELET
+  2026 Q49/Q69/Q70 and WBJEE-SOLVED-130 were read in their source files.
+  Highest `difflib` stem similarity of a new item to the 56 JEE P07 stems is
+  0.69 (q047 against JEE-P07-0031) after LaTeX markup is stripped. The 0.64 in
+  the Step-6 text came from an earlier script that was lost with the sandbox;
+  use 0.69.
+- **Known and left as is:** in 19 numeric templates the key always has the same
+  rank by size among its options (second-smallest or second-largest). It is
+  never fixed at the smallest or largest, and its letter position varies.
+- **Gate results on the fix tree:**
+  - verify_bank and render_check: 42 files, 3,736 questions, 0 failures each
+  - exact-four regression: 14/14; keys A 54, B 51, C 48, D 43; 196 distinct stems
+  - 2,000-seed sweep of all 45 new templates: 0 key mismatches, 0 float options,
+    0 sign defects; five templates redraw some seeds by design
+  - verify_corpus 400/400; verify_solutions_sympy 400/400
+  - tokens/links: 0 findings (629 files; three corpora present this time)
+  - bump_version: in sync
+  - calibration: regenerated; `--check` in sync (capacity 18,972)
+  - node tests: 271/271 pass, exit 0 (run alone, after calibration; includes `--check`)
+  - practice matrix: SKIPPED (no puppeteer-core in sandbox; acknowledged)
+- **Status:** awaiting independent delta re-review. Not DONE.

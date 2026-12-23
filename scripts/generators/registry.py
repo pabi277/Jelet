@@ -289,10 +289,10 @@ from .units.P07 import (
     P07CapillaryPercentChange, P07CapillaryLiquidB, P07CapillaryInclined, P07TensionFromCapillary,
     P07CapillaryTangentAngle, P07DepressionRiseRadiusRatio, P07CapillaryMassScaling, P07UTubeLevelDifference,
     P07ContactCosineRatio, P07CapillaryRelationSet, P07StatementPair, P07StatementSelect,
-    P07AssertionReason, P07UnitForms, P07SameDimensions, P07SeriesCapillaryPressure,
-    P07Proportionality, P07SplitTerminalVelocity, P07ShortTubeMeniscus, P07FilmSliderForce,
+    P07AssertionReason, P07UnitForms, P07SameDimensions,
+    P07Proportionality, P07ShortTubeMeniscus, P07FilmSliderForce,
     P07RingPullForce, P07FloatingNeedle, P07FilmAreaWork, P07PlatesFilmForce,
-    P07CapillaryInLift, P07DropperMass,
+    P07CapillaryInLift, P07DropperMass, P07CapillaryHeightRadius,
 )
 from .units.P08 import (
     P08Upthrust, P08Pressure, P08Hydraulic, P08BernoulliSpeed,
@@ -1090,9 +1090,7 @@ REGISTRY = [
     (P07AssertionReason, "sft_assertion_reason"),
     (P07UnitForms, "sft_unit_forms"),
     (P07SameDimensions, "sft_same_dimensions"),
-    (P07SeriesCapillaryPressure, "sft_series_capillary_pressure"),
     (P07Proportionality, "sft_proportionality"),
-    (P07SplitTerminalVelocity, "sft_split_terminal_velocity"),
     (P07ShortTubeMeniscus, "sft_short_tube_meniscus"),
     (P07FilmSliderForce, "sft_film_slider_force"),
     (P07RingPullForce, "sft_ring_pull_force"),
@@ -1101,6 +1099,7 @@ REGISTRY = [
     (P07PlatesFilmForce, "sft_plates_film_force"),
     (P07CapillaryInLift, "sft_capillary_in_lift"),
     (P07DropperMass, "sft_dropper_mass"),
+    (P07CapillaryHeightRadius, "sft_capillary_height_radius"),
     # P08 · Fluid Mechanics
     (P08Upthrust, "flu_upthrust"),
     (P08Pressure, "flu_pressure"),

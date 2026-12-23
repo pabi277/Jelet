@@ -9,10 +9,10 @@
   "unitIds": [
     "P07"
   ],
-  "questionCount": 200,
-  "maxTwelfths": 2400,
-  "recommendedMinutes": 400,
-  "authoringNote": "Procedurally generated, 100% originally authored, SymPy-verified (200 questions).",
+  "questionCount": 196,
+  "maxTwelfths": 2352,
+  "recommendedMinutes": 392,
+  "authoringNote": "Procedurally generated, 100% originally authored, SymPy-verified (196 questions).",
   "questions": [
     {
       "id": "unlim-P07-q001",
@@ -1169,17 +1169,17 @@
         },
         {
           "id": "B",
-          "latex": "$4$",
+          "latex": "$\\frac{3}{16}$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$15$",
+          "latex": "$6$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$6$",
+          "latex": "$\\frac{3}{2}$",
           "figure": null
         }
       ],
@@ -1217,12 +1217,12 @@
         },
         {
           "id": "B",
-          "latex": "$32$",
+          "latex": "$20$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$20$",
+          "latex": "$8$",
           "figure": null
         },
         {
@@ -1260,29 +1260,29 @@
       "options": [
         {
           "id": "A",
-          "latex": "$6$",
+          "latex": "$\\frac{5}{6}$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$10$",
+          "latex": "$5$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$35$",
+          "latex": "$\\frac{5}{36}$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$5$",
+          "latex": "$6$",
           "figure": null
         }
       ],
       "key": {
         "status": "active",
         "correct": [
-          "D"
+          "B"
         ],
         "keyTier": "sympy-verified-original",
         "sourceRef": "Unlimited generator sft_split_work_symbolic (seed=38200)"
@@ -1308,12 +1308,12 @@
       "options": [
         {
           "id": "A",
-          "latex": "$4$",
+          "latex": "$2$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$8$",
+          "latex": "$4$",
           "figure": null
         },
         {
@@ -1323,14 +1323,14 @@
         },
         {
           "id": "D",
-          "latex": "$2$",
+          "latex": "$\\frac{2}{3}$",
           "figure": null
         }
       ],
       "key": {
         "status": "active",
         "correct": [
-          "D"
+          "A"
         ],
         "keyTier": "sympy-verified-original",
         "sourceRef": "Unlimited generator sft_split_work_symbolic (seed=38301)"
@@ -4415,27 +4415,27 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "A large number of liquid drops, each of radius $r=2\\,\\text{mm}$, combine to form a drop of radius $R=4\\,\\text{mm}$. The surface tension is $T=0.06\\,\\text{N/m}$. The energy released per unit volume of the liquid is (in $\\text{J/m}^3$)",
+      "stemLatex": "A large number of liquid drops, each of radius $r=1\\,\\text{mm}$, combine to form a drop of radius $R=12\\,\\text{mm}$. The surface tension is $T=0.06\\,\\text{N/m}$. The energy released per unit volume of the liquid is (in $\\text{J/m}^3$)",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$30$",
+          "latex": "$110$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$90$",
+          "latex": "$180$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$45$",
+          "latex": "$165$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$135$",
+          "latex": "$195$",
           "figure": null
         }
       ],
@@ -4511,27 +4511,27 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "A large number of liquid drops, each of radius $r=2\\,\\text{mm}$, combine to form a drop of radius $R=4\\,\\text{mm}$. The surface tension is $T=0.04\\,\\text{N/m}$. The energy released per unit volume of the liquid is (in $\\text{J/m}^3$)",
+      "stemLatex": "A large number of liquid drops, each of radius $r=1\\,\\text{mm}$, combine to form a drop of radius $R=12\\,\\text{mm}$. The surface tension is $T=0.04\\,\\text{N/m}$. The energy released per unit volume of the liquid is (in $\\text{J/m}^3$)",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$30$",
+          "latex": "$110$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$90$",
+          "latex": "$130$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$20$",
+          "latex": "$\\frac{220}{3}$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$60$",
+          "latex": "$120$",
           "figure": null
         }
       ],
@@ -4559,17 +4559,17 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "A large number of liquid drops, each of radius $r=1\\,\\text{mm}$, combine to form a drop of radius $R=5\\,\\text{mm}$. The surface tension is $T=0.07\\,\\text{N/m}$. The energy released per unit volume of the liquid is (in $\\text{J/m}^3$)",
+      "stemLatex": "A large number of liquid drops, each of radius $r=1\\,\\text{mm}$, combine to form a drop of radius $R=8\\,\\text{mm}$. The surface tension is $T=0.07\\,\\text{N/m}$. The energy released per unit volume of the liquid is (in $\\text{J/m}^3$)",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$168$",
+          "latex": "$\\frac{735}{4}$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$252$",
+          "latex": "$\\frac{945}{4}$",
           "figure": null
         },
         {
@@ -4579,7 +4579,7 @@
         },
         {
           "id": "D",
-          "latex": "$112$",
+          "latex": "$\\frac{245}{2}$",
           "figure": null
         }
       ],
@@ -5559,34 +5559,34 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "The surface tension of a liquid $P$ is $a=9$ times that of a liquid $Q$, and its density is $b=10$ times that of $Q$. Their angles of contact with a tube material are $\\theta_P=120^\\circ$ and $\\theta_Q=60^\\circ$. $P$ is depressed by $h$ in a tube of radius $r_1$, while $Q$ rises by the same height $h$ in a tube of radius $r_2$ of that material. The ratio $\\dfrac{r_1}{r_2}$ is",
+      "stemLatex": "The surface tension of a liquid $P$ is $a=8$ times that of a liquid $Q$, and its density is $b=5$ times that of $Q$. Their angles of contact with a tube material are $\\theta_P=135^\\circ$ and $\\theta_Q=60^\\circ$. $P$ is depressed by $h$ in a tube of radius $r_1$, while $Q$ rises by the same height $h$ in a tube of radius $r_2$ of that material. The ratio $\\dfrac{r_1}{r_2}$ is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$\\frac{9}{5}$",
+          "latex": "$\\frac{8}{5}$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$90$",
+          "latex": "$\\frac{8 \\cdot \\sqrt{2}}{5}$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$\\frac{9}{10}$",
+          "latex": "$40$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$\\frac{10}{9}$",
+          "latex": "$\\frac{5 \\cdot \\sqrt{2}}{16}$",
           "figure": null
         }
       ],
       "key": {
         "status": "active",
         "correct": [
-          "C"
+          "B"
         ],
         "keyTier": "sympy-verified-original",
         "sourceRef": "Unlimited generator sft_depression_rise_radius_ratio (seed=61000)"
@@ -5607,27 +5607,27 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "The surface tension of a liquid $P$ is $a=9$ times that of a liquid $Q$, and its density is $b=10$ times that of $Q$. Their angles of contact with a tube material are $\\theta_P=120^\\circ$ and $\\theta_Q=0^\\circ$. $P$ is depressed by $h$ in a tube of radius $r_1$, while $Q$ rises by the same height $h$ in a tube of radius $r_2$ of that material. The ratio $\\dfrac{r_1}{r_2}$ is",
+      "stemLatex": "The surface tension of a liquid $P$ is $a=8$ times that of a liquid $Q$, and its density is $b=5$ times that of $Q$. Their angles of contact with a tube material are $\\theta_P=120^\\circ$ and $\\theta_Q=0^\\circ$. $P$ is depressed by $h$ in a tube of radius $r_1$, while $Q$ rises by the same height $h$ in a tube of radius $r_2$ of that material. The ratio $\\dfrac{r_1}{r_2}$ is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$\\frac{9}{10}$",
+          "latex": "$40$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$90$",
+          "latex": "$\\frac{8}{5}$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$\\frac{9}{20}$",
+          "latex": "$\\frac{4}{5}$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$\\frac{20}{9}$",
+          "latex": "$\\frac{5}{4}$",
           "figure": null
         }
       ],
@@ -5655,34 +5655,34 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "The surface tension of a liquid $P$ is $a=8$ times that of a liquid $Q$, and its density is $b=10$ times that of $Q$. Their angles of contact with a tube material are $\\theta_P=120^\\circ$ and $\\theta_Q=0^\\circ$. $P$ is depressed by $h$ in a tube of radius $r_1$, while $Q$ rises by the same height $h$ in a tube of radius $r_2$ of that material. The ratio $\\dfrac{r_1}{r_2}$ is",
+      "stemLatex": "The surface tension of a liquid $P$ is $a=6$ times that of a liquid $Q$, and its density is $b=5$ times that of $Q$. Their angles of contact with a tube material are $\\theta_P=135^\\circ$ and $\\theta_Q=60^\\circ$. $P$ is depressed by $h$ in a tube of radius $r_1$, while $Q$ rises by the same height $h$ in a tube of radius $r_2$ of that material. The ratio $\\dfrac{r_1}{r_2}$ is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$\\frac{4}{5}$",
+          "latex": "$30$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$80$",
+          "latex": "$\\frac{6 \\cdot \\sqrt{2}}{5}$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$\\frac{5}{2}$",
+          "latex": "$\\frac{6}{5}$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$\\frac{2}{5}$",
+          "latex": "$\\frac{5 \\cdot \\sqrt{2}}{12}$",
           "figure": null
         }
       ],
       "key": {
         "status": "active",
         "correct": [
-          "D"
+          "B"
         ],
         "keyTier": "sympy-verified-original",
         "sourceRef": "Unlimited generator sft_depression_rise_radius_ratio (seed=61200)"
@@ -5703,34 +5703,34 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "The surface tension of a liquid $P$ is $a=9$ times that of a liquid $Q$, and its density is $b=12$ times that of $Q$. Their angles of contact with a tube material are $\\theta_P=120^\\circ$ and $\\theta_Q=60^\\circ$. $P$ is depressed by $h$ in a tube of radius $r_1$, while $Q$ rises by the same height $h$ in a tube of radius $r_2$ of that material. The ratio $\\dfrac{r_1}{r_2}$ is",
+      "stemLatex": "The surface tension of a liquid $P$ is $a=8$ times that of a liquid $Q$, and its density is $b=12$ times that of $Q$. Their angles of contact with a tube material are $\\theta_P=120^\\circ$ and $\\theta_Q=0^\\circ$. $P$ is depressed by $h$ in a tube of radius $r_1$, while $Q$ rises by the same height $h$ in a tube of radius $r_2$ of that material. The ratio $\\dfrac{r_1}{r_2}$ is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$108$",
+          "latex": "$96$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$\\frac{3}{4}$",
+          "latex": "$3$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$\\frac{3}{2}$",
+          "latex": "$\\frac{1}{3}$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$\\frac{4}{3}$",
+          "latex": "$\\frac{2}{3}$",
           "figure": null
         }
       ],
       "key": {
         "status": "active",
         "correct": [
-          "B"
+          "C"
         ],
         "keyTier": "sympy-verified-original",
         "sourceRef": "Unlimited generator sft_depression_rise_radius_ratio (seed=61300)"
@@ -5943,7 +5943,7 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "Two narrow bores of diameters $d_1=5\\,\\text{mm}$ and $d_2=10\\,\\text{mm}$ are joined to form a U-tube open at both ends. It contains water of surface tension $T=0.05\\,\\text{N/m}$, density $1000\\,\\text{kg/m}^3$ and angle of contact $0^\\circ$. Taking $g=10\\,\\text{m/s}^2$, the difference of the water levels in the two limbs is (in mm)",
+      "stemLatex": "Two narrow bores of diameters $d_1=5\\,\\text{mm}$ and $d_2=10\\,\\text{mm}$ are joined to form a U-tube open at both ends. It contains a liquid of surface tension $T=0.05\\,\\text{N/m}$, density $1000\\,\\text{kg/m}^3$ and angle of contact $0^\\circ$. Taking $g=10\\,\\text{m/s}^2$, the difference of the liquid levels in the two limbs is (in mm)",
       "stemFigure": null,
       "options": [
         {
@@ -5990,7 +5990,7 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "Two narrow bores of diameters $d_1=1\\,\\text{mm}$ and $d_2=2\\,\\text{mm}$ are joined to form a U-tube open at both ends. It contains water of surface tension $T=0.07\\,\\text{N/m}$, density $1000\\,\\text{kg/m}^3$ and angle of contact $0^\\circ$. Taking $g=10\\,\\text{m/s}^2$, the difference of the water levels in the two limbs is (in mm)",
+      "stemLatex": "Two narrow bores of diameters $d_1=1\\,\\text{mm}$ and $d_2=2\\,\\text{mm}$ are joined to form a U-tube open at both ends. It contains a liquid of surface tension $T=0.07\\,\\text{N/m}$, density $1000\\,\\text{kg/m}^3$ and angle of contact $0^\\circ$. Taking $g=10\\,\\text{m/s}^2$, the difference of the liquid levels in the two limbs is (in mm)",
       "stemFigure": null,
       "options": [
         {
@@ -6037,7 +6037,7 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "Two narrow bores of diameters $d_1=3\\,\\text{mm}$ and $d_2=6\\,\\text{mm}$ are joined to form a U-tube open at both ends. It contains water of surface tension $T=0.06\\,\\text{N/m}$, density $1000\\,\\text{kg/m}^3$ and angle of contact $0^\\circ$. Taking $g=10\\,\\text{m/s}^2$, the difference of the water levels in the two limbs is (in mm)",
+      "stemLatex": "Two narrow bores of diameters $d_1=3\\,\\text{mm}$ and $d_2=6\\,\\text{mm}$ are joined to form a U-tube open at both ends. It contains a liquid of surface tension $T=0.06\\,\\text{N/m}$, density $1000\\,\\text{kg/m}^3$ and angle of contact $0^\\circ$. Taking $g=10\\,\\text{m/s}^2$, the difference of the liquid levels in the two limbs is (in mm)",
       "stemFigure": null,
       "options": [
         {
@@ -6084,7 +6084,7 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "Two narrow bores of diameters $d_1=2\\,\\text{mm}$ and $d_2=5\\,\\text{mm}$ are joined to form a U-tube open at both ends. It contains water of surface tension $T=0.075\\,\\text{N/m}$, density $1000\\,\\text{kg/m}^3$ and angle of contact $0^\\circ$. Taking $g=10\\,\\text{m/s}^2$, the difference of the water levels in the two limbs is (in mm)",
+      "stemLatex": "Two narrow bores of diameters $d_1=2\\,\\text{mm}$ and $d_2=5\\,\\text{mm}$ are joined to form a U-tube open at both ends. It contains a liquid of surface tension $T=0.075\\,\\text{N/m}$, density $1000\\,\\text{kg/m}^3$ and angle of contact $0^\\circ$. Taking $g=10\\,\\text{m/s}^2$, the difference of the liquid levels in the two limbs is (in mm)",
       "stemFigure": null,
       "options": [
         {
@@ -7279,34 +7279,34 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "The dimensions of $\\text{surface energy}$ are the same as those of",
+      "stemLatex": "The dimensions of $\\text{angle of contact}$ are the same as those of",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$\\text{impulse}$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$\\text{surface energy per unit area}$",
-          "figure": null
-        },
-        {
-          "id": "C",
           "latex": "$\\text{force}$",
           "figure": null
         },
         {
+          "id": "B",
+          "latex": "$\\text{relative density}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{coefficient of viscosity}$",
+          "figure": null
+        },
+        {
           "id": "D",
-          "latex": "$\\text{work}$",
+          "latex": "$\\text{force constant of a spring}$",
           "figure": null
         }
       ],
       "key": {
         "status": "active",
         "correct": [
-          "D"
+          "B"
         ],
         "keyTier": "sympy-verified-original",
         "sourceRef": "Unlimited generator sft_same_dimensions (seed=70000)"
@@ -7326,7 +7326,7 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "The dimensions of $\\text{strain}$ are the same as those of",
+      "stemLatex": "The dimensions of $\\text{surface energy}$ are the same as those of",
       "stemFigure": null,
       "options": [
         {
@@ -7336,17 +7336,17 @@
         },
         {
           "id": "B",
-          "latex": "$\\text{coefficient of viscosity}$",
-          "figure": null
-        },
-        {
-          "id": "C",
           "latex": "$\\text{force}$",
           "figure": null
         },
         {
+          "id": "C",
+          "latex": "$\\text{surface tension}$",
+          "figure": null
+        },
+        {
           "id": "D",
-          "latex": "$\\text{relative density}$",
+          "latex": "$\\text{work}$",
           "figure": null
         }
       ],
@@ -7373,12 +7373,12 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "The dimensions of $\\text{relative density}$ are the same as those of",
+      "stemLatex": "The dimensions of $\\text{surface tension}$ are the same as those of",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$\\text{strain}$",
+          "latex": "$\\text{momentum}$",
           "figure": null
         },
         {
@@ -7388,22 +7388,22 @@
         },
         {
           "id": "C",
-          "latex": "$\\text{weight}$",
+          "latex": "$\\text{coefficient of viscosity}$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$\\text{coefficient of viscosity}$",
+          "latex": "$\\text{surface energy}$",
           "figure": null
         }
       ],
       "key": {
         "status": "active",
         "correct": [
-          "A"
+          "B"
         ],
         "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator sft_same_dimensions (seed=70200)"
+        "sourceRef": "Unlimited generator sft_same_dimensions (seed=70201)"
       },
       "difficulty": "easy",
       "tags": [
@@ -7420,12 +7420,12 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "The dimensions of $\\text{surface energy per unit area}$ are the same as those of",
+      "stemLatex": "The dimensions of $\\text{excess pressure}$ are the same as those of",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$\\text{force}$",
+          "latex": "$\\text{angle of contact}$",
           "figure": null
         },
         {
@@ -7435,22 +7435,22 @@
         },
         {
           "id": "C",
-          "latex": "$\\text{torque}$",
+          "latex": "$\\text{work}$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$\\text{force constant of a spring}$",
+          "latex": "$\\text{weight}$",
           "figure": null
         }
       ],
       "key": {
         "status": "active",
         "correct": [
-          "D"
+          "B"
         ],
         "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator sft_same_dimensions (seed=70300)"
+        "sourceRef": "Unlimited generator sft_same_dimensions (seed=70302)"
       },
       "difficulty": "easy",
       "tags": [
@@ -7459,200 +7459,8 @@
       ]
     },
     {
-      "id": "unlim-P07-q181",
-      "qNumber": 157,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P07",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "Capillary tubes $A$ and $B$ are joined end to end and carry the same streamline flow of a viscous liquid. Tube $B$ is $p=5$ times as long as $A$, and its bore radius is $q=3$ times that of $A$. If the pressure drops across the tubes are $\\Delta P_A$ and $\\Delta P_B$, then $\\dfrac{\\Delta P_A}{\\Delta P_B}$ equals",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$\\frac{81}{5}$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$81$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$\\frac{9}{5}$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$\\frac{5}{81}$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "A"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator sft_series_capillary_pressure (seed=71000)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "capillary",
-        "poiseuille",
-        "ratio"
-      ]
-    },
-    {
-      "id": "unlim-P07-q182",
-      "qNumber": 158,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P07",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "Capillary tubes $A$ and $B$ are joined end to end and carry the same streamline flow of a viscous liquid. Tube $B$ is $p=6$ times as long as $A$, and its bore radius is $q=3$ times that of $A$. If the pressure drops across the tubes are $\\Delta P_A$ and $\\Delta P_B$, then $\\dfrac{\\Delta P_A}{\\Delta P_B}$ equals",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$\\frac{3}{2}$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$\\frac{2}{27}$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$81$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$\\frac{27}{2}$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "D"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator sft_series_capillary_pressure (seed=71100)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "capillary",
-        "poiseuille",
-        "ratio"
-      ]
-    },
-    {
-      "id": "unlim-P07-q183",
-      "qNumber": 159,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P07",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "Capillary tubes $A$ and $B$ are joined end to end and carry the same streamline flow of a viscous liquid. Tube $B$ is $p=3$ times as long as $A$, and its bore radius is $q=2$ times that of $A$. If the pressure drops across the tubes are $\\Delta P_A$ and $\\Delta P_B$, then $\\dfrac{\\Delta P_A}{\\Delta P_B}$ equals",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$\\frac{4}{3}$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$\\frac{3}{16}$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$\\frac{16}{3}$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$16$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "C"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator sft_series_capillary_pressure (seed=71200)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "capillary",
-        "poiseuille",
-        "ratio"
-      ]
-    },
-    {
-      "id": "unlim-P07-q184",
-      "qNumber": 160,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P07",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "Capillary tubes $A$ and $B$ are joined end to end and carry the same streamline flow of a viscous liquid. Tube $B$ is $p=4$ times as long as $A$, and its bore radius is $q=2$ times that of $A$. If the pressure drops across the tubes are $\\Delta P_A$ and $\\Delta P_B$, then $\\dfrac{\\Delta P_A}{\\Delta P_B}$ equals",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$1$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$16$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$4$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$\\frac{1}{4}$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "C"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator sft_series_capillary_pressure (seed=71301)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "capillary",
-        "poiseuille",
-        "ratio"
-      ]
-    },
-    {
       "id": "unlim-P07-q185",
-      "qNumber": 161,
+      "qNumber": 157,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P07",
@@ -7700,14 +7508,14 @@
     },
     {
       "id": "unlim-P07-q186",
-      "qNumber": 162,
+      "qNumber": 158,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P07",
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "With all other quantities kept constant, the $\\text{mass of the liquid raised in a capillary tube}$ is directly proportional to the",
+      "stemLatex": "With all other quantities kept constant, the $\\text{height of a liquid column raised in a capillary tube}$ is directly proportional to the",
       "stemFigure": null,
       "options": [
         {
@@ -7722,12 +7530,12 @@
         },
         {
           "id": "C",
-          "latex": "$\\text{acceleration due to gravity}$",
+          "latex": "$\\text{radius of the tube}$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$\\text{atmospheric pressure}$",
+          "latex": "$\\text{acceleration due to gravity}$",
           "figure": null
         }
       ],
@@ -7748,34 +7556,34 @@
     },
     {
       "id": "unlim-P07-q187",
-      "qNumber": 163,
+      "qNumber": 159,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P07",
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "With all other quantities kept constant, the $\\text{excess pressure inside a soap bubble}$ is directly proportional to the",
+      "stemLatex": "With all other quantities kept constant, the $\\text{height of a liquid column raised in a capillary tube}$ is inversely proportional to the",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$\\text{surface tension}$",
+          "latex": "$\\text{radius of the tube}$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$\\text{atmospheric pressure}$",
+          "latex": "$\\text{cosine of the angle of contact}$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$\\text{density of the solution}$",
+          "latex": "$\\text{surface tension}$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$\\text{radius of the bubble}$",
+          "latex": "$\\text{atmospheric pressure}$",
           "figure": null
         }
       ],
@@ -7796,7 +7604,7 @@
     },
     {
       "id": "unlim-P07-q188",
-      "qNumber": 164,
+      "qNumber": 160,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P07",
@@ -7843,223 +7651,35 @@
       ]
     },
     {
-      "id": "unlim-P07-q189",
-      "qNumber": 165,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P07",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A spherical liquid drop falls through a gas with terminal velocity $v_1=25\\,\\text{cm/s}$. It breaks into $n=125$ identical droplets, which fall through the same gas. Stokes' law holds for all of them. The terminal velocity of each droplet is (in cm/s)",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$625$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$1$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$5$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$\\frac{1}{5}$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "B"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator sft_split_terminal_velocity (seed=73000)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "droplet",
-        "terminal-velocity"
-      ]
-    },
-    {
-      "id": "unlim-P07-q190",
-      "qNumber": 166,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P07",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A spherical liquid drop falls through a gas with terminal velocity $v_1=108\\,\\text{cm/s}$. It breaks into $n=216$ identical droplets, which fall through the same gas. Stokes' law holds for all of them. The terminal velocity of each droplet is (in cm/s)",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$18$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$3$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$\\frac{1}{2}$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$3888$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "B"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator sft_split_terminal_velocity (seed=73101)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "droplet",
-        "terminal-velocity"
-      ]
-    },
-    {
-      "id": "unlim-P07-q191",
-      "qNumber": 167,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P07",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A spherical liquid drop falls through a gas with terminal velocity $v_1=144\\,\\text{cm/s}$. It breaks into $n=216$ identical droplets, which fall through the same gas. Stokes' law holds for all of them. The terminal velocity of each droplet is (in cm/s)",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$5184$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$\\frac{2}{3}$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$4$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$24$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "C"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator sft_split_terminal_velocity (seed=73200)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "droplet",
-        "terminal-velocity"
-      ]
-    },
-    {
-      "id": "unlim-P07-q192",
-      "qNumber": 168,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P07",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A spherical liquid drop falls through a gas with terminal velocity $v_1=12\\,\\text{cm/s}$. It breaks into $n=8$ identical droplets, which fall through the same gas. Stokes' law holds for all of them. The terminal velocity of each droplet is (in cm/s)",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$\\frac{3}{2}$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$3$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$6$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$48$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "B"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator sft_split_terminal_velocity (seed=73301)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "droplet",
-        "terminal-velocity"
-      ]
-    },
-    {
       "id": "unlim-P07-q193",
-      "qNumber": 169,
+      "qNumber": 161,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P07",
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "Water with zero angle of contact would rise to $h=15\\,\\text{cm}$ in a long capillary tube of radius $r=100\\,\\mu\\text{m}$. The tube is lowered until only $\\ell=6\\,\\text{cm}$ of it is above the water surface. The radius of curvature of the meniscus at the top of the tube is (in $\\mu\\text{m}$)",
+      "stemLatex": "Water with zero angle of contact would rise to $h=6\\,\\text{cm}$ in a long capillary tube of radius $r=240\\,\\mu\\text{m}$. The tube is lowered until only $\\ell=5\\,\\text{cm}$ of it is above the water surface. The radius of curvature of the meniscus at the top of the tube is (in $\\mu\\text{m}$)",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$100$",
+          "latex": "$200$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$250$",
+          "latex": "$288$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$40$",
+          "latex": "$576$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$500$",
+          "latex": "$240$",
           "figure": null
         }
       ],
@@ -8080,34 +7700,34 @@
     },
     {
       "id": "unlim-P07-q194",
-      "qNumber": 170,
+      "qNumber": 162,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P07",
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "Water with zero angle of contact would rise to $h=12\\,\\text{cm}$ in a long capillary tube of radius $r=300\\,\\mu\\text{m}$. The tube is lowered until only $\\ell=6\\,\\text{cm}$ of it is above the water surface. The radius of curvature of the meniscus at the top of the tube is (in $\\mu\\text{m}$)",
+      "stemLatex": "Water with zero angle of contact would rise to $h=8\\,\\text{cm}$ in a long capillary tube of radius $r=160\\,\\mu\\text{m}$. The tube is lowered until only $\\ell=5\\,\\text{cm}$ of it is above the water surface. The radius of curvature of the meniscus at the top of the tube is (in $\\mu\\text{m}$)",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$600$",
+          "latex": "$256$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$300$",
+          "latex": "$160$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$1200$",
+          "latex": "$512$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$150$",
+          "latex": "$100$",
           "figure": null
         }
       ],
@@ -8128,34 +7748,34 @@
     },
     {
       "id": "unlim-P07-q195",
-      "qNumber": 171,
+      "qNumber": 163,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P07",
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "Water with zero angle of contact would rise to $h=15\\,\\text{cm}$ in a long capillary tube of radius $r=300\\,\\mu\\text{m}$. The tube is lowered until only $\\ell=4\\,\\text{cm}$ of it is above the water surface. The radius of curvature of the meniscus at the top of the tube is (in $\\mu\\text{m}$)",
+      "stemLatex": "Water with zero angle of contact would rise to $h=6\\,\\text{cm}$ in a long capillary tube of radius $r=200\\,\\mu\\text{m}$. The tube is lowered until only $\\ell=3\\,\\text{cm}$ of it is above the water surface. The radius of curvature of the meniscus at the top of the tube is (in $\\mu\\text{m}$)",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$300$",
+          "latex": "$200$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$1125$",
+          "latex": "$400$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$2250$",
+          "latex": "$800$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$80$",
+          "latex": "$100$",
           "figure": null
         }
       ],
@@ -8176,34 +7796,34 @@
     },
     {
       "id": "unlim-P07-q196",
-      "qNumber": 172,
+      "qNumber": 164,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P07",
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "Water with zero angle of contact would rise to $h=10\\,\\text{cm}$ in a long capillary tube of radius $r=150\\,\\mu\\text{m}$. The tube is lowered until only $\\ell=5\\,\\text{cm}$ of it is above the water surface. The radius of curvature of the meniscus at the top of the tube is (in $\\mu\\text{m}$)",
+      "stemLatex": "Water with zero angle of contact would rise to $h=11\\,\\text{cm}$ in a long capillary tube of radius $r=120\\,\\mu\\text{m}$. The tube is lowered until only $\\ell=3\\,\\text{cm}$ of it is above the water surface. The radius of curvature of the meniscus at the top of the tube is (in $\\mu\\text{m}$)",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$600$",
+          "latex": "$880$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$75$",
+          "latex": "$\\frac{360}{11}$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$300$",
+          "latex": "$440$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$150$",
+          "latex": "$120$",
           "figure": null
         }
       ],
@@ -8224,7 +7844,7 @@
     },
     {
       "id": "unlim-P07-q197",
-      "qNumber": 173,
+      "qNumber": 165,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P07",
@@ -8272,7 +7892,7 @@
     },
     {
       "id": "unlim-P07-q198",
-      "qNumber": 174,
+      "qNumber": 166,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P07",
@@ -8320,7 +7940,7 @@
     },
     {
       "id": "unlim-P07-q199",
-      "qNumber": 175,
+      "qNumber": 167,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P07",
@@ -8368,7 +7988,7 @@
     },
     {
       "id": "unlim-P07-q200",
-      "qNumber": 176,
+      "qNumber": 168,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P07",
@@ -8416,7 +8036,7 @@
     },
     {
       "id": "unlim-P07-q201",
-      "qNumber": 177,
+      "qNumber": 169,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P07",
@@ -8463,7 +8083,7 @@
     },
     {
       "id": "unlim-P07-q202",
-      "qNumber": 178,
+      "qNumber": 170,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P07",
@@ -8510,7 +8130,7 @@
     },
     {
       "id": "unlim-P07-q203",
-      "qNumber": 179,
+      "qNumber": 171,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P07",
@@ -8557,7 +8177,7 @@
     },
     {
       "id": "unlim-P07-q204",
-      "qNumber": 180,
+      "qNumber": 172,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P07",
@@ -8604,7 +8224,7 @@
     },
     {
       "id": "unlim-P07-q205",
-      "qNumber": 181,
+      "qNumber": 173,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P07",
@@ -8652,7 +8272,7 @@
     },
     {
       "id": "unlim-P07-q206",
-      "qNumber": 182,
+      "qNumber": 174,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P07",
@@ -8700,7 +8320,7 @@
     },
     {
       "id": "unlim-P07-q207",
-      "qNumber": 183,
+      "qNumber": 175,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P07",
@@ -8748,7 +8368,7 @@
     },
     {
       "id": "unlim-P07-q208",
-      "qNumber": 184,
+      "qNumber": 176,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P07",
@@ -8796,7 +8416,7 @@
     },
     {
       "id": "unlim-P07-q209",
-      "qNumber": 185,
+      "qNumber": 177,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P07",
@@ -8844,7 +8464,7 @@
     },
     {
       "id": "unlim-P07-q210",
-      "qNumber": 186,
+      "qNumber": 178,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P07",
@@ -8892,7 +8512,7 @@
     },
     {
       "id": "unlim-P07-q211",
-      "qNumber": 187,
+      "qNumber": 179,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P07",
@@ -8940,7 +8560,7 @@
     },
     {
       "id": "unlim-P07-q212",
-      "qNumber": 188,
+      "qNumber": 180,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P07",
@@ -8988,7 +8608,7 @@
     },
     {
       "id": "unlim-P07-q213",
-      "qNumber": 189,
+      "qNumber": 181,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P07",
@@ -9036,7 +8656,7 @@
     },
     {
       "id": "unlim-P07-q214",
-      "qNumber": 190,
+      "qNumber": 182,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P07",
@@ -9084,7 +8704,7 @@
     },
     {
       "id": "unlim-P07-q215",
-      "qNumber": 191,
+      "qNumber": 183,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P07",
@@ -9132,7 +8752,7 @@
     },
     {
       "id": "unlim-P07-q216",
-      "qNumber": 192,
+      "qNumber": 184,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P07",
@@ -9180,7 +8800,7 @@
     },
     {
       "id": "unlim-P07-q217",
-      "qNumber": 193,
+      "qNumber": 185,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P07",
@@ -9228,7 +8848,7 @@
     },
     {
       "id": "unlim-P07-q218",
-      "qNumber": 194,
+      "qNumber": 186,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P07",
@@ -9276,7 +8896,7 @@
     },
     {
       "id": "unlim-P07-q219",
-      "qNumber": 195,
+      "qNumber": 187,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P07",
@@ -9324,7 +8944,7 @@
     },
     {
       "id": "unlim-P07-q220",
-      "qNumber": 196,
+      "qNumber": 188,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P07",
@@ -9372,7 +8992,7 @@
     },
     {
       "id": "unlim-P07-q221",
-      "qNumber": 197,
+      "qNumber": 189,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P07",
@@ -9420,7 +9040,7 @@
     },
     {
       "id": "unlim-P07-q222",
-      "qNumber": 198,
+      "qNumber": 190,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P07",
@@ -9468,7 +9088,7 @@
     },
     {
       "id": "unlim-P07-q223",
-      "qNumber": 199,
+      "qNumber": 191,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P07",
@@ -9516,7 +9136,7 @@
     },
     {
       "id": "unlim-P07-q224",
-      "qNumber": 200,
+      "qNumber": 192,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P07",
@@ -9560,6 +9180,198 @@
         "surface-tension",
         "droplet",
         "force"
+      ]
+    },
+    {
+      "id": "unlim-P07-q225",
+      "qNumber": 193,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A liquid climbs to $h_1=6\\,\\text{cm}$ in a long glass capillary tube of bore radius $r_1=250\\,\\mu\\text{m}$. In a second tube of the same glass, of bore radius $r_2=150\\,\\mu\\text{m}$, the same liquid climbs to (in cm)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{18}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{50}{3}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$6$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator sft_capillary_height_radius (seed=82000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "surface-tension",
+        "capillary",
+        "ratio"
+      ]
+    },
+    {
+      "id": "unlim-P07-q226",
+      "qNumber": 194,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A liquid climbs to $h_1=10\\,\\text{cm}$ in a long glass capillary tube of bore radius $r_1=100\\,\\mu\\text{m}$. The same liquid climbs to $h_2=4\\,\\text{cm}$ in a second tube of the same glass. The bore radius of the second tube is (in $\\mu\\text{m}$)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$100$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$40$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$625$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$250$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator sft_capillary_height_radius (seed=82100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "surface-tension",
+        "capillary",
+        "ratio"
+      ]
+    },
+    {
+      "id": "unlim-P07-q227",
+      "qNumber": 195,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A liquid climbs to $h_1=10\\,\\text{cm}$ in a long glass capillary tube of bore radius $r_1=150\\,\\mu\\text{m}$. The same liquid climbs to $h_2=5\\,\\text{cm}$ in a second tube of the same glass. The bore radius of the second tube is (in $\\mu\\text{m}$)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$300$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$150$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$75$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$600$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator sft_capillary_height_radius (seed=82201)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "surface-tension",
+        "capillary",
+        "ratio"
+      ]
+    },
+    {
+      "id": "unlim-P07-q228",
+      "qNumber": 196,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A liquid climbs to $h_1=12\\,\\text{cm}$ in a long glass capillary tube of bore radius $r_1=100\\,\\mu\\text{m}$. In a second tube of the same glass, of bore radius $r_2=200\\,\\mu\\text{m}$, the same liquid climbs to (in cm)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$12$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$24$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$3$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator sft_capillary_height_radius (seed=82300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "surface-tension",
+        "capillary",
+        "ratio"
       ]
     }
   ]

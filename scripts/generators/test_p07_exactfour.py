@@ -2,12 +2,14 @@
 
 Run: python scripts/generators/test_p07_exactfour.py
 
-The 4 legacy templates and 46 new Surface Tension templates each emit
-exactly four questions (50 * 4 = 200). The first four legacy draws retain
+The 4 legacy templates and 45 new Surface Tension templates each emit
+exactly four questions (49 * 4 = 196). The first four legacy draws retain
 their shipped IDs and payloads; retired legacy slots are never reused.
 Every new answer is re-derived from its own printed stem through the SPEC,
-and a second guard re-derives every numeric key here from explicit SI
-formulas, independently of both the emitter and the SPEC.
+and a second code path re-derives every numeric key here from explicit SI
+formulas. That guard catches a slip made in one place; it cannot detect a
+wrong law shared by all three, so the source-paper anchors and the reviewer's
+physics check remain necessary.
 """
 from collections import Counter
 import hashlib
@@ -65,10 +67,19 @@ LATEX_COMMANDS = ("\\dfrac", "\\frac", "\\left", "\\right", "\\sqrt", "\\text",
                   "\\ln", "\\rho", "\\sigma", "\\nu", "\\varepsilon", "\\pi")
 
 
+# q181-q184 and q189-q192 held two P08-scope templates removed after Step-8 Round 1.
+RETIRED_SLOTS = {181, 182, 183, 184, 189, 190, 191, 192}
+
+
 def _read(pat: str, stem: str):
     """One printed number of the stem, integer / decimal / \\frac, exactly."""
     m = re.search(pat + r"(\\frac\{(\d+)\}\{(\d+)\}|[\d.]+)", stem)
     return sp.Rational(int(m.group(2)), int(m.group(3))) if m.group(2) else sp.Rational(m.group(1).rstrip("."))
+
+
+def _cosine(stem: str):
+    """Cosine of the contact angle printed in degrees."""
+    return sp.cos(_read(r"(?:angle of contact|contact angle)(?: is)?(?: close to)? \$", stem) * sp.pi / 180)
 
 
 # Closed forms in SI units; v(prefix) reads the number printed after a prefix.
@@ -101,23 +112,22 @@ FORMULAS = {
         w * (1 if d == "increases" else -1) * int(n)
         for w, (d, n) in zip((1, -1, -1), re.findall(r"(increases|decreases) by \$(\d)", s))),
     "sft_capillary_liquid_b": lambda v, s: v(r"h_A=") * v(r"tension \$") / v(r"density \$"),
-    "sft_capillary_inclined": lambda v, s: 2 * v(_T) / (1000 * v(_G) * v(_R) * _MM) / _CM / v(r"cos\\alpha="),
-    "sft_tension_from_capillary": lambda v, s: v(_H) * _CM * v(_RHO) * v(_G) * v(_R) * _MM / 2 / _MM,
-    "sft_capillary_tangent_angle": lambda v, s: 2 * v(_T) * sp.cos(v(r"varphi=") / 2 * _DEG) / (1000 * v(_G) * v(_R) * _MM) / _CM,
+    "sft_capillary_inclined": lambda v, s: 2 * v(_T) * _cosine(s) / (v(r"density \$") * v(_G) * v(_R) * _MM) / _CM / v(r"cos\\alpha="),
+    "sft_tension_from_capillary": lambda v, s: v(_H) * _CM * v(_RHO) * v(_G) * v(_R) * _MM / 2 / _cosine(s) / _MM,
+    "sft_capillary_tangent_angle": lambda v, s: 2 * v(_T) * sp.cos(v(r"varphi=") / 2 * _DEG) / (v(r"density \$") * v(_G) * v(_R) * _MM) / _CM,
     "sft_depression_rise_radius_ratio": lambda v, s: v(r"\$a=") / v(r"\$b=")
     * -sp.cos(v(r"theta_P=") * _DEG) / sp.cos(v(r"theta_Q=") * _DEG),
     "sft_capillary_mass_scaling": lambda v, s: v(r"M=") * v(r"with \$k="),
-    "sft_utube_level_difference": lambda v, s: 4 * v(_T) / (1000 * v(_G)) * (1 / (v(r"d_1=") * _MM) - 1 / (v(r"d_2=") * _MM)) / _MM,
-    "sft_series_capillary_pressure": lambda v, s: v(r"q=")**4 / v(r"p="),
-    "sft_split_terminal_velocity": lambda v, s: v(r"v_1=") / sp.cbrt(v(_N))**2,
+    "sft_utube_level_difference": lambda v, s: 4 * v(_T) * _cosine(s) / (v(r"density \$") * v(_G)) * (1 / (v(r"d_1=") * _MM) - 1 / (v(r"d_2=") * _MM)) / _MM,
     "sft_short_tube_meniscus": lambda v, s: v(_R) * v(_H) / v(r"ell="),
     "sft_film_slider_force": lambda v, s: 2 * v(_T) * v(r"L=") * _CM / _MM,
     "sft_ring_pull_force": lambda v, s: 4 * v(_R) * _CM * v(_T) / _MM,
     "sft_floating_needle": lambda v, s: 2 * v(_T) * v(r"L=") * _CM / v(_G) * 10**6,
     "sft_film_area_work": lambda v, s: 2 * v(_T) * (lambda a, b, c, d: c * d - a * b)(
         *(int(x) * _CM for x in re.findall(r"(\d+)\\,\\text\{cm\}", s))) * 10**6,
-    "sft_plates_film_force": lambda v, s: 2 * v(r"A=") * _CM**2 * v(_T) / (v(r"\$d=") * _MM),
+    "sft_plates_film_force": lambda v, s: 2 * v(r"A=") * _CM**2 * v(_T) * _cosine(s) / (v(r"\$d=") * _MM),
     "sft_capillary_in_lift": lambda v, s: v(_H) * v(_G) / (v(_G) + (1 if "upward" in s else -1) * v(r"a=")),
+    "sft_capillary_height_radius": lambda v, s: v(r"h_1=") * v(r"r_1=") / v(r"\$[hr]_2="),
     "sft_dropper_mass": lambda v, s: 2 * v(_R) * _MM * v(_T) / v(_G) * 10**6,
 }
 
@@ -166,22 +176,22 @@ class P07ExactFourRegression(unittest.TestCase):
         self.assertEqual(LEGACY_ID_SLOTS.get("P07"), set(LEGACY_P07))
         entries = unit_classes("P07")
         self.assertEqual([tpl for _, tpl in entries[:4]], LEGACY_P07)
-        self.assertEqual(len(entries), 50)
-        self.assertEqual(len({tpl for _, tpl in entries}), 50)
+        self.assertEqual(len(entries), 49)
+        self.assertEqual(len({tpl for _, tpl in entries}), 49)
         counts = Counter(_tpl_of(q) for q in self.bank["questions"])
-        self.assertEqual(len(counts), 50)
+        self.assertEqual(len(counts), 49)
         self.assertEqual(set(counts.values()), {4}, dict(counts))
         self.assertEqual(dict(counts), {tpl: 4 for _, tpl in entries})
         ids = [q["id"] for q in self.bank["questions"]]
         retained = [f"unlim-P07-q{i:03d}"
                     for i in (1, 2, 3, 4, 11, 12, 13, 14, 21, 22, 23, 24, 31, 32, 33, 34)]
-        expected_ids = retained + [f"unlim-P07-q{i:03d}" for i in range(41, 225)]
+        expected_ids = retained + [f"unlim-P07-q{i:03d}" for i in range(41, 229) if i not in RETIRED_SLOTS]
         self.assertEqual(ids, expected_ids)
         self.assertEqual([q["qNumber"] for q in self.bank["questions"]],
-                         list(range(1, 201)))
+                         list(range(1, 197)))
         self.assertFalse(set(ids) & REMOVED_LEGACY_IDS)
-        self.assertEqual(self.bank["questionCount"], 200)
-        self.assertEqual(self.bank["maxTwelfths"], 2400)
+        self.assertEqual(self.bank["questionCount"], 196)
+        self.assertEqual(self.bank["maxTwelfths"], 2352)
         self.assertEqual(set(self.sols), set(ids))
 
     def test_retained_legacy_draws_byte_identical_and_seed_traces(self):
@@ -211,10 +221,9 @@ class P07ExactFourRegression(unittest.TestCase):
             self.assertEqual(_derive(q, tpl), q["key"]["correct"], q["id"])
 
     def test_numeric_keys_match_explicit_formulas(self):
-        """First-principles guard: expected values come from the closed-form
-        laws written out in FORMULAS on the printed numbers (SI units), not
-        from the emitter or the SPEC, so a shared algebra slip in those two
-        cannot pass by self-consistency."""
+        """Second code path: expected values come from the closed forms written
+        out in FORMULAS on the printed numbers (SI units). It catches an algebra
+        slip in the emitter or the SPEC, not a wrong law shared by all three."""
         seen = set()
         for q in self.bank["questions"][16:]:
             tpl, stem = _tpl_of(q), q["stemLatex"]
@@ -235,7 +244,6 @@ class P07ExactFourRegression(unittest.TestCase):
         g = I(10)
         cases = [
             ("sft_coalesce_energy_ratio", {"n": I(8), "fi": 1}, F(1, 2)),                 # JELET 2024 q069
-            ("sft_series_capillary_pressure", {"p": I(2), "q": I(2)}, I(8)),              # JELET 2026 Q49
             ("sft_split_work_symbolic", {"n": I(27), "dia": 0}, I(8)),                    # JEE 2024
             ("sft_split_work_two_ways", {"n1": I(27), "W1": I(10), "n2": I(64)}, I(15)),  # JEE 2025
             ("sft_coalesce_released_symbolic", {"n": I(8)}, I(16)),                       # JEE 2026
@@ -254,9 +262,9 @@ class P07ExactFourRegression(unittest.TestCase):
             ("sft_capillary_percent_change", {"t": I(-1), "r": I(-1), "d": I(-1)}, I(1)),  # JEE 2026
             ("sft_capillary_liquid_b", {"h": I(5), "p": I(2), "q": I(2)}, I(5)),          # JEE 2023
             ("sft_capillary_mass_scaling", {"M": I(1), "k": I(2)}, I(2)),                 # JEE 2019
+            ("sft_capillary_height_radius", {"h": I(6), "r": I(2), "x": I(1)}, I(12)),    # P07-EX02
             ("sft_utube_level_difference",
-             {"d1": I(5), "d2": I(8), "T": F(73, 1000), "g": g}, F(219, 100)),            # JEE 2021
-            ("sft_split_terminal_velocity", {"v": I(16), "n": I(64)}, I(1)),              # JEE 2026
+             {"d1": I(5), "d2": I(8), "T": F(73, 1000), "rho": I(1000), "th": I(0), "g": g}, F(219, 100)),            # JEE 2021
         ]
         for tpl, params, expected in cases:
             self.assertEqual(sp.simplify(SPECS[tpl]["compute"](params) - expected), 0, tpl)
@@ -357,7 +365,7 @@ class P07ExactFourRegression(unittest.TestCase):
                 t2 += 1
             else:
                 self.fail(f"{tpl} missing tier tag")
-        self.assertEqual((t1, t2), (38, 8))
+        self.assertEqual((t1, t2), (37, 8))
 
     def test_verify_bank_rejects_tampered_stems(self):
         first = {}
@@ -377,6 +385,57 @@ class P07ExactFourRegression(unittest.TestCase):
                  first["sft_vacuum_bubbles_merge"].replace("vacuum", "air"))
         rejected("sft_statement_pair",
                  first["sft_statement_pair"].replace("Statement II:", ""))
+
+
+    def test_specs_read_the_facts_that_select_the_law(self):
+        """Step-8 Round 1 finding: changing a printed fact must break the key
+        of EVERY shipped item of the template (rejected stem or other value)."""
+        soap = ("soap bubble", "liquid drop")
+        angle0 = ("$0^\\circ$", "$60^\\circ$")
+        density = ("density $1000", "density $500")
+        edits = [
+            ("sft_bubble_expansion_work", *soap), ("sft_bubble_new_radius", *soap),
+            ("sft_common_surface_radius", "Two bubbles blown from one soap solution", "Two liquid drops"),
+            ("sft_excess_pressure_volume_ratio", *soap), ("sft_absolute_pressure_volume_ratio", *soap),
+            ("sft_vacuum_bubbles_merge", *soap), ("sft_concentric_bubble_radius", *soap),
+            ("sft_column_balances_bubble", *soap), ("sft_column_balances_bubble", "diameter", "radius"),
+            ("sft_submerged_bubble_pressure", "air bubble", "soap bubble"),
+            ("sft_submerged_bubble_tension", "air bubble", "soap bubble"),
+            ("sft_drop_tension_from_excess", "liquid drop", "soap bubble"),
+            ("sft_half_immersed_drop", "half immersed", "fully immersed"),
+            ("sft_utube_level_difference", "diameters", "radii"),
+            ("sft_utube_level_difference", *angle0), ("sft_utube_level_difference", *density),
+            ("sft_capillary_inclined", *angle0), ("sft_capillary_inclined", *density),
+            ("sft_capillary_tangent_angle", *density),
+            ("sft_tension_from_capillary", *angle0), ("sft_plates_film_force", *angle0),
+            ("sft_ring_pull_force", *angle0),
+            ("sft_short_tube_meniscus", "zero angle", "an acute angle"),
+            ("sft_film_slider_force", "soap film", "liquid surface"),
+            ("sft_film_area_work", "soap film", "liquid surface"),
+            ("sft_capillary_height_radius", "$h_1=", "$h_1=1"),
+        ]
+        for tpl, old, new in edits:
+            for q in self.bank["questions"]:
+                if _tpl_of(q) != tpl:
+                    continue
+                stem = q["stemLatex"].replace(old, new)
+                self.assertNotEqual(stem, q["stemLatex"], f"{q['id']}: {old!r} not printed")
+                if _extract_params(SPECS[tpl], stem) is None:
+                    continue
+                self.assertNotEqual(_derive(dict(q, stemLatex=stem), tpl), q["key"]["correct"],
+                                    f"{q['id']} still verifies with {old!r} -> {new!r}")
+
+    def test_scope_and_cited_family(self):
+        """No P08 flow item, a P07 quantity in every dimension item, and the
+        cited height family (JELET 2026 Q70) among the shipped draws."""
+        stems = {}
+        for q in self.bank["questions"]:
+            stems.setdefault(_tpl_of(q), []).append(q["stemLatex"])
+            self.assertNotRegex(q["stemLatex"], r"(?i)terminal velocity|viscous|streamline|Stokes")
+        self.assertTrue(any("height of a liquid column" in x for x in stems["sft_proportionality"]))
+        for x in stems["sft_same_dimensions"]:
+            self.assertRegex(x, r"surface|excess pressure|angle of contact")
+        self.assertEqual({"climbs to (in cm)" in x for x in stems["sft_capillary_height_radius"]}, {True, False})
 
 
 if __name__ == "__main__":

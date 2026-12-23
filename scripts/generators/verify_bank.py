@@ -5925,7 +5925,6 @@ SPECS = {
     },
     "sft_vacuum_bubbles_merge": {
         "params": {"a": r"\$r_1=(\d+)", "b": r"\$r_2=(\d+)"},
-        "check_stem": lambda s, p: "vacuum" in s and "isothermal" in s,
         "compute": lambda p: _p07_balance((4 / _P07_X) * _P07_X**3 - (4 / p["a"]) * p["a"]**3 - (4 / p["b"]) * p["b"]**3, _P07_X),
     },
     "sft_concentric_bubble_radius": {
@@ -5934,7 +5933,6 @@ SPECS = {
     },
     "sft_column_balances_bubble": {
         "params": {"h": r"\$h=(\d+)", "rho": r"\\rho=(\d+)", "T": r"\$T=([\d.]+)", "g": r"\$g=(\d+)"},
-        "check_stem": lambda s, p: "diameter" in s,
         "compute": lambda p: 2 * _p07_balance(4 * p["T"] / _P07_X - p["rho"] * p["g"] * p["h"] / 1000, _P07_X) * 1000,
     },
     "sft_drop_tension_from_excess": {
@@ -5961,16 +5959,16 @@ SPECS = {
         "compute": lambda p: _p07_balance(p["q"] * _P07_X / p["p"] - p["h"], _P07_X),
     },
     "sft_capillary_inclined": {
-        "params": {"r": r"\$r=([\d.]+)", "T": r"\$T=([\d.]+)", "c": r"\\cos\\alpha=([^$]+)\$", "g": r"\$g=(\d+)"},
-        "compute": lambda p: _p07_balance(1000 * p["g"] * _P07_X * p["c"] - 2 * p["T"] / (p["r"] / 1000), _P07_X) * 100,
+        "params": {"rho": r"density \$(\d+)", "th": r"angle of contact is \$(\d+)\^\\circ\$", "r": r"\$r=([\d.]+)", "T": r"\$T=([\d.]+)", "c": r"\\cos\\alpha=([^$]+)\$", "g": r"\$g=(\d+)"},
+        "compute": lambda p: _p07_balance(p["rho"] * p["g"] * _P07_X * p["c"] - 2 * p["T"] * sp.cos(sp.rad(p["th"])) / (p["r"] / 1000), _P07_X) * 100,
     },
     "sft_tension_from_capillary": {
-        "params": {"rho": r"\\rho=(\d+)", "h": r"\$h=(\d+)", "r": r"\$r=([\d.]+)", "g": r"\$g=(\d+)"},
-        "compute": lambda p: _p07_balance(2 * _P07_X / (p["r"] / 1000) - p["rho"] * p["g"] * p["h"] / 100, _P07_X) * 1000,
+        "params": {"th": r"angle of contact is close to \$(\d+)\^\\circ\$", "rho": r"\\rho=(\d+)", "h": r"\$h=(\d+)", "r": r"\$r=([\d.]+)", "g": r"\$g=(\d+)"},
+        "compute": lambda p: _p07_balance(2 * _P07_X * sp.cos(sp.rad(p["th"])) / (p["r"] / 1000) - p["rho"] * p["g"] * p["h"] / 100, _P07_X) * 1000,
     },
     "sft_capillary_tangent_angle": {
-        "params": {"r": r"\$r=([\d.]+)", "T": r"\$T=([\d.]+)", "phi": r"\\varphi=(\d+)", "g": r"\$g=(\d+)"},
-        "compute": lambda p: 2 * p["T"] * sp.cos(sp.rad(p["phi"] / 2)) / (1000 * p["g"] * p["r"] / 1000) * 100,
+        "params": {"rho": r"density \$(\d+)", "r": r"\$r=([\d.]+)", "T": r"\$T=([\d.]+)", "phi": r"\\varphi=(\d+)", "g": r"\$g=(\d+)"},
+        "compute": lambda p: 2 * p["T"] * sp.cos(sp.rad(p["phi"] / 2)) / (p["rho"] * p["g"] * p["r"] / 1000) * 100,
     },
     "sft_depression_rise_radius_ratio": {
         "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)", "tP": r"\\theta_P=(\d+)", "tQ": r"\\theta_Q=(\d+)"},
@@ -5982,8 +5980,8 @@ SPECS = {
         "compute": lambda p: p["M"] * p["k"]**2 * (1 / p["k"]),
     },
     "sft_utube_level_difference": {
-        "params": {"d1": r"\$d_1=(\d+)", "d2": r"\$d_2=(\d+)", "T": r"\$T=([\d.]+)", "g": r"\$g=(\d+)"},
-        "compute": lambda p: (2 * p["T"] / (p["d1"] / 2000) - 2 * p["T"] / (p["d2"] / 2000)) / (1000 * p["g"]) * 1000,
+        "params": {"rho": r"density \$(\d+)", "th": r"angle of contact \$(\d+)\^\\circ\$", "d1": r"\$d_1=(\d+)", "d2": r"\$d_2=(\d+)", "T": r"\$T=([\d.]+)", "g": r"\$g=(\d+)"},
+        "compute": lambda p: (2 * p["T"] / (p["d1"] / 2000) - 2 * p["T"] / (p["d2"] / 2000)) * sp.cos(sp.rad(p["th"])) / (p["rho"] * p["g"]) * 1000,
     },
     "sft_contact_cosine_ratio": {
         "params": {"K": r"with \$K=([^$]+)\$"},
@@ -6027,19 +6025,11 @@ SPECS = {
         "text": True,
         "compute": _p07_dims_judge,
     },
-    "sft_series_capillary_pressure": {
-        "params": {"p": r"\$p=(\d+)\$", "q": r"\$q=(\d+)\$"},
-        "compute": lambda p: p["q"]**4 / p["p"],
-    },
     "sft_proportionality": {
         "params": {"name": r"the \$\\text\{([^}]+)\}\$ is", "way": r"(directly|inversely) proportional"},
         "strings": ("name", "way"),
         "text": True,
         "compute": _p07_power_judge,
-    },
-    "sft_split_terminal_velocity": {
-        "params": {"v": r"\$v_1=(\d+)", "n": r"\$n=(\d+)\$"},
-        "compute": lambda p: p["v"] * _p07_split_radius(p["n"], 1)**2,
     },
     "sft_short_tube_meniscus": {
         "params": {"h": r"\$h=(\d+)", "r": r"\$r=(\d+)", "l": r"\\ell=(\d+)"},
@@ -6063,8 +6053,8 @@ SPECS = {
         "compute": lambda p: 2 * p["T"] * (p["c"] * p["d"] - p["a"] * p["b"]) / 10**4 * 10**6,
     },
     "sft_plates_film_force": {
-        "params": {"T": r"\$T=([\d.]+)", "A": r"\$A=(\d+)", "d": r"\$d=([\d.]+)"},
-        "compute": lambda p: p["T"] / (p["d"] / 2000) * p["A"] / 10**4,
+        "params": {"th": r"contact angle \$(\d+)\^\\circ\$", "T": r"\$T=([\d.]+)", "A": r"\$A=(\d+)", "d": r"\$d=([\d.]+)"},
+        "compute": lambda p: p["T"] * sp.cos(sp.rad(p["th"])) / (p["d"] / 2000) * p["A"] / 10**4,
     },
     "sft_capillary_in_lift": {
         "params": {"h": r"\$h=(\d+)", "acc": r"\$a=(\d+)", "g": r"\$g=(\d+)"},
@@ -6074,6 +6064,13 @@ SPECS = {
     "sft_dropper_mass": {
         "params": {"T": r"\$T=([\d.]+)", "r": r"\$r=(\d+)", "g": r"\$g=(\d+)"},
         "compute": lambda p: _p07_balance(_P07_X * p["g"] - 2 * p["T"] * p["r"] / 1000, _P07_X) * 10**6,
+    },
+    "sft_capillary_height_radius": {
+        "params": {"h": r"\$h_1=(\d+)", "r": r"\$r_1=(\d+)", "x": r"\$[hr]_2=(\d+)"},
+        "counts": {"gives_r": r"\$r_2="},
+        # the weight of the raised column per unit rim length, rho g h r/2, equals T in both tubes
+        "check_stem": lambda s, p: ("climbs to (in cm)" in s) == bool(p["gives_r"]),
+        "compute": lambda p: _p07_balance(p["x"] * _P07_X / 2 - p["h"] * p["r"] / 2, _P07_X),
     },
     # P08
     "flu_upthrust": {
@@ -6386,6 +6383,54 @@ SPECS = {
         "compute": lambda p: 2 ** p["n"],
     },
 }
+
+
+# Phase-20 P07: facts of the stem that select the law (number of free surfaces, radius or
+# diameter, contact angle, immersion). A stem without them must not verify.
+_P07_STEM_FACTS = {
+    "sft_coalesce_energy_ratio": ["identical dr", "surface energy of"],
+    "sft_split_energy_gain": ["A liquid drop of radius $R=", "breaks into"],
+    "sft_split_work_symbolic": ["A liquid drop of ", "is divided into"],
+    "sft_split_work_two_ways": ["liquid drop", "same liquid and size"],
+    "sft_coalesce_released_numeric": ["liquid drops, each of radius $r=", "single drop"],
+    "sft_coalesce_released_symbolic": ["drops has radius $r$", "into one drop"],
+    "sft_coalesce_released_radical": ["droplets of radius $r$", "single raindrop"],
+    "sft_bubble_expansion_work": ["A soap bubble is blown", " has grown from "],
+    "sft_bubble_new_radius": ["A soap bubble of radius $r_1=", "The new radius is"],
+    "sft_submerged_bubble_pressure": ["An air bubble of radius $r=", "exceeds the atmospheric pressure"],
+    "sft_submerged_bubble_tension": ["air bubble of radius $r=", "gauge pressure"],
+    "sft_common_surface_radius": ["Two bubbles blown from one soap solution have radii $a="],
+    "sft_excess_pressure_volume_ratio": ["inside a soap bubble $A$", "inside a soap bubble $B$", "(volume of $A$) : (volume of $B$)"],
+    "sft_absolute_pressure_volume_ratio": ["inside two soap bubbles", "$V_1:V_2$"],
+    "sft_vacuum_bubbles_merge": ["soap bubbles of radii $r_1=", "vacuum", "isothermal"],
+    "sft_concentric_bubble_radius": ["A soap bubble of radius $a=", "another soap bubble of radius $b=", "single soap bubble of radius $r$"],
+    "sft_column_balances_bubble": ["inside a soap bubble", "The diameter of the bubble"],
+    "sft_drop_tension_from_excess": ["inside a liquid drop of radius $r="],
+    "sft_half_immersed_drop": ["spherical drop", "exactly half immersed", "the radius of the drop"],
+    "sft_coalesce_energy_per_volume": ["liquid drops, each of radius $r=", "a drop of radius $R=", "per unit volume"],
+    "sft_capillary_inclined": ["tube of radius $r=", "inclined to the vertical", "The length of the water column"],
+    "sft_tension_from_capillary": ["tube of radius $r="],
+    "sft_capillary_tangent_angle": ["tube of radius $r=", "on opposite sides", "with each other"],
+    "sft_depression_rise_radius_ratio": ["is depressed by $h$", "rises by the same height $h$", "tube of radius $r_1$", "tube of radius $r_2$"],
+    "sft_capillary_mass_scaling": ["mass of water", "tube of radius $r$", "of radius $kr$"],
+    "sft_utube_level_difference": ["bores of diameters $d_1="],
+    "sft_capillary_relation_set": ["zero angle of contact"],
+    "sft_short_tube_meniscus": ["zero angle of contact", "tube of radius $r=", "above the water surface"],
+    "sft_film_slider_force": ["A soap film"],
+    "sft_ring_pull_force": ["wire ring of radius $r=", "angle of contact is $0^\\circ$"],
+    "sft_floating_needle": ["needle of length $L="],
+    "sft_film_area_work": ["plane soap film"],
+    "sft_plates_film_force": ["between two glass plates"],
+    "sft_dropper_mass": ["opening has radius $r="],
+}
+
+
+def _p07_require(phrases):
+    return lambda s, p: all(x in s for x in phrases)
+
+
+for _tpl, _phrases in _P07_STEM_FACTS.items():
+    SPECS[_tpl]["check_stem"] = _p07_require(_phrases)
 
 # Category-II opamp_facts: canonical statements and their truth as functions of params.
 OPAMP_CANON = [
