@@ -370,6 +370,24 @@ PER_TEMPLATE_TPL = {
     "equal_force_elongation_ratio": 4, "young_modulus_experiment": 4, "elastic_energy_density": 4,
     "bulk_initial_volume": 4, "shear_angle_rod": 4, "shear_slab_moduli": 4,
     "hooke_natural_length": 4, "wire_stress_height_fraction": 4, "bulk_volume_contraction": 4,
+    # Phase-20 P07 · Surface Tension — exactly four questions per template
+    "sft_bubble_pressure": 4, "sft_droplet_pressure": 4, "sft_capillary_rise": 4,
+    "sft_surface_energy": 4, "sft_coalesce_energy_ratio": 4, "sft_split_energy_gain": 4,
+    "sft_split_work_symbolic": 4, "sft_split_work_two_ways": 4, "sft_coalesce_released_numeric": 4,
+    "sft_coalesce_released_symbolic": 4, "sft_coalesce_released_radical": 4, "sft_bubble_expansion_work": 4,
+    "sft_bubble_new_radius": 4, "sft_submerged_bubble_pressure": 4, "sft_submerged_bubble_tension": 4,
+    "sft_common_surface_radius": 4, "sft_excess_pressure_volume_ratio": 4, "sft_absolute_pressure_volume_ratio": 4,
+    "sft_vacuum_bubbles_merge": 4, "sft_concentric_bubble_radius": 4, "sft_column_balances_bubble": 4,
+    "sft_drop_tension_from_excess": 4, "sft_half_immersed_drop": 4, "sft_coalesce_energy_per_volume": 4,
+    "sft_capillary_percent_change": 4, "sft_capillary_liquid_b": 4, "sft_capillary_inclined": 4,
+    "sft_tension_from_capillary": 4, "sft_capillary_tangent_angle": 4, "sft_depression_rise_radius_ratio": 4,
+    "sft_capillary_mass_scaling": 4, "sft_utube_level_difference": 4, "sft_contact_cosine_ratio": 4,
+    "sft_capillary_relation_set": 4, "sft_statement_pair": 4, "sft_statement_select": 4,
+    "sft_assertion_reason": 4, "sft_unit_forms": 4, "sft_same_dimensions": 4,
+    "sft_series_capillary_pressure": 4, "sft_proportionality": 4, "sft_split_terminal_velocity": 4,
+    "sft_short_tube_meniscus": 4, "sft_film_slider_force": 4, "sft_ring_pull_force": 4,
+    "sft_floating_needle": 4, "sft_film_area_work": 4, "sft_plates_film_force": 4,
+    "sft_capillary_in_lift": 4, "sft_dropper_mass": 4,
 }
 SEED_BASE = 9000
 SEED_STRIDE_TEMPLATE = 1000   # separate seed windows per template
@@ -378,7 +396,7 @@ MAX_RETRIES = 60
 
 # Units normalized to the owner's exact-four amendment: every type in these units
 # must emit exactly 4 questions and pool exhaustion below four is a hard failure.
-EXACT_FOUR_UNITS = {"M01", "M02", "M03", "M04", "M05", "M06", "M07", "M08", "M09", "M10", "M11", "P01", "P02", "P03", "P04", "P05", "P06"}
+EXACT_FOUR_UNITS = {"M01", "M02", "M03", "M04", "M05", "M06", "M07", "M08", "M09", "M10", "M11", "P01", "P02", "P03", "P04", "P05", "P06", "P07"}
 # Legacy types whose original 10-draw ID blocks are preserved when their unit is
 # normalized: only the first four draws keep their shipped IDs; the six surplus
 # slots per block become holes that are NEVER reassigned to different questions
@@ -413,6 +431,8 @@ LEGACY_ID_SLOTS = {
     "P04": {"wpe_work", "wpe_kinetic", "wpe_power", "wpe_potential"},
     "P05": {"grav_force", "grav_accel", "grav_escape", "grav_period"},
     "P06": {"elas_hooke_force", "elas_young", "elas_stress", "elas_strain"},
+    "P07": {"sft_bubble_pressure", "sft_droplet_pressure",
+            "sft_capillary_rise", "sft_surface_energy"},
 }
 LEGACY_SLOT_WIDTH = 10
 # Templates in M04 whose original (ci, id_offset) slots from 7982ecf are pinned

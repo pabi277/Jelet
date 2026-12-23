@@ -70,7 +70,7 @@
 | P04 | PHYS | Work, Power & Energy | 4 | 28 | 4 | 32 | 36 | 144 | DONE (exact-four) | 32 new templates (`28` Tier-1 + `4` Tier-2) on `arena/66b577ec-jelet` (base `49c43b0`, unit `e48c6f6`); Round-1 NEEDS DISCUSSION (branch availability, resolved) + Round-2 NEEDS DISCUSSION (reviewer-env interpreter; resolved — reviewer-confirmed full suite 271/271 in Round 3); Round-3 **CHANGES REQUIRED** (1 MAJOR `jelet-2022-q047` unaccounted + 5 MINOR) remediated in `cc3e07c` (`inverse_force_work` authored, bank 140→144, unlimited 3,380); delta re-review **APPROVE** (2026-12-20) — closed **DONE** at Step 9 |
 | P05 | PHYS | Gravitation | 4 | 35 | 0 | 35 | 39 | 156 | DONE (exact-four) | 35 new templates (`35` Tier-1 + `0` Tier-2) on `arena/66b577ec-jelet` (base `49c43b0`, unit `614bdbe`); Round-1 CHANGES REQUIRED (1 MAJOR `g_percent_depth_height` stem math-mode defect + 2 MINOR) remediated in `948b566`; delta re-review **APPROVE** (2026-12-20) — closed **DONE** at Step 9; PR opened at owner request, merge awaits owner decision |
 | P06 | PHYS | Elasticity | 4 | 27 | 0 | 27 | 31 | 124 | DONE (exact-four) | 27 new templates (`27` Tier-1 + `0` Tier-2) on `arena/66b577ec-jelet` (base `49c43b0`, unit `8cd3d97`); Round-1 **CHANGES REQUIRED** (1 BLOCKER `elastic_moduli_relation` wrong physics — ν=(n−2)/(2n) corrected to ν=n/2−1, physical pool n∈(2,3], q049–q052 regenerated, first-principles guard added — remediated in `404f044`; + 1 MINOR tokens file-count variance, corpora presence only); delta re-review **APPROVE** (2026-12-21) — closed **DONE** at Step 9 |
-| P07 | PHYS | Surface Tension | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
+| P07 | PHYS | Surface Tension | 4 | 38 | 8 | 46 | 50 | 200 | GATES GREEN — Step 8 re-review pending | 46 new templates (`38` Tier-1 + `8` Tier-2) on `arena/774f6077-jelet` (base `26a4ea1`); evidence in `record.md`; first independent Step 8 review pending |
 | P08 | PHYS | Fluid Mechanics / Hydrostatics | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
 | P11 | PHYS | Thermodynamics | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
 | P13 | PHYS | Refraction of Light | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
@@ -92,10 +92,9 @@
 
 ## Summary
 
-- Units: **42** · Current authored totals: **450 templates / 2,612 questions**
-  (`8` DONE units: `M01, M02, M03, M04, M05, M06, M07, M08`; all merged to
-  `main` on explicit owner authorization via PRs #26, #27, #29, #30;
-  `34` units `NOT STARTED`).
+- Units: **42** · Current authored totals: **792 templates / 3,740 questions**
+  (`17` DONE units: `M01–M11`, `P01–P06`; `P07` gates green with Step 8
+  review pending; `24` units `NOT STARTED`).
   Owner amendment (2026-12-06): every type/template — existing and new — emits
   exactly 4 questions when its unit is processed or normalized; the legacy-count
   freeze is superseded.

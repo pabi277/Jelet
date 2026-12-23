@@ -1239,6 +1239,187 @@ def _p06_series_strings_mm(p):
     return F * (p["LA"] / YA + p["fL"] * p["LA"] / (p["fY"] * YA)) / A * 1000
 
 
+# ---- Phase-20 P07 · Surface Tension judges (independent of units/P07.py) ----
+def _p07_area_sum(n, r):
+    """Total surface area (without the common 4*pi) of n drops of radius r."""
+    return n * r**2
+
+
+def _p07_split_radius(n, R0):
+    """Radius of each of n equal drops with the volume of one drop R0."""
+    return R0 / sp.root(sp.Integer(n), 3)
+
+
+def _p07_balance(expr, x):
+    """Unique positive root of a pressure / force / energy balance."""
+    sols = [s for s in sp.solve(expr, x) if s.is_real and s > 0]
+    if len(sols) != 1:
+        raise AssertionError(f"P07 balance has roots {sols}")
+    return sols[0]
+
+
+_P07_X = sp.Symbol("x", positive=True)
+
+
+def _p07_radical_judge(p, opts):
+    n = sp.Integer(p["n"])
+    want = _p07_area_sum(n, 1) - sp.root(n, 3)**2
+    ids = set()
+    for o in opts:
+        m = re.search(r"4\\pi r\^2T\\left\((.+)\\right\)", o["latex"])
+        body = re.sub(r"\^\{([^}]*)\}", r"**(\1)", m.group(1))
+        if sp.simplify(sp.sympify(body, rational=True) - want) == 0:
+            ids.add(o["id"])
+    return ids
+
+
+def _p07_cosine_judge(p, opts):
+    cos_a = p["K"] * (1 if p["up"] else -1)      # cos(theta_B) = +-1 in sign
+    level = "flat" if cos_a == 0 else ("rises" if cos_a > 0 else "depressed")
+    shape = {"flat": "flat", "rises": "concave", "depressed": "convex"}[level]
+    return {o["id"] for o in opts if level in o["latex"] and shape in o["latex"]}
+
+
+def _p07_relation_judge(p, opts):
+    """Try many height ratios H = h1/h2 allowed by each option and compute the
+    ratio of the unknown quantity that h*rho*r/T = const then requires."""
+    k = p["k"]
+    x = k if p["lhs"] == "1" else 1 / k           # ratio of the given quantity
+    cmp = {">": lambda v: v > 1, "=": lambda v: v == 1, "<": lambda v: v < 1}
+    grid = {sp.Rational(a, b) for a in range(1, 13) for b in range(1, 13)}
+    ids = set()
+    for o in opts:
+        m = re.search(r"h_1([<>=])h_2\\text\{ and \}(T|\\rho)_1([<>=])", o["latex"])
+        for H in grid:
+            if not cmp[m.group(1)](H):
+                continue
+            need = H * x if m.group(2) == "T" else 1 / (H * x)
+            if cmp[m.group(3)](need):
+                ids.add(o["id"])
+                break
+    return ids
+
+
+_P07_FACTS = {
+    "The surface tension of water decreases when its temperature rises": 1,
+    "Molecules at a liquid surface have more potential energy than those in the interior": 1,
+    "Adding a detergent to water lowers its surface tension": 1,
+    "Dissolving common salt in water raises its surface tension": 1,
+    "The angle of contact depends on both the solid and the liquid": 1,
+    "Water rises less in a given capillary tube when the water is hot than when it is cold": 1,
+    "A small free liquid drop is spherical because a sphere has the least area for a given volume": 1,
+    "The surface tension of a liquid vanishes at its critical temperature": 1,
+    "Water wets clean glass because water-glass adhesion is stronger than water-water cohesion": 1,
+    "Among bubbles of the same soap solution, the smaller one has the greater excess pressure": 1,
+    "Soap solution has a higher surface tension than pure water": 0,
+    "Water rises to the same height in a wide and in a narrow capillary tube of the same glass": 0,
+    "A liquid that neither rises nor falls in a capillary tube has a contact angle of zero degrees": 0,
+    "Molecules in the interior of a liquid have more potential energy than those at its surface": 0,
+    "Mercury rises in a glass capillary tube because its contact angle with glass is acute": 0,
+    "Water overflows from a capillary tube that is shorter than the calculated rise": 0,
+    "Air flows from the larger to the smaller of two connected bubbles of the same soap solution": 0,
+    "The surface tension of a liquid increases when its surface area is increased": 0,
+    "Cohesion is the attraction between molecules of two different substances": 0,
+    "A soap bubble and a drop of equal radius and equal surface tension have equal excess pressures": 0,
+}
+
+
+def _p07_pair_judge(p, opts):
+    a, b = _P07_FACTS[p["s1"]], _P07_FACTS[p["s2"]]
+    return {(1, 1): r"\text{Both I and II are true}", (1, 0): r"\text{I is true but II is false}",
+            (0, 1): r"\text{I is false but II is true}", (0, 0): r"\text{Both I and II are false}"}[(a, b)]
+
+
+def _p07_select_judge(p, opts):
+    true = [L for L in "PQRS" if _P07_FACTS[p[L]]]
+    return {o["id"] for o in opts
+            if re.findall(r"\b[PQRS]\b", o["latex"]) == true}
+
+
+# assertion -> true?, reason -> true?, and the assertion each reason accounts for
+_P07_ASSERTIONS = {
+    "Rainwater stands in rounded beads on a freshly waxed car": 1,
+    "Very small raindrops are almost spherical": 1,
+    "The excess pressure in a soap bubble is twice that in a liquid drop of equal radius and equal surface tension": 1,
+    "Hot water rises less than cold water in the same capillary tube": 1,
+    "The mercury level in a glass capillary tube is depressed": 1,
+    "A greased steel needle can rest on the surface of water": 1,
+    "Water overflows from the top of a capillary tube of insufficient length": 0,
+    "Adding a detergent increases the surface tension of water": 0,
+    "A small soap bubble has a larger excess pressure than a big one of the same solution": 1,
+}
+_P07_REASONS = {
+    "Water makes an obtuse angle of contact with wax": (1, "Rainwater stands"),
+    "For a given volume a sphere has the least surface area": (1, "Very small raindrops"),
+    "A soap bubble has two free surfaces while a liquid drop has one": (1, "The excess pressure in a soap bubble is twice"),
+    "The surface tension of water decreases as its temperature rises": (1, "Hot water rises less"),
+    "The angle of contact of mercury with glass is acute": (0, None),
+    "The surface tension of water becomes zero at its critical temperature": (1, None),
+    "The radius of curvature of a meniscus can change to balance the pressure": (1, None),
+    "The surface tension equals the surface energy per unit area": (1, None),
+    "Soap solution has a smaller surface tension than pure water": (1, None),
+}
+
+
+def _p07_reason_judge(p, opts):
+    a = _P07_ASSERTIONS[p["A"]]
+    r, explains = _P07_REASONS[p["R"]]
+    if a and r:
+        return (r"\text{A and R are true; R explains A}" if explains and p["A"].startswith(explains)
+                else r"\text{A and R are true; R does not explain A}")
+    return {(1, 0): r"\text{A is true but R is false}", (0, 1): r"\text{A is false but R is true}"}[(a, r)]
+
+
+_P07_DIMS = {   # (M, L, T)
+    "surface tension": (1, 0, -2), "surface energy per unit area": (1, 0, -2),
+    "force constant of a spring": (1, 0, -2), "excess pressure": (1, -1, -2),
+    "excess pressure in a drop": (1, -1, -2), "stress": (1, -1, -2),
+    "Young's modulus": (1, -1, -2), "energy per unit volume": (1, -1, -2),
+    "surface energy": (1, 2, -2), "work": (1, 2, -2), "torque": (1, 2, -2),
+    "strain": (0, 0, 0), "angle of contact": (0, 0, 0), "relative density": (0, 0, 0),
+    "force": (1, 1, -2), "weight": (1, 1, -2), "force due to surface tension": (1, 1, -2),
+    "coefficient of viscosity": (1, -1, -1), "momentum": (1, 1, -1), "impulse": (1, 1, -1),
+}
+
+
+def _p07_unit_judge(p, opts):
+    base = {"kg": (1, 0, 0), "m": (0, 1, 0), "s": (0, 0, 1), "N": (1, 1, -2), "J": (1, 2, -2)}
+    ids = set()
+    for o in opts:
+        plain = re.sub(r"\\text\{([^}]*)\}", r"\1", o["latex"]).strip("$")
+        dim = [0, 0, 0]
+        for u, e in re.findall(r"([A-Za-z]+)(?:\^\{(-?\d+)\})?", plain):
+            for i in range(3):
+                dim[i] += base[u][i] * int(e or 1)
+        if tuple(dim) == _P07_DIMS[p["name"]]:
+            ids.add(o["id"])
+    return ids
+
+
+def _p07_dims_judge(p, opts):
+    return {o["id"] for o in opts
+            if _P07_DIMS[re.search(r"\\text\{([^}]+)\}", o["latex"]).group(1)] == _P07_DIMS[p["name"]]}
+
+
+def _p07_power_judge(p, opts):
+    """Power of every option quantity, read from the governing formula."""
+    T, c, rho, g, r, P0 = sp.symbols("T c rho g r P0", positive=True)
+    h = 2 * T * c / (rho * g * r)
+    formula = {"height of a liquid column raised in a capillary tube": h,
+               "mass of the liquid raised in a capillary tube": sp.pi * r**2 * h * rho,
+               "excess pressure inside a soap bubble": 2 * (2 * T / r)}[p["name"]]
+    sym = {"surface tension": T, "cosine of the angle of contact": c, "radius of the tube": r,
+           "radius of the bubble": r, "density of the liquid": rho, "density of the solution": rho,
+           "acceleration due to gravity": g, "atmospheric pressure": P0}
+    want = 1 if p["way"] == "directly" else -1
+    ids = set()
+    for o in opts:
+        s = sym[re.search(r"\\text\{([^}]+)\}", o["latex"]).group(1)]
+        if sp.simplify(s * sp.diff(formula, s) / formula) == want:
+            ids.add(o["id"])
+    return ids
+
+
 SPECS = {
     # E07
     "inverting_gain": {
@@ -5678,6 +5859,221 @@ SPECS = {
     "sft_surface_energy": {
         "params": {"T": r"\$T=(\d+)", "A": r"\$A=(\d+)"},
         "compute": lambda p: p["T"] * p["A"],
+    },
+    # Phase-20 P07 · Surface Tension new templates. SI balances are solved from
+    # first principles; text entries use the _p07_* judges above SPECS.
+    "sft_coalesce_energy_ratio": {
+        "params": {"n": r"\$n=(\d+)\$"},
+        "counts": {"fi": r"ratio \(final"},
+        "compute": lambda p: (_p07_area_sum(1, 1) / _p07_area_sum(p["n"], _p07_split_radius(p["n"], 1))) ** (1 if p["fi"] else -1),
+    },
+    "sft_split_energy_gain": {
+        "params": {"R": r"\$R=(\d+)", "n": r"\$n=(\d+)\$", "T": r"\$T=([\d.]+)"},
+        "compute": lambda p: 4 * p["T"] * (_p07_area_sum(p["n"], _p07_split_radius(p["n"], p["R"])) - p["R"]**2),
+    },
+    "sft_split_work_symbolic": {
+        "params": {"n": r"\$n=(\d+)\$"},
+        "counts": {"dia": r"diameter \$D\$"},
+        "compute": lambda p: 4 * (_p07_area_sum(p["n"], _p07_split_radius(p["n"], 1)) - 1) / (4 if p["dia"] else 1),
+    },
+    "sft_split_work_two_ways": {
+        "params": {"n1": r"\$n_1=(\d+)\$", "W1": r"\$W_1=(\d+)", "n2": r"\$n_2=(\d+)\$"},
+        "compute": lambda p: p["W1"] * (_p07_area_sum(p["n2"], _p07_split_radius(p["n2"], 1)) - 1)
+        / (_p07_area_sum(p["n1"], _p07_split_radius(p["n1"], 1)) - 1),
+    },
+    "sft_coalesce_released_numeric": {
+        "params": {"n": r"\$n=(\d+)\$", "r": r"\$r=(\d+)", "T": r"\$T=([\d.]+)"},
+        "compute": lambda p: 4 * p["T"] * (_p07_area_sum(p["n"], p["r"]) - _p07_balance(_P07_X**3 - p["n"] * p["r"]**3, _P07_X)**2),
+    },
+    "sft_coalesce_released_symbolic": {
+        "params": {"n": r"\$n=(\d+)\$"},
+        "compute": lambda p: 4 * (_p07_area_sum(p["n"], 1) - _p07_balance(_P07_X**3 - p["n"], _P07_X)**2),
+    },
+    "sft_coalesce_released_radical": {
+        "params": {"n": r"\$n=(\d+)\$"},
+        "text": True,
+        "compute": _p07_radical_judge,
+    },
+    "sft_bubble_expansion_work": {
+        "params": {"T": r"\$T=([\d.]+)", "a": r"from \$(\d+)", "b": r"to \$(\d+)"},
+        "counts": {"dia": r"its diameter has grown"},
+        "compute": lambda p: 2 * 4 * p["T"] * (p["b"]**2 - p["a"]**2) / (4 if p["dia"] else 1) * 100,
+    },
+    "sft_bubble_new_radius": {
+        "params": {"a": r"\$r_1=(\d+)", "W": r"\$W=(\d+)\\pi", "T": r"\$T=([\d.]+)"},
+        "compute": lambda p: _p07_balance(8 * p["T"] * (_P07_X**2 - p["a"]**2) * 100 - p["W"], _P07_X),
+    },
+    "sft_submerged_bubble_pressure": {
+        "params": {"r": r"\$r=(\d+)", "h": r"\$h=(\d+)", "rho": r"\\rho=(\d+)", "T": r"\$T=([\d.]+)", "g": r"\$g=(\d+)"},
+        "compute": lambda p: p["rho"] * p["g"] * p["h"] / 100 + 2 * p["T"] / (p["r"] / 1000),
+    },
+    "sft_submerged_bubble_tension": {
+        "params": {"r": r"\$r=(\d+)", "h": r"\$h=(\d+)", "rho": r"\\rho=(\d+)", "dP": r"gauge pressure of the air in the bubble is \$(\d+)", "g": r"\$g=(\d+)"},
+        "compute": lambda p: _p07_balance(p["rho"] * p["g"] * p["h"] / 100 + 2 * _P07_X / (p["r"] / 1000) - p["dP"], _P07_X) * 1000,
+    },
+    "sft_common_surface_radius": {
+        "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)"},
+        "compute": lambda p: _p07_balance(4 / _P07_X - 4 / p["a"] + 4 / p["b"], _P07_X),
+    },
+    "sft_excess_pressure_volume_ratio": {
+        "params": {"k": r"\$k=([^$]+)\$"},
+        "compute": lambda p: _p07_balance(4 / _P07_X - 4 * p["k"], _P07_X)**3,
+    },
+    "sft_absolute_pressure_volume_ratio": {
+        "params": {"p1": r"\$P_1=([\d.]+)", "p2": r"\$P_2=([\d.]+)", "p0": r"outside is \$(\d+)"},
+        "compute": lambda p: ((4 / (p["p1"] - p["p0"])) / (4 / (p["p2"] - p["p0"])))**3,
+    },
+    "sft_vacuum_bubbles_merge": {
+        "params": {"a": r"\$r_1=(\d+)", "b": r"\$r_2=(\d+)"},
+        "check_stem": lambda s, p: "vacuum" in s and "isothermal" in s,
+        "compute": lambda p: _p07_balance((4 / _P07_X) * _P07_X**3 - (4 / p["a"]) * p["a"]**3 - (4 / p["b"]) * p["b"]**3, _P07_X),
+    },
+    "sft_concentric_bubble_radius": {
+        "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)"},
+        "compute": lambda p: _p07_balance(4 / _P07_X - 4 / p["a"] - 4 / p["b"], _P07_X),
+    },
+    "sft_column_balances_bubble": {
+        "params": {"h": r"\$h=(\d+)", "rho": r"\\rho=(\d+)", "T": r"\$T=([\d.]+)", "g": r"\$g=(\d+)"},
+        "check_stem": lambda s, p: "diameter" in s,
+        "compute": lambda p: 2 * _p07_balance(4 * p["T"] / _P07_X - p["rho"] * p["g"] * p["h"] / 1000, _P07_X) * 1000,
+    },
+    "sft_drop_tension_from_excess": {
+        "params": {"r": r"\$r=(\d+)", "dP": r"\\Delta P=(\d+)"},
+        "compute": lambda p: _p07_balance(2 * _P07_X / (p["r"] / 1000) - p["dP"], _P07_X) * 1000,
+    },
+    "sft_half_immersed_drop": {
+        "params": {"d": r"\$d=(\d+)", "rho": r"\\rho=(\d+)", "T": r"\$T=([\d.]+)", "g": r"\$g=(\d+)"},
+        "compute": lambda p: _p07_balance(sp.Rational(4, 3) * _P07_X**2 * p["d"] * p["g"]
+                                          - sp.Rational(2, 3) * _P07_X**2 * p["rho"] * p["g"] - 2 * p["T"], _P07_X) * 1000,
+    },
+    "sft_coalesce_energy_per_volume": {
+        "params": {"r": r"\$r=(\d+)", "R": r"\$R=(\d+)", "T": r"\$T=([\d.]+)"},
+        "compute": lambda p: p["T"] * 1000 * ((p["R"] / p["r"])**3 * 4 * p["r"]**2 - 4 * p["R"]**2) / (sp.Rational(4, 3) * p["R"]**3),
+    },
+    "sft_capillary_percent_change": {
+        "params": {"t": r"surface tension \w+ by \$(\d+)", "r": r"radius of the tube \w+ by \$(\d+)", "d": r"density of the liquid \w+ by \$(\d+)"},
+        "stem_flags": {"t": r"surface tension decreases", "r": r"radius of the tube decreases", "d": r"density of the liquid decreases"},
+        # first-order change of h = 2T/(rho g r): derivative at zero of the scaled height
+        "compute": lambda p: sp.diff((1 + p["t"] * _P07_X) / ((1 + p["r"] * _P07_X) * (1 + p["d"] * _P07_X)), _P07_X).subs(_P07_X, 0),
+    },
+    "sft_capillary_liquid_b": {
+        "params": {"h": r"\$h_A=(\d+)", "p": r"surface tension \$(\d+)\$ times", "q": r"density \$(\d+)\$ times"},
+        "compute": lambda p: _p07_balance(p["q"] * _P07_X / p["p"] - p["h"], _P07_X),
+    },
+    "sft_capillary_inclined": {
+        "params": {"r": r"\$r=([\d.]+)", "T": r"\$T=([\d.]+)", "c": r"\\cos\\alpha=([^$]+)\$", "g": r"\$g=(\d+)"},
+        "compute": lambda p: _p07_balance(1000 * p["g"] * _P07_X * p["c"] - 2 * p["T"] / (p["r"] / 1000), _P07_X) * 100,
+    },
+    "sft_tension_from_capillary": {
+        "params": {"rho": r"\\rho=(\d+)", "h": r"\$h=(\d+)", "r": r"\$r=([\d.]+)", "g": r"\$g=(\d+)"},
+        "compute": lambda p: _p07_balance(2 * _P07_X / (p["r"] / 1000) - p["rho"] * p["g"] * p["h"] / 100, _P07_X) * 1000,
+    },
+    "sft_capillary_tangent_angle": {
+        "params": {"r": r"\$r=([\d.]+)", "T": r"\$T=([\d.]+)", "phi": r"\\varphi=(\d+)", "g": r"\$g=(\d+)"},
+        "compute": lambda p: 2 * p["T"] * sp.cos(sp.rad(p["phi"] / 2)) / (1000 * p["g"] * p["r"] / 1000) * 100,
+    },
+    "sft_depression_rise_radius_ratio": {
+        "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)", "tP": r"\\theta_P=(\d+)", "tQ": r"\\theta_Q=(\d+)"},
+        "compute": lambda p: sp.Abs(sp.Integer(p["a"]) * sp.cos(sp.rad(p["tP"])) / p["b"]) / sp.cos(sp.rad(p["tQ"])),
+    },
+    "sft_capillary_mass_scaling": {
+        "params": {"M": r"\$M=(\d+)", "k": r"with \$k=([^$]+)\$"},
+        # volume pi r^2 h with h -> h/k when r -> k r
+        "compute": lambda p: p["M"] * p["k"]**2 * (1 / p["k"]),
+    },
+    "sft_utube_level_difference": {
+        "params": {"d1": r"\$d_1=(\d+)", "d2": r"\$d_2=(\d+)", "T": r"\$T=([\d.]+)", "g": r"\$g=(\d+)"},
+        "compute": lambda p: (2 * p["T"] / (p["d1"] / 2000) - 2 * p["T"] / (p["d2"] / 2000)) / (1000 * p["g"]) * 1000,
+    },
+    "sft_contact_cosine_ratio": {
+        "params": {"K": r"with \$K=([^$]+)\$"},
+        "counts": {"up": r"Liquid \$B\$ rises"},
+        "text": True,
+        "compute": _p07_cosine_judge,
+    },
+    "sft_capillary_relation_set": {
+        "params": {"lhs": r"and \$(?:r|\\rho)_(\d)=\d", "k": r"_\d=(\d+)(?:r|\\rho)_"},
+        "strings": ("lhs",),
+        "text": True,
+        "compute": _p07_relation_judge,
+    },
+    "sft_statement_pair": {
+        "params": {"s1": r"Statement I: (.+?)\. Statement II", "s2": r"Statement II: (.+?)\. Choose"},
+        "strings": ("s1", "s2"),
+        "text": True,
+        "compute": _p07_pair_judge,
+    },
+    "sft_statement_select": {
+        "params": {"P": r"\(P\) (.+?)\. \(Q", "Q": r"\(Q\) (.+?)\. \(R", "R": r"\(R\) (.+?)\. \(S", "S": r"\(S\) (.+?)\. The correct"},
+        "strings": ("P", "Q", "R", "S"),
+        "text": True,
+        "compute": _p07_select_judge,
+    },
+    "sft_assertion_reason": {
+        "params": {"A": r"Assertion \(A\): (.+?)\. Reason", "R": r"Reason \(R\): (.+?)\. Choose"},
+        "strings": ("A", "R"),
+        "text": True,
+        "compute": _p07_reason_judge,
+    },
+    "sft_unit_forms": {
+        "params": {"name": r"SI unit of \$\\text\{([^}]+)\}\$"},
+        "strings": ("name",),
+        "text": True,
+        "compute": _p07_unit_judge,
+    },
+    "sft_same_dimensions": {
+        "params": {"name": r"dimensions of \$\\text\{([^}]+)\}\$"},
+        "strings": ("name",),
+        "text": True,
+        "compute": _p07_dims_judge,
+    },
+    "sft_series_capillary_pressure": {
+        "params": {"p": r"\$p=(\d+)\$", "q": r"\$q=(\d+)\$"},
+        "compute": lambda p: p["q"]**4 / p["p"],
+    },
+    "sft_proportionality": {
+        "params": {"name": r"the \$\\text\{([^}]+)\}\$ is", "way": r"(directly|inversely) proportional"},
+        "strings": ("name", "way"),
+        "text": True,
+        "compute": _p07_power_judge,
+    },
+    "sft_split_terminal_velocity": {
+        "params": {"v": r"\$v_1=(\d+)", "n": r"\$n=(\d+)\$"},
+        "compute": lambda p: p["v"] * _p07_split_radius(p["n"], 1)**2,
+    },
+    "sft_short_tube_meniscus": {
+        "params": {"h": r"\$h=(\d+)", "r": r"\$r=(\d+)", "l": r"\\ell=(\d+)"},
+        "compute": lambda p: _p07_balance(1 / _P07_X - p["l"] / (p["r"] * p["h"]), _P07_X),
+    },
+    "sft_film_slider_force": {
+        "params": {"T": r"\$T=([\d.]+)", "L": r"\$L=(\d+)"},
+        "compute": lambda p: 2 * p["T"] * p["L"] / 100 * 1000,
+    },
+    "sft_ring_pull_force": {
+        "params": {"r": r"\$r=(\d+)", "T": r"\$T=([\d.]+)"},
+        "compute": lambda p: 2 * (2 * p["r"] / 100) * p["T"] * 1000,
+    },
+    "sft_floating_needle": {
+        "params": {"L": r"\$L=(\d+)", "T": r"\$T=([\d.]+)", "g": r"\$g=(\d+)"},
+        "compute": lambda p: _p07_balance(_P07_X * p["g"] - 2 * p["T"] * p["L"] / 100, _P07_X) * 10**6,
+    },
+    "sft_film_area_work": {
+        "params": {"T": r"\$T=([\d.]+)", "a": r"from \$(\d+)", "b": r"from \$\d+\\,\\text\{cm\}\\times(\d+)",
+                   "c": r"to \$(\d+)", "d": r"to \$\d+\\,\\text\{cm\}\\times(\d+)"},
+        "compute": lambda p: 2 * p["T"] * (p["c"] * p["d"] - p["a"] * p["b"]) / 10**4 * 10**6,
+    },
+    "sft_plates_film_force": {
+        "params": {"T": r"\$T=([\d.]+)", "A": r"\$A=(\d+)", "d": r"\$d=([\d.]+)"},
+        "compute": lambda p: p["T"] / (p["d"] / 2000) * p["A"] / 10**4,
+    },
+    "sft_capillary_in_lift": {
+        "params": {"h": r"\$h=(\d+)", "acc": r"\$a=(\d+)", "g": r"\$g=(\d+)"},
+        "counts": {"up": r"accelerates upward"},
+        "compute": lambda p: _p07_balance((p["g"] + (p["acc"] if p["up"] else -p["acc"])) * _P07_X - p["g"] * p["h"], _P07_X),
+    },
+    "sft_dropper_mass": {
+        "params": {"T": r"\$T=([\d.]+)", "r": r"\$r=(\d+)", "g": r"\$g=(\d+)"},
+        "compute": lambda p: _p07_balance(_P07_X * p["g"] - 2 * p["T"] * p["r"] / 1000, _P07_X) * 10**6,
     },
     # P08
     "flu_upthrust": {

@@ -5173,3 +5173,117 @@ Tracker stays `GATES GREEN — Step 8 re-review pending`; P04 not DONE.
   PR disposition remains the owner's. Infra: sandbox wipe at closure
   start (HEAD → base `49c43b0`, venv lost) — recovered via fetch +
   `reset --hard` to `404f044`; worktree clean, docs-only closure.
+
+#### P07 Surface Tension — Step 6 evidence: gates green (2026-12-23)
+
+- **Unit/baseline:** P07 Surface Tension (Phys-G), branch `arena/774f6077-jelet`,
+  base `26a4ea1`. Templates 4 → 50 (4 legacy + 46 new: 38 Tier-1 + 8 Tier-2);
+  bank 40 → 200 Qs; unlimited total 3,580 → 3,740; calibration capacity
+  17,757 → 18,924. Session kickoff mail ID `1a2a1ed82af1167a`.
+- **Corpora restored first** (sandbox wipe): six gitignored .md corpora
+  re-downloaded from Drive (SHA-256 equal to the Drive checksums) plus the JEE
+  Main 2019–2026 mapped JSON, which holds the 56 P07-tagged JEE items.
+- **Survey:** 61 items = 1 repo + 3 JELET 2026 + 1 WBJEE + 56 JEE Main. The
+  JELET legacy 2017–2021 and WBJEE official corpora were keyword-swept: no
+  further in-scope P07 item. One surface-energy item filed under P08
+  (JEE-P08-0012) was also used.
+
+  | # | Template (`sft_*`) | Tier | Primary source |
+  |--:|:--|:--:|:--|
+  | 1 | `coalesce_energy_ratio` | 1 | JELET 2024 q069 |
+  | 2 | `split_energy_gain` | 1 | JEE Main 2026 JEE-P07-0004 |
+  | 3 | `split_work_symbolic` | 1 | JEE Main 2024 JEE-P07-0021 |
+  | 4 | `split_work_two_ways` | 1 | JEE Main 2025 JEE-P08-0012, a surface-energy item filed under P08 |
+  | 5 | `coalesce_released_numeric` | 1 | JEE Main 2023 JEE-P07-0034 |
+  | 6 | `coalesce_released_symbolic` | 1 | JEE Main 2026 JEE-P07-0005 |
+  | 7 | `coalesce_released_radical` | 1 | JEE Main 2025 JEE-P07-0013 |
+  | 8 | `bubble_expansion_work` | 1 | JEE Main 2026 JEE-P07-0003/0006/0007, 2023 0032/0035 |
+  | 9 | `bubble_new_radius` | 1 | JEE Main 2024 JEE-P07-0028 |
+  | 10 | `submerged_bubble_pressure` | 1 | JEE Main 2025 JEE-P07-0016 and 2023 0036 |
+  | 11 | `submerged_bubble_tension` | 1 | JEE Main 2025 JEE-P07-0011 |
+  | 12 | `common_surface_radius` | 1 | JEE Main 2025 JEE-P07-0015 |
+  | 13 | `excess_pressure_volume_ratio` | 1 | JEE Main 2025 JEE-P07-0017 |
+  | 14 | `absolute_pressure_volume_ratio` | 1 | JEE Main 2020 JEE-P07-0051 |
+  | 15 | `vacuum_bubbles_merge` | 1 | JEE Main 2021 JEE-P07-0050 |
+  | 16 | `concentric_bubble_radius` | 1 | JEE Main 2022 JEE-P07-0041 and 2021 0048 |
+  | 17 | `column_balances_bubble` | 1 | JEE Main 2024 JEE-P07-0030 |
+  | 18 | `drop_tension_from_excess` | 1 | JEE Main 2022 JEE-P07-0043 |
+  | 19 | `half_immersed_drop` | 1 | JEE Main 2022 JEE-P07-0044 and 2020 0054 |
+  | 20 | `coalesce_energy_per_volume` | 1 | JEE Main 2021 JEE-P07-0047 |
+  | 21 | `capillary_percent_change` | 1 | JEE Main 2026 JEE-P07-0002 |
+  | 22 | `capillary_liquid_b` | 1 | JEE Main 2023 JEE-P07-0033 |
+  | 23 | `capillary_inclined` | 1 | JEE Main 2025 JEE-P07-0018 |
+  | 24 | `tension_from_capillary` | 1 | JEE Main 2020 JEE-P07-0052 |
+  | 25 | `capillary_tangent_angle` | 1 | JEE Main 2020 JEE-P07-0053 |
+  | 26 | `depression_rise_radius_ratio` | 1 | JEE Main 2019 JEE-P07-0055 |
+  | 27 | `capillary_mass_scaling` | 1 | JEE Main 2019 JEE-P07-0056 |
+  | 28 | `utube_level_difference` | 1 | JEE Main 2021 JEE-P07-0046 |
+  | 29 | `contact_cosine_ratio` | 1 | JEE Main 2025 JEE-P07-0014 |
+  | 30 | `capillary_relation_set` | 1 | JEE Main 2026 JEE-P07-0001 |
+  | 31 | `statement_pair` | 1 | JEE Main 2026 JEE-P07-0008, 2025 0010, 2024 0020/0022/0023/0024 |
+  | 32 | `statement_select` | 1 | JEE Main 2025 JEE-P07-0012 |
+  | 33 | `assertion_reason` | 1 | JEE Main 2022 JEE-P07-0040 |
+  | 34 | `unit_forms` | 1 | WBJEE 2015 WBJEE-SOLVED-130 |
+  | 35 | `same_dimensions` | 1 | JELET 2026 Q69, mapped to P07 |
+  | 36 | `series_capillary_pressure` | 1 | JELET 2026 Q49, mapped to P07 |
+  | 37 | `proportionality` | 1 | JELET 2026 Q70 |
+  | 38 | `split_terminal_velocity` | 1 | JEE Main 2026 JEE-P07-0009 |
+  | 39 | `short_tube_meniscus` | 2 | study pack section 3 |
+  | 40 | `film_slider_force` | 2 | definition of surface tension |
+  | 41 | `ring_pull_force` | 2 | force due to surface tension on a thin ring lifted from a liquid surface, F = 4 pi r T |
+  | 42 | `floating_needle` | 2 | needle resting on water, largest mass from 2TL = mg |
+  | 43 | `film_area_work` | 2 | work done in enlarging a plane soap film, W = 2T times the change of area |
+  | 44 | `plates_film_force` | 2 | two wetted plates held together by a thin water film, F = 2AT/d |
+  | 45 | `capillary_in_lift` | 2 | capillary rise with effective gravity in an accelerating lift, h' = hg/(g + a) or hg/(g - a) |
+  | 46 | `dropper_mass` | 2 | drop hanging from a tube, weight equal to the surface-tension force 2 pi r T at detachment |
+
+- **Per-template yield:** every template exactly 4 (50 × 4 = 200); no pool
+  exhaustion; 200 distinct stems. Keys: A 52, B 49, C 51, D 48.
+- **Retained legacy:** first-4 draws of `sft_bubble_pressure`,
+  `sft_droplet_pressure`, `sft_capillary_rise`, `sft_surface_energy` keep IDs
+  q001–q004, q011–q014, q021–q024, q031–q034 and are byte-identical (SHA-256
+  pins + seed traces taken from base `26a4ea1`). The other legacy slots up to
+  q040 are permanent holes; new items are q041–q224.
+- **PYQ accounting:** 55 of the 56 JEE items are cited in a template
+  docstring. JEE-P07-0025 (state the excess pressure in a soap bubble) has no
+  template of its own: it is the law ΔP = 4T/R that the retained legacy
+  `sft_bubble_pressure` applies and that `sft_proportionality` tests in form.
+  Repo jelet-2024-q069 → `coalesce_energy_ratio`; JELET 2026 Q49/Q69/Q70 and
+  WBJEE-SOLVED-130 are templated.
+- **Exclusions with reasons:** WBJEE 2023 Chemistry Q77 (critical temperature
+  of gases — chemistry, not surface tension). P01-filed items on the
+  dimensions of surface tension/energy stay with P01's dimension templates.
+  No P07 item was excluded for a figure.
+- **Tier-2 scope:** all eight are standard applications inside the syllabus
+  line for P07 (film force and work, thin-ring pull, floating needle, wetted
+  plates, short tube, accelerated lift, dropper).
+- **Verification design:** besides SPEC re-derivation, `FORMULAS` in the
+  exact-four test re-derives every numeric key from the printed stem in SI
+  units, independently of emitter and SPEC (the P06 Round-1 lesson); 18 SPEC
+  computes are also checked against hand-derived results of the cited papers.
+  Text-key templates are judged by fact tables in `verify_bank.py`, so their
+  content needs the reviewer's own physics check.
+- **Fixes made before commit:** source-paper numbers removed from parameter
+  pools; stems of eight templates reworded away from the source wording
+  (highest stem similarity to a source item is now 0.64, was 0.90);
+  capillary-mass items changed from grams to milligrams (gram-scale masses
+  would need a tube of centimetre radius); the JEE 2022 grease-stain idea
+  re-expressed as rainwater on a waxed car; `{a}`-style braces in two
+  concept lines rewritten.
+- **Data caveat:** the JEE JSON loses fraction bars and radicals in several
+  options; those were rebuilt from the physics, not from the printed key.
+- **Gate results:**
+  - verify_bank: 42 files, 3,740 questions, 0 failures
+  - render_check: 42 files, 3,740 questions, 0 failures
+  - calibration: regenerated; `--check` in sync (capacity 18,924)
+  - verify_corpus: 400/400 (109 figures); verify_solutions_sympy: 400/400
+  - tokens/links: 0 findings (633 files scanned, corpora present; the count
+    varies with the gitignored corpora); bump_version: in sync
+  - exact-four regression (`test_p07_exactfour.py`): 12/12
+  - 2,000-seed sweep of all 46 new templates: 0 key mismatches, 0 float
+    options, 0 sign defects. Six templates redraw some seeds by design (their
+    guards reject source-paper data or invalid draws)
+  - node tests: 271/271 pass, exit 0 (run alone, after calibration)
+  - practice matrix: SKIPPED (no puppeteer-core in sandbox; acknowledged,
+    same as P04–P06)
+- **Status:** awaiting independent Step 8 review. Not DONE.
