@@ -5286,4 +5286,5 @@ Tracker stays `GATES GREEN — Step 8 re-review pending`; P04 not DONE.
   - node tests: 271/271 pass, exit 0 (run alone, after calibration)
   - practice matrix: SKIPPED (no puppeteer-core in sandbox; acknowledged,
     same as P04–P06)
+- **Unit commit:** `b4b3576` (pushed). Milestone (a) mail ID `1a2a267003bf2e82`.
 - **Status:** awaiting independent Step 8 review. Not DONE.
