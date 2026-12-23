@@ -5382,3 +5382,152 @@ Tracker stays `GATES GREEN — Step 8 re-review pending`; P04 not DONE.
   closure. No PR or merge performed; that remains the owner's decision.
 
 - **Closure commit:** `b87696c` (pushed). Milestone (d) mail ID `1a2a37fc7813716b`.
+
+#### P08 Fluid Mechanics / Hydrostatics — Step 6 evidence: gates green (2026-12-23)
+
+- **Unit/baseline:** P08 (Phys-H), branch `arena/774f6077-jelet`, unit base
+  `8741b8b` (P07 closed), `main` base `26a4ea1`. Templates 4 → 81 (4 legacy + 77
+  new: 68 Tier-1 + 9 Tier-2); bank 40 → 324 Qs; unlimited total 3,736 → 4,020;
+  calibration capacity 18,972 → 22,119.
+- **Survey:** 101 items = 9 repo + 3 JELET 2026 + 7 WBJEE + 82 JEE Main tagged
+  P08. The JELET legacy 2017–2021 corpus was keyword-swept: no in-scope P08 item.
+- **Type inventory (every type is authored):**
+
+  | # | Template (`flu_*`) | Tier | Source (Tier 1) or scope reason (Tier 2) |
+  |--:|:--|:--:|:--|
+  | 1 | `depth_pressure_percent` | 1 | JEE Main 2021 JEE-P08-0060: percentage increase of the pressure on a submarine when its depth is doubled |
+  | 2 | `depth_difference` | 1 | JEE Main 2019 JEE-P08-0074: extra depth of a submarine from two pressure readings |
+  | 3 | `base_force` | 1 | JEE Main 2024 JEE-P08-0030: force exerted by a mercury column on the bottom of a tube, atmospheric pressure included |
+  | 4 | `partition_force` | 1 | JEE Main 2025 JEE-P08-0020: net force on a small window in a partition between two liquids |
+  | 5 | `lift_pressure` | 1 | JEE Main 2023 JEE-P08-0038: greatest pressure that the small piston of an automobile lift must bear |
+  | 6 | `lift_work` | 1 | JEE Main 2025 JEE-P08-0019: work done when the output piston of a hydraulic lift is raised |
+  | 7 | `press_diameter` | 1 | JEE Main 2021 JEE-P08-0063: load of a hydraulic press after both piston diameters are changed |
+  | 8 | `connected_vessels` | 1 | JEE Main 2025 JEE-P08-0015, 2022 0056 and 2020 0065: work done by gravity when two vessels are connected |
+  | 9 | `barometer_lift` | 1 | JELET 2026 Q52: reading of a barometer in an accelerating lift |
+  | 10 | `utube_liquids` | 1 | WBJEE 2025 Physics Q25: balance of three immiscible liquids in a U-tube; the levels are given in words here, not in a figure |
+  | 11 | `rotating_vessel` | 1 | JEE Main 2019 JEE-P08-0081: height difference of the liquid surface in a rotating cylinder |
+  | 12 | `rotating_tube` | 1 | JEE Main 2022 JEE-P08-0058: force of the liquid on the far end of a horizontal tube rotating about one end |
+  | 13 | `bubble_rises` | 1 | JEE Main 2026 JEE-P08-0002 and 2023 0039: volume of an air bubble at the surface of a lake |
+  | 14 | `submerged_height` | 1 | JEE Main 2026 JEE-P08-0004: submerged height of a floating block; WBJEE 2022 WBJEE-SOLVED-013: density from the submerged part |
+  | 15 | `volume_outside` | 1 | JEE Main 2025 JEE-P08-0013: volume of a floating cube outside the water |
+  | 16 | `extra_load_depth` | 1 | JEE Main 2026 JEE-P08-0010: mass of a coin that sinks a floating cube a little further |
+  | 17 | `max_load` | 1 | JEE Main 2019 JEE-P08-0075: greatest load that a floating block carries without going under |
+  | 18 | `hollow_sphere` | 1 | JELET 2026 Q65, JEE Main 2024 JEE-P08-0026 and 2020 0071: concentric cavity of a shell that just floats |
+  | 19 | `variable_density` | 1 | JEE Main 2020 JEE-P08-0072: least density of a liquid in which a sphere of radially varying density floats |
+  | 20 | `two_liquid_cylinder` | 1 | JELET 2025 q056: density of a cylinder floating across the boundary of two liquids |
+  | 21 | `oil_layer` | 1 | JEE Main 2019 JEE-P08-0079: density of an oil from the change of the part of a block under water |
+  | 22 | `interface_ratio` | 1 | WBJEE 2025 Physics Q33: solid floating at the boundary of water and mercury, ratio of the two parts of its volume |
+  | 23 | `ice_melts` | 1 | JELET 2022 q063: change of level when ice floating in a liquid of another density melts; ice holding a stone, cork or air is the standard extension |
+  | 24 | `boat_stone` | 2 | Archimedes' principle: level of a small pond when a stone is dropped from a boat into the water |
+  | 25 | `equal_weights` | 1 | JELET 2023 q055: two solids of equal weight but different density weighed under water |
+  | 26 | `sinking_acceleration` | 1 | JELET 2025 q048: acceleration of a stone of given relative density sinking in a lake without viscous drag |
+  | 27 | `float_oscillation` | 1 | JELET 2024 q056: small vertical oscillation of a floating cylinder |
+  | 28 | `bubble_mass` | 1 | JEE Main 2020 JEE-P08-0069: mass of a bubble from its upward acceleration in water |
+  | 29 | `warm_water_float` | 1 | JEE Main 2020 JEE-P08-0068: density ratio of water at two temperatures from the height of a floating cylinder |
+  | 30 | `rod_balance` | 1 | JEE Main 2025 JEE-P08-0021: cube on a balanced rod, partly immersed in water |
+  | 31 | `liquid_by_weighing` | 2 | Archimedes' principle: relative density of a liquid from weighings in air, water and the liquid |
+  | 32 | `solid_by_weighing` | 2 | Archimedes' principle: density of a solid from its weights in air and in water |
+  | 33 | `float_two_liquids` | 2 | law of floatation: density of a liquid from the submerged fractions of one body in water and in the liquid |
+  | 34 | `hose_holes` | 1 | JEE Main 2026 JEE-P08-0003: speed of water from the perforations of a spray gun |
+  | 35 | `pipe_speed_ratio` | 1 | JEE Main 2020 JEE-P08-0067: ratio of least and greatest speeds in a pipe of varying diameter |
+  | 36 | `tank_level_rate` | 1 | JEE Main 2023 JEE-P08-0041: rate of fall of the water level in a tank while a tap is open |
+  | 37 | `falling_stream` | 1 | JEE Main 2019 JEE-P08-0073: cross-section of a tap stream some distance below the tap |
+  | 38 | `bernoulli_drop` | 1 | JEE Main 2026 JEE-P08-0007: pressure difference between two sections of a horizontal pipe |
+  | 39 | `flow_rate` | 1 | JEE Main 2023 JEE-P08-0040 and 2022 0057: flow rate from the pressure drop along a tapering pipe |
+  | 40 | `pressure_fraction` | 1 | JEE Main 2020 JEE-P08-0066: speed where the pressure has fallen to half its value in a horizontal pipe |
+  | 41 | `valve_gauge` | 1 | JEE Main 2024 JEE-P08-0028 and 2025 0011: speed of water from the fall of a pressure gauge when a valve is opened |
+  | 42 | `wing_lift` | 1 | JEE Main 2024 JEE-P08-0027 and 0029: lift from the air speeds above and below the wings |
+  | 43 | `wing_percent` | 1 | JEE Main 2023 JEE-P08-0035: percentage difference of the air speeds over and under the wing of a loaded aircraft |
+  | 44 | `bernoulli_form` | 1 | JEE Main 2024 JEE-P08-0024: correct form of Bernoulli's equation; WBJEE 2019 WBJEE-SOLVED-106: when it holds |
+  | 45 | `loaded_tank` | 1 | JEE Main 2025 JEE-P08-0018 and 2022 0052: efflux speed from a tank with a load on the water surface |
+  | 46 | `jet_range` | 1 | JEE Main 2026 JEE-P08-0006: horizontal range of the jet from a tank standing on a block |
+  | 47 | `max_range_depth` | 1 | JEE Main 2021 JEE-P08-0064: depth of the hole for the greatest range; the tank is raised here |
+  | 48 | `two_holes` | 1 | JELET 2022 q051: holes at two depths of a tank that deliver equal flow rates |
+  | 49 | `steady_level` | 1 | JEE Main 2019 JEE-P08-0080 and 0082: steady water level in a tank that is filled and leaks at the same rate |
+  | 50 | `jet_force` | 1 | JEE Main 2022 JEE-P08-0047: force of a water jet that is stopped by a wall |
+  | 51 | `mesh_pressure` | 1 | JEE Main 2019 JEE-P08-0076: pressure of a stream on a mesh that passes, stops and reflects parts of it |
+  | 52 | `venturi` | 2 | study pack: Venturi meter, flow rate from the difference of two vertical water columns |
+  | 53 | `rising_pipe` | 2 | Bernoulli's theorem with a change of both height and cross-section |
+  | 54 | `reynolds_form` | 1 | JEE Main 2022 JEE-P08-0045: formula of the Reynolds number |
+  | 55 | `reynolds_flow` | 1 | JEE Main 2019 JEE-P08-0078: Reynolds number from the volume delivered by a pipe |
+  | 56 | `flow_nature` | 1 | JEE Main 2021 JEE-P08-0059: change in the nature of a flow when the rate of flow changes |
+  | 57 | `critical_speed` | 2 | critical velocity of a liquid in a pipe |
+  | 58 | `terminal_speed` | 1 | JEE Main 2026 JEE-P08-0001, 2022 0048 and 2021 0062: terminal velocity of a sphere |
+  | 59 | `viscosity_from_ball` | 1 | JEE Main 2025 JEE-P08-0016: viscosity of an oil from the terminal velocity of a steel ball |
+  | 60 | `bubble_viscosity` | 1 | JEE Main 2026 JEE-P08-0005, 2023 0042, 2022 0050 and 0053: viscosity from an air bubble rising steadily |
+  | 61 | `terminal_scaling` | 1 | JEE Main 2026 JEE-P08-0008, 2022 0044 and WBJEE 2016 WBJEE-SOLVED-029: terminal velocity proportional to the square of the radius |
+  | 62 | `drops_coalesce` | 1 | JEE Main 2026 JEE-P08-0009, 2024 0031 and 2023 0033: terminal velocity of a drop formed from equal droplets |
+  | 63 | `sphere_splits` | 1 | JEE Main 2019 JEE-P08-0077 and 2026 JEE-P07-0009: terminal velocity of the equal pieces of a sphere or drop |
+  | 64 | `same_mass` | 1 | JEE Main 2024 JEE-P08-0022: balls of equal mass and different radius in a medium of negligible density |
+  | 65 | `drag_from_mass` | 1 | JELET 2026 Q51, JEE Main 2025 JEE-P08-0017, 2024 0023, 2023 0037, 2022 0046 and 0054: viscous force at terminal velocity |
+  | 66 | `drag_from_radius` | 1 | JEE Main 2023 JEE-P08-0043 and 2021 0061: viscous force on a sphere of given radius at constant velocity |
+  | 67 | `fall_height` | 1 | JELET 2025 q065, JEE Main 2024 JEE-P08-0025 and 2022 0055: height of free fall that gives exactly the terminal velocity |
+  | 68 | `fall_height_scaling` | 1 | JEE Main 2020 JEE-P08-0070: height of free fall proportional to the fourth power of the radius |
+  | 69 | `heat_rate` | 1 | JELET 2022 q052: rate of heat production of a sphere at terminal velocity, proportional to the fifth power of the radius |
+  | 70 | `river_shear` | 1 | JEE Main 2022 JEE-P08-0051: depth of a river from the shearing stress between its layers |
+  | 71 | `plate_drag` | 2 | Newton's law of viscosity: force that drags a plate over a liquid film |
+  | 72 | `series_tubes` | 1 | JELET 2026 Q49: pressure differences across two capillary tubes joined in series |
+  | 73 | `pipe_flow_scaling` | 2 | Poiseuille's equation: flow rate after the length and radius of the tube are changed |
+  | 74 | `graph_shape` | 1 | JELET 2025 q051 and WBJEE 2026 Physics Q27: v-t graph of a sphere falling in a viscous fluid; WBJEE 2020 Physics Q3 and JEE Main 2025 JEE-P08-0014: terminal velocity against viscosity and radius |
+  | 75 | `statement_pair` | 1 | JEE Main 2023 JEE-P08-0032: two statements on the pressure in a liquid; WBJEE 2019 WBJEE-SOLVED-106: validity of Bernoulli's equation |
+  | 76 | `statement_select` | 1 | JEE Main 2025 JEE-P08-0014 and JEE-P07-0012: choose all correct statements on viscosity and flow |
+  | 77 | `assertion_reason` | 1 | JEE Main 2023 JEE-P08-0034 and 0036, 2022 0049: assertion and reason on terminal velocity, Pascal's law and viscosity |
+
+- **PYQ accounting:** 81 of the 82 JEE P08 items are cited in a template
+  docstring. The other one, JEE-P08-0012 (work done in splitting a drop), is a
+  surface-energy item and is covered in P07 by `sft_split_work_two_ways`.
+- **Exclusions with reasons:**
+  - JELET 2018 Q88 (strength of a thin cylindrical shell): strength of
+    materials, not fluid mechanics.
+  - Pendulum bob immersed in a liquid (JEE-P03-0239, 0264, 0365): simple
+    harmonic motion, filed under P03; the syllabus line for P08 has no SHM.
+  - Wire stretched by a load immersed in water (JEE-P06-0092): elasticity, P06.
+  - Error in a viscosity measurement (JEE-P01-0031) and dimensions of viscosity:
+    measurement and dimensions, P01. One assertion item only touches on each.
+  - Energy lost by a raindrop to air resistance (JEE-P04-0008): work and energy, P04.
+  - Nothing was excluded for a figure. The v–t graph items (JELET 2025 q051,
+    WBJEE 2026 Q27) and the U-tube (WBJEE 2025 Q25) are set in words.
+- **Printed keys that disagree with the physics as transcribed:** WBJEE 2025 Q33
+  (printed `B`, derived A) and WBJEE 2026 Q27 (printed `D`, derived B). They were
+  used for the question type only; no key was copied.
+- **Per-template yield:** every template exactly 4 (81 × 4 = 324); no pool
+  exhaustion; 324 distinct stems. Keys: A 86, B 77, C 83, D 78.
+- **Retained legacy:** the first four draws of `flu_upthrust`, `flu_pressure`,
+  `flu_hydraulic`, `flu_bernoulli_speed` keep IDs q001–q004, q011–q014,
+  q021–q024, q031–q034 and are byte-identical apart from `qNumber` (SHA-256 pins
+  and seed traces taken from base `26a4ea1`). The other legacy slots up to q040
+  are permanent holes; new items are q041–q348.
+- **Verification design (three code paths):**
+  1. the emitter computes the key from a closed form;
+  2. each SPEC solves a force, energy or volume balance on the printed numbers
+     and requires the printed conditions that select the law ("same material",
+     "diameter", "Stokes' law holds", "does not rebound" and so on);
+  3. `FORMULAS` in the exact-four test evaluates a separately written closed form
+     for all 69 numeric templates. 24 SPEC results are also checked against the
+     cited papers.
+  - `test_every_printed_number_matters` trebles each printed number in turn (1,024
+    changes): all are rejected or change the key. It found one blind spot before
+    commit (the `1 −` in `variable_density` was not read), now fixed.
+  - The 8 text-key templates are judged by fact tables and sampled functions in
+    `verify_bank.py`; their content needs the reviewer's own physics check.
+- **P07 review minors applied here:** key size rank varies in every template (no
+  rank above 60 percent of draws); study-pack examples EX01/EX02 and the MCQ
+  values are avoided; conditions are read by the SPECs.
+- **Originality:** no draw in a 250-seed sample of each template repeats the
+  number set of its cited JEE item; highest word similarity to a cited JEE stem is
+  0.71 (`flu_same_mass`, a short stem). Highest similarity of a shipped stem to a
+  JELET item is 0.60; the WBJEE items were read by eye, not scanned.
+- **Gate results:**
+  - verify_bank: 42 files, 4,020 questions, 0 failures
+  - render_check: 42 files, 4,020 questions, 0 failures
+  - calibration: regenerated; `--check` in sync (capacity 22,119)
+  - verify_corpus: 400/400 (109 figures); verify_solutions_sympy: 400/400
+  - tokens/links: 0 findings (633 files scanned, six corpora present; the count
+    varies with the gitignored corpora); bump_version: in sync
+  - exact-four tests: `test_p08_exactfour.py` 15/15; the other 17 suites also pass
+  - 2,000-seed sweep of all 77 new templates: 153,907 draws, 0 key mismatches, 0 repeated
+    options (93 seeds of `statement_pair` redraw by design)
+  - node tests: 271/271 pass, exit 0 (run alone, after calibration; includes `--check`)
+  - practice matrix: SKIPPED (no puppeteer-core in sandbox; acknowledged, same as
+    P04–P07)
+- **Status at this commit:** awaiting independent Step 8 review.

@@ -71,7 +71,7 @@
 | P05 | PHYS | Gravitation | 4 | 35 | 0 | 35 | 39 | 156 | DONE (exact-four) | 35 new templates (`35` Tier-1 + `0` Tier-2) on `arena/66b577ec-jelet` (base `49c43b0`, unit `614bdbe`); Round-1 CHANGES REQUIRED (1 MAJOR `g_percent_depth_height` stem math-mode defect + 2 MINOR) remediated in `948b566`; delta re-review **APPROVE** (2026-12-20) — closed **DONE** at Step 9; PR opened at owner request, merge awaits owner decision |
 | P06 | PHYS | Elasticity | 4 | 27 | 0 | 27 | 31 | 124 | DONE (exact-four) | 27 new templates (`27` Tier-1 + `0` Tier-2) on `arena/66b577ec-jelet` (base `49c43b0`, unit `8cd3d97`); Round-1 **CHANGES REQUIRED** (1 BLOCKER `elastic_moduli_relation` wrong physics — ν=(n−2)/(2n) corrected to ν=n/2−1, physical pool n∈(2,3], q049–q052 regenerated, first-principles guard added — remediated in `404f044`; + 1 MINOR tokens file-count variance, corpora presence only); delta re-review **APPROVE** (2026-12-21) — closed **DONE** at Step 9 |
 | P07 | PHYS | Surface Tension | 4 | 37 | 8 | 45 | 49 | 196 | DONE (exact-four) | 45 new templates (`37` Tier-1 + `8` Tier-2) on `arena/774f6077-jelet` (base `26a4ea1`, unit `b4b3576`); Round-1 **CHANGES REQUIRED** at `222d419` (2 MAJOR: two P08-scope templates removed, h·r = constant family added; 8 MINOR), remediated in `3b22ea6`; delta re-review **APPROVE** (2026-12-23; 4 non-blocking minors listed in `record.md`) — closed **DONE** at Step 9 |
-| P08 | PHYS | Fluid Mechanics / Hydrostatics | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
+| P08 | PHYS | Fluid Mechanics / Hydrostatics | 4 | 68 | 9 | 77 | 81 | 324 | GATES GREEN — Step 8 review pending | 77 new templates (`68` Tier-1 + `9` Tier-2) on `arena/774f6077-jelet` (unit base `8741b8b`); evidence in `record.md`; independent Step 8 review pending |
 | P11 | PHYS | Thermodynamics | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
 | P13 | PHYS | Refraction of Light | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
 | P14 | PHYS | Lens | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
@@ -92,8 +92,9 @@
 
 ## Summary
 
-- Units: **42** · Current authored totals: **791 templates / 3,736 questions**
-  (`18` DONE units: `M01–M11`, `P01–P07`; `24` units `NOT STARTED`).
+- Units: **42** · Current authored totals: **868 templates / 4,020 questions**
+  (`18` DONE units: `M01–M11`, `P01–P07`; `P08` gates green with Step 8
+  review pending; `23` units `NOT STARTED`).
   Owner amendment (2026-12-06): every type/template — existing and new — emits
   exactly 4 questions when its unit is processed or normalized; the legacy-count
   freeze is superseded.
