@@ -5381,3 +5381,4 @@ Tracker stays `GATES GREEN — Step 8 re-review pending`; P04 not DONE.
   40 → 196 Qs, unlimited total 3,736, calibration capacity 18,972. Docs-only
   closure. No PR or merge performed; that remains the owner's decision.
 
+- **Closure commit:** `b87696c` (pushed). Milestone (d) mail ID `1a2a37fc7813716b`.
