@@ -5133,3 +5133,43 @@ Tracker stays `GATES GREEN — Step 8 re-review pending`; P04 not DONE.
   `elastic_moduli_relation` emitter/SPEC/docstring fix, q049–q052
   regeneration, remediation gates. Tracker stays pending; P06 is
   **not** DONE until delta APPROVE.
+
+#### Step 8 delta re-review verdict — APPROVE; Step 9 closure (2026-12-21)
+
+- **Delta re-review verdict (reviewer, range `8cd3d97..404f044`): APPROVE** —
+  the Round-1 BLOCKER is genuinely fixed, not papered over: emitter
+  `ans = n/2 − 1` from Y = 2G(1+ν) with the pool restricted to physical
+  isotropic n ∈ (2, 3]; SPEC `compute` corrected to match; docstring trace
+  corrected (ν = 0.25). Regenerated q049–q052 verified first-principles
+  (n=2.8→2/5 key C, 2.2→1/10 key C, 2.3→3/20 key C, 2.9→9/20 key A; all
+  ν ∈ (0, ½]; step 1 → step 2 → verification note consistent; no residual
+  "(n−2)/(2n)" text). JSON-level diff proves bank + solutions changes are
+  confined to q049–q052 (no renumbering; totals still 124 / 3,580).
+  First-principles sweep of all 108 new items: 0 failures (100 exact
+  Fraction checks + 4 gas-compression log keys + 4 shear-angle π keys);
+  2,000-seed emitter sweep of the fixed template: 0/2000 keyed-option
+  mismatches vs n/2 − 1, 0 float options. The new
+  `test_elastic_moduli_relation_first_principles` guard derives expected ν
+  independently of emitter and SPEC — closing the exact blind spot that
+  let Round 1 through (suite 11/11). Retained legacy 16 re-verified
+  byte-identical; solutions still 124 `method:"sympy"`. Gates reproduced
+  green on the fix tree: verify_bank 42/3,580/0 · render 3,580/0 ·
+  corpus 400/400 · solutions 400/400 · tokens 0 findings (624 files) ·
+  bump in sync · exact-four 11/11 · targeted phase17+phase18 42/42 exit 0
+  (incl. both calibration `--check` runs, ~22 min each). Calibration
+  untouched is legitimate: pool cardinality unchanged (10→10) and P06
+  sampled capacity recomputed = 330, exactly the committed report.
+- **Reviewer caveats acknowledged (none blocking):** (1) corpus provenance
+  for the JELET-2021 Q90 trace is unverifiable from committed files
+  (`google_drive/` gitignored) — ν = 0.25 is the correct isotropic value
+  for n = 2.5 regardless, so the content is right either way; (2) the
+  Step-6 text above retains pre-remediation counts (append-only history;
+  the remediation section supersedes with verified counts); (3) the two
+  calibration `--check` gates cost ~22 min CPU each — budget similarly
+  for future unit re-reviews.
+- **Disposition: APPROVED.** Step 8 is complete; **P06 marked DONE
+  (exact-four)** — 27 new templates (27 Tier-1 + 0 Tier-2), bank 40→124 Qs,
+  unlimited total 3,580, calibration capacity 17,757. No merge performed;
+  PR disposition remains the owner's. Infra: sandbox wipe at closure
+  start (HEAD → base `49c43b0`, venv lost) — recovered via fetch +
+  `reset --hard` to `404f044`; worktree clean, docs-only closure.
