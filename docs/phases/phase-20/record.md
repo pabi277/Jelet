@@ -5347,4 +5347,5 @@ Tracker stays `GATES GREEN — Step 8 re-review pending`; P04 not DONE.
   - calibration: regenerated; `--check` in sync (capacity 18,972)
   - node tests: 271/271 pass, exit 0 (run alone, after calibration; includes `--check`)
   - practice matrix: SKIPPED (no puppeteer-core in sandbox; acknowledged)
+- **Remediation commit:** `3b22ea6` (pushed). Milestone (c) mail ID `1a2a2eb73cf636d0`.
 - **Status:** awaiting independent delta re-review. Not DONE.
