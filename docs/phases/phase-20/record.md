@@ -5630,6 +5630,7 @@ Tracker stays `GATES GREEN — Step 8 re-review pending`; P04 not DONE.
   corpus 400/400 · solutions 400/400 · tokens 0 findings · bump in
   sync · exact-four 17/17 · mutation probes above · calibration:
   regenerated (capacity 22,119 → 22,107; P08 sampled 3,207 → 3,195) · targeted node phase17+phase18: 42/42 pass, exit 0 (incl. both calibration `--check` runs).
+- Milestone (c) mail ID `1a2ad30fafaac8c5` (remediation commit `f276ecf`).
 - **Delta re-review requested** (range `36e81a0..<this commit>`):
   MAJOR + all in-range MINORs above. Tracker stays NOT STARTED;
   P08 is **not** DONE until delta APPROVE.
