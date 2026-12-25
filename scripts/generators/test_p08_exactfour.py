@@ -26,7 +26,7 @@ import sympy as sp
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from generators.base import SeededRNG
 from generators.bank_builder import EXACT_FOUR_UNITS, LEGACY_ID_SLOTS, build_unit, unit_classes
-from generators.verify_bank import SPECS, _extract_params, _norm_txt, _parse_value
+from generators.verify_bank import SPECS, _extract_params, _norm_txt, _parse_value, _p08_graph_judge
 
 ROOT = Path(__file__).resolve().parents[2]
 LEGACY_P08 = ["flu_upthrust", "flu_pressure", "flu_hydraulic", "flu_bernoulli_speed"]
@@ -55,7 +55,7 @@ RETAINED_LEGACY_SHA256 = {
     "unlim-P08-q034": "fbc1a7a9e0d4465b65d4a3769f82d23018824854d23c961f3d4d7a17d2a8fb15",
 }
 REMOVED_LEGACY_IDS = {
-    f"unlim-P07-q{i:03d}" for start in (5, 15, 25, 35) for i in range(start, start + 6)
+    f"unlim-P08-q{i:03d}" for start in (5, 15, 25, 35) for i in range(start, start + 6)
 }
 FLOAT_OPTION = re.compile(r"\d\.\d{3,}")
 # LaTeX commands whose leading backslash must be doubled in source, i.e. the
@@ -139,7 +139,7 @@ FORMULAS = {
     "flu_wing_lift": lambda v, s: v("air is $") * (v("lower surface and at $")**2 - v("moves at $")**2) * v("wing area of $") / (2 * v("g=")),
     "flu_wing_percent": lambda v, s: 100 * v("mass $") * 1000 * v("g=") / (v("wing area $") * v("air is $") * v("surfaces is $")**2),
     "flu_loaded_tank": lambda v, s: sp.sqrt(2 * v("g=") * v("wall $") * _CM + 2 * v("load of $") * v("g=") / (v("cross-section $") * v("water is $"))),
-    "flu_jet_range": lambda v, s: 2 * sp.sqrt(v("side wall $") * (v("platform $") + v("depth of $") - v("side wall $"))),
+    "flu_jet_range": lambda v, s: 2 * sp.sqrt(v("edge of the platform, $") * (v("platform $") + v("depth of $") - v("edge of the platform, $"))),
     "flu_max_range_depth": lambda v, s: (v("depth of $") + v("platform $")) / 2,
     "flu_two_holes": lambda v, s: sp.sqrt(v("has radius $")**2 * sp.sqrt(v("and lies $") / v("second lies $"))),
     "flu_steady_level": lambda v, s: (v("tank at $") / v("area $"))**2 / (2 * v("g=")),
@@ -159,7 +159,7 @@ FORMULAS = {
     "flu_same_mass": lambda v, s: v("speed of $") * v("ball of radius $") / v("a radius of $"),
     "flu_drag_from_mass": lambda v, s: v("mass $") * v("g=") * (1 - v("liquid of density $") / v("$ and density $")),
     "flu_drag_from_radius": lambda v, s: sp.Rational(4, 3) * v("radius $")**3 * (v("$ and density $") - v("liquid of density $")) * v("g=") / 1000,
-    "flu_fall_height": lambda v, s: _stokes(v("radius $"), v("$ and density $") - v("liquid of density $"), v("viscosity $"), v("g="))**2 / (2 * v("g=")) / _CM,
+    "flu_fall_height": lambda v, s: _stokes(v("radius $"), v("$ and density $") - v("liquid of density $"), v("viscosity $"), v("g="))**2 / (2 * v("g=")) / _MM,
     "flu_fall_height_scaling": lambda v, s: v("dropped from $") * (v("material with radius $") / v("ball of radius $"))**4,
     "flu_heat_rate": lambda v, s: v("rate of $") * (v("material with radius $") / v("sphere of radius $"))**5,
     "flu_river_shear": lambda v, s: v("moves at $") / v("layers is $"),
@@ -299,7 +299,7 @@ class P08ExactFourRegression(unittest.TestCase):
             ("flu_rod_balance", {"e": 10, "x": 2, "m": 200, "y": 25, "f": 50, "rho": 1}, 3000),  # JEE 2025
             ("flu_lift_pressure", {"M": 5000, "S": 250, "g": g}, 2000),                         # JEE 2023
             ("flu_tank_level_rate", {"S": 750, "s": 500, "v": 30}, 2),                          # JEE 2023
-            ("flu_fall_height", {"r": F(1, 10), "rb": 10**4, "rl": 1000, "eta": F(1, 10**5), "g": g}, 2000),  # JEE 2022
+            ("flu_fall_height", {"r": F(1, 10), "rb": 10**4, "rl": 1000, "eta": F(1, 10**5), "g": g}, 20000),  # JEE 2022 (mm)
             ("flu_press_diameter", {"M": 100, "k": 4, "q": 4}, 25600),                          # JEE 2021
             ("flu_max_load", {"e": 50, "rho": 1000, "f": 30}, F(175, 2)),                       # JEE 2019
             ("flu_mesh_pressure", {"f1": 50, "f2": 25, "f3": 25}, F(3, 4)),                     # JEE 2019
@@ -473,6 +473,26 @@ class P08ExactFourRegression(unittest.TestCase):
                 other = f"{float(m.group()) * 3:g}"
                 mutated = stem[:m.start()] + other + stem[m.end():]
                 self.assertFalse(self._still_verifies(q, mutated), f"{q['id']}: {m.group()} ignored in {mutated}")
+
+    def test_variable_density_exponents_must_match(self):
+        """The r^n/R^n law: changing only the R exponent must reject."""
+        for q in self.bank["questions"]:
+            if _tpl_of(q) != "flu_variable_density":
+                continue
+            mutated = re.sub(r"R\^\{(\d+)\}", lambda m: "R^{%d}" % (int(m.group(1)) + 1), q["stemLatex"], count=1)
+            self.assertNotEqual(mutated, q["stemLatex"], q["id"])
+            self.assertFalse(self._still_verifies(q, mutated), q["id"])
+
+    def test_graph_shape_only_one_true_description(self):
+        """Step-8 MAJOR guard: v_t against eta is a rectangular hyperbola,
+        which also falls ever more slowly towards zero; the judge rejects
+        any draw offering both descriptions."""
+        p = {"yy": "the terminal speed", "xx": "the coefficient of viscosity of the liquid"}
+        both = [{"id": "A", "latex": r"\text{a rectangular hyperbola}"},
+                {"id": "B", "latex": r"\text{a curve that falls ever more slowly towards zero}"}]
+        with self.assertRaises(AssertionError):
+            _p08_graph_judge(p, both)
+        self.assertEqual(_p08_graph_judge(p, both[:1]), r"\text{a rectangular hyperbola}")
 
     def test_scope_and_study_pack_values(self):
         """No surface-tension item, and no worked example or study-pack MCQ

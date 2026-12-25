@@ -624,7 +624,7 @@ class P08InterfaceRatio(_P08Table):
     POOL = [(r, a, b) for r in (1200, 1500, 2700, 4000, 7000, 7600, 7800) for a, b in ((1000, 13600), (800, 13600), (1000, 1600), (900, 3000)) if a < r < b
             and R(b - r, r - a).q <= 12 and R(b - r, r - a) != 1]
     STEM = (r"A solid of density $<r>\,\text{kg/m}^3$ floats, completely covered, at the boundary of two liquids of densities $<r1>\,\text{kg/m}^3$ and "
-            r"$<r2>\,\text{kg/m}^3$. The ratio (volume in the lighter liquid) : (volume in the denser liquid), as a fraction, is")
+            r"$<r2>\,\text{kg/m}^3$. The ratio (volume in the lighter liquid) : (volume in the denser liquid) is")
     CONCEPT = r"$\rho(V_1+V_2)=\rho_1V_1+\rho_2V_2$."
     STEPS = [("Collect the volumes", r"$V_1(\rho-\rho_1)=V_2(\rho_2-\rho)$."),
              ("Ratio", r"$\dfrac{V_1}{V_2}=\dfrac{<r2>-<r>}{<r>-<r1>}=<ans>$.")]
@@ -645,12 +645,16 @@ class P08IceMelts(_P08Table):
     WORDS = [r"\text{higher than before}", r"\text{lower than before}", r"\text{the same as before}", r"\text{higher or lower, depending on the mass of the ice}"]
     PURE = (r"A piece of pure ice floats in a liquid of density $<liq>\,\text{kg/m}^3$ in a beaker. The density of water is $1000\,\text{kg/m}^3$, and the volumes of the liquid "
             r"and the melted ice simply add. After all the ice has melted, the level in the beaker is")
-    LOADED = (r"A piece of ice with $\text{<thing>}$ frozen inside it floats in a beaker of water. The mass and any buoyancy of trapped air are negligible. After all the ice has "
+    LOADED = (r"A piece of ice with $\text{<thing>}$ frozen inside it floats in a beaker of water. After all the ice has "
               r"melted, the level of the water is")
+    LOADED_AIR = (r"A piece of ice with $\text{<thing>}$ frozen inside it floats in a beaker of water. The mass and any buoyancy of trapped air are negligible. After all the ice has "
+                  r"melted, the level of the water is")
     CONCEPT = r"Compare the volume displaced while floating with the volume present after melting."
 
     def stem_text(self, p):
-        return self.LOADED if p.thing else self.PURE
+        if not p.thing:
+            return self.PURE
+        return self.LOADED_AIR if p.thing == "a bubble of air" else self.LOADED
 
     def solve(self, p):
         i = {"a small stone": 1, "a steel ball": 1}.get(p.thing, 2) if p.thing else (0 if p.liq > 1000 else 1 if p.liq < 1000 else 2)
@@ -772,9 +776,9 @@ class P08WarmWaterFloat(_P08Table):
     NAMES = "L x1 x2"
     POOL = [(L, a, b) for L in (50, 60, 80, 120) for a in (10, 12, 15, 20) for b in (6, 8, 9, 11, 14, 16, 18) if abs(a - b) in (2, 3, 4)]
     STEM = (r"A uniform cylinder of length $<L>\,\text{cm}$, whose own expansion is negligible, floats upright in a liquid with $<x1>\,\text{cm}$ above the surface at temperature "
-            r"$t_1$ and $<x2>\,\text{cm}$ above the surface at temperature $t_2$. The ratio (density of the liquid at $t_2$) : (density at $t_1$), as a fraction, is")
+            r"$t_1$ and $<x2>\,\text{cm}$ above the surface at temperature $t_2$. The ratio (density of the liquid at $t_2$) : (density at $t_1$) is")
     CONCEPT = r"The weight is constant, so (density of the liquid) $\times$ (submerged length) is constant."
-    STEPS = [("Submerged lengths", r"$<L>-<x1>=<s1>\,\text{cm}$ and $<L>-<x2>=<s2>\,\text{cm}$."), ("Ratio", r"$\dfrac{\rho_2}{\rho_1}=\dfrac{<s1>}{<s2>}=<ans>$.")]
+    STEPS = [("Submerged lengths", r"$<L>-<x1>=<s1>\,\text{cm}$ and $<L>-<x2>=<s2>\,\text{cm}$."), ("Ratio", r"$\rho_1\cdot<s1>=\rho_2\cdot<s2>$ gives $\dfrac{\rho_2}{\rho_1}=\dfrac{<s1>}{<s2>}$.")]
 
     def solve(self, p):
         a, b = p.L - p.x1, p.L - p.x2
@@ -878,7 +882,7 @@ class P08PipeSpeedRatio(_P08Table):
     NAMES = "D d"
     POOL = [(6, 4), (5, 2), (10, 4), (8, 6), (9, 6), (5, 4), (10, 8), (7, 5), (6, 5), (12, 9), (5, 3), (10, 6)]
     STEM = (r"An ideal liquid flows steadily through a pipe whose diameter varies between a greatest value of $<D>\,\text{cm}$ and a least value of $<d>\,\text{cm}$. "
-            r"The ratio (least speed) : (greatest speed) of the liquid, as a fraction, is")
+            r"The ratio (least speed) : (greatest speed) of the liquid is")
     CONCEPT = r"$Av$ is constant and $A\propto D^2$, so $v\propto\dfrac{1}{D^2}$."
     STEPS = [("Where the speeds occur", "The speed is least at the widest part and greatest at the narrowest part."),
              ("Ratio", r"$\left(\dfrac{<d>}{<D>}\right)^2=<ans>$.")]
@@ -1084,7 +1088,7 @@ class P08JetRange(_P08Table):
     template = "flu_jet_range"; difficulty = "medium"; tags = ["fluids", "efflux", "projectile"]
     NAMES = "H S y"
     POOL = [(H, s, y) for H in (40, 50, 60, 80, 90, 100, 120) for s in (20, 30, 40, 50, 60, 80) for y in range(5, 100, 5) if y < H and H != s and sp.sqrt(y * (H + s - y)).is_Integer]
-    STEM = (r"A wide open tank stands on a platform $<S>\,\text{cm}$ above the ground and holds water to a depth of $<H>\,\text{cm}$. A small hole is made in the side wall "
+    STEM = (r"A wide open tank stands on a platform $<S>\,\text{cm}$ above the ground and holds water to a depth of $<H>\,\text{cm}$. A small hole is made in the side wall at the edge of the platform, "
             r"$<y>\,\text{cm}$ below the water surface. The jet first strikes the ground at a horizontal distance from the hole of (in cm)")
     CONCEPT = r"$v=\sqrt{2gy}$ and the fall from height $z$ takes $t=\sqrt{\dfrac{2z}{g}}$, so $x=2\sqrt{yz}$."
     STEPS = [("Height of the hole above the ground", r"$z=<S>+<H>-<y>=<z>\,\text{cm}$."), ("Range", r"$x=2\sqrt{<y>\cdot<z>}=<ans>\,\text{cm}$.")]
@@ -1474,17 +1478,23 @@ class P08FallHeight(_P08Table):
 
     template = "flu_fall_height"; difficulty = "hard"; tags = ["fluids", "stokes", "free-fall"]
     NAMES = "r rb rl eta"
-    POOL = [(r, b, l, e) for r in ("1", "1.5", "2", "3") for b, l in _P08_BALLS for e in ("0.04", "0.05", "0.06", "0.07", "0.08", "0.1", "0.12", "0.14", "0.16", "0.2", "0.4")
-            if _p08_vt(r, b, l, e).q == 1 and (_p08_vt(r, b, l, e)**2 / 200).q in (1, 2) and 20 <= _p08_vt(r, b, l, e) <= 80]
+    # Entry Reynolds numbers are all below 1 (max 3/4), so Stokes' law is
+    # realistic at the entry speed (Step-8 remediation; the old pool
+    # reached Reynolds numbers of roughly 2 to 48).
+    POOL = [("1.5", 10000, 1000, "0.45"), ("1.5", 8000, 800, "0.36"), ("2", 10000, 1000, "0.8"),
+            ("2", 8000, 800, "0.8"), ("2", 6300, 900, "0.48"), ("2.5", 8700, 1500, "1"),
+            ("2.5", 8000, 800, "1"), ("2.5", 10000, 1000, "1"), ("3", 8700, 1500, "1.44"),
+            ("3", 6300, 900, "1.08"), ("3", 8000, 800, "1.28"), ("3", 10000, 1000, "1.44"),
+            ("3", 10000, 1000, "1.2"), ("3", 8000, 800, "1.2")]
     STEM = (r"A small ball of radius $<r>\,\text{mm}$ and density $<rb>\,\text{kg/m}^3$ is dropped from rest at a height $h$ above the surface of a deep liquid of density "
             r"$<rl>\,\text{kg/m}^3$ and coefficient of viscosity $<eta>\,\text{Pa s}$. Its velocity does not change after it enters the liquid. Assume that Stokes' law holds in the liquid and that "
-            r"the drag of air is negligible, with $g=10\,\text{m/s}^2$. The value of $h$ is (in cm)")
+            r"the drag of air is negligible, with $g=10\,\text{m/s}^2$. The value of $h$ is (in mm)")
     CONCEPT = r"The speed of free fall $\sqrt{2gh}$ must equal the terminal speed $v_t=\dfrac{2r^2(\rho-\sigma)g}{9\eta}$."
     STEPS = [("Terminal speed", r"$v_t=\dfrac{2\left(<r>\times10^{-3}\right)^2\cdot(<rb>-<rl>)\cdot10}{9\cdot<eta>}\,\text{m/s}=<v>\,\text{cm/s}$."),
-             ("Height", r"$h=\dfrac{v_t^2}{2g}=\dfrac{<v>^2}{2\cdot1000}=<ans>\,\text{cm}$.")]
+             ("Height", r"$h=\dfrac{<v>^2}{2\cdot1000}\,\text{cm}=\dfrac{<v>^2}{200}\,\text{mm}=<ans>\,\text{mm}$.")]
 
     def solve(self, p):
-        v = _p08_vt(p.r, p.rb, p.rl, p.eta); h = v**2 / 2000
+        v = _p08_vt(p.r, p.rb, p.rl, p.eta); h = v**2 / 200
         return h, [2 * h, h / 2, 4 * h, v / 10, h * 10], {"v": v}
 
 
@@ -1565,7 +1575,7 @@ class P08SeriesTubes(_P08Table):
     NAMES = "p q"
     POOL = [(p, q) for p in (2, 3, 4, 6, 8) for q in (2, 3) if (p, q) != (2, 2)]
     STEM = (r"Two narrow tubes $A$ and $B$ are joined end to end and carry the same streamline flow of a viscous liquid. Tube $B$ is $<p>$ times as long as $A$, and its radius is $<q>$ times that "
-            r"of $A$. The ratio (pressure difference across $A$) : (pressure difference across $B$), as a fraction, is")
+            r"of $A$. The ratio (pressure difference across $A$) : (pressure difference across $B$) is")
     CONCEPT = r"Poiseuille's equation $Q=\dfrac{\pi\,\Delta P\,r^4}{8\eta L}$ with equal $Q$ gives $\Delta P\propto\dfrac{L}{r^4}$."
     STEPS = [("Write the ratio", r"$\dfrac{\Delta P_A}{\Delta P_B}=\dfrac{L_A}{L_B}\left(\dfrac{r_B}{r_A}\right)^4$."), ("Substitute", r"$\dfrac{<q>^4}{<p>}=<ans>$.")]
 
@@ -1622,7 +1632,12 @@ class P08GraphShape(_P08Table):
         return self.SHAPES[s], [], {"rel": rel}
 
     def options(self, rng, p, gold, wrong):
-        rest = [w for w in self.SHAPES.values() if w != gold]
+        # A rectangular hyperbola (v_t against eta) also falls ever more
+        # slowly towards zero, so the decay description is never offered
+        # alongside it: exactly one option may be true (Step-8 MAJOR).
+        gold_key = next(k for k, w in self.SHAPES.items() if w == gold)
+        rest = [w for k, w in self.SHAPES.items()
+                if k != gold_key and not (gold_key == "hyperbola" and k == "decay")]
         return build_options_text(rng, [gold] + rng.sample(rest, 3), [0])
 
 

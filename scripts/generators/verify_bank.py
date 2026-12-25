@@ -1427,10 +1427,10 @@ def _p08_rx(text):
     return re.escape(text).replace(r"\#", r"([\d.]+)").replace("#", r"([\d.]+)").replace(r"\&", r"([^{}]+)").replace("&", r"([^{}]+)").replace("@", ".*?")
 
 
-def _p08_spec(need, compute, words=(), text=False, optional=None, **params):
+def _p08_spec(need, compute, words=(), text=False, optional=None, extra=None, **params):
     """SPEC whose stem must also contain every phrase of `need`."""
     spec = {"params": {k: _p08_rx(v) for k, v in params.items()}, "strings": tuple(words), "compute": compute,
-            "check_stem": lambda s, p: all(x in s for x in need)}
+            "check_stem": lambda s, p: all(x in s for x in need) and (extra is None or extra(s, p))}
     if text:
         spec["text"] = True
     if optional:
@@ -1536,6 +1536,8 @@ def _p08_graph_judge(p, opts):
         shape = "a rectangular hyperbola"
     else:
         shape = "a curve that rises ever more slowly and levels off" if ys[0] < ys[1] < ys[2] else "a curve that falls ever more slowly towards zero"
+    if shape == "a rectangular hyperbola" and any("falls ever more slowly" in (o["latex"] if isinstance(o, dict) else str(o)) for o in opts):
+        raise AssertionError("P08 graph: hyperbola and decay-to-zero both offered")
     return r"\text{%s}" % shape
 
 
@@ -6304,15 +6306,15 @@ SPECS = {
         lambda p: _p08_root(p["P1"] * 10**5 + p["rho"] * p["g"] * _P08_X - p["P2"] * 10**5),
         rho=r"\rho=#\,\text{kg/m}^3$", P1=r"P_1=#\times10^5\,\text{Pa}$", P2=r"P_2=#\times10^5\,\text{Pa}$", g=r"$g=#\,\text{m/s}^2$"),
     "flu_base_force": _p08_spec(
-        ("open to the atmosphere", r"atmospheric pressure is $10^5\,\text{Pa}$", "force exerted by the liquid on the base is (in N)"),
+        ("vertical cylindrical vessel", "open to the atmosphere", r"atmospheric pressure is $10^5\,\text{Pa}$", "force exerted by the liquid on the base is (in N)"),
         lambda p: _p08_root(_P08_X / (p["S"] / 10**4) - _P08_PA - p["rho"] * p["g"] * p["h"] / 100),
         S=r"base of area $#\,\text{cm}^2$", h=r"height of $#\,\text{cm}$", rho=r"density $#\,\text{kg/m}^3$", g=r"$g=#\,\text{m/s}^2$"),
     "flu_partition_force": _p08_spec(
-        ("filled to the same level", "net force of the two liquids on the window is (in N)"),
+        ("vertical partition", "filled to the same level", "net force of the two liquids on the window is (in N)"),
         lambda p: abs((_P08_PA + p["r2"] * p["g"] * p["h"]) - (_P08_PA + p["r1"] * p["g"] * p["h"])) * p["S"] / 10**4,
         r1=r"densities $#\,\text{kg/m}^3$", r2=r"and $#\,\text{kg/m}^3$", S=r"window of area $#\,\text{cm}^2$", h=r"depth of $#\,\text{m}$", g=r"$g=#\,\text{m/s}^2$"),
     "flu_lift_pressure": _p08_spec(
-        ("hydraulic lift", "both pistons at the same level", "smaller piston is (in kPa)"),
+        ("greatest extra pressure", "hydraulic lift", "both pistons at the same level", "smaller piston is (in kPa)"),
         lambda p: _p08_root(_P08_X * 1000 * p["S"] / 10**4 - p["M"] * p["g"]),
         M=r"up to $#\,\text{kg}$", S=r"area $#\,\text{cm}^2$", g=r"$g=#\,\text{m/s}^2$"),
     "flu_lift_work": _p08_spec(
@@ -6375,7 +6377,7 @@ SPECS = {
     "flu_variable_density": _p08_spec(
         ("solid sphere of radius $R$", "least density of a liquid in which the sphere can float", r"\rho(r)=\rho_0\left(1-\dfrac", r"k\rho_0$"),
         lambda p: sp.integrate(4 * _P08_X**2 * (1 - _P08_X**p["n"] / p["q"]), (_P08_X, 0, 1)) / sp.Rational(4, 3),
-        n=r"\dfrac{r^{#}}", q=r"}}{#R^{"),
+        extra=lambda s, p: p["n"] == p["n2"], n=r"\dfrac{r^{#}}", q=r"}}{#R^{", n2=r"R^{#}"),
     "flu_two_liquid_cylinder": _p08_spec(
         ("do not mix", "axis vertical", "being in the denser liquid and the rest in the other liquid", r"density of the cylinder is (in $\text{kg/m}^3$)"),
         lambda p: _p08_root(_P08_X * p["L"] - max(p["r1"], p["r2"]) * p["y"] - min(p["r1"], p["r2"]) * (p["L"] - p["y"])),
@@ -6442,7 +6444,7 @@ SPECS = {
         lambda p: _p08_root(p["S"] * 100 * p["v"] - p["n"] * p["s"] * _P08_X * 100),
         v=r"moves at $#\,\text{cm/s}$", S=r"cross-sectional area $#\,\text{cm}^2$", n=r"with $#$ equal holes", s=r"each of area $#\,\text{mm}^2$"),
     "flu_pipe_speed_ratio": _p08_spec(
-        ("flows steadily", "whose diameter varies", "(least speed) : (greatest speed)"),
+        ("ideal liquid", "flows steadily", "whose diameter varies", "(least speed) : (greatest speed)"),
         lambda p: _p08_root(_P08_X * p["D"]**2 - p["d"]**2),
         D=r"greatest value of $#\,\text{cm}$", d=r"least value of $#\,\text{cm}$"),
     "flu_tank_level_rate": _p08_spec(
@@ -6450,7 +6452,7 @@ SPECS = {
         lambda p: _p08_root(p["S"] * 100 * _P08_X - p["s"] * p["v"] * 10),
         S=r"horizontal cross-section $#\,\text{cm}^2$", s=r"tap of cross-section $#\,\text{mm}^2$", v=r"at $#\,\text{cm/s}$"),
     "flu_falling_stream": _p08_spec(
-        ("vertically downwards", "atmospheric throughout", r"below the tap is (in $\text{mm}^2$)"),
+        ("flow is steady and the pressure", "vertically downwards", "atmospheric throughout", r"below the tap is (in $\text{mm}^2$)"),
         lambda p: _p08_root(_P08_X**2 * (p["u"]**2 + 2 * p["g"] * p["h"] / 100) - (p["S"] * p["u"])**2),
         u=r"downwards at $#\,\text{m/s}$", S=r"cross-section $#\,\text{mm}^2$", g=r"$g=#\,\text{m/s}^2$", h=r"stream $#\,\text{cm}$ below"),
     "flu_bernoulli_drop": _p08_spec(
@@ -6466,7 +6468,7 @@ SPECS = {
         lambda p: _p08_root(p["P"] * 1000 + p["rho"] * p["u"]**2 / 2 - p["P"] * 1000 / p["n"] - p["rho"] * _P08_X**2 / 2),
         rho=r"density $#\,\text{kg/m}^3$", P=r"pressure is $#\,\text{kPa}$", u=r"speed is $#\,\text{m/s}$", n=r"pressure is $\dfrac{1}{#}$ of this value"),
     "flu_valve_gauge": _p08_spec(
-        ("horizontal water pipe", "friction is negligible", "speed of the water in the pipe is (in m/s)"),
+        ("the flow is steady", "horizontal water pipe", "friction is negligible", "speed of the water in the pipe is (in m/s)"),
         lambda p: _p08_root(p["P1"] * 1000 - p["P2"] * 1000 - p["rho"] * _P08_X**2 / 2),
         P1=r"reads $#\,\text{kPa}$ while the valve at its end is closed", P2=r"it reads $#\,\text{kPa}$", rho=r"water is $#\,\text{kg/m}^3$"),
     "flu_wing_lift": _p08_spec(
@@ -6490,19 +6492,19 @@ SPECS = {
         lambda p: sp.sqrt(2 * 1000 * p["y"]) * _p08_root(500 * _P08_X**2 - (p["S"] + p["H"] - p["y"])),
         S=r"platform $#\,\text{cm}$ above the ground", H=r"depth of $#\,\text{cm}$", y=r"$#\,\text{cm}$ below the water surface"),
     "flu_max_range_depth": _p08_spec(
-        ("as far away as possible", "depth below the water surface must be (in m)"),
+        ("vertical walls", "small hole", "as far away as possible", "depth below the water surface must be (in m)"),
         lambda p: _p08_root(sp.diff(_P08_X * (p["S"] + p["H"] - _P08_X), _P08_X)),
         H=r"depth of $#\,\text{m}$", S=r"platform $#\,\text{m}$ above the ground"),
     "flu_two_holes": _p08_spec(
-        ("two small circular holes", "Equal volumes of water leave the two holes each second", "radius of the second hole is (in mm)"),
+        ("wide open tank", "two small circular holes", "Equal volumes of water leave the two holes each second", "radius of the second hole is (in mm)"),
         lambda p: _p08_root(_P08_X**4 * p["y2"] - p["r1"]**4 * p["y1"]),
         r1=r"radius $#\,\text{mm}$", y1=r"lies $#\,\text{cm}$ below the water surface", y2=r"second lies $#\,\text{cm}$ below"),
     "flu_steady_level": _p08_spec(
-        ("small hole", "in the bottom", "contraction of the jet is ignored", "becomes steady at a height of (in cm)"),
+        ("wide tank", "small hole", "in the bottom", "contraction of the jet is ignored", "becomes steady at a height of (in cm)"),
         lambda p: _p08_root(p["Q"]**2 - p["s"]**2 * 2 * p["g"] * _P08_X),
         Q=r"tank at $#\,\text{cm}^3/\text{s}$", s=r"area $#\,\text{cm}^2$", g=r"$g=#\,\text{cm/s}^2$"),
     "flu_jet_force": _p08_spec(
-        ("strikes a vertical wall at right angles", "does not rebound", "force of the jet on the wall is (in N)"),
+        ("horizontal jet", "strikes a vertical wall at right angles", "does not rebound", "force of the jet on the wall is (in N)"),
         lambda p: p["rho"] * (p["s"] / 10**4 * p["v"]) * (p["v"] - 0),
         s=r"cross-section $#\,\text{cm}^2$", v=r"speed $#\,\text{m/s}$", rho=r"water is $#\,\text{kg/m}^3$"),
     "flu_mesh_pressure": _p08_spec(
@@ -6541,7 +6543,7 @@ SPECS = {
         lambda p: _p08_root(_p08_net(p["d"] / 2, p["rb"], p["rl"], _P08_X, p["v"], p["g"])),
         d=r"diameter $#\,\text{mm}$", rb=r"and density $#\,\text{kg/m}^3$", rl=r"oil of density $#\,\text{kg/m}^3$", v=r"speed of $#\,\text{cm/s}$", g=r"$g=#\,\text{m/s}^2$"),
     "flu_bubble_viscosity": _p08_spec(
-        ("air bubble", "rises through a liquid", "density of air is neglected", "Stokes' law holds", "viscosity of the liquid is (in poise)"),
+        ("at a steady $", "air bubble", "rises through a liquid", "density of air is neglected", "Stokes' law holds", "viscosity of the liquid is (in poise)"),
         # upthrust on the bubble = drag; 1 poise = 0.1 Pa s
         lambda p: _p08_root(_p08_net(p["d"] / 2, p["rho"], 0, _P08_X / 10, p["v"], p["g"])),
         d=r"diameter $#\,\text{mm}$", rho=r"density $#\,\text{kg/m}^3$", v=r"steady $#\,\text{cm/s}$", g=r"$g=#\,\text{m/s}^2$"),
@@ -6571,9 +6573,9 @@ SPECS = {
         lambda p: _p08_root(_p08_net(p["r"], p["rb"], p["rl"], 0, 0, p["g"]) - _P08_X / 10**6),
         r=r"radius $#\,\text{mm}$", rb=r"and density $#\,\text{kg/m}^3$", rl=r"liquid of density $#\,\text{kg/m}^3$", g=r"$g=#\,\text{m/s}^2$"),
     "flu_fall_height": _p08_spec(
-        ("dropped from rest", "velocity does not change after it enters the liquid", "Stokes' law holds", "drag of air is negligible", "value of $h$ is (in cm)"),
+        ("dropped from rest", "velocity does not change after it enters the liquid", "Stokes' law holds", "drag of air is negligible", "value of $h$ is (in mm)"),
         # drag at the speed of entry sqrt(2 g h) balances the weight and the upthrust
-        lambda p: _p08_root(_p08_net(p["r"], p["rb"], p["rl"], p["eta"], _P08_X, p["g"]))**2 / (2 * p["g"] * 100),
+        lambda p: _p08_root(_p08_net(p["r"], p["rb"], p["rl"], p["eta"], _P08_X, p["g"]))**2 / (2 * p["g"] * 10),
         r=r"radius $#\,\text{mm}$", rb=r"and density $#\,\text{kg/m}^3$", rl=r"liquid of density $#\,\text{kg/m}^3$", eta=r"viscosity $#\,\text{Pa s}$", g=r"$g=#\,\text{m/s}^2$"),
     "flu_fall_height_scaling": _p08_spec(
         ("exactly its terminal velocity", "same material", "the same liquid with its terminal velocity", "Air drag is negligible", "Stokes' law holds", "height of (in cm)"),
@@ -6585,11 +6587,11 @@ SPECS = {
         lambda p: p["H"] * (p["r2"]**3 * p["r2"]**3 / p["r2"]) / (p["r1"]**3 * p["r1"]**3 / p["r1"]),
         r1=r"sphere of radius $#\,\text{mm}$", H=r"rate of $#\,\mu\text{W}$", r2=r"material with radius $#\,\text{mm}$"),
     "flu_river_shear": _p08_spec(
-        ("water at the bed is at rest", "changes uniformly with depth", r"viscosity of water is $10^{-3}\,\text{Pa s}$", "depth of the river is (in m)"),
+        ("between horizontal layers", "water at the bed is at rest", "changes uniformly with depth", r"viscosity of water is $10^{-3}\,\text{Pa s}$", "depth of the river is (in m)"),
         lambda p: _p08_root(p["tau"] / 1000 * _P08_X - p["v"] / 1000),
         v=r"moves at $#\,\text{m/s}$", tau=r"layers is $#\times10^{-3}\,\text{N/m}^2$"),
     "flu_plate_drag": _p08_spec(
-        ("covers a fixed table", "changes uniformly", r"is (in mN)"),
+        ("horizontal force", "covers a fixed table", "changes uniformly", r"is (in mN)"),
         lambda p: _p08_root(_P08_X / 1000 / (p["S"] / 10**4) - p["eta"] * (p["v"] / 100) / (p["t"] / 1000)),
         S=r"area $#\,\text{cm}^2$", t=r"film $#\,\text{mm}$ thick", eta=r"oil is $#\,\text{Pa s}$", v=r"moving at $#\,\text{cm/s}$"),
     "flu_series_tubes": _p08_spec(

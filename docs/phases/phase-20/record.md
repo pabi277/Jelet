@@ -5479,12 +5479,19 @@ Tracker stays `GATES GREEN — Step 8 re-review pending`; P04 not DONE.
 - **Exclusions with reasons:**
   - JELET 2018 Q88 (strength of a thin cylindrical shell): strength of
     materials, not fluid mechanics.
-  - Pendulum bob immersed in a liquid (JEE-P03-0239, 0264, 0365): simple
-    harmonic motion, filed under P03; the syllabus line for P08 has no SHM.
-  - Wire stretched by a load immersed in water (JEE-P06-0092): elasticity, P06.
+  - Pendulum bob immersed in a liquid (JEE-P03-0239, 0264, 0365): not
+    covered anywhere. P03 is closed and has no immersed-pendulum template
+    (its pendulum template is the length-period ratio), and pendulum
+    oscillation is outside the P08 syllabus scope; the SHM that *is* in
+    P08 scope, floating-body/U-tube oscillation, is templated as
+    `flu_float_oscillation`.
+  - Wire stretched by a load immersed in water (JEE-P06-0092): not covered
+    anywhere. P06 is closed and has no immersed-load template.
   - Error in a viscosity measurement (JEE-P01-0031) and dimensions of viscosity:
     measurement and dimensions, P01. One assertion item only touches on each.
-  - Energy lost by a raindrop to air resistance (JEE-P04-0008): work and energy, P04.
+  - Energy lost by a raindrop to air resistance (JEE-P04-0008): work and
+    energy, P04 — covered there by `drag_work_drop` (work done by the
+    resistive force on a falling drop, from JEE-P04-0008).
   - Nothing was excluded for a figure. The v–t graph items (JELET 2025 q051,
     WBJEE 2026 Q27) and the U-tube (WBJEE 2025 Q25) are set in words.
 - **Printed keys that disagree with the physics as transcribed:** WBJEE 2025 Q33
@@ -5505,9 +5512,12 @@ Tracker stays `GATES GREEN — Step 8 re-review pending`; P04 not DONE.
   3. `FORMULAS` in the exact-four test evaluates a separately written closed form
      for all 69 numeric templates. 24 SPEC results are also checked against the
      cited papers.
-  - `test_every_printed_number_matters` trebles each printed number in turn (1,024
-    changes): all are rejected or change the key. It found one blind spot before
-    commit (the `1 −` in `variable_density` was not read), now fixed.
+  - `test_every_printed_number_matters` trebles each printed number outside
+    exponents in turn (1,024 changes): all are rejected or change the key. It
+    found one blind spot before commit (the `1 −` in `variable_density` was not
+    read), now fixed. Printed exponents are skipped by that test; the one
+    exponent identity in the unit (r^n/R^n in `flu_variable_density`) is
+    enforced by an equality check in its SPEC (Step-8 remediation).
   - The 8 text-key templates are judged by fact tables and sampled functions in
     `verify_bank.py`; their content needs the reviewer's own physics check.
 - **P07 review minors applied here:** key size rank varies in every template (no
@@ -5532,3 +5542,94 @@ Tracker stays `GATES GREEN — Step 8 re-review pending`; P04 not DONE.
     P04–P07)
 - **Unit commit:** `5f6c2a9` (pushed). Milestone (a) mail ID `1a2a42689148423b`.
 - **Status at that commit:** awaiting independent Step 8 review.
+
+#### Step 8 Round-1 verdict — CHANGES REQUIRED + remediation (2026-12-23)
+
+- **Verdict (independent reviewer session, range `8741b8b..36e81a0`):
+  CHANGES REQUIRED** — 1 MAJOR + 7 MINOR in range (+1 MINOR outside
+  range, study pack, noted below). The reviewer reproduced every gate
+  green (verify_bank/render 42/4,020/0, corpus 400/400, solutions
+  400/400, exact-four 15/15, tokens 0, bump in sync, node 271/271,
+  calibration in sync, practice matrix 15/15 on an outside copy) and
+  worked all 308 new items first-principles: every printed key right
+  except the MAJOR's double-true item.
+- **MAJOR (`flu_graph_shape` two correct options) — RESOLVED.** For
+  v_t against η the key "a rectangular hyperbola" and the distractor
+  "a curve that falls ever more slowly towards zero" are both true
+  (v_t ∝ 1/η), and the judge sampled only one shape so it could not
+  see the overlap (23 of the reviewer's 29 draws of that row offered
+  both). Fix: the generator never offers the decay description when
+  the hyperbola is gold, and `_p08_graph_judge` now raises if both are
+  offered — the verifier rejects such a draw outright. New guard test
+  `test_graph_shape_only_one_true_description`. Author sweep (seeds
+  6000000–6001999): 294 hyperbola-keyed draws, 0 offering decay.
+  Shipped diff for this template: q336 only (q333–q335 draws unchanged).
+- **MINOR (`flu_variable_density` SPEC ignored the R exponent) —
+  RESOLVED.** The SPEC now captures the R exponent and requires it to
+  equal the r exponent (`extra` equality check in `_p08_spec`); the
+  R²→R⁹ mutation the reviewer used is rejected (new test
+  `test_variable_density_exponents_must_match`). The Step-6
+  printed-number claim above is corrected to state the test skips
+  exponents and where the identity is enforced instead.
+- **MINOR (SPECs did not read law-selecting conditions) — RESOLVED.**
+  Thirteen SPECs now require the exact printed phrases ("wide open
+  tank", "vertical walls"/"small hole", "vertical cylindrical
+  vessel", "vertical partition", "the flow is steady", "flow is
+  steady and the pressure", "at a steady $", "ideal liquid",
+  "greatest extra pressure", "horizontal jet", "horizontal force",
+  "between horizontal layers", "wide tank"). Author probe: every one
+  of the reviewer's 14 listed mutations (open→sealed, wide→narrow,
+  vertical→horizontal, steady→unsteady, ideal→leaky, greatest→least,
+  horizontal→vertical) is now rejected on every shipped item of its
+  template (0 still verify).
+- **MINOR (`flu_jet_range` stem did not place the hole) — RESOLVED.**
+  Stem now reads "made in the side wall at the edge of the platform",
+  so the jet cannot land on the platform (q221–q224; test FORMULAS
+  lead updated to match).
+- **MINOR (`flu_fall_height` Stokes values unrealistic) — RESOLVED.**
+  New explicit pool: entry Reynolds numbers 8/25 to 3/4 (all < 1), so
+  Stokes' law is realistic at entry; height now asked in mm
+  (½–1⅛ mm answers, SPEC compute and test anchor/FORMULAS updated).
+  Author sweep (2,000 seeds): 0 draws with Re ≥ 1, max Re = 0.75,
+  14 distinct stems (q305–q308 regenerated).
+- **MINOR (wording) — RESOLVED.** "as a fraction, is" removed from
+  `flu_interface_ratio`, `flu_pipe_speed_ratio`, `flu_warm_water_float`
+  and `flu_series_tubes` stems (q125–q128, q153–q156, q177–q180,
+  q325–q328 — whole-number keys/options made the phrase wrong);
+  `flu_ice_melts` trapped-air sentence now appears only in the
+  air-bubble variant (q131 steel-ball stem fixed; SPEC unchanged —
+  it never required the sentence); `flu_warm_water_float` ratio step
+  no longer prints "65/69 = 65/69" (now ρ₁·65 = ρ₂·69 gives the ratio).
+- **MINOR (exclusions pointed at closed units) — RESOLVED in the
+  record text above.** Pendulum-in-liquid and immersed-load wire now
+  read "not covered anywhere" (P03/P06 closed; verified no such
+  templates — P03's pendulum template is the length-period ratio);
+  the "P08 has no SHM" reason is replaced (`flu_float_oscillation`
+  is templated). Raindrop energy loss keeps its P04 reason, now
+  precise: covered in P04 by `drag_work_drop`. Whether the two
+  uncovered types should be authored is the owner's decision; no
+  template added here (counts unchanged).
+- **MINOR outside the range (study-pack error) — NOTED, not fixed
+  here.** `scripts/_build/study_packs/P08.json` (primer PRD03, MCQ02,
+  exam checklist) wrongly says the level rises when ice holding a
+  heavier mass melts / floats in a lighter liquid; correct law:
+  level rises only when the liquid is denser than water, falls when
+  a stone is released (as shipped items q129–q132 and JELET 2022
+  q063 have it). Pre-existing source error outside
+  `8741b8b..36e81a0`; left for a separate owner-approved fix so this
+  remediation stays inside the reviewed range.
+- **Test-suite fixes:** `REMOVED_LEGACY_IDS` prefix corrected
+  P07→P08 (the "never reused" guard could never fail for P08);
+  suite 15 → 17 tests (graph-shape guard, exponent guard), all pass.
+- **Bank diff vs `36e81a0`:** 26 items, confined to the eight touched
+  templates (`flu_interface_ratio` 4, `flu_warm_water_float` 4,
+  `flu_pipe_speed_ratio` 4, `flu_jet_range` 4, `flu_fall_height` 4,
+  `flu_series_tubes` 4, `flu_ice_melts` 1, `flu_graph_shape` 1);
+  totals unchanged (324 Qs, unlimited 4,020); manifest untouched.
+- **Remediation gates:** verify_bank 42/4,020/0 · render 4,020/0 ·
+  corpus 400/400 · solutions 400/400 · tokens 0 findings · bump in
+  sync · exact-four 17/17 · mutation probes above · calibration:
+  regenerated (capacity 22,119 → 22,107; P08 sampled 3,207 → 3,195) · targeted node phase17+phase18: 42/42 pass, exit 0 (incl. both calibration `--check` runs).
+- **Delta re-review requested** (range `36e81a0..<this commit>`):
+  MAJOR + all in-range MINORs above. Tracker stays NOT STARTED;
+  P08 is **not** DONE until delta APPROVE.

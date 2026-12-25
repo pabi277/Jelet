@@ -2532,7 +2532,7 @@
         {
           "stepNumber": 2,
           "title": "Ratio",
-          "bodyLatex": "$\\dfrac{\\rho_2}{\\rho_1}=\\dfrac{65}{69}=\\frac{65}{69}$."
+          "bodyLatex": "$\\rho_1\\cdot65=\\rho_2\\cdot69$ gives $\\dfrac{\\rho_2}{\\rho_1}=\\dfrac{65}{69}$."
         }
       ],
       "verification": {
@@ -2552,7 +2552,7 @@
         {
           "stepNumber": 2,
           "title": "Ratio",
-          "bodyLatex": "$\\dfrac{\\rho_2}{\\rho_1}=\\dfrac{110}{106}=\\frac{55}{53}$."
+          "bodyLatex": "$\\rho_1\\cdot110=\\rho_2\\cdot106$ gives $\\dfrac{\\rho_2}{\\rho_1}=\\dfrac{110}{106}$."
         }
       ],
       "verification": {
@@ -2572,7 +2572,7 @@
         {
           "stepNumber": 2,
           "title": "Ratio",
-          "bodyLatex": "$\\dfrac{\\rho_2}{\\rho_1}=\\dfrac{110}{112}=\\frac{55}{56}$."
+          "bodyLatex": "$\\rho_1\\cdot110=\\rho_2\\cdot112$ gives $\\dfrac{\\rho_2}{\\rho_1}=\\dfrac{110}{112}$."
         }
       ],
       "verification": {
@@ -2592,7 +2592,7 @@
         {
           "stepNumber": 2,
           "title": "Ratio",
-          "bodyLatex": "$\\dfrac{\\rho_2}{\\rho_1}=\\dfrac{30}{34}=\\frac{15}{17}$."
+          "bodyLatex": "$\\rho_1\\cdot30=\\rho_2\\cdot34$ gives $\\dfrac{\\rho_2}{\\rho_1}=\\dfrac{30}{34}$."
         }
       ],
       "verification": {
@@ -5607,18 +5607,18 @@
         {
           "stepNumber": 1,
           "title": "Terminal speed",
-          "bodyLatex": "$v_t=\\dfrac{2\\left(1\\times10^{-3}\\right)^2\\cdot(10000-1000)\\cdot10}{9\\cdot0.05}\\,\\text{m/s}=40\\,\\text{cm/s}$."
+          "bodyLatex": "$v_t=\\dfrac{2\\left(1.5\\times10^{-3}\\right)^2\\cdot(8000-800)\\cdot10}{9\\cdot0.36}\\,\\text{m/s}=10\\,\\text{cm/s}$."
         },
         {
           "stepNumber": 2,
           "title": "Height",
-          "bodyLatex": "$h=\\dfrac{v_t^2}{2g}=\\dfrac{40^2}{2\\cdot1000}=\\frac{4}{5}\\,\\text{cm}$."
+          "bodyLatex": "$h=\\dfrac{10^2}{2\\cdot1000}\\,\\text{cm}=\\dfrac{10^2}{200}\\,\\text{mm}=\\frac{1}{2}\\,\\text{mm}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: 4/5."
+        "note": "sympy: 1/2."
       }
     },
     "unlim-P08-q306": {
@@ -5627,18 +5627,18 @@
         {
           "stepNumber": 1,
           "title": "Terminal speed",
-          "bodyLatex": "$v_t=\\dfrac{2\\left(2\\times10^{-3}\\right)^2\\cdot(10000-1000)\\cdot10}{9\\cdot0.4}\\,\\text{m/s}=20\\,\\text{cm/s}$."
+          "bodyLatex": "$v_t=\\dfrac{2\\left(2.5\\times10^{-3}\\right)^2\\cdot(8000-800)\\cdot10}{9\\cdot1}\\,\\text{m/s}=10\\,\\text{cm/s}$."
         },
         {
           "stepNumber": 2,
           "title": "Height",
-          "bodyLatex": "$h=\\dfrac{v_t^2}{2g}=\\dfrac{20^2}{2\\cdot1000}=\\frac{1}{5}\\,\\text{cm}$."
+          "bodyLatex": "$h=\\dfrac{10^2}{2\\cdot1000}\\,\\text{cm}=\\dfrac{10^2}{200}\\,\\text{mm}=\\frac{1}{2}\\,\\text{mm}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: 1/5."
+        "note": "sympy: 1/2."
       }
     },
     "unlim-P08-q307": {
@@ -5647,18 +5647,18 @@
         {
           "stepNumber": 1,
           "title": "Terminal speed",
-          "bodyLatex": "$v_t=\\dfrac{2\\left(2\\times10^{-3}\\right)^2\\cdot(6300-900)\\cdot10}{9\\cdot0.06}\\,\\text{m/s}=80\\,\\text{cm/s}$."
+          "bodyLatex": "$v_t=\\dfrac{2\\left(3\\times10^{-3}\\right)^2\\cdot(8000-800)\\cdot10}{9\\cdot1.2}\\,\\text{m/s}=12\\,\\text{cm/s}$."
         },
         {
           "stepNumber": 2,
           "title": "Height",
-          "bodyLatex": "$h=\\dfrac{v_t^2}{2g}=\\dfrac{80^2}{2\\cdot1000}=\\frac{16}{5}\\,\\text{cm}$."
+          "bodyLatex": "$h=\\dfrac{12^2}{2\\cdot1000}\\,\\text{cm}=\\dfrac{12^2}{200}\\,\\text{mm}=\\frac{18}{25}\\,\\text{mm}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: 16/5."
+        "note": "sympy: 18/25."
       }
     },
     "unlim-P08-q308": {
@@ -5667,18 +5667,18 @@
         {
           "stepNumber": 1,
           "title": "Terminal speed",
-          "bodyLatex": "$v_t=\\dfrac{2\\left(2\\times10^{-3}\\right)^2\\cdot(2700-900)\\cdot10}{9\\cdot0.04}\\,\\text{m/s}=40\\,\\text{cm/s}$."
+          "bodyLatex": "$v_t=\\dfrac{2\\left(2\\times10^{-3}\\right)^2\\cdot(6300-900)\\cdot10}{9\\cdot0.48}\\,\\text{m/s}=10\\,\\text{cm/s}$."
         },
         {
           "stepNumber": 2,
           "title": "Height",
-          "bodyLatex": "$h=\\dfrac{v_t^2}{2g}=\\dfrac{40^2}{2\\cdot1000}=\\frac{4}{5}\\,\\text{cm}$."
+          "bodyLatex": "$h=\\dfrac{10^2}{2\\cdot1000}\\,\\text{cm}=\\dfrac{10^2}{200}\\,\\text{mm}=\\frac{1}{2}\\,\\text{mm}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: 4/5."
+        "note": "sympy: 1/2."
       }
     },
     "unlim-P08-q309": {
