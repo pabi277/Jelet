@@ -5852,3 +5852,4 @@ Delta T only; the keyed answer is the drift magnitude, so the direction words
 
 Status: build complete, **pending independent review** (Step 8). Tracker row
 stays pending until the reviewer verdict.
+Build milestone mail ID `1a2c59cf7c380013`.
