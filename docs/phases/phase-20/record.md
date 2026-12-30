@@ -5700,3 +5700,4 @@ Tracker stays `GATES GREEN — Step 8 re-review pending`; P04 not DONE.
   PR disposition remains the owner's. Infra: sandbox wipe at closure
   start (HEAD → base `49c43b0`) — recovered via fetch + reset --hard
   to `04070d4`; worktree clean, docs-only closure.
+- Milestone (d) mail ID `1a2c4ece1a4d39b0` (closure commit `4965edf`).
