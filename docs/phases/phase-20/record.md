@@ -5634,3 +5634,69 @@ Tracker stays `GATES GREEN — Step 8 re-review pending`; P04 not DONE.
 - **Delta re-review requested** (range `36e81a0..<this commit>`):
   MAJOR + all in-range MINORs above. Tracker stays NOT STARTED;
   P08 is **not** DONE until delta APPROVE.
+
+#### Step 8 delta re-review verdict — APPROVE; Step 9 closure (2026-12-23)
+
+- **Delta re-review verdict (reviewer, range `36e81a0..04070d4`): APPROVE** —
+  no blockers/majors remain. All six re-check targets verified
+  independently: `flu_graph_shape` fixed (400-draw sweep exactly one
+  true description; author's 294 hyperbola-keyed/0-decay reproduced;
+  q336 key A only-true, q333–q335 byte-identical; judge raises on a
+  hand-built hyperbola+decay pair; guard test present);
+  `flu_variable_density` exponent equality holds (R²→R⁹ rejected);
+  all 15 Round-1 mutation strings across the 13 phrase SPECs rejected
+  on every shipped item; `flu_jet_range` stems place the hole at the
+  platform edge with keys unchanged; wording fixes verified item by
+  item (q125–q128, q153–q156, q177–q180, q325–q328, q131);
+  exclusion corrections accurate (P03 `pendulum_period_ratio`, no P06
+  immersed-load template, P04 `drag_work_drop`, `flu_float_oscillation`
+  templated). Bank scope confirmed: 26 items in exactly 8 templates,
+  solutions changed for 8 items only (q153–q156, q305–q308), keys
+  A 85 / B 77 / C 83 / D 79, manifest untouched, two linear commits.
+  Gates reproduced green on the delta tree: verify_bank 42/4,020/0 ·
+  render 4,020/0 · exact-four 17/17 · corpus 400/400 · solutions
+  400/400 · tokens 0 findings (627 files) · bump in sync · calibration
+  `--check` in sync (P08 3,195; total 22,107) · targeted node
+  phase17+phase18 42/42 exit 0. Practice matrix not re-run (no
+  front-end/study-pack file changed in the range).
+- **Four non-blocking MINORs — dispositions:**
+  1. *Residual SPEC phrases (optional):* beyond the published Round-1
+     list, mutations on `flu_extra_load_depth` ("sinks"→"floats"),
+     `flu_max_load` ("upright"→"on its side"), `flu_press_diameter`/
+     `flu_rod_balance`/`flu_plate_drag` ("rests on"→"floats under"),
+     `flu_viscosity_from_ball`/`flu_sphere_splits`/`flu_same_mass`/
+     `flu_heat_rate` ("falls"→"rises") and `flu_fall_height`
+     ("above the surface"→"below the surface") still verify with the
+     printed key unchanged. No shipped key is affected. **Accepted
+     as an optional residual** — the Round-1 list is fully fixed;
+     this wider list is recorded here as a known optional tightening
+     for a future SPEC-hardening pass, not fixed in this docs-only
+     closure (post-APPROVE code changes would sit outside the
+     reviewed range).
+  2. *`flu_fall_height` sub-radius heights:* Re 0.32–0.75 < 1 (Stokes
+     sound) but answers 0.32–0.78 mm are shorter than the ball radii;
+     q305/q306 share key ½ and the same option set. **Accepted as an
+     idealisation** — mm-scale fall-to-terminal heights are the
+     physical consequence of Re < 1 at these radii; all keys correct.
+  3. *Tracker wording:* the remediation note's "Tracker stays NOT
+     STARTED" misstated the cell, which read `GATES GREEN — Step 8
+     review pending` (correctly not DONE, but without the
+     Round-1/remediation history P07's row carries). **Resolved by
+     this closure** — the P08 row above now reads DONE (exact-four)
+     with the full Round-1 → remediation → delta APPROVE history.
+  4. *Study-pack error (outside range, still open):*
+     `scripts/_build/study_packs/P08.json` (PRD03, MCQ02, checklist)
+     still teaches level-rises for trapped heavier mass / lighter
+     liquid. Unchanged across `8741b8b..36e81a0`, so outside this
+     unit's reviewed range; **left open for a separate
+     owner-approved fix** (correct law: level rises only when the
+     liquid is denser than water; falls when a stone is released).
+- **Disposition: APPROVED.** Step 8 is complete; **P08 marked DONE
+  (exact-four)** — 77 new templates (68 Tier-1 + 9 Tier-2), bank
+  40→324 Qs, unlimited total 4,020, calibration capacity 22,107.
+  Branch note: the unit was authored on `arena/774f6077-jelet`; this
+  session fast-forwarded `arena/66b577ec-jelet` to `36e81a0` and
+  landed the remediation + this closure there. No PR/merge performed;
+  PR disposition remains the owner's. Infra: sandbox wipe at closure
+  start (HEAD → base `49c43b0`) — recovered via fetch + reset --hard
+  to `04070d4`; worktree clean, docs-only closure.
