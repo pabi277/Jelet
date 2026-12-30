@@ -5701,3 +5701,154 @@ Tracker stays `GATES GREEN — Step 8 re-review pending`; P04 not DONE.
   start (HEAD → base `49c43b0`) — recovered via fetch + reset --hard
   to `04070d4`; worktree clean, docs-only closure.
 - Milestone (d) mail ID `1a2c4ece1a4d39b0` (closure commit `4965edf`).
+
+---
+
+### P09 · Thermal Expansion of Solids — Step 0 inventory (2026-12-20)
+
+- **Baseline:** 4 templates (`linear_expansion`, `area_expansion`,
+  `volume_expansion`, `pendulum_error`), bank 40 Qs (10 each),
+  maxTwelfths 480. Seed offset 14000 (UNITS_ORDER index 5); legacy
+  blocks at seeds 14000/15000/16000/17000.
+- **Survey sources:** repo JELET PYQs (`_data/papers/2022.json`,
+  `2024.json` + unit pack `_data/units/P09.json`, section anchors
+  `linear-areal-volume`, `pendulum-bimetallic`, `liquid-apparent-water`,
+  traps: hole expands photographically, water volume minimum at
+  4 °C, pendulum ½αΔθ × 86,400 s/day); Drive corpora re-downloaded
+  this session: JEE Main Vol2 (P09 block, 22 curated), WBJEE solved
+  2015–2024, WBJEE official 2017–2024 + 2025–2026, JELET 2026 Set A,
+  JELET legacy 2017–2021. JELET legacy and JELET 2026 contain **no**
+  thermal-expansion items (keyword hits are acronyms, pendulum
+  mechanics and series expansions — recorded negative evidence).
+- **Tier 1 — PYQ-backed (12 new):**
+  `thm_flask_mercury` (JELET 2022 q054: flask+mercury, air volume
+  unchanged ⇒ V·3αg = Vm·γr);
+  `thm_wall_stress` (JELET 2022 q065: rod between walls with a gap,
+  stress = E(αΔT − gap/L0));
+  `thm_apparent_compare` (JELET 2024 q048: same liquid, two vessels,
+  αA>αB ⇒ γaA<γaB);
+  `thm_apparent_coeff` (JELET 2024 q048 law + WBJEE 2025 PC Q34:
+  γa = γr − 3αvessel);
+  `thm_apparent_vessel_alpha` (WBJEE 2025 PC Q34: α2 from two apparent
+  coefficients);
+  `thm_composite_rod` (JEE Main 2026 P09-JEE-001: joined rods, total
+  length at raised T);
+  `thm_two_step_relation` (JEE Main 2026 P09-JEE-004: equal-step
+  heating, ΔL2 = ΔL1[1+αΔT]);
+  `thm_hole_diameter` (JEE Main 2023 P09-JEE-014 + pack trap:
+  ΔD = DαΔT);
+  `thm_cube_volume` (JEE Main 2022 P09-JEE-018: surface area → side →
+  ΔV = 3αVΔT);
+  `thm_ring_fit` (JEE Main 2022 P09-JEE-021: ring inner diameter must
+  grow to fit — solve for the heating temperature);
+  `thm_sheet_area_heat` (JEE Main 2025 P09-JEE-007: Q=mcΔT then
+  ΔA = 2αAΔT);
+  `thm_final_length` (WBJEE 2018 SOLVED-027: final length
+  L0(1+αΔT), heating and cooling rows).
+- **Tier 2 — canonical gap-fill (11 new, unit-pack backed):**
+  `thm_overflow_volume` (pack §3: brim-full overflow V·γa·ΔT);
+  `thm_clock_drift` (§2: ½αΔT × 86,400 s/day, sign by heating/cooling;
+  pack MCQ03 values α=2×10^-5, ΔT=20 deliberately excluded);
+  `thm_areal_cubical_from_alpha` (§1: β=2α, γ=3α);
+  `thm_density_heated` (§1 F01: ρ0/(1+γΔT));
+  `thm_constant_difference` (§2 F02: L1α1 = L2α2);
+  `thm_bimetal_side` (§2: high-α metal on the outer convex side on
+  heating, low-α on cooling);
+  `thm_water_anomaly` (§3: volume minimum / density maximum at 4 °C,
+  brim-full vessel overflows both ways);
+  `thm_alpha_from_data` (§1 inverse: α from ΔL, L0, ΔT);
+  `thm_graph_shape` (L/ΔL vs T linearity);
+  `thm_statement_pair`, `thm_assertion_reason` (pack facts/traps).
+- **Tier 3 — excluded with reasons:** the calorimetry/thermometry
+  bulk of the JEE P09 block (geyser gas rate JEE-002, ice mixing
+  JEE-003/013, evaporation balance JEE-005, bullet melting
+  JEE-006/020, waterfall heating JEE-008, ice→steam JEE-009,
+  platinum resistance thermometer JEE-010, temperature-scale
+  conversions JEE-011/012/015, heater timing JEE-016, hammer–nail
+  JEE-017, copper-on-ice JEE-019, constant-volume gas thermometer
+  JEE-022) — heat/thermometry content belonging to P10, not solids
+  expansion; no figure-dependent P09 items exist in the corpora.
+  Numeric anomalous coefficient of water near 4 °C is covered
+  qualitatively by `thm_water_anomaly` (pack trap), not templated
+  numerically.
+- **Target:** 23 new templates → 27 total × 4 = **108 questions**
+  (bank 40 → 108; unlimited total 4,020 → 4,088). Legacy first-four
+  draws retained by seed + ID blocks (q001–004, q011–014, q021–024,
+  q031–034); surplus slots q005–010/015–020/025–030/035–040 retired
+  permanently.
+- Milestone (kickoff) mail ID `1a2c511a49f05bf0`.
+
+---
+
+## P09 · Thermal Expansion of Solids — build evidence (Step 7, pre-review)
+
+Base `6c786d3` on `arena/66b577ec-jelet`. Step-0 inventory above; this entry
+records the build on top of it.
+
+**Correction to the Step-0 plan:** 24 new templates were authored, not 23 —
+the water anomaly became two templates (`thm_density_max_temp`,
+`thm_water_brim`) and `thm_alpha_from_data` is its own tier-2 template.
+Bank 40 -> 112 questions (28 templates x 4), `maxTwelfths` 480 -> 1,344,
+unlimited total 4,020 -> 4,092.
+
+**Tier 1 — PYQ-backed (12):**
+- `thm_flask_mercury` — JELET 2022 q054 (air volume constant; V_Hg = 150 cm^3 anchor)
+- `thm_wall_stress` — JELET 2022 q065 (stress 2x10^8 Pa anchor)
+- `thm_apparent_coeff` — JELET 2024 q048; WBJEE 2025 PC Q34
+- `thm_apparent_vessel_alpha` — WBJEE 2025 PC Q34 (two-vessel apparent coefficients)
+- `thm_apparent_compare` — JELET 2024 q048 (alpha_A > alpha_B => gamma_A^a < gamma_B^a)
+- `thm_composite_rod` — JEE Main 2026 P09-JEE-001
+- `thm_two_step_relation` — JEE Main 2026 P09-JEE-004
+- `thm_sheet_area_heat` — JEE Main 2025 P09-JEE-007
+- `thm_hole_diameter` — JEE Main 2023 P09-JEE-014
+- `thm_cube_volume` — JEE Main 2022 P09-JEE-018 (alpha value re-authored; the corpus
+  OCR value was not copied)
+- `thm_ring_fit` — JEE Main 2022 P09-JEE-021
+- `thm_final_length` — WBJEE 2018 SOLVED-027 (2.0012 m anchor)
+
+**Tier 2 — canonical gap-fill (12), unit-pack scope sections 1-3:**
+numeric `thm_overflow_volume`, `thm_clock_drift`, `thm_areal_cubical_from_alpha`,
+`thm_density_heated`, `thm_constant_difference`, `thm_alpha_from_data`;
+text `thm_bimetal_side`, `thm_density_max_temp`, `thm_water_brim`,
+`thm_graph_shape`, `thm_statement_pair`, `thm_assertion_reason`.
+
+**Tier 3 excluded (recorded):** the 16 JEE Vol.2 "Thermal Properties of Matter"
+items that are calorimetry / temperature scales / gas thermometers belong to
+P10/P11, not P09; none authored.
+
+**Pools:** smallest are `thm_density_max_temp` / `thm_graph_shape` (5 rows) and
+`thm_two_step_relation` (6); every template yields >= 4 unique stems (multiseed
+stress in the regression test). `thm_density_heated` uses a 22-row exact-rational
+pool searched with `Fraction` arithmetic so densities print in <= 2 decimals.
+`thm_final_length` excludes sub-zero final temperatures. `thm_clock_drift`
+excludes the unit-pack MCQ03 values (alpha = 20x10^-6, Delta T = 20).
+
+**Seed-stability:** retained legacy 16 (q001-004, q011-014, q021-024, q031-034)
+byte-identical including solutions (SHA-256 pinned in
+`scripts/generators/test_p09_exactfour.py`); seeds 14000-14300 / 15000-15300 /
+16000, 16100, 16201, 16300 / 17000-17300. Surplus slots retired and never reused;
+new draws take q041-q136. Registry entries appended at the end of the P09 block.
+
+**Gates on the rebuilt tree:** verify_bank 42 files / 4,092 questions / 0 failures ·
+render_check 42 / 4,092 / 0 · verify_corpus 400/400 · verify_solutions_sympy
+400/400 · check_tokens_and_links 0 findings · bump_version --check in sync ·
+exact-four regression 16/16 · SPEC sweep 2,880 fresh draws, 2,880 pass ·
+calibration regenerated (capacity 22,993, was 22,107; unlimited 4,092) ·
+node phase17+18 42/42 (includes calibration --check in sync + tamper test) ·
+check_practice_matrix SKIPPED (puppeteer-core/chromium not installed in sandbox).
+
+**Harness:** `tests/phase17-qa-harness.test.mjs` totals 4020 -> 4092 plus a P09
+per-unit count line (count assertions only).
+
+**Self-review catch (fixed before commit):** rendered-sample review found
+`thm_apparent_compare` / `thm_two_step_relation` / `thm_density_max_temp`
+options double-wrapped as `$$...$$` (values already carried `$...$` into
+`build_options_text`, which wraps again). Option values are now bare; bank
+rebuilt and all gates rerun green on the final tree.
+
+**Known minor for the reviewer:** the `thm_clock_drift` SPEC reads alpha and
+Delta T only; the keyed answer is the drift magnitude, so the direction words
+(rises/falls, loses/gains) are presentational and do not enter the SPEC.
+
+Status: build complete, **pending independent review** (Step 8). Tracker row
+stays pending until the reviewer verdict.

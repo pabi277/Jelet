@@ -9,10 +9,10 @@
   "unitIds": [
     "P09"
   ],
-  "questionCount": 40,
-  "maxTwelfths": 480,
-  "recommendedMinutes": 80,
-  "authoringNote": "Procedurally generated, 100% originally authored, SymPy-verified (40 questions).",
+  "questionCount": 112,
+  "maxTwelfths": 1344,
+  "recommendedMinutes": 224,
+  "authoringNote": "Procedurally generated, 100% originally authored, SymPy-verified (112 questions).",
   "questions": [
     {
       "id": "unlim-P09-q001",
@@ -203,290 +203,8 @@
       ]
     },
     {
-      "id": "unlim-P09-q005",
-      "qNumber": 5,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P09",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A rod of length $L_0=300\\,\\text{cm}$ is heated by $\\Delta T=30\\,\\text{K}$. If its coefficient of linear expansion is $\\alpha = 11\\times 10^{-6}\\,\\text{K}^{-1}$, the increase in length (in cm) is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$\\frac{99}{2000}$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$\\frac{99}{500}$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$\\frac{99}{1000}$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$\\frac{297}{1000}$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "C"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator linear_expansion (seed=14400)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "thermal-expansion",
-        "linear"
-      ]
-    },
-    {
-      "id": "unlim-P09-q006",
-      "qNumber": 6,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P09",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A rod of length $L_0=300\\,\\text{cm}$ is heated by $\\Delta T=50\\,\\text{K}$. If its coefficient of linear expansion is $\\alpha = 12\\times 10^{-6}\\,\\text{K}^{-1}$, the increase in length (in cm) is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$\\frac{9}{25}$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$\\frac{9}{100}$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$\\frac{27}{50}$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$\\frac{9}{50}$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "D"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator linear_expansion (seed=14500)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "thermal-expansion",
-        "linear"
-      ]
-    },
-    {
-      "id": "unlim-P09-q007",
-      "qNumber": 7,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P09",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A rod of length $L_0=100\\,\\text{cm}$ is heated by $\\Delta T=50\\,\\text{K}$. If its coefficient of linear expansion is $\\alpha = 13\\times 10^{-6}\\,\\text{K}^{-1}$, the increase in length (in cm) is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$\\frac{13}{100}$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$\\frac{13}{400}$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$\\frac{13}{200}$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$\\frac{39}{200}$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "C"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator linear_expansion (seed=14600)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "thermal-expansion",
-        "linear"
-      ]
-    },
-    {
-      "id": "unlim-P09-q008",
-      "qNumber": 8,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P09",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A rod of length $L_0=200\\,\\text{cm}$ is heated by $\\Delta T=50\\,\\text{K}$. If its coefficient of linear expansion is $\\alpha = 11\\times 10^{-6}\\,\\text{K}^{-1}$, the increase in length (in cm) is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$\\frac{11}{50}$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$\\frac{11}{100}$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$\\frac{33}{100}$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$\\frac{11}{200}$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "B"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator linear_expansion (seed=14700)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "thermal-expansion",
-        "linear"
-      ]
-    },
-    {
-      "id": "unlim-P09-q009",
-      "qNumber": 9,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P09",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A rod of length $L_0=300\\,\\text{cm}$ is heated by $\\Delta T=30\\,\\text{K}$. If its coefficient of linear expansion is $\\alpha = 13\\times 10^{-6}\\,\\text{K}^{-1}$, the increase in length (in cm) is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$\\frac{117}{1000}$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$\\frac{117}{500}$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$\\frac{351}{1000}$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$\\frac{117}{2000}$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "A"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator linear_expansion (seed=14800)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "thermal-expansion",
-        "linear"
-      ]
-    },
-    {
-      "id": "unlim-P09-q010",
-      "qNumber": 10,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P09",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A rod of length $L_0=200\\,\\text{cm}$ is heated by $\\Delta T=30\\,\\text{K}$. If its coefficient of linear expansion is $\\alpha = 13\\times 10^{-6}\\,\\text{K}^{-1}$, the increase in length (in cm) is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$\\frac{39}{250}$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$\\frac{117}{500}$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$\\frac{39}{500}$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$\\frac{39}{1000}$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "C"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator linear_expansion (seed=14900)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "thermal-expansion",
-        "linear"
-      ]
-    },
-    {
       "id": "unlim-P09-q011",
-      "qNumber": 11,
+      "qNumber": 5,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P09",
@@ -533,7 +251,7 @@
     },
     {
       "id": "unlim-P09-q012",
-      "qNumber": 12,
+      "qNumber": 6,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P09",
@@ -580,7 +298,7 @@
     },
     {
       "id": "unlim-P09-q013",
-      "qNumber": 13,
+      "qNumber": 7,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P09",
@@ -627,7 +345,7 @@
     },
     {
       "id": "unlim-P09-q014",
-      "qNumber": 14,
+      "qNumber": 8,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P09",
@@ -673,290 +391,8 @@
       ]
     },
     {
-      "id": "unlim-P09-q015",
-      "qNumber": 15,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P09",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A metal sheet of area $A_0=200\\,\\text{cm}^2$ is heated by $\\Delta T=50\\,\\text{K}$ with $\\alpha = 12\\times 10^{-6}\\,\\text{K}^{-1}$. Its increase in area, $\\Delta A \\approx 2\\alpha A_0 \\Delta T$, is (in cm²)",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$\\frac{12}{25}$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$\\frac{3}{25}$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$\\frac{6}{25}$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$\\frac{9}{25}$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "C"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator area_expansion (seed=15401)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "thermal-expansion",
-        "area"
-      ]
-    },
-    {
-      "id": "unlim-P09-q016",
-      "qNumber": 16,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P09",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A metal sheet of area $A_0=200\\,\\text{cm}^2$ is heated by $\\Delta T=20\\,\\text{K}$ with $\\alpha = 12\\times 10^{-6}\\,\\text{K}^{-1}$. Its increase in area, $\\Delta A \\approx 2\\alpha A_0 \\Delta T$, is (in cm²)",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$\\frac{18}{125}$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$\\frac{24}{125}$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$\\frac{12}{125}$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$\\frac{6}{125}$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "C"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator area_expansion (seed=15500)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "thermal-expansion",
-        "area"
-      ]
-    },
-    {
-      "id": "unlim-P09-q017",
-      "qNumber": 17,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P09",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A metal sheet of area $A_0=100\\,\\text{cm}^2$ is heated by $\\Delta T=40\\,\\text{K}$ with $\\alpha = 12\\times 10^{-6}\\,\\text{K}^{-1}$. Its increase in area, $\\Delta A \\approx 2\\alpha A_0 \\Delta T$, is (in cm²)",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$\\frac{24}{125}$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$\\frac{18}{125}$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$\\frac{6}{125}$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$\\frac{12}{125}$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "D"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator area_expansion (seed=15600)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "thermal-expansion",
-        "area"
-      ]
-    },
-    {
-      "id": "unlim-P09-q018",
-      "qNumber": 18,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P09",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A metal sheet of area $A_0=100\\,\\text{cm}^2$ is heated by $\\Delta T=20\\,\\text{K}$ with $\\alpha = 12\\times 10^{-6}\\,\\text{K}^{-1}$. Its increase in area, $\\Delta A \\approx 2\\alpha A_0 \\Delta T$, is (in cm²)",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$\\frac{9}{125}$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$\\frac{12}{125}$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$\\frac{6}{125}$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$\\frac{3}{125}$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "C"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator area_expansion (seed=15702)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "thermal-expansion",
-        "area"
-      ]
-    },
-    {
-      "id": "unlim-P09-q019",
-      "qNumber": 19,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P09",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A metal sheet of area $A_0=200\\,\\text{cm}^2$ is heated by $\\Delta T=20\\,\\text{K}$ with $\\alpha = 11\\times 10^{-6}\\,\\text{K}^{-1}$. Its increase in area, $\\Delta A \\approx 2\\alpha A_0 \\Delta T$, is (in cm²)",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$\\frac{22}{125}$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$\\frac{33}{250}$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$\\frac{11}{250}$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$\\frac{11}{125}$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "D"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator area_expansion (seed=15803)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "thermal-expansion",
-        "area"
-      ]
-    },
-    {
-      "id": "unlim-P09-q020",
-      "qNumber": 20,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P09",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A metal sheet of area $A_0=100\\,\\text{cm}^2$ is heated by $\\Delta T=50\\,\\text{K}$ with $\\alpha = 11\\times 10^{-6}\\,\\text{K}^{-1}$. Its increase in area, $\\Delta A \\approx 2\\alpha A_0 \\Delta T$, is (in cm²)",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$\\frac{11}{200}$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$\\frac{11}{100}$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$\\frac{33}{200}$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$\\frac{11}{50}$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "B"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator area_expansion (seed=15900)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "thermal-expansion",
-        "area"
-      ]
-    },
-    {
       "id": "unlim-P09-q021",
-      "qNumber": 21,
+      "qNumber": 9,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P09",
@@ -1003,7 +439,7 @@
     },
     {
       "id": "unlim-P09-q022",
-      "qNumber": 22,
+      "qNumber": 10,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P09",
@@ -1050,7 +486,7 @@
     },
     {
       "id": "unlim-P09-q023",
-      "qNumber": 23,
+      "qNumber": 11,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P09",
@@ -1097,7 +533,7 @@
     },
     {
       "id": "unlim-P09-q024",
-      "qNumber": 24,
+      "qNumber": 12,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P09",
@@ -1143,290 +579,8 @@
       ]
     },
     {
-      "id": "unlim-P09-q025",
-      "qNumber": 25,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P09",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A solid block of volume $V_0=100\\,\\text{cm}^3$ is heated by $\\Delta T=40\\,\\text{K}$ with $\\alpha = 12\\times 10^{-6}\\,\\text{K}^{-1}$. Its increase in volume, $\\Delta V \\approx 3\\alpha V_0 \\Delta T$, is (in cm³)",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$\\frac{18}{125}$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$\\frac{9}{125}$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$\\frac{12}{125}$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$\\frac{6}{125}$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "A"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator volume_expansion (seed=16401)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "thermal-expansion",
-        "volume"
-      ]
-    },
-    {
-      "id": "unlim-P09-q026",
-      "qNumber": 26,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P09",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A solid block of volume $V_0=200\\,\\text{cm}^3$ is heated by $\\Delta T=40\\,\\text{K}$ with $\\alpha = 11\\times 10^{-6}\\,\\text{K}^{-1}$. Its increase in volume, $\\Delta V \\approx 3\\alpha V_0 \\Delta T$, is (in cm³)",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$\\frac{22}{125}$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$\\frac{33}{125}$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$\\frac{33}{250}$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$\\frac{11}{125}$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "B"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator volume_expansion (seed=16500)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "thermal-expansion",
-        "volume"
-      ]
-    },
-    {
-      "id": "unlim-P09-q027",
-      "qNumber": 27,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P09",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A solid block of volume $V_0=200\\,\\text{cm}^3$ is heated by $\\Delta T=50\\,\\text{K}$ with $\\alpha = 12\\times 10^{-6}\\,\\text{K}^{-1}$. Its increase in volume, $\\Delta V \\approx 3\\alpha V_0 \\Delta T$, is (in cm³)",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$\\frac{9}{50}$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$\\frac{3}{25}$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$\\frac{6}{25}$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$\\frac{9}{25}$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "D"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator volume_expansion (seed=16600)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "thermal-expansion",
-        "volume"
-      ]
-    },
-    {
-      "id": "unlim-P09-q028",
-      "qNumber": 28,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P09",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A solid block of volume $V_0=100\\,\\text{cm}^3$ is heated by $\\Delta T=20\\,\\text{K}$ with $\\alpha = 12\\times 10^{-6}\\,\\text{K}^{-1}$. Its increase in volume, $\\Delta V \\approx 3\\alpha V_0 \\Delta T$, is (in cm³)",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$\\frac{6}{125}$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$\\frac{3}{125}$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$\\frac{9}{250}$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$\\frac{9}{125}$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "D"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator volume_expansion (seed=16700)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "thermal-expansion",
-        "volume"
-      ]
-    },
-    {
-      "id": "unlim-P09-q029",
-      "qNumber": 29,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P09",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A solid block of volume $V_0=200\\,\\text{cm}^3$ is heated by $\\Delta T=20\\,\\text{K}$ with $\\alpha = 12\\times 10^{-6}\\,\\text{K}^{-1}$. Its increase in volume, $\\Delta V \\approx 3\\alpha V_0 \\Delta T$, is (in cm³)",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$\\frac{6}{125}$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$\\frac{9}{125}$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$\\frac{18}{125}$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$\\frac{12}{125}$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "C"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator volume_expansion (seed=16800)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "thermal-expansion",
-        "volume"
-      ]
-    },
-    {
-      "id": "unlim-P09-q030",
-      "qNumber": 30,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P09",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A solid block of volume $V_0=100\\,\\text{cm}^3$ is heated by $\\Delta T=40\\,\\text{K}$ with $\\alpha = 11\\times 10^{-6}\\,\\text{K}^{-1}$. Its increase in volume, $\\Delta V \\approx 3\\alpha V_0 \\Delta T$, is (in cm³)",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$\\frac{11}{250}$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$\\frac{11}{125}$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$\\frac{33}{500}$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$\\frac{33}{250}$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "D"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator volume_expansion (seed=16902)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "thermal-expansion",
-        "volume"
-      ]
-    },
-    {
       "id": "unlim-P09-q031",
-      "qNumber": 31,
+      "qNumber": 13,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P09",
@@ -1474,7 +628,7 @@
     },
     {
       "id": "unlim-P09-q032",
-      "qNumber": 32,
+      "qNumber": 14,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P09",
@@ -1522,7 +676,7 @@
     },
     {
       "id": "unlim-P09-q033",
-      "qNumber": 33,
+      "qNumber": 15,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P09",
@@ -1570,7 +724,7 @@
     },
     {
       "id": "unlim-P09-q034",
-      "qNumber": 34,
+      "qNumber": 16,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P09",
@@ -1617,275 +771,35 @@
       ]
     },
     {
-      "id": "unlim-P09-q035",
-      "qNumber": 35,
+      "id": "unlim-P09-q041",
+      "qNumber": 17,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P09",
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "A pendulum clock's rod has $\\alpha = 13\\times 10^{-6}\\,\\text{K}^{-1}$. If the temperature rises by $\\Delta T=10\\,\\text{K}$, the fractional change in its time period $(\\Delta T_{\\text{period}}/T \\approx \\tfrac12\\alpha\\Delta T)$ is",
+      "stemLatex": "A glass flask of capacity $800\\,\\text{cm}^3$ contains some mercury. It is found that at different temperatures, the volume of the air in the empty space in the flask remains the same. The coefficient of linear expansion of the glass is $12\\times10^{-6}\\,\\text{K}^{-1}$ and the coefficient of real expansion of mercury is $144\\times10^{-6}\\,\\text{K}^{-1}$. The volume of mercury in the flask is (in $\\text{cm}^3$)",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$\\frac{13}{100000}$",
+          "latex": "$400$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$\\frac{13}{400000}$",
+          "latex": "$600$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$\\frac{13}{200000}$",
+          "latex": "$300$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$\\frac{13}{50000}$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "C"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator pendulum_error (seed=17400)"
-      },
-      "difficulty": "hard",
-      "tags": [
-        "thermal-expansion",
-        "pendulum",
-        "clock-error"
-      ]
-    },
-    {
-      "id": "unlim-P09-q036",
-      "qNumber": 36,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P09",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A pendulum clock's rod has $\\alpha = 12\\times 10^{-6}\\,\\text{K}^{-1}$. If the temperature rises by $\\Delta T=20\\,\\text{K}$, the fractional change in its time period $(\\Delta T_{\\text{period}}/T \\approx \\tfrac12\\alpha\\Delta T)$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$\\frac{3}{6250}$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$\\frac{3}{12500}$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$\\frac{3}{25000}$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$\\frac{3}{50000}$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "C"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator pendulum_error (seed=17501)"
-      },
-      "difficulty": "hard",
-      "tags": [
-        "thermal-expansion",
-        "pendulum",
-        "clock-error"
-      ]
-    },
-    {
-      "id": "unlim-P09-q037",
-      "qNumber": 37,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P09",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A pendulum clock's rod has $\\alpha = 12\\times 10^{-6}\\,\\text{K}^{-1}$. If the temperature rises by $\\Delta T=40\\,\\text{K}$, the fractional change in its time period $(\\Delta T_{\\text{period}}/T \\approx \\tfrac12\\alpha\\Delta T)$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$\\frac{3}{12500}$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$\\frac{3}{6250}$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$\\frac{3}{25000}$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$\\frac{3}{3125}$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "A"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator pendulum_error (seed=17601)"
-      },
-      "difficulty": "hard",
-      "tags": [
-        "thermal-expansion",
-        "pendulum",
-        "clock-error"
-      ]
-    },
-    {
-      "id": "unlim-P09-q038",
-      "qNumber": 38,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P09",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A pendulum clock's rod has $\\alpha = 13\\times 10^{-6}\\,\\text{K}^{-1}$. If the temperature rises by $\\Delta T=40\\,\\text{K}$, the fractional change in its time period $(\\Delta T_{\\text{period}}/T \\approx \\tfrac12\\alpha\\Delta T)$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$\\frac{13}{12500}$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$\\frac{13}{50000}$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$\\frac{13}{25000}$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$\\frac{13}{100000}$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "B"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator pendulum_error (seed=17702)"
-      },
-      "difficulty": "hard",
-      "tags": [
-        "thermal-expansion",
-        "pendulum",
-        "clock-error"
-      ]
-    },
-    {
-      "id": "unlim-P09-q039",
-      "qNumber": 39,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P09",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A pendulum clock's rod has $\\alpha = 13\\times 10^{-6}\\,\\text{K}^{-1}$. If the temperature rises by $\\Delta T=20\\,\\text{K}$, the fractional change in its time period $(\\Delta T_{\\text{period}}/T \\approx \\tfrac12\\alpha\\Delta T)$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$\\frac{13}{25000}$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$\\frac{13}{50000}$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$\\frac{13}{100000}$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$\\frac{13}{200000}$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "C"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator pendulum_error (seed=17801)"
-      },
-      "difficulty": "hard",
-      "tags": [
-        "thermal-expansion",
-        "pendulum",
-        "clock-error"
-      ]
-    },
-    {
-      "id": "unlim-P09-q040",
-      "qNumber": 40,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P09",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A pendulum clock's rod has $\\alpha = 11\\times 10^{-6}\\,\\text{K}^{-1}$. If the temperature rises by $\\Delta T=40\\,\\text{K}$, the fractional change in its time period $(\\Delta T_{\\text{period}}/T \\approx \\tfrac12\\alpha\\Delta T)$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$\\frac{11}{100000}$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$\\frac{11}{25000}$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$\\frac{11}{12500}$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$\\frac{11}{50000}$",
+          "latex": "$200$",
           "figure": null
         }
       ],
@@ -1895,13 +809,4489 @@
           "D"
         ],
         "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator pendulum_error (seed=17900)"
+        "sourceRef": "Unlimited generator thm_flask_mercury (seed=18000)"
       },
       "difficulty": "hard",
       "tags": [
         "thermal-expansion",
+        "apparent"
+      ]
+    },
+    {
+      "id": "unlim-P09-q042",
+      "qNumber": 18,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A glass flask of capacity $1500\\,\\text{cm}^3$ contains some mercury. It is found that at different temperatures, the volume of the air in the empty space in the flask remains the same. The coefficient of linear expansion of the glass is $9\\times10^{-6}\\,\\text{K}^{-1}$ and the coefficient of real expansion of mercury is $180\\times10^{-6}\\,\\text{K}^{-1}$. The volume of mercury in the flask is (in $\\text{cm}^3$)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$225$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$75$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$1275$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{225}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_flask_mercury (seed=18100)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "thermal-expansion",
+        "apparent"
+      ]
+    },
+    {
+      "id": "unlim-P09-q043",
+      "qNumber": 19,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A glass flask of capacity $800\\,\\text{cm}^3$ contains some mercury. It is found that at different temperatures, the volume of the air in the empty space in the flask remains the same. The coefficient of linear expansion of the glass is $10\\times10^{-6}\\,\\text{K}^{-1}$ and the coefficient of real expansion of mercury is $120\\times10^{-6}\\,\\text{K}^{-1}$. The volume of mercury in the flask is (in $\\text{cm}^3$)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$100$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$600$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$200$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$150$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_flask_mercury (seed=18200)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "thermal-expansion",
+        "apparent"
+      ]
+    },
+    {
+      "id": "unlim-P09-q044",
+      "qNumber": 20,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A glass flask of capacity $600\\,\\text{cm}^3$ contains some mercury. It is found that at different temperatures, the volume of the air in the empty space in the flask remains the same. The coefficient of linear expansion of the glass is $10\\times10^{-6}\\,\\text{K}^{-1}$ and the coefficient of real expansion of mercury is $180\\times10^{-6}\\,\\text{K}^{-1}$. The volume of mercury in the flask is (in $\\text{cm}^3$)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$200$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$500$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$100$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$150$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_flask_mercury (seed=18300)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "thermal-expansion",
+        "apparent"
+      ]
+    },
+    {
+      "id": "unlim-P09-q045",
+      "qNumber": 21,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A rod of length $1000\\,\\text{mm}$ and coefficient of linear expansion $\\alpha=24\\times10^{-6}\\,\\text{K}^{-1}$ is placed symmetrically between fixed walls separated by $1001\\,\\text{mm}$. The Young's modulus of the rod is $1\\times10^{11}\\,\\text{Pa}$. If the temperature rises by $50\\,\\text{K}$, the stress developed in the rod is (in Pa)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$100000000$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$120000000$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$220000000$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$20000000$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_wall_stress (seed=19000)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "thermal-expansion",
+        "stress"
+      ]
+    },
+    {
+      "id": "unlim-P09-q046",
+      "qNumber": 22,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A rod of length $2000\\,\\text{mm}$ and coefficient of linear expansion $\\alpha=100\\times10^{-6}\\,\\text{K}^{-1}$ is placed symmetrically between fixed walls separated by $2003\\,\\text{mm}$. The Young's modulus of the rod is $2\\times10^{11}\\,\\text{Pa}$. If the temperature rises by $20\\,\\text{K}$, the stress developed in the rod is (in Pa)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$75000000$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$100000000$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$400000000$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$50000000$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_wall_stress (seed=19100)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "thermal-expansion",
+        "stress"
+      ]
+    },
+    {
+      "id": "unlim-P09-q047",
+      "qNumber": 23,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A rod of length $1000\\,\\text{mm}$ and coefficient of linear expansion $\\alpha=50\\times10^{-6}\\,\\text{K}^{-1}$ is placed symmetrically between fixed walls separated by $1001\\,\\text{mm}$. The Young's modulus of the rod is $2\\times10^{11}\\,\\text{Pa}$. If the temperature rises by $50\\,\\text{K}$, the stress developed in the rod is (in Pa)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$300000000$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$150000000$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$500000000$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$200000000$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_wall_stress (seed=19200)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "thermal-expansion",
+        "stress"
+      ]
+    },
+    {
+      "id": "unlim-P09-q048",
+      "qNumber": 24,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A rod of length $2000\\,\\text{mm}$ and coefficient of linear expansion $\\alpha=50\\times10^{-6}\\,\\text{K}^{-1}$ is placed symmetrically between fixed walls separated by $2002\\,\\text{mm}$. The Young's modulus of the rod is $2\\times10^{11}\\,\\text{Pa}$. If the temperature rises by $50\\,\\text{K}$, the stress developed in the rod is (in Pa)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$200000000$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$700000000$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$300000000$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$500000000$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_wall_stress (seed=19300)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "thermal-expansion",
+        "stress"
+      ]
+    },
+    {
+      "id": "unlim-P09-q049",
+      "qNumber": 25,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A liquid has coefficient of real expansion $240\\times10^{-6}\\,\\text{K}^{-1}$. It is heated in a vessel whose material has coefficient of linear expansion $15\\times10^{-6}\\,\\text{K}^{-1}$. The coefficient of apparent expansion of the liquid is (in units of $10^{-6}\\,\\text{K}^{-1}$)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$195$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$130$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$255$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$285$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_apparent_coeff (seed=20000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermal-expansion",
+        "apparent"
+      ]
+    },
+    {
+      "id": "unlim-P09-q050",
+      "qNumber": 26,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A liquid has coefficient of real expansion $90\\times10^{-6}\\,\\text{K}^{-1}$. It is heated in a vessel whose material has coefficient of linear expansion $6\\times10^{-6}\\,\\text{K}^{-1}$. The coefficient of apparent expansion of the liquid is (in units of $10^{-6}\\,\\text{K}^{-1}$)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$72$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$54$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$36$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$48$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_apparent_coeff (seed=20100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermal-expansion",
+        "apparent"
+      ]
+    },
+    {
+      "id": "unlim-P09-q051",
+      "qNumber": 27,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A liquid has coefficient of real expansion $90\\times10^{-6}\\,\\text{K}^{-1}$. It is heated in a vessel whose material has coefficient of linear expansion $21\\times10^{-6}\\,\\text{K}^{-1}$. The coefficient of apparent expansion of the liquid is (in units of $10^{-6}\\,\\text{K}^{-1}$)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$69$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$111$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$27$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$153$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_apparent_coeff (seed=20200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermal-expansion",
+        "apparent"
+      ]
+    },
+    {
+      "id": "unlim-P09-q052",
+      "qNumber": 28,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A liquid has coefficient of real expansion $210\\times10^{-6}\\,\\text{K}^{-1}$. It is heated in a vessel whose material has coefficient of linear expansion $21\\times10^{-6}\\,\\text{K}^{-1}$. The coefficient of apparent expansion of the liquid is (in units of $10^{-6}\\,\\text{K}^{-1}$)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$231$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$98$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$273$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$147$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_apparent_coeff (seed=20300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermal-expansion",
+        "apparent"
+      ]
+    },
+    {
+      "id": "unlim-P09-q053",
+      "qNumber": 29,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The same liquid shows a coefficient of apparent expansion $45\\times10^{-6}\\,\\text{K}^{-1}$ in a vessel of material X, whose coefficient of linear expansion is $25\\times10^{-6}\\,\\text{K}^{-1}$. In a vessel of material Y the apparent coefficient is $30\\times10^{-6}\\,\\text{K}^{-1}$. The coefficient of linear expansion of Y is (in units of $10^{-6}\\,\\text{K}^{-1}$)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$50$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$30$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$20$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_apparent_vessel_alpha (seed=21000)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "thermal-expansion",
+        "apparent"
+      ]
+    },
+    {
+      "id": "unlim-P09-q054",
+      "qNumber": 30,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The same liquid shows a coefficient of apparent expansion $45\\times10^{-6}\\,\\text{K}^{-1}$ in a vessel of material X, whose coefficient of linear expansion is $25\\times10^{-6}\\,\\text{K}^{-1}$. In a vessel of material Y the apparent coefficient is $75\\times10^{-6}\\,\\text{K}^{-1}$. The coefficient of linear expansion of Y is (in units of $10^{-6}\\,\\text{K}^{-1}$)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$65$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$15$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$35$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_apparent_vessel_alpha (seed=21100)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "thermal-expansion",
+        "apparent"
+      ]
+    },
+    {
+      "id": "unlim-P09-q055",
+      "qNumber": 31,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The same liquid shows a coefficient of apparent expansion $96\\times10^{-6}\\,\\text{K}^{-1}$ in a vessel of material X, whose coefficient of linear expansion is $18\\times10^{-6}\\,\\text{K}^{-1}$. In a vessel of material Y the apparent coefficient is $132\\times10^{-6}\\,\\text{K}^{-1}$. The coefficient of linear expansion of Y is (in units of $10^{-6}\\,\\text{K}^{-1}$)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$30$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$94$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$6$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_apparent_vessel_alpha (seed=21200)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "thermal-expansion",
+        "apparent"
+      ]
+    },
+    {
+      "id": "unlim-P09-q056",
+      "qNumber": 32,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The same liquid shows a coefficient of apparent expansion $183\\times10^{-6}\\,\\text{K}^{-1}$ in a vessel of material X, whose coefficient of linear expansion is $9\\times10^{-6}\\,\\text{K}^{-1}$. In a vessel of material Y the apparent coefficient is $165\\times10^{-6}\\,\\text{K}^{-1}$. The coefficient of linear expansion of Y is (in units of $10^{-6}\\,\\text{K}^{-1}$)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$15$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$125$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$3$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_apparent_vessel_alpha (seed=21300)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "thermal-expansion",
+        "apparent"
+      ]
+    },
+    {
+      "id": "unlim-P09-q057",
+      "qNumber": 33,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A vessel of capacity $1000\\,\\text{cm}^3$ is filled to the brim with a liquid. The liquid has coefficient of real expansion $180\\times10^{-6}\\,\\text{K}^{-1}$ and the vessel material has coefficient of linear expansion $25\\times10^{-6}\\,\\text{K}^{-1}$. On heating by $10\\,\\text{K}$, the volume of liquid that overflows is (in $\\text{cm}^3$)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{7}{10}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{9}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{3}{4}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{21}{20}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_overflow_volume (seed=22000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermal-expansion",
+        "apparent"
+      ]
+    },
+    {
+      "id": "unlim-P09-q058",
+      "qNumber": 34,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A vessel of capacity $2000\\,\\text{cm}^3$ is filled to the brim with a liquid. The liquid has coefficient of real expansion $180\\times10^{-6}\\,\\text{K}^{-1}$ and the vessel material has coefficient of linear expansion $18\\times10^{-6}\\,\\text{K}^{-1}$. On heating by $40\\,\\text{K}$, the volume of liquid that overflows is (in $\\text{cm}^3$)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{72}{5}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{108}{25}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{252}{25}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{126}{25}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_overflow_volume (seed=22100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermal-expansion",
+        "apparent"
+      ]
+    },
+    {
+      "id": "unlim-P09-q059",
+      "qNumber": 35,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A vessel of capacity $1000\\,\\text{cm}^3$ is filled to the brim with a liquid. The liquid has coefficient of real expansion $210\\times10^{-6}\\,\\text{K}^{-1}$ and the vessel material has coefficient of linear expansion $9\\times10^{-6}\\,\\text{K}^{-1}$. On heating by $50\\,\\text{K}$, the volume of liquid that overflows is (in $\\text{cm}^3$)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{183}{20}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{237}{20}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{21}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{27}{20}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_overflow_volume (seed=22200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermal-expansion",
+        "apparent"
+      ]
+    },
+    {
+      "id": "unlim-P09-q060",
+      "qNumber": 36,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A vessel of capacity $2000\\,\\text{cm}^3$ is filled to the brim with a liquid. The liquid has coefficient of real expansion $150\\times10^{-6}\\,\\text{K}^{-1}$ and the vessel material has coefficient of linear expansion $18\\times10^{-6}\\,\\text{K}^{-1}$. On heating by $10\\,\\text{K}$, the volume of liquid that overflows is (in $\\text{cm}^3$)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{24}{25}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{32}{25}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{48}{25}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{27}{25}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_overflow_volume (seed=22300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermal-expansion",
+        "apparent"
+      ]
+    },
+    {
+      "id": "unlim-P09-q061",
+      "qNumber": 37,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Two rods are joined end to end. The first rod has length $100\\,\\text{cm}$ and coefficient of linear expansion $24\\times10^{-6}\\,\\text{K}^{-1}$; the second rod has length $100\\,\\text{cm}$ and coefficient $12\\times10^{-6}\\,\\text{K}^{-1}$. The composite rod is at $30^\\circ\\text{C}$ and is heated to $80^\\circ\\text{C}$. Its total length then is (in cm)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{5009}{25}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{10009}{25}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{10009}{50}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$200$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_composite_rod (seed=23000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermal-expansion",
+        "linear"
+      ]
+    },
+    {
+      "id": "unlim-P09-q062",
+      "qNumber": 38,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Two rods are joined end to end. The first rod has length $80\\,\\text{cm}$ and coefficient of linear expansion $24\\times10^{-6}\\,\\text{K}^{-1}$; the second rod has length $40\\,\\text{cm}$ and coefficient $12\\times10^{-6}\\,\\text{K}^{-1}$. The composite rod is at $27^\\circ\\text{C}$ and is heated to $77^\\circ\\text{C}$. Its total length then is (in cm)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$120$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{3003}{25}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{3006}{25}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{6006}{25}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_composite_rod (seed=23100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermal-expansion",
+        "linear"
+      ]
+    },
+    {
+      "id": "unlim-P09-q063",
+      "qNumber": 39,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Two rods are joined end to end. The first rod has length $100\\,\\text{cm}$ and coefficient of linear expansion $24\\times10^{-6}\\,\\text{K}^{-1}$; the second rod has length $50\\,\\text{cm}$ and coefficient $12\\times10^{-6}\\,\\text{K}^{-1}$. The composite rod is at $27^\\circ\\text{C}$ and is heated to $67^\\circ\\text{C}$. Its total length then is (in cm)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{3756}{25}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{3753}{25}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$150$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{7503}{50}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_composite_rod (seed=23200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermal-expansion",
+        "linear"
+      ]
+    },
+    {
+      "id": "unlim-P09-q064",
+      "qNumber": 40,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Two rods are joined end to end. The first rod has length $100\\,\\text{cm}$ and coefficient of linear expansion $24\\times10^{-6}\\,\\text{K}^{-1}$; the second rod has length $50\\,\\text{cm}$ and coefficient $12\\times10^{-6}\\,\\text{K}^{-1}$. The composite rod is at $27^\\circ\\text{C}$ and is heated to $87^\\circ\\text{C}$. Its total length then is (in cm)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{15009}{100}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{3759}{25}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{7509}{50}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$150$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_composite_rod (seed=23300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermal-expansion",
+        "linear"
+      ]
+    },
+    {
+      "id": "unlim-P09-q065",
+      "qNumber": 41,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A circular hole is drilled in a metal sheet. At $27^\\circ\\text{C}$ its diameter is $10\\,\\text{cm}$. The sheet is heated to $177^\\circ\\text{C}$. If the coefficient of linear expansion of the metal is $16\\times10^{-6}\\,\\text{K}^{-1}$, the increase in the diameter of the hole is (in units of $10^{-3}\\,\\text{cm}$)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$12$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$48$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$16$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$24$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_hole_diameter (seed=24000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermal-expansion",
+        "hole"
+      ]
+    },
+    {
+      "id": "unlim-P09-q066",
+      "qNumber": 42,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A circular hole is drilled in a metal sheet. At $27^\\circ\\text{C}$ its diameter is $10\\,\\text{cm}$. The sheet is heated to $227^\\circ\\text{C}$. If the coefficient of linear expansion of the metal is $16\\times10^{-6}\\,\\text{K}^{-1}$, the increase in the diameter of the hole is (in units of $10^{-3}\\,\\text{cm}$)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$32$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$64$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$96$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$16$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_hole_diameter (seed=24100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermal-expansion",
+        "hole"
+      ]
+    },
+    {
+      "id": "unlim-P09-q067",
+      "qNumber": 43,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A circular hole is drilled in a metal sheet. At $30^\\circ\\text{C}$ its diameter is $5\\,\\text{cm}$. The sheet is heated to $180^\\circ\\text{C}$. If the coefficient of linear expansion of the metal is $24\\times10^{-6}\\,\\text{K}^{-1}$, the increase in the diameter of the hole is (in units of $10^{-3}\\,\\text{cm}$)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$18$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$9$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$36$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$54$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_hole_diameter (seed=24200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermal-expansion",
+        "hole"
+      ]
+    },
+    {
+      "id": "unlim-P09-q068",
+      "qNumber": 44,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A circular hole is drilled in a metal sheet. At $27^\\circ\\text{C}$ its diameter is $10\\,\\text{cm}$. The sheet is heated to $127^\\circ\\text{C}$. If the coefficient of linear expansion of the metal is $18\\times10^{-6}\\,\\text{K}^{-1}$, the increase in the diameter of the hole is (in units of $10^{-3}\\,\\text{cm}$)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$27$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$54$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$18$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$36$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_hole_diameter (seed=24300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermal-expansion",
+        "hole"
+      ]
+    },
+    {
+      "id": "unlim-P09-q069",
+      "qNumber": 45,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A solid metallic cube has total surface area $96\\,\\text{m}^2$. It is uniformly heated so that its temperature rises by $30\\,\\text{K}$. If $\\alpha=23\\times10^{-6}\\,\\text{K}^{-1}$, the increase in its volume is (in $\\text{cm}^3$)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$44160$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$88320$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$132480$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$66240$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_cube_volume (seed=25000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermal-expansion",
+        "volume"
+      ]
+    },
+    {
+      "id": "unlim-P09-q070",
+      "qNumber": 46,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A solid metallic cube has total surface area $96\\,\\text{m}^2$. It is uniformly heated so that its temperature rises by $10\\,\\text{K}$. If $\\alpha=26\\times10^{-6}\\,\\text{K}^{-1}$, the increase in its volume is (in $\\text{cm}^3$)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$49920$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$16640$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$74880$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$33280$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_cube_volume (seed=25100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermal-expansion",
+        "volume"
+      ]
+    },
+    {
+      "id": "unlim-P09-q071",
+      "qNumber": 47,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A solid metallic cube has total surface area $96\\,\\text{m}^2$. It is uniformly heated so that its temperature rises by $30\\,\\text{K}$. If $\\alpha=24\\times10^{-6}\\,\\text{K}^{-1}$, the increase in its volume is (in $\\text{cm}^3$)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$69120$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$138240$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$46080$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$92160$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_cube_volume (seed=25200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermal-expansion",
+        "volume"
+      ]
+    },
+    {
+      "id": "unlim-P09-q072",
+      "qNumber": 48,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A solid metallic cube has total surface area $96\\,\\text{m}^2$. It is uniformly heated so that its temperature rises by $10\\,\\text{K}$. If $\\alpha=17\\times10^{-6}\\,\\text{K}^{-1}$, the increase in its volume is (in $\\text{cm}^3$)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$21760$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$48960$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$10880$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$32640$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_cube_volume (seed=25300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermal-expansion",
+        "volume"
+      ]
+    },
+    {
+      "id": "unlim-P09-q073",
+      "qNumber": 49,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A gold ring of inner diameter $5.000\\,\\text{cm}$ is to be fitted over a wooden bangle of diameter $5.01\\,\\text{cm}$, both measured at $20^\\circ\\text{C}$. Given $\\alpha=20\\times10^{-6}\\,\\text{K}^{-1}$ for the ring, the temperature to which the ring must be heated so that it just fits over the bangle is (in $^\\circ\\text{C}$)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$180$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$240$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$220$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$120$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_ring_fit (seed=26000)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "thermal-expansion",
+        "hole"
+      ]
+    },
+    {
+      "id": "unlim-P09-q074",
+      "qNumber": 50,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A steel ring of inner diameter $4.000\\,\\text{cm}$ is to be fitted over a wooden bangle of diameter $4.012\\,\\text{cm}$, both measured at $27^\\circ\\text{C}$. Given $\\alpha=12\\times10^{-6}\\,\\text{K}^{-1}$ for the ring, the temperature to which the ring must be heated so that it just fits over the bangle is (in $^\\circ\\text{C}$)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$250$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$152$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$527$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$277$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_ring_fit (seed=26100)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "thermal-expansion",
+        "hole"
+      ]
+    },
+    {
+      "id": "unlim-P09-q075",
+      "qNumber": 51,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A steel ring of inner diameter $6.250\\,\\text{cm}$ is to be fitted over a wooden bangle of diameter $6.265\\,\\text{cm}$, both measured at $25^\\circ\\text{C}$. Given $\\alpha=12\\times10^{-6}\\,\\text{K}^{-1}$ for the ring, the temperature to which the ring must be heated so that it just fits over the bangle is (in $^\\circ\\text{C}$)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$225$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$425$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$125$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$200$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_ring_fit (seed=26200)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "thermal-expansion",
+        "hole"
+      ]
+    },
+    {
+      "id": "unlim-P09-q076",
+      "qNumber": 52,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A gold ring of inner diameter $6.250\\,\\text{cm}$ is to be fitted over a wooden bangle of diameter $6.275\\,\\text{cm}$, both measured at $30^\\circ\\text{C}$. Given $\\alpha=20\\times10^{-6}\\,\\text{K}^{-1}$ for the ring, the temperature to which the ring must be heated so that it just fits over the bangle is (in $^\\circ\\text{C}$)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$200$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$230$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$430$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$130$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_ring_fit (seed=26300)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "thermal-expansion",
+        "hole"
+      ]
+    },
+    {
+      "id": "unlim-P09-q077",
+      "qNumber": 53,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A rectangular sheet of length $8\\,\\text{cm}$ and width $10\\,\\text{cm}$ has coefficient of linear expansion $\\alpha=25\\times10^{-6}\\,\\text{K}^{-1}$. Its mass is $0.5\\,\\text{kg}$ and its specific heat capacity is $390\\,\\text{J kg}^{-1}\\text{K}^{-1}$. If heat $5850\\,\\text{J}$ is supplied to it, the increase in its area is (in $\\text{cm}^2$)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{3}{25}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{3}{50}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{6}{25}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{9}{50}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_sheet_area_heat (seed=27000)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "thermal-expansion",
+        "area"
+      ]
+    },
+    {
+      "id": "unlim-P09-q078",
+      "qNumber": 54,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A rectangular sheet of length $8\\,\\text{cm}$ and width $5\\,\\text{cm}$ has coefficient of linear expansion $\\alpha=25\\times10^{-6}\\,\\text{K}^{-1}$. Its mass is $0.2\\,\\text{kg}$ and its specific heat capacity is $450\\,\\text{J kg}^{-1}\\text{K}^{-1}$. If heat $3600\\,\\text{J}$ is supplied to it, the increase in its area is (in $\\text{cm}^2$)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{3}{25}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{25}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{2}{25}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{3}{50}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_sheet_area_heat (seed=27100)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "thermal-expansion",
+        "area"
+      ]
+    },
+    {
+      "id": "unlim-P09-q079",
+      "qNumber": 55,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A rectangular sheet of length $10\\,\\text{cm}$ and width $6\\,\\text{cm}$ has coefficient of linear expansion $\\alpha=25\\times10^{-6}\\,\\text{K}^{-1}$. Its mass is $0.2\\,\\text{kg}$ and its specific heat capacity is $900\\,\\text{J kg}^{-1}\\text{K}^{-1}$. If heat $3600\\,\\text{J}$ is supplied to it, the increase in its area is (in $\\text{cm}^2$)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{3}{50}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{50}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{3}{100}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{25}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_sheet_area_heat (seed=27200)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "thermal-expansion",
+        "area"
+      ]
+    },
+    {
+      "id": "unlim-P09-q080",
+      "qNumber": 56,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A rectangular sheet of length $15\\,\\text{cm}$ and width $8\\,\\text{cm}$ has coefficient of linear expansion $\\alpha=25\\times10^{-6}\\,\\text{K}^{-1}$. Its mass is $0.2\\,\\text{kg}$ and its specific heat capacity is $840\\,\\text{J kg}^{-1}\\text{K}^{-1}$. If heat $5040\\,\\text{J}$ is supplied to it, the increase in its area is (in $\\text{cm}^2$)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{9}{100}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{3}{25}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{9}{50}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{3}{50}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_sheet_area_heat (seed=27300)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "thermal-expansion",
+        "area"
+      ]
+    },
+    {
+      "id": "unlim-P09-q081",
+      "qNumber": 57,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A metal rod of length $250\\,\\text{cm}$ has $\\alpha=12\\times10^{-6}\\,\\text{K}^{-1}$. It is heated from $40^\\circ\\text{C}$ to $90^\\circ\\text{C}$. Its length then is (in cm)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{5003}{20}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{4997}{20}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{2503}{10}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$250$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_final_length (seed=28000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "thermal-expansion",
+        "linear"
+      ]
+    },
+    {
+      "id": "unlim-P09-q082",
+      "qNumber": 58,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A metal rod of length $200\\,\\text{cm}$ has $\\alpha=24\\times10^{-6}\\,\\text{K}^{-1}$. It is heated from $40^\\circ\\text{C}$ to $90^\\circ\\text{C}$. Its length then is (in cm)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{10012}{25}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{5006}{25}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{5012}{25}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{7509}{25}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_final_length (seed=28100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "thermal-expansion",
+        "linear"
+      ]
+    },
+    {
+      "id": "unlim-P09-q083",
+      "qNumber": 59,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A metal rod of length $250\\,\\text{cm}$ has $\\alpha=17\\times10^{-6}\\,\\text{K}^{-1}$. It is heated from $40^\\circ\\text{C}$ to $80^\\circ\\text{C}$. Its length then is (in cm)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$250$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{25017}{100}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{24983}{100}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{8339}{50}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_final_length (seed=28200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "thermal-expansion",
+        "linear"
+      ]
+    },
+    {
+      "id": "unlim-P09-q084",
+      "qNumber": 60,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A metal rod of length $250\\,\\text{cm}$ has $\\alpha=12\\times10^{-6}\\,\\text{K}^{-1}$. It is cooled from $30^\\circ\\text{C}$ to $10^\\circ\\text{C}$. Its length then is (in cm)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$250$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{12497}{50}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{6247}{25}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{12503}{50}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_final_length (seed=28300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "thermal-expansion",
+        "linear"
+      ]
+    },
+    {
+      "id": "unlim-P09-q085",
+      "qNumber": 61,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The pendulum rod of a clock has $\\alpha=24\\times10^{-6}\\,\\text{K}^{-1}$. The temperature falls by $25\\,\\text{K}$. The clock gains (in seconds per day)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{324}{25}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{432}{25}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{648}{25}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1296}{25}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_clock_drift (seed=29000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermal-expansion",
         "pendulum",
         "clock-error"
+      ]
+    },
+    {
+      "id": "unlim-P09-q086",
+      "qNumber": 62,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The pendulum rod of a clock has $\\alpha=25\\times10^{-6}\\,\\text{K}^{-1}$. The temperature falls by $40\\,\\text{K}$. The clock gains (in seconds per day)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{216}{5}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{108}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{108}{25}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{432}{5}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_clock_drift (seed=29100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermal-expansion",
+        "pendulum",
+        "clock-error"
+      ]
+    },
+    {
+      "id": "unlim-P09-q087",
+      "qNumber": 63,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The pendulum rod of a clock has $\\alpha=25\\times10^{-6}\\,\\text{K}^{-1}$. The temperature falls by $60\\,\\text{K}$. The clock gains (in seconds per day)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{324}{5}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{162}{25}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{648}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{162}{5}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_clock_drift (seed=29200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermal-expansion",
+        "pendulum",
+        "clock-error"
+      ]
+    },
+    {
+      "id": "unlim-P09-q088",
+      "qNumber": 64,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The pendulum rod of a clock has $\\alpha=15\\times10^{-6}\\,\\text{K}^{-1}$. The temperature falls by $60\\,\\text{K}$. The clock gains (in seconds per day)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{648}{25}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{729}{25}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{972}{25}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{486}{25}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_clock_drift (seed=29300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermal-expansion",
+        "pendulum",
+        "clock-error"
+      ]
+    },
+    {
+      "id": "unlim-P09-q089",
+      "qNumber": 65,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For an isotropic solid the coefficient of linear expansion is $\\alpha=13\\times10^{-6}\\,\\text{K}^{-1}$. Its coefficient of superficial expansion is (in units of $10^{-6}\\,\\text{K}^{-1}$)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$39$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$52$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$26$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$78$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_areal_cubical_from_alpha (seed=30000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "thermal-expansion",
+        "coefficients"
+      ]
+    },
+    {
+      "id": "unlim-P09-q090",
+      "qNumber": 66,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For an isotropic solid the coefficient of linear expansion is $\\alpha=17\\times10^{-6}\\,\\text{K}^{-1}$. Its coefficient of cubical expansion is (in units of $10^{-6}\\,\\text{K}^{-1}$)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$50$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$51$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$34$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$17$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_areal_cubical_from_alpha (seed=30100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "thermal-expansion",
+        "coefficients"
+      ]
+    },
+    {
+      "id": "unlim-P09-q091",
+      "qNumber": 67,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For an isotropic solid the coefficient of linear expansion is $\\alpha=23\\times10^{-6}\\,\\text{K}^{-1}$. Its coefficient of superficial expansion is (in units of $10^{-6}\\,\\text{K}^{-1}$)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$23$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$46$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$92$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$69$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_areal_cubical_from_alpha (seed=30200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "thermal-expansion",
+        "coefficients"
+      ]
+    },
+    {
+      "id": "unlim-P09-q092",
+      "qNumber": 68,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For an isotropic solid the coefficient of linear expansion is $\\alpha=12\\times10^{-6}\\,\\text{K}^{-1}$. Its coefficient of superficial expansion is (in units of $10^{-6}\\,\\text{K}^{-1}$)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$24$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$12$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$36$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$48$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_areal_cubical_from_alpha (seed=30300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "thermal-expansion",
+        "coefficients"
+      ]
+    },
+    {
+      "id": "unlim-P09-q093",
+      "qNumber": 69,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A solid has density $2018\\,\\text{kg/m}^3$ at a certain temperature. Its coefficient of linear expansion is $\\alpha=24\\times10^{-6}\\,\\text{K}^{-1}$. When its temperature rises by $125\\,\\text{K}$, its density becomes (in $\\text{kg/m}^3$)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$2000$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$1000$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$2018$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$1500$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_density_heated (seed=31000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermal-expansion",
+        "density"
+      ]
+    },
+    {
+      "id": "unlim-P09-q094",
+      "qNumber": 70,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A solid has density $2506\\,\\text{kg/m}^3$ at a certain temperature. Its coefficient of linear expansion is $\\alpha=16\\times10^{-6}\\,\\text{K}^{-1}$. When its temperature rises by $50\\,\\text{K}$, its density becomes (in $\\text{kg/m}^3$)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1875$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2506$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$2500$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$1250$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_density_heated (seed=31100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermal-expansion",
+        "density"
+      ]
+    },
+    {
+      "id": "unlim-P09-q095",
+      "qNumber": 71,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A solid has density $2006\\,\\text{kg/m}^3$ at a certain temperature. Its coefficient of linear expansion is $\\alpha=20\\times10^{-6}\\,\\text{K}^{-1}$. When its temperature rises by $50\\,\\text{K}$, its density becomes (in $\\text{kg/m}^3$)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$2000$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2006$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$1500$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$1000$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_density_heated (seed=31201)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermal-expansion",
+        "density"
+      ]
+    },
+    {
+      "id": "unlim-P09-q096",
+      "qNumber": 72,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A solid has density $1576\\,\\text{kg/m}^3$ at a certain temperature. Its coefficient of linear expansion is $\\alpha=24\\times10^{-6}\\,\\text{K}^{-1}$. When its temperature rises by $120\\,\\text{K}$, its density becomes (in $\\text{kg/m}^3$)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1250$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{3125}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{3125}{4}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$1576$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_density_heated (seed=31300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermal-expansion",
+        "density"
+      ]
+    },
+    {
+      "id": "unlim-P09-q097",
+      "qNumber": 73,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A rod of length $150\\,\\text{cm}$ has coefficient of linear expansion $24\\times10^{-6}\\,\\text{K}^{-1}$. Another rod of a different material, with coefficient $9\\times10^{-6}\\,\\text{K}^{-1}$, is to keep a constant difference of length from the first rod at all temperatures. The length of the second rod is (in cm)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$150$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$250$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{225}{4}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$400$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_constant_difference (seed=32000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermal-expansion",
+        "linear"
+      ]
+    },
+    {
+      "id": "unlim-P09-q098",
+      "qNumber": 74,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A rod of length $100\\,\\text{cm}$ has coefficient of linear expansion $24\\times10^{-6}\\,\\text{K}^{-1}$. Another rod of a different material, with coefficient $12\\times10^{-6}\\,\\text{K}^{-1}$, is to keep a constant difference of length from the first rod at all temperatures. The length of the second rod is (in cm)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$200$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$100$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$50$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$400$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_constant_difference (seed=32100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermal-expansion",
+        "linear"
+      ]
+    },
+    {
+      "id": "unlim-P09-q099",
+      "qNumber": 75,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A rod of length $200\\,\\text{cm}$ has coefficient of linear expansion $12\\times10^{-6}\\,\\text{K}^{-1}$. Another rod of a different material, with coefficient $24\\times10^{-6}\\,\\text{K}^{-1}$, is to keep a constant difference of length from the first rod at all temperatures. The length of the second rod is (in cm)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$50$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$100$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$75$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$400$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_constant_difference (seed=32200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermal-expansion",
+        "linear"
+      ]
+    },
+    {
+      "id": "unlim-P09-q100",
+      "qNumber": 76,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A rod of length $80\\,\\text{cm}$ has coefficient of linear expansion $26\\times10^{-6}\\,\\text{K}^{-1}$. Another rod of a different material, with coefficient $13\\times10^{-6}\\,\\text{K}^{-1}$, is to keep a constant difference of length from the first rod at all temperatures. The length of the second rod is (in cm)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$120$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$40$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$80$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$160$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_constant_difference (seed=32300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermal-expansion",
+        "linear"
+      ]
+    },
+    {
+      "id": "unlim-P09-q101",
+      "qNumber": 77,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A rod of length $250\\,\\text{cm}$ is heated by $60\\,\\text{K}$ and its length increases by $0.36\\,\\text{cm}$. The coefficient of linear expansion of the rod is (in units of $10^{-6}\\,\\text{K}^{-1}$)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$48$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$24$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$29$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$240$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_alpha_from_data (seed=33000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "thermal-expansion",
+        "linear"
+      ]
+    },
+    {
+      "id": "unlim-P09-q102",
+      "qNumber": 78,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A rod of length $100\\,\\text{cm}$ is heated by $50\\,\\text{K}$ and its length increases by $0.06\\,\\text{cm}$. The coefficient of linear expansion of the rod is (in units of $10^{-6}\\,\\text{K}^{-1}$)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$17$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$12$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$24$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$120$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_alpha_from_data (seed=33100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "thermal-expansion",
+        "linear"
+      ]
+    },
+    {
+      "id": "unlim-P09-q103",
+      "qNumber": 79,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A rod of length $100\\,\\text{cm}$ is heated by $50\\,\\text{K}$ and its length increases by $0.12\\,\\text{cm}$. The coefficient of linear expansion of the rod is (in units of $10^{-6}\\,\\text{K}^{-1}$)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$24$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$48$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$29$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$12$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_alpha_from_data (seed=33201)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "thermal-expansion",
+        "linear"
+      ]
+    },
+    {
+      "id": "unlim-P09-q104",
+      "qNumber": 80,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A rod of length $150\\,\\text{cm}$ is heated by $50\\,\\text{K}$ and its length increases by $0.18\\,\\text{cm}$. The coefficient of linear expansion of the rod is (in units of $10^{-6}\\,\\text{K}^{-1}$)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$24$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$29$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$48$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$12$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_alpha_from_data (seed=33300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "thermal-expansion",
+        "linear"
+      ]
+    },
+    {
+      "id": "unlim-P09-q105",
+      "qNumber": 81,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The same liquid is heated in two vessels $A$ and $B$. The coefficients of linear expansion of the vessel materials are $\\alpha_A=18\\times10^{-6}\\,\\text{K}^{-1}$ and $\\alpha_B=8\\times10^{-6}\\,\\text{K}^{-1}$. The coefficients of apparent expansion of the liquid in the two vessels satisfy",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\gamma_A^a=\\gamma_B^a$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\gamma_A^a=\\gamma_B^a=\\gamma$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\gamma_A^a<\\gamma_B^a$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\gamma_A^a>\\gamma_B^a$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_apparent_compare (seed=34000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermal-expansion",
+        "apparent"
+      ]
+    },
+    {
+      "id": "unlim-P09-q106",
+      "qNumber": 82,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The same liquid is heated in two vessels $A$ and $B$. The coefficients of linear expansion of the vessel materials are $\\alpha_A=15\\times10^{-6}\\,\\text{K}^{-1}$ and $\\alpha_B=12\\times10^{-6}\\,\\text{K}^{-1}$. The coefficients of apparent expansion of the liquid in the two vessels satisfy",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\gamma_A^a=\\gamma_B^a$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\gamma_A^a=\\gamma_B^a=\\gamma$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\gamma_A^a>\\gamma_B^a$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\gamma_A^a<\\gamma_B^a$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_apparent_compare (seed=34100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermal-expansion",
+        "apparent"
+      ]
+    },
+    {
+      "id": "unlim-P09-q107",
+      "qNumber": 83,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The same liquid is heated in two vessels $A$ and $B$. The coefficients of linear expansion of the vessel materials are $\\alpha_A=15\\times10^{-6}\\,\\text{K}^{-1}$ and $\\alpha_B=9\\times10^{-6}\\,\\text{K}^{-1}$. The coefficients of apparent expansion of the liquid in the two vessels satisfy",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\gamma_A^a=\\gamma_B^a$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\gamma_A^a<\\gamma_B^a$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\gamma_A^a=\\gamma_B^a=\\gamma$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\gamma_A^a>\\gamma_B^a$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_apparent_compare (seed=34200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermal-expansion",
+        "apparent"
+      ]
+    },
+    {
+      "id": "unlim-P09-q108",
+      "qNumber": 84,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The same liquid is heated in two vessels $A$ and $B$. The coefficients of linear expansion of the vessel materials are $\\alpha_A=21\\times10^{-6}\\,\\text{K}^{-1}$ and $\\alpha_B=12\\times10^{-6}\\,\\text{K}^{-1}$. The coefficients of apparent expansion of the liquid in the two vessels satisfy",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\gamma_A^a=\\gamma_B^a=\\gamma$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\gamma_A^a>\\gamma_B^a$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\gamma_A^a=\\gamma_B^a$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\gamma_A^a<\\gamma_B^a$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_apparent_compare (seed=34300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermal-expansion",
+        "apparent"
+      ]
+    },
+    {
+      "id": "unlim-P09-q109",
+      "qNumber": 85,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The temperature of a steel rod having coefficient of linear expansion $\\alpha$ is increased from $T_1$ to $T_2$, increasing its length by $\\Delta L_1$. The temperature is further increased from $T_2$ to $T_3$ such that $T_3+T_1=2T_2$ and each step raises the temperature by the same amount, increasing its length by $\\Delta L_2$. The value of $\\Delta L_2$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\Delta L_1[1+\\alpha(\\Delta T)^2]$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\Delta L_1[1+2\\alpha^2(\\Delta T)^2]$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\Delta L_1[1+2\\alpha\\Delta T]$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\Delta L_1[1+\\alpha\\Delta T]$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_two_step_relation (seed=35000)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "thermal-expansion",
+        "linear"
+      ]
+    },
+    {
+      "id": "unlim-P09-q110",
+      "qNumber": 86,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The temperature of a copper rod having coefficient of linear expansion $\\alpha$ is increased from $T_1$ to $T_2$, increasing its length by $\\Delta L_1$. The temperature is further increased from $T_2$ to $T_3$ such that $T_3+T_1=2T_2$ and each step raises the temperature by the same amount, increasing its length by $\\Delta L_2$. The value of $\\Delta L_2$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\Delta L_1[1+2\\alpha\\Delta T]$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\Delta L_1[1+\\alpha\\Delta T]$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\Delta L_1[1+\\alpha(\\Delta T)^2]$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\Delta L_1[1+2\\alpha^2(\\Delta T)^2]$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_two_step_relation (seed=35100)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "thermal-expansion",
+        "linear"
+      ]
+    },
+    {
+      "id": "unlim-P09-q111",
+      "qNumber": 87,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The temperature of a iron rod having coefficient of linear expansion $\\alpha$ is increased from $T_1$ to $T_2$, increasing its length by $\\Delta L_1$. The temperature is further increased from $T_2$ to $T_3$ such that $T_3+T_1=2T_2$ and each step raises the temperature by the same amount, increasing its length by $\\Delta L_2$. The value of $\\Delta L_2$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\Delta L_1[1+2\\alpha^2(\\Delta T)^2]$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\Delta L_1[1+\\alpha(\\Delta T)^2]$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\Delta L_1[1+2\\alpha\\Delta T]$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\Delta L_1[1+\\alpha\\Delta T]$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_two_step_relation (seed=35200)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "thermal-expansion",
+        "linear"
+      ]
+    },
+    {
+      "id": "unlim-P09-q112",
+      "qNumber": 88,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The temperature of a brass rod having coefficient of linear expansion $\\alpha$ is increased from $T_1$ to $T_2$, increasing its length by $\\Delta L_1$. The temperature is further increased from $T_2$ to $T_3$ such that $T_3+T_1=2T_2$ and each step raises the temperature by the same amount, increasing its length by $\\Delta L_2$. The value of $\\Delta L_2$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\Delta L_1[1+2\\alpha\\Delta T]$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\Delta L_1[1+\\alpha\\Delta T]$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\Delta L_1[1+2\\alpha^2(\\Delta T)^2]$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\Delta L_1[1+\\alpha(\\Delta T)^2]$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_two_step_relation (seed=35300)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "thermal-expansion",
+        "linear"
+      ]
+    },
+    {
+      "id": "unlim-P09-q113",
+      "qNumber": 89,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A bimetallic strip is made by welding a strip of aluminium ($\\alpha=24\\times10^{-6}\\,\\text{K}^{-1}$) to a strip of steel ($\\alpha=12\\times10^{-6}\\,\\text{K}^{-1}$). The strip is cooled uniformly. The metal that lies on the outer convex side is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{the aluminium strip}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{the steel strip}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{both metals together on the outer side}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{neither metal; the strip stays flat}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_bimetal_side (seed=36000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermal-expansion",
+        "bimetal"
+      ]
+    },
+    {
+      "id": "unlim-P09-q114",
+      "qNumber": 90,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A bimetallic strip is made by welding a strip of steel ($\\alpha=12\\times10^{-6}\\,\\text{K}^{-1}$) to a strip of aluminium ($\\alpha=24\\times10^{-6}\\,\\text{K}^{-1}$). The strip is cooled uniformly. The metal that lies on the outer convex side is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{the steel strip}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{both metals together on the outer side}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{the aluminium strip}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{neither metal; the strip stays flat}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_bimetal_side (seed=36100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermal-expansion",
+        "bimetal"
+      ]
+    },
+    {
+      "id": "unlim-P09-q115",
+      "qNumber": 91,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A bimetallic strip is made by welding a strip of copper ($\\alpha=17\\times10^{-6}\\,\\text{K}^{-1}$) to a strip of iron ($\\alpha=12\\times10^{-6}\\,\\text{K}^{-1}$). The strip is cooled uniformly. The metal that lies on the outer convex side is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{neither metal; the strip stays flat}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{the iron strip}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{the copper strip}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{both metals together on the outer side}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_bimetal_side (seed=36200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermal-expansion",
+        "bimetal"
+      ]
+    },
+    {
+      "id": "unlim-P09-q116",
+      "qNumber": 92,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A bimetallic strip is made by welding a strip of brass ($\\alpha=19\\times10^{-6}\\,\\text{K}^{-1}$) to a strip of steel ($\\alpha=12\\times10^{-6}\\,\\text{K}^{-1}$). The strip is heated uniformly. The metal that lies on the outer convex side is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{both metals together on the outer side}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{the brass strip}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{neither metal; the strip stays flat}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{the steel strip}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_bimetal_side (seed=36300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermal-expansion",
+        "bimetal"
+      ]
+    },
+    {
+      "id": "unlim-P09-q117",
+      "qNumber": 93,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Water is densest at",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$0^\\circ\\text{C}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$100^\\circ\\text{C}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$4^\\circ\\text{C}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$20^\\circ\\text{C}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_density_max_temp (seed=37000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "thermal-expansion",
+        "water"
+      ]
+    },
+    {
+      "id": "unlim-P09-q118",
+      "qNumber": 94,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The density of water is maximum at",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$20^\\circ\\text{C}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$0^\\circ\\text{C}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$4^\\circ\\text{C}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$100^\\circ\\text{C}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_density_max_temp (seed=37100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "thermal-expansion",
+        "water"
+      ]
+    },
+    {
+      "id": "unlim-P09-q119",
+      "qNumber": 95,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The volume of a given mass of water is minimum at",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$20^\\circ\\text{C}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$0^\\circ\\text{C}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$4^\\circ\\text{C}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$100^\\circ\\text{C}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_density_max_temp (seed=37200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "thermal-expansion",
+        "water"
+      ]
+    },
+    {
+      "id": "unlim-P09-q120",
+      "qNumber": 96,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The temperature of maximum density of water is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4^\\circ\\text{C}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$0^\\circ\\text{C}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$20^\\circ\\text{C}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$100^\\circ\\text{C}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_density_max_temp (seed=37300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "thermal-expansion",
+        "water"
+      ]
+    },
+    {
+      "id": "unlim-P09-q121",
+      "qNumber": 97,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A flask is filled exactly to the brim with water at $4^\\circ\\text{C}$. The water is then kept at exactly 4 degrees Celsius (the change in the size of the flask being neglected). The level of the water in the vessel will",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{stay exactly at the brim}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{overflow}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{fall}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{fall and then overflow}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_water_brim (seed=38000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermal-expansion",
+        "water"
+      ]
+    },
+    {
+      "id": "unlim-P09-q122",
+      "qNumber": 98,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A bottle is filled exactly to the brim with water at $4^\\circ\\text{C}$. The water is then heated gently (the change in the size of the bottle being neglected). The level of the water in the vessel will",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{fall}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{stay exactly at the brim}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{fall and then overflow}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{overflow}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_water_brim (seed=38100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermal-expansion",
+        "water"
+      ]
+    },
+    {
+      "id": "unlim-P09-q123",
+      "qNumber": 99,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A bottle is filled exactly to the brim with water at $4^\\circ\\text{C}$. The water is then kept at exactly 4 degrees Celsius (the change in the size of the bottle being neglected). The level of the water in the vessel will",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{overflow}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{fall and then overflow}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{stay exactly at the brim}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{fall}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_water_brim (seed=38200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermal-expansion",
+        "water"
+      ]
+    },
+    {
+      "id": "unlim-P09-q124",
+      "qNumber": 100,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A flask is filled exactly to the brim with water at $4^\\circ\\text{C}$. The water is then heated gently (the change in the size of the flask being neglected). The level of the water in the vessel will",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{fall and then overflow}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{overflow}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{fall}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{stay exactly at the brim}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_water_brim (seed=38300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermal-expansion",
+        "water"
+      ]
+    },
+    {
+      "id": "unlim-P09-q125",
+      "qNumber": 101,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A solid is heated uniformly, and every quantity that is not plotted stays fixed. The graph of $\\text{the volume of the block}$ (vertical axis) against $\\text{the temperature}$ (horizontal axis) is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{a straight line that does not pass through the origin}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{a curve that falls ever more slowly towards zero}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{a parabola opening upwards}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{a straight line through the origin}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_graph_shape (seed=39000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermal-expansion",
+        "graph"
+      ]
+    },
+    {
+      "id": "unlim-P09-q126",
+      "qNumber": 102,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A solid is heated uniformly, and every quantity that is not plotted stays fixed. The graph of $\\text{the length of the rod}$ (vertical axis) against $\\text{the temperature}$ (horizontal axis) is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{a curve that falls ever more slowly towards zero}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{a curve that rises ever more steeply}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{a straight line that does not pass through the origin}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{a straight line through the origin}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_graph_shape (seed=39103)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermal-expansion",
+        "graph"
+      ]
+    },
+    {
+      "id": "unlim-P09-q127",
+      "qNumber": 103,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A solid is heated uniformly, and every quantity that is not plotted stays fixed. The graph of $\\text{the increase in length}$ (vertical axis) against $\\text{the rise in temperature}$ (horizontal axis) is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{a straight line that does not pass through the origin}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{a straight line through the origin}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{a curve that rises ever more steeply}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{a curve that falls ever more slowly towards zero}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_graph_shape (seed=39200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermal-expansion",
+        "graph"
+      ]
+    },
+    {
+      "id": "unlim-P09-q128",
+      "qNumber": 104,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A solid is heated uniformly, and every quantity that is not plotted stays fixed. The graph of $\\text{the increase in volume}$ (vertical axis) against $\\text{the rise in temperature}$ (horizontal axis) is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{a straight line through the origin}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{a curve that rises ever more steeply}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{a curve that falls ever more slowly towards zero}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{a straight line that does not pass through the origin}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_graph_shape (seed=39300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermal-expansion",
+        "graph"
+      ]
+    },
+    {
+      "id": "unlim-P09-q129",
+      "qNumber": 105,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Statement I: $\\text{The apparent expansion of a liquid exceeds its real expansion}$. Statement II: $\\text{A pendulum clock gains time when its rod is heated}$. Choose the correct option.",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{Both I and II are false}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{I is false but II is true}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{I is true but II is false}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{Both I and II are true}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_statement_pair (seed=40000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermal-expansion",
+        "concept",
+        "statements"
+      ]
+    },
+    {
+      "id": "unlim-P09-q130",
+      "qNumber": 106,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Statement I: $\\text{For an isotropic solid the areal coefficient is three times the linear coefficient}$. Statement II: $\\text{For an isotropic solid the cubical coefficient is three times the linear coefficient}$. Choose the correct option.",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{Both I and II are false}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{I is true but II is false}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{I is false but II is true}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{Both I and II are true}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_statement_pair (seed=40100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermal-expansion",
+        "concept",
+        "statements"
+      ]
+    },
+    {
+      "id": "unlim-P09-q131",
+      "qNumber": 107,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Statement I: $\\text{A hole in a heated metal plate becomes smaller as the metal swells into it}$. Statement II: $\\text{Water filled to the brim at 4 degrees Celsius falls in level when cooled below that temperature}$. Choose the correct option.",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{Both I and II are false}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{I is true but II is false}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{Both I and II are true}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{I is false but II is true}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_statement_pair (seed=40200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermal-expansion",
+        "concept",
+        "statements"
+      ]
+    },
+    {
+      "id": "unlim-P09-q132",
+      "qNumber": 108,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Statement I: $\\text{A pendulum clock gains time when its rod is heated}$. Statement II: $\\text{On heating a bimetallic strip, the metal of smaller coefficient lies on the outer convex side}$. Choose the correct option.",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{Both I and II are false}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{I is false but II is true}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{Both I and II are true}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{I is true but II is false}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_statement_pair (seed=40300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermal-expansion",
+        "concept",
+        "statements"
+      ]
+    },
+    {
+      "id": "unlim-P09-q133",
+      "qNumber": 109,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Assertion (A): $\\text{A pendulum clock gains time when its pendulum rod is heated}$. Reason (R): $\\text{The time period of a pendulum is proportional to the square root of its length}$. Choose the correct option.",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{A is false but R is true}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{A and R are true; R explains A}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{A is true but R is false}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{A and R are true; R does not explain A}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_assertion_reason (seed=41000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermal-expansion",
+        "concept",
+        "assertion-reason"
+      ]
+    },
+    {
+      "id": "unlim-P09-q134",
+      "qNumber": 110,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Assertion (A): $\\text{The cubical coefficient of a solid is twice its linear coefficient}$. Reason (R): $\\text{Each of the three dimensions of the solid grows by the same fraction on heating}$. Choose the correct option.",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{A and R are true; R does not explain A}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{A and R are true; R explains A}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{A is false but R is true}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{A is true but R is false}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_assertion_reason (seed=41100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermal-expansion",
+        "concept",
+        "assertion-reason"
+      ]
+    },
+    {
+      "id": "unlim-P09-q135",
+      "qNumber": 111,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Assertion (A): $\\text{The apparent coefficient of a liquid is always greater than its real coefficient}$. Reason (R): $\\text{Heating a vessel increases its capacity}$. Choose the correct option.",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{A and R are true; R does not explain A}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{A is false but R is true}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{A is true but R is false}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{A and R are true; R explains A}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_assertion_reason (seed=41200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermal-expansion",
+        "concept",
+        "assertion-reason"
+      ]
+    },
+    {
+      "id": "unlim-P09-q136",
+      "qNumber": 112,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P09",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Assertion (A): $\\text{A heated bimetallic strip bends towards the metal of smaller coefficient}$. Reason (R): $\\text{The metal of larger coefficient expands more and forms the longer outer arc}$. Choose the correct option.",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{A is false but R is true}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{A and R are true; R explains A}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{A and R are true; R does not explain A}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{A is true but R is false}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator thm_assertion_reason (seed=41300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermal-expansion",
+        "concept",
+        "assertion-reason"
       ]
     }
   ]
