@@ -6177,3 +6177,6 @@ regen EXIT 0) · node phase17+phase18 42/42 EXIT 0 (incl. calibration
 
 Status: remediation complete, **pending delta re-review**. Tracker stays
 not-DONE until APPROVE + Step 9.
+Remediation code commit `56a77de`; delta re-review requested for range
+`dca745e..56a77de` by mail `1a2cd36b52628952` (reply in review thread
+`1a2ccba77b08745b`).
