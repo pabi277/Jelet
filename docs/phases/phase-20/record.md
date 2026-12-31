@@ -5967,3 +5967,4 @@ check_practice_matrix SKIPPED author-side (no puppeteer-core; reviewer's
 
 Status: delta-2 remediation complete, **pending second delta re-review**.
 Tracker stays not-DONE until APPROVE + Step 9.
+Delta-2 remediation milestone mail ID `1a2cb9af92156a21`.
