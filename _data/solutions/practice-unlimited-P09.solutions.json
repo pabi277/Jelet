@@ -287,18 +287,18 @@
         {
           "stepNumber": 1,
           "title": "Flask expansion",
-          "bodyLatex": "$V\\cdot3\\alpha_g=1500\\cdot3\\cdot9\\times10^{-6}=40500\\times10^{-6}\\,\\text{cm}^3$ per kelvin."
+          "bodyLatex": "$V\\cdot3\\alpha_g=1500\\cdot3\\cdot10\\times10^{-6}=45000\\times10^{-6}\\,\\text{cm}^3$ per kelvin."
         },
         {
           "stepNumber": 2,
           "title": "Volume of mercury",
-          "bodyLatex": "$V_m=\\dfrac{40500}{180}=225\\,\\text{cm}^3$."
+          "bodyLatex": "$V_m=\\dfrac{45000}{90}=500\\,\\text{cm}^3$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: 225."
+        "note": "sympy: 500."
       }
     },
     "unlim-P09-q043": {
@@ -347,7 +347,7 @@
         {
           "stepNumber": 1,
           "title": "Free expansion",
-          "bodyLatex": "$\\alpha\\Delta T=24\\times10^{-6}\\cdot50=1200\\times10^{-6}$."
+          "bodyLatex": "$\\alpha\\Delta T=25\\times10^{-6}\\cdot50=1250\\times10^{-6}$."
         },
         {
           "stepNumber": 2,
@@ -357,13 +357,13 @@
         {
           "stepNumber": 3,
           "title": "Stress",
-          "bodyLatex": "$\\sigma=1\\times10^{11}\\cdot(1200-1000)\\times10^{-6}=20000000\\,\\text{Pa}$."
+          "bodyLatex": "$\\sigma=1\\times10^{11}\\cdot(1250-1000)\\times10^{-6}=25000000\\,\\text{Pa}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: 20000000."
+        "note": "sympy: 25000000."
       }
     },
     "unlim-P09-q046": {
@@ -372,23 +372,23 @@
         {
           "stepNumber": 1,
           "title": "Free expansion",
-          "bodyLatex": "$\\alpha\\Delta T=100\\times10^{-6}\\cdot20=2000\\times10^{-6}$."
+          "bodyLatex": "$\\alpha\\Delta T=24\\times10^{-6}\\cdot50=1200\\times10^{-6}$."
         },
         {
           "stepNumber": 2,
           "title": "Gap strain",
-          "bodyLatex": "$\\dfrac{2003-2000}{2000}=1500\\times10^{-6}$."
+          "bodyLatex": "$\\dfrac{2001-2000}{2000}=500\\times10^{-6}$."
         },
         {
           "stepNumber": 3,
           "title": "Stress",
-          "bodyLatex": "$\\sigma=2\\times10^{11}\\cdot(2000-1500)\\times10^{-6}=100000000\\,\\text{Pa}$."
+          "bodyLatex": "$\\sigma=2\\times10^{11}\\cdot(1200-500)\\times10^{-6}=140000000\\,\\text{Pa}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: 100000000."
+        "note": "sympy: 140000000."
       }
     },
     "unlim-P09-q047": {
@@ -397,7 +397,7 @@
         {
           "stepNumber": 1,
           "title": "Free expansion",
-          "bodyLatex": "$\\alpha\\Delta T=50\\times10^{-6}\\cdot50=2500\\times10^{-6}$."
+          "bodyLatex": "$\\alpha\\Delta T=30\\times10^{-6}\\cdot40=1200\\times10^{-6}$."
         },
         {
           "stepNumber": 2,
@@ -407,13 +407,13 @@
         {
           "stepNumber": 3,
           "title": "Stress",
-          "bodyLatex": "$\\sigma=2\\times10^{11}\\cdot(2500-1000)\\times10^{-6}=300000000\\,\\text{Pa}$."
+          "bodyLatex": "$\\sigma=2\\times10^{11}\\cdot(1200-1000)\\times10^{-6}=40000000\\,\\text{Pa}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: 300000000."
+        "note": "sympy: 40000000."
       }
     },
     "unlim-P09-q048": {
@@ -422,23 +422,23 @@
         {
           "stepNumber": 1,
           "title": "Free expansion",
-          "bodyLatex": "$\\alpha\\Delta T=50\\times10^{-6}\\cdot50=2500\\times10^{-6}$."
+          "bodyLatex": "$\\alpha\\Delta T=24\\times10^{-6}\\cdot25=600\\times10^{-6}$."
         },
         {
           "stepNumber": 2,
           "title": "Gap strain",
-          "bodyLatex": "$\\dfrac{2002-2000}{2000}=1000\\times10^{-6}$."
+          "bodyLatex": "$\\dfrac{2001-2000}{2000}=500\\times10^{-6}$."
         },
         {
           "stepNumber": 3,
           "title": "Stress",
-          "bodyLatex": "$\\sigma=2\\times10^{11}\\cdot(2500-1000)\\times10^{-6}=300000000\\,\\text{Pa}$."
+          "bodyLatex": "$\\sigma=1\\times10^{11}\\cdot(600-500)\\times10^{-6}=10000000\\,\\text{Pa}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: 300000000."
+        "note": "sympy: 10000000."
       }
     },
     "unlim-P09-q049": {
@@ -847,18 +847,18 @@
         {
           "stepNumber": 1,
           "title": "Side and volume",
-          "bodyLatex": "$6l^2=96$ gives $l=4\\,\\text{m}$ and $V=64\\,\\text{m}^3$."
+          "bodyLatex": "$6l^2=24$ gives $l=2\\,\\text{m}$ and $V=8\\,\\text{m}^3$."
         },
         {
           "stepNumber": 2,
           "title": "Volume increase",
-          "bodyLatex": "$\\Delta V=3\\cdot23\\times10^{-6}\\cdot30\\cdot64=\\frac{414}{3125}\\,\\text{m}^3=132480\\,\\text{cm}^3$."
+          "bodyLatex": "$\\Delta V=3\\cdot24\\times10^{-6}\\cdot30\\cdot8=\\frac{54}{3125}\\,\\text{m}^3=17280\\,\\text{cm}^3$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: 132480."
+        "note": "sympy: 17280."
       }
     },
     "unlim-P09-q070": {
@@ -867,18 +867,18 @@
         {
           "stepNumber": 1,
           "title": "Side and volume",
-          "bodyLatex": "$6l^2=96$ gives $l=4\\,\\text{m}$ and $V=64\\,\\text{m}^3$."
+          "bodyLatex": "$6l^2=24$ gives $l=2\\,\\text{m}$ and $V=8\\,\\text{m}^3$."
         },
         {
           "stepNumber": 2,
           "title": "Volume increase",
-          "bodyLatex": "$\\Delta V=3\\cdot26\\times10^{-6}\\cdot10\\cdot64=\\frac{156}{3125}\\,\\text{m}^3=49920\\,\\text{cm}^3$."
+          "bodyLatex": "$\\Delta V=3\\cdot26\\times10^{-6}\\cdot20\\cdot8=\\frac{39}{3125}\\,\\text{m}^3=12480\\,\\text{cm}^3$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: 49920."
+        "note": "sympy: 12480."
       }
     },
     "unlim-P09-q071": {
@@ -887,18 +887,18 @@
         {
           "stepNumber": 1,
           "title": "Side and volume",
-          "bodyLatex": "$6l^2=96$ gives $l=4\\,\\text{m}$ and $V=64\\,\\text{m}^3$."
+          "bodyLatex": "$6l^2=54$ gives $l=3\\,\\text{m}$ and $V=27\\,\\text{m}^3$."
         },
         {
           "stepNumber": 2,
           "title": "Volume increase",
-          "bodyLatex": "$\\Delta V=3\\cdot24\\times10^{-6}\\cdot30\\cdot64=\\frac{432}{3125}\\,\\text{m}^3=138240\\,\\text{cm}^3$."
+          "bodyLatex": "$\\Delta V=3\\cdot23\\times10^{-6}\\cdot20\\cdot27=\\frac{1863}{50000}\\,\\text{m}^3=37260\\,\\text{cm}^3$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: 138240."
+        "note": "sympy: 37260."
       }
     },
     "unlim-P09-q072": {
@@ -907,18 +907,18 @@
         {
           "stepNumber": 1,
           "title": "Side and volume",
-          "bodyLatex": "$6l^2=96$ gives $l=4\\,\\text{m}$ and $V=64\\,\\text{m}^3$."
+          "bodyLatex": "$6l^2=24$ gives $l=2\\,\\text{m}$ and $V=8\\,\\text{m}^3$."
         },
         {
           "stepNumber": 2,
           "title": "Volume increase",
-          "bodyLatex": "$\\Delta V=3\\cdot17\\times10^{-6}\\cdot10\\cdot64=\\frac{102}{3125}\\,\\text{m}^3=32640\\,\\text{cm}^3$."
+          "bodyLatex": "$\\Delta V=3\\cdot23\\times10^{-6}\\cdot20\\cdot8=\\frac{69}{6250}\\,\\text{m}^3=11040\\,\\text{cm}^3$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: 32640."
+        "note": "sympy: 11040."
       }
     },
     "unlim-P09-q073": {
@@ -1027,18 +1027,18 @@
         {
           "stepNumber": 1,
           "title": "Temperature rise",
-          "bodyLatex": "$\\Delta T=\\dfrac{5850}{0.5\\cdot390}=30\\,\\text{K}$."
+          "bodyLatex": "$\\Delta T=\\dfrac{3600}{0.1\\cdot900}=40\\,\\text{K}$."
         },
         {
           "stepNumber": 2,
           "title": "Area increase",
-          "bodyLatex": "$\\Delta A=2\\cdot25\\times10^{-6}\\cdot8\\cdot10\\cdot30=\\frac{3}{25}\\,\\text{cm}^2$."
+          "bodyLatex": "$\\Delta A=2\\cdot25\\times10^{-6}\\cdot9\\cdot10\\cdot40=\\frac{9}{50}\\,\\text{cm}^2$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: 3/25."
+        "note": "sympy: 9/50."
       }
     },
     "unlim-P09-q078": {
@@ -1047,32 +1047,12 @@
         {
           "stepNumber": 1,
           "title": "Temperature rise",
-          "bodyLatex": "$\\Delta T=\\dfrac{3600}{0.2\\cdot450}=40\\,\\text{K}$."
+          "bodyLatex": "$\\Delta T=\\dfrac{2520}{0.1\\cdot840}=30\\,\\text{K}$."
         },
         {
           "stepNumber": 2,
           "title": "Area increase",
-          "bodyLatex": "$\\Delta A=2\\cdot25\\times10^{-6}\\cdot8\\cdot5\\cdot40=\\frac{2}{25}\\,\\text{cm}^2$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: 2/25."
-      }
-    },
-    "unlim-P09-q079": {
-      "conceptSummary": "The supplied heat first raises the temperature, $\\Delta T=\\dfrac{Q}{mC}$; the area then grows by $\\Delta A=2\\alpha A\\Delta T$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Temperature rise",
-          "bodyLatex": "$\\Delta T=\\dfrac{3600}{0.2\\cdot900}=20\\,\\text{K}$."
-        },
-        {
-          "stepNumber": 2,
-          "title": "Area increase",
-          "bodyLatex": "$\\Delta A=2\\cdot25\\times10^{-6}\\cdot10\\cdot6\\cdot20=\\frac{3}{50}\\,\\text{cm}^2$."
+          "bodyLatex": "$\\Delta A=2\\cdot25\\times10^{-6}\\cdot8\\cdot5\\cdot30=\\frac{3}{50}\\,\\text{cm}^2$."
         }
       ],
       "verification": {
@@ -1081,24 +1061,44 @@
         "note": "sympy: 3/50."
       }
     },
+    "unlim-P09-q079": {
+      "conceptSummary": "The supplied heat first raises the temperature, $\\Delta T=\\dfrac{Q}{mC}$; the area then grows by $\\Delta A=2\\alpha A\\Delta T$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Temperature rise",
+          "bodyLatex": "$\\Delta T=\\dfrac{420}{0.05\\cdot840}=10\\,\\text{K}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Area increase",
+          "bodyLatex": "$\\Delta A=2\\cdot25\\times10^{-6}\\cdot10\\cdot10\\cdot10=\\frac{1}{20}\\,\\text{cm}^2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 1/20."
+      }
+    },
     "unlim-P09-q080": {
       "conceptSummary": "The supplied heat first raises the temperature, $\\Delta T=\\dfrac{Q}{mC}$; the area then grows by $\\Delta A=2\\alpha A\\Delta T$.",
       "steps": [
         {
           "stepNumber": 1,
           "title": "Temperature rise",
-          "bodyLatex": "$\\Delta T=\\dfrac{5040}{0.2\\cdot840}=30\\,\\text{K}$."
+          "bodyLatex": "$\\Delta T=\\dfrac{562.5}{0.05\\cdot450}=25\\,\\text{K}$."
         },
         {
           "stepNumber": 2,
           "title": "Area increase",
-          "bodyLatex": "$\\Delta A=2\\cdot25\\times10^{-6}\\cdot15\\cdot8\\cdot30=\\frac{9}{50}\\,\\text{cm}^2$."
+          "bodyLatex": "$\\Delta A=2\\cdot24\\times10^{-6}\\cdot15\\cdot5\\cdot25=\\frac{9}{100}\\,\\text{cm}^2$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: 9/50."
+        "note": "sympy: 9/100."
       }
     },
     "unlim-P09-q081": {
@@ -1266,8 +1266,13 @@
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Apply the ratio",
-          "bodyLatex": "$\\beta=2\\alpha=26$."
+          "title": "Scaling",
+          "bodyLatex": "Each linear dimension grows by the fraction $\\alpha\\Delta T$, so the coefficient of superficial expansion is $2\\alpha$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Value",
+          "bodyLatex": "$\\beta=2\\cdot13\\times10^{-6}=26$ (in units of $10^{-6}\\,\\text{K}^{-1}$)."
         }
       ],
       "verification": {
@@ -1281,8 +1286,13 @@
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Apply the ratio",
-          "bodyLatex": "$\\gamma=3\\alpha=51$."
+          "title": "Scaling",
+          "bodyLatex": "Each linear dimension grows by the fraction $\\alpha\\Delta T$, so the coefficient of cubical expansion is $3\\alpha$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Value",
+          "bodyLatex": "$\\gamma=3\\cdot17\\times10^{-6}=51$ (in units of $10^{-6}\\,\\text{K}^{-1}$)."
         }
       ],
       "verification": {
@@ -1296,8 +1306,13 @@
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Apply the ratio",
-          "bodyLatex": "$\\beta=2\\alpha=46$."
+          "title": "Scaling",
+          "bodyLatex": "Each linear dimension grows by the fraction $\\alpha\\Delta T$, so the coefficient of superficial expansion is $2\\alpha$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Value",
+          "bodyLatex": "$\\beta=2\\cdot23\\times10^{-6}=46$ (in units of $10^{-6}\\,\\text{K}^{-1}$)."
         }
       ],
       "verification": {
@@ -1311,8 +1326,13 @@
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Apply the ratio",
-          "bodyLatex": "$\\beta=2\\alpha=24$."
+          "title": "Scaling",
+          "bodyLatex": "Each linear dimension grows by the fraction $\\alpha\\Delta T$, so the coefficient of superficial expansion is $2\\alpha$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Value",
+          "bodyLatex": "$\\beta=2\\cdot12\\times10^{-6}=24$ (in units of $10^{-6}\\,\\text{K}^{-1}$)."
         }
       ],
       "verification": {
@@ -1486,7 +1506,12 @@
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Solve for alpha",
+          "title": "Relation",
+          "bodyLatex": "$\\Delta L=\\alpha L_0\\Delta T$ gives $\\alpha=\\dfrac{\\Delta L}{L_0\\Delta T}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Substitution",
           "bodyLatex": "$\\alpha=\\dfrac{0.36}{250\\cdot60}=24\\times10^{-6}\\,\\text{K}^{-1}$."
         }
       ],
@@ -1501,7 +1526,12 @@
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Solve for alpha",
+          "title": "Relation",
+          "bodyLatex": "$\\Delta L=\\alpha L_0\\Delta T$ gives $\\alpha=\\dfrac{\\Delta L}{L_0\\Delta T}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Substitution",
           "bodyLatex": "$\\alpha=\\dfrac{0.06}{100\\cdot50}=12\\times10^{-6}\\,\\text{K}^{-1}$."
         }
       ],
@@ -1516,7 +1546,12 @@
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Solve for alpha",
+          "title": "Relation",
+          "bodyLatex": "$\\Delta L=\\alpha L_0\\Delta T$ gives $\\alpha=\\dfrac{\\Delta L}{L_0\\Delta T}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Substitution",
           "bodyLatex": "$\\alpha=\\dfrac{0.12}{100\\cdot50}=24\\times10^{-6}\\,\\text{K}^{-1}$."
         }
       ],
@@ -1531,7 +1566,12 @@
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Solve for alpha",
+          "title": "Relation",
+          "bodyLatex": "$\\Delta L=\\alpha L_0\\Delta T$ gives $\\alpha=\\dfrac{\\Delta L}{L_0\\Delta T}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Substitution",
           "bodyLatex": "$\\alpha=\\dfrac{0.18}{150\\cdot50}=24\\times10^{-6}\\,\\text{K}^{-1}$."
         }
       ],
@@ -1542,67 +1582,67 @@
       }
     },
     "unlim-P09-q105": {
-      "conceptSummary": "$\\gamma^a=\\gamma-3\\alpha_{\\text{vessel}}$: the vessel with the larger $\\alpha$ leaves the smaller apparent expansion.",
+      "conceptSummary": "$\\gamma^a=\\gamma-3\\alpha_{\\text{vessel}}$: the vessel whose material expands less leaves more of the liquid's expansion visible.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Relation",
-          "bodyLatex": "$\\gamma^a=\\gamma-3\\alpha_{\\text{vessel}}$ gives $\\gamma_A^a<\\gamma_B^a$."
+          "title": "Comparison",
+          "bodyLatex": "$\\gamma^a=\\gamma-3\\alpha_{\\text{vessel}}$ is larger when $\\alpha_{\\text{vessel}}$ is smaller, so the liquid appears to expand more $\\text{in vessel A}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: \\gamma_A^a<\\gamma_B^a."
+        "note": "sympy: \\text{in vessel A}."
       }
     },
     "unlim-P09-q106": {
-      "conceptSummary": "$\\gamma^a=\\gamma-3\\alpha_{\\text{vessel}}$: the vessel with the larger $\\alpha$ leaves the smaller apparent expansion.",
+      "conceptSummary": "$\\gamma^a=\\gamma-3\\alpha_{\\text{vessel}}$: the vessel whose material expands less leaves more of the liquid's expansion visible.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Relation",
-          "bodyLatex": "$\\gamma^a=\\gamma-3\\alpha_{\\text{vessel}}$ gives $\\gamma_A^a<\\gamma_B^a$."
+          "title": "Comparison",
+          "bodyLatex": "$\\gamma^a=\\gamma-3\\alpha_{\\text{vessel}}$ is larger when $\\alpha_{\\text{vessel}}$ is smaller, so the liquid appears to expand more $\\text{in vessel B}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: \\gamma_A^a<\\gamma_B^a."
+        "note": "sympy: \\text{in vessel B}."
       }
     },
     "unlim-P09-q107": {
-      "conceptSummary": "$\\gamma^a=\\gamma-3\\alpha_{\\text{vessel}}$: the vessel with the larger $\\alpha$ leaves the smaller apparent expansion.",
+      "conceptSummary": "$\\gamma^a=\\gamma-3\\alpha_{\\text{vessel}}$: the vessel whose material expands less leaves more of the liquid's expansion visible.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Relation",
-          "bodyLatex": "$\\gamma^a=\\gamma-3\\alpha_{\\text{vessel}}$ gives $\\gamma_A^a<\\gamma_B^a$."
+          "title": "Comparison",
+          "bodyLatex": "$\\gamma^a=\\gamma-3\\alpha_{\\text{vessel}}$ is larger when $\\alpha_{\\text{vessel}}$ is smaller, so the liquid appears to expand more $\\text{in vessel B}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: \\gamma_A^a<\\gamma_B^a."
+        "note": "sympy: \\text{in vessel B}."
       }
     },
     "unlim-P09-q108": {
-      "conceptSummary": "$\\gamma^a=\\gamma-3\\alpha_{\\text{vessel}}$: the vessel with the larger $\\alpha$ leaves the smaller apparent expansion.",
+      "conceptSummary": "$\\gamma^a=\\gamma-3\\alpha_{\\text{vessel}}$: the vessel whose material expands less leaves more of the liquid's expansion visible.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Relation",
-          "bodyLatex": "$\\gamma^a=\\gamma-3\\alpha_{\\text{vessel}}$ gives $\\gamma_A^a<\\gamma_B^a$."
+          "title": "Comparison",
+          "bodyLatex": "$\\gamma^a=\\gamma-3\\alpha_{\\text{vessel}}$ is larger when $\\alpha_{\\text{vessel}}$ is smaller, so the liquid appears to expand more $\\text{in vessel B}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: \\gamma_A^a<\\gamma_B^a."
+        "note": "sympy: \\text{in vessel B}."
       }
     },
     "unlim-P09-q109": {
-      "conceptSummary": "In the second equal step the rod is already longer by $\\Delta L_1$, so it grows by an extra fraction $\\alpha\\Delta T$ of that increase.",
+      "conceptSummary": "With the signed step $\\Delta T$ (positive for heating, negative for cooling), the second step acts on a rod already changed by $\\Delta L_1$, adding an extra fraction $\\alpha\\Delta T$ of that change.",
       "steps": [
         {
           "stepNumber": 1,
@@ -1617,7 +1657,7 @@
       }
     },
     "unlim-P09-q110": {
-      "conceptSummary": "In the second equal step the rod is already longer by $\\Delta L_1$, so it grows by an extra fraction $\\alpha\\Delta T$ of that increase.",
+      "conceptSummary": "With the signed step $\\Delta T$ (positive for heating, negative for cooling), the second step acts on a rod already changed by $\\Delta L_1$, adding an extra fraction $\\alpha\\Delta T$ of that change.",
       "steps": [
         {
           "stepNumber": 1,
@@ -1632,7 +1672,7 @@
       }
     },
     "unlim-P09-q111": {
-      "conceptSummary": "In the second equal step the rod is already longer by $\\Delta L_1$, so it grows by an extra fraction $\\alpha\\Delta T$ of that increase.",
+      "conceptSummary": "With the signed step $\\Delta T$ (positive for heating, negative for cooling), the second step acts on a rod already changed by $\\Delta L_1$, adding an extra fraction $\\alpha\\Delta T$ of that change.",
       "steps": [
         {
           "stepNumber": 1,
@@ -1647,7 +1687,7 @@
       }
     },
     "unlim-P09-q112": {
-      "conceptSummary": "In the second equal step the rod is already longer by $\\Delta L_1$, so it grows by an extra fraction $\\alpha\\Delta T$ of that increase.",
+      "conceptSummary": "With the signed step $\\Delta T$ (positive for heating, negative for cooling), the second step acts on a rod already changed by $\\Delta L_1$, adding an extra fraction $\\alpha\\Delta T$ of that change.",
       "steps": [
         {
           "stepNumber": 1,
@@ -1742,7 +1782,7 @@
       }
     },
     "unlim-P09-q117": {
-      "conceptSummary": "Below $4^\\circ\\text{C}$ water expands on cooling and above $4^\\circ\\text{C}$ it expands on heating, so $4^\\circ\\text{C}$ is the temperature of maximum density.",
+      "conceptSummary": "Below $4^\\circ\\text{C}$ water expands on cooling and above $4^\\circ\\text{C}$ it expands on heating, so $4^\\circ\\text{C}$ is the temperature of maximum density; the density then falls steadily up to boiling.",
       "steps": [
         {
           "stepNumber": 1,
@@ -1762,7 +1802,7 @@
       }
     },
     "unlim-P09-q118": {
-      "conceptSummary": "Below $4^\\circ\\text{C}$ water expands on cooling and above $4^\\circ\\text{C}$ it expands on heating, so $4^\\circ\\text{C}$ is the temperature of maximum density.",
+      "conceptSummary": "Below $4^\\circ\\text{C}$ water expands on cooling and above $4^\\circ\\text{C}$ it expands on heating, so $4^\\circ\\text{C}$ is the temperature of maximum density; the density then falls steadily up to boiling.",
       "steps": [
         {
           "stepNumber": 1,
@@ -1782,7 +1822,7 @@
       }
     },
     "unlim-P09-q119": {
-      "conceptSummary": "Below $4^\\circ\\text{C}$ water expands on cooling and above $4^\\circ\\text{C}$ it expands on heating, so $4^\\circ\\text{C}$ is the temperature of maximum density.",
+      "conceptSummary": "Below $4^\\circ\\text{C}$ water expands on cooling and above $4^\\circ\\text{C}$ it expands on heating, so $4^\\circ\\text{C}$ is the temperature of maximum density; the density then falls steadily up to boiling.",
       "steps": [
         {
           "stepNumber": 1,
@@ -1802,7 +1842,7 @@
       }
     },
     "unlim-P09-q120": {
-      "conceptSummary": "Below $4^\\circ\\text{C}$ water expands on cooling and above $4^\\circ\\text{C}$ it expands on heating, so $4^\\circ\\text{C}$ is the temperature of maximum density.",
+      "conceptSummary": "Below $4^\\circ\\text{C}$ water expands on cooling and above $4^\\circ\\text{C}$ it expands on heating, so $4^\\circ\\text{C}$ is the temperature of maximum density; the density then falls steadily up to boiling.",
       "steps": [
         {
           "stepNumber": 1,

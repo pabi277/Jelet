@@ -172,6 +172,7 @@ def _p09_options(rng, gold, wrong):
     pads = [gold * R(n, d) for n, d in ((1, 2), (2, 1), (3, 2), (2, 3), (3, 4), (4, 3), (3, 1), (1, 3), (1, 4), (4, 1), (5, 4), (4, 5), (5, 2), (2, 5))]
     if gold.is_Integer:
         pads = [x for x in pads if x.is_Integer] + [gold + k for k in (1, 2, 3)] + [gold - k for k in (1, 2, 3) if gold > k] + pads
+    pads = pads + [gold + 1, gold + 2, gold - 1, gold - 2]
     seen, low, high = [gold], [], []
     for x in list(wrong) + pads:
         x = sp.nsimplify(x)
@@ -182,7 +183,13 @@ def _p09_options(rng, gold, wrong):
         seen.append(x)
         (low if x < gold else high).append(x)
     k = rng.choice([0, 1, 1, 2, 2, 3])
-    return build_options(rng, [gold] + low[:k] + high[:3 - k], [0])
+    chosen = low[:k] + high[:3 - k]
+    if len(chosen) < 3:   # top up from the other side: always exactly three distractors
+        rest = [x for x in high[3 - k:] + low[k:] if x not in chosen]
+        chosen += rest[:3 - len(chosen)]
+    if len(chosen) != 3:
+        raise AssertionError("_p09_options: fewer than three distractors")
+    return build_options(rng, [gold] + chosen, [0])
 
 
 class _P09Table(BaseGenerator):
@@ -230,9 +237,9 @@ class P09FlaskMercury(_P09Table):
     NAMES = "V pg pr"
     POOL = [(V, pg, pr) for V in (500, 600, 800, 1000, 1200, 1500) for pg in (6, 7, 8, 9, 10, 12)
             for pr in (90, 108, 120, 144, 150, 160, 180, 200)
-            if (3 * pg * V) % pr == 0 and 3 * pg < pr]
-    STEM = (r"A glass flask of capacity $<V>\,\text{cm}^3$ contains some mercury. It is found that at different "
-            r"temperatures, the volume of the air in the empty space in the flask remains the same. The coefficient "
+            if (3 * pg * V) % pr == 0 and 3 * pg < pr and (V, pg, pr) != (1000, 9, 180)]
+    STEM = (r"A glass flask of capacity $<V>\,\text{cm}^3$ holds some mercury, with an air space above it. "
+            r"However the temperature varies, the air space always keeps the same volume. The coefficient "
             r"of linear expansion of the glass is $<pg>\times10^{-6}\,\text{K}^{-1}$ and the coefficient of real "
             r"expansion of mercury is $<pr>\times10^{-6}\,\text{K}^{-1}$. The volume of mercury in the flask is "
             r"(in $\text{cm}^3$)")
@@ -252,12 +259,13 @@ class P09WallStress(_P09Table):
     template = "thm_wall_stress"; difficulty = "hard"; tags = ["thermal-expansion", "stress"]
     NAMES = "L0 sep p e dT"
     POOL = [(L0, L0 + gap, p, e, dT) for L0 in (500, 1000, 1500, 2000) for gap in (1, 2, 3)
-            for p in (20, 24, 25, 30, 40, 50, 60, 80, 100) for dT in (20, 25, 30, 40, 50) for e in (1, 2)
+            for p in (12, 17, 19, 20, 24, 25, 30) for dT in (20, 25, 30, 40, 50) for e in (1, 2)
             if (gap * 10**6) % L0 == 0 and p * dT * L0 > gap * 10**6]
-    STEM = (r"A rod of length $<L0>\,\text{mm}$ and coefficient of linear expansion "
-            r"$\alpha=<p>\times10^{-6}\,\text{K}^{-1}$ is placed symmetrically between fixed walls separated by "
-            r"$<sep>\,\text{mm}$. The Young's modulus of the rod is $<e>\times10^{11}\,\text{Pa}$. If the "
-            r"temperature rises by $<dT>\,\text{K}$, the stress developed in the rod is (in Pa)")
+    STEM = (r"Two rigid walls stand $<sep>\,\text{mm}$ apart. At the starting temperature a metal rod of "
+            r"natural length $<L0>\,\text{mm}$, with coefficient of linear expansion "
+            r"$\alpha=<p>\times10^{-6}\,\text{K}^{-1}$ and Young's modulus $<e>\times10^{11}\,\text{Pa}$, fits "
+            r"exactly between the walls. The temperature is then raised by $<dT>\,\text{K}$ while the walls "
+            r"stay fixed. The compressive stress developed in the rod is (in Pa)")
     CONCEPT = r"Only the expansion beyond the initial gap is prevented: the compressive strain is $\alpha\Delta T-\dfrac{gap}{L_0}$, and the stress is $E$ times this strain."
     STEPS = [("Free expansion", r"$\alpha\Delta T=<p>\times10^{-6}\cdot<dT>=<free>\times10^{-6}$."),
              ("Gap strain", r"$\dfrac{<sep>-<L0>}{<L0>}=<gm>\times10^{-6}$."),
@@ -398,7 +406,7 @@ class P09CubeVolume(_P09Table):
 
     template = "thm_cube_volume"; difficulty = "medium"; tags = ["thermal-expansion", "volume"]
     NAMES = "S p dT"
-    POOL = [(S, p, dT) for S in (6, 24, 54, 96, 150) for p in (17, 19, 23, 24, 26) for dT in (10, 20, 30)]
+    POOL = [(S, p, dT) for S in (6, 24, 54) for p in (17, 19, 23, 24, 26) for dT in (10, 20, 30)]
     STEM = (r"A solid metallic cube has total surface area $<S>\,\text{m}^2$. It is uniformly heated so that its "
             r"temperature rises by $<dT>\,\text{K}$. If $\alpha=<p>\times10^{-6}\,\text{K}^{-1}$, the increase in "
             r"its volume is (in $\text{cm}^3$)")
@@ -426,10 +434,10 @@ class P09RingFit(_P09Table):
             for df in (8, 10, 11, 12, 15, 16, 20, 24, 25)
             for T0 in (20, 25, 27, 30)
             if (R(df * 1000) / (R(d) * p)).q == 1 and 20 <= R(df * 1000) / (R(d) * p) <= 250]
-    STEM = (r"A <metal> ring of inner diameter $<d>\,\text{cm}$ is to be fitted over a wooden bangle of diameter "
-            r"$<D>\,\text{cm}$, both measured at $<T0>^\circ\text{C}$. Given $\alpha=<p>\times10^{-6}\,\text{K}^{-1}$ "
-            r"for the ring, the temperature to which the ring must be heated so that it just fits over the bangle "
-            r"is (in $^\circ\text{C}$)")
+    STEM = (r"A <metal> ring must be slipped over a wooden bangle. At $<T0>^\circ\text{C}$ the ring's inner "
+            r"diameter is $<d>\,\text{cm}$ and the bangle's diameter is $<D>\,\text{cm}$. With "
+            r"$\alpha=<p>\times10^{-6}\,\text{K}^{-1}$ for the ring, the temperature to which the ring must be "
+            r"heated so that it just fits over the bangle is (in $^\circ\text{C}$)")
     CONCEPT = r"The inner diameter (a hole) must grow by the difference of the diameters: $\Delta D=D\alpha\Delta T$ gives the heating needed; then add the starting temperature."
     STEPS = [("Diameter increase needed", r"$\Delta D=<D>-<d>=<diff>\times10^{-3}\,\text{cm}$."),
              ("Temperature rise", r"$\Delta T=\dfrac{<diff>\times10^{-3}}{<d>\cdot<p>\times10^{-6}}=<dT>\,\text{K}$."),
@@ -448,7 +456,7 @@ class P09SheetAreaHeat(_P09Table):
     NAMES = "l b p m Cv Q"
     POOL = [(l, b, p, m, Cv, _p09_dec(R(m) * Cv * dT))
             for l in (8, 9, 10, 12, 15) for b in (4, 5, 6, 8, 10) for p in (19, 23, 24, 25, 31)
-            for m in ("0.1", "0.2", "0.25", "0.5") for Cv in (390, 420, 450, 840, 900)
+            for m in ("0.05", "0.1", "0.2") for Cv in (390, 420, 450, 840, 900)
             for dT in (10, 15, 20, 25, 30, 40) if (2 * p * l * b * dT) % 10000 == 0]
     STEM = (r"A rectangular sheet of length $<l>\,\text{cm}$ and width $<b>\,\text{cm}$ has coefficient of linear "
             r"expansion $\alpha=<p>\times10^{-6}\,\text{K}^{-1}$. Its mass is $<m>\,\text{kg}$ and its specific heat "
@@ -521,7 +529,8 @@ class P09ArealCubicalFromAlpha(_P09Table):
             r"$\alpha=<p>\times10^{-6}\,\text{K}^{-1}$. Its coefficient of <kind> expansion is "
             r"(in units of $10^{-6}\,\text{K}^{-1}$)")
     CONCEPT = r"For an isotropic solid $\beta=2\alpha$ and $\gamma=3\alpha$."
-    STEPS = [("Apply the ratio", r"$<sym>=<f>\alpha=<ans>$.")]
+    STEPS = [("Scaling", r"Each linear dimension grows by the fraction $\alpha\Delta T$, so the coefficient of <kind> expansion is $<f>\alpha$."),
+             ("Value", r"$<sym>=<f>\cdot<p>\times10^{-6}=<ans>$ (in units of $10^{-6}\,\text{K}^{-1}$).")]
 
     def solve(self, p):
         f = 2 if p.kind == "superficial" else 3
@@ -590,7 +599,8 @@ class P09AlphaFromData(_P09Table):
             r"$<dL>\,\text{cm}$. The coefficient of linear expansion of the rod is (in units of "
             r"$10^{-6}\,\text{K}^{-1}$)")
     CONCEPT = r"$\Delta L=\alpha L_0\Delta T$ solved for $\alpha$."
-    STEPS = [("Solve for alpha", r"$\alpha=\dfrac{<dL>}{<L0>\cdot<dT>}=<ans>\times10^{-6}\,\text{K}^{-1}$.")]
+    STEPS = [("Relation", r"$\Delta L=\alpha L_0\Delta T$ gives $\alpha=\dfrac{\Delta L}{L_0\Delta T}$."),
+             ("Substitution", r"$\alpha=\dfrac{<dL>}{<L0>\cdot<dT>}=<ans>\times10^{-6}\,\text{K}^{-1}$.")]
 
     def solve(self, p):
         ans = p.dL * 10**6 / (p.L0 * p.dT)
@@ -605,21 +615,19 @@ class P09ApparentCompare(_P09Table):
 
     template = "thm_apparent_compare"; difficulty = "medium"; tags = ["thermal-expansion", "apparent"]
     NAMES = "pa pb"
-    POOL = [(pa, pb) for pa in (9, 12, 15, 18, 21) for pb in (6, 8, 9, 12, 15) if pa != pb]
-    STEM = (r"The same liquid is heated in two vessels $A$ and $B$. The coefficients of linear expansion of the "
-            r"vessel materials are $\alpha_A=<pa>\times10^{-6}\,\text{K}^{-1}$ and "
-            r"$\alpha_B=<pb>\times10^{-6}\,\text{K}^{-1}$. The coefficients of apparent expansion of the liquid "
-            r"in the two vessels satisfy")
-    CONCEPT = r"$\gamma^a=\gamma-3\alpha_{\text{vessel}}$: the vessel with the larger $\alpha$ leaves the smaller apparent expansion."
-    STEPS = [("Relation", r"$\gamma^a=\gamma-3\alpha_{\text{vessel}}$ gives $<ans>$.")]
-    RELS = [r"\gamma_A^a>\gamma_B^a", r"\gamma_A^a<\gamma_B^a", r"\gamma_A^a=\gamma_B^a",
-            r"\gamma_A^a=\gamma_B^a=\gamma"]
+    POOL = [(pa, pb) for pa in (6, 9, 12, 15, 18, 21) for pb in (6, 9, 12, 15, 18, 21) if pa != pb]
+    STEM = (r"A liquid is heated in two vessels $A$ and $B$ made of materials whose coefficients of linear "
+            r"expansion are $\alpha_A=<pa>\times10^{-6}\,\text{K}^{-1}$ and "
+            r"$\alpha_B=<pb>\times10^{-6}\,\text{K}^{-1}$. In which vessel does the liquid appear to expand more?")
+    CONCEPT = r"$\gamma^a=\gamma-3\alpha_{\text{vessel}}$: the vessel whose material expands less leaves more of the liquid's expansion visible."
+    STEPS = [("Comparison", r"$\gamma^a=\gamma-3\alpha_{\text{vessel}}$ is larger when $\alpha_{\text{vessel}}$ is smaller, so the liquid appears to expand more $<ans>$.")]
+    TEXTS = [r"\text{in vessel A}", r"\text{in vessel B}", r"\text{equally in both}", r"\text{in neither vessel}"]
 
     def solve(self, p):
-        return (self.RELS[1] if p.pa > p.pb else self.RELS[0]), [], {}
+        return (self.TEXTS[0] if p.pa < p.pb else self.TEXTS[1]), [], {}
 
     def options(self, rng, p, gold, wrong):
-        return build_options_text(rng, [gold] + [r for r in self.RELS if r != gold], [0])
+        return build_options_text(rng, [gold] + [t for t in self.TEXTS if t != gold], [0])
 
 
 class P09TwoStepRelation(_P09Table):
@@ -627,13 +635,15 @@ class P09TwoStepRelation(_P09Table):
     steps with T3+T1=2T2; the length increase in the second step)."""
 
     template = "thm_two_step_relation"; difficulty = "hard"; tags = ["thermal-expansion", "linear"]
-    NAMES = "metal"
-    POOL = [("copper",), ("steel",), ("brass",), ("aluminium",), ("iron",), ("nickel",)]
-    STEM = (r"The temperature of a <metal> rod having coefficient of linear expansion $\alpha$ is increased from "
-            r"$T_1$ to $T_2$, increasing its length by $\Delta L_1$. The temperature is further increased from "
-            r"$T_2$ to $T_3$ such that $T_3+T_1=2T_2$ and each step raises the temperature by the same amount, "
-            r"increasing its length by $\Delta L_2$. The value of $\Delta L_2$ is")
-    CONCEPT = r"In the second equal step the rod is already longer by $\Delta L_1$, so it grows by an extra fraction $\alpha\Delta T$ of that increase."
+    NAMES = "metal dv sv"
+    POOL = [(m, dv, sv) for m in ("copper", "steel", "brass", "aluminium", "iron", "nickel")
+            for (dv, sv) in (("increased", "raises"), ("decreased", "lowers"))]
+    STEM = (r"The temperature of a rod of <metal> having coefficient of linear expansion $\alpha$ is <dv> "
+            r"from $T_1$ to $T_2$, changing its length by $\Delta L_1$. The temperature is further <dv> "
+            r"from $T_2$ to $T_3$ such that $T_3+T_1=2T_2$. Each step <sv> the temperature by the same "
+            r"amount $\Delta T$, and the change in length in the second step is $\Delta L_2$. The value of "
+            r"$\Delta L_2$ is")
+    CONCEPT = r"With the signed step $\Delta T$ (positive for heating, negative for cooling), the second step acts on a rod already changed by $\Delta L_1$, adding an extra fraction $\alpha\Delta T$ of that change."
     STEPS = [("Second increase", r"$\Delta L_2=\alpha(L_0+\Delta L_1)\Delta T=\Delta L_1(1+\alpha\Delta T)=<ans>$.")]
     RELS = [r"\Delta L_1[1+\alpha\Delta T]", r"\Delta L_1[1+2\alpha\Delta T]",
             r"\Delta L_1[1+\alpha(\Delta T)^2]", r"\Delta L_1[1+2\alpha^2(\Delta T)^2]"]
@@ -689,23 +699,25 @@ class P09DensityMaxTemp(_P09Table):
     density, hence minimum volume, at 4 degrees Celsius)."""
 
     template = "thm_density_max_temp"; difficulty = "easy"; tags = ["thermal-expansion", "water"]
-    NAMES = "ask"
-    POOL = [("The density of water is maximum at",),
-            ("The volume of a given mass of water is minimum at",),
-            ("A fixed mass of water occupies the smallest volume at",),
-            ("Water is densest at",),
-            ("The temperature of maximum density of water is",)]
+    NAMES = "ask gold"
+    POOL = [("The density of water is maximum at", r"4^\circ\text{C}"),
+            ("The volume of a given mass of water is minimum at", r"4^\circ\text{C}"),
+            ("A fixed mass of water occupies the smallest volume at", r"4^\circ\text{C}"),
+            ("Water is densest at", r"4^\circ\text{C}"),
+            ("The temperature of maximum density of water is", r"4^\circ\text{C}"),
+            ("Cooling water from room temperature, it keeps contracting until it reaches", r"4^\circ\text{C}"),
+            ("Between 0 and 100 degrees Celsius, water has its smallest density at", r"100^\circ\text{C}")]
     STEM = r"<ask>"
-    CONCEPT = r"Below $4^\circ\text{C}$ water expands on cooling and above $4^\circ\text{C}$ it expands on heating, so $4^\circ\text{C}$ is the temperature of maximum density."
+    CONCEPT = r"Below $4^\circ\text{C}$ water expands on cooling and above $4^\circ\text{C}$ it expands on heating, so $4^\circ\text{C}$ is the temperature of maximum density; the density then falls steadily up to boiling."
     STEPS = [("Anomaly", r"Water contracts on warming up to $4^\circ\text{C}$ and expands thereafter."),
              ("Temperature", r"$<ans>$.")]
-    OTHERS = [r"0^\circ\text{C}", r"20^\circ\text{C}", r"100^\circ\text{C}"]
+    TEMPS = [r"0^\circ\text{C}", r"4^\circ\text{C}", r"20^\circ\text{C}", r"100^\circ\text{C}"]
 
     def solve(self, p):
-        return r"4^\circ\text{C}", [], {}
+        return p.gold, [], {}
 
     def options(self, rng, p, gold, wrong):
-        return build_options_text(rng, [gold] + self.OTHERS, [0])
+        return build_options_text(rng, [gold] + [t for t in self.TEMPS if t != gold], [0])
 
 
 class P09WaterBrim(_P09Table):
@@ -751,7 +763,7 @@ class P09GraphShape(_P09Table):
         ("the volume of the block", "the temperature"): ("offset", r"$V=V_0(1+\gamma(T-T_0))$"),
         ("the increase in length", "the rise in temperature"): ("origin", r"$\Delta L=\alpha L_0\Delta T$"),
         ("the increase in volume", "the rise in temperature"): ("origin", r"$\Delta V=\gamma V_0\Delta T$"),
-        ("the density of the rod", "the temperature"): ("decay", r"$\rho=\dfrac{\rho_0}{1+\gamma(T-T_0)}$"),
+        ("the mass of the rod", "the temperature"): ("offset", r"the mass of the rod does not change on heating"),
     }
     POOL = list(FACTS)
     STEM = (r"A solid is heated uniformly, and every quantity that is not plotted stays fixed. The graph of "

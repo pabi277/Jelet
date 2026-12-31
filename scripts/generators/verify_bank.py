@@ -1645,13 +1645,28 @@ def _p09_spec(need, compute, words=(), text=False, counts=None, **params):
 
 
 def _p09_compare_judge(p, opts):
-    return r"$\gamma_A^a<\gamma_B^a$" if p["pa"] > p["pb"] else r"$\gamma_A^a>\gamma_B^a$"
+    return r"\text{in vessel A}" if p["pa"] < p["pb"] else r"\text{in vessel B}"
 
 
 def _p09_twostep_judge(p, opts):
     if p["metal"] not in ("copper", "steel", "brass", "aluminium", "iron", "nickel"):
         raise AssertionError(f"P09 two-step metal {p['metal']!r}")
+    if (p["dv"], p["sv"]) not in (("increased", "raises"), ("decreased", "lowers")) or p["dv2"] != p["dv"]:
+        raise AssertionError(f"P09 two-step direction words {p['dv']!r} {p['dv2']!r} {p['sv']!r}")
     return r"$\Delta L_1[1+\alpha\Delta T]$"
+
+
+def _p09_clock_judge(p, opts=None):
+    if (p["dir"], p["verb"]) not in (("rises", "loses"), ("falls", "gains")):
+        raise AssertionError(f"P09 clock direction words {p['dir']!r} {p['verb']!r}")
+    return 86400 * p["p"] * p["dT"] / (2 * 10**6)
+
+
+def _p09_finlen_judge(p, opts=None):
+    dT = p["T2"] - p["T1"]
+    if p["dir"] not in ("heated", "cooled") or dT == 0 or (dT > 0) != (p["dir"] == "heated"):
+        raise AssertionError(f"P09 final-length direction {p['dir']!r} against {p['T1']}->{p['T2']}")
+    return p["L0"] * (1 + p["p"] * dT / 10**6)
 
 
 def _p09_bimetal_judge(p, opts):
@@ -1659,18 +1674,32 @@ def _p09_bimetal_judge(p, opts):
     return r"\text{the %s strip}" % (hi if p["heated"] else lo)
 
 
+_P09_DENSITY_ASKS = {
+    "The density of water is maximum at": "4",
+    "The volume of a given mass of water is minimum at": "4",
+    "A fixed mass of water occupies the smallest volume at": "4",
+    "Water is densest at": "4",
+    "The temperature of maximum density of water is": "4",
+    "Cooling water from room temperature, it keeps contracting until it reaches": "4",
+    "Between 0 and 100 degrees Celsius, water has its smallest density at": "100",
+}
+
+
 def _p09_density_max_judge(p, opts):
-    if p["ask"] not in ("The density of water is maximum at",
-                        "The volume of a given mass of water is minimum at",
-                        "A fixed mass of water occupies the smallest volume at",
-                        "Water is densest at",
-                        "The temperature of maximum density of water is"):
+    if p["ask"] not in _P09_DENSITY_ASKS:
         raise AssertionError(f"P09 density-max stem {p['ask']!r}")
-    return r"$4^\circ\text{C}$"
+    return r"$%s^\circ\text{C}$" % _P09_DENSITY_ASKS[p["ask"]]
 
 
 def _p09_water_brim_judge(p, opts):
-    return r"\text{stay exactly at the brim}" if p["kept"] else r"\text{overflow}"
+    if p["T0"] != 4:
+        raise AssertionError(f"P09 water-brim starting temperature {p['T0']!r}")
+    a = p["action"].strip()
+    if a == "kept at exactly 4 degrees Celsius":
+        return r"\text{stay exactly at the brim}"
+    if a in ("heated gently", "cooled below 4 degrees Celsius"):
+        return r"\text{overflow}"
+    raise AssertionError(f"P09 water-brim action {a!r}")
 
 
 _P09_SHAPES = {
@@ -1683,7 +1712,7 @@ _P09_GRAPH_FACTS = {
     ("the volume of the block", "the temperature"): "offset",
     ("the increase in length", "the rise in temperature"): "origin",
     ("the increase in volume", "the rise in temperature"): "origin",
-    ("the density of the rod", "the temperature"): "decay",
+    ("the mass of the rod", "the temperature"): "offset",
 }
 
 
@@ -6758,14 +6787,14 @@ SPECS = {
         ("Choose the correct option.",), _p08_reason_judge, words=("A", "R"), text=True, A=r"Assertion (A): $\text{&}$.", R=r"Reason (R): $\text{&}$."),
     # P09 exact-four templates: coefficients are printed in units of 10^-6 K^-1.
     "thm_flask_mercury": _p09_spec(
-        ("remains the same", "volume of mercury in the flask is"),
+        ("the air space always keeps the same volume", "volume of mercury in the flask is"),
         lambda p: 3 * p["pg"] * p["V"] / p["pr"],
-        V=r"capacity $#\,\text{cm}^3$", pg=r"linear expansion of the glass is $#\times10^{-6}", pr=r"real expansion of mercury is $#\times10^{-6}"),
+        V=r"capacity $#\,\text{cm}^3$ holds", pg=r"linear expansion of the glass is $#\times10^{-6}", pr=r"real expansion of mercury is $#\times10^{-6}"),
     "thm_wall_stress": _p09_spec(
-        ("fixed walls separated by", "Young's modulus of the rod is", "stress developed in the rod is"),
+        ("Two rigid walls stand", "fits exactly between the walls", "compressive stress developed in the rod is"),
         lambda p: p["e"] * 10**11 * (p["p"] * p["dT"] - (p["sep"] - p["L0"]) * 10**6 / p["L0"]) / 10**6,
-        L0=r"length $#\,\text{mm}$ and coefficient", p=r"$\alpha=#\times10^{-6}", sep=r"separated by $#\,\text{mm}$",
-        e=r"Young's modulus of the rod is $#\times10^{11}", dT=r"temperature rises by $#\,\text{K}$"),
+        L0=r"natural length $#\,\text{mm}$", p=r"$\alpha=#\times10^{-6}", sep=r"walls stand $#\,\text{mm}$",
+        e=r"Young's modulus $#\times10^{11}", dT=r"raised by $#\,\text{K}$"),
     "thm_apparent_coeff": _p09_spec(
         ("coefficient of apparent expansion of the liquid is",),
         lambda p: p["pr"] - 3 * p["pv"],
@@ -6796,10 +6825,10 @@ SPECS = {
         lambda p: 3 * p["p"] * sp.sqrt(p["S"] / 6)**3 * p["dT"],
         S=r"surface area $#\,\text{m}^2$", dT=r"temperature rises by $#\,\text{K}$", p=r"$\alpha=#\times10^{-6}"),
     "thm_ring_fit": _p09_spec(
-        ("is to be fitted over a wooden bangle", "temperature to which the ring must be heated"),
+        ("must be slipped over a wooden bangle", "just fits over the bangle is"),
         lambda p: p["T0"] + (p["D"] - p["d"]) * 10**6 / (p["d"] * p["p"]),
-        d=r"inner diameter $#\,\text{cm}$ is to be fitted", D=r"bangle of diameter $#\,\text{cm}$",
-        T0=r"both measured at $#^\circ\text{C}$", p=r"$\alpha=#\times10^{-6}"),
+        d=r"inner diameter is $#\,\text{cm}$", D=r"bangle's diameter is $#\,\text{cm}$",
+        T0=r"At $#^\circ\text{C}$ the ring's inner", p=r"$\alpha=#\times10^{-6}"),
     "thm_sheet_area_heat": _p09_spec(
         ("rectangular sheet of length", "increase in its area is"),
         lambda p: 2 * p["p"] * p["l"] * p["b"] * (p["Q"] / (p["m"] * p["Cv"])) / 10**6,
@@ -6807,12 +6836,14 @@ SPECS = {
         m=r"Its mass is $#\,\text{kg}$", Cv=r"specific heat capacity is $#\,\text{J kg}^{-1}", Q=r"heat $#\,\text{J}$ is supplied"),
     "thm_final_length": _p09_spec(
         ("metal rod of length", "Its length then is"),
-        lambda p: p["L0"] * (1 + p["p"] * (p["T2"] - p["T1"]) / 10**6),
-        L0=r"length $#\,\text{cm}$ has", p=r"$\alpha=#\times10^{-6}", T1=r"from $#^\circ\text{C}$ to", T2=r"to $#^\circ\text{C}$"),
+        _p09_finlen_judge, words=("dir",),
+        L0=r"length $#\,\text{cm}$ has", p=r"$\alpha=#\times10^{-6}", T1=r"from $#^\circ\text{C}$ to", T2=r"to $#^\circ\text{C}$",
+        dir=r"It is & from $"),
     "thm_clock_drift": _p09_spec(
         ("pendulum rod of a clock has", "seconds per day"),
-        lambda p: 86400 * p["p"] * p["dT"] / (2 * 10**6),
-        p=r"$\alpha=#\times10^{-6}", dT=r"by $#\,\text{K}$"),
+        _p09_clock_judge, words=("dir", "verb"),
+        p=r"$\alpha=#\times10^{-6}", dT=r"by $#\,\text{K}$",
+        dir=r"The temperature & by $", verb=r"The clock & (in seconds"),
     "thm_areal_cubical_from_alpha": _p09_spec(
         ("For an isotropic solid the coefficient of linear expansion is",),
         lambda p: (2 if p["kind"] == "superficial" else 3) * p["p"], words=("kind",),
@@ -6831,13 +6862,14 @@ SPECS = {
         lambda p: p["dL"] * 10**6 / (p["L0"] * p["dT"]),
         L0=r"length $#\,\text{cm}$ is heated by", dT=r"heated by $#\,\text{K}$ and its length increases by", dL=r"increases by $#\,\text{cm}$"),
     "thm_apparent_compare": _p09_spec(
-        ("two vessels $A$ and $B$", "coefficients of apparent expansion of the liquid"),
+        ("In which vessel does the liquid appear to expand more?",),
         _p09_compare_judge, text=True,
         pa=r"$\alpha_A=#\times10^{-6}", pb=r"$\alpha_B=#\times10^{-6}"),
     "thm_two_step_relation": _p09_spec(
-        ("$T_3+T_1=2T_2$", "value of $\\Delta L_2$ is"),
-        _p09_twostep_judge, words=("metal",), text=True,
-        metal=r"temperature of a & rod having"),
+        ("$T_3+T_1=2T_2$", "same amount $\\Delta T$", "value of $\\Delta L_2$ is"),
+        _p09_twostep_judge, words=("metal", "dv", "dv2", "sv"), text=True,
+        metal=r"rod of & having", dv=r"is & from $T_1$", dv2=r"further & from $T_2$ to $T_3$",
+        sv=r"Each step & the temperature by"),
     "thm_bimetal_side": _p09_spec(
         ("bimetallic strip is made by welding", "outer convex side is"),
         _p09_bimetal_judge, words=("m1", "m2"), text=True, counts={"heated": r"The strip is heated uniformly"},
@@ -6847,8 +6879,9 @@ SPECS = {
         (), _p09_density_max_judge, words=("ask",), text=True, ask=r"&"),
     "thm_water_brim": _p09_spec(
         ("exactly to the brim", "level of the water in the vessel will"),
-        _p09_water_brim_judge, words=("noun",), text=True, counts={"kept": r"kept at exactly 4 degrees Celsius"},
-        noun=r"A & is filled exactly to the brim"),
+        _p09_water_brim_judge, words=("noun", "action"), text=True,
+        noun=r"A & is filled exactly to the brim", T0=r"with water at $#^\circ",
+        action=r"The water is then & (the change"),
     "thm_graph_shape": _p09_spec(
         ("every quantity that is not plotted stays fixed",),
         _p09_graph_judge, words=("yy", "xx"), text=True,

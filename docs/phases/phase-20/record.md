@@ -5853,3 +5853,69 @@ Delta T only; the keyed answer is the drift magnitude, so the direction words
 Status: build complete, **pending independent review** (Step 8). Tracker row
 stays pending until the reviewer verdict.
 Build milestone mail ID `1a2c59cf7c380013`.
+
+---
+
+## Step 8 remediation (2026-12-20) — CHANGES REQUIRED addressed
+
+Independent review of range `6c786d3..2f4bf1b` returned **CHANGES REQUIRED**:
+2 MAJOR + 9 MINOR (all 96 new keys independently confirmed correct; all
+reviewer gates green incl. practice matrix 15/15). P09 is **not DONE** until
+delta re-review APPROVE + Step 9. (Session note: the sandbox `.git` was
+reset to the branch base mid-work; recovered by fetch + reset to `2f4bf1b`,
+draft edits re-applied fresh and re-verified — nothing inherited unchecked.)
+
+**MAJOR 1 — originality of the three JELET-anchored Tier-1 stems:**
+`thm_wall_stress` (similarity 0.94 vs jelet-2022-q065), `thm_flask_mercury`
+(0.63 vs jelet-2022-q054) and `thm_apparent_compare` (0.76 vs jelet-2024-q048)
+transcribed the official stems, and the flask/wall pools contained the
+official parameter rows, so a draw could reproduce the official question and
+key. All three stems are reworded into new scenes (rod fitting exactly
+between walls 1–3 mm apart; flask air space invariant however the temperature
+varies; "in which vessel does the liquid appear to expand more?") and the
+pools exclude the official rows: flask (1000, 9, 180) removed (199 rows
+remain); wall α restricted to {12,17,19,20,24,25,30}×10⁻⁶ (62 rows); compare
+pool symmetric {6,9,12,15,18,21}² off-diagonal (30 rows, keys 15 vessel-A /
+15 vessel-B). PYQ traces stay in docstrings only. Guard:
+`test_no_official_pyq_rows_or_stems`.
+
+**MAJOR 2 — `_p09_options` could emit fewer than 4 options** (27/4,800 draws
+short; worst case a 2-option MCQ). Fixed with other-side top-up, gold±1/±2
+pads and a hard length assert; the multi-seed stress test now asserts
+exactly 4 options and exactly one keyed letter on every draw.
+
+**MINORs:** (3) Degenerate keys — density-max gains a contraction ask and a
+100 °C-keyed ask ("smallest density between 0 and 100 degrees Celsius";
+7 rows, phrasings vary; the 4 °C key itself is physical); two-step gains
+decreased/lowers variants (12 rows); compare balanced 15/15 (above).
+(4) "a iron rod" grammar + undefined ΔT in two-step: stem now "a rod of
+<metal>" and defines ΔT; SPEC metal/direction regexes updated in step.
+(5) Physics-word mutations verified — SPEC judges now enforce clock
+(rises↔loses, falls↔gains), final-length direction vs sign(T2−T1),
+water-brim starting temperature (=4 °C) + action whitelist, and two-step
+(dv, dv2, sv) consistency, with the step phrases anchored in `need`.
+(6) Graph-shape density row dropped (`rho(T)` is only approximately linear;
+the linearisation distractor was arguable) — replaced by the exact mass row
+(offset line); "decay" remains only as a distractor shape. (7) Density-max
+overlap with study-pack P09-MCQ06: accepted and recorded here (study-pack
+regeneration is a separate owner task; our asks now vary in phrasing and
+key). (8) Unrealistic parameters: wall α ≤ 30×10⁻⁶; cube S∈{6,24,54}
+(side ≤ 3 m, the JEE-018 anchor scale); sheet masses {0.05, 0.1, 0.2} kg.
+(9) Areal/cubical and alpha-from-data solutions are now two-step.
+(10) Tracker P09 row corrected to 28 templates / 112 Qs (status remains
+not-DONE). (11) Practice matrix: author-skip confirmed (no puppeteer-core
+in sandbox); the reviewer's 15/15 at `2f4bf1b` stands — set structure and
+counts are unchanged by this remediation.
+
+**Gates on the remediation tree:** verify_bank 42 files / 4,092 questions /
+0 failures · render_check 42 / 4,092 / 0 · verify_corpus 400/400 ·
+verify_solutions_sympy 400/400 · check_tokens_and_links 0 findings
+(628 files) · bump_version --check in sync · exact-four regression 17/17
+(new originality guardrail + option-count asserts; legacy 16 hashes still
+byte-identical) · calibration regenerated (capacity 23,001, was 22,993;
+P09 953 -> 961) · node phase17+phase18 42/42 (incl. calibration --check
+sync + tamper test) · check_practice_matrix SKIPPED (puppeteer-core absent;
+see MINOR 11).
+
+Status: remediation complete, **pending delta re-review** (Step 8). Tracker
+stays not-DONE until APPROVE + Step 9.

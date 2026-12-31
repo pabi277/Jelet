@@ -52,7 +52,7 @@
 | C07 | CHEM | Water | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
 | M08 | MATH | Partial Differentiation | 4 | 12 | 6 | 18 | 22 | 88 | DONE | Exact-four expansion from base `c65b3ef` (2026-12-08); independent Step 8 Round-3 review returned **APPROVE** on 2026-12-08 (Round-2 blocker remediated in `071e474`) — closed **DONE** |
 | C06 | CHEM | Metallurgy | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
-| P09 | PHYS | Thermal Expansion of Solids | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
+| P09 | PHYS | Thermal Expansion of Solids | 4 | 12 | 12 | 24 | 28 | 112 | BUILT — Step 8 remediation | Exact-four build at `afa7d5c` (28 templates ×4, legacy first-four byte-identical); Step-8 review returned **CHANGES REQUIRED** (2 MAJOR originality/option-count + 9 MINOR) at `2f4bf1b`; remediation pending delta re-review APPROVE before Step 9 DONE |
 | P10 | PHYS | Transmission of Heat | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
 | M01 | MATH | Matrices up to Order 3 | 4 | 25 | 8 | 33 | 37 | 148 | DONE (exact-four) | Combined single-reply independent review APPROVE (2026-12-06); supersedes prior DONE at `059d1dd` |
 | M02 | MATH | Determinants up to Order 3 | 4 | 32 | 5 | 37 | 41 | 164 | DONE (exact-four) | Exact-four normalization at `b620f0d` (merged `639ce9a`); prior independent `APPROVE` at `b249b2c` + C9/C10 `PASS` at `c8ee12a`; closed DONE per explicit owner sign-off (2026-12-06) |

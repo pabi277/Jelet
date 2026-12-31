@@ -87,8 +87,8 @@ def _read(lead: str, stem: str, back: bool = False):
 # after `lead`.
 FORMULAS = {
     "thm_flask_mercury": lambda v, s: 3 * v("linear expansion of the glass is $") * v("capacity $") / v("real expansion of mercury is $"),
-    "thm_wall_stress": lambda v, s: v("Young's modulus of the rod is $") * 10**11
-        * (v(r"$\alpha=") * v("temperature rises by $") - (v("separated by $") - v("length $")) * 10**6 / v("length $")) / 10**6,
+    "thm_wall_stress": lambda v, s: v("Young's modulus $") * 10**11
+        * (v(r"$\alpha=") * v("raised by $") - (v("walls stand $") - v("natural length $")) * 10**6 / v("natural length $")) / 10**6,
     "thm_apparent_coeff": lambda v, s: v("real expansion $") - 3 * v("coefficient of linear expansion $"),
     "thm_apparent_vessel_alpha": lambda v, s: (v("apparent expansion $") + 3 * v("whose coefficient of linear expansion is $")
         - v("apparent coefficient is $")) / 3,
@@ -98,8 +98,8 @@ FORMULAS = {
         * (v("heated to $") - v("composite rod is at $")) / 10**6,
     "thm_hole_diameter": lambda v, s: v("diameter is $") * v("linear expansion of the metal is $") * (v("heated to $") - v("At $")) / 1000,
     "thm_cube_volume": lambda v, s: 3 * v(r"$\alpha=") * sp.sqrt(v("surface area $") / 6)**3 * v("temperature rises by $"),
-    "thm_ring_fit": lambda v, s: v("both measured at $") + (v("bangle of diameter $") - v("inner diameter $")) * 10**6
-        / (v("inner diameter $") * v(r"$\alpha=")),
+    "thm_ring_fit": lambda v, s: v("At $") + (v("bangle's diameter is $") - v("inner diameter is $")) * 10**6
+        / (v("inner diameter is $") * v(r"$\alpha=")),
     "thm_sheet_area_heat": lambda v, s: 2 * v(r"$\alpha=") * v("length $") * v("width $")
         * (v("heat $") / (v("Its mass is $") * v("specific heat capacity is $"))) / 10**6,
     "thm_final_length": lambda v, s: v("length $") * (1 + v(r"$\alpha=") * (v("to $") - v("from $")) / 10**6),
@@ -225,9 +225,9 @@ class P09ExactFourRegression(unittest.TestCase):
             ("thm_flask_mercury", {"V": 1000, "pg": 9, "pr": 180}, 150),                 # JELET 2022 q054
             ("thm_wall_stress", {"L0": 1000, "sep": 1001, "p": 100, "e": 1, "dT": 30}, 2 * 10**8),  # JELET 2022 q065
             ("thm_apparent_coeff", {"pr": 180, "pv": 9}, 153),                           # JELET 2024 q048 (glass 9e-6)
-            ("thm_clock_drift", {"p": 20, "dT": 20}, F(432, 25)),                        # unit-pack MCQ03, ~17.28 s/day
+            ("thm_clock_drift", {"p": 20, "dT": 20, "dir": "rises", "verb": "loses"}, F(432, 25)),  # unit-pack MCQ03, ~17.28 s/day
             ("thm_density_heated", {"rho": 1006, "p": 16, "dT": 125}, 1000),             # pool anchor row
-            ("thm_final_length", {"L0": 200, "p": 12, "T1": 20, "T2": 70}, F(5003, 25)),  # WBJEE 2018, 2.0012 m
+            ("thm_final_length", {"L0": 200, "p": 12, "T1": 20, "T2": 70, "dir": "heated"}, F(5003, 25)),  # WBJEE 2018, 2.0012 m
             ("thm_alpha_from_data", {"L0": 200, "dT": 50, "dL": F(6, 25)}, 24),
             ("thm_overflow_volume", {"V": 1000, "pr": 180, "pv": 25, "dT": 50}, F(21, 4)),
             ("thm_areal_cubical_from_alpha", {"p": 12, "kind": "cubical"}, 36),
@@ -237,15 +237,17 @@ class P09ExactFourRegression(unittest.TestCase):
         for tpl, params, expected in cases:
             self.assertEqual(sp.simplify(SPECS[tpl]["compute"](params) - expected), 0, tpl)
         # JELET 2024 q048: the larger vessel coefficient leaves the smaller
-        # apparent coefficient.
+        # apparent coefficient, so the liquid shows more expansion in the
+        # vessel whose material expands less.
         self.assertEqual(SPECS["thm_apparent_compare"]["compute"]({"pa": 18, "pb": 9}, []),
-                         r"$\gamma_A^a<\gamma_B^a$")
+                         r"\text{in vessel B}")
         self.assertEqual(SPECS["thm_apparent_compare"]["compute"]({"pa": 9, "pb": 18}, []),
-                         r"$\gamma_A^a>\gamma_B^a$")
+                         r"\text{in vessel A}")
 
     def test_every_option_parses_exactly_and_is_unique(self):
         """No decimal-leaking options and no duplicated distractors."""
         for q in self.bank["questions"]:
+            self.assertEqual(len(q["options"]), 4, q["id"])
             if SPECS[_tpl_of(q)].get("text"):
                 self.assertEqual(len({_norm_txt(o["latex"]) for o in q["options"]}), 4, q["id"])
                 continue
@@ -286,6 +288,8 @@ class P09ExactFourRegression(unittest.TestCase):
                     continue
                 ok += 1
                 stems.add(q["stem"])
+                self.assertEqual(len(q["options"]), 4, f"{tpl} seed={seed}: {len(q['options'])} options")
+                self.assertEqual(len(q["correct_letters"]), 1, f"{tpl} seed={seed}: key count")
                 q_view = dict(q, stemLatex=q["stem"])
                 matched = _derive(q_view, tpl)
                 self.assertEqual(matched, q["correct_letters"],
@@ -354,7 +358,7 @@ class P09ExactFourRegression(unittest.TestCase):
         rejected("thm_statement_pair", first["thm_statement_pair"].replace("Statement II:", ""))
         rejected("thm_assertion_reason", first["thm_assertion_reason"].replace("Reason (R):", ""))
         rejected("thm_apparent_coeff", first["thm_apparent_coeff"].replace("real expansion", "apparent expansion"))
-        rejected("thm_flask_mercury", first["thm_flask_mercury"].replace("remains the same", "changes"))
+        rejected("thm_flask_mercury", first["thm_flask_mercury"].replace("the air space always keeps the same volume", "changes"))
         rejected("thm_wall_stress", first["thm_wall_stress"].replace("Young's modulus", "modulus"))
 
     def _still_verifies(self, q, stem):
@@ -414,14 +418,40 @@ class P09ExactFourRegression(unittest.TestCase):
                 self.assertFalse(self._still_verifies(q, mutated), f"{q['id']}: {m.group()} ignored in {mutated}")
 
     def test_graph_shape_shapes_are_unambiguous(self):
-        """Length/volume vs temperature are affine (offset line), increases vs
-        temperature rise go through the origin, density vs temperature decays."""
-        self.assertEqual(_p09_graph_judge({"yy": "the density of the rod", "xx": "the temperature"}, []),
-                         r"\text{a curve that falls ever more slowly towards zero}")
+        """Length/volume/mass vs temperature are affine (offset line), increases
+        vs temperature rise go through the origin. (Step-8 MINOR 6: the density
+        row was dropped — rho(T) is only approximately linear, so the
+        linearisation distractor was arguable; the mass row is exact.)"""
+        self.assertEqual(_p09_graph_judge({"yy": "the mass of the rod", "xx": "the temperature"}, []),
+                         r"\text{a straight line that does not pass through the origin}")
         self.assertEqual(_p09_graph_judge({"yy": "the increase in length", "xx": "the rise in temperature"}, []),
                          r"\text{a straight line through the origin}")
         self.assertEqual(_p09_graph_judge({"yy": "the length of the rod", "xx": "the temperature"}, []),
                          r"\text{a straight line that does not pass through the origin}")
+
+    def test_no_official_pyq_rows_or_stems(self):
+        """Step-8 MAJOR 1 guardrails: the three JELET-anchored templates must
+        neither reproduce the official parameter row nor carry the official
+        stem phrasing (PYQ = design reference only, study-pack rule 5.2)."""
+        import generators.units.P09 as P9
+        # official rows excluded from the pools
+        self.assertNotIn((1000, 9, 180), P9.P09FlaskMercury.POOL)                       # jelet-2022-q054
+        self.assertFalse(any(r[2] > 30 for r in P9.P09WallStress.POOL))                 # jelet-2022-q065 alpha=100
+        self.assertNotIn((1000, 1001, 100, 1, 30), P9.P09WallStress.POOL)
+        # official stem phrasings absent; the reworded anchors present
+        self.assertNotIn("empty space", P9.P09FlaskMercury.STEM)
+        self.assertIn("air space always keeps the same volume", P9.P09FlaskMercury.STEM)
+        self.assertNotIn("placed symmetrically", P9.P09WallStress.STEM)
+        self.assertIn("fits exactly between the walls", P9.P09WallStress.STEM)
+        self.assertNotIn("coefficients of apparent expansion of the liquid in the two vessels satisfy",
+                         P9.P09ApparentCompare.STEM)
+        self.assertIn("In which vessel does the liquid appear to expand more?",
+                      P9.P09ApparentCompare.STEM)
+        # compare keys balanced: 15 draws key vessel A, 15 key vessel B
+        keys = Counter("A" if pa < pb else "B" for pa, pb in P9.P09ApparentCompare.POOL)
+        self.assertEqual((keys["A"], keys["B"]), (15, 15))
+        # unrealistic extremes removed (MINOR 8)
+        self.assertLessEqual(max(S for S, _, _ in P9.P09CubeVolume.POOL), 54)
 
     def test_scope_and_study_pack_values(self):
         """No calorimetry/P10 item, and no worked-example or study-pack value
