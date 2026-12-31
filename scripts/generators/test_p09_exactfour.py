@@ -243,6 +243,14 @@ class P09ExactFourRegression(unittest.TestCase):
                          r"\text{in vessel B}")
         self.assertEqual(SPECS["thm_apparent_compare"]["compute"]({"pa": 9, "pb": 18}, []),
                          r"\text{in vessel A}")
+        # Two-step: Delta T is the positive step amount, so heating keys the
+        # plus form and cooling the minus form (delta-review MAJOR).
+        self.assertEqual(SPECS["thm_two_step_relation"]["compute"](
+            {"metal": "copper", "dv": "increased", "dv2": "increased", "sv": "raises"}, []),
+            r"$\Delta L_1[1+\alpha\Delta T]$")
+        self.assertEqual(SPECS["thm_two_step_relation"]["compute"](
+            {"metal": "iron", "dv": "decreased", "dv2": "decreased", "sv": "lowers"}, []),
+            r"$\Delta L_1[1-\alpha\Delta T]$")
 
     def test_every_option_parses_exactly_and_is_unique(self):
         """No decimal-leaking options and no duplicated distractors."""
@@ -360,6 +368,7 @@ class P09ExactFourRegression(unittest.TestCase):
         rejected("thm_apparent_coeff", first["thm_apparent_coeff"].replace("real expansion", "apparent expansion"))
         rejected("thm_flask_mercury", first["thm_flask_mercury"].replace("the air space always keeps the same volume", "changes"))
         rejected("thm_wall_stress", first["thm_wall_stress"].replace("Young's modulus", "modulus"))
+        rejected("thm_ring_fit", first["thm_ring_fit"].replace("must be heated so that", "must be cooled so that"))
 
     def _still_verifies(self, q, stem):
         try:
@@ -382,6 +391,14 @@ class P09ExactFourRegression(unittest.TestCase):
                 stem = q["stemLatex"]
                 stem = stem.replace("heated uniformly", "cooled uniformly") \
                     if "heated uniformly" in stem else stem.replace("cooled uniformly", "heated uniformly")
+                self.assertNotEqual(stem, q["stemLatex"], q["id"])
+                self.assertFalse(self._still_verifies(q, stem), q["id"])
+            elif tpl == "thm_two_step_relation":
+                stem = q["stemLatex"]
+                if "increased" in stem:
+                    stem = stem.replace("increased", "decreased").replace("raises", "lowers")
+                else:
+                    stem = stem.replace("decreased", "increased").replace("lowers", "raises")
                 self.assertNotEqual(stem, q["stemLatex"], q["id"])
                 self.assertFalse(self._still_verifies(q, stem), q["id"])
             elif tpl == "thm_water_brim":
@@ -452,6 +469,16 @@ class P09ExactFourRegression(unittest.TestCase):
         self.assertEqual((keys["A"], keys["B"]), (15, 15))
         # unrealistic extremes removed (MINOR 8)
         self.assertLessEqual(max(S for S, _, _ in P9.P09CubeVolume.POOL), 54)
+
+    def test_density_max_bank_keys_are_not_degenerate(self):
+        """Step-8 delta MINOR 4: the four shipped density items must not all
+        key 4 degrees — the 100-degree 'least dense' rows are drawn in."""
+        golds = set()
+        for q in self.bank["questions"]:
+            if _tpl_of(q) != "thm_density_max_temp":
+                continue
+            golds.update(o["latex"] for o in q["options"] if o["id"] in q["key"]["correct"])
+        self.assertEqual(golds, {r"$4^\circ\text{C}$", r"$100^\circ\text{C}$"})
 
     def test_scope_and_study_pack_values(self):
         """No calorimetry/P10 item, and no worked-example or study-pack value

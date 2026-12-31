@@ -1653,13 +1653,22 @@ def _p09_twostep_judge(p, opts):
         raise AssertionError(f"P09 two-step metal {p['metal']!r}")
     if (p["dv"], p["sv"]) not in (("increased", "raises"), ("decreased", "lowers")) or p["dv2"] != p["dv"]:
         raise AssertionError(f"P09 two-step direction words {p['dv']!r} {p['dv2']!r} {p['sv']!r}")
-    return r"$\Delta L_1[1+\alpha\Delta T]$"
+    # Delta T is the positive step amount; cooling therefore takes the minus form.
+    return r"$\Delta L_1[1+\alpha\Delta T]$" if p["dv"] == "increased" else r"$\Delta L_1[1-\alpha\Delta T]$"
 
 
 def _p09_clock_judge(p, opts=None):
     if (p["dir"], p["verb"]) not in (("rises", "loses"), ("falls", "gains")):
         raise AssertionError(f"P09 clock direction words {p['dir']!r} {p['verb']!r}")
     return 86400 * p["p"] * p["dT"] / (2 * 10**6)
+
+
+def _p09_ring_judge(p, opts=None):
+    if p["dir"] != "heated":
+        raise AssertionError(f"P09 ring direction {p['dir']!r} (the ring must expand to fit the bangle)")
+    if not p["D"] > p["d"]:
+        raise AssertionError("P09 ring: bangle diameter not greater than ring inner diameter")
+    return p["T0"] + (p["D"] - p["d"]) * 10**6 / (p["d"] * p["p"])
 
 
 def _p09_finlen_judge(p, opts=None):
@@ -1682,6 +1691,8 @@ _P09_DENSITY_ASKS = {
     "The temperature of maximum density of water is": "4",
     "Cooling water from room temperature, it keeps contracting until it reaches": "4",
     "Between 0 and 100 degrees Celsius, water has its smallest density at": "100",
+    "Between the freezing and boiling points, water is least dense at": "100",
+    "Heated steadily all the way to boiling, water becomes least dense at": "100",
 }
 
 
@@ -6825,10 +6836,11 @@ SPECS = {
         lambda p: 3 * p["p"] * sp.sqrt(p["S"] / 6)**3 * p["dT"],
         S=r"surface area $#\,\text{m}^2$", dT=r"temperature rises by $#\,\text{K}$", p=r"$\alpha=#\times10^{-6}"),
     "thm_ring_fit": _p09_spec(
-        ("must be slipped over a wooden bangle", "just fits over the bangle is"),
-        lambda p: p["T0"] + (p["D"] - p["d"]) * 10**6 / (p["d"] * p["p"]),
+        ("must be slipped over a wooden bangle", "must be heated so that it just fits", "just fits over the bangle is"),
+        _p09_ring_judge, words=("dir",),
         d=r"inner diameter is $#\,\text{cm}$", D=r"bangle's diameter is $#\,\text{cm}$",
-        T0=r"At $#^\circ\text{C}$ the ring's inner", p=r"$\alpha=#\times10^{-6}"),
+        T0=r"At $#^\circ\text{C}$ the ring's inner", p=r"$\alpha=#\times10^{-6}",
+        dir=r"must be & so that it just fits"),
     "thm_sheet_area_heat": _p09_spec(
         ("rectangular sheet of length", "increase in its area is"),
         lambda p: 2 * p["p"] * p["l"] * p["b"] * (p["Q"] / (p["m"] * p["Cv"])) / 10**6,

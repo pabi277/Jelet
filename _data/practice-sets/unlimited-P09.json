@@ -3984,12 +3984,12 @@
       "options": [
         {
           "id": "A",
-          "latex": "$\\Delta L_1[1+\\alpha(\\Delta T)^2]$",
+          "latex": "$\\Delta L_1[1+2\\alpha^2(\\Delta T)^2]$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$\\Delta L_1[1+2\\alpha^2(\\Delta T)^2]$",
+          "latex": "$\\Delta L_1[1+\\alpha(\\Delta T)^2]$",
           "figure": null
         },
         {
@@ -4031,22 +4031,22 @@
       "options": [
         {
           "id": "A",
-          "latex": "$\\Delta L_1[1+2\\alpha\\Delta T]$",
-          "figure": null
-        },
-        {
-          "id": "B",
           "latex": "$\\Delta L_1[1+\\alpha\\Delta T]$",
           "figure": null
         },
         {
+          "id": "B",
+          "latex": "$\\Delta L_1[1-\\alpha\\Delta T]$",
+          "figure": null
+        },
+        {
           "id": "C",
-          "latex": "$\\Delta L_1[1+\\alpha(\\Delta T)^2]$",
+          "latex": "$\\Delta L_1[1-2\\alpha\\Delta T]$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$\\Delta L_1[1+2\\alpha^2(\\Delta T)^2]$",
+          "latex": "$\\Delta L_1[1+\\alpha(\\Delta T)^2]$",
           "figure": null
         }
       ],
@@ -4078,22 +4078,22 @@
       "options": [
         {
           "id": "A",
-          "latex": "$\\Delta L_1[1+2\\alpha^2(\\Delta T)^2]$",
-          "figure": null
-        },
-        {
-          "id": "B",
           "latex": "$\\Delta L_1[1+\\alpha(\\Delta T)^2]$",
           "figure": null
         },
         {
+          "id": "B",
+          "latex": "$\\Delta L_1[1-2\\alpha\\Delta T]$",
+          "figure": null
+        },
+        {
           "id": "C",
-          "latex": "$\\Delta L_1[1+2\\alpha\\Delta T]$",
+          "latex": "$\\Delta L_1[1+\\alpha\\Delta T]$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$\\Delta L_1[1+\\alpha\\Delta T]$",
+          "latex": "$\\Delta L_1[1-\\alpha\\Delta T]$",
           "figure": null
         }
       ],
@@ -4130,24 +4130,24 @@
         },
         {
           "id": "B",
-          "latex": "$\\Delta L_1[1+\\alpha\\Delta T]$",
+          "latex": "$\\Delta L_1[1+\\alpha(\\Delta T)^2]$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$\\Delta L_1[1+2\\alpha^2(\\Delta T)^2]$",
+          "latex": "$\\Delta L_1[1+\\alpha\\Delta T]$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$\\Delta L_1[1+\\alpha(\\Delta T)^2]$",
+          "latex": "$\\Delta L_1[1-\\alpha\\Delta T]$",
           "figure": null
         }
       ],
       "key": {
         "status": "active",
         "correct": [
-          "B"
+          "C"
         ],
         "keyTier": "sympy-verified-original",
         "sourceRef": "Unlimited generator thm_two_step_relation (seed=35300)"
@@ -4355,7 +4355,7 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "Water is densest at",
+      "stemLatex": "Between the freezing and boiling points, water is least dense at",
       "stemFigure": null,
       "options": [
         {
@@ -4365,17 +4365,17 @@
         },
         {
           "id": "B",
-          "latex": "$100^\\circ\\text{C}$",
+          "latex": "$20^\\circ\\text{C}$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$4^\\circ\\text{C}$",
+          "latex": "$100^\\circ\\text{C}$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$20^\\circ\\text{C}$",
+          "latex": "$4^\\circ\\text{C}$",
           "figure": null
         }
       ],
@@ -4402,12 +4402,12 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "Cooling water from room temperature, it keeps contracting until it reaches",
+      "stemLatex": "The volume of a given mass of water is minimum at",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$100^\\circ\\text{C}$",
+          "latex": "$20^\\circ\\text{C}$",
           "figure": null
         },
         {
@@ -4417,19 +4417,19 @@
         },
         {
           "id": "C",
-          "latex": "$20^\\circ\\text{C}$",
+          "latex": "$4^\\circ\\text{C}$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$4^\\circ\\text{C}$",
+          "latex": "$100^\\circ\\text{C}$",
           "figure": null
         }
       ],
       "key": {
         "status": "active",
         "correct": [
-          "D"
+          "C"
         ],
         "keyTier": "sympy-verified-original",
         "sourceRef": "Unlimited generator thm_density_max_temp (seed=37100)"
@@ -4449,7 +4449,7 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "The volume of a given mass of water is minimum at",
+      "stemLatex": "A fixed mass of water occupies the smallest volume at",
       "stemFigure": null,
       "options": [
         {
@@ -4464,22 +4464,22 @@
         },
         {
           "id": "C",
-          "latex": "$100^\\circ\\text{C}$",
+          "latex": "$4^\\circ\\text{C}$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$4^\\circ\\text{C}$",
+          "latex": "$100^\\circ\\text{C}$",
           "figure": null
         }
       ],
       "key": {
         "status": "active",
         "correct": [
-          "D"
+          "C"
         ],
         "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator thm_density_max_temp (seed=37201)"
+        "sourceRef": "Unlimited generator thm_density_max_temp (seed=37200)"
       },
       "difficulty": "easy",
       "tags": [
@@ -4496,12 +4496,12 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "The temperature of maximum density of water is",
+      "stemLatex": "Heated steadily all the way to boiling, water becomes least dense at",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$4^\\circ\\text{C}$",
+          "latex": "$100^\\circ\\text{C}$",
           "figure": null
         },
         {
@@ -4511,12 +4511,12 @@
         },
         {
           "id": "C",
-          "latex": "$20^\\circ\\text{C}$",
+          "latex": "$4^\\circ\\text{C}$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$100^\\circ\\text{C}$",
+          "latex": "$20^\\circ\\text{C}$",
           "figure": null
         }
       ],

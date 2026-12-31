@@ -5920,3 +5920,50 @@ see MINOR 11).
 Status: remediation complete, **pending delta re-review** (Step 8). Tracker
 stays not-DONE until APPROVE + Step 9.
 Remediation milestone mail ID `1a2caf302e5ae745`.
+
+---
+
+## Step 8 delta re-review (2026-12-20) — 1 MAJOR + 3 MINOR, remediated
+
+Delta re-review of range `2f4bf1b..7088e19` returned **CHANGES REQUIRED**
+(round-1 MAJOR 1/2 confirmed closed — originality similarity 0.94/95-word
+down to 0.56/34, official rows purged, short-option draws 27/4,800 down to
+0/4,800 independently re-swept; reviewer gates incl. full node suite 271/271
+green on `7088e19`). One new blocking MAJOR, introduced by the round-1
+remediation itself, plus 3 MINORs — all fixed below; P09 remains not-DONE
+pending a second delta APPROVE + Step 9.
+
+- **MAJOR — `thm_two_step_relation` cooling rows keyed the heating form.**
+  The round-1 "decreased/lowers" stems define ΔT as a positive amount
+  ("lowers … by the same amount ΔT"), so the correct cooling answer is
+  ΔL₁[1−αΔT], which was not among the options (q110/q111 keyed
+  ΔL₁[1+αΔT]); CONCEPT's "signed ΔT" wording contradicted the stem and
+  `_p09_twostep_judge` returned a fixed string. Fixed (reviewer option b):
+  direction-aware relation sets — heating keys [1+αΔT] with [1−αΔT] among
+  the distractors, cooling keys [1−αΔT] with [1+αΔT] among the distractors —
+  CONCEPT rewritten for the positive-amount convention, sign-slotted
+  solution step, sign-aware judge with both-direction anchor cases, and a
+  direction-swap branch in the fact-swap test. (Numeric spot check: L0=100,
+  α=2×10⁻⁵, ΔT=50 → cooling ΔL₂ = −0.0999 cm = ΔL₁[1−αΔT].)
+- **MINOR — solution step titled "Second increase" on cooling items:**
+  title is now the direction-neutral "Second step" (fixed with the MAJOR).
+- **MINOR — `thm_ring_fit` SPEC accepted a heated→cooled mutation:** added
+  a `dir` word param and `_p09_ring_judge` (asserts "heated" and D>d), plus
+  the "must be heated so that it just fits" need phrase; tamper rejection
+  pinned in the test suite.
+- **MINOR — density-max shipped four still all keyed 4 °C:** pool gains two
+  more distinct 100 °C-keyed asks (9 rows: 6 keying 4 °C, 3 keying 100 °C);
+  shipped q117–q120 now draw two 100 °C keys and two 4 °C keys, pinned by
+  `test_density_max_bank_keys_are_not_degenerate`.
+
+**Gates on the delta-2 tree:** verify_bank 42 files / 4,092 questions /
+0 failures · render_check 42 / 4,092 / 0 · verify_corpus 400/400 ·
+verify_solutions_sympy 400/400 · check_tokens_and_links 0 findings
+(628 files) · bump_version --check in sync · exact-four regression 18/18 ·
+calibration regenerated (capacity 23,013, was 23,001; P09 961 -> 973) ·
+node phase17+phase18 42/42 (incl. calibration --check sync + tamper) ·
+check_practice_matrix SKIPPED author-side (no puppeteer-core; reviewer's
+15/15 at `2f4bf1b` stands, structure unchanged).
+
+Status: delta-2 remediation complete, **pending second delta re-review**.
+Tracker stays not-DONE until APPROVE + Step 9.

@@ -1642,11 +1642,11 @@
       }
     },
     "unlim-P09-q109": {
-      "conceptSummary": "With the signed step $\\Delta T$ (positive for heating, negative for cooling), the second step acts on a rod already changed by $\\Delta L_1$, adding an extra fraction $\\alpha\\Delta T$ of that change.",
+      "conceptSummary": "$\\Delta T$ is the positive amount of each step. The second step acts on a rod already changed by $\\Delta L_1$: on heating $\\Delta L_2=\\Delta L_1(1+\\alpha\\Delta T)$; on cooling $\\Delta L_2=\\Delta L_1(1-\\alpha\\Delta T)$.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Second increase",
+          "title": "Second step",
           "bodyLatex": "$\\Delta L_2=\\alpha(L_0+\\Delta L_1)\\Delta T=\\Delta L_1(1+\\alpha\\Delta T)=\\Delta L_1[1+\\alpha\\Delta T]$."
         }
       ],
@@ -1657,41 +1657,41 @@
       }
     },
     "unlim-P09-q110": {
-      "conceptSummary": "With the signed step $\\Delta T$ (positive for heating, negative for cooling), the second step acts on a rod already changed by $\\Delta L_1$, adding an extra fraction $\\alpha\\Delta T$ of that change.",
+      "conceptSummary": "$\\Delta T$ is the positive amount of each step. The second step acts on a rod already changed by $\\Delta L_1$: on heating $\\Delta L_2=\\Delta L_1(1+\\alpha\\Delta T)$; on cooling $\\Delta L_2=\\Delta L_1(1-\\alpha\\Delta T)$.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Second increase",
-          "bodyLatex": "$\\Delta L_2=\\alpha(L_0+\\Delta L_1)\\Delta T=\\Delta L_1(1+\\alpha\\Delta T)=\\Delta L_1[1+\\alpha\\Delta T]$."
+          "title": "Second step",
+          "bodyLatex": "$\\Delta L_2=-\\alpha(L_0+\\Delta L_1)\\Delta T=\\Delta L_1(1-\\alpha\\Delta T)=\\Delta L_1[1-\\alpha\\Delta T]$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: \\Delta L_1[1+\\alpha\\Delta T]."
+        "note": "sympy: \\Delta L_1[1-\\alpha\\Delta T]."
       }
     },
     "unlim-P09-q111": {
-      "conceptSummary": "With the signed step $\\Delta T$ (positive for heating, negative for cooling), the second step acts on a rod already changed by $\\Delta L_1$, adding an extra fraction $\\alpha\\Delta T$ of that change.",
+      "conceptSummary": "$\\Delta T$ is the positive amount of each step. The second step acts on a rod already changed by $\\Delta L_1$: on heating $\\Delta L_2=\\Delta L_1(1+\\alpha\\Delta T)$; on cooling $\\Delta L_2=\\Delta L_1(1-\\alpha\\Delta T)$.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Second increase",
-          "bodyLatex": "$\\Delta L_2=\\alpha(L_0+\\Delta L_1)\\Delta T=\\Delta L_1(1+\\alpha\\Delta T)=\\Delta L_1[1+\\alpha\\Delta T]$."
+          "title": "Second step",
+          "bodyLatex": "$\\Delta L_2=-\\alpha(L_0+\\Delta L_1)\\Delta T=\\Delta L_1(1-\\alpha\\Delta T)=\\Delta L_1[1-\\alpha\\Delta T]$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: \\Delta L_1[1+\\alpha\\Delta T]."
+        "note": "sympy: \\Delta L_1[1-\\alpha\\Delta T]."
       }
     },
     "unlim-P09-q112": {
-      "conceptSummary": "With the signed step $\\Delta T$ (positive for heating, negative for cooling), the second step acts on a rod already changed by $\\Delta L_1$, adding an extra fraction $\\alpha\\Delta T$ of that change.",
+      "conceptSummary": "$\\Delta T$ is the positive amount of each step. The second step acts on a rod already changed by $\\Delta L_1$: on heating $\\Delta L_2=\\Delta L_1(1+\\alpha\\Delta T)$; on cooling $\\Delta L_2=\\Delta L_1(1-\\alpha\\Delta T)$.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Second increase",
+          "title": "Second step",
           "bodyLatex": "$\\Delta L_2=\\alpha(L_0+\\Delta L_1)\\Delta T=\\Delta L_1(1+\\alpha\\Delta T)=\\Delta L_1[1+\\alpha\\Delta T]$."
         }
       ],
@@ -1792,13 +1792,13 @@
         {
           "stepNumber": 2,
           "title": "Temperature",
-          "bodyLatex": "$4^\\circ\\text{C}$."
+          "bodyLatex": "$100^\\circ\\text{C}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: 4^\\circ\\text{C}."
+        "note": "sympy: 100^\\circ\\text{C}."
       }
     },
     "unlim-P09-q118": {
@@ -1852,13 +1852,13 @@
         {
           "stepNumber": 2,
           "title": "Temperature",
-          "bodyLatex": "$4^\\circ\\text{C}$."
+          "bodyLatex": "$100^\\circ\\text{C}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: 4^\\circ\\text{C}."
+        "note": "sympy: 100^\\circ\\text{C}."
       }
     },
     "unlim-P09-q121": {

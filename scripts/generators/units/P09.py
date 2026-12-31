@@ -643,16 +643,22 @@ class P09TwoStepRelation(_P09Table):
             r"from $T_2$ to $T_3$ such that $T_3+T_1=2T_2$. Each step <sv> the temperature by the same "
             r"amount $\Delta T$, and the change in length in the second step is $\Delta L_2$. The value of "
             r"$\Delta L_2$ is")
-    CONCEPT = r"With the signed step $\Delta T$ (positive for heating, negative for cooling), the second step acts on a rod already changed by $\Delta L_1$, adding an extra fraction $\alpha\Delta T$ of that change."
-    STEPS = [("Second increase", r"$\Delta L_2=\alpha(L_0+\Delta L_1)\Delta T=\Delta L_1(1+\alpha\Delta T)=<ans>$.")]
-    RELS = [r"\Delta L_1[1+\alpha\Delta T]", r"\Delta L_1[1+2\alpha\Delta T]",
-            r"\Delta L_1[1+\alpha(\Delta T)^2]", r"\Delta L_1[1+2\alpha^2(\Delta T)^2]"]
+    CONCEPT = r"$\Delta T$ is the positive amount of each step. The second step acts on a rod already changed by $\Delta L_1$: on heating $\Delta L_2=\Delta L_1(1+\alpha\Delta T)$; on cooling $\Delta L_2=\Delta L_1(1-\alpha\Delta T)$."
+    STEPS = [("Second step", r"$\Delta L_2=<sgn1>\alpha(L_0+\Delta L_1)\Delta T=\Delta L_1(1<sgn2>\alpha\Delta T)=<ans>$.")]
+    RELS_H = [r"\Delta L_1[1+\alpha\Delta T]", r"\Delta L_1[1+2\alpha\Delta T]",
+              r"\Delta L_1[1-\alpha\Delta T]", r"\Delta L_1[1+\alpha(\Delta T)^2]",
+              r"\Delta L_1[1+2\alpha^2(\Delta T)^2]"]
+    RELS_C = [r"\Delta L_1[1-\alpha\Delta T]", r"\Delta L_1[1+\alpha\Delta T]",
+              r"\Delta L_1[1-2\alpha\Delta T]", r"\Delta L_1[1+\alpha(\Delta T)^2]"]
 
     def solve(self, p):
-        return self.RELS[0], [], {}
+        if p.dv == "increased":
+            return self.RELS_H[0], [], {"sgn1": "", "sgn2": "+"}
+        return self.RELS_C[0], [], {"sgn1": "-", "sgn2": "-"}
 
     def options(self, rng, p, gold, wrong):
-        return build_options_text(rng, [gold] + rng.sample(self.RELS[1:], 3), [0])
+        pool = self.RELS_H if p.dv == "increased" else self.RELS_C
+        return build_options_text(rng, [gold] + rng.sample([r for r in pool if r != gold], 3), [0])
 
 
 class P09BimetalSide(_P09Table):
@@ -706,7 +712,9 @@ class P09DensityMaxTemp(_P09Table):
             ("Water is densest at", r"4^\circ\text{C}"),
             ("The temperature of maximum density of water is", r"4^\circ\text{C}"),
             ("Cooling water from room temperature, it keeps contracting until it reaches", r"4^\circ\text{C}"),
-            ("Between 0 and 100 degrees Celsius, water has its smallest density at", r"100^\circ\text{C}")]
+            ("Between 0 and 100 degrees Celsius, water has its smallest density at", r"100^\circ\text{C}"),
+            ("Between the freezing and boiling points, water is least dense at", r"100^\circ\text{C}"),
+            ("Heated steadily all the way to boiling, water becomes least dense at", r"100^\circ\text{C}")]
     STEM = r"<ask>"
     CONCEPT = r"Below $4^\circ\text{C}$ water expands on cooling and above $4^\circ\text{C}$ it expands on heating, so $4^\circ\text{C}$ is the temperature of maximum density; the density then falls steadily up to boiling."
     STEPS = [("Anomaly", r"Water contracts on warming up to $4^\circ\text{C}$ and expands thereafter."),
