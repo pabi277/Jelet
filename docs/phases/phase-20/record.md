@@ -6121,6 +6121,7 @@ check_practice_matrix SKIPPED author-side (no puppeteer-core in sandbox;
 exit 0) · full node suite 271/271 EXIT 0 (incl. phase17 harness at 4,164
 and phase18 calibration --check sync).
 
-Status: build complete on the current tree; **pending Step-8 independent
+Status: build complete at `51fb97a`; **pending Step-8 independent
 review** (prompt issued in chat). Tracker stays not-DONE until APPROVE +
 Step 9.
+Build milestone mail ID `1a2cc77d056ab30d`.
