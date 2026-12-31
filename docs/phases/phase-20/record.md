@@ -5968,3 +5968,33 @@ check_practice_matrix SKIPPED author-side (no puppeteer-core; reviewer's
 Status: delta-2 remediation complete, **pending second delta re-review**.
 Tracker stays not-DONE until APPROVE + Step 9.
 Delta-2 remediation milestone mail ID `1a2cb9af92156a21`.
+
+---
+
+## Step 9 closure (2026-12-20) — P09 DONE (exact-four)
+
+Second delta re-review of range `7088e19..559403a` returned **APPROVE**:
+the round-2 MAJOR (two-step cooling-row sign) fixed and independently
+re-derived, all four delta-1 MINORs closed, reviewer gates on `559403a`
+all green (verify_bank/render 4,092/0 · exact-four 18/18 · corpus and
+solutions 400/400 · tokens 0/628 · bump in sync · calibration --check
+EXIT 0, capacity 23,013 · full node suite 271/271 EXIT 0 · 4,800-draw
+sweep 0 short/multi-key/duplicates · KaTeX 1,283 segments 0 errors ·
+legacy 16 byte-identical · originality max 0.62 generic run vs
+jelet-2024-q048).
+
+Two non-blocking variety MINORs from the approving review are **accepted
+and deferred** (the approved tree `559403a` is closed as-is; neither
+affects any key): (i) `RELS_C` has exactly four cooling relations, so every
+cooling draw offers the same four expressions permuted (a fifth relation
+would vary the sampled set); (ii) the shipped density-max asks form two
+synonym pairs (keys correctly mixed 100 °C/4 °C). Logged for a future
+variety pass alongside the study-pack P09-MCQ06 overlap note.
+
+**P09 is DONE (exact-four):** 12 Tier-1 + 12 Tier-2 new templates, 28
+templates × 4 = 112 questions, legacy first-four byte-identical, unlimited
+total 4,092, calibration capacity 23,013. Tracker row marked DONE.
+Carried caveats: practice matrix author-skip stands (reviewer's 15/15 at
+`2f4bf1b`, structure unchanged); JEE/WBJEE corpora absent from sandbox
+(only the three JELET Tier-1 citations independently checkable);
+study-pack regeneration remains a separate owner task.
