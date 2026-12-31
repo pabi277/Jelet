@@ -1175,27 +1175,27 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "The thermal conductivity of a rod depends on",
+      "stemLatex": "Two cylindrical rods are cut from the same copper stock, one three times as long as the other. The thermal conductivity of the longer rod is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$\\text{the mass of the rod}$",
+          "latex": "$\\text{three times that of the shorter rod}$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$\\text{the area of its cross-section}$",
+          "latex": "$\\text{nine times that of the shorter rod}$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$\\text{the material of the rod}$",
+          "latex": "$\\text{the same as that of the shorter rod}$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$\\text{the length of the rod}$",
+          "latex": "$\\text{one-third of that of the shorter rod}$",
           "figure": null
         }
       ],
@@ -1367,37 +1367,37 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "Three rods of the same material are welded together at a common junction. Rod 1 is $1\\,\\text{m}$ long with cross-section $10\\,\\text{cm}^2$ and its far end is held at $15^\\circ\\text{C}$; rod 2 is $1\\,\\text{m}$ long with cross-section $20\\,\\text{cm}^2$ and its far end is at $85^\\circ\\text{C}$; rod 3 is $1\\,\\text{m}$ long with cross-section $10\\,\\text{cm}^2$ and its far end is at $55^\\circ\\text{C}$. In the steady state the junction temperature is (in $^\\circ\\text{C}$)",
+      "stemLatex": "Three rods of the same material are welded together at a common junction. Rod 1 is $2\\,\\text{m}$ long with cross-section $10\\,\\text{cm}^2$ and its far end is held at $0^\\circ\\text{C}$; rod 2 is $1\\,\\text{m}$ long with cross-section $20\\,\\text{cm}^2$ and its far end is at $100^\\circ\\text{C}$; rod 3 is $1\\,\\text{m}$ long with cross-section $10\\,\\text{cm}^2$ and its far end is at $100^\\circ\\text{C}$. In the steady state the junction temperature is (in $^\\circ\\text{C}$)",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$30$",
+          "latex": "$\\frac{300}{7}$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$45$",
+          "latex": "$100$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$60$",
+          "latex": "$\\frac{200}{3}$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$85$",
+          "latex": "$\\frac{600}{7}$",
           "figure": null
         }
       ],
       "key": {
         "status": "active",
         "correct": [
-          "C"
+          "D"
         ],
         "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator tx_junction_temp (seed=22001)"
+        "sourceRef": "Unlimited generator tx_junction_temp (seed=22000)"
       },
       "difficulty": "hard",
       "tags": [
@@ -1463,27 +1463,27 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "Three rods of the same material are welded together at a common junction. Rod 1 is $1\\,\\text{m}$ long with cross-section $10\\,\\text{cm}^2$ and its far end is held at $15^\\circ\\text{C}$; rod 2 is $2\\,\\text{m}$ long with cross-section $20\\,\\text{cm}^2$ and its far end is at $85^\\circ\\text{C}$; rod 3 is $2\\,\\text{m}$ long with cross-section $10\\,\\text{cm}^2$ and its far end is at $55^\\circ\\text{C}$. In the steady state the junction temperature is (in $^\\circ\\text{C}$)",
+      "stemLatex": "Three rods of the same material are welded together at a common junction. Rod 1 is $2\\,\\text{m}$ long with cross-section $10\\,\\text{cm}^2$ and its far end is held at $20^\\circ\\text{C}$; rod 2 is $1\\,\\text{m}$ long with cross-section $20\\,\\text{cm}^2$ and its far end is at $80^\\circ\\text{C}$; rod 3 is $1\\,\\text{m}$ long with cross-section $10\\,\\text{cm}^2$ and its far end is at $60^\\circ\\text{C}$. In the steady state the junction temperature is (in $^\\circ\\text{C}$)",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$51$",
+          "latex": "$\\frac{460}{7}$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$34$",
+          "latex": "$\\frac{920}{7}$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$\\frac{105}{2}$",
+          "latex": "$80$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$85$",
+          "latex": "$\\frac{160}{3}$",
           "figure": null
         }
       ],
@@ -1493,7 +1493,7 @@
           "A"
         ],
         "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator tx_junction_temp (seed=22201)"
+        "sourceRef": "Unlimited generator tx_junction_temp (seed=22200)"
       },
       "difficulty": "hard",
       "tags": [
@@ -1511,37 +1511,37 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "Three rods of the same material are welded together at a common junction. Rod 1 is $1\\,\\text{m}$ long with cross-section $10\\,\\text{cm}^2$ and its far end is held at $0^\\circ\\text{C}$; rod 2 is $1\\,\\text{m}$ long with cross-section $20\\,\\text{cm}^2$ and its far end is at $100^\\circ\\text{C}$; rod 3 is $1\\,\\text{m}$ long with cross-section $10\\,\\text{cm}^2$ and its far end is at $100^\\circ\\text{C}$. In the steady state the junction temperature is (in $^\\circ\\text{C}$)",
+      "stemLatex": "Three rods of the same material are welded together at a common junction. Rod 1 is $2\\,\\text{m}$ long with cross-section $10\\,\\text{cm}^2$ and its far end is held at $25^\\circ\\text{C}$; rod 2 is $1\\,\\text{m}$ long with cross-section $20\\,\\text{cm}^2$ and its far end is at $75^\\circ\\text{C}$; rod 3 is $1\\,\\text{m}$ long with cross-section $10\\,\\text{cm}^2$ and its far end is at $95^\\circ\\text{C}$. In the steady state the junction temperature is (in $^\\circ\\text{C}$)",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$150$",
+          "latex": "$\\frac{365}{7}$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$75$",
+          "latex": "$\\frac{515}{14}$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$100$",
+          "latex": "$\\frac{515}{7}$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$225$",
+          "latex": "$65$",
           "figure": null
         }
       ],
       "key": {
         "status": "active",
         "correct": [
-          "B"
+          "C"
         ],
         "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator tx_junction_temp (seed=22302)"
+        "sourceRef": "Unlimited generator tx_junction_temp (seed=22300)"
       },
       "difficulty": "hard",
       "tags": [
@@ -1675,7 +1675,7 @@
         },
         {
           "id": "D",
-          "latex": "$\\frac{9}{4}$",
+          "latex": "$\\frac{2}{9}$",
           "figure": null
         }
       ],
@@ -1708,7 +1708,7 @@
       "options": [
         {
           "id": "A",
-          "latex": "$\\frac{1}{4}$",
+          "latex": "$\\frac{3}{8}$",
           "figure": null
         },
         {
@@ -1723,7 +1723,7 @@
         },
         {
           "id": "D",
-          "latex": "$\\frac{1}{2}$",
+          "latex": "$\\frac{1}{12}$",
           "figure": null
         }
       ],
@@ -1862,12 +1862,12 @@
         },
         {
           "id": "C",
-          "latex": "$2000$",
+          "latex": "$\\frac{2900000}{2627}$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$1500$",
+          "latex": "$2000$",
           "figure": null
         }
       ],
@@ -1943,7 +1943,7 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "A black body at $450\\,\\text{K}$ radiates energy at some rate $P_1$ (surroundings at $0\\,\\text{K}$). When its temperature is raised to $900\\,\\text{K}$, the rate becomes $P_2$. The ratio $P_2/P_1$ is",
+      "stemLatex": "A black body at $450\\,\\text{K}$ radiates energy at some rate $P_1$ (surroundings at $0\\,\\text{K}$). When its temperature is changed to $900\\,\\text{K}$, the rate becomes $P_2$. The ratio $P_2/P_1$ is",
       "stemFigure": null,
       "options": [
         {
@@ -1963,7 +1963,7 @@
         },
         {
           "id": "D",
-          "latex": "$8$",
+          "latex": "$\\frac{1}{16}$",
           "figure": null
         }
       ],
@@ -1991,7 +1991,7 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "A black body at $900\\,\\text{K}$ radiates energy at some rate $P_1$ (surroundings at $0\\,\\text{K}$). When its temperature is raised to $450\\,\\text{K}$, the rate becomes $P_2$. The ratio $P_2/P_1$ is",
+      "stemLatex": "A black body at $900\\,\\text{K}$ radiates energy at some rate $P_1$ (surroundings at $0\\,\\text{K}$). When its temperature is changed to $450\\,\\text{K}$, the rate becomes $P_2$. The ratio $P_2/P_1$ is",
       "stemFigure": null,
       "options": [
         {
@@ -2001,17 +2001,17 @@
         },
         {
           "id": "B",
-          "latex": "$\\frac{1}{20}$",
+          "latex": "$\\frac{1}{32}$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$\\frac{1}{2}$",
+          "latex": "$\\frac{1}{4}$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$\\frac{1}{4}$",
+          "latex": "$\\frac{1}{24}$",
           "figure": null
         }
       ],
@@ -2039,37 +2039,37 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "A black body at $500\\,\\text{K}$ radiates energy at some rate $P_1$ (surroundings at $0\\,\\text{K}$). When its temperature is raised to $1000\\,\\text{K}$, the rate becomes $P_2$. The ratio $P_2/P_1$ is",
+      "stemLatex": "A black body at $300\\,\\text{K}$ radiates energy at some rate $P_1$ (surroundings at $0\\,\\text{K}$). When its temperature is changed to $400\\,\\text{K}$, the rate becomes $P_2$. The ratio $P_2/P_1$ is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$2$",
+          "latex": "$\\frac{512}{81}$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$4$",
+          "latex": "$\\frac{256}{81}$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$16$",
+          "latex": "$\\frac{16}{9}$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$32$",
+          "latex": "$\\frac{4}{3}$",
           "figure": null
         }
       ],
       "key": {
         "status": "active",
         "correct": [
-          "C"
+          "B"
         ],
         "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator tx_stefan_ratio (seed=25202)"
+        "sourceRef": "Unlimited generator tx_stefan_ratio (seed=25200)"
       },
       "difficulty": "easy",
       "tags": [
@@ -2087,22 +2087,22 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "A black body at $800\\,\\text{K}$ radiates energy at some rate $P_1$ (surroundings at $0\\,\\text{K}$). When its temperature is raised to $400\\,\\text{K}$, the rate becomes $P_2$. The ratio $P_2/P_1$ is",
+      "stemLatex": "A black body at $800\\,\\text{K}$ radiates energy at some rate $P_1$ (surroundings at $0\\,\\text{K}$). When its temperature is changed to $400\\,\\text{K}$, the rate becomes $P_2$. The ratio $P_2/P_1$ is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$\\frac{1}{4}$",
+          "latex": "$\\frac{1}{24}$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$\\frac{1}{2}$",
+          "latex": "$\\frac{1}{4}$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$\\frac{1}{20}$",
+          "latex": "$\\frac{1}{32}$",
           "figure": null
         },
         {
@@ -2135,7 +2135,7 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "A hot liquid cools in a room at $20^\\circ\\text{C}$. It takes $10\\,\\text{min}$ to cool from $90^\\circ\\text{C}$ to $70^\\circ\\text{C}$. The time it then takes to cool down to $50^\\circ\\text{C}$ is (in min); in this temperature range Newton's law of cooling applies ($\\dfrac{\\mathrm{d}T}{\\mathrm{d}t}=-b(T-T_0)$)",
+      "stemLatex": "A hot liquid cools in a room at $20^\\circ\\text{C}$. It takes $10\\,\\text{min}$ to cool from $90^\\circ\\text{C}$ to $70^\\circ\\text{C}$. The time it then takes to cool down to $50^\\circ\\text{C}$ is (in min); in this temperature range Newton's law of cooling applies ($\\dfrac{\\mathrm{d}T}{\\mathrm{d}t}=-b(T-T_0)$), with the rate in each interval reckoned at its mean excess temperature",
       "stemFigure": null,
       "options": [
         {
@@ -2183,7 +2183,7 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "A hot liquid cools in a room at $30^\\circ\\text{C}$. It takes $6\\,\\text{min}$ to cool from $80^\\circ\\text{C}$ to $60^\\circ\\text{C}$. The time it then takes to cool down to $40^\\circ\\text{C}$ is (in min); in this temperature range Newton's law of cooling applies ($\\dfrac{\\mathrm{d}T}{\\mathrm{d}t}=-b(T-T_0)$)",
+      "stemLatex": "A hot liquid cools in a room at $30^\\circ\\text{C}$. It takes $6\\,\\text{min}$ to cool from $80^\\circ\\text{C}$ to $60^\\circ\\text{C}$. The time it then takes to cool down to $40^\\circ\\text{C}$ is (in min); in this temperature range Newton's law of cooling applies ($\\dfrac{\\mathrm{d}T}{\\mathrm{d}t}=-b(T-T_0)$), with the rate in each interval reckoned at its mean excess temperature",
       "stemFigure": null,
       "options": [
         {
@@ -2231,7 +2231,7 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "A hot liquid cools in a room at $30^\\circ\\text{C}$. It takes $6\\,\\text{min}$ to cool from $70^\\circ\\text{C}$ to $60^\\circ\\text{C}$. The time it then takes to cool down to $50^\\circ\\text{C}$ is (in min); in this temperature range Newton's law of cooling applies ($\\dfrac{\\mathrm{d}T}{\\mathrm{d}t}=-b(T-T_0)$)",
+      "stemLatex": "A hot liquid cools in a room at $30^\\circ\\text{C}$. It takes $6\\,\\text{min}$ to cool from $70^\\circ\\text{C}$ to $60^\\circ\\text{C}$. The time it then takes to cool down to $50^\\circ\\text{C}$ is (in min); in this temperature range Newton's law of cooling applies ($\\dfrac{\\mathrm{d}T}{\\mathrm{d}t}=-b(T-T_0)$), with the rate in each interval reckoned at its mean excess temperature",
       "stemFigure": null,
       "options": [
         {
@@ -2251,7 +2251,7 @@
         },
         {
           "id": "D",
-          "latex": "$\\frac{9}{2}$",
+          "latex": "$\\frac{30}{7}$",
           "figure": null
         }
       ],
@@ -2279,7 +2279,7 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "A hot liquid cools in a room at $20^\\circ\\text{C}$. It takes $6\\,\\text{min}$ to cool from $90^\\circ\\text{C}$ to $70^\\circ\\text{C}$. The time it then takes to cool down to $50^\\circ\\text{C}$ is (in min); in this temperature range Newton's law of cooling applies ($\\dfrac{\\mathrm{d}T}{\\mathrm{d}t}=-b(T-T_0)$)",
+      "stemLatex": "A hot liquid cools in a room at $20^\\circ\\text{C}$. It takes $6\\,\\text{min}$ to cool from $90^\\circ\\text{C}$ to $70^\\circ\\text{C}$. The time it then takes to cool down to $50^\\circ\\text{C}$ is (in min); in this temperature range Newton's law of cooling applies ($\\dfrac{\\mathrm{d}T}{\\mathrm{d}t}=-b(T-T_0)$), with the rate in each interval reckoned at its mean excess temperature",
       "stemFigure": null,
       "options": [
         {
@@ -2342,7 +2342,7 @@
         },
         {
           "id": "C",
-          "latex": "$130$",
+          "latex": "$\\frac{520}{3}$",
           "figure": null
         },
         {
@@ -2395,7 +2395,7 @@
         },
         {
           "id": "D",
-          "latex": "$38$",
+          "latex": "$\\frac{95}{3}$",
           "figure": null
         }
       ],
@@ -2529,17 +2529,17 @@
         },
         {
           "id": "B",
-          "latex": "$\\frac{11907}{10}$",
+          "latex": "$\\frac{5103}{500}$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$\\frac{35721}{10}$",
+          "latex": "$\\frac{326592}{125}$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$\\frac{11907}{20}$",
+          "latex": "$\\frac{35721}{40}$",
           "figure": null
         }
       ],
@@ -2572,7 +2572,7 @@
       "options": [
         {
           "id": "A",
-          "latex": "$\\frac{11907}{100}$",
+          "latex": "$\\frac{191079}{1250}$",
           "figure": null
         },
         {
@@ -2582,12 +2582,12 @@
         },
         {
           "id": "C",
-          "latex": "$\\frac{3969}{25}$",
+          "latex": "$\\frac{72576}{625}$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$\\frac{2646}{25}$",
+          "latex": "$\\frac{3969}{25}$",
           "figure": null
         }
       ],
@@ -2620,7 +2620,7 @@
       "options": [
         {
           "id": "A",
-          "latex": "$\\frac{44226}{25}$",
+          "latex": "$\\frac{66339}{50}$",
           "figure": null
         },
         {
@@ -2630,12 +2630,12 @@
         },
         {
           "id": "C",
-          "latex": "$\\frac{66339}{50}$",
+          "latex": "$\\frac{5103}{125}$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$\\frac{199017}{100}$",
+          "latex": "$\\frac{44226}{25}$",
           "figure": null
         }
       ],
@@ -2668,7 +2668,7 @@
       "options": [
         {
           "id": "A",
-          "latex": "$\\frac{3969}{5}$",
+          "latex": "$\\frac{573237}{500}$",
           "figure": null
         },
         {
@@ -2678,12 +2678,12 @@
         },
         {
           "id": "C",
-          "latex": "$\\frac{3969}{10}$",
+          "latex": "$\\frac{1701}{500}$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$\\frac{11907}{10}$",
+          "latex": "$\\frac{108864}{125}$",
           "figure": null
         }
       ],
@@ -2817,7 +2817,7 @@
         },
         {
           "id": "B",
-          "latex": "$25$",
+          "latex": "$125$",
           "figure": null
         },
         {
@@ -2827,7 +2827,7 @@
         },
         {
           "id": "D",
-          "latex": "$125$",
+          "latex": "$\\frac{5}{64}$",
           "figure": null
         }
       ],
@@ -3115,7 +3115,7 @@
         },
         {
           "id": "D",
-          "latex": "$1$",
+          "latex": "$\\frac{1}{50000}$",
           "figure": null
         }
       ],
@@ -3148,7 +3148,7 @@
       "options": [
         {
           "id": "A",
-          "latex": "$\\frac{3}{10}$",
+          "latex": "$\\frac{1}{5}$",
           "figure": null
         },
         {
@@ -3163,7 +3163,7 @@
         },
         {
           "id": "D",
-          "latex": "$\\frac{1}{5}$",
+          "latex": "$\\frac{1}{25000}$",
           "figure": null
         }
       ],
@@ -3201,7 +3201,7 @@
         },
         {
           "id": "B",
-          "latex": "$\\frac{5}{4}$",
+          "latex": "$\\frac{1}{100000}$",
           "figure": null
         },
         {
@@ -3211,7 +3211,7 @@
         },
         {
           "id": "D",
-          "latex": "$2$",
+          "latex": "$\\frac{5}{4}$",
           "figure": null
         }
       ],
@@ -3244,7 +3244,7 @@
       "options": [
         {
           "id": "A",
-          "latex": "$1$",
+          "latex": "$\\frac{1}{80000}$",
           "figure": null
         },
         {
@@ -3388,7 +3388,7 @@
       "options": [
         {
           "id": "A",
-          "latex": "$320$",
+          "latex": "$\\frac{320}{17}$",
           "figure": null
         },
         {
@@ -3398,12 +3398,12 @@
         },
         {
           "id": "C",
-          "latex": "$20$",
+          "latex": "$320$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$170$",
+          "latex": "$20$",
           "figure": null
         }
       ],
@@ -3729,7 +3729,7 @@
         },
         {
           "id": "B",
-          "latex": "$\\frac{55}{2}$",
+          "latex": "$\\frac{165}{8}$",
           "figure": null
         },
         {
@@ -3863,7 +3863,7 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "A body cools in surroundings at $25^\\circ\\text{C}$ obeying Newton's law $\\dfrac{\\mathrm{d}T}{\\mathrm{d}t}=-b(T-T_0)$. It cools from $90^\\circ\\text{C}$ to $60^\\circ\\text{C}$ in $5\\,\\text{min}$. Its instantaneous rate of cooling when it is at $50^\\circ\\text{C}$ is (in $^\\circ\\text{C}$/min)",
+      "stemLatex": "A body cools in surroundings at $25^\\circ\\text{C}$ obeying Newton's law $\\dfrac{\\mathrm{d}T}{\\mathrm{d}t}=-b(T-T_0)$. It cools from $90^\\circ\\text{C}$ to $60^\\circ\\text{C}$ in $5\\,\\text{min}$. Its instantaneous rate of cooling when it is at $50^\\circ\\text{C}$ is (in $^\\circ\\text{C}$/min); rates are reckoned at the mean excess temperature of each interval, so $b$ is fitted from the first interval's mean excess",
       "stemFigure": null,
       "options": [
         {
@@ -3911,7 +3911,7 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "A body cools in surroundings at $25^\\circ\\text{C}$ obeying Newton's law $\\dfrac{\\mathrm{d}T}{\\mathrm{d}t}=-b(T-T_0)$. It cools from $80^\\circ\\text{C}$ to $70^\\circ\\text{C}$ in $5\\,\\text{min}$. Its instantaneous rate of cooling when it is at $60^\\circ\\text{C}$ is (in $^\\circ\\text{C}$/min)",
+      "stemLatex": "A body cools in surroundings at $25^\\circ\\text{C}$ obeying Newton's law $\\dfrac{\\mathrm{d}T}{\\mathrm{d}t}=-b(T-T_0)$. It cools from $80^\\circ\\text{C}$ to $70^\\circ\\text{C}$ in $5\\,\\text{min}$. Its instantaneous rate of cooling when it is at $60^\\circ\\text{C}$ is (in $^\\circ\\text{C}$/min); rates are reckoned at the mean excess temperature of each interval, so $b$ is fitted from the first interval's mean excess",
       "stemFigure": null,
       "options": [
         {
@@ -3926,7 +3926,7 @@
         },
         {
           "id": "C",
-          "latex": "$\\frac{21}{20}$",
+          "latex": "$\\frac{14}{15}$",
           "figure": null
         },
         {
@@ -3959,7 +3959,7 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "A body cools in surroundings at $30^\\circ\\text{C}$ obeying Newton's law $\\dfrac{\\mathrm{d}T}{\\mathrm{d}t}=-b(T-T_0)$. It cools from $100^\\circ\\text{C}$ to $60^\\circ\\text{C}$ in $5\\,\\text{min}$. Its instantaneous rate of cooling when it is at $50^\\circ\\text{C}$ is (in $^\\circ\\text{C}$/min)",
+      "stemLatex": "A body cools in surroundings at $30^\\circ\\text{C}$ obeying Newton's law $\\dfrac{\\mathrm{d}T}{\\mathrm{d}t}=-b(T-T_0)$. It cools from $100^\\circ\\text{C}$ to $60^\\circ\\text{C}$ in $5\\,\\text{min}$. Its instantaneous rate of cooling when it is at $50^\\circ\\text{C}$ is (in $^\\circ\\text{C}$/min); rates are reckoned at the mean excess temperature of each interval, so $b$ is fitted from the first interval's mean excess",
       "stemFigure": null,
       "options": [
         {
@@ -4007,12 +4007,12 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "A body cools in surroundings at $30^\\circ\\text{C}$ obeying Newton's law $\\dfrac{\\mathrm{d}T}{\\mathrm{d}t}=-b(T-T_0)$. It cools from $80^\\circ\\text{C}$ to $60^\\circ\\text{C}$ in $10\\,\\text{min}$. Its instantaneous rate of cooling when it is at $50^\\circ\\text{C}$ is (in $^\\circ\\text{C}$/min)",
+      "stemLatex": "A body cools in surroundings at $30^\\circ\\text{C}$ obeying Newton's law $\\dfrac{\\mathrm{d}T}{\\mathrm{d}t}=-b(T-T_0)$. It cools from $80^\\circ\\text{C}$ to $60^\\circ\\text{C}$ in $10\\,\\text{min}$. Its instantaneous rate of cooling when it is at $50^\\circ\\text{C}$ is (in $^\\circ\\text{C}$/min); rates are reckoned at the mean excess temperature of each interval, so $b$ is fitted from the first interval's mean excess",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$\\frac{1}{4}$",
+          "latex": "$2$",
           "figure": null
         },
         {
@@ -4027,7 +4027,7 @@
         },
         {
           "id": "D",
-          "latex": "$\\frac{3}{4}$",
+          "latex": "$\\frac{2}{3}$",
           "figure": null
         }
       ],
@@ -4214,12 +4214,12 @@
         },
         {
           "id": "C",
-          "latex": "$\\frac{1}{10}$",
+          "latex": "$\\frac{1}{16}$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$\\frac{1}{5}$",
+          "latex": "$\\frac{1}{8}$",
           "figure": null
         }
       ],
@@ -4252,7 +4252,7 @@
       "options": [
         {
           "id": "A",
-          "latex": "$\\frac{290304}{25}$",
+          "latex": "$\\frac{43734636349047}{10000000000}$",
           "figure": null
         },
         {
@@ -4267,7 +4267,7 @@
         },
         {
           "id": "D",
-          "latex": "$\\frac{387072}{25}$",
+          "latex": "$\\frac{290304}{25}$",
           "figure": null
         }
       ],
@@ -4300,12 +4300,12 @@
       "options": [
         {
           "id": "A",
-          "latex": "$\\frac{15309}{100}$",
+          "latex": "$\\frac{45927}{200}$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$\\frac{15309}{50}$",
+          "latex": "$\\frac{301327047}{10000000000}$",
           "figure": null
         },
         {
@@ -4315,7 +4315,7 @@
         },
         {
           "id": "D",
-          "latex": "$\\frac{45827}{100}$",
+          "latex": "$\\frac{15309}{50}$",
           "figure": null
         }
       ],
@@ -4353,12 +4353,12 @@
         },
         {
           "id": "B",
-          "latex": "$\\frac{48384}{25}$",
+          "latex": "$\\frac{36288}{25}$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$\\frac{36288}{25}$",
+          "latex": "$\\frac{147502011447}{5000000000}$",
           "figure": null
         },
         {
@@ -4401,12 +4401,12 @@
         },
         {
           "id": "B",
-          "latex": "$\\frac{5398029}{50}$",
+          "latex": "$\\frac{630761000371047}{10000000000}$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$\\frac{5398029}{100}$",
+          "latex": "$\\frac{16194087}{200}$",
           "figure": null
         },
         {
@@ -4542,7 +4542,7 @@
       "options": [
         {
           "id": "A",
-          "latex": "$2$",
+          "latex": "$1/10$",
           "figure": null
         },
         {
@@ -4552,7 +4552,7 @@
         },
         {
           "id": "C",
-          "latex": "$0$",
+          "latex": "$9/10$",
           "figure": null
         },
         {

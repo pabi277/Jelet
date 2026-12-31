@@ -427,13 +427,13 @@
         {
           "stepNumber": 1,
           "title": "Fact",
-          "bodyLatex": "Conductivity is a property of the material (with a weak temperature dependence); a rod's size changes the heat current, not the conductivity."
+          "bodyLatex": "Conductivity is a property of the material (at a given temperature); cutting the rod longer changes the heat current through it, not the conductivity itself."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: \\text{the material of the rod}."
+        "note": "sympy: \\text{the same as that of the shorter rod}."
       }
     },
     "unlim-P10-q050": {
@@ -487,18 +487,18 @@
         {
           "stepNumber": 1,
           "title": "Conductances",
-          "bodyLatex": "Relative conductances $a_i/l_i$ are $10$, $20$, $10$."
+          "bodyLatex": "Relative conductances $a_i/l_i$ are $5$, $20$, $10$."
         },
         {
           "stepNumber": 2,
           "title": "Junction temperature",
-          "bodyLatex": "$T_J=\\dfrac{10\\cdot15+20\\cdot85+10\\cdot55}{10+20+10}=60^\\circ\\text{C}$."
+          "bodyLatex": "$T_J=\\dfrac{5\\cdot0+20\\cdot100+10\\cdot100}{5+20+10}=\\frac{600}{7}^\\circ\\text{C}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: 60."
+        "note": "sympy: 600/7."
       }
     },
     "unlim-P10-q054": {
@@ -527,18 +527,18 @@
         {
           "stepNumber": 1,
           "title": "Conductances",
-          "bodyLatex": "Relative conductances $a_i/l_i$ are $10$, $10$, $5$."
+          "bodyLatex": "Relative conductances $a_i/l_i$ are $5$, $20$, $10$."
         },
         {
           "stepNumber": 2,
           "title": "Junction temperature",
-          "bodyLatex": "$T_J=\\dfrac{10\\cdot15+10\\cdot85+5\\cdot55}{10+10+5}=51^\\circ\\text{C}$."
+          "bodyLatex": "$T_J=\\dfrac{5\\cdot20+20\\cdot80+10\\cdot60}{5+20+10}=\\frac{460}{7}^\\circ\\text{C}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: 51."
+        "note": "sympy: 460/7."
       }
     },
     "unlim-P10-q056": {
@@ -547,18 +547,18 @@
         {
           "stepNumber": 1,
           "title": "Conductances",
-          "bodyLatex": "Relative conductances $a_i/l_i$ are $10$, $20$, $10$."
+          "bodyLatex": "Relative conductances $a_i/l_i$ are $5$, $20$, $10$."
         },
         {
           "stepNumber": 2,
           "title": "Junction temperature",
-          "bodyLatex": "$T_J=\\dfrac{10\\cdot0+20\\cdot100+10\\cdot100}{10+20+10}=75^\\circ\\text{C}$."
+          "bodyLatex": "$T_J=\\dfrac{5\\cdot25+20\\cdot75+10\\cdot95}{5+20+10}=\\frac{515}{7}^\\circ\\text{C}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: 75."
+        "note": "sympy: 515/7."
       }
     },
     "unlim-P10-q057": {
@@ -717,13 +717,13 @@
         {
           "stepNumber": 1,
           "title": "Ratio",
-          "bodyLatex": "$\\dfrac{P_2}{P_1}=\\left(\\dfrac{1000}{500}\\right)^4=16$."
+          "bodyLatex": "$\\dfrac{P_2}{P_1}=\\left(\\dfrac{400}{300}\\right)^4=\\frac{256}{81}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: 16."
+        "note": "sympy: 256/81."
       }
     },
     "unlim-P10-q068": {

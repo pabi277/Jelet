@@ -1831,7 +1831,7 @@ def _p10_keq_judge(p):
 
 
 _P10_COND_GOLDS = {
-    "The thermal conductivity of a rod depends on": r"\text{the material of the rod}",
+    "Two cylindrical rods are cut from the same copper stock, one three times as long as the other. The thermal conductivity of the longer rod is": r"\text{the same as that of the shorter rod}",
     "In steady conduction the heat current depends on": r"\text{conductivity, area, temperature difference and length}",
     "Doubling the length of a rod, everything else unchanged, makes the steady heat current": r"\text{one-half of its earlier value}",
     "The SI unit of thermal conductivity is": r"\mathrm{W\,m^{-1}K^{-1}}",
@@ -1909,7 +1909,7 @@ _P10_ASSERTIONS = {
     "In series slabs of equal thickness the temperature drops are in the inverse ratio of the conductivities": 1,
     "Doubling the absolute temperature of a black body doubles its radiated power": 0,
     "The thermal conductivity of copper rises when the rod is made longer": 0,
-    "The steady heat current through a rod does not depend on its cross-sectional area": 1,
+    "The steady heat current through a rod does not depend on its cross-sectional area": 0,
     "A good absorber of radiation is a good emitter of radiation": 1,
 }
 _P10_REASONS = {
@@ -1920,7 +1920,7 @@ _P10_REASONS = {
     "The same current flows through both slabs": (1, "In series slabs of equal thickness"),
     "Radiated power varies as the fourth power of absolute temperature": (1, None),
     "Conductivity depends on the material and its temperature, not on the rod's dimensions": (1, None),
-    "The heat current is independent of the rod's geometry": (0, None),
+    "From Fourier's law the heat current is directly proportional to the cross-sectional area": (1, None),
     "Thermal conductivity is a property of the material": (1, None),
 }
 
@@ -7072,7 +7072,7 @@ SPECS = {
     "tx_stefan_ratio": _p10_spec(
         ("The ratio $P_2/P_1$ is",),
         lambda p: (p["T2"] / p["T1"])**4,
-        T1=r"black body at $#\,\text{K}$ radiates", T2=r"raised to $#\,\text{K}$, the rate becomes"),
+        T1=r"black body at $#\,\text{K}$ radiates", T2=r"changed to $#\,\text{K}$, the rate becomes"),
     "tx_newton_time_ratio": _p10_spec(
         ("Newton's law of cooling applies",),
         lambda p: (p["Tb"] - p["Tc"]) / (((p["Ta"] - p["Tb"]) / (p["t1"] * ((p["Ta"] + p["Tb"]) / 2 - p["T0"]))) * ((p["Tb"] + p["Tc"]) / 2 - p["T0"])),

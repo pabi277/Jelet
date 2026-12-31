@@ -195,8 +195,6 @@ def _p10_options(rng, gold, wrong):
         x = sp.nsimplify(x)
         if x <= 0 or x in seen or (gold.is_Rational and not x.is_Rational):
             continue
-        if x.is_Rational and 100 % x.q:   # options print with at most two decimals
-            continue
         seen.append(x)
         (low if x < gold else high).append(x)
     k = rng.choice([0, 1, 1, 2, 2, 3])
@@ -206,6 +204,12 @@ def _p10_options(rng, gold, wrong):
         chosen += rest[:3 - len(chosen)]
     if len(chosen) != 3:
         raise AssertionError("_p10_options: fewer than three distractors")
+    # No key-by-shape leak: at least one distractor must share the key's
+    # integer/non-integer shape (Step-8 delta MINOR).
+    if chosen and not any(c.is_Integer == gold.is_Integer for c in chosen):
+        same_shape = [x for x in seen[1:] if x not in chosen and x.is_Integer == gold.is_Integer]
+        if same_shape:
+            chosen[-1] = same_shape[0]
     return build_options(rng, [gold] + chosen, [0])
 
 
@@ -311,10 +315,10 @@ class P10ConductivityConcept(_P10Table):
     template = "tx_conductivity_concept"; difficulty = "easy"; tags = ["transmission-of-heat", "conduction", "concept"]
     NAMES = "ask gold o1 o2 o3 why"
     POOL = [
-        ("The thermal conductivity of a rod depends on",
-         r"\text{the material of the rod}", r"\text{the length of the rod}", r"\text{the mass of the rod}",
-         r"\text{the area of its cross-section}",
-         "Conductivity is a property of the material (with a weak temperature dependence); a rod's size changes the heat current, not the conductivity."),
+        ("Two cylindrical rods are cut from the same copper stock, one three times as long as the other. The thermal conductivity of the longer rod is",
+         r"\text{the same as that of the shorter rod}", r"\text{one-third of that of the shorter rod}", r"\text{three times that of the shorter rod}",
+         r"\text{nine times that of the shorter rod}",
+         "Conductivity is a property of the material (at a given temperature); cutting the rod longer changes the heat current through it, not the conductivity itself."),
         ("In steady conduction the heat current depends on",
          r"\text{conductivity, area, temperature difference and length}", r"\text{conductivity and temperature difference only}",
          r"\text{area and length only}", r"\text{length and temperature difference only}",
@@ -443,7 +447,7 @@ class P10StefanRatio(_P10Table):
     POOL = [(300, 600), (600, 300), (500, 1000), (1000, 500), (400, 800), (800, 400),
             (450, 900), (900, 450), (300, 450), (450, 300), (400, 300), (300, 400), (600, 1200), (1200, 600)]
     STEM = (r"A black body at $<T1>\,\text{K}$ radiates energy at some rate $P_1$ (surroundings at $0\,\text{K}$). "
-            r"When its temperature is raised to $<T2>\,\text{K}$, the rate becomes $P_2$. The ratio $P_2/P_1$ is")
+            r"When its temperature is changed to $<T2>\,\text{K}$, the rate becomes $P_2$. The ratio $P_2/P_1$ is")
     CONCEPT = r"Stefan–Boltzmann: $P=\sigma AT^4$, so $P_2/P_1=(T_2/T_1)^4$."
     STEPS = [("Ratio", r"$\dfrac{P_2}{P_1}=\left(\dfrac{<T2>}{<T1>}\right)^4=<ans>$.")]
 
@@ -468,7 +472,7 @@ class P10NewtonTimeRatio(_P10Table):
     STEM = (r"A hot liquid cools in a room at $<T0>^\circ\text{C}$. It takes $<t1>\,\text{min}$ to cool from "
             r"$<Ta>^\circ\text{C}$ to $<Tb>^\circ\text{C}$. The time it then takes to cool down to "
             r"$<Tc>^\circ\text{C}$ is (in min); in this temperature range Newton's law of cooling applies "
-            r"($\dfrac{\mathrm{d}T}{\mathrm{d}t}=-b(T-T_0)$)")
+            r"($\dfrac{\mathrm{d}T}{\mathrm{d}t}=-b(T-T_0)$), with the rate in each interval reckoned at its mean excess temperature")
     CONCEPT = r"Rate is proportional to excess over ambient; using the mean excess in each interval, equal drops take times inversely proportional to their mean excesses."
     STEPS = [("First interval", r"Mean excess $=\dfrac{<Ta>+<Tb>}{2}-<T0>=<m1>$, so $b=\dfrac{<Ta>-<Tb>}{<t1>\cdot<m1>}$."),
              ("Second interval", r"Mean excess $=\dfrac{<Tb>+<Tc>}{2}-<T0>=<m2>$; time $=\dfrac{<Tb>-<Tc>}{b\cdot<m2>}=<ans>\,\text{min}$.")]
@@ -687,7 +691,7 @@ class P10NewtonRate(_P10Table):
     STEM = (r"A body cools in surroundings at $<T0>^\circ\text{C}$ obeying Newton's law "
             r"$\dfrac{\mathrm{d}T}{\mathrm{d}t}=-b(T-T_0)$. It cools from $<Ta>^\circ\text{C}$ to "
             r"$<Tb>^\circ\text{C}$ in $<t1>\,\text{min}$. Its instantaneous rate of cooling when it is at "
-            r"$<Tstar>^\circ\text{C}$ is (in $^\circ\text{C}$/min)")
+            r"$<Tstar>^\circ\text{C}$ is (in $^\circ\text{C}$/min); rates are reckoned at the mean excess temperature of each interval, so $b$ is fitted from the first interval's mean excess")
     CONCEPT = r"Fit $b$ from the first interval with the mean excess temperature, then rates are $b$ times the present excess."
     STEPS = [("Fit b", r"Mean excess in interval 1 is $\dfrac{<Ta>+<Tb>}{2}-<T0>=<m1>$; the average rate is $\dfrac{<Ta>-<Tb>}{<t1>}$, so $b=<bval>\,\text{min}^{-1}$."),
              ("Rate now", r"At $<Tstar>^\circ\text{C}$ the excess is $<exc>$, giving rate $<bval>\cdot<exc>=<ans>^\circ\text{C/min}$.")]
@@ -748,7 +752,7 @@ class P10KirchhoffConcept(_P10Table):
     NAMES = "ask gold o1 o2 o3 why"
     POOL = [
         ("A perfect black body has emissivity exactly",
-         "1", "0", "2", "0.5",
+         "1", "0.9", "0.1", "0.5",
          "A perfect black body absorbs and emits with emissivity one, the maximum possible."),
         ("Kirchhoff's law says that a surface which absorbs radiation strongly at a wavelength also",
          r"\text{emits strongly at that wavelength}", r"\text{emits weakly at that wavelength}",
@@ -908,8 +912,8 @@ class P10AssertionReason(_P10Table):
          "Conductivity depends on the material and its temperature, not on the rod's dimensions", "FT",
          "Length changes the current, never the conductivity itself."),
         ("The steady heat current through a rod does not depend on its cross-sectional area",
-         "The heat current is independent of the rod's geometry", "TF",
-         "Fourier's law gives $H\\propto A$; geometry matters, so the reason is false."),
+         "From Fourier's law the heat current is directly proportional to the cross-sectional area", "FT",
+         "Fourier's law gives $H\\propto A$ for fixed $k$, $\\Delta T$ and $L$, so the assertion is false and the reason is true."),
         ("A good absorber of radiation is a good emitter of radiation",
          "Thermal conductivity is a property of the material", "N",
          "Both statements are true, but they belong to different laws."),

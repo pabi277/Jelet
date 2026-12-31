@@ -6065,7 +6065,8 @@ Kickoff mail ID `1a2cbfe2cc2673d8`.
 standard) + 14 Tier-2 canonical gap-fill = **24 new templates**; 28
 templates × 4 = **112 questions** (16 retained legacy + 96 new).
 Unlimited total 4,092 → **4,164**; calibration capacity 23,013 →
-**23,889**.
+**23,948** (23,889 at the first build; +59 after the Step-8 reachability
+fix made previously unreachable pool rows countable).
 
 **Tier-1 JELET-verified (in-repo PYQs):** `tx_var_k_current`
 (jelet-2022-q053, K = β + γT steady current), `tx_series_unequal`
@@ -6125,3 +6126,54 @@ Status: build complete at `51fb97a`; **pending Step-8 independent
 review** (prompt issued in chat). Tracker stays not-DONE until APPROVE +
 Step 9.
 Build milestone mail ID `1a2cc77d056ab30d`.
+
+---
+
+## Step-8 review round 1 (2026-12-31) — CHANGES REQUIRED → remediation
+
+Independent reviewer verdict on `dca745e` (code `51fb97a`): **CHANGES
+REQUIRED** (3 MAJOR, 4 MINOR, 1 informational). All reviewer gate runs
+reproduced green; legacy SHA pins matched; all 112 shipped keys hand
+re-derived correct. Findings and fixes:
+
+- **MAJOR 1 — originality:** `tx_conductivity_concept` row 1 was a verbatim
+  reinstatement of jelet-2024-q051 (similarity 1.00). Reworded wholesale:
+  new stem (two rods from one copper stock, one 3× longer) and four new
+  options; verifier gold table updated; regression test pins the old ask's
+  absence from the pool.
+- **MAJOR 2 — option-builder seed failures:** `_p10_options` discarded
+  distractors whose denominator does not divide 100 while some keys carry
+  such denominators, so 4 templates threw on 15–38 % of seeds and whole pool
+  rows were unreachable (the old stress test's ok≥12-of-200 tolerance hid
+  it). Fixed: filter dropped (rationals render as `\frac`, render gate
+  clean), distractors are denominator-unrestricted; stress test now
+  requires **200/200** seeds per template plus a per-row reachability sweep
+  (`test_every_pool_row_is_reachable`). Verified 0/200 failures and 0
+  unreachable rows on all 24 templates before rebuild. Bank redraws at base
+  seeds (bumped-seed draws replaced); legacy draws unaffected.
+- **MAJOR 3 — wrong physics, dormant assertion row:** the cross-sectional
+  area row was keyed true (TF) in both generator and verifier gold, though
+  H ∝ A. Reason rewritten to the true proportionality statement, code FT;
+  `_P10_ASSERTIONS`/`_P10_REASONS` corrected to match.
+- **MINOR — key-by-shape leak:** `_p10_options` now guarantees a distractor
+  sharing the key's integer/fractional shape; `test_no_key_by_shape_leak`
+  pins it over the shipped bank.
+- **MINOR — direction wording:** `tx_stefan_ratio` stem "raised to" →
+  "changed to" (SPEC anchor + formula lead updated).
+- **MINOR — impossible options:** kirchhoff emissivity row distractors
+  `2`/`0` replaced with `0.9`/`0.1`.
+- **MINOR — bookkeeping:** manifest trailing newline restored (builder
+  writes none; baseline had one). Tracker row intentionally stays
+  NOT STARTED until Step-8 APPROVE + Step 9, per workflow.
+- **Informational — mean-excess convention:** `tx_newton_time_ratio` and
+  `tx_newton_rate` stems now name the mean-excess reckoning explicitly.
+
+**Gates on the remediation tree:** P10 regression 19/19 (incl. 200/200-seed
+stress + reachability sweep) · verify_bank --all 42 / 4,164 / 0 ·
+render_check 42 / 4,164 / 0 · calibration regenerated (capacity 23,948;
+--check first reported the report stale after the reachability fix, then
+regen EXIT 0) · node phase17+phase18 42/42 EXIT 0 (incl. calibration
+--check sync).
+
+Status: remediation complete, **pending delta re-review**. Tracker stays
+not-DONE until APPROVE + Step 9.

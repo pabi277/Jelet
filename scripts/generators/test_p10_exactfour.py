@@ -120,7 +120,7 @@ FORMULAS = {
     "tx_rod_ratio": lambda v, s: v("radii $")**2 * v("and radii", True)
         / (v(". In the steady state", True)**2 * v("lengths $")),
     "tx_wien_peak": lambda v, s: _wien(s),
-    "tx_stefan_ratio": lambda v, s: (v("raised to $") / v("black body at $"))**4,
+    "tx_stefan_ratio": lambda v, s: (v("changed to $") / v("black body at $"))**4,
     "tx_newton_time_ratio": lambda v, s: (v(". The time it then takes", True) - v("cool down to $"))
         / (((v("cool from $") - v(". The time it then takes", True))
             / (v("It takes $") * ((v("cool from $") + v(". The time it then takes", True)) / 2 - v("room at $"))))
@@ -345,15 +345,17 @@ class P10ExactFourRegression(unittest.TestCase):
                 self.assertNotIn(bad, stem, f"{q['id']}: signs {bad}")
 
     def test_multiseed_stress(self):
+        """200/200 seeds must generate and SPEC-derive for every new template
+        (Step-8 MAJOR 2: the old ok>=12-of-200 tolerance hid templates that
+        threw on 15-38% of seeds)."""
         for cls, tpl in unit_classes("P10")[4:]:
-            spec = SPECS[tpl]
-            ok, stems = 0, set()
-            for seed in range(94000, 94200):
+            failures, stems = [], set()
+            for seed in range(97000, 97200):
                 try:
                     q = cls().generate(SeededRNG(seed))
-                except AssertionError:
+                except AssertionError as e:
+                    failures.append((seed, str(e)))
                     continue
-                ok += 1
                 stems.add(q["stem"])
                 self.assertEqual(len(q["options"]), 4, f"{tpl} seed={seed}: {len(q['options'])} options")
                 self.assertEqual(len(q["correct_letters"]), 1, f"{tpl} seed={seed}: key count")
@@ -371,10 +373,46 @@ class P10ExactFourRegression(unittest.TestCase):
                     self.assertNotIn("\t", text, f"{tpl} seed={seed}")
                     for bad in ("+ -", "- -", "+-", "--", "\\\\"):
                         self.assertNotIn(bad, text, f"{tpl} seed={seed}: {text}")
-                if ok >= 12:
-                    break
-            self.assertGreaterEqual(ok, 12, tpl)
+            self.assertEqual(failures, [], f"{tpl}: {len(failures)}/200 seeds failed, first: {failures[:3]}")
             self.assertGreaterEqual(len(stems), 4, tpl)
+
+    def test_every_pool_row_is_reachable(self):
+        """Every pool row of every table-driven new template must generate a
+        SPEC-derivable item for some shuffle seed (Step-8 MAJOR 2: whole rows
+        were unreachable under the <=2-decimals option filter)."""
+        import generators.units.P10 as P10
+        for cls, tpl in unit_classes("P10")[4:]:
+            pool = getattr(cls, "POOL", ()) or ()
+            if not pool:
+                continue
+            for row in pool:
+                gen = cls()
+                gen.POOL = [row]
+                ok = False
+                for seed in range(60):
+                    try:
+                        q = gen.generate(SeededRNG(seed))
+                    except AssertionError:
+                        continue
+                    self.assertEqual(_derive(dict(q, stemLatex=q["stem"]), tpl),
+                                     q["correct_letters"], f"{tpl} row={row} seed={seed}")
+                    ok = True
+                    break
+                self.assertTrue(ok, f"{tpl}: unreachable pool row {row}")
+
+    def test_no_key_by_shape_leak(self):
+        """The keyed option must not be the only integer (or only fraction)
+        among the options (Step-8 delta MINOR: q073's fraction key between
+        three integers)."""
+        for q in self.bank["questions"][16:]:
+            tpl = _tpl_of(q)
+            if tpl in TEXT_TEMPLATES:
+                continue
+            vals = [_parse_value(o["latex"]) for o in q["options"]]
+            keys = [v for v, o in zip(vals, q["options"]) if o["id"] in q["key"]["correct"]]
+            self.assertEqual(len(keys), 1, q["id"])
+            same_shape = sum(1 for v in vals if bool(v.is_Integer) == bool(keys[0].is_Integer))
+            self.assertGreaterEqual(same_shape, 2, f"{q['id']} ({tpl}): key shape unique")
 
     def test_solution_text_has_no_placeholder_or_python_leaks(self):
         leak = re.compile(r"(?<![\^_])\{([a-z])\}")
@@ -504,6 +542,7 @@ class P10ExactFourRegression(unittest.TestCase):
         self.assertFalse(any((r[0], r[1], r[2], r[3]) == (1, 2, 1, 2) for r in P10.P10SeriesUnequal.POOL))  # jelet-2024-q049 (l1,l2,k1,k2)
         self.assertNotIn((1, 10, 1, 10, 2, 20, 0, 100, 100), P10.P10JunctionTemp.POOL)                      # jelet-2024-q068
         self.assertNotIn((1, 2, 2, 3), P10.P10RodRatio.POOL)                                                # jelet-2025-q063
+        self.assertFalse(any(r[0] == "The thermal conductivity of a rod depends on" for r in P10.P10ConductivityConcept.POOL))  # jelet-2024-q051 verbatim stem
         # study-pack worked-example values excluded
         self.assertNotIn((300, 100, 100, 0), P10.P10InterfaceTemp.POOL)                                     # EX01
         self.assertNotIn((30, 80, 70, 60, 5), P10.P10NewtonTimeRatio.POOL)                                     # EX02
