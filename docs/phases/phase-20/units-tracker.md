@@ -52,7 +52,7 @@
 | C07 | CHEM | Water | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
 | M08 | MATH | Partial Differentiation | 4 | 12 | 6 | 18 | 22 | 88 | DONE | Exact-four expansion from base `c65b3ef` (2026-12-08); independent Step 8 Round-3 review returned **APPROVE** on 2026-12-08 (Round-2 blocker remediated in `071e474`) — closed **DONE** |
 | C06 | CHEM | Metallurgy | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
-| P09 | PHYS | Thermal Expansion of Solids | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
+| P09 | PHYS | Thermal Expansion of Solids | 4 | 12 | 12 | 24 | 28 | 112 | DONE (exact-four) | Exact-four build at `afa7d5c` (28 templates ×4, legacy first-four byte-identical); Step-8 **CHANGES REQUIRED** (2 MAJOR + 9 MINOR) at `2f4bf1b` remediated `f4db5c8`; delta re-review 1 MAJOR (two-step cooling sign) + 3 MINOR at `7088e19` remediated `7d09490`; second delta re-review **APPROVE** at `559403a` (2026-12-20) — closed DONE (two cosmetic variety MINORs accepted/deferred, see record) |
 | P10 | PHYS | Transmission of Heat | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
 | M01 | MATH | Matrices up to Order 3 | 4 | 25 | 8 | 33 | 37 | 148 | DONE (exact-four) | Combined single-reply independent review APPROVE (2026-12-06); supersedes prior DONE at `059d1dd` |
 | M02 | MATH | Determinants up to Order 3 | 4 | 32 | 5 | 37 | 41 | 164 | DONE (exact-four) | Exact-four normalization at `b620f0d` (merged `639ce9a`); prior independent `APPROVE` at `b249b2c` + C9/C10 `PASS` at `c8ee12a`; closed DONE per explicit owner sign-off (2026-12-06) |
@@ -70,8 +70,8 @@
 | P04 | PHYS | Work, Power & Energy | 4 | 28 | 4 | 32 | 36 | 144 | DONE (exact-four) | 32 new templates (`28` Tier-1 + `4` Tier-2) on `arena/66b577ec-jelet` (base `49c43b0`, unit `e48c6f6`); Round-1 NEEDS DISCUSSION (branch availability, resolved) + Round-2 NEEDS DISCUSSION (reviewer-env interpreter; resolved — reviewer-confirmed full suite 271/271 in Round 3); Round-3 **CHANGES REQUIRED** (1 MAJOR `jelet-2022-q047` unaccounted + 5 MINOR) remediated in `cc3e07c` (`inverse_force_work` authored, bank 140→144, unlimited 3,380); delta re-review **APPROVE** (2026-12-20) — closed **DONE** at Step 9 |
 | P05 | PHYS | Gravitation | 4 | 35 | 0 | 35 | 39 | 156 | DONE (exact-four) | 35 new templates (`35` Tier-1 + `0` Tier-2) on `arena/66b577ec-jelet` (base `49c43b0`, unit `614bdbe`); Round-1 CHANGES REQUIRED (1 MAJOR `g_percent_depth_height` stem math-mode defect + 2 MINOR) remediated in `948b566`; delta re-review **APPROVE** (2026-12-20) — closed **DONE** at Step 9; PR opened at owner request, merge awaits owner decision |
 | P06 | PHYS | Elasticity | 4 | 27 | 0 | 27 | 31 | 124 | DONE (exact-four) | 27 new templates (`27` Tier-1 + `0` Tier-2) on `arena/66b577ec-jelet` (base `49c43b0`, unit `8cd3d97`); Round-1 **CHANGES REQUIRED** (1 BLOCKER `elastic_moduli_relation` wrong physics — ν=(n−2)/(2n) corrected to ν=n/2−1, physical pool n∈(2,3], q049–q052 regenerated, first-principles guard added — remediated in `404f044`; + 1 MINOR tokens file-count variance, corpora presence only); delta re-review **APPROVE** (2026-12-21) — closed **DONE** at Step 9 |
-| P07 | PHYS | Surface Tension | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
-| P08 | PHYS | Fluid Mechanics / Hydrostatics | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
+| P07 | PHYS | Surface Tension | 4 | 37 | 8 | 45 | 49 | 196 | DONE (exact-four) | 45 new templates (`37` Tier-1 + `8` Tier-2) on `arena/774f6077-jelet` (base `26a4ea1`, unit `b4b3576`); Round-1 **CHANGES REQUIRED** at `222d419` (2 MAJOR: two P08-scope templates removed, h·r = constant family added; 8 MINOR), remediated in `3b22ea6`; delta re-review **APPROVE** (2026-12-23; 4 non-blocking minors listed in `record.md`) — closed **DONE** at Step 9 |
+| P08 | PHYS | Fluid Mechanics / Hydrostatics | 4 | 68 | 9 | 77 | 81 | 324 | DONE (exact-four) | 77 new templates (`68` Tier-1 + `9` Tier-2) on `arena/774f6077-jelet` (unit base `8741b8b`, unit `5f6c2a9`); Round-1 **CHANGES REQUIRED** (1 MAJOR `flu_graph_shape` double-true item + 7 MINOR), remediated in `f276ecf` on `arena/66b577ec-jelet`; delta re-review **APPROVE** (2026-12-23; 4 non-blocking minors listed in `record.md`) — closed **DONE** at Step 9 |
 | P11 | PHYS | Thermodynamics | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
 | P13 | PHYS | Refraction of Light | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
 | P14 | PHYS | Lens | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
@@ -92,10 +92,9 @@
 
 ## Summary
 
-- Units: **42** · Current authored totals: **450 templates / 2,612 questions**
-  (`8` DONE units: `M01, M02, M03, M04, M05, M06, M07, M08`; all merged to
-  `main` on explicit owner authorization via PRs #26, #27, #29, #30;
-  `34` units `NOT STARTED`).
+- Units: **42** · Current authored totals: **868 templates / 4,020 questions**
+  (`18` DONE units: `M01–M11`, `P01–P07`; `P08` gates green with Step 8
+  review pending; `23` units `NOT STARTED`).
   Owner amendment (2026-12-06): every type/template — existing and new — emits
   exactly 4 questions when its unit is processed or normalized; the legacy-count
   freeze is superseded.

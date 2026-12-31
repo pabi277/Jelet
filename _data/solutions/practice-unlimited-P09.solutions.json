@@ -61,96 +61,6 @@
         "note": "sympy: dL = alpha*L0*dT = 3/50 cm."
       }
     },
-    "unlim-P09-q005": {
-      "conceptSummary": "Linear expansion: $\\Delta L = \\alpha L_0 \\Delta T$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Apply the formula",
-          "bodyLatex": "$\\Delta L = \\frac{11}{1000000}\\cdot 300 \\cdot 30 = \\frac{99}{1000}\\,\\text{cm}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: dL = alpha*L0*dT = 99/1000 cm."
-      }
-    },
-    "unlim-P09-q006": {
-      "conceptSummary": "Linear expansion: $\\Delta L = \\alpha L_0 \\Delta T$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Apply the formula",
-          "bodyLatex": "$\\Delta L = \\frac{3}{250000}\\cdot 300 \\cdot 50 = \\frac{9}{50}\\,\\text{cm}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: dL = alpha*L0*dT = 9/50 cm."
-      }
-    },
-    "unlim-P09-q007": {
-      "conceptSummary": "Linear expansion: $\\Delta L = \\alpha L_0 \\Delta T$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Apply the formula",
-          "bodyLatex": "$\\Delta L = \\frac{13}{1000000}\\cdot 100 \\cdot 50 = \\frac{13}{200}\\,\\text{cm}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: dL = alpha*L0*dT = 13/200 cm."
-      }
-    },
-    "unlim-P09-q008": {
-      "conceptSummary": "Linear expansion: $\\Delta L = \\alpha L_0 \\Delta T$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Apply the formula",
-          "bodyLatex": "$\\Delta L = \\frac{11}{1000000}\\cdot 200 \\cdot 50 = \\frac{11}{100}\\,\\text{cm}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: dL = alpha*L0*dT = 11/100 cm."
-      }
-    },
-    "unlim-P09-q009": {
-      "conceptSummary": "Linear expansion: $\\Delta L = \\alpha L_0 \\Delta T$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Apply the formula",
-          "bodyLatex": "$\\Delta L = \\frac{13}{1000000}\\cdot 300 \\cdot 30 = \\frac{117}{1000}\\,\\text{cm}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: dL = alpha*L0*dT = 117/1000 cm."
-      }
-    },
-    "unlim-P09-q010": {
-      "conceptSummary": "Linear expansion: $\\Delta L = \\alpha L_0 \\Delta T$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Apply the formula",
-          "bodyLatex": "$\\Delta L = \\frac{13}{1000000}\\cdot 200 \\cdot 30 = \\frac{39}{500}\\,\\text{cm}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: dL = alpha*L0*dT = 39/500 cm."
-      }
-    },
     "unlim-P09-q011": {
       "conceptSummary": "Area expansion coefficient $\\beta \\approx 2\\alpha$, so $\\Delta A = 2\\alpha A_0 \\Delta T$.",
       "steps": [
@@ -211,96 +121,6 @@
         "note": "sympy: dA = 2*alpha*A0*dT = 11/250."
       }
     },
-    "unlim-P09-q015": {
-      "conceptSummary": "Area expansion coefficient $\\beta \\approx 2\\alpha$, so $\\Delta A = 2\\alpha A_0 \\Delta T$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Apply the formula",
-          "bodyLatex": "$\\Delta A = 2\\cdot\\frac{3}{250000}\\cdot200\\cdot50 = \\frac{6}{25}\\,\\text{cm}^2$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: dA = 2*alpha*A0*dT = 6/25."
-      }
-    },
-    "unlim-P09-q016": {
-      "conceptSummary": "Area expansion coefficient $\\beta \\approx 2\\alpha$, so $\\Delta A = 2\\alpha A_0 \\Delta T$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Apply the formula",
-          "bodyLatex": "$\\Delta A = 2\\cdot\\frac{3}{250000}\\cdot200\\cdot20 = \\frac{12}{125}\\,\\text{cm}^2$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: dA = 2*alpha*A0*dT = 12/125."
-      }
-    },
-    "unlim-P09-q017": {
-      "conceptSummary": "Area expansion coefficient $\\beta \\approx 2\\alpha$, so $\\Delta A = 2\\alpha A_0 \\Delta T$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Apply the formula",
-          "bodyLatex": "$\\Delta A = 2\\cdot\\frac{3}{250000}\\cdot100\\cdot40 = \\frac{12}{125}\\,\\text{cm}^2$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: dA = 2*alpha*A0*dT = 12/125."
-      }
-    },
-    "unlim-P09-q018": {
-      "conceptSummary": "Area expansion coefficient $\\beta \\approx 2\\alpha$, so $\\Delta A = 2\\alpha A_0 \\Delta T$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Apply the formula",
-          "bodyLatex": "$\\Delta A = 2\\cdot\\frac{3}{250000}\\cdot100\\cdot20 = \\frac{6}{125}\\,\\text{cm}^2$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: dA = 2*alpha*A0*dT = 6/125."
-      }
-    },
-    "unlim-P09-q019": {
-      "conceptSummary": "Area expansion coefficient $\\beta \\approx 2\\alpha$, so $\\Delta A = 2\\alpha A_0 \\Delta T$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Apply the formula",
-          "bodyLatex": "$\\Delta A = 2\\cdot\\frac{11}{1000000}\\cdot200\\cdot20 = \\frac{11}{125}\\,\\text{cm}^2$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: dA = 2*alpha*A0*dT = 11/125."
-      }
-    },
-    "unlim-P09-q020": {
-      "conceptSummary": "Area expansion coefficient $\\beta \\approx 2\\alpha$, so $\\Delta A = 2\\alpha A_0 \\Delta T$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Apply the formula",
-          "bodyLatex": "$\\Delta A = 2\\cdot\\frac{11}{1000000}\\cdot100\\cdot50 = \\frac{11}{100}\\,\\text{cm}^2$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: dA = 2*alpha*A0*dT = 11/100."
-      }
-    },
     "unlim-P09-q021": {
       "conceptSummary": "Volume expansion coefficient $\\gamma \\approx 3\\alpha$, so $\\Delta V = 3\\alpha V_0 \\Delta T$.",
       "steps": [
@@ -359,96 +179,6 @@
         "method": "sympy",
         "verifiedAt": "2026-11-28",
         "note": "sympy: dV = 3*alpha*V0*dT = 39/500."
-      }
-    },
-    "unlim-P09-q025": {
-      "conceptSummary": "Volume expansion coefficient $\\gamma \\approx 3\\alpha$, so $\\Delta V = 3\\alpha V_0 \\Delta T$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Apply the formula",
-          "bodyLatex": "$\\Delta V = 3\\cdot\\frac{3}{250000}\\cdot100\\cdot40 = \\frac{18}{125}\\,\\text{cm}^3$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: dV = 3*alpha*V0*dT = 18/125."
-      }
-    },
-    "unlim-P09-q026": {
-      "conceptSummary": "Volume expansion coefficient $\\gamma \\approx 3\\alpha$, so $\\Delta V = 3\\alpha V_0 \\Delta T$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Apply the formula",
-          "bodyLatex": "$\\Delta V = 3\\cdot\\frac{11}{1000000}\\cdot200\\cdot40 = \\frac{33}{125}\\,\\text{cm}^3$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: dV = 3*alpha*V0*dT = 33/125."
-      }
-    },
-    "unlim-P09-q027": {
-      "conceptSummary": "Volume expansion coefficient $\\gamma \\approx 3\\alpha$, so $\\Delta V = 3\\alpha V_0 \\Delta T$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Apply the formula",
-          "bodyLatex": "$\\Delta V = 3\\cdot\\frac{3}{250000}\\cdot200\\cdot50 = \\frac{9}{25}\\,\\text{cm}^3$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: dV = 3*alpha*V0*dT = 9/25."
-      }
-    },
-    "unlim-P09-q028": {
-      "conceptSummary": "Volume expansion coefficient $\\gamma \\approx 3\\alpha$, so $\\Delta V = 3\\alpha V_0 \\Delta T$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Apply the formula",
-          "bodyLatex": "$\\Delta V = 3\\cdot\\frac{3}{250000}\\cdot100\\cdot20 = \\frac{9}{125}\\,\\text{cm}^3$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: dV = 3*alpha*V0*dT = 9/125."
-      }
-    },
-    "unlim-P09-q029": {
-      "conceptSummary": "Volume expansion coefficient $\\gamma \\approx 3\\alpha$, so $\\Delta V = 3\\alpha V_0 \\Delta T$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Apply the formula",
-          "bodyLatex": "$\\Delta V = 3\\cdot\\frac{3}{250000}\\cdot200\\cdot20 = \\frac{18}{125}\\,\\text{cm}^3$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: dV = 3*alpha*V0*dT = 18/125."
-      }
-    },
-    "unlim-P09-q030": {
-      "conceptSummary": "Volume expansion coefficient $\\gamma \\approx 3\\alpha$, so $\\Delta V = 3\\alpha V_0 \\Delta T$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Apply the formula",
-          "bodyLatex": "$\\Delta V = 3\\cdot\\frac{11}{1000000}\\cdot100\\cdot40 = \\frac{33}{250}\\,\\text{cm}^3$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: dV = 3*alpha*V0*dT = 33/250."
       }
     },
     "unlim-P09-q031": {
@@ -531,124 +261,1924 @@
         "note": "sympy: frac = alpha*dT/2 = 7/25000."
       }
     },
-    "unlim-P09-q035": {
-      "conceptSummary": "$T \\propto \\sqrt{L}$, so $\\Delta T/T = \\tfrac12 \\Delta L/L = \\tfrac12 \\alpha \\Delta T$.",
+    "unlim-P09-q041": {
+      "conceptSummary": "The air space keeps its volume, so the mercury expands exactly as much as the flask: $V_m\\gamma_m=V(3\\alpha_g)$.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Length change",
-          "bodyLatex": "$\\dfrac{\\Delta L}{L} = \\alpha \\Delta T = \\frac{13}{1000000}\\cdot10$."
+          "title": "Flask expansion",
+          "bodyLatex": "$V\\cdot3\\alpha_g=800\\cdot3\\cdot12\\times10^{-6}=28800\\times10^{-6}\\,\\text{cm}^3$ per kelvin."
         },
         {
           "stepNumber": 2,
-          "title": "Period change",
-          "bodyLatex": "$\\dfrac{\\Delta T_{p}}{T} = \\tfrac{1}{2}\\alpha \\Delta T = \\frac{13}{200000}$."
+          "title": "Volume of mercury",
+          "bodyLatex": "$V_m=\\dfrac{28800}{144}=200\\,\\text{cm}^3$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: frac = alpha*dT/2 = 13/200000."
+        "note": "sympy: 200."
       }
     },
-    "unlim-P09-q036": {
-      "conceptSummary": "$T \\propto \\sqrt{L}$, so $\\Delta T/T = \\tfrac12 \\Delta L/L = \\tfrac12 \\alpha \\Delta T$.",
+    "unlim-P09-q042": {
+      "conceptSummary": "The air space keeps its volume, so the mercury expands exactly as much as the flask: $V_m\\gamma_m=V(3\\alpha_g)$.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Length change",
-          "bodyLatex": "$\\dfrac{\\Delta L}{L} = \\alpha \\Delta T = \\frac{3}{250000}\\cdot20$."
+          "title": "Flask expansion",
+          "bodyLatex": "$V\\cdot3\\alpha_g=1500\\cdot3\\cdot10\\times10^{-6}=45000\\times10^{-6}\\,\\text{cm}^3$ per kelvin."
         },
         {
           "stepNumber": 2,
-          "title": "Period change",
-          "bodyLatex": "$\\dfrac{\\Delta T_{p}}{T} = \\tfrac{1}{2}\\alpha \\Delta T = \\frac{3}{25000}$."
+          "title": "Volume of mercury",
+          "bodyLatex": "$V_m=\\dfrac{45000}{90}=500\\,\\text{cm}^3$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: frac = alpha*dT/2 = 3/25000."
+        "note": "sympy: 500."
       }
     },
-    "unlim-P09-q037": {
-      "conceptSummary": "$T \\propto \\sqrt{L}$, so $\\Delta T/T = \\tfrac12 \\Delta L/L = \\tfrac12 \\alpha \\Delta T$.",
+    "unlim-P09-q043": {
+      "conceptSummary": "The air space keeps its volume, so the mercury expands exactly as much as the flask: $V_m\\gamma_m=V(3\\alpha_g)$.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Length change",
-          "bodyLatex": "$\\dfrac{\\Delta L}{L} = \\alpha \\Delta T = \\frac{3}{250000}\\cdot40$."
+          "title": "Flask expansion",
+          "bodyLatex": "$V\\cdot3\\alpha_g=800\\cdot3\\cdot10\\times10^{-6}=24000\\times10^{-6}\\,\\text{cm}^3$ per kelvin."
         },
         {
           "stepNumber": 2,
-          "title": "Period change",
-          "bodyLatex": "$\\dfrac{\\Delta T_{p}}{T} = \\tfrac{1}{2}\\alpha \\Delta T = \\frac{3}{12500}$."
+          "title": "Volume of mercury",
+          "bodyLatex": "$V_m=\\dfrac{24000}{120}=200\\,\\text{cm}^3$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: frac = alpha*dT/2 = 3/12500."
+        "note": "sympy: 200."
       }
     },
-    "unlim-P09-q038": {
-      "conceptSummary": "$T \\propto \\sqrt{L}$, so $\\Delta T/T = \\tfrac12 \\Delta L/L = \\tfrac12 \\alpha \\Delta T$.",
+    "unlim-P09-q044": {
+      "conceptSummary": "The air space keeps its volume, so the mercury expands exactly as much as the flask: $V_m\\gamma_m=V(3\\alpha_g)$.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Length change",
-          "bodyLatex": "$\\dfrac{\\Delta L}{L} = \\alpha \\Delta T = \\frac{13}{1000000}\\cdot40$."
+          "title": "Flask expansion",
+          "bodyLatex": "$V\\cdot3\\alpha_g=600\\cdot3\\cdot10\\times10^{-6}=18000\\times10^{-6}\\,\\text{cm}^3$ per kelvin."
         },
         {
           "stepNumber": 2,
-          "title": "Period change",
-          "bodyLatex": "$\\dfrac{\\Delta T_{p}}{T} = \\tfrac{1}{2}\\alpha \\Delta T = \\frac{13}{50000}$."
+          "title": "Volume of mercury",
+          "bodyLatex": "$V_m=\\dfrac{18000}{180}=100\\,\\text{cm}^3$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: frac = alpha*dT/2 = 13/50000."
+        "note": "sympy: 100."
       }
     },
-    "unlim-P09-q039": {
-      "conceptSummary": "$T \\propto \\sqrt{L}$, so $\\Delta T/T = \\tfrac12 \\Delta L/L = \\tfrac12 \\alpha \\Delta T$.",
+    "unlim-P09-q045": {
+      "conceptSummary": "Only the expansion beyond the initial gap is prevented: the compressive strain is $\\alpha\\Delta T-\\dfrac{gap}{L_0}$, and the stress is $E$ times this strain.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Length change",
-          "bodyLatex": "$\\dfrac{\\Delta L}{L} = \\alpha \\Delta T = \\frac{13}{1000000}\\cdot20$."
+          "title": "Free expansion",
+          "bodyLatex": "$\\alpha\\Delta T=25\\times10^{-6}\\cdot50=1250\\times10^{-6}$."
         },
         {
           "stepNumber": 2,
-          "title": "Period change",
-          "bodyLatex": "$\\dfrac{\\Delta T_{p}}{T} = \\tfrac{1}{2}\\alpha \\Delta T = \\frac{13}{100000}$."
+          "title": "Gap strain",
+          "bodyLatex": "$\\dfrac{1001-1000}{1000}=1000\\times10^{-6}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Stress",
+          "bodyLatex": "$\\sigma=1\\times10^{11}\\cdot(1250-1000)\\times10^{-6}=25000000\\,\\text{Pa}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: frac = alpha*dT/2 = 13/100000."
+        "note": "sympy: 25000000."
       }
     },
-    "unlim-P09-q040": {
-      "conceptSummary": "$T \\propto \\sqrt{L}$, so $\\Delta T/T = \\tfrac12 \\Delta L/L = \\tfrac12 \\alpha \\Delta T$.",
+    "unlim-P09-q046": {
+      "conceptSummary": "Only the expansion beyond the initial gap is prevented: the compressive strain is $\\alpha\\Delta T-\\dfrac{gap}{L_0}$, and the stress is $E$ times this strain.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Length change",
-          "bodyLatex": "$\\dfrac{\\Delta L}{L} = \\alpha \\Delta T = \\frac{11}{1000000}\\cdot40$."
+          "title": "Free expansion",
+          "bodyLatex": "$\\alpha\\Delta T=24\\times10^{-6}\\cdot50=1200\\times10^{-6}$."
         },
         {
           "stepNumber": 2,
-          "title": "Period change",
-          "bodyLatex": "$\\dfrac{\\Delta T_{p}}{T} = \\tfrac{1}{2}\\alpha \\Delta T = \\frac{11}{50000}$."
+          "title": "Gap strain",
+          "bodyLatex": "$\\dfrac{2001-2000}{2000}=500\\times10^{-6}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Stress",
+          "bodyLatex": "$\\sigma=2\\times10^{11}\\cdot(1200-500)\\times10^{-6}=140000000\\,\\text{Pa}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: frac = alpha*dT/2 = 11/50000."
+        "note": "sympy: 140000000."
+      }
+    },
+    "unlim-P09-q047": {
+      "conceptSummary": "Only the expansion beyond the initial gap is prevented: the compressive strain is $\\alpha\\Delta T-\\dfrac{gap}{L_0}$, and the stress is $E$ times this strain.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Free expansion",
+          "bodyLatex": "$\\alpha\\Delta T=30\\times10^{-6}\\cdot40=1200\\times10^{-6}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Gap strain",
+          "bodyLatex": "$\\dfrac{1001-1000}{1000}=1000\\times10^{-6}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Stress",
+          "bodyLatex": "$\\sigma=2\\times10^{11}\\cdot(1200-1000)\\times10^{-6}=40000000\\,\\text{Pa}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 40000000."
+      }
+    },
+    "unlim-P09-q048": {
+      "conceptSummary": "Only the expansion beyond the initial gap is prevented: the compressive strain is $\\alpha\\Delta T-\\dfrac{gap}{L_0}$, and the stress is $E$ times this strain.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Free expansion",
+          "bodyLatex": "$\\alpha\\Delta T=24\\times10^{-6}\\cdot25=600\\times10^{-6}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Gap strain",
+          "bodyLatex": "$\\dfrac{2001-2000}{2000}=500\\times10^{-6}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Stress",
+          "bodyLatex": "$\\sigma=1\\times10^{11}\\cdot(600-500)\\times10^{-6}=10000000\\,\\text{Pa}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 10000000."
+      }
+    },
+    "unlim-P09-q049": {
+      "conceptSummary": "The vessel grows too, so the liquid only appears to expand by $\\gamma^a=\\gamma-3\\alpha_{\\text{vessel}}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apparent coefficient",
+          "bodyLatex": "$\\gamma^a=240-3\\cdot15=195$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 195."
+      }
+    },
+    "unlim-P09-q050": {
+      "conceptSummary": "The vessel grows too, so the liquid only appears to expand by $\\gamma^a=\\gamma-3\\alpha_{\\text{vessel}}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apparent coefficient",
+          "bodyLatex": "$\\gamma^a=90-3\\cdot6=72$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 72."
+      }
+    },
+    "unlim-P09-q051": {
+      "conceptSummary": "The vessel grows too, so the liquid only appears to expand by $\\gamma^a=\\gamma-3\\alpha_{\\text{vessel}}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apparent coefficient",
+          "bodyLatex": "$\\gamma^a=90-3\\cdot21=27$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 27."
+      }
+    },
+    "unlim-P09-q052": {
+      "conceptSummary": "The vessel grows too, so the liquid only appears to expand by $\\gamma^a=\\gamma-3\\alpha_{\\text{vessel}}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apparent coefficient",
+          "bodyLatex": "$\\gamma^a=210-3\\cdot21=147$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 147."
+      }
+    },
+    "unlim-P09-q053": {
+      "conceptSummary": "The real coefficient is the same in both vessels: $\\gamma=\\gamma^a_X+3\\alpha_X=\\gamma^a_Y+3\\alpha_Y$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Real coefficient",
+          "bodyLatex": "$\\gamma=45+3\\cdot25=120\\times10^{-6}\\,\\text{K}^{-1}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Expansion of Y",
+          "bodyLatex": "$3\\alpha_Y=120-30=90$, so $\\alpha_Y=30$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 30."
+      }
+    },
+    "unlim-P09-q054": {
+      "conceptSummary": "The real coefficient is the same in both vessels: $\\gamma=\\gamma^a_X+3\\alpha_X=\\gamma^a_Y+3\\alpha_Y$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Real coefficient",
+          "bodyLatex": "$\\gamma=45+3\\cdot25=120\\times10^{-6}\\,\\text{K}^{-1}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Expansion of Y",
+          "bodyLatex": "$3\\alpha_Y=120-75=45$, so $\\alpha_Y=15$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 15."
+      }
+    },
+    "unlim-P09-q055": {
+      "conceptSummary": "The real coefficient is the same in both vessels: $\\gamma=\\gamma^a_X+3\\alpha_X=\\gamma^a_Y+3\\alpha_Y$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Real coefficient",
+          "bodyLatex": "$\\gamma=96+3\\cdot18=150\\times10^{-6}\\,\\text{K}^{-1}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Expansion of Y",
+          "bodyLatex": "$3\\alpha_Y=150-132=18$, so $\\alpha_Y=6$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 6."
+      }
+    },
+    "unlim-P09-q056": {
+      "conceptSummary": "The real coefficient is the same in both vessels: $\\gamma=\\gamma^a_X+3\\alpha_X=\\gamma^a_Y+3\\alpha_Y$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Real coefficient",
+          "bodyLatex": "$\\gamma=183+3\\cdot9=210\\times10^{-6}\\,\\text{K}^{-1}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Expansion of Y",
+          "bodyLatex": "$3\\alpha_Y=210-165=45$, so $\\alpha_Y=15$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 15."
+      }
+    },
+    "unlim-P09-q057": {
+      "conceptSummary": "Only the apparent expansion spills out: $\\Delta V=V\\gamma^a\\Delta T$ with $\\gamma^a=\\gamma-3\\alpha_{\\text{vessel}}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apparent coefficient",
+          "bodyLatex": "$\\gamma^a=(180-3\\cdot25)\\times10^{-6}=105\\times10^{-6}\\,\\text{K}^{-1}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Overflow",
+          "bodyLatex": "$\\Delta V=1000\\cdot105\\times10^{-6}\\cdot10=\\frac{21}{20}\\,\\text{cm}^3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 21/20."
+      }
+    },
+    "unlim-P09-q058": {
+      "conceptSummary": "Only the apparent expansion spills out: $\\Delta V=V\\gamma^a\\Delta T$ with $\\gamma^a=\\gamma-3\\alpha_{\\text{vessel}}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apparent coefficient",
+          "bodyLatex": "$\\gamma^a=(180-3\\cdot18)\\times10^{-6}=126\\times10^{-6}\\,\\text{K}^{-1}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Overflow",
+          "bodyLatex": "$\\Delta V=2000\\cdot126\\times10^{-6}\\cdot40=\\frac{252}{25}\\,\\text{cm}^3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 252/25."
+      }
+    },
+    "unlim-P09-q059": {
+      "conceptSummary": "Only the apparent expansion spills out: $\\Delta V=V\\gamma^a\\Delta T$ with $\\gamma^a=\\gamma-3\\alpha_{\\text{vessel}}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apparent coefficient",
+          "bodyLatex": "$\\gamma^a=(210-3\\cdot9)\\times10^{-6}=183\\times10^{-6}\\,\\text{K}^{-1}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Overflow",
+          "bodyLatex": "$\\Delta V=1000\\cdot183\\times10^{-6}\\cdot50=\\frac{183}{20}\\,\\text{cm}^3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 183/20."
+      }
+    },
+    "unlim-P09-q060": {
+      "conceptSummary": "Only the apparent expansion spills out: $\\Delta V=V\\gamma^a\\Delta T$ with $\\gamma^a=\\gamma-3\\alpha_{\\text{vessel}}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apparent coefficient",
+          "bodyLatex": "$\\gamma^a=(150-3\\cdot18)\\times10^{-6}=96\\times10^{-6}\\,\\text{K}^{-1}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Overflow",
+          "bodyLatex": "$\\Delta V=2000\\cdot96\\times10^{-6}\\cdot10=\\frac{48}{25}\\,\\text{cm}^3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 48/25."
+      }
+    },
+    "unlim-P09-q061": {
+      "conceptSummary": "Each part expands by its own $\\alpha L\\Delta T$; the total increase is the sum of the two increases.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Temperature rise",
+          "bodyLatex": "$\\Delta T=80-30=50\\,\\text{K}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Total increase",
+          "bodyLatex": "$\\Delta L=(100\\cdot24+100\\cdot12)\\times10^{-6}\\cdot50=\\frac{9}{50}\\,\\text{cm}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Final length",
+          "bodyLatex": "$100+100+\\frac{9}{50}=\\frac{10009}{50}\\,\\text{cm}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 10009/50."
+      }
+    },
+    "unlim-P09-q062": {
+      "conceptSummary": "Each part expands by its own $\\alpha L\\Delta T$; the total increase is the sum of the two increases.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Temperature rise",
+          "bodyLatex": "$\\Delta T=77-27=50\\,\\text{K}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Total increase",
+          "bodyLatex": "$\\Delta L=(80\\cdot24+40\\cdot12)\\times10^{-6}\\cdot50=\\frac{3}{25}\\,\\text{cm}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Final length",
+          "bodyLatex": "$80+40+\\frac{3}{25}=\\frac{3003}{25}\\,\\text{cm}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 3003/25."
+      }
+    },
+    "unlim-P09-q063": {
+      "conceptSummary": "Each part expands by its own $\\alpha L\\Delta T$; the total increase is the sum of the two increases.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Temperature rise",
+          "bodyLatex": "$\\Delta T=67-27=40\\,\\text{K}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Total increase",
+          "bodyLatex": "$\\Delta L=(100\\cdot24+50\\cdot12)\\times10^{-6}\\cdot40=\\frac{3}{25}\\,\\text{cm}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Final length",
+          "bodyLatex": "$100+50+\\frac{3}{25}=\\frac{3753}{25}\\,\\text{cm}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 3753/25."
+      }
+    },
+    "unlim-P09-q064": {
+      "conceptSummary": "Each part expands by its own $\\alpha L\\Delta T$; the total increase is the sum of the two increases.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Temperature rise",
+          "bodyLatex": "$\\Delta T=87-27=60\\,\\text{K}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Total increase",
+          "bodyLatex": "$\\Delta L=(100\\cdot24+50\\cdot12)\\times10^{-6}\\cdot60=\\frac{9}{50}\\,\\text{cm}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Final length",
+          "bodyLatex": "$100+50+\\frac{9}{50}=\\frac{7509}{50}\\,\\text{cm}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 7509/50."
+      }
+    },
+    "unlim-P09-q065": {
+      "conceptSummary": "A hole expands exactly like the material around it: $\\Delta D=D\\alpha\\Delta T$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Temperature rise",
+          "bodyLatex": "$\\Delta T=177-27=150\\,\\text{K}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Increase",
+          "bodyLatex": "$\\Delta D=10\\cdot16\\times10^{-6}\\cdot150=24\\times10^{-3}\\,\\text{cm}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 24."
+      }
+    },
+    "unlim-P09-q066": {
+      "conceptSummary": "A hole expands exactly like the material around it: $\\Delta D=D\\alpha\\Delta T$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Temperature rise",
+          "bodyLatex": "$\\Delta T=227-27=200\\,\\text{K}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Increase",
+          "bodyLatex": "$\\Delta D=10\\cdot16\\times10^{-6}\\cdot200=32\\times10^{-3}\\,\\text{cm}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 32."
+      }
+    },
+    "unlim-P09-q067": {
+      "conceptSummary": "A hole expands exactly like the material around it: $\\Delta D=D\\alpha\\Delta T$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Temperature rise",
+          "bodyLatex": "$\\Delta T=180-30=150\\,\\text{K}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Increase",
+          "bodyLatex": "$\\Delta D=5\\cdot24\\times10^{-6}\\cdot150=18\\times10^{-3}\\,\\text{cm}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 18."
+      }
+    },
+    "unlim-P09-q068": {
+      "conceptSummary": "A hole expands exactly like the material around it: $\\Delta D=D\\alpha\\Delta T$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Temperature rise",
+          "bodyLatex": "$\\Delta T=127-27=100\\,\\text{K}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Increase",
+          "bodyLatex": "$\\Delta D=10\\cdot18\\times10^{-6}\\cdot100=18\\times10^{-3}\\,\\text{cm}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 18."
+      }
+    },
+    "unlim-P09-q069": {
+      "conceptSummary": "From $6l^2$ get the side $l$; then $\\Delta V=3\\alpha V\\Delta T$ with $V=l^3$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Side and volume",
+          "bodyLatex": "$6l^2=24$ gives $l=2\\,\\text{m}$ and $V=8\\,\\text{m}^3$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Volume increase",
+          "bodyLatex": "$\\Delta V=3\\cdot24\\times10^{-6}\\cdot30\\cdot8=\\frac{54}{3125}\\,\\text{m}^3=17280\\,\\text{cm}^3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 17280."
+      }
+    },
+    "unlim-P09-q070": {
+      "conceptSummary": "From $6l^2$ get the side $l$; then $\\Delta V=3\\alpha V\\Delta T$ with $V=l^3$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Side and volume",
+          "bodyLatex": "$6l^2=24$ gives $l=2\\,\\text{m}$ and $V=8\\,\\text{m}^3$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Volume increase",
+          "bodyLatex": "$\\Delta V=3\\cdot26\\times10^{-6}\\cdot20\\cdot8=\\frac{39}{3125}\\,\\text{m}^3=12480\\,\\text{cm}^3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 12480."
+      }
+    },
+    "unlim-P09-q071": {
+      "conceptSummary": "From $6l^2$ get the side $l$; then $\\Delta V=3\\alpha V\\Delta T$ with $V=l^3$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Side and volume",
+          "bodyLatex": "$6l^2=54$ gives $l=3\\,\\text{m}$ and $V=27\\,\\text{m}^3$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Volume increase",
+          "bodyLatex": "$\\Delta V=3\\cdot23\\times10^{-6}\\cdot20\\cdot27=\\frac{1863}{50000}\\,\\text{m}^3=37260\\,\\text{cm}^3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 37260."
+      }
+    },
+    "unlim-P09-q072": {
+      "conceptSummary": "From $6l^2$ get the side $l$; then $\\Delta V=3\\alpha V\\Delta T$ with $V=l^3$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Side and volume",
+          "bodyLatex": "$6l^2=24$ gives $l=2\\,\\text{m}$ and $V=8\\,\\text{m}^3$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Volume increase",
+          "bodyLatex": "$\\Delta V=3\\cdot23\\times10^{-6}\\cdot20\\cdot8=\\frac{69}{6250}\\,\\text{m}^3=11040\\,\\text{cm}^3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 11040."
+      }
+    },
+    "unlim-P09-q073": {
+      "conceptSummary": "The inner diameter (a hole) must grow by the difference of the diameters: $\\Delta D=D\\alpha\\Delta T$ gives the heating needed; then add the starting temperature.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Diameter increase needed",
+          "bodyLatex": "$\\Delta D=5.01-5.000=10\\times10^{-3}\\,\\text{cm}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Temperature rise",
+          "bodyLatex": "$\\Delta T=\\dfrac{10\\times10^{-3}}{5.000\\cdot20\\times10^{-6}}=100\\,\\text{K}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Heating temperature",
+          "bodyLatex": "$T=20+100=120^\\circ\\text{C}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 120."
+      }
+    },
+    "unlim-P09-q074": {
+      "conceptSummary": "The inner diameter (a hole) must grow by the difference of the diameters: $\\Delta D=D\\alpha\\Delta T$ gives the heating needed; then add the starting temperature.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Diameter increase needed",
+          "bodyLatex": "$\\Delta D=4.012-4.000=12\\times10^{-3}\\,\\text{cm}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Temperature rise",
+          "bodyLatex": "$\\Delta T=\\dfrac{12\\times10^{-3}}{4.000\\cdot12\\times10^{-6}}=250\\,\\text{K}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Heating temperature",
+          "bodyLatex": "$T=27+250=277^\\circ\\text{C}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 277."
+      }
+    },
+    "unlim-P09-q075": {
+      "conceptSummary": "The inner diameter (a hole) must grow by the difference of the diameters: $\\Delta D=D\\alpha\\Delta T$ gives the heating needed; then add the starting temperature.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Diameter increase needed",
+          "bodyLatex": "$\\Delta D=6.265-6.250=15\\times10^{-3}\\,\\text{cm}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Temperature rise",
+          "bodyLatex": "$\\Delta T=\\dfrac{15\\times10^{-3}}{6.250\\cdot12\\times10^{-6}}=200\\,\\text{K}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Heating temperature",
+          "bodyLatex": "$T=25+200=225^\\circ\\text{C}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 225."
+      }
+    },
+    "unlim-P09-q076": {
+      "conceptSummary": "The inner diameter (a hole) must grow by the difference of the diameters: $\\Delta D=D\\alpha\\Delta T$ gives the heating needed; then add the starting temperature.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Diameter increase needed",
+          "bodyLatex": "$\\Delta D=6.275-6.250=25\\times10^{-3}\\,\\text{cm}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Temperature rise",
+          "bodyLatex": "$\\Delta T=\\dfrac{25\\times10^{-3}}{6.250\\cdot20\\times10^{-6}}=200\\,\\text{K}$."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Heating temperature",
+          "bodyLatex": "$T=30+200=230^\\circ\\text{C}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 230."
+      }
+    },
+    "unlim-P09-q077": {
+      "conceptSummary": "The supplied heat first raises the temperature, $\\Delta T=\\dfrac{Q}{mC}$; the area then grows by $\\Delta A=2\\alpha A\\Delta T$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Temperature rise",
+          "bodyLatex": "$\\Delta T=\\dfrac{3600}{0.1\\cdot900}=40\\,\\text{K}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Area increase",
+          "bodyLatex": "$\\Delta A=2\\cdot25\\times10^{-6}\\cdot9\\cdot10\\cdot40=\\frac{9}{50}\\,\\text{cm}^2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 9/50."
+      }
+    },
+    "unlim-P09-q078": {
+      "conceptSummary": "The supplied heat first raises the temperature, $\\Delta T=\\dfrac{Q}{mC}$; the area then grows by $\\Delta A=2\\alpha A\\Delta T$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Temperature rise",
+          "bodyLatex": "$\\Delta T=\\dfrac{2520}{0.1\\cdot840}=30\\,\\text{K}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Area increase",
+          "bodyLatex": "$\\Delta A=2\\cdot25\\times10^{-6}\\cdot8\\cdot5\\cdot30=\\frac{3}{50}\\,\\text{cm}^2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 3/50."
+      }
+    },
+    "unlim-P09-q079": {
+      "conceptSummary": "The supplied heat first raises the temperature, $\\Delta T=\\dfrac{Q}{mC}$; the area then grows by $\\Delta A=2\\alpha A\\Delta T$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Temperature rise",
+          "bodyLatex": "$\\Delta T=\\dfrac{420}{0.05\\cdot840}=10\\,\\text{K}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Area increase",
+          "bodyLatex": "$\\Delta A=2\\cdot25\\times10^{-6}\\cdot10\\cdot10\\cdot10=\\frac{1}{20}\\,\\text{cm}^2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 1/20."
+      }
+    },
+    "unlim-P09-q080": {
+      "conceptSummary": "The supplied heat first raises the temperature, $\\Delta T=\\dfrac{Q}{mC}$; the area then grows by $\\Delta A=2\\alpha A\\Delta T$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Temperature rise",
+          "bodyLatex": "$\\Delta T=\\dfrac{562.5}{0.05\\cdot450}=25\\,\\text{K}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Area increase",
+          "bodyLatex": "$\\Delta A=2\\cdot24\\times10^{-6}\\cdot15\\cdot5\\cdot25=\\frac{9}{100}\\,\\text{cm}^2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 9/100."
+      }
+    },
+    "unlim-P09-q081": {
+      "conceptSummary": "$L=L_0(1+\\alpha\\Delta T)$ with the signed change $\\Delta T$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Temperature change",
+          "bodyLatex": "$\\Delta T=90-40=50\\,\\text{K}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Final length",
+          "bodyLatex": "$L=250(1+12\\times10^{-6}\\cdot(50))=\\frac{5003}{20}\\,\\text{cm}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 5003/20."
+      }
+    },
+    "unlim-P09-q082": {
+      "conceptSummary": "$L=L_0(1+\\alpha\\Delta T)$ with the signed change $\\Delta T$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Temperature change",
+          "bodyLatex": "$\\Delta T=90-40=50\\,\\text{K}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Final length",
+          "bodyLatex": "$L=200(1+24\\times10^{-6}\\cdot(50))=\\frac{5006}{25}\\,\\text{cm}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 5006/25."
+      }
+    },
+    "unlim-P09-q083": {
+      "conceptSummary": "$L=L_0(1+\\alpha\\Delta T)$ with the signed change $\\Delta T$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Temperature change",
+          "bodyLatex": "$\\Delta T=80-40=40\\,\\text{K}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Final length",
+          "bodyLatex": "$L=250(1+17\\times10^{-6}\\cdot(40))=\\frac{25017}{100}\\,\\text{cm}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 25017/100."
+      }
+    },
+    "unlim-P09-q084": {
+      "conceptSummary": "$L=L_0(1+\\alpha\\Delta T)$ with the signed change $\\Delta T$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Temperature change",
+          "bodyLatex": "$\\Delta T=10-30=-20\\,\\text{K}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Final length",
+          "bodyLatex": "$L=250(1+12\\times10^{-6}\\cdot(-20))=\\frac{12497}{50}\\,\\text{cm}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 12497/50."
+      }
+    },
+    "unlim-P09-q085": {
+      "conceptSummary": "$T\\propto\\sqrt{L}$ gives $\\dfrac{\\Delta T}{T}=\\tfrac12\\alpha\\Delta T$; in one day of $86400$ s the drift is $86400\\cdot\\tfrac12\\alpha\\Delta T$ seconds.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Fractional change",
+          "bodyLatex": "$\\tfrac12\\alpha\\Delta T=\\tfrac12\\cdot24\\times10^{-6}\\cdot25=\\frac{3}{10000}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Seconds per day",
+          "bodyLatex": "$86400\\cdot\\frac{3}{10000}=\\frac{648}{25}\\,\\text{s per day}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 648/25."
+      }
+    },
+    "unlim-P09-q086": {
+      "conceptSummary": "$T\\propto\\sqrt{L}$ gives $\\dfrac{\\Delta T}{T}=\\tfrac12\\alpha\\Delta T$; in one day of $86400$ s the drift is $86400\\cdot\\tfrac12\\alpha\\Delta T$ seconds.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Fractional change",
+          "bodyLatex": "$\\tfrac12\\alpha\\Delta T=\\tfrac12\\cdot25\\times10^{-6}\\cdot40=\\frac{1}{2000}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Seconds per day",
+          "bodyLatex": "$86400\\cdot\\frac{1}{2000}=\\frac{216}{5}\\,\\text{s per day}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 216/5."
+      }
+    },
+    "unlim-P09-q087": {
+      "conceptSummary": "$T\\propto\\sqrt{L}$ gives $\\dfrac{\\Delta T}{T}=\\tfrac12\\alpha\\Delta T$; in one day of $86400$ s the drift is $86400\\cdot\\tfrac12\\alpha\\Delta T$ seconds.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Fractional change",
+          "bodyLatex": "$\\tfrac12\\alpha\\Delta T=\\tfrac12\\cdot25\\times10^{-6}\\cdot60=\\frac{3}{4000}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Seconds per day",
+          "bodyLatex": "$86400\\cdot\\frac{3}{4000}=\\frac{324}{5}\\,\\text{s per day}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 324/5."
+      }
+    },
+    "unlim-P09-q088": {
+      "conceptSummary": "$T\\propto\\sqrt{L}$ gives $\\dfrac{\\Delta T}{T}=\\tfrac12\\alpha\\Delta T$; in one day of $86400$ s the drift is $86400\\cdot\\tfrac12\\alpha\\Delta T$ seconds.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Fractional change",
+          "bodyLatex": "$\\tfrac12\\alpha\\Delta T=\\tfrac12\\cdot15\\times10^{-6}\\cdot60=\\frac{9}{20000}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Seconds per day",
+          "bodyLatex": "$86400\\cdot\\frac{9}{20000}=\\frac{972}{25}\\,\\text{s per day}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 972/25."
+      }
+    },
+    "unlim-P09-q089": {
+      "conceptSummary": "For an isotropic solid $\\beta=2\\alpha$ and $\\gamma=3\\alpha$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Scaling",
+          "bodyLatex": "Each linear dimension grows by the fraction $\\alpha\\Delta T$, so the coefficient of superficial expansion is $2\\alpha$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Value",
+          "bodyLatex": "$\\beta=2\\cdot13\\times10^{-6}=26$ (in units of $10^{-6}\\,\\text{K}^{-1}$)."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 26."
+      }
+    },
+    "unlim-P09-q090": {
+      "conceptSummary": "For an isotropic solid $\\beta=2\\alpha$ and $\\gamma=3\\alpha$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Scaling",
+          "bodyLatex": "Each linear dimension grows by the fraction $\\alpha\\Delta T$, so the coefficient of cubical expansion is $3\\alpha$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Value",
+          "bodyLatex": "$\\gamma=3\\cdot17\\times10^{-6}=51$ (in units of $10^{-6}\\,\\text{K}^{-1}$)."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 51."
+      }
+    },
+    "unlim-P09-q091": {
+      "conceptSummary": "For an isotropic solid $\\beta=2\\alpha$ and $\\gamma=3\\alpha$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Scaling",
+          "bodyLatex": "Each linear dimension grows by the fraction $\\alpha\\Delta T$, so the coefficient of superficial expansion is $2\\alpha$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Value",
+          "bodyLatex": "$\\beta=2\\cdot23\\times10^{-6}=46$ (in units of $10^{-6}\\,\\text{K}^{-1}$)."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 46."
+      }
+    },
+    "unlim-P09-q092": {
+      "conceptSummary": "For an isotropic solid $\\beta=2\\alpha$ and $\\gamma=3\\alpha$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Scaling",
+          "bodyLatex": "Each linear dimension grows by the fraction $\\alpha\\Delta T$, so the coefficient of superficial expansion is $2\\alpha$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Value",
+          "bodyLatex": "$\\beta=2\\cdot12\\times10^{-6}=24$ (in units of $10^{-6}\\,\\text{K}^{-1}$)."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 24."
+      }
+    },
+    "unlim-P09-q093": {
+      "conceptSummary": "The mass stays fixed while the volume grows by the factor $1+\\gamma\\Delta T$: $\\rho_T=\\dfrac{\\rho_0}{1+\\gamma\\Delta T}$ with $\\gamma=3\\alpha$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Volume factor",
+          "bodyLatex": "$1+3\\alpha\\Delta T=1+3\\cdot24\\times10^{-6}\\cdot125=\\frac{1009}{1000}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "New density",
+          "bodyLatex": "$\\rho_T=\\dfrac{2018}{\\frac{1009}{1000}}=2000\\,\\text{kg/m}^3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 2000."
+      }
+    },
+    "unlim-P09-q094": {
+      "conceptSummary": "The mass stays fixed while the volume grows by the factor $1+\\gamma\\Delta T$: $\\rho_T=\\dfrac{\\rho_0}{1+\\gamma\\Delta T}$ with $\\gamma=3\\alpha$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Volume factor",
+          "bodyLatex": "$1+3\\alpha\\Delta T=1+3\\cdot16\\times10^{-6}\\cdot50=\\frac{1253}{1250}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "New density",
+          "bodyLatex": "$\\rho_T=\\dfrac{2506}{\\frac{1253}{1250}}=2500\\,\\text{kg/m}^3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 2500."
+      }
+    },
+    "unlim-P09-q095": {
+      "conceptSummary": "The mass stays fixed while the volume grows by the factor $1+\\gamma\\Delta T$: $\\rho_T=\\dfrac{\\rho_0}{1+\\gamma\\Delta T}$ with $\\gamma=3\\alpha$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Volume factor",
+          "bodyLatex": "$1+3\\alpha\\Delta T=1+3\\cdot20\\times10^{-6}\\cdot50=\\frac{1003}{1000}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "New density",
+          "bodyLatex": "$\\rho_T=\\dfrac{2006}{\\frac{1003}{1000}}=2000\\,\\text{kg/m}^3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 2000."
+      }
+    },
+    "unlim-P09-q096": {
+      "conceptSummary": "The mass stays fixed while the volume grows by the factor $1+\\gamma\\Delta T$: $\\rho_T=\\dfrac{\\rho_0}{1+\\gamma\\Delta T}$ with $\\gamma=3\\alpha$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Volume factor",
+          "bodyLatex": "$1+3\\alpha\\Delta T=1+3\\cdot24\\times10^{-6}\\cdot120=\\frac{3152}{3125}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "New density",
+          "bodyLatex": "$\\rho_T=\\dfrac{1576}{\\frac{3152}{3125}}=\\frac{3125}{2}\\,\\text{kg/m}^3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 3125/2."
+      }
+    },
+    "unlim-P09-q097": {
+      "conceptSummary": "A constant difference needs equal expansions at every rise: $L_1\\alpha_1\\Delta T=L_2\\alpha_2\\Delta T$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Equal expansions",
+          "bodyLatex": "$L_1\\alpha_1=3600\\times10^{-6}$ per kelvin, so $L_2\\alpha_2$ must equal the same product."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Second length",
+          "bodyLatex": "$L_2=\\dfrac{3600}{9}=400\\,\\text{cm}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 400."
+      }
+    },
+    "unlim-P09-q098": {
+      "conceptSummary": "A constant difference needs equal expansions at every rise: $L_1\\alpha_1\\Delta T=L_2\\alpha_2\\Delta T$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Equal expansions",
+          "bodyLatex": "$L_1\\alpha_1=2400\\times10^{-6}$ per kelvin, so $L_2\\alpha_2$ must equal the same product."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Second length",
+          "bodyLatex": "$L_2=\\dfrac{2400}{12}=200\\,\\text{cm}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 200."
+      }
+    },
+    "unlim-P09-q099": {
+      "conceptSummary": "A constant difference needs equal expansions at every rise: $L_1\\alpha_1\\Delta T=L_2\\alpha_2\\Delta T$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Equal expansions",
+          "bodyLatex": "$L_1\\alpha_1=2400\\times10^{-6}$ per kelvin, so $L_2\\alpha_2$ must equal the same product."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Second length",
+          "bodyLatex": "$L_2=\\dfrac{2400}{24}=100\\,\\text{cm}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 100."
+      }
+    },
+    "unlim-P09-q100": {
+      "conceptSummary": "A constant difference needs equal expansions at every rise: $L_1\\alpha_1\\Delta T=L_2\\alpha_2\\Delta T$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Equal expansions",
+          "bodyLatex": "$L_1\\alpha_1=2080\\times10^{-6}$ per kelvin, so $L_2\\alpha_2$ must equal the same product."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Second length",
+          "bodyLatex": "$L_2=\\dfrac{2080}{13}=160\\,\\text{cm}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 160."
+      }
+    },
+    "unlim-P09-q101": {
+      "conceptSummary": "$\\Delta L=\\alpha L_0\\Delta T$ solved for $\\alpha$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Relation",
+          "bodyLatex": "$\\Delta L=\\alpha L_0\\Delta T$ gives $\\alpha=\\dfrac{\\Delta L}{L_0\\Delta T}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Substitution",
+          "bodyLatex": "$\\alpha=\\dfrac{0.36}{250\\cdot60}=24\\times10^{-6}\\,\\text{K}^{-1}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 24."
+      }
+    },
+    "unlim-P09-q102": {
+      "conceptSummary": "$\\Delta L=\\alpha L_0\\Delta T$ solved for $\\alpha$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Relation",
+          "bodyLatex": "$\\Delta L=\\alpha L_0\\Delta T$ gives $\\alpha=\\dfrac{\\Delta L}{L_0\\Delta T}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Substitution",
+          "bodyLatex": "$\\alpha=\\dfrac{0.06}{100\\cdot50}=12\\times10^{-6}\\,\\text{K}^{-1}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 12."
+      }
+    },
+    "unlim-P09-q103": {
+      "conceptSummary": "$\\Delta L=\\alpha L_0\\Delta T$ solved for $\\alpha$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Relation",
+          "bodyLatex": "$\\Delta L=\\alpha L_0\\Delta T$ gives $\\alpha=\\dfrac{\\Delta L}{L_0\\Delta T}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Substitution",
+          "bodyLatex": "$\\alpha=\\dfrac{0.12}{100\\cdot50}=24\\times10^{-6}\\,\\text{K}^{-1}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 24."
+      }
+    },
+    "unlim-P09-q104": {
+      "conceptSummary": "$\\Delta L=\\alpha L_0\\Delta T$ solved for $\\alpha$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Relation",
+          "bodyLatex": "$\\Delta L=\\alpha L_0\\Delta T$ gives $\\alpha=\\dfrac{\\Delta L}{L_0\\Delta T}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Substitution",
+          "bodyLatex": "$\\alpha=\\dfrac{0.18}{150\\cdot50}=24\\times10^{-6}\\,\\text{K}^{-1}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 24."
+      }
+    },
+    "unlim-P09-q105": {
+      "conceptSummary": "$\\gamma^a=\\gamma-3\\alpha_{\\text{vessel}}$: the vessel whose material expands less leaves more of the liquid's expansion visible.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Comparison",
+          "bodyLatex": "$\\gamma^a=\\gamma-3\\alpha_{\\text{vessel}}$ is larger when $\\alpha_{\\text{vessel}}$ is smaller, so the liquid appears to expand more $\\text{in vessel A}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: \\text{in vessel A}."
+      }
+    },
+    "unlim-P09-q106": {
+      "conceptSummary": "$\\gamma^a=\\gamma-3\\alpha_{\\text{vessel}}$: the vessel whose material expands less leaves more of the liquid's expansion visible.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Comparison",
+          "bodyLatex": "$\\gamma^a=\\gamma-3\\alpha_{\\text{vessel}}$ is larger when $\\alpha_{\\text{vessel}}$ is smaller, so the liquid appears to expand more $\\text{in vessel B}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: \\text{in vessel B}."
+      }
+    },
+    "unlim-P09-q107": {
+      "conceptSummary": "$\\gamma^a=\\gamma-3\\alpha_{\\text{vessel}}$: the vessel whose material expands less leaves more of the liquid's expansion visible.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Comparison",
+          "bodyLatex": "$\\gamma^a=\\gamma-3\\alpha_{\\text{vessel}}$ is larger when $\\alpha_{\\text{vessel}}$ is smaller, so the liquid appears to expand more $\\text{in vessel B}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: \\text{in vessel B}."
+      }
+    },
+    "unlim-P09-q108": {
+      "conceptSummary": "$\\gamma^a=\\gamma-3\\alpha_{\\text{vessel}}$: the vessel whose material expands less leaves more of the liquid's expansion visible.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Comparison",
+          "bodyLatex": "$\\gamma^a=\\gamma-3\\alpha_{\\text{vessel}}$ is larger when $\\alpha_{\\text{vessel}}$ is smaller, so the liquid appears to expand more $\\text{in vessel B}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: \\text{in vessel B}."
+      }
+    },
+    "unlim-P09-q109": {
+      "conceptSummary": "$\\Delta T$ is the positive amount of each step. The second step acts on a rod already changed by $\\Delta L_1$: on heating $\\Delta L_2=\\Delta L_1(1+\\alpha\\Delta T)$; on cooling $\\Delta L_2=\\Delta L_1(1-\\alpha\\Delta T)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Second step",
+          "bodyLatex": "$\\Delta L_2=\\alpha(L_0+\\Delta L_1)\\Delta T=\\Delta L_1(1+\\alpha\\Delta T)=\\Delta L_1[1+\\alpha\\Delta T]$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: \\Delta L_1[1+\\alpha\\Delta T]."
+      }
+    },
+    "unlim-P09-q110": {
+      "conceptSummary": "$\\Delta T$ is the positive amount of each step. The second step acts on a rod already changed by $\\Delta L_1$: on heating $\\Delta L_2=\\Delta L_1(1+\\alpha\\Delta T)$; on cooling $\\Delta L_2=\\Delta L_1(1-\\alpha\\Delta T)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Second step",
+          "bodyLatex": "$\\Delta L_2=-\\alpha(L_0+\\Delta L_1)\\Delta T=\\Delta L_1(1-\\alpha\\Delta T)=\\Delta L_1[1-\\alpha\\Delta T]$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: \\Delta L_1[1-\\alpha\\Delta T]."
+      }
+    },
+    "unlim-P09-q111": {
+      "conceptSummary": "$\\Delta T$ is the positive amount of each step. The second step acts on a rod already changed by $\\Delta L_1$: on heating $\\Delta L_2=\\Delta L_1(1+\\alpha\\Delta T)$; on cooling $\\Delta L_2=\\Delta L_1(1-\\alpha\\Delta T)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Second step",
+          "bodyLatex": "$\\Delta L_2=-\\alpha(L_0+\\Delta L_1)\\Delta T=\\Delta L_1(1-\\alpha\\Delta T)=\\Delta L_1[1-\\alpha\\Delta T]$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: \\Delta L_1[1-\\alpha\\Delta T]."
+      }
+    },
+    "unlim-P09-q112": {
+      "conceptSummary": "$\\Delta T$ is the positive amount of each step. The second step acts on a rod already changed by $\\Delta L_1$: on heating $\\Delta L_2=\\Delta L_1(1+\\alpha\\Delta T)$; on cooling $\\Delta L_2=\\Delta L_1(1-\\alpha\\Delta T)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Second step",
+          "bodyLatex": "$\\Delta L_2=\\alpha(L_0+\\Delta L_1)\\Delta T=\\Delta L_1(1+\\alpha\\Delta T)=\\Delta L_1[1+\\alpha\\Delta T]$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: \\Delta L_1[1+\\alpha\\Delta T]."
+      }
+    },
+    "unlim-P09-q113": {
+      "conceptSummary": "The metal that expands more on heating takes the longer, outer arc; on cooling the metal that contracts more takes the inner arc.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Expansion comparison",
+          "bodyLatex": "The aluminium contracts more on cooling, so it forms the inner arc and the steel takes the outer side."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Outer side",
+          "bodyLatex": "The steel strip lies on the outer convex side: $\\text{the steel strip}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: \\text{the steel strip}."
+      }
+    },
+    "unlim-P09-q114": {
+      "conceptSummary": "The metal that expands more on heating takes the longer, outer arc; on cooling the metal that contracts more takes the inner arc.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Expansion comparison",
+          "bodyLatex": "The aluminium contracts more on cooling, so it forms the inner arc and the steel takes the outer side."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Outer side",
+          "bodyLatex": "The steel strip lies on the outer convex side: $\\text{the steel strip}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: \\text{the steel strip}."
+      }
+    },
+    "unlim-P09-q115": {
+      "conceptSummary": "The metal that expands more on heating takes the longer, outer arc; on cooling the metal that contracts more takes the inner arc.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Expansion comparison",
+          "bodyLatex": "The copper contracts more on cooling, so it forms the inner arc and the iron takes the outer side."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Outer side",
+          "bodyLatex": "The iron strip lies on the outer convex side: $\\text{the iron strip}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: \\text{the iron strip}."
+      }
+    },
+    "unlim-P09-q116": {
+      "conceptSummary": "The metal that expands more on heating takes the longer, outer arc; on cooling the metal that contracts more takes the inner arc.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Expansion comparison",
+          "bodyLatex": "The brass expands more, so on heating it forms the longer outer arc."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Outer side",
+          "bodyLatex": "The brass strip lies on the outer convex side: $\\text{the brass strip}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: \\text{the brass strip}."
+      }
+    },
+    "unlim-P09-q117": {
+      "conceptSummary": "Below $4^\\circ\\text{C}$ water expands on cooling and above $4^\\circ\\text{C}$ it expands on heating, so $4^\\circ\\text{C}$ is the temperature of maximum density; the density then falls steadily up to boiling.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Anomaly",
+          "bodyLatex": "Water contracts on warming up to $4^\\circ\\text{C}$ and expands thereafter."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Temperature",
+          "bodyLatex": "$100^\\circ\\text{C}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 100^\\circ\\text{C}."
+      }
+    },
+    "unlim-P09-q118": {
+      "conceptSummary": "Below $4^\\circ\\text{C}$ water expands on cooling and above $4^\\circ\\text{C}$ it expands on heating, so $4^\\circ\\text{C}$ is the temperature of maximum density; the density then falls steadily up to boiling.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Anomaly",
+          "bodyLatex": "Water contracts on warming up to $4^\\circ\\text{C}$ and expands thereafter."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Temperature",
+          "bodyLatex": "$4^\\circ\\text{C}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 4^\\circ\\text{C}."
+      }
+    },
+    "unlim-P09-q119": {
+      "conceptSummary": "Below $4^\\circ\\text{C}$ water expands on cooling and above $4^\\circ\\text{C}$ it expands on heating, so $4^\\circ\\text{C}$ is the temperature of maximum density; the density then falls steadily up to boiling.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Anomaly",
+          "bodyLatex": "Water contracts on warming up to $4^\\circ\\text{C}$ and expands thereafter."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Temperature",
+          "bodyLatex": "$4^\\circ\\text{C}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 4^\\circ\\text{C}."
+      }
+    },
+    "unlim-P09-q120": {
+      "conceptSummary": "Below $4^\\circ\\text{C}$ water expands on cooling and above $4^\\circ\\text{C}$ it expands on heating, so $4^\\circ\\text{C}$ is the temperature of maximum density; the density then falls steadily up to boiling.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Anomaly",
+          "bodyLatex": "Water contracts on warming up to $4^\\circ\\text{C}$ and expands thereafter."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Temperature",
+          "bodyLatex": "$100^\\circ\\text{C}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 100^\\circ\\text{C}."
+      }
+    },
+    "unlim-P09-q121": {
+      "conceptSummary": "The volume of water is minimum at $4^\\circ\\text{C}$; any departure from that temperature expands the water.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Effect",
+          "bodyLatex": "Held at the temperature of minimum volume, the water neither expands nor contracts."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Level",
+          "bodyLatex": "$\\text{stay exactly at the brim}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: \\text{stay exactly at the brim}."
+      }
+    },
+    "unlim-P09-q122": {
+      "conceptSummary": "The volume of water is minimum at $4^\\circ\\text{C}$; any departure from that temperature expands the water.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Effect",
+          "bodyLatex": "Away from $4^\\circ\\text{C}$ the water occupies more volume, so it spills over the brim."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Level",
+          "bodyLatex": "$\\text{overflow}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: \\text{overflow}."
+      }
+    },
+    "unlim-P09-q123": {
+      "conceptSummary": "The volume of water is minimum at $4^\\circ\\text{C}$; any departure from that temperature expands the water.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Effect",
+          "bodyLatex": "Held at the temperature of minimum volume, the water neither expands nor contracts."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Level",
+          "bodyLatex": "$\\text{stay exactly at the brim}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: \\text{stay exactly at the brim}."
+      }
+    },
+    "unlim-P09-q124": {
+      "conceptSummary": "The volume of water is minimum at $4^\\circ\\text{C}$; any departure from that temperature expands the water.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Effect",
+          "bodyLatex": "Away from $4^\\circ\\text{C}$ the water occupies more volume, so it spills over the brim."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Level",
+          "bodyLatex": "$\\text{overflow}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: \\text{overflow}."
+      }
+    },
+    "unlim-P09-q125": {
+      "conceptSummary": "The expansion laws are linear in the temperature change.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Relation between the plotted quantities",
+          "bodyLatex": "$V=V_0(1+\\gamma(T-T_0))$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Shape",
+          "bodyLatex": "This relation gives $\\text{a straight line that does not pass through the origin}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: \\text{a straight line that does not pass through the origin}."
+      }
+    },
+    "unlim-P09-q126": {
+      "conceptSummary": "The expansion laws are linear in the temperature change.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Relation between the plotted quantities",
+          "bodyLatex": "$L=L_0(1+\\alpha(T-T_0))$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Shape",
+          "bodyLatex": "This relation gives $\\text{a straight line that does not pass through the origin}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: \\text{a straight line that does not pass through the origin}."
+      }
+    },
+    "unlim-P09-q127": {
+      "conceptSummary": "The expansion laws are linear in the temperature change.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Relation between the plotted quantities",
+          "bodyLatex": "$\\Delta L=\\alpha L_0\\Delta T$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Shape",
+          "bodyLatex": "This relation gives $\\text{a straight line through the origin}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: \\text{a straight line through the origin}."
+      }
+    },
+    "unlim-P09-q128": {
+      "conceptSummary": "The expansion laws are linear in the temperature change.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Relation between the plotted quantities",
+          "bodyLatex": "$\\Delta V=\\gamma V_0\\Delta T$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Shape",
+          "bodyLatex": "This relation gives $\\text{a straight line through the origin}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: \\text{a straight line through the origin}."
+      }
+    },
+    "unlim-P09-q129": {
+      "conceptSummary": "Judge each statement separately.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Statement I",
+          "bodyLatex": "False: the vessel takes up part of the liquid expansion."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Statement II",
+          "bodyLatex": "False: a longer pendulum has a longer period and runs slow."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "fact table: (0, 0)."
+      }
+    },
+    "unlim-P09-q130": {
+      "conceptSummary": "Judge each statement separately.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Statement I",
+          "bodyLatex": "False: $\\beta=2\\alpha$, not $3\\alpha$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Statement II",
+          "bodyLatex": "True: $\\gamma=3\\alpha$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "fact table: (0, 1)."
+      }
+    },
+    "unlim-P09-q131": {
+      "conceptSummary": "Judge each statement separately.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Statement I",
+          "bodyLatex": "False: the hole grows like every other length."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Statement II",
+          "bodyLatex": "False: it expands below 4 degrees and overflows."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "fact table: (0, 0)."
+      }
+    },
+    "unlim-P09-q132": {
+      "conceptSummary": "Judge each statement separately.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Statement I",
+          "bodyLatex": "False: a longer pendulum has a longer period and runs slow."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Statement II",
+          "bodyLatex": "False: the greater expansion takes the outer, longer arc."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "fact table: (0, 0)."
+      }
+    },
+    "unlim-P09-q133": {
+      "conceptSummary": "Decide first whether each sentence is true, then whether the reason accounts for the assertion.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Physics",
+          "bodyLatex": "$T\\propto\\sqrt{L}$: a longer rod gives a longer period, so the clock runs slow."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Conclusion",
+          "bodyLatex": "$\\text{A is false but R is true}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: \\text{A is false but R is true}."
+      }
+    },
+    "unlim-P09-q134": {
+      "conceptSummary": "Decide first whether each sentence is true, then whether the reason accounts for the assertion.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Physics",
+          "bodyLatex": "Three growing dimensions give $\\gamma=3\\alpha$, so the assertion is false."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Conclusion",
+          "bodyLatex": "$\\text{A is false but R is true}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: \\text{A is false but R is true}."
+      }
+    },
+    "unlim-P09-q135": {
+      "conceptSummary": "Decide first whether each sentence is true, then whether the reason accounts for the assertion.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Physics",
+          "bodyLatex": "The growing capacity reduces the apparent expansion below the real one."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Conclusion",
+          "bodyLatex": "$\\text{A is false but R is true}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: \\text{A is false but R is true}."
+      }
+    },
+    "unlim-P09-q136": {
+      "conceptSummary": "Decide first whether each sentence is true, then whether the reason accounts for the assertion.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Physics",
+          "bodyLatex": "The strip curves towards the shorter, inner side."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Conclusion",
+          "bodyLatex": "$\\text{A and R are true; R explains A}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: \\text{A and R are true; R explains A}."
       }
     }
   }

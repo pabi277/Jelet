@@ -1239,6 +1239,576 @@ def _p06_series_strings_mm(p):
     return F * (p["LA"] / YA + p["fL"] * p["LA"] / (p["fY"] * YA)) / A * 1000
 
 
+# ---- Phase-20 P07 · Surface Tension judges (independent of units/P07.py) ----
+def _p07_area_sum(n, r):
+    """Total surface area (without the common 4*pi) of n drops of radius r."""
+    return n * r**2
+
+
+def _p07_split_radius(n, R0):
+    """Radius of each of n equal drops with the volume of one drop R0."""
+    return R0 / sp.root(sp.Integer(n), 3)
+
+
+def _p07_balance(expr, x):
+    """Unique positive root of a pressure / force / energy balance."""
+    sols = [s for s in sp.solve(expr, x) if s.is_real and s > 0]
+    if len(sols) != 1:
+        raise AssertionError(f"P07 balance has roots {sols}")
+    return sols[0]
+
+
+_P07_X = sp.Symbol("x", positive=True)
+
+
+def _p07_radical_judge(p, opts):
+    n = sp.Integer(p["n"])
+    want = _p07_area_sum(n, 1) - sp.root(n, 3)**2
+    ids = set()
+    for o in opts:
+        m = re.search(r"4\\pi r\^2T\\left\((.+)\\right\)", o["latex"])
+        body = re.sub(r"\^\{([^}]*)\}", r"**(\1)", m.group(1))
+        if sp.simplify(sp.sympify(body, rational=True) - want) == 0:
+            ids.add(o["id"])
+    return ids
+
+
+def _p07_cosine_judge(p, opts):
+    cos_a = p["K"] * (1 if p["up"] else -1)      # cos(theta_B) = +-1 in sign
+    level = "flat" if cos_a == 0 else ("rises" if cos_a > 0 else "depressed")
+    shape = {"flat": "flat", "rises": "concave", "depressed": "convex"}[level]
+    return {o["id"] for o in opts if level in o["latex"] and shape in o["latex"]}
+
+
+def _p07_relation_judge(p, opts):
+    """Try many height ratios H = h1/h2 allowed by each option and compute the
+    ratio of the unknown quantity that h*rho*r/T = const then requires."""
+    k = p["k"]
+    x = k if p["lhs"] == "1" else 1 / k           # ratio of the given quantity
+    cmp = {">": lambda v: v > 1, "=": lambda v: v == 1, "<": lambda v: v < 1}
+    grid = {sp.Rational(a, b) for a in range(1, 13) for b in range(1, 13)}
+    ids = set()
+    for o in opts:
+        m = re.search(r"h_1([<>=])h_2\\text\{ and \}(T|\\rho)_1([<>=])", o["latex"])
+        for H in grid:
+            if not cmp[m.group(1)](H):
+                continue
+            need = H * x if m.group(2) == "T" else 1 / (H * x)
+            if cmp[m.group(3)](need):
+                ids.add(o["id"])
+                break
+    return ids
+
+
+_P07_FACTS = {
+    "The surface tension of water decreases when its temperature rises": 1,
+    "Molecules at a liquid surface have more potential energy than those in the interior": 1,
+    "Adding a detergent to water lowers its surface tension": 1,
+    "Dissolving common salt in water raises its surface tension": 1,
+    "The angle of contact depends on both the solid and the liquid": 1,
+    "Water rises less in a given capillary tube when the water is hot than when it is cold": 1,
+    "A small free liquid drop is spherical because a sphere has the least area for a given volume": 1,
+    "The surface tension of a liquid vanishes at its critical temperature": 1,
+    "Water wets clean glass because water-glass adhesion is stronger than water-water cohesion": 1,
+    "Among bubbles of the same soap solution, the smaller one has the greater excess pressure": 1,
+    "Soap solution has a higher surface tension than pure water": 0,
+    "Water rises to the same height in a wide and in a narrow capillary tube of the same glass": 0,
+    "A liquid that neither rises nor falls in a capillary tube has a contact angle of zero degrees": 0,
+    "Molecules in the interior of a liquid have more potential energy than those at its surface": 0,
+    "Mercury rises in a glass capillary tube because its contact angle with glass is acute": 0,
+    "Water overflows from a capillary tube that is shorter than the calculated rise": 0,
+    "Air flows from the larger to the smaller of two connected bubbles of the same soap solution": 0,
+    "The surface tension of a liquid increases when its surface area is increased": 0,
+    "Cohesion is the attraction between molecules of two different substances": 0,
+    "A soap bubble and a drop of equal radius and equal surface tension have equal excess pressures": 0,
+}
+
+
+def _p07_pair_judge(p, opts):
+    a, b = _P07_FACTS[p["s1"]], _P07_FACTS[p["s2"]]
+    return {(1, 1): r"\text{Both I and II are true}", (1, 0): r"\text{I is true but II is false}",
+            (0, 1): r"\text{I is false but II is true}", (0, 0): r"\text{Both I and II are false}"}[(a, b)]
+
+
+def _p07_select_judge(p, opts):
+    true = [L for L in "PQRS" if _P07_FACTS[p[L]]]
+    return {o["id"] for o in opts
+            if re.findall(r"\b[PQRS]\b", o["latex"]) == true}
+
+
+# assertion -> true?, reason -> true?, and the assertion each reason accounts for
+_P07_ASSERTIONS = {
+    "Rainwater stands in rounded beads on a freshly waxed car": 1,
+    "Very small raindrops are almost spherical": 1,
+    "The excess pressure in a soap bubble is twice that in a liquid drop of equal radius and equal surface tension": 1,
+    "Hot water rises less than cold water in the same capillary tube": 1,
+    "The mercury level in a glass capillary tube is depressed": 1,
+    "A greased steel needle can rest on the surface of water": 1,
+    "Water overflows from the top of a capillary tube of insufficient length": 0,
+    "Adding a detergent increases the surface tension of water": 0,
+    "A small soap bubble has a larger excess pressure than a big one of the same solution": 1,
+}
+_P07_REASONS = {
+    "Water makes an obtuse angle of contact with wax": (1, "Rainwater stands"),
+    "For a given volume a sphere has the least surface area": (1, "Very small raindrops"),
+    "A soap bubble has two free surfaces while a liquid drop has one": (1, "The excess pressure in a soap bubble is twice"),
+    "The surface tension of water decreases as its temperature rises": (1, "Hot water rises less"),
+    "The angle of contact of mercury with glass is acute": (0, None),
+    "The surface tension of water becomes zero at its critical temperature": (1, None),
+    "The radius of curvature of a meniscus can change to balance the pressure": (1, None),
+    "The surface tension equals the surface energy per unit area": (1, None),
+    "Soap solution has a smaller surface tension than pure water": (1, None),
+}
+
+
+def _p07_reason_judge(p, opts):
+    a = _P07_ASSERTIONS[p["A"]]
+    r, explains = _P07_REASONS[p["R"]]
+    if a and r:
+        return (r"\text{A and R are true; R explains A}" if explains and p["A"].startswith(explains)
+                else r"\text{A and R are true; R does not explain A}")
+    return {(1, 0): r"\text{A is true but R is false}", (0, 1): r"\text{A is false but R is true}"}[(a, r)]
+
+
+_P07_DIMS = {   # (M, L, T)
+    "surface tension": (1, 0, -2), "surface energy per unit area": (1, 0, -2),
+    "force constant of a spring": (1, 0, -2), "excess pressure": (1, -1, -2),
+    "excess pressure in a drop": (1, -1, -2), "stress": (1, -1, -2),
+    "Young's modulus": (1, -1, -2), "energy per unit volume": (1, -1, -2),
+    "surface energy": (1, 2, -2), "work": (1, 2, -2), "torque": (1, 2, -2),
+    "strain": (0, 0, 0), "angle of contact": (0, 0, 0), "relative density": (0, 0, 0),
+    "force": (1, 1, -2), "weight": (1, 1, -2), "force due to surface tension": (1, 1, -2),
+    "coefficient of viscosity": (1, -1, -1), "momentum": (1, 1, -1), "impulse": (1, 1, -1),
+}
+
+
+def _p07_unit_judge(p, opts):
+    base = {"kg": (1, 0, 0), "m": (0, 1, 0), "s": (0, 0, 1), "N": (1, 1, -2), "J": (1, 2, -2)}
+    ids = set()
+    for o in opts:
+        plain = re.sub(r"\\text\{([^}]*)\}", r"\1", o["latex"]).strip("$")
+        dim = [0, 0, 0]
+        for u, e in re.findall(r"([A-Za-z]+)(?:\^\{(-?\d+)\})?", plain):
+            for i in range(3):
+                dim[i] += base[u][i] * int(e or 1)
+        if tuple(dim) == _P07_DIMS[p["name"]]:
+            ids.add(o["id"])
+    return ids
+
+
+def _p07_dims_judge(p, opts):
+    return {o["id"] for o in opts
+            if _P07_DIMS[re.search(r"\\text\{([^}]+)\}", o["latex"]).group(1)] == _P07_DIMS[p["name"]]}
+
+
+def _p07_power_judge(p, opts):
+    """Power of every option quantity, read from the governing formula."""
+    T, c, rho, g, r, P0 = sp.symbols("T c rho g r P0", positive=True)
+    h = 2 * T * c / (rho * g * r)
+    formula = {"height of a liquid column raised in a capillary tube": h,
+               "mass of the liquid raised in a capillary tube": sp.pi * r**2 * h * rho,
+               "excess pressure inside a soap bubble": 2 * (2 * T / r)}[p["name"]]
+    sym = {"surface tension": T, "cosine of the angle of contact": c, "radius of the tube": r,
+           "radius of the bubble": r, "density of the liquid": rho, "density of the solution": rho,
+           "acceleration due to gravity": g, "atmospheric pressure": P0}
+    want = 1 if p["way"] == "directly" else -1
+    ids = set()
+    for o in opts:
+        s = sym[re.search(r"\\text\{([^}]+)\}", o["latex"]).group(1)]
+        if sp.simplify(s * sp.diff(formula, s) / formula) == want:
+            ids.add(o["id"])
+    return ids
+
+
+# ---- Phase-20 P08 · Fluid Mechanics judges (independent of units/P08.py) ----
+def _p08_rx(text):
+    """Printed phrase -> regex. `#` captures a number, `&` a word in \\text{...},
+    `@` skips text; everything else, units included, must match literally."""
+    return re.escape(text).replace(r"\#", r"([\d.]+)").replace("#", r"([\d.]+)").replace(r"\&", r"([^{}]+)").replace("&", r"([^{}]+)").replace("@", ".*?")
+
+
+def _p08_spec(need, compute, words=(), text=False, optional=None, extra=None, **params):
+    """SPEC whose stem must also contain every phrase of `need`."""
+    spec = {"params": {k: _p08_rx(v) for k, v in params.items()}, "strings": tuple(words), "compute": compute,
+            "check_stem": lambda s, p: all(x in s for x in need) and (extra is None or extra(s, p))}
+    if text:
+        spec["text"] = True
+    if optional:
+        spec["optional"] = optional
+    return spec
+
+
+_P08_X = sp.Symbol("x", positive=True)
+_P08_PA = 10**5          # atmospheric pressure printed as 10^5 Pa
+
+
+def _p08_root(expr):
+    """The unique positive root of a force, pressure, energy or volume balance."""
+    sols = [s for s in sp.solve(expr, _P08_X) if s.is_real and s > 0]
+    if len(sols) != 1:
+        raise AssertionError(f"P08 balance has roots {sols}")
+    return sols[0]
+
+
+def _p08_net(r, b, l, e, v, g=10):
+    """(weight - upthrust - Stokes drag)/pi of a sphere; r in mm, v in cm/s, SI otherwise."""
+    r, v = r / 1000, v / 100
+    return sp.Rational(4, 3) * r**3 * (b - l) * g - 6 * e * r * v
+
+
+def _p08_ice_judge(p, opts):
+    """Compare displaced and final volumes for 1 kg of ice (plus 1 kg of load)."""
+    if p["thing"]:
+        rho = {"a small stone": 2500, "a steel ball": 7800, "a piece of cork": 240, "a bubble of air": None}[p["thing"]]
+        load = 0 if rho is None else 1
+        before = sp.Rational(1 + load, 1000)
+        after = sp.Rational(1, 1000) + (0 if rho is None else min(sp.Rational(1, rho), sp.Rational(1, 1000)))
+    else:
+        before, after = 1 / p["liq"], sp.Rational(1, 1000)
+    return r"\text{%s than before}" % ("higher" if after > before else "lower") if after != before else r"\text{the same as before}"
+
+
+def _p08_value(tex, at):
+    """Value of a formula option (products, \\dfrac, powers, sums) at numbers `at`."""
+    s = re.sub(r"\s+", "", tex.strip("$")).replace(r"\dfrac12", "(1/2)")
+    s = re.sub(r"\\dfrac\{([^{}]*)\}\{([^{}]*)\}", r"((\1)/(\2))", s)
+    names = {r"\rho": "rho", r"\eta": "eta", "R_e": "Rey"}
+    parts = re.findall(r"\\rho|\\eta|R_e|[Pghvd]|\d+|[()+/^]", s)
+    if "".join(parts) != s:
+        raise ValueError(f"P08 formula {tex!r}")
+    out = []
+    for t in parts:
+        atom = t not in "()+/^"
+        if out and (atom or t == "(") and out[-1] not in ("(", "+", "/", "**"):
+            out.append("*")
+        out.append("**" if t == "^" else f"Rational({t})" if t.isdigit() else f"Rational({at[names.get(t, t)]})" if atom else t)
+    return sp.sympify("".join(out))
+
+
+def _p08_form_ids(opts, at, want):
+    return {o["id"] for o in opts if _p08_value(o["latex"], at) == want}
+
+
+def _p08_bernoulli_judge(p, opts):
+    at = {"P": 7, "rho": 3, "g": 10, "h": 5, "v": 11}
+    m = sp.Integer(6)                                  # energies of a mass m
+    total = m * at["P"] / at["rho"] + m * at["g"] * at["h"] + m * at["v"]**2 / 2
+    per = {"unit volume": m / at["rho"], "unit mass": m, "unit weight": m * at["g"]}[p["basis"]]
+    return _p08_form_ids(opts, at, total / per)
+
+
+def _p08_reynolds_judge(p, opts):
+    at = {"rho": 3, "eta": 7, "v": 11, "d": 5}
+    at["Rey"] = sp.Rational(at["rho"] * at["v"] * at["d"], at["eta"])
+    key = {"Reynolds number of the flow": "Rey", "coefficient of viscosity of the liquid": "eta", "speed of the flow": "v",
+           "diameter of the pipe": "d", "density of the liquid": "rho"}[p["name"]]
+    return _p08_form_ids(opts, at, at[key])
+
+
+def _p08_flow_judge(p, opts):
+    word = []
+    for u in (p["v1"], p["v2"]):
+        re_no = p["rho"] * u / 100 * p["d"] / 100 / sp.Rational(1, 1000)
+        if p["lo"] <= re_no <= p["hi"]:
+            raise AssertionError("P08 flow between the limits")
+        word.append("streamline" if re_no < p["lo"] else "turbulent")
+    return r"\text{%s in both cases}" % word[0] if word[0] == word[1] else r"\text{%s at first and %s later}" % tuple(word)
+
+
+def _p08_graph_judge(p, opts):
+    """Sample the plotted function from the force balance and classify its shape."""
+    fall = lambda t: 1 - sp.exp(-t)                    # solves dv/dt = 1 - v, v(0) = 0
+    vt = lambda r, eta: _p08_net(r, 3, 1, eta, _P08_X)
+    f = {("the speed of the ball", "time"): fall, ("the viscous force on the ball", "time"): lambda t: 6 * fall(t),
+         ("the acceleration of the ball", "time"): lambda t: 1 - fall(t),
+         ("the viscous force on the ball", "its speed"): lambda v: 6 * v,
+         ("the terminal speed", "the radius of the ball"): lambda r: _p08_root(vt(r, 1)),
+         ("the terminal speed", "the square of the radius of the ball"): lambda q: _p08_root(vt(sp.sqrt(q), 1)),
+         ("the terminal speed", "the coefficient of viscosity of the liquid"): lambda e: _p08_root(vt(1, e))}[(p["yy"], p["xx"])]
+    xs = [sp.Integer(k) for k in (1, 2, 4)]
+    ys = [f(x) for x in xs]
+    same = lambda g: len({sp.simplify(g(x, y)) for x, y in zip(xs, ys)}) == 1
+    if same(lambda x, y: y / x):
+        shape = "a straight line through the origin"
+    elif same(lambda x, y: y / x**2):
+        shape = "a parabola that starts at the origin"
+    elif same(lambda x, y: y * x):
+        shape = "a rectangular hyperbola"
+    else:
+        shape = "a curve that rises ever more slowly and levels off" if ys[0] < ys[1] < ys[2] else "a curve that falls ever more slowly towards zero"
+    if shape == "a rectangular hyperbola" and any("falls ever more slowly" in (o["latex"] if isinstance(o, dict) else str(o)) for o in opts):
+        raise AssertionError("P08 graph: hyperbola and decay-to-zero both offered")
+    return r"\text{%s}" % shape
+
+
+_P08_FACTS = {
+    "The pressure is the same at all points of one horizontal level in a connected liquid at rest": 1,
+    "Extra pressure applied to an enclosed liquid is passed on equally in all directions": 1,
+    "Liquids become less viscous when they are heated": 1,
+    "Gases become more viscous when they are heated": 1,
+    "Two streamlines of a steady flow never cross": 1,
+    "The nature of the flow in a pipe is decided by the Reynolds number": 1,
+    "In a horizontal pipe the pressure of a non-viscous liquid is lower where it moves faster": 1,
+    "The buoyant force on a body fully under water does not depend on its depth": 1,
+    "Bernoulli's equation applies to the steady flow of a non-viscous, incompressible liquid": 1,
+    "A ball that falls at its terminal velocity has zero acceleration": 1,
+    "A ball falling through oil has a greater terminal velocity when the oil is warmer": 1,
+    "The pressure at the bottom of an open vessel depends on the depth of the liquid and not on the shape of the vessel": 1,
+    "Liquids become more viscous when they are heated": 0,
+    "The buoyant force on a body equals its own weight whether it floats or sinks": 0,
+    "In a pipe of varying width a liquid moves faster where the pipe is wider": 0,
+    "The terminal velocity of a ball is proportional to its radius": 0,
+    "The speed of the liquid leaving a small hole in an open tank depends on the density of the liquid": 0,
+    "Bernoulli's equation is an expression of the conservation of momentum": 0,
+    "Streamline flow occurs only when the Reynolds number is very large": 0,
+    "A ball thrown fast into oil has a greater terminal velocity than one released from rest": 0,
+    "When ice floating in pure water melts, the water level rises": 0,
+    "A hydraulic lift gives out more work than is put in": 0,
+}
+
+
+def _p08_pair_judge(p, opts):
+    t = (_P08_FACTS[p["s1"]], _P08_FACTS[p["s2"]])
+    return {(1, 1): r"\text{Both I and II are true}", (1, 0): r"\text{I is true but II is false}",
+            (0, 1): r"\text{I is false but II is true}", (0, 0): r"\text{Both I and II are false}"}[t]
+
+
+def _p08_select_judge(p, opts):
+    true = [L for L in "PQRS" if _P08_FACTS[p[L]]]
+    return {o["id"] for o in opts if re.findall(r"\b[PQRS]\b", o["latex"]) == true}
+
+
+# assertion -> true?; reason -> (true?, start of the assertion that it explains)
+_P08_ASSERTIONS = {
+    "Pressing the brake pedal of a car lightly can produce a large force at the wheels": 1,
+    "A steel ship floats although a solid steel ball sinks": 1,
+    "Large raindrops reach the ground faster than fine drizzle": 1,
+    "The stream of water from a tap becomes narrower as it falls": 1,
+    "Honey flows more easily on a hot day": 1,
+    "A roof can be lifted off a house during a storm": 1,
+    "Pressure multiplied by time has the same dimensions as the coefficient of viscosity": 1,
+    "An error of 1 percent in the radius of a ball gives an error of 2 percent in its calculated terminal velocity": 1,
+    "A body weighs less in water than in air": 1,
+    "Dam walls are made thicker at the bottom": 1,
+    "The viscosity of air increases when it is heated": 1,
+    "Water leaves a hole near the bottom of a tank faster than one near the top": 1,
+    "A ball falling at terminal velocity has no net force on it": 1,
+    "The terminal velocity of a ball depends on the speed with which it is thrown into the liquid": 0,
+    "A floating block of wood would sink deeper in the same water on the Moon": 0,
+    "The speed of water in a full horizontal pipe is greater where the pipe is wider": 0,
+}
+_P08_REASONS = {
+    "Pressure applied to an enclosed liquid is transmitted undiminished to every part of it": (1, "Pressing the brake"),
+    "The mean density of the ship with the air inside it is less than that of water": (1, "A steel ship"),
+    "The terminal velocity of a drop increases with its radius": (1, "Large raindrops"),
+    "The volume of water crossing every section of the stream each second is the same": (1, "The stream of water"),
+    "The viscosity of a liquid decreases when its temperature rises": (1, "Honey flows"),
+    "The pressure in a horizontal air stream is lower where its speed is higher": (1, "A roof"),
+    "The coefficient of viscosity is the tangential force per unit area divided by the velocity gradient": (1, "Pressure multiplied"),
+    "The terminal velocity of a ball is inversely proportional to its radius": (0, None),
+    "The buoyant force on an immersed body equals the weight of the body": (0, None),
+    "The pressure in a liquid decreases with depth": (0, None),
+    "The Reynolds number has no dimensions": (1, None),
+    "Two streamlines of a steady flow never cross": (1, None),
+    "Ice floats on water because it is less dense": (1, None),
+    "At terminal velocity the weight of the ball is balanced by the drag and the buoyant force": (1, None),
+    "The weight of the block and the buoyant force are both proportional to the acceleration due to gravity": (1, None),
+    "The volume of an incompressible liquid entering a pipe each second equals the volume leaving it": (1, None),
+}
+
+
+def _p08_reason_judge(p, opts):
+    a_true, (r_true, about) = _P08_ASSERTIONS[p["A"]], _P08_REASONS[p["R"]]
+    if not a_true:
+        return r"\text{A is false but R is true}" if r_true else r"\text{Both A and R are false}"
+    if not r_true:
+        return r"\text{A is true but R is false}"
+    return r"\text{A and R are true; R explains A}" if about and p["A"].startswith(about) else r"\text{A and R are true; R does not explain A}"
+
+
+# ---- Phase-20 P09 · Thermal Expansion judges (independent of units/P09.py) ----
+def _p09_rx(text):
+    """Printed phrase -> regex. `#` captures a number, `&` a word, `@` skips text;
+    everything else, units included, must match literally."""
+    return re.escape(text).replace(r"\#", r"([\d.]+)").replace("#", r"([\d.]+)").replace(r"\&", r"([^{}]+)").replace("&", r"([^{}]+)").replace("@", ".*?")
+
+
+def _p09_spec(need, compute, words=(), text=False, counts=None, **params):
+    """SPEC whose stem must also contain every phrase of `need`."""
+    spec = {"params": {k: _p09_rx(v) for k, v in params.items()}, "strings": tuple(words), "compute": compute,
+            "check_stem": lambda s, p: all(x in s for x in need)}
+    if text:
+        spec["text"] = True
+    if counts:
+        spec["counts"] = counts
+    return spec
+
+
+def _p09_compare_judge(p, opts):
+    return r"\text{in vessel A}" if p["pa"] < p["pb"] else r"\text{in vessel B}"
+
+
+def _p09_twostep_judge(p, opts):
+    if p["metal"] not in ("copper", "steel", "brass", "aluminium", "iron", "nickel"):
+        raise AssertionError(f"P09 two-step metal {p['metal']!r}")
+    if (p["dv"], p["sv"]) not in (("increased", "raises"), ("decreased", "lowers")) or p["dv2"] != p["dv"]:
+        raise AssertionError(f"P09 two-step direction words {p['dv']!r} {p['dv2']!r} {p['sv']!r}")
+    # Delta T is the positive step amount; cooling therefore takes the minus form.
+    return r"$\Delta L_1[1+\alpha\Delta T]$" if p["dv"] == "increased" else r"$\Delta L_1[1-\alpha\Delta T]$"
+
+
+def _p09_clock_judge(p, opts=None):
+    if (p["dir"], p["verb"]) not in (("rises", "loses"), ("falls", "gains")):
+        raise AssertionError(f"P09 clock direction words {p['dir']!r} {p['verb']!r}")
+    return 86400 * p["p"] * p["dT"] / (2 * 10**6)
+
+
+def _p09_ring_judge(p, opts=None):
+    if p["dir"] != "heated":
+        raise AssertionError(f"P09 ring direction {p['dir']!r} (the ring must expand to fit the bangle)")
+    if not p["D"] > p["d"]:
+        raise AssertionError("P09 ring: bangle diameter not greater than ring inner diameter")
+    return p["T0"] + (p["D"] - p["d"]) * 10**6 / (p["d"] * p["p"])
+
+
+def _p09_finlen_judge(p, opts=None):
+    dT = p["T2"] - p["T1"]
+    if p["dir"] not in ("heated", "cooled") or dT == 0 or (dT > 0) != (p["dir"] == "heated"):
+        raise AssertionError(f"P09 final-length direction {p['dir']!r} against {p['T1']}->{p['T2']}")
+    return p["L0"] * (1 + p["p"] * dT / 10**6)
+
+
+def _p09_bimetal_judge(p, opts):
+    hi, lo = (p["m1"], p["m2"]) if p["p1"] > p["p2"] else (p["m2"], p["m1"])
+    return r"\text{the %s strip}" % (hi if p["heated"] else lo)
+
+
+_P09_DENSITY_ASKS = {
+    "The density of water is maximum at": "4",
+    "The volume of a given mass of water is minimum at": "4",
+    "A fixed mass of water occupies the smallest volume at": "4",
+    "Water is densest at": "4",
+    "The temperature of maximum density of water is": "4",
+    "Cooling water from room temperature, it keeps contracting until it reaches": "4",
+    "Between 0 and 100 degrees Celsius, water has its smallest density at": "100",
+    "Between the freezing and boiling points, water is least dense at": "100",
+    "Heated steadily all the way to boiling, water becomes least dense at": "100",
+}
+
+
+def _p09_density_max_judge(p, opts):
+    if p["ask"] not in _P09_DENSITY_ASKS:
+        raise AssertionError(f"P09 density-max stem {p['ask']!r}")
+    return r"$%s^\circ\text{C}$" % _P09_DENSITY_ASKS[p["ask"]]
+
+
+def _p09_water_brim_judge(p, opts):
+    if p["T0"] != 4:
+        raise AssertionError(f"P09 water-brim starting temperature {p['T0']!r}")
+    a = p["action"].strip()
+    if a == "kept at exactly 4 degrees Celsius":
+        return r"\text{stay exactly at the brim}"
+    if a in ("heated gently", "cooled below 4 degrees Celsius"):
+        return r"\text{overflow}"
+    raise AssertionError(f"P09 water-brim action {a!r}")
+
+
+_P09_SHAPES = {
+    "origin": r"\text{a straight line through the origin}",
+    "offset": r"\text{a straight line that does not pass through the origin}",
+    "decay": r"\text{a curve that falls ever more slowly towards zero}",
+}
+_P09_GRAPH_FACTS = {
+    ("the length of the rod", "the temperature"): "offset",
+    ("the volume of the block", "the temperature"): "offset",
+    ("the increase in length", "the rise in temperature"): "origin",
+    ("the increase in volume", "the rise in temperature"): "origin",
+    ("the mass of the rod", "the temperature"): "offset",
+}
+
+
+def _p09_graph_judge(p, opts):
+    return _P09_SHAPES[_P09_GRAPH_FACTS[p["yy"], p["xx"]]]
+
+
+_P09_FACTS = {
+    "A hole in a heated metal plate becomes larger": 1,
+    "For an isotropic solid the cubical coefficient is three times the linear coefficient": 1,
+    "The apparent expansion of a liquid is less than its real expansion": 1,
+    "The density of water is maximum near 4 degrees Celsius": 1,
+    "A vessel filled to the brim with water at 4 degrees Celsius overflows when the water is cooled below 4 degrees": 1,
+    "A pendulum clock runs slow when its rod is heated": 1,
+    "The density of a solid decreases when it is heated": 1,
+    "Heating a bimetallic strip puts the metal of larger coefficient on the outer convex side": 1,
+    "Two rods keep a constant length difference only when the products of their lengths and coefficients are equal": 1,
+    "The apparent coefficient of a liquid can be negative when the vessel expands faster than the liquid": 1,
+    "A hole in a heated metal plate becomes smaller as the metal swells into it": 0,
+    "For an isotropic solid the areal coefficient is three times the linear coefficient": 0,
+    "The apparent expansion of a liquid exceeds its real expansion": 0,
+    "Water filled to the brim at 4 degrees Celsius falls in level when cooled below that temperature": 0,
+    "A pendulum clock gains time when its rod is heated": 0,
+    "The density of a solid increases when it is heated at constant pressure": 0,
+    "On heating a bimetallic strip, the metal of smaller coefficient lies on the outer convex side": 0,
+    "Two rods of equal length always keep the same length difference at every temperature": 0,
+}
+
+
+def _p09_pair_judge(p, opts):
+    t = (_P09_FACTS[p["s1"]], _P09_FACTS[p["s2"]])
+    return {(1, 1): r"\text{Both I and II are true}", (1, 0): r"\text{I is true but II is false}",
+            (0, 1): r"\text{I is false but II is true}", (0, 0): r"\text{Both I and II are false}"}[t]
+
+
+# assertion -> true?; reason -> (true?, start of the assertion that it explains)
+_P09_ASSERTIONS = {
+    "A circular hole in a metal plate grows when the plate is heated": 1,
+    "A pendulum clock loses time on a hot day": 1,
+    "Water filled to the brim at 4 degrees Celsius overflows when it is cooled to 0 degrees": 1,
+    "A liquid appears to expand less in a vessel that itself expands a lot": 1,
+    "Two rods can keep the same length difference at every temperature": 1,
+    "A heated bimetallic strip bends towards the metal of smaller coefficient": 1,
+    "The density of a brass block falls when the block is heated": 1,
+    "A river bridge needs expansion gaps in its girders": 1,
+    "The cubical coefficient of a solid is twice its linear coefficient": 0,
+    "A hole in a heated plate shrinks because the metal expands into it": 0,
+    "On cooling below 4 degrees, a vessel brim-full of water falls in level": 0,
+    "A pendulum clock gains time when its pendulum rod is heated": 0,
+    "A pendulum clock with a heated rod runs slow": 1,
+    "The apparent coefficient of a liquid is always greater than its real coefficient": 0,
+    "The volume of a heated solid increases": 1,
+    "A solid becomes less dense when it is heated": 1,
+}
+_P09_REASONS = {
+    "Every linear dimension of the plate, the diameter of the hole included, increases by the same fraction": (1, "A circular hole"),
+    "The period of a pendulum increases with the length of its rod": (1, "A pendulum clock"),
+    "The volume of water is minimum at 4 degrees Celsius": (1, "Water filled"),
+    "Part of the expansion of the liquid is taken up by the growing capacity of the vessel": (1, "A liquid appears"),
+    "Their increases in length are equal for every temperature rise": (1, "Two rods can"),
+    "The metal of larger coefficient expands more and forms the longer outer arc": (1, "A heated bimetallic"),
+    "Its volume increases while its mass remains the same": (1, "The density of a brass"),
+    "The girders become longer in summer": (1, "A river bridge"),
+    "Each of the three dimensions of the solid grows by the same fraction on heating": (1, None),
+    "Every length in the plate, hole diameters included, grows on heating": (1, None),
+    "Water expands on cooling below 4 degrees": (1, None),
+    "The time period of a pendulum is proportional to the square root of its length": (1, None),
+    "The mass of the bob increases with temperature": (0, None),
+    "Heating a vessel increases its capacity": (1, None),
+    "Water has its greatest density at 4 degrees Celsius": (1, None),
+    "The linear coefficient of an isotropic solid is the same in every direction": (1, None),
+}
+
+
+def _p09_reason_judge(p, opts):
+    a_true, (r_true, about) = _P09_ASSERTIONS[p["A"]], _P09_REASONS[p["R"]]
+    if not a_true:
+        if not r_true:
+            raise AssertionError("P09 assertion-reason row has both sentences false")
+        return r"\text{A is false but R is true}"
+    if not r_true:
+        return r"\text{A is true but R is false}"
+    return r"\text{A and R are true; R explains A}" if about and p["A"].startswith(about) else r"\text{A and R are true; R does not explain A}"
+
+
 SPECS = {
     # E07
     "inverting_gain": {
@@ -5679,6 +6249,218 @@ SPECS = {
         "params": {"T": r"\$T=(\d+)", "A": r"\$A=(\d+)"},
         "compute": lambda p: p["T"] * p["A"],
     },
+    # Phase-20 P07 · Surface Tension new templates. SI balances are solved from
+    # first principles; text entries use the _p07_* judges above SPECS.
+    "sft_coalesce_energy_ratio": {
+        "params": {"n": r"\$n=(\d+)\$"},
+        "counts": {"fi": r"ratio \(final"},
+        "compute": lambda p: (_p07_area_sum(1, 1) / _p07_area_sum(p["n"], _p07_split_radius(p["n"], 1))) ** (1 if p["fi"] else -1),
+    },
+    "sft_split_energy_gain": {
+        "params": {"R": r"\$R=(\d+)", "n": r"\$n=(\d+)\$", "T": r"\$T=([\d.]+)"},
+        "compute": lambda p: 4 * p["T"] * (_p07_area_sum(p["n"], _p07_split_radius(p["n"], p["R"])) - p["R"]**2),
+    },
+    "sft_split_work_symbolic": {
+        "params": {"n": r"\$n=(\d+)\$"},
+        "counts": {"dia": r"diameter \$D\$"},
+        "compute": lambda p: 4 * (_p07_area_sum(p["n"], _p07_split_radius(p["n"], 1)) - 1) / (4 if p["dia"] else 1),
+    },
+    "sft_split_work_two_ways": {
+        "params": {"n1": r"\$n_1=(\d+)\$", "W1": r"\$W_1=(\d+)", "n2": r"\$n_2=(\d+)\$"},
+        "compute": lambda p: p["W1"] * (_p07_area_sum(p["n2"], _p07_split_radius(p["n2"], 1)) - 1)
+        / (_p07_area_sum(p["n1"], _p07_split_radius(p["n1"], 1)) - 1),
+    },
+    "sft_coalesce_released_numeric": {
+        "params": {"n": r"\$n=(\d+)\$", "r": r"\$r=(\d+)", "T": r"\$T=([\d.]+)"},
+        "compute": lambda p: 4 * p["T"] * (_p07_area_sum(p["n"], p["r"]) - _p07_balance(_P07_X**3 - p["n"] * p["r"]**3, _P07_X)**2),
+    },
+    "sft_coalesce_released_symbolic": {
+        "params": {"n": r"\$n=(\d+)\$"},
+        "compute": lambda p: 4 * (_p07_area_sum(p["n"], 1) - _p07_balance(_P07_X**3 - p["n"], _P07_X)**2),
+    },
+    "sft_coalesce_released_radical": {
+        "params": {"n": r"\$n=(\d+)\$"},
+        "text": True,
+        "compute": _p07_radical_judge,
+    },
+    "sft_bubble_expansion_work": {
+        "params": {"T": r"\$T=([\d.]+)", "a": r"from \$(\d+)", "b": r"to \$(\d+)"},
+        "counts": {"dia": r"its diameter has grown"},
+        "compute": lambda p: 2 * 4 * p["T"] * (p["b"]**2 - p["a"]**2) / (4 if p["dia"] else 1) * 100,
+    },
+    "sft_bubble_new_radius": {
+        "params": {"a": r"\$r_1=(\d+)", "W": r"\$W=(\d+)\\pi", "T": r"\$T=([\d.]+)"},
+        "compute": lambda p: _p07_balance(8 * p["T"] * (_P07_X**2 - p["a"]**2) * 100 - p["W"], _P07_X),
+    },
+    "sft_submerged_bubble_pressure": {
+        "params": {"r": r"\$r=(\d+)", "h": r"\$h=(\d+)", "rho": r"\\rho=(\d+)", "T": r"\$T=([\d.]+)", "g": r"\$g=(\d+)"},
+        "compute": lambda p: p["rho"] * p["g"] * p["h"] / 100 + 2 * p["T"] / (p["r"] / 1000),
+    },
+    "sft_submerged_bubble_tension": {
+        "params": {"r": r"\$r=(\d+)", "h": r"\$h=(\d+)", "rho": r"\\rho=(\d+)", "dP": r"gauge pressure of the air in the bubble is \$(\d+)", "g": r"\$g=(\d+)"},
+        "compute": lambda p: _p07_balance(p["rho"] * p["g"] * p["h"] / 100 + 2 * _P07_X / (p["r"] / 1000) - p["dP"], _P07_X) * 1000,
+    },
+    "sft_common_surface_radius": {
+        "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)"},
+        "compute": lambda p: _p07_balance(4 / _P07_X - 4 / p["a"] + 4 / p["b"], _P07_X),
+    },
+    "sft_excess_pressure_volume_ratio": {
+        "params": {"k": r"\$k=([^$]+)\$"},
+        "compute": lambda p: _p07_balance(4 / _P07_X - 4 * p["k"], _P07_X)**3,
+    },
+    "sft_absolute_pressure_volume_ratio": {
+        "params": {"p1": r"\$P_1=([\d.]+)", "p2": r"\$P_2=([\d.]+)", "p0": r"outside is \$(\d+)"},
+        "compute": lambda p: ((4 / (p["p1"] - p["p0"])) / (4 / (p["p2"] - p["p0"])))**3,
+    },
+    "sft_vacuum_bubbles_merge": {
+        "params": {"a": r"\$r_1=(\d+)", "b": r"\$r_2=(\d+)"},
+        "compute": lambda p: _p07_balance((4 / _P07_X) * _P07_X**3 - (4 / p["a"]) * p["a"]**3 - (4 / p["b"]) * p["b"]**3, _P07_X),
+    },
+    "sft_concentric_bubble_radius": {
+        "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)"},
+        "compute": lambda p: _p07_balance(4 / _P07_X - 4 / p["a"] - 4 / p["b"], _P07_X),
+    },
+    "sft_column_balances_bubble": {
+        "params": {"h": r"\$h=(\d+)", "rho": r"\\rho=(\d+)", "T": r"\$T=([\d.]+)", "g": r"\$g=(\d+)"},
+        "compute": lambda p: 2 * _p07_balance(4 * p["T"] / _P07_X - p["rho"] * p["g"] * p["h"] / 1000, _P07_X) * 1000,
+    },
+    "sft_drop_tension_from_excess": {
+        "params": {"r": r"\$r=(\d+)", "dP": r"\\Delta P=(\d+)"},
+        "compute": lambda p: _p07_balance(2 * _P07_X / (p["r"] / 1000) - p["dP"], _P07_X) * 1000,
+    },
+    "sft_half_immersed_drop": {
+        "params": {"d": r"\$d=(\d+)", "rho": r"\\rho=(\d+)", "T": r"\$T=([\d.]+)", "g": r"\$g=(\d+)"},
+        "compute": lambda p: _p07_balance(sp.Rational(4, 3) * _P07_X**2 * p["d"] * p["g"]
+                                          - sp.Rational(2, 3) * _P07_X**2 * p["rho"] * p["g"] - 2 * p["T"], _P07_X) * 1000,
+    },
+    "sft_coalesce_energy_per_volume": {
+        "params": {"r": r"\$r=(\d+)", "R": r"\$R=(\d+)", "T": r"\$T=([\d.]+)"},
+        "compute": lambda p: p["T"] * 1000 * ((p["R"] / p["r"])**3 * 4 * p["r"]**2 - 4 * p["R"]**2) / (sp.Rational(4, 3) * p["R"]**3),
+    },
+    "sft_capillary_percent_change": {
+        "params": {"t": r"surface tension \w+ by \$(\d+)", "r": r"radius of the tube \w+ by \$(\d+)", "d": r"density of the liquid \w+ by \$(\d+)"},
+        "stem_flags": {"t": r"surface tension decreases", "r": r"radius of the tube decreases", "d": r"density of the liquid decreases"},
+        # first-order change of h = 2T/(rho g r): derivative at zero of the scaled height
+        "compute": lambda p: sp.diff((1 + p["t"] * _P07_X) / ((1 + p["r"] * _P07_X) * (1 + p["d"] * _P07_X)), _P07_X).subs(_P07_X, 0),
+    },
+    "sft_capillary_liquid_b": {
+        "params": {"h": r"\$h_A=(\d+)", "p": r"surface tension \$(\d+)\$ times", "q": r"density \$(\d+)\$ times"},
+        "compute": lambda p: _p07_balance(p["q"] * _P07_X / p["p"] - p["h"], _P07_X),
+    },
+    "sft_capillary_inclined": {
+        "params": {"rho": r"density \$(\d+)", "th": r"angle of contact is \$(\d+)\^\\circ\$", "r": r"\$r=([\d.]+)", "T": r"\$T=([\d.]+)", "c": r"\\cos\\alpha=([^$]+)\$", "g": r"\$g=(\d+)"},
+        "compute": lambda p: _p07_balance(p["rho"] * p["g"] * _P07_X * p["c"] - 2 * p["T"] * sp.cos(sp.rad(p["th"])) / (p["r"] / 1000), _P07_X) * 100,
+    },
+    "sft_tension_from_capillary": {
+        "params": {"th": r"angle of contact is close to \$(\d+)\^\\circ\$", "rho": r"\\rho=(\d+)", "h": r"\$h=(\d+)", "r": r"\$r=([\d.]+)", "g": r"\$g=(\d+)"},
+        "compute": lambda p: _p07_balance(2 * _P07_X * sp.cos(sp.rad(p["th"])) / (p["r"] / 1000) - p["rho"] * p["g"] * p["h"] / 100, _P07_X) * 1000,
+    },
+    "sft_capillary_tangent_angle": {
+        "params": {"rho": r"density \$(\d+)", "r": r"\$r=([\d.]+)", "T": r"\$T=([\d.]+)", "phi": r"\\varphi=(\d+)", "g": r"\$g=(\d+)"},
+        "compute": lambda p: 2 * p["T"] * sp.cos(sp.rad(p["phi"] / 2)) / (p["rho"] * p["g"] * p["r"] / 1000) * 100,
+    },
+    "sft_depression_rise_radius_ratio": {
+        "params": {"a": r"\$a=(\d+)", "b": r"\$b=(\d+)", "tP": r"\\theta_P=(\d+)", "tQ": r"\\theta_Q=(\d+)"},
+        "compute": lambda p: sp.Abs(sp.Integer(p["a"]) * sp.cos(sp.rad(p["tP"])) / p["b"]) / sp.cos(sp.rad(p["tQ"])),
+    },
+    "sft_capillary_mass_scaling": {
+        "params": {"M": r"\$M=(\d+)", "k": r"with \$k=([^$]+)\$"},
+        # volume pi r^2 h with h -> h/k when r -> k r
+        "compute": lambda p: p["M"] * p["k"]**2 * (1 / p["k"]),
+    },
+    "sft_utube_level_difference": {
+        "params": {"rho": r"density \$(\d+)", "th": r"angle of contact \$(\d+)\^\\circ\$", "d1": r"\$d_1=(\d+)", "d2": r"\$d_2=(\d+)", "T": r"\$T=([\d.]+)", "g": r"\$g=(\d+)"},
+        "compute": lambda p: (2 * p["T"] / (p["d1"] / 2000) - 2 * p["T"] / (p["d2"] / 2000)) * sp.cos(sp.rad(p["th"])) / (p["rho"] * p["g"]) * 1000,
+    },
+    "sft_contact_cosine_ratio": {
+        "params": {"K": r"with \$K=([^$]+)\$"},
+        "counts": {"up": r"Liquid \$B\$ rises"},
+        "text": True,
+        "compute": _p07_cosine_judge,
+    },
+    "sft_capillary_relation_set": {
+        "params": {"lhs": r"and \$(?:r|\\rho)_(\d)=\d", "k": r"_\d=(\d+)(?:r|\\rho)_"},
+        "strings": ("lhs",),
+        "text": True,
+        "compute": _p07_relation_judge,
+    },
+    "sft_statement_pair": {
+        "params": {"s1": r"Statement I: (.+?)\. Statement II", "s2": r"Statement II: (.+?)\. Choose"},
+        "strings": ("s1", "s2"),
+        "text": True,
+        "compute": _p07_pair_judge,
+    },
+    "sft_statement_select": {
+        "params": {"P": r"\(P\) (.+?)\. \(Q", "Q": r"\(Q\) (.+?)\. \(R", "R": r"\(R\) (.+?)\. \(S", "S": r"\(S\) (.+?)\. The correct"},
+        "strings": ("P", "Q", "R", "S"),
+        "text": True,
+        "compute": _p07_select_judge,
+    },
+    "sft_assertion_reason": {
+        "params": {"A": r"Assertion \(A\): (.+?)\. Reason", "R": r"Reason \(R\): (.+?)\. Choose"},
+        "strings": ("A", "R"),
+        "text": True,
+        "compute": _p07_reason_judge,
+    },
+    "sft_unit_forms": {
+        "params": {"name": r"SI unit of \$\\text\{([^}]+)\}\$"},
+        "strings": ("name",),
+        "text": True,
+        "compute": _p07_unit_judge,
+    },
+    "sft_same_dimensions": {
+        "params": {"name": r"dimensions of \$\\text\{([^}]+)\}\$"},
+        "strings": ("name",),
+        "text": True,
+        "compute": _p07_dims_judge,
+    },
+    "sft_proportionality": {
+        "params": {"name": r"the \$\\text\{([^}]+)\}\$ is", "way": r"(directly|inversely) proportional"},
+        "strings": ("name", "way"),
+        "text": True,
+        "compute": _p07_power_judge,
+    },
+    "sft_short_tube_meniscus": {
+        "params": {"h": r"\$h=(\d+)", "r": r"\$r=(\d+)", "l": r"\\ell=(\d+)"},
+        "compute": lambda p: _p07_balance(1 / _P07_X - p["l"] / (p["r"] * p["h"]), _P07_X),
+    },
+    "sft_film_slider_force": {
+        "params": {"T": r"\$T=([\d.]+)", "L": r"\$L=(\d+)"},
+        "compute": lambda p: 2 * p["T"] * p["L"] / 100 * 1000,
+    },
+    "sft_ring_pull_force": {
+        "params": {"r": r"\$r=(\d+)", "T": r"\$T=([\d.]+)"},
+        "compute": lambda p: 2 * (2 * p["r"] / 100) * p["T"] * 1000,
+    },
+    "sft_floating_needle": {
+        "params": {"L": r"\$L=(\d+)", "T": r"\$T=([\d.]+)", "g": r"\$g=(\d+)"},
+        "compute": lambda p: _p07_balance(_P07_X * p["g"] - 2 * p["T"] * p["L"] / 100, _P07_X) * 10**6,
+    },
+    "sft_film_area_work": {
+        "params": {"T": r"\$T=([\d.]+)", "a": r"from \$(\d+)", "b": r"from \$\d+\\,\\text\{cm\}\\times(\d+)",
+                   "c": r"to \$(\d+)", "d": r"to \$\d+\\,\\text\{cm\}\\times(\d+)"},
+        "compute": lambda p: 2 * p["T"] * (p["c"] * p["d"] - p["a"] * p["b"]) / 10**4 * 10**6,
+    },
+    "sft_plates_film_force": {
+        "params": {"th": r"contact angle \$(\d+)\^\\circ\$", "T": r"\$T=([\d.]+)", "A": r"\$A=(\d+)", "d": r"\$d=([\d.]+)"},
+        "compute": lambda p: p["T"] * sp.cos(sp.rad(p["th"])) / (p["d"] / 2000) * p["A"] / 10**4,
+    },
+    "sft_capillary_in_lift": {
+        "params": {"h": r"\$h=(\d+)", "acc": r"\$a=(\d+)", "g": r"\$g=(\d+)"},
+        "counts": {"up": r"accelerates upward"},
+        "compute": lambda p: _p07_balance((p["g"] + (p["acc"] if p["up"] else -p["acc"])) * _P07_X - p["g"] * p["h"], _P07_X),
+    },
+    "sft_dropper_mass": {
+        "params": {"T": r"\$T=([\d.]+)", "r": r"\$r=(\d+)", "g": r"\$g=(\d+)"},
+        "compute": lambda p: _p07_balance(_P07_X * p["g"] - 2 * p["T"] * p["r"] / 1000, _P07_X) * 10**6,
+    },
+    "sft_capillary_height_radius": {
+        "params": {"h": r"\$h_1=(\d+)", "r": r"\$r_1=(\d+)", "x": r"\$[hr]_2=(\d+)"},
+        "counts": {"gives_r": r"\$r_2="},
+        # the weight of the raised column per unit rim length, rho g h r/2, equals T in both tubes
+        "check_stem": lambda s, p: ("climbs to (in cm)" in s) == bool(p["gives_r"]),
+        "compute": lambda p: _p07_balance(p["x"] * _P07_X / 2 - p["h"] * p["r"] / 2, _P07_X),
+    },
     # P08
     "flu_upthrust": {
         "params": {"rho": r"\\rho=(\d+)", "V": r"\$V=(\d+)"},
@@ -5696,6 +6478,432 @@ SPECS = {
         "params": {"h": r"\$h=(\d+)"},
         "compute": lambda p: sp.sqrt(2 * 10 * p["h"]),
     },
+    # P08 exact-four templates: every answer is the root of a balance written from
+    # first principles; `need` lists the printed conditions that select the law.
+    "flu_depth_pressure_percent": _p08_spec(
+        ("total pressure on a diver", "increases by (in percent)"),
+        lambda p: ((p["P0"] + p["k"] * (p["P"] - p["P0"])) / p["P"] - 1) * 100,
+        P=r"lake is $#\times10^5\,\text{Pa}$", P0=r"atmospheric pressure is $#\times10^5\,\text{Pa}$", k=r"goes to $#$ times that depth"),
+    "flu_depth_difference": _p08_spec(
+        ("at a greater depth", "difference between the two depths is (in m)"),
+        lambda p: _p08_root(p["P1"] * 10**5 + p["rho"] * p["g"] * _P08_X - p["P2"] * 10**5),
+        rho=r"\rho=#\,\text{kg/m}^3$", P1=r"P_1=#\times10^5\,\text{Pa}$", P2=r"P_2=#\times10^5\,\text{Pa}$", g=r"$g=#\,\text{m/s}^2$"),
+    "flu_base_force": _p08_spec(
+        ("vertical cylindrical vessel", "open to the atmosphere", r"atmospheric pressure is $10^5\,\text{Pa}$", "force exerted by the liquid on the base is (in N)"),
+        lambda p: _p08_root(_P08_X / (p["S"] / 10**4) - _P08_PA - p["rho"] * p["g"] * p["h"] / 100),
+        S=r"base of area $#\,\text{cm}^2$", h=r"height of $#\,\text{cm}$", rho=r"density $#\,\text{kg/m}^3$", g=r"$g=#\,\text{m/s}^2$"),
+    "flu_partition_force": _p08_spec(
+        ("vertical partition", "filled to the same level", "net force of the two liquids on the window is (in N)"),
+        lambda p: abs((_P08_PA + p["r2"] * p["g"] * p["h"]) - (_P08_PA + p["r1"] * p["g"] * p["h"])) * p["S"] / 10**4,
+        r1=r"densities $#\,\text{kg/m}^3$", r2=r"and $#\,\text{kg/m}^3$", S=r"window of area $#\,\text{cm}^2$", h=r"depth of $#\,\text{m}$", g=r"$g=#\,\text{m/s}^2$"),
+    "flu_lift_pressure": _p08_spec(
+        ("greatest extra pressure", "hydraulic lift", "both pistons at the same level", "smaller piston is (in kPa)"),
+        lambda p: _p08_root(_P08_X * 1000 * p["S"] / 10**4 - p["M"] * p["g"]),
+        M=r"up to $#\,\text{kg}$", S=r"area $#\,\text{cm}^2$", g=r"$g=#\,\text{m/s}^2$"),
+    "flu_lift_work": _p08_spec(
+        ("ideal hydraulic lift", "on the input piston raises the output piston slowly", "work done on the load is (in J)"),
+        # equal swept volumes give the travel of the input piston; no work is lost
+        lambda p: p["F"] * _p08_root(p["s1"] * _P08_X - p["s2"] * p["d"]) / 100,
+        s1=r"areas $#\,\text{cm}^2$", s2=r"and $#\,\text{cm}^2$ respectively", F=r"force of $#\,\text{N}$", d=r"through $#\,\text{cm}$"),
+    "flu_press_diameter": _p08_spec(
+        ("The diameter of the larger piston is then made", "that of the smaller piston is reduced to", "same mass on the smaller piston", "balances a load of (in kg)"),
+        lambda p: _p08_root(_P08_X / p["k"]**2 - (p["M"] / 1**2) / (1 / p["q"])**2),
+        M=r"load of $#\,\text{kg}$", k=r"made $#$ times as large", q=r"\dfrac{1}{#}$ of its value"),
+    "flu_connected_vessels": _p08_spec(
+        ("Two identical vertical cylindrical vessels", "joined at the bottom", "until the levels become equal is (in kJ)"),
+        # weight times height of the centre of mass, before and after
+        lambda p: p["rho"] * p["g"] * p["S"] * (p["h1"] * p["h1"] / 2 + p["h2"] * p["h2"] / 2 - (p["h1"] + p["h2"]) * (p["h1"] + p["h2"]) / 4) / 1000,
+        S=r"base area $#\,\text{m}^2$", h1=r"heights of $#\,\text{m}$", h2=r"and $#\,\text{m}$", rho=r"water is $#\,\text{kg/m}^3$", g=r"$g=#\,\text{m/s}^2$"),
+    "flu_barometer_lift": _p08_spec(
+        ("mercury barometer in a lift at rest", "air pressure in it stays the same", "now reads (in cm)"),
+        lambda p: _p08_root((p["g"] + {"upwards": 1, "downwards": -1}[p["way"]] * p["acc"]) * _P08_X - p["g"] * p["h"]),
+        words=("way",), h=r"reads $#\,\text{cm}$", way=r"accelerates $\text{&}$", acc=r"at $#\,\text{m/s}^2$", g=r"$g=#\,\text{m/s}^2$"),
+    "flu_utube_liquids": _p08_spec(
+        ("open at both ends", "rests on liquid $C$", "rests on $A$", "right limb holds only $C$", r"density of $C$ is (in $\text{kg/m}^3$)"),
+        lambda p: _p08_root(p["ra"] * p["ha"] + p["rb"] * p["hb"] - _P08_X * p["hc"]),
+        ra=r"liquid $A$ (density $#\,\text{kg/m}^3$", ha=r"liquid $A$ (density $@height $#\,\text{cm}$", rb=r"liquid $B$ (density $#\,\text{kg/m}^3$",
+        hb=r"liquid $B$ (density $@height $#\,\text{cm}$", hc=r"surface is $#\,\text{cm}$ above the boundary between $A$ and $C$"),
+    "flu_rotating_vessel": _p08_spec(
+        ("rotates about its vertical axis", "covers the whole base", "higher at the wall than on the axis by (in cm)"),
+        # surface slope w^2 x / g, integrated from the axis to the wall
+        lambda p: sp.integrate(p["w"]**2 * _P08_X / p["g"], (_P08_X, 0, p["r"] / 100)) * 100,
+        r=r"radius $#\,\text{cm}$", w=r"at $#\,\text{rad/s}$", g=r"$g=#\,\text{m/s}^2$"),
+    "flu_rotating_tube": _p08_spec(
+        ("completely filled", "horizontal plane about one of its ends", "force of the liquid on the closed far end is (in N)"),
+        lambda p: sp.integrate((p["m"] / 1000) / (p["L"] / 100) * p["w"]**2 * _P08_X, (_P08_X, 0, p["L"] / 100)),
+        L=r"length $#\,\text{cm}$", m=r"filled with $#\,\text{g}$", w=r"at $#\,\text{rad/s}$"),
+    "flu_bubble_rises": _p08_spec(
+        ("air bubble", "rises to the surface", r"atmospheric pressure is $10^5\,\text{Pa}$", "Neglecting surface tension", r"volume at the surface is (in $\text{cm}^3$)"),
+        lambda p: _p08_root(_P08_PA * _P08_X / (273 + p["t2"]) - (_P08_PA + p["rho"] * p["g"] * p["d"]) * p["V"] / (273 + p["t1"])),
+        V=r"volume of $#\,\text{cm}^3$", d=r"depth of $#\,\text{m}$", t1=r"lake, where the temperature is $#^\circ\text{C}$", t2=r"surface, where the temperature is $#^\circ\text{C}$",
+        rho=r"water is $#\,\text{kg/m}^3$", g=r"$g=#\,\text{m/s}^2$"),
+    "flu_submerged_height": _p08_spec(
+        ("cubical block", "floats upright", "submerged part is (in cm)"),
+        lambda p: _p08_root(p["rb"] * p["H"] - p["rl"] * _P08_X),
+        H=r"side $#\,\text{cm}$", rb=r"and density $#\,\text{kg/m}^3$", rl=r"liquid of density $#\,\text{kg/m}^3$"),
+    "flu_volume_outside": _p08_spec(
+        ("solid cube", "floats", r"above the liquid surface is (in $\text{cm}^3$)"),
+        lambda p: _p08_root(p["rho"] * (p["e"]**3 - _P08_X) - p["m"]),
+        m=r"mass $#\,\text{g}$", e=r"edge $#\,\text{cm}$", rho=r"density $#\,\text{g/cm}^3$"),
+    "flu_extra_load_depth": _p08_spec(
+        ("wooden cube", "floats upright", "still floats with its top above water", "mass of the metal piece is (in g)"),
+        lambda p: _p08_root(p["rho"] * p["e"] * p["e"] * p["y"] - _P08_X),
+        e=r"edge $#\,\text{cm}$", rho=r"water of density $#\,\text{g/cm}^3$", y=r"further $#\,\text{cm}$"),
+    "flu_max_load": _p08_spec(
+        ("cubical block", "greatest mass", "without its top going under water is (in kg)"),
+        lambda p: _p08_root(p["rho"] * (p["e"] / 100)**3 * p["f"] / 100 + _P08_X - p["rho"] * (p["e"] / 100)**3),
+        e=r"side $#\,\text{cm}$", rho=r"water of density $#\,\text{kg/m}^3$", f=r"with $#\%$ of its volume under water"),
+    "flu_hollow_sphere": _p08_spec(
+        ("concentric spherical cavity", "just floats when fully submerged in water", "radius of the cavity is (in cm)"),
+        lambda p: _p08_root(p["u"] * (p["R"]**3 - _P08_X**3) - p["w"] * p["R"]**3),
+        R=r"outer radius $#\,\text{cm}$", u=r"relative density of its material is $\dfrac{#}", w=r"relative density of its material is $\dfrac{@}{#}$"),
+    "flu_variable_density": _p08_spec(
+        ("solid sphere of radius $R$", "least density of a liquid in which the sphere can float", r"\rho(r)=\rho_0\left(1-\dfrac", r"k\rho_0$"),
+        lambda p: sp.integrate(4 * _P08_X**2 * (1 - _P08_X**p["n"] / p["q"]), (_P08_X, 0, 1)) / sp.Rational(4, 3),
+        extra=lambda s, p: p["n"] == p["n2"], n=r"\dfrac{r^{#}}", q=r"}}{#R^{", n2=r"R^{#}"),
+    "flu_two_liquid_cylinder": _p08_spec(
+        ("do not mix", "axis vertical", "being in the denser liquid and the rest in the other liquid", r"density of the cylinder is (in $\text{kg/m}^3$)"),
+        lambda p: _p08_root(_P08_X * p["L"] - max(p["r1"], p["r2"]) * p["y"] - min(p["r1"], p["r2"]) * (p["L"] - p["y"])),
+        r1=r"densities $#\,\text{kg/m}^3$", r2=r"and $#\,\text{kg/m}^3$", L=r"length $#\,\text{cm}$", y=r"vertical, $#\,\text{cm}$"),
+    "flu_oil_layer": _p08_spec(
+        ("just covers the top of the block", "is in water and the rest is in oil", r"density of the oil is (in $\text{kg/m}^3$)"),
+        lambda p: _p08_root(p["rho"] * p["f2"] + _P08_X * (100 - p["f2"]) - p["rho"] * p["f1"]),
+        rho=r"water of density $#\,\text{kg/m}^3$", f1=r"with $#\%$ of its volume submerged", f2=r"Now $#\%$ of the volume of the block"),
+    "flu_interface_ratio": _p08_spec(
+        ("floats, completely covered, at the boundary", "(volume in the lighter liquid) : (volume in the denser liquid)"),
+        lambda p: _p08_root(p["r"] * (_P08_X + 1) - min(p["r1"], p["r2"]) * _P08_X - max(p["r1"], p["r2"])),
+        r=r"solid of density $#\,\text{kg/m}^3$", r1=r"liquids of densities $#\,\text{kg/m}^3$", r2=r"and $#\,\text{kg/m}^3$"),
+    "flu_ice_melts": {
+        "params": {"liq": _p08_rx(r"pure ice floats in a liquid of density $#\,\text{kg/m}^3$"), "thing": _p08_rx(r"piece of ice with $\text{&}$ frozen inside it floats in a beaker of water")},
+        "optional": {"liq": 0, "thing": 0}, "strings": ("thing",), "text": True,
+        "check_stem": lambda s, p: bool(p["liq"]) != bool(p["thing"]) and "After all the ice has melted" in s
+        and (bool(p["thing"]) or (r"density of water is $1000\,\text{kg/m}^3$" in s and "simply add" in s)),
+        "compute": _p08_ice_judge,
+    },
+    "flu_boat_stone": _p08_spec(
+        ("A boat carrying a stone", "dropped into the water and sinks", "water level in the tank falls by (in mm)"),
+        lambda p: _p08_root(p["S"] * _P08_X / 1000 - p["m"] / p["w"] + p["m"] / p["rho"]),
+        m=r"mass $#\,\text{kg}$", rho=r"and density $#\,\text{kg/m}^3$", S=r"area $#\,\text{m}^2$", w=r"water of density $#\,\text{kg/m}^3$"),
+    "flu_equal_weights": _p08_spec(
+        ("in air", "fully immersed in water", "apparent weight of $X$ exceeds that of $Y$ by (in N)"),
+        lambda p: (p["W"] - p["W"] / p["d1"]) - (p["W"] - p["W"] / p["d2"]),
+        W=r"each weigh $#\,\text{N}$", d1=r"relative densities are $#$", d2=r"and $#$ respectively"),
+    "flu_sinking_acceleration": _p08_spec(
+        ("released from rest deep inside a lake", "Viscous forces and the added mass of the water are ignored", r"sinks with an acceleration of (in $\text{m/s}^2$)"),
+        lambda p: _p08_root(p["s"] * p["g"] - p["g"] - p["s"] * _P08_X),
+        s=r"relative density $#$", g=r"$g=#\,\text{m/s}^2$"),
+    "flu_float_oscillation": _p08_spec(
+        ("floats upright", "pushed down slightly and released", "neglecting viscosity", "angular frequency of its oscillation is (in rad/s)"),
+        lambda p: _p08_root(p["rb"] * p["H"] / 100 * _P08_X**2 - p["rl"] * p["g"]),
+        H=r"height $#\,\text{cm}$", rb=r"and density $#\,\text{kg/m}^3$", rl=r"liquid of density $#\,\text{kg/m}^3$", g=r"$g=#\,\text{m/s}^2$"),
+    "flu_bubble_mass": _p08_spec(
+        ("moves up with an acceleration", "drag and the added mass of the water are ignored", "mass of the ball is (in g)"),
+        lambda p: _p08_root(p["rho"] * p["V"] * p["g"] - _P08_X * p["g"] - _P08_X * p["acc"]),
+        V=r"volume $#\,\text{cm}^3$", rho=r"water of density $#\,\text{g/cm}^3$", acc=r"acceleration of $#\,\text{m/s}^2$", g=r"$g=#\,\text{m/s}^2$"),
+    "flu_warm_water_float": _p08_spec(
+        ("own expansion is negligible", "floats upright", "(density of the liquid at $t_2$) : (density at $t_1$)"),
+        lambda p: _p08_root(_P08_X * (p["L"] - p["x2"]) - (p["L"] - p["x1"])),
+        L=r"length $#\,\text{cm}$", x1=r"with $#\,\text{cm}$ above the surface at temperature $t_1$", x2=r"and $#\,\text{cm}$ above the surface at temperature $t_2$"),
+    "flu_rod_balance": _p08_spec(
+        ("light rod", "on the other side", "rod is horizontal", "mass of the cube is (in g)"),
+        lambda p: _p08_root((_P08_X - p["rho"] * p["e"]**3 * p["f"] / 100) * p["x"] - p["m"] * p["y"]),
+        e=r"edge $#\,\text{cm}$", x=r"hangs from it at $#\,\text{cm}$", m=r"mass of $#\,\text{g}$", y=r"other side at $#\,\text{cm}$",
+        f=r"when $#\%$ of the volume of the cube is under water", rho=r"density $#\,\text{g/cm}^3$"),
+    "flu_liquid_by_weighing": _p08_spec(
+        ("relative density of the liquid is",),
+        lambda p: _p08_root(_P08_X * (p["W1"] - p["W2"]) - (p["W1"] - p["W3"])),
+        W1=r"weighs $#\,\text{N}$ in air", W2=r"$#\,\text{N}$ when fully immersed in water", W3=r"$#\,\text{N}$ when fully immersed in a liquid"),
+    "flu_solid_by_weighing": _p08_spec(
+        (r"density of the metal is (in $\text{kg/m}^3$)",),
+        # upthrust = weight of an equal volume of water
+        lambda p: _p08_root(p["W1"] * p["rho"] - _P08_X * (p["W1"] - p["W2"])),
+        W1=r"weighs $#\,\text{N}$ in air", W2=r"$#\,\text{N}$ when fully immersed in water", rho=r"water of density $#\,\text{kg/m}^3$"),
+    "flu_float_two_liquids": _p08_spec(
+        ("In another liquid", r"density of this liquid is (in $\text{kg/m}^3$)"),
+        lambda p: _p08_root(p["rho"] * p["f1"] - _P08_X * p["f2"]),
+        rho=r"water of density $#\,\text{kg/m}^3$", f1=r"with $#\%$ of its volume submerged. In", f2=r"the same body floats with $#\%$ of its volume submerged"),
+    "flu_hose_holes": _p08_spec(
+        ("leaving each hole is (in m/s)",),
+        lambda p: _p08_root(p["S"] * 100 * p["v"] - p["n"] * p["s"] * _P08_X * 100),
+        v=r"moves at $#\,\text{cm/s}$", S=r"cross-sectional area $#\,\text{cm}^2$", n=r"with $#$ equal holes", s=r"each of area $#\,\text{mm}^2$"),
+    "flu_pipe_speed_ratio": _p08_spec(
+        ("ideal liquid", "flows steadily", "whose diameter varies", "(least speed) : (greatest speed)"),
+        lambda p: _p08_root(_P08_X * p["D"]**2 - p["d"]**2),
+        D=r"greatest value of $#\,\text{cm}$", d=r"least value of $#\,\text{cm}$"),
+    "flu_tank_level_rate": _p08_spec(
+        ("falling at (in mm/s)",),
+        lambda p: _p08_root(p["S"] * 100 * _P08_X - p["s"] * p["v"] * 10),
+        S=r"horizontal cross-section $#\,\text{cm}^2$", s=r"tap of cross-section $#\,\text{mm}^2$", v=r"at $#\,\text{cm/s}$"),
+    "flu_falling_stream": _p08_spec(
+        ("flow is steady and the pressure", "vertically downwards", "atmospheric throughout", r"below the tap is (in $\text{mm}^2$)"),
+        lambda p: _p08_root(_P08_X**2 * (p["u"]**2 + 2 * p["g"] * p["h"] / 100) - (p["S"] * p["u"])**2),
+        u=r"downwards at $#\,\text{m/s}$", S=r"cross-section $#\,\text{mm}^2$", g=r"$g=#\,\text{m/s}^2$", h=r"stream $#\,\text{cm}$ below"),
+    "flu_bernoulli_drop": _p08_spec(
+        ("non-viscous", "horizontal pipe", "pressure there exceeds the pressure at a section", "by (in Pa)"),
+        lambda p: _p08_root(_P08_X + p["rho"] * (p["v"] / 100)**2 / 2 - p["rho"] * (p["v"] / 100 * p["A1"] / p["A2"])**2 / 2),
+        rho=r"density $#\,\text{kg/m}^3$", v=r"speed is $#\,\text{cm/s}$", A1=r"where the cross-section is $#\,\text{cm}^2$", A2=r"at a section of $#\,\text{cm}^2$"),
+    "flu_flow_rate": _p08_spec(
+        ("non-viscous", "horizontal pipe", "from the wide to the narrow part", r"each second is (in $\text{cm}^3$)"),
+        lambda p: _p08_root(p["dP"] - p["rho"] / 2 * ((_P08_X / p["A2"] / 100)**2 - (_P08_X / p["A1"] / 100)**2)),
+        rho=r"density $#\,\text{kg/m}^3$", A1=r"narrows from $#\,\text{cm}^2$", A2=r"to $#\,\text{cm}^2$", dP=r"falls by $#\,\text{Pa}$"),
+    "flu_pressure_fraction": _p08_spec(
+        ("without friction", "horizontal pipe", "speed at the second point is (in m/s)"),
+        lambda p: _p08_root(p["P"] * 1000 + p["rho"] * p["u"]**2 / 2 - p["P"] * 1000 / p["n"] - p["rho"] * _P08_X**2 / 2),
+        rho=r"density $#\,\text{kg/m}^3$", P=r"pressure is $#\,\text{kPa}$", u=r"speed is $#\,\text{m/s}$", n=r"pressure is $\dfrac{1}{#}$ of this value"),
+    "flu_valve_gauge": _p08_spec(
+        ("the flow is steady", "horizontal water pipe", "friction is negligible", "speed of the water in the pipe is (in m/s)"),
+        lambda p: _p08_root(p["P1"] * 1000 - p["P2"] * 1000 - p["rho"] * _P08_X**2 / 2),
+        P1=r"reads $#\,\text{kPa}$ while the valve at its end is closed", P2=r"it reads $#\,\text{kPa}$", rho=r"water is $#\,\text{kg/m}^3$"),
+    "flu_wing_lift": _p08_spec(
+        ("total wing area", "flies level at constant speed", "mass of the aeroplane is (in kg)"),
+        lambda p: _p08_root(p["rho"] / 2 * (p["v2"]**2 - p["v1"]**2) * p["S"] - _P08_X * p["g"]),
+        S=r"wing area of $#\,\text{m}^2$", v1=r"$#\,\text{m/s}$ over the lower surface", v2=r"$#\,\text{m/s}$ over the upper surface", rho=r"air is $#\,\text{kg/m}^3$", g=r"$g=#\,\text{m/s}^2$"),
+    "flu_wing_percent": _p08_spec(
+        ("total wing area", "level flight", "The mean of the air speeds over the upper and lower wing surfaces", "as a percentage of their mean, is"),
+        lambda p: _p08_root(p["rho"] / 2 * p["S"] * p["v"]**2 * ((1 + _P08_X / 200)**2 - (1 - _P08_X / 200)**2) - p["M"] * 1000 * p["g"]),
+        M=r"mass $#\times10^3\,\text{kg}$", S=r"wing area $#\,\text{m}^2$", v=r"surfaces is $#\,\text{m/s}$", rho=r"air is $#\,\text{kg/m}^3$", g=r"$g=#\,\text{m/s}^2$"),
+    "flu_bernoulli_form": _p08_spec(
+        ("incompressible, non-viscous liquid flows steadily", r"pressure $P$, density $\rho$, speed $v$ and height $h$", "has the same value"),
+        _p08_bernoulli_judge, words=("basis",), text=True, basis=r"an energy per $\text{&}$"),
+    "flu_loaded_tank": _p08_spec(
+        ("light, close-fitting piston", "small hole", "leaves the hole at (in m/s)"),
+        lambda p: _p08_root(p["rho"] * _P08_X**2 / 2 - p["rho"] * p["g"] * p["h"] / 100 - p["M"] * p["g"] / p["S"]),
+        S=r"cross-section $#\,\text{m}^2$", M=r"load of $#\,\text{kg}$", h=r"$#\,\text{cm}$ below the piston", rho=r"water is $#\,\text{kg/m}^3$", g=r"$g=#\,\text{m/s}^2$"),
+    "flu_jet_range": _p08_spec(
+        ("wide open tank", "small hole", "strikes the ground at a horizontal distance from the hole of (in cm)"),
+        # speed from the head above the hole, time from the free fall to the ground (g cancels)
+        lambda p: sp.sqrt(2 * 1000 * p["y"]) * _p08_root(500 * _P08_X**2 - (p["S"] + p["H"] - p["y"])),
+        S=r"platform $#\,\text{cm}$ above the ground", H=r"depth of $#\,\text{cm}$", y=r"$#\,\text{cm}$ below the water surface"),
+    "flu_max_range_depth": _p08_spec(
+        ("vertical walls", "small hole", "as far away as possible", "depth below the water surface must be (in m)"),
+        lambda p: _p08_root(sp.diff(_P08_X * (p["S"] + p["H"] - _P08_X), _P08_X)),
+        H=r"depth of $#\,\text{m}$", S=r"platform $#\,\text{m}$ above the ground"),
+    "flu_two_holes": _p08_spec(
+        ("wide open tank", "two small circular holes", "Equal volumes of water leave the two holes each second", "radius of the second hole is (in mm)"),
+        lambda p: _p08_root(_P08_X**4 * p["y2"] - p["r1"]**4 * p["y1"]),
+        r1=r"radius $#\,\text{mm}$", y1=r"lies $#\,\text{cm}$ below the water surface", y2=r"second lies $#\,\text{cm}$ below"),
+    "flu_steady_level": _p08_spec(
+        ("wide tank", "small hole", "in the bottom", "contraction of the jet is ignored", "becomes steady at a height of (in cm)"),
+        lambda p: _p08_root(p["Q"]**2 - p["s"]**2 * 2 * p["g"] * _P08_X),
+        Q=r"tank at $#\,\text{cm}^3/\text{s}$", s=r"area $#\,\text{cm}^2$", g=r"$g=#\,\text{cm/s}^2$"),
+    "flu_jet_force": _p08_spec(
+        ("horizontal jet", "strikes a vertical wall at right angles", "does not rebound", "force of the jet on the wall is (in N)"),
+        lambda p: p["rho"] * (p["s"] / 10**4 * p["v"]) * (p["v"] - 0),
+        s=r"cross-section $#\,\text{cm}^2$", v=r"speed $#\,\text{m/s}$", rho=r"water is $#\,\text{kg/m}^3$"),
+    "flu_mesh_pressure": _p08_spec(
+        ("at right angles", r"pressure on the mesh is $k\rho v^2$"),
+        # fraction times change of velocity (in units of v) for the three parts
+        lambda p: sum(f * dv for f, dv in ((p["f1"], 0), (p["f2"], 1), (p["f3"], 1 - (-1)))) / (p["f1"] + p["f2"] + p["f3"]),
+        f1=r"$#\%$ passes through with its speed unchanged", f2=r"$#\%$ loses all its momentum", f3=r"$#\%$ comes straight back with the same speed"),
+    "flu_venturi": _p08_spec(
+        ("horizontal Venturi tube", "Vertical open tubes", "neglecting friction", r"each second is (in $\text{cm}^3$)"),
+        lambda p: _p08_root(2 * p["g"] * p["h"] - (_P08_X / p["s"])**2 + (_P08_X / (p["k"] * p["s"]))**2),
+        k=r"wide part is $#$ times that of the throat", s=r"which is $#\,\text{cm}^2$", h=r"differ by $#\,\text{cm}$", g=r"$g=#\,\text{cm/s}^2$"),
+    "flu_rising_pipe": _p08_spec(
+        ("lower end of a pipe", "of that at the lower end", "friction is negligible", "pressure at the upper end is (in kPa)"),
+        lambda p: _p08_root(p["P"] * 1000 + p["rho"] * p["u"]**2 / 2 - _P08_X * 1000 - p["rho"] * p["g"] * p["y"] - p["rho"] * (p["u"] / (1 / p["k"]))**2 / 2),
+        P=r"pressure of $#\,\text{kPa}$", u=r"speed of $#\,\text{m/s}$", y=r"upper end, $#\,\text{m}$ higher", k=r"cross-section is $\dfrac{1}{#}$", rho=r"water is $#\,\text{kg/m}^3$", g=r"$g=#\,\text{m/s}^2$"),
+    "flu_reynolds_form": _p08_spec(
+        (r"density $\rho$", r"viscosity $\eta$", "speed $v$", "pipe of diameter $d$", "Reynolds number is $R_e$"),
+        _p08_reynolds_judge, words=("name",), text=True, name=r"The $\text{&}$ is given by"),
+    "flu_reynolds_flow": _p08_spec(
+        ("based on the diameter of the pipe", r"$\dfrac{N}{\pi}$"),
+        lambda p: sp.pi * p["rho"] * (p["Q"] / 10**6 / (sp.pi * (p["r"] / 100)**2)) * (2 * p["r"] / 100) / (p["eta"] / 1000),
+        r=r"radius $#\,\text{cm}$", Q=r"delivers $#\,\text{cm}^3$", rho=r"liquid is $#\,\text{kg/m}^3$", eta=r"viscosity is $#\times10^{-3}\,\text{Pa s}$"),
+    "flu_flow_nature": _p08_spec(
+        (r"viscosity $10^{-3}\,\text{Pa s}$", "mean speed is changed", "The flow is"), _p08_flow_judge, text=True,
+        rho=r"density $#\,\text{kg/m}^3$", d=r"diameter $#\,\text{cm}$", v1=r"from $#\,\text{cm/s}$", v2=r"to $#\,\text{cm/s}$", lo=r"streamline for a Reynolds number below $#$", hi=r"turbulent above $#$"),
+    "flu_critical_speed": _p08_spec(
+        ("stays streamline up to", "critical speed of the liquid is (in cm/s)"),
+        lambda p: _p08_root(p["rho"] * _P08_X / 100 * p["d"] / 100 - p["N"] * p["eta"] / 1000),
+        rho=r"density $#\,\text{kg/m}^3$", eta=r"viscosity $#\times10^{-3}\,\text{Pa s}$", d=r"diameter $#\,\text{cm}$", N=r"Reynolds number of $#$"),
+    "flu_terminal_speed": _p08_spec(
+        ("falls through", "Stokes' law holds", "terminal speed of the ball is (in cm/s)"),
+        lambda p: _p08_root(_p08_net(p["r"], p["rb"], p["rl"], p["eta"], _P08_X, p["g"])),
+        r=r"radius $#\,\text{mm}$", rb=r"and density $#\,\text{kg/m}^3$", rl=r"liquid of density $#\,\text{kg/m}^3$", eta=r"viscosity $#\,\text{Pa s}$", g=r"$g=#\,\text{m/s}^2$"),
+    "flu_viscosity_from_ball": _p08_spec(
+        ("with a constant speed", "Stokes' law holds", "viscosity of the oil is (in Pa s)"),
+        lambda p: _p08_root(_p08_net(p["d"] / 2, p["rb"], p["rl"], _P08_X, p["v"], p["g"])),
+        d=r"diameter $#\,\text{mm}$", rb=r"and density $#\,\text{kg/m}^3$", rl=r"oil of density $#\,\text{kg/m}^3$", v=r"speed of $#\,\text{cm/s}$", g=r"$g=#\,\text{m/s}^2$"),
+    "flu_bubble_viscosity": _p08_spec(
+        ("at a steady $", "air bubble", "rises through a liquid", "density of air is neglected", "Stokes' law holds", "viscosity of the liquid is (in poise)"),
+        # upthrust on the bubble = drag; 1 poise = 0.1 Pa s
+        lambda p: _p08_root(_p08_net(p["d"] / 2, p["rho"], 0, _P08_X / 10, p["v"], p["g"])),
+        d=r"diameter $#\,\text{mm}$", rho=r"density $#\,\text{kg/m}^3$", v=r"steady $#\,\text{cm/s}$", g=r"$g=#\,\text{m/s}^2$"),
+    "flu_terminal_scaling": _p08_spec(
+        ("falls through a viscous liquid", "ball of the same metal", "in the same liquid", "Stokes' law", "terminal speed of (in cm/s)"),
+        lambda p: _p08_root(p["r1"]**3 * p["r2"] * _P08_X - p["r2"]**3 * p["r1"] * p["v1"]),
+        r1=r"ball of radius $#\,\text{mm}$", v1=r"speed of $#\,\text{cm/s}$", r2=r"metal with radius $#\,\text{mm}$"),
+    "flu_drops_coalesce": _p08_spec(
+        ("equal water droplets", "They merge into one drop", "Stokes' law holds", "speed of the drop is (in cm/s)"),
+        # weight n times, drag radius times: n / R * v
+        lambda p: p["n"] * p["v"] / _p08_root(_P08_X**3 - p["n"]),
+        n=r"$#$ equal water droplets", v=r"speed of $#\,\text{cm/s}$"),
+    "flu_sphere_splits": _p08_spec(
+        ("solid sphere", "recast into", "Stokes' law holds", "the same liquid with a terminal speed of (in mm/s)"),
+        lambda p: p["v"] / p["n"] * _p08_root(_P08_X**3 - p["n"]),
+        v=r"speed of $#\,\text{mm/s}$", n=r"into $#$ equal solid spheres"),
+    "flu_same_mass": _p08_spec(
+        ("medium of negligible density", "Another ball has the same mass", "In the same medium its terminal speed is (in cm/s)"),
+        lambda p: _p08_root(p["r1"] * p["v"] - p["r2"] * _P08_X),
+        r1=r"ball of radius $#\,\text{mm}$", v=r"speed of $#\,\text{cm/s}$", r2=r"but a radius of $#\,\text{mm}$"),
+    "flu_drag_from_mass": _p08_spec(
+        ("falls with constant velocity", "viscous force on the ball is (in mN)"),
+        lambda p: _p08_root(p["m"] * p["g"] - p["rl"] * (p["m"] / p["rb"]) * p["g"] - _P08_X),
+        m=r"mass $#\,\text{g}$", rb=r"and density $#\,\text{g/cm}^3$", rl=r"liquid of density $#\,\text{g/cm}^3$", g=r"$g=#\,\text{m/s}^2$"),
+    "flu_drag_from_radius": _p08_spec(
+        ("falls with constant velocity", r"viscous force on the ball is $k\pi\times10^{-6}\,\text{N}$"),
+        lambda p: _p08_root(_p08_net(p["r"], p["rb"], p["rl"], 0, 0, p["g"]) - _P08_X / 10**6),
+        r=r"radius $#\,\text{mm}$", rb=r"and density $#\,\text{kg/m}^3$", rl=r"liquid of density $#\,\text{kg/m}^3$", g=r"$g=#\,\text{m/s}^2$"),
+    "flu_fall_height": _p08_spec(
+        ("dropped from rest", "velocity does not change after it enters the liquid", "Stokes' law holds", "drag of air is negligible", "value of $h$ is (in mm)"),
+        # drag at the speed of entry sqrt(2 g h) balances the weight and the upthrust
+        lambda p: _p08_root(_p08_net(p["r"], p["rb"], p["rl"], p["eta"], _P08_X, p["g"]))**2 / (2 * p["g"] * 10),
+        r=r"radius $#\,\text{mm}$", rb=r"and density $#\,\text{kg/m}^3$", rl=r"liquid of density $#\,\text{kg/m}^3$", eta=r"viscosity $#\,\text{Pa s}$", g=r"$g=#\,\text{m/s}^2$"),
+    "flu_fall_height_scaling": _p08_spec(
+        ("exactly its terminal velocity", "same material", "the same liquid with its terminal velocity", "Air drag is negligible", "Stokes' law holds", "height of (in cm)"),
+        lambda p: _p08_root(sp.sqrt(_P08_X) * p["r2"] * p["r1"]**3 - sp.sqrt(p["h"]) * p["r1"] * p["r2"]**3),
+        r1=r"ball of radius $#\,\text{mm}$", h=r"from $#\,\text{cm}$", r2=r"material with radius $#\,\text{mm}$"),
+    "flu_heat_rate": _p08_spec(
+        ("terminal velocity", "same material", "in the same liquid", "Stokes' law", r"rate of (in $\mu\text{W}$)"),
+        # power = net weight (r^3) times terminal speed (net weight / r)
+        lambda p: p["H"] * (p["r2"]**3 * p["r2"]**3 / p["r2"]) / (p["r1"]**3 * p["r1"]**3 / p["r1"]),
+        r1=r"sphere of radius $#\,\text{mm}$", H=r"rate of $#\,\mu\text{W}$", r2=r"material with radius $#\,\text{mm}$"),
+    "flu_river_shear": _p08_spec(
+        ("between horizontal layers", "water at the bed is at rest", "changes uniformly with depth", r"viscosity of water is $10^{-3}\,\text{Pa s}$", "depth of the river is (in m)"),
+        lambda p: _p08_root(p["tau"] / 1000 * _P08_X - p["v"] / 1000),
+        v=r"moves at $#\,\text{m/s}$", tau=r"layers is $#\times10^{-3}\,\text{N/m}^2$"),
+    "flu_plate_drag": _p08_spec(
+        ("horizontal force", "covers a fixed table", "changes uniformly", r"is (in mN)"),
+        lambda p: _p08_root(_P08_X / 1000 / (p["S"] / 10**4) - p["eta"] * (p["v"] / 100) / (p["t"] / 1000)),
+        S=r"area $#\,\text{cm}^2$", t=r"film $#\,\text{mm}$ thick", eta=r"oil is $#\,\text{Pa s}$", v=r"moving at $#\,\text{cm/s}$"),
+    "flu_series_tubes": _p08_spec(
+        ("joined end to end", "same streamline flow", "(pressure difference across $A$) : (pressure difference across $B$)"),
+        # A: L = r = 1; B: L = k, r = q; equal flow rates dP r^4 / L
+        lambda p: _p08_root(_P08_X * 1**4 / 1 - 1 * p["q"]**4 / p["k"]),
+        k=r"Tube $B$ is $#$ times as long as $A$", q=r"its radius is $#$ times that of $A$"),
+    "flu_pipe_flow_scaling": _p08_spec(
+        ("streamlines", "pressure difference between the ends is kept the same", "still streamline", r"rate of flow becomes (in $\text{cm}^3/\text{s}$)"),
+        lambda p: _p08_root(_P08_X * p["n"] / p["k"]**4 - p["Q"]),
+        Q=r"tube at $#\,\text{cm}^3/\text{s}$", k=r"with $#$ times its radius", n=r"and $#$ times its length"),
+    "flu_graph_shape": _p08_spec(
+        ("released from rest", "less dense than the ball", "Stokes' law holds", "not plotted stay fixed"),
+        _p08_graph_judge, words=("yy", "xx"), text=True, yy=r"graph of $\text{&}$ (vertical axis)", xx=r"against $\text{&}$ (horizontal axis)"),
+    "flu_statement_pair": _p08_spec(
+        ("Choose the correct option.",), _p08_pair_judge, words=("s1", "s2"), text=True, s1=r"Statement I: $\text{&}$.", s2=r"Statement II: $\text{&}$."),
+    "flu_statement_select": _p08_spec(
+        ("The correct statements are",), _p08_select_judge, words=tuple("PQRS"), text=True,
+        P=r"P: $\text{&}$.", Q=r"Q: $\text{&}$.", R=r"R: $\text{&}$.", S=r"S: $\text{&}$."),
+    "flu_assertion_reason": _p08_spec(
+        ("Choose the correct option.",), _p08_reason_judge, words=("A", "R"), text=True, A=r"Assertion (A): $\text{&}$.", R=r"Reason (R): $\text{&}$."),
+    # P09 exact-four templates: coefficients are printed in units of 10^-6 K^-1.
+    "thm_flask_mercury": _p09_spec(
+        ("the air space always keeps the same volume", "volume of mercury in the flask is"),
+        lambda p: 3 * p["pg"] * p["V"] / p["pr"],
+        V=r"capacity $#\,\text{cm}^3$ holds", pg=r"linear expansion of the glass is $#\times10^{-6}", pr=r"real expansion of mercury is $#\times10^{-6}"),
+    "thm_wall_stress": _p09_spec(
+        ("Two rigid walls stand", "fits exactly between the walls", "compressive stress developed in the rod is"),
+        lambda p: p["e"] * 10**11 * (p["p"] * p["dT"] - (p["sep"] - p["L0"]) * 10**6 / p["L0"]) / 10**6,
+        L0=r"natural length $#\,\text{mm}$", p=r"$\alpha=#\times10^{-6}", sep=r"walls stand $#\,\text{mm}$",
+        e=r"Young's modulus $#\times10^{11}", dT=r"raised by $#\,\text{K}$"),
+    "thm_apparent_coeff": _p09_spec(
+        ("coefficient of apparent expansion of the liquid is",),
+        lambda p: p["pr"] - 3 * p["pv"],
+        pr=r"real expansion $#\times10^{-6}", pv=r"coefficient of linear expansion $#\times10^{-6}"),
+    "thm_apparent_vessel_alpha": _p09_spec(
+        ("vessel of material X", "vessel of material Y the apparent coefficient is"),
+        lambda p: (p["cx"] + 3 * p["px"] - p["cy"]) / 3,
+        cx=r"apparent expansion $#\times10^{-6}\,\text{K}^{-1}$ in a vessel of material X",
+        px=r"whose coefficient of linear expansion is $#\times10^{-6}", cy=r"apparent coefficient is $#\times10^{-6}"),
+    "thm_overflow_volume": _p09_spec(
+        ("filled to the brim with a liquid", "volume of liquid that overflows is"),
+        lambda p: p["V"] * (p["pr"] - 3 * p["pv"]) * p["dT"] / 10**6,
+        V=r"capacity $#\,\text{cm}^3$", pr=r"real expansion $#\times10^{-6}",
+        pv=r"coefficient of linear expansion $#\times10^{-6}", dT=r"On heating by $#\,\text{K}$"),
+    "thm_composite_rod": _p09_spec(
+        ("Two rods are joined end to end", "Its total length then is"),
+        lambda p: p["L1"] + p["L2"] + (p["L1"] * p["p1"] + p["L2"] * p["p2"]) * (p["T2"] - p["T1"]) / 10**6,
+        L1=r"first rod has length $#\,\text{cm}$", p1=r"expansion $#\times10^{-6}\,\text{K}^{-1}$; the second",
+        L2=r"second rod has length $#\,\text{cm}$", p2=r"coefficient $#\times10^{-6}",
+        T1=r"composite rod is at $#^\circ\text{C}$ and is heated to", T2=r"heated to $#^\circ\text{C}$"),
+    "thm_hole_diameter": _p09_spec(
+        ("circular hole is drilled", "increase in the diameter of the hole is"),
+        lambda p: p["D"] * p["p"] * (p["T2"] - p["T1"]) / 1000,
+        T1=r"At $#^\circ\text{C}$ its diameter is", D=r"diameter is $#\,\text{cm}$",
+        T2=r"sheet is heated to $#^\circ\text{C}$", p=r"linear expansion of the metal is $#\times10^{-6}"),
+    "thm_cube_volume": _p09_spec(
+        ("solid metallic cube has total surface area", "increase in its volume is"),
+        lambda p: 3 * p["p"] * sp.sqrt(p["S"] / 6)**3 * p["dT"],
+        S=r"surface area $#\,\text{m}^2$", dT=r"temperature rises by $#\,\text{K}$", p=r"$\alpha=#\times10^{-6}"),
+    "thm_ring_fit": _p09_spec(
+        ("must be slipped over a wooden bangle", "must be heated so that it just fits", "just fits over the bangle is"),
+        _p09_ring_judge, words=("dir",),
+        d=r"inner diameter is $#\,\text{cm}$", D=r"bangle's diameter is $#\,\text{cm}$",
+        T0=r"At $#^\circ\text{C}$ the ring's inner", p=r"$\alpha=#\times10^{-6}",
+        dir=r"must be & so that it just fits"),
+    "thm_sheet_area_heat": _p09_spec(
+        ("rectangular sheet of length", "increase in its area is"),
+        lambda p: 2 * p["p"] * p["l"] * p["b"] * (p["Q"] / (p["m"] * p["Cv"])) / 10**6,
+        l=r"length $#\,\text{cm}$ and width", b=r"width $#\,\text{cm}$ has coefficient", p=r"$\alpha=#\times10^{-6}",
+        m=r"Its mass is $#\,\text{kg}$", Cv=r"specific heat capacity is $#\,\text{J kg}^{-1}", Q=r"heat $#\,\text{J}$ is supplied"),
+    "thm_final_length": _p09_spec(
+        ("metal rod of length", "Its length then is"),
+        _p09_finlen_judge, words=("dir",),
+        L0=r"length $#\,\text{cm}$ has", p=r"$\alpha=#\times10^{-6}", T1=r"from $#^\circ\text{C}$ to", T2=r"to $#^\circ\text{C}$",
+        dir=r"It is & from $"),
+    "thm_clock_drift": _p09_spec(
+        ("pendulum rod of a clock has", "seconds per day"),
+        _p09_clock_judge, words=("dir", "verb"),
+        p=r"$\alpha=#\times10^{-6}", dT=r"by $#\,\text{K}$",
+        dir=r"The temperature & by $", verb=r"The clock & (in seconds"),
+    "thm_areal_cubical_from_alpha": _p09_spec(
+        ("For an isotropic solid the coefficient of linear expansion is",),
+        lambda p: (2 if p["kind"] == "superficial" else 3) * p["p"], words=("kind",),
+        p=r"$\alpha=#\times10^{-6}", kind=r"Its coefficient of & expansion is"),
+    "thm_density_heated": _p09_spec(
+        ("density $", "its density becomes"),
+        lambda p: p["rho"] / (1 + 3 * p["p"] * p["dT"] / 10**6),
+        rho=r"density $#\,\text{kg/m}^3$", p=r"$\alpha=#\times10^{-6}", dT=r"temperature rises by $#\,\text{K}$"),
+    "thm_constant_difference": _p09_spec(
+        ("keep a constant difference of length",),
+        lambda p: p["L1"] * p["p1"] / p["p2"],
+        L1=r"length $#\,\text{cm}$ has coefficient of linear expansion", p1=r"linear expansion $#\times10^{-6}\,\text{K}^{-1}$. Another rod",
+        p2=r"with coefficient $#\times10^{-6}"),
+    "thm_alpha_from_data": _p09_spec(
+        ("its length increases by", "coefficient of linear expansion of the rod is"),
+        lambda p: p["dL"] * 10**6 / (p["L0"] * p["dT"]),
+        L0=r"length $#\,\text{cm}$ is heated by", dT=r"heated by $#\,\text{K}$ and its length increases by", dL=r"increases by $#\,\text{cm}$"),
+    "thm_apparent_compare": _p09_spec(
+        ("In which vessel does the liquid appear to expand more?",),
+        _p09_compare_judge, text=True,
+        pa=r"$\alpha_A=#\times10^{-6}", pb=r"$\alpha_B=#\times10^{-6}"),
+    "thm_two_step_relation": _p09_spec(
+        ("$T_3+T_1=2T_2$", "same amount $\\Delta T$", "value of $\\Delta L_2$ is"),
+        _p09_twostep_judge, words=("metal", "dv", "dv2", "sv"), text=True,
+        metal=r"rod of & having", dv=r"is & from $T_1$", dv2=r"further & from $T_2$ to $T_3$",
+        sv=r"Each step & the temperature by"),
+    "thm_bimetal_side": _p09_spec(
+        ("bimetallic strip is made by welding", "outer convex side is"),
+        _p09_bimetal_judge, words=("m1", "m2"), text=True, counts={"heated": r"The strip is heated uniformly"},
+        m1=r"strip of & ($", m2=r"to a strip of & ($",
+        p1=r"strip of @$\alpha=#\times10^{-6}", p2=r"to a strip of @$\alpha=#\times10^{-6}"),
+    "thm_density_max_temp": _p09_spec(
+        (), _p09_density_max_judge, words=("ask",), text=True, ask=r"&"),
+    "thm_water_brim": _p09_spec(
+        ("exactly to the brim", "level of the water in the vessel will"),
+        _p09_water_brim_judge, words=("noun", "action"), text=True,
+        noun=r"A & is filled exactly to the brim", T0=r"with water at $#^\circ",
+        action=r"The water is then & (the change"),
+    "thm_graph_shape": _p09_spec(
+        ("every quantity that is not plotted stays fixed",),
+        _p09_graph_judge, words=("yy", "xx"), text=True,
+        yy=r"graph of $\text{&}$ (vertical axis)", xx=r"against $\text{&}$ (horizontal axis)"),
+    "thm_statement_pair": _p09_spec(
+        ("Choose the correct option.",), _p09_pair_judge, words=("s1", "s2"), text=True,
+        s1=r"Statement I: $\text{&}$.", s2=r"Statement II: $\text{&}$."),
+    "thm_assertion_reason": _p09_spec(
+        ("Choose the correct option.",), _p09_reason_judge, words=("A", "R"), text=True,
+        A=r"Assertion (A): $\text{&}$.", R=r"Reason (R): $\text{&}$."),
     # P11
     "thermo_heat": {
         "params": {"m": r"\$m=(\d+)", "c": r"\$c=(\d+)", "dT": r"\\Delta T=(\d+)"},
@@ -5990,6 +7198,54 @@ SPECS = {
         "compute": lambda p: 2 ** p["n"],
     },
 }
+
+
+# Phase-20 P07: facts of the stem that select the law (number of free surfaces, radius or
+# diameter, contact angle, immersion). A stem without them must not verify.
+_P07_STEM_FACTS = {
+    "sft_coalesce_energy_ratio": ["identical dr", "surface energy of"],
+    "sft_split_energy_gain": ["A liquid drop of radius $R=", "breaks into"],
+    "sft_split_work_symbolic": ["A liquid drop of ", "is divided into"],
+    "sft_split_work_two_ways": ["liquid drop", "same liquid and size"],
+    "sft_coalesce_released_numeric": ["liquid drops, each of radius $r=", "single drop"],
+    "sft_coalesce_released_symbolic": ["drops has radius $r$", "into one drop"],
+    "sft_coalesce_released_radical": ["droplets of radius $r$", "single raindrop"],
+    "sft_bubble_expansion_work": ["A soap bubble is blown", " has grown from "],
+    "sft_bubble_new_radius": ["A soap bubble of radius $r_1=", "The new radius is"],
+    "sft_submerged_bubble_pressure": ["An air bubble of radius $r=", "exceeds the atmospheric pressure"],
+    "sft_submerged_bubble_tension": ["air bubble of radius $r=", "gauge pressure"],
+    "sft_common_surface_radius": ["Two bubbles blown from one soap solution have radii $a="],
+    "sft_excess_pressure_volume_ratio": ["inside a soap bubble $A$", "inside a soap bubble $B$", "(volume of $A$) : (volume of $B$)"],
+    "sft_absolute_pressure_volume_ratio": ["inside two soap bubbles", "$V_1:V_2$"],
+    "sft_vacuum_bubbles_merge": ["soap bubbles of radii $r_1=", "vacuum", "isothermal"],
+    "sft_concentric_bubble_radius": ["A soap bubble of radius $a=", "another soap bubble of radius $b=", "single soap bubble of radius $r$"],
+    "sft_column_balances_bubble": ["inside a soap bubble", "The diameter of the bubble"],
+    "sft_drop_tension_from_excess": ["inside a liquid drop of radius $r="],
+    "sft_half_immersed_drop": ["spherical drop", "exactly half immersed", "the radius of the drop"],
+    "sft_coalesce_energy_per_volume": ["liquid drops, each of radius $r=", "a drop of radius $R=", "per unit volume"],
+    "sft_capillary_inclined": ["tube of radius $r=", "inclined to the vertical", "The length of the water column"],
+    "sft_tension_from_capillary": ["tube of radius $r="],
+    "sft_capillary_tangent_angle": ["tube of radius $r=", "on opposite sides", "with each other"],
+    "sft_depression_rise_radius_ratio": ["is depressed by $h$", "rises by the same height $h$", "tube of radius $r_1$", "tube of radius $r_2$"],
+    "sft_capillary_mass_scaling": ["mass of water", "tube of radius $r$", "of radius $kr$"],
+    "sft_utube_level_difference": ["bores of diameters $d_1="],
+    "sft_capillary_relation_set": ["zero angle of contact"],
+    "sft_short_tube_meniscus": ["zero angle of contact", "tube of radius $r=", "above the water surface"],
+    "sft_film_slider_force": ["A soap film"],
+    "sft_ring_pull_force": ["wire ring of radius $r=", "angle of contact is $0^\\circ$"],
+    "sft_floating_needle": ["needle of length $L="],
+    "sft_film_area_work": ["plane soap film"],
+    "sft_plates_film_force": ["between two glass plates"],
+    "sft_dropper_mass": ["opening has radius $r="],
+}
+
+
+def _p07_require(phrases):
+    return lambda s, p: all(x in s for x in phrases)
+
+
+for _tpl, _phrases in _P07_STEM_FACTS.items():
+    SPECS[_tpl]["check_stem"] = _p07_require(_phrases)
 
 # Category-II opamp_facts: canonical statements and their truth as functions of params.
 OPAMP_CANON = [

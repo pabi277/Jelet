@@ -5173,3 +5173,829 @@ Tracker stays `GATES GREEN — Step 8 re-review pending`; P04 not DONE.
   PR disposition remains the owner's. Infra: sandbox wipe at closure
   start (HEAD → base `49c43b0`, venv lost) — recovered via fetch +
   `reset --hard` to `404f044`; worktree clean, docs-only closure.
+
+#### P07 Surface Tension — Step 6 evidence: gates green (2026-12-23)
+
+- **Unit/baseline:** P07 Surface Tension (Phys-G), branch `arena/774f6077-jelet`,
+  base `26a4ea1`. Templates 4 → 50 (4 legacy + 46 new: 38 Tier-1 + 8 Tier-2);
+  bank 40 → 200 Qs; unlimited total 3,580 → 3,740; calibration capacity
+  17,757 → 18,924. Session kickoff mail ID `1a2a1ed82af1167a`.
+- **Corpora restored first** (sandbox wipe): six gitignored .md corpora
+  re-downloaded from Drive (SHA-256 equal to the Drive checksums) plus the JEE
+  Main 2019–2026 mapped JSON, which holds the 56 P07-tagged JEE items.
+- **Survey:** 61 items = 1 repo + 3 JELET 2026 + 1 WBJEE + 56 JEE Main. The
+  JELET legacy 2017–2021 and WBJEE official corpora were keyword-swept: no
+  further in-scope P07 item. One surface-energy item filed under P08
+  (JEE-P08-0012) was also used.
+
+  | # | Template (`sft_*`) | Tier | Primary source |
+  |--:|:--|:--:|:--|
+  | 1 | `coalesce_energy_ratio` | 1 | JELET 2024 q069 |
+  | 2 | `split_energy_gain` | 1 | JEE Main 2026 JEE-P07-0004 |
+  | 3 | `split_work_symbolic` | 1 | JEE Main 2024 JEE-P07-0021 |
+  | 4 | `split_work_two_ways` | 1 | JEE Main 2025 JEE-P08-0012, a surface-energy item filed under P08 |
+  | 5 | `coalesce_released_numeric` | 1 | JEE Main 2023 JEE-P07-0034 |
+  | 6 | `coalesce_released_symbolic` | 1 | JEE Main 2026 JEE-P07-0005 |
+  | 7 | `coalesce_released_radical` | 1 | JEE Main 2025 JEE-P07-0013 |
+  | 8 | `bubble_expansion_work` | 1 | JEE Main 2026 JEE-P07-0003/0006/0007, 2023 0032/0035 |
+  | 9 | `bubble_new_radius` | 1 | JEE Main 2024 JEE-P07-0028 |
+  | 10 | `submerged_bubble_pressure` | 1 | JEE Main 2025 JEE-P07-0016 and 2023 0036 |
+  | 11 | `submerged_bubble_tension` | 1 | JEE Main 2025 JEE-P07-0011 |
+  | 12 | `common_surface_radius` | 1 | JEE Main 2025 JEE-P07-0015 |
+  | 13 | `excess_pressure_volume_ratio` | 1 | JEE Main 2025 JEE-P07-0017 |
+  | 14 | `absolute_pressure_volume_ratio` | 1 | JEE Main 2020 JEE-P07-0051 |
+  | 15 | `vacuum_bubbles_merge` | 1 | JEE Main 2021 JEE-P07-0050 |
+  | 16 | `concentric_bubble_radius` | 1 | JEE Main 2022 JEE-P07-0041 and 2021 0048 |
+  | 17 | `column_balances_bubble` | 1 | JEE Main 2024 JEE-P07-0030 |
+  | 18 | `drop_tension_from_excess` | 1 | JEE Main 2022 JEE-P07-0043 |
+  | 19 | `half_immersed_drop` | 1 | JEE Main 2022 JEE-P07-0044 and 2020 0054 |
+  | 20 | `coalesce_energy_per_volume` | 1 | JEE Main 2021 JEE-P07-0047 |
+  | 21 | `capillary_percent_change` | 1 | JEE Main 2026 JEE-P07-0002 |
+  | 22 | `capillary_liquid_b` | 1 | JEE Main 2023 JEE-P07-0033 |
+  | 23 | `capillary_inclined` | 1 | JEE Main 2025 JEE-P07-0018 |
+  | 24 | `tension_from_capillary` | 1 | JEE Main 2020 JEE-P07-0052 |
+  | 25 | `capillary_tangent_angle` | 1 | JEE Main 2020 JEE-P07-0053 |
+  | 26 | `depression_rise_radius_ratio` | 1 | JEE Main 2019 JEE-P07-0055 |
+  | 27 | `capillary_mass_scaling` | 1 | JEE Main 2019 JEE-P07-0056 |
+  | 28 | `utube_level_difference` | 1 | JEE Main 2021 JEE-P07-0046 |
+  | 29 | `contact_cosine_ratio` | 1 | JEE Main 2025 JEE-P07-0014 |
+  | 30 | `capillary_relation_set` | 1 | JEE Main 2026 JEE-P07-0001 |
+  | 31 | `statement_pair` | 1 | JEE Main 2026 JEE-P07-0008, 2025 0010, 2024 0020/0022/0023/0024 |
+  | 32 | `statement_select` | 1 | JEE Main 2025 JEE-P07-0012 |
+  | 33 | `assertion_reason` | 1 | JEE Main 2022 JEE-P07-0040 |
+  | 34 | `unit_forms` | 1 | WBJEE 2015 WBJEE-SOLVED-130 |
+  | 35 | `same_dimensions` | 1 | JELET 2026 Q69, mapped to P07 |
+  | 36 | `series_capillary_pressure` | 1 | JELET 2026 Q49, mapped to P07 |
+  | 37 | `proportionality` | 1 | JELET 2026 Q70 |
+  | 38 | `split_terminal_velocity` | 1 | JEE Main 2026 JEE-P07-0009 |
+  | 39 | `short_tube_meniscus` | 2 | study pack section 3 |
+  | 40 | `film_slider_force` | 2 | definition of surface tension |
+  | 41 | `ring_pull_force` | 2 | force due to surface tension on a thin ring lifted from a liquid surface, F = 4 pi r T |
+  | 42 | `floating_needle` | 2 | needle resting on water, largest mass from 2TL = mg |
+  | 43 | `film_area_work` | 2 | work done in enlarging a plane soap film, W = 2T times the change of area |
+  | 44 | `plates_film_force` | 2 | two wetted plates held together by a thin water film, F = 2AT/d |
+  | 45 | `capillary_in_lift` | 2 | capillary rise with effective gravity in an accelerating lift, h' = hg/(g + a) or hg/(g - a) |
+  | 46 | `dropper_mass` | 2 | drop hanging from a tube, weight equal to the surface-tension force 2 pi r T at detachment |
+
+- **Per-template yield:** every template exactly 4 (50 × 4 = 200); no pool
+  exhaustion; 200 distinct stems. Keys: A 52, B 49, C 51, D 48.
+- **Retained legacy:** first-4 draws of `sft_bubble_pressure`,
+  `sft_droplet_pressure`, `sft_capillary_rise`, `sft_surface_energy` keep IDs
+  q001–q004, q011–q014, q021–q024, q031–q034 and are byte-identical (SHA-256
+  pins + seed traces taken from base `26a4ea1`). The other legacy slots up to
+  q040 are permanent holes; new items are q041–q224.
+- **PYQ accounting:** 55 of the 56 JEE items are cited in a template
+  docstring. JEE-P07-0025 (state the excess pressure in a soap bubble) has no
+  template of its own: it is the law ΔP = 4T/R that the retained legacy
+  `sft_bubble_pressure` applies and that `sft_proportionality` tests in form.
+  Repo jelet-2024-q069 → `coalesce_energy_ratio`; JELET 2026 Q49/Q69/Q70 and
+  WBJEE-SOLVED-130 are templated.
+- **Exclusions with reasons:** WBJEE 2023 Chemistry Q77 (critical temperature
+  of gases — chemistry, not surface tension). P01-filed items on the
+  dimensions of surface tension/energy stay with P01's dimension templates.
+  No P07 item was excluded for a figure.
+- **Tier-2 scope:** all eight are standard applications inside the syllabus
+  line for P07 (film force and work, thin-ring pull, floating needle, wetted
+  plates, short tube, accelerated lift, dropper).
+- **Verification design:** besides SPEC re-derivation, `FORMULAS` in the
+  exact-four test re-derives every numeric key from the printed stem in SI
+  units, independently of emitter and SPEC (the P06 Round-1 lesson); 18 SPEC
+  computes are also checked against hand-derived results of the cited papers.
+  Text-key templates are judged by fact tables in `verify_bank.py`, so their
+  content needs the reviewer's own physics check.
+- **Fixes made before commit:** source-paper numbers removed from parameter
+  pools; stems of eight templates reworded away from the source wording
+  (highest stem similarity to a source item is now 0.64, was 0.90);
+  capillary-mass items changed from grams to milligrams (gram-scale masses
+  would need a tube of centimetre radius); the JEE 2022 grease-stain idea
+  re-expressed as rainwater on a waxed car; `{a}`-style braces in two
+  concept lines rewritten.
+- **Data caveat:** the JEE JSON loses fraction bars and radicals in several
+  options; those were rebuilt from the physics, not from the printed key.
+- **Gate results:**
+  - verify_bank: 42 files, 3,740 questions, 0 failures
+  - render_check: 42 files, 3,740 questions, 0 failures
+  - calibration: regenerated; `--check` in sync (capacity 18,924)
+  - verify_corpus: 400/400 (109 figures); verify_solutions_sympy: 400/400
+  - tokens/links: 0 findings (633 files scanned, corpora present; the count
+    varies with the gitignored corpora); bump_version: in sync
+  - exact-four regression (`test_p07_exactfour.py`): 12/12
+  - 2,000-seed sweep of all 46 new templates: 0 key mismatches, 0 float
+    options, 0 sign defects. Six templates redraw some seeds by design (their
+    guards reject source-paper data or invalid draws)
+  - node tests: 271/271 pass, exit 0 (run alone, after calibration)
+  - practice matrix: SKIPPED (no puppeteer-core in sandbox; acknowledged,
+    same as P04–P06)
+- **Unit commit:** `b4b3576` (pushed). Milestone (a) mail ID `1a2a267003bf2e82`.
+- **Status at that commit:** awaiting independent Step 8 review.
+
+##### P07 Step 8 Round 1 — CHANGES REQUIRED, and remediation (2026-12-23)
+
+- **Verdict:** independent review of `26a4ea1..222d419`: CHANGES REQUIRED,
+  0 blockers, 2 majors, 8 minors. Milestone (b) mail ID `1a2a2a3479b0293d`.
+- **This section supersedes the Step-6 counts above:** 49 templates (4 legacy
+  + 45 new: 37 Tier-1 + 8 Tier-2), 196 questions, maxTwelfths 2,352; unlimited
+  total 3,736; 791 templates overall; calibration capacity 18,972.
+
+  | # | Severity | Finding | Fix |
+  |--:|:--|:--|:--|
+  | 1 | MAJOR | Two templates teach P08 physics | `sft_series_capillary_pressure` (q181–q184) and `sft_split_terminal_velocity` (q189–q192) removed; IDs retired |
+  | 2 | MAJOR | h·r = constant had no template | `sft_capillary_height_radius` added (q225–q228); `sft_proportionality` now draws the capillary height most often |
+  | 3 | MINOR | SPECs ignored printed facts | density and contact angle are read from the stem; required-phrase checks (`_P07_STEM_FACTS`); tamper test on every shipped item |
+  | 4 | MINOR | `same_dimensions` could ask about a non-P07 quantity | the target is always a P07 quantity |
+  | 5 | MINOR | `short_tube_meniscus` data implied a tension unlike water | pool limited to T = 0.060–0.075 N/m |
+  | 6 | MINOR | "a large number of drops" was small | radius pairs now give at least 125 drops (512 or more in the shipped items) |
+  | 7 | MINOR | equal-cosine angle pair; key always the smallest option | (120°, 60°) removed; smaller distractors added in `split_work_symbolic` |
+  | 8 | MINOR | thin solution steps | fuller steps in `unit_forms`, `same_dimensions`, `capillary_relation_set`, `bubble_new_radius`, `utube_level_difference` |
+  | 9 | MINOR | `FORMULAS` called a first-principles guard | wording corrected: it is a second code path and cannot detect a wrong law shared by emitter, SPEC and test |
+  | 10 | uncertain | traces and similarity not checkable without the corpora | rechecked against the restored files, below |
+
+- **New exclusions (P08 scope; left for the P08 unit):** JELET 2026 Q49
+  (pressure drops across capillary tubes in series, Poiseuille flow) and
+  JEE-P07-0009 (terminal velocity of split droplets, Stokes' law). Both are
+  tagged P07 in the corpora, but docs/01 lists viscosity and flow under P08.
+- **PYQ accounting now:** 54 of the 56 JEE P07 items are cited in a template
+  docstring; JEE-P07-0009 is excluded above and JEE-P07-0025 is covered as
+  stated in the Step-6 text (accepted by the reviewer).
+- **JELET 2026 Q70 note:** the official key `ACD` counts the angle of contact as
+  an inverse factor. Strictly h ∝ cos θ, so `sft_proportionality` offers only
+  the cosine, never the angle.
+- **ID and seed stability:** the templates after the removed slots are pinned in
+  `PINNED_TEMPLATE_SLOTS["P07"]`. Against `222d419`: 8 IDs removed, 4 added,
+  25 items changed in templates touched by the fixes (q049–q052, q117,
+  q119–q120, q141–q144, q149–q152, q177–q180, q186–q187, q193–q196), 12 more
+  changed in solution text only (q073–q076, q157–q160, q173–q176); all others
+  identical apart from `qNumber`. The 16 legacy items match their SHA-256 pins.
+- **Traces and originality (finding 10):** all full JEE IDs cited in docstrings
+  resolve to the described item in the JEE JSON (SHA-256 `b678fadd…`); JELET
+  2026 Q49/Q69/Q70 and WBJEE-SOLVED-130 were read in their source files.
+  Highest `difflib` stem similarity of a new item to the 56 JEE P07 stems is
+  0.69 (q047 against JEE-P07-0031) after LaTeX markup is stripped. The 0.64 in
+  the Step-6 text came from an earlier script that was lost with the sandbox;
+  use 0.69.
+- **Known and left as is:** in 19 numeric templates the key always has the same
+  rank by size among its options (second-smallest or second-largest). It is
+  never fixed at the smallest or largest, and its letter position varies.
+- **Gate results on the fix tree:**
+  - verify_bank and render_check: 42 files, 3,736 questions, 0 failures each
+  - exact-four regression: 14/14; keys A 54, B 51, C 48, D 43; 196 distinct stems
+  - 2,000-seed sweep of all 45 new templates: 0 key mismatches, 0 float options,
+    0 sign defects; five templates redraw some seeds by design
+  - verify_corpus 400/400; verify_solutions_sympy 400/400
+  - tokens/links: 0 findings (629 files; three corpora present this time)
+  - bump_version: in sync
+  - calibration: regenerated; `--check` in sync (capacity 18,972)
+  - node tests: 271/271 pass, exit 0 (run alone, after calibration; includes `--check`)
+  - practice matrix: SKIPPED (no puppeteer-core in sandbox; acknowledged)
+- **Remediation commit:** `3b22ea6` (pushed). Milestone (c) mail ID `1a2a2eb73cf636d0`.
+- **Status at that commit:** awaiting independent delta re-review.
+
+##### P07 Step 8 Round 2 — APPROVE, and Step 9 closure (2026-12-23)
+
+- **Verdict:** independent delta re-review of `222d419..557955e`: **APPROVE**,
+  0 blockers, 0 majors, 4 minors. Verdict mail ID `1a2a37f478321a31`.
+- **Round-1 findings:** 9 of 10 CLOSED. Finding 10 (source traces and the 0.69
+  similarity figure) stays UNCERTAIN for the reviewer, who had no source papers;
+  the author's check against the restored files is recorded above.
+- **Reviewer's own runs at `557955e`:** verify_bank and render_check 3,736 / 0;
+  exact-four 14/14; corpus and solutions 400/400; tokens/links 0 findings (626
+  files); bump in sync; node suite 271/271; calibration `--check` in sync
+  (18,972); 588 wrong keys all rejected; 5,321 seed draws, 0 failures. Practice
+  matrix skipped (acknowledged).
+- **Open minors (non-blocking, NOT fixed: the approved code and bank are left
+  as reviewed):**
+  1. SPECs still accept some changed conditions: radius/diameter in
+     `sft_split_work_symbolic`; "same tube/angle" in `sft_capillary_liquid_b`;
+     "same tube" in `sft_contact_cosine_ratio`; "same material" in
+     `sft_capillary_mass_scaling`; "same liquid/glass" in
+     `sft_capillary_height_radius`; merging in `sft_coalesce_energy_ratio`.
+     The shipped stems are correct; this is a guard gap.
+  2. In 19 numeric templates the key's size rank is fixed (12 second-smallest,
+     7 second-largest).
+  3. q228 (12 cm to 6 cm, radius doubled) is nearly the reverse of P07-EX02; the
+     pool excludes only the forward case.
+  4. q141 and q143 print surds as `\frac{8 \cdot \sqrt{2}}{5}` instead of
+     `\frac{8\sqrt{2}}{5}`.
+- **Disposition: APPROVED.** Step 8 is complete; **P07 marked DONE
+  (exact-four)**: 45 new templates (37 Tier-1 + 8 Tier-2), 49 in total, bank
+  40 → 196 Qs, unlimited total 3,736, calibration capacity 18,972. Docs-only
+  closure. No PR or merge performed; that remains the owner's decision.
+
+- **Closure commit:** `b87696c` (pushed). Milestone (d) mail ID `1a2a37fc7813716b`.
+
+#### P08 Fluid Mechanics / Hydrostatics — Step 6 evidence: gates green (2026-12-23)
+
+- **Unit/baseline:** P08 (Phys-H), branch `arena/774f6077-jelet`, unit base
+  `8741b8b` (P07 closed), `main` base `26a4ea1`. Templates 4 → 81 (4 legacy + 77
+  new: 68 Tier-1 + 9 Tier-2); bank 40 → 324 Qs; unlimited total 3,736 → 4,020;
+  calibration capacity 18,972 → 22,119.
+- **Survey:** 101 items = 9 repo + 3 JELET 2026 + 7 WBJEE + 82 JEE Main tagged
+  P08. The JELET legacy 2017–2021 corpus was keyword-swept: no in-scope P08 item.
+- **Type inventory (every type is authored):**
+
+  | # | Template (`flu_*`) | Tier | Source (Tier 1) or scope reason (Tier 2) |
+  |--:|:--|:--:|:--|
+  | 1 | `depth_pressure_percent` | 1 | JEE Main 2021 JEE-P08-0060: percentage increase of the pressure on a submarine when its depth is doubled |
+  | 2 | `depth_difference` | 1 | JEE Main 2019 JEE-P08-0074: extra depth of a submarine from two pressure readings |
+  | 3 | `base_force` | 1 | JEE Main 2024 JEE-P08-0030: force exerted by a mercury column on the bottom of a tube, atmospheric pressure included |
+  | 4 | `partition_force` | 1 | JEE Main 2025 JEE-P08-0020: net force on a small window in a partition between two liquids |
+  | 5 | `lift_pressure` | 1 | JEE Main 2023 JEE-P08-0038: greatest pressure that the small piston of an automobile lift must bear |
+  | 6 | `lift_work` | 1 | JEE Main 2025 JEE-P08-0019: work done when the output piston of a hydraulic lift is raised |
+  | 7 | `press_diameter` | 1 | JEE Main 2021 JEE-P08-0063: load of a hydraulic press after both piston diameters are changed |
+  | 8 | `connected_vessels` | 1 | JEE Main 2025 JEE-P08-0015, 2022 0056 and 2020 0065: work done by gravity when two vessels are connected |
+  | 9 | `barometer_lift` | 1 | JELET 2026 Q52: reading of a barometer in an accelerating lift |
+  | 10 | `utube_liquids` | 1 | WBJEE 2025 Physics Q25: balance of three immiscible liquids in a U-tube; the levels are given in words here, not in a figure |
+  | 11 | `rotating_vessel` | 1 | JEE Main 2019 JEE-P08-0081: height difference of the liquid surface in a rotating cylinder |
+  | 12 | `rotating_tube` | 1 | JEE Main 2022 JEE-P08-0058: force of the liquid on the far end of a horizontal tube rotating about one end |
+  | 13 | `bubble_rises` | 1 | JEE Main 2026 JEE-P08-0002 and 2023 0039: volume of an air bubble at the surface of a lake |
+  | 14 | `submerged_height` | 1 | JEE Main 2026 JEE-P08-0004: submerged height of a floating block; WBJEE 2022 WBJEE-SOLVED-013: density from the submerged part |
+  | 15 | `volume_outside` | 1 | JEE Main 2025 JEE-P08-0013: volume of a floating cube outside the water |
+  | 16 | `extra_load_depth` | 1 | JEE Main 2026 JEE-P08-0010: mass of a coin that sinks a floating cube a little further |
+  | 17 | `max_load` | 1 | JEE Main 2019 JEE-P08-0075: greatest load that a floating block carries without going under |
+  | 18 | `hollow_sphere` | 1 | JELET 2026 Q65, JEE Main 2024 JEE-P08-0026 and 2020 0071: concentric cavity of a shell that just floats |
+  | 19 | `variable_density` | 1 | JEE Main 2020 JEE-P08-0072: least density of a liquid in which a sphere of radially varying density floats |
+  | 20 | `two_liquid_cylinder` | 1 | JELET 2025 q056: density of a cylinder floating across the boundary of two liquids |
+  | 21 | `oil_layer` | 1 | JEE Main 2019 JEE-P08-0079: density of an oil from the change of the part of a block under water |
+  | 22 | `interface_ratio` | 1 | WBJEE 2025 Physics Q33: solid floating at the boundary of water and mercury, ratio of the two parts of its volume |
+  | 23 | `ice_melts` | 1 | JELET 2022 q063: change of level when ice floating in a liquid of another density melts; ice holding a stone, cork or air is the standard extension |
+  | 24 | `boat_stone` | 2 | Archimedes' principle: level of a small pond when a stone is dropped from a boat into the water |
+  | 25 | `equal_weights` | 1 | JELET 2023 q055: two solids of equal weight but different density weighed under water |
+  | 26 | `sinking_acceleration` | 1 | JELET 2025 q048: acceleration of a stone of given relative density sinking in a lake without viscous drag |
+  | 27 | `float_oscillation` | 1 | JELET 2024 q056: small vertical oscillation of a floating cylinder |
+  | 28 | `bubble_mass` | 1 | JEE Main 2020 JEE-P08-0069: mass of a bubble from its upward acceleration in water |
+  | 29 | `warm_water_float` | 1 | JEE Main 2020 JEE-P08-0068: density ratio of water at two temperatures from the height of a floating cylinder |
+  | 30 | `rod_balance` | 1 | JEE Main 2025 JEE-P08-0021: cube on a balanced rod, partly immersed in water |
+  | 31 | `liquid_by_weighing` | 2 | Archimedes' principle: relative density of a liquid from weighings in air, water and the liquid |
+  | 32 | `solid_by_weighing` | 2 | Archimedes' principle: density of a solid from its weights in air and in water |
+  | 33 | `float_two_liquids` | 2 | law of floatation: density of a liquid from the submerged fractions of one body in water and in the liquid |
+  | 34 | `hose_holes` | 1 | JEE Main 2026 JEE-P08-0003: speed of water from the perforations of a spray gun |
+  | 35 | `pipe_speed_ratio` | 1 | JEE Main 2020 JEE-P08-0067: ratio of least and greatest speeds in a pipe of varying diameter |
+  | 36 | `tank_level_rate` | 1 | JEE Main 2023 JEE-P08-0041: rate of fall of the water level in a tank while a tap is open |
+  | 37 | `falling_stream` | 1 | JEE Main 2019 JEE-P08-0073: cross-section of a tap stream some distance below the tap |
+  | 38 | `bernoulli_drop` | 1 | JEE Main 2026 JEE-P08-0007: pressure difference between two sections of a horizontal pipe |
+  | 39 | `flow_rate` | 1 | JEE Main 2023 JEE-P08-0040 and 2022 0057: flow rate from the pressure drop along a tapering pipe |
+  | 40 | `pressure_fraction` | 1 | JEE Main 2020 JEE-P08-0066: speed where the pressure has fallen to half its value in a horizontal pipe |
+  | 41 | `valve_gauge` | 1 | JEE Main 2024 JEE-P08-0028 and 2025 0011: speed of water from the fall of a pressure gauge when a valve is opened |
+  | 42 | `wing_lift` | 1 | JEE Main 2024 JEE-P08-0027 and 0029: lift from the air speeds above and below the wings |
+  | 43 | `wing_percent` | 1 | JEE Main 2023 JEE-P08-0035: percentage difference of the air speeds over and under the wing of a loaded aircraft |
+  | 44 | `bernoulli_form` | 1 | JEE Main 2024 JEE-P08-0024: correct form of Bernoulli's equation; WBJEE 2019 WBJEE-SOLVED-106: when it holds |
+  | 45 | `loaded_tank` | 1 | JEE Main 2025 JEE-P08-0018 and 2022 0052: efflux speed from a tank with a load on the water surface |
+  | 46 | `jet_range` | 1 | JEE Main 2026 JEE-P08-0006: horizontal range of the jet from a tank standing on a block |
+  | 47 | `max_range_depth` | 1 | JEE Main 2021 JEE-P08-0064: depth of the hole for the greatest range; the tank is raised here |
+  | 48 | `two_holes` | 1 | JELET 2022 q051: holes at two depths of a tank that deliver equal flow rates |
+  | 49 | `steady_level` | 1 | JEE Main 2019 JEE-P08-0080 and 0082: steady water level in a tank that is filled and leaks at the same rate |
+  | 50 | `jet_force` | 1 | JEE Main 2022 JEE-P08-0047: force of a water jet that is stopped by a wall |
+  | 51 | `mesh_pressure` | 1 | JEE Main 2019 JEE-P08-0076: pressure of a stream on a mesh that passes, stops and reflects parts of it |
+  | 52 | `venturi` | 2 | study pack: Venturi meter, flow rate from the difference of two vertical water columns |
+  | 53 | `rising_pipe` | 2 | Bernoulli's theorem with a change of both height and cross-section |
+  | 54 | `reynolds_form` | 1 | JEE Main 2022 JEE-P08-0045: formula of the Reynolds number |
+  | 55 | `reynolds_flow` | 1 | JEE Main 2019 JEE-P08-0078: Reynolds number from the volume delivered by a pipe |
+  | 56 | `flow_nature` | 1 | JEE Main 2021 JEE-P08-0059: change in the nature of a flow when the rate of flow changes |
+  | 57 | `critical_speed` | 2 | critical velocity of a liquid in a pipe |
+  | 58 | `terminal_speed` | 1 | JEE Main 2026 JEE-P08-0001, 2022 0048 and 2021 0062: terminal velocity of a sphere |
+  | 59 | `viscosity_from_ball` | 1 | JEE Main 2025 JEE-P08-0016: viscosity of an oil from the terminal velocity of a steel ball |
+  | 60 | `bubble_viscosity` | 1 | JEE Main 2026 JEE-P08-0005, 2023 0042, 2022 0050 and 0053: viscosity from an air bubble rising steadily |
+  | 61 | `terminal_scaling` | 1 | JEE Main 2026 JEE-P08-0008, 2022 0044 and WBJEE 2016 WBJEE-SOLVED-029: terminal velocity proportional to the square of the radius |
+  | 62 | `drops_coalesce` | 1 | JEE Main 2026 JEE-P08-0009, 2024 0031 and 2023 0033: terminal velocity of a drop formed from equal droplets |
+  | 63 | `sphere_splits` | 1 | JEE Main 2019 JEE-P08-0077 and 2026 JEE-P07-0009: terminal velocity of the equal pieces of a sphere or drop |
+  | 64 | `same_mass` | 1 | JEE Main 2024 JEE-P08-0022: balls of equal mass and different radius in a medium of negligible density |
+  | 65 | `drag_from_mass` | 1 | JELET 2026 Q51, JEE Main 2025 JEE-P08-0017, 2024 0023, 2023 0037, 2022 0046 and 0054: viscous force at terminal velocity |
+  | 66 | `drag_from_radius` | 1 | JEE Main 2023 JEE-P08-0043 and 2021 0061: viscous force on a sphere of given radius at constant velocity |
+  | 67 | `fall_height` | 1 | JELET 2025 q065, JEE Main 2024 JEE-P08-0025 and 2022 0055: height of free fall that gives exactly the terminal velocity |
+  | 68 | `fall_height_scaling` | 1 | JEE Main 2020 JEE-P08-0070: height of free fall proportional to the fourth power of the radius |
+  | 69 | `heat_rate` | 1 | JELET 2022 q052: rate of heat production of a sphere at terminal velocity, proportional to the fifth power of the radius |
+  | 70 | `river_shear` | 1 | JEE Main 2022 JEE-P08-0051: depth of a river from the shearing stress between its layers |
+  | 71 | `plate_drag` | 2 | Newton's law of viscosity: force that drags a plate over a liquid film |
+  | 72 | `series_tubes` | 1 | JELET 2026 Q49: pressure differences across two capillary tubes joined in series |
+  | 73 | `pipe_flow_scaling` | 2 | Poiseuille's equation: flow rate after the length and radius of the tube are changed |
+  | 74 | `graph_shape` | 1 | JELET 2025 q051 and WBJEE 2026 Physics Q27: v-t graph of a sphere falling in a viscous fluid; WBJEE 2020 Physics Q3 and JEE Main 2025 JEE-P08-0014: terminal velocity against viscosity and radius |
+  | 75 | `statement_pair` | 1 | JEE Main 2023 JEE-P08-0032: two statements on the pressure in a liquid; WBJEE 2019 WBJEE-SOLVED-106: validity of Bernoulli's equation |
+  | 76 | `statement_select` | 1 | JEE Main 2025 JEE-P08-0014 and JEE-P07-0012: choose all correct statements on viscosity and flow |
+  | 77 | `assertion_reason` | 1 | JEE Main 2023 JEE-P08-0034 and 0036, 2022 0049: assertion and reason on terminal velocity, Pascal's law and viscosity |
+
+- **PYQ accounting:** 81 of the 82 JEE P08 items are cited in a template
+  docstring. The other one, JEE-P08-0012 (work done in splitting a drop), is a
+  surface-energy item and is covered in P07 by `sft_split_work_two_ways`.
+- **Exclusions with reasons:**
+  - JELET 2018 Q88 (strength of a thin cylindrical shell): strength of
+    materials, not fluid mechanics.
+  - Pendulum bob immersed in a liquid (JEE-P03-0239, 0264, 0365): not
+    covered anywhere. P03 is closed and has no immersed-pendulum template
+    (its pendulum template is the length-period ratio), and pendulum
+    oscillation is outside the P08 syllabus scope; the SHM that *is* in
+    P08 scope, floating-body/U-tube oscillation, is templated as
+    `flu_float_oscillation`.
+  - Wire stretched by a load immersed in water (JEE-P06-0092): not covered
+    anywhere. P06 is closed and has no immersed-load template.
+  - Error in a viscosity measurement (JEE-P01-0031) and dimensions of viscosity:
+    measurement and dimensions, P01. One assertion item only touches on each.
+  - Energy lost by a raindrop to air resistance (JEE-P04-0008): work and
+    energy, P04 — covered there by `drag_work_drop` (work done by the
+    resistive force on a falling drop, from JEE-P04-0008).
+  - Nothing was excluded for a figure. The v–t graph items (JELET 2025 q051,
+    WBJEE 2026 Q27) and the U-tube (WBJEE 2025 Q25) are set in words.
+- **Printed keys that disagree with the physics as transcribed:** WBJEE 2025 Q33
+  (printed `B`, derived A) and WBJEE 2026 Q27 (printed `D`, derived B). They were
+  used for the question type only; no key was copied.
+- **Per-template yield:** every template exactly 4 (81 × 4 = 324); no pool
+  exhaustion; 324 distinct stems. Keys: A 86, B 77, C 83, D 78.
+- **Retained legacy:** the first four draws of `flu_upthrust`, `flu_pressure`,
+  `flu_hydraulic`, `flu_bernoulli_speed` keep IDs q001–q004, q011–q014,
+  q021–q024, q031–q034 and are byte-identical apart from `qNumber` (SHA-256 pins
+  and seed traces taken from base `26a4ea1`). The other legacy slots up to q040
+  are permanent holes; new items are q041–q348.
+- **Verification design (three code paths):**
+  1. the emitter computes the key from a closed form;
+  2. each SPEC solves a force, energy or volume balance on the printed numbers
+     and requires the printed conditions that select the law ("same material",
+     "diameter", "Stokes' law holds", "does not rebound" and so on);
+  3. `FORMULAS` in the exact-four test evaluates a separately written closed form
+     for all 69 numeric templates. 24 SPEC results are also checked against the
+     cited papers.
+  - `test_every_printed_number_matters` trebles each printed number outside
+    exponents in turn (1,024 changes): all are rejected or change the key. It
+    found one blind spot before commit (the `1 −` in `variable_density` was not
+    read), now fixed. Printed exponents are skipped by that test; the one
+    exponent identity in the unit (r^n/R^n in `flu_variable_density`) is
+    enforced by an equality check in its SPEC (Step-8 remediation).
+  - The 8 text-key templates are judged by fact tables and sampled functions in
+    `verify_bank.py`; their content needs the reviewer's own physics check.
+- **P07 review minors applied here:** key size rank varies in every template (no
+  rank above 60 percent of draws); study-pack examples EX01/EX02 and the MCQ
+  values are avoided; conditions are read by the SPECs.
+- **Originality:** no draw in a 250-seed sample of each template repeats the
+  number set of its cited JEE item; highest word similarity to a cited JEE stem is
+  0.71 (`flu_same_mass`, a short stem). Highest similarity of a shipped stem to a
+  JELET item is 0.60 and to a WBJEE item 0.30.
+- **Gate results:**
+  - verify_bank: 42 files, 4,020 questions, 0 failures
+  - render_check: 42 files, 4,020 questions, 0 failures
+  - calibration: regenerated; `--check` in sync (capacity 22,119)
+  - verify_corpus: 400/400 (109 figures); verify_solutions_sympy: 400/400
+  - tokens/links: 0 findings (633 files scanned, six corpora present; the count
+    varies with the gitignored corpora); bump_version: in sync
+  - exact-four tests: `test_p08_exactfour.py` 15/15; the other 17 suites also pass
+  - 2,000-seed sweep of all 77 new templates: 153,907 draws, 0 key mismatches, 0 repeated
+    options (93 seeds of `statement_pair` redraw by design)
+  - node tests: 271/271 pass, exit 0 (run alone, after calibration; includes `--check`)
+  - practice matrix: SKIPPED (no puppeteer-core in sandbox; acknowledged, same as
+    P04–P07)
+- **Unit commit:** `5f6c2a9` (pushed). Milestone (a) mail ID `1a2a42689148423b`.
+- **Status at that commit:** awaiting independent Step 8 review.
+
+#### Step 8 Round-1 verdict — CHANGES REQUIRED + remediation (2026-12-23)
+
+- **Verdict (independent reviewer session, range `8741b8b..36e81a0`):
+  CHANGES REQUIRED** — 1 MAJOR + 7 MINOR in range (+1 MINOR outside
+  range, study pack, noted below). The reviewer reproduced every gate
+  green (verify_bank/render 42/4,020/0, corpus 400/400, solutions
+  400/400, exact-four 15/15, tokens 0, bump in sync, node 271/271,
+  calibration in sync, practice matrix 15/15 on an outside copy) and
+  worked all 308 new items first-principles: every printed key right
+  except the MAJOR's double-true item.
+- **MAJOR (`flu_graph_shape` two correct options) — RESOLVED.** For
+  v_t against η the key "a rectangular hyperbola" and the distractor
+  "a curve that falls ever more slowly towards zero" are both true
+  (v_t ∝ 1/η), and the judge sampled only one shape so it could not
+  see the overlap (23 of the reviewer's 29 draws of that row offered
+  both). Fix: the generator never offers the decay description when
+  the hyperbola is gold, and `_p08_graph_judge` now raises if both are
+  offered — the verifier rejects such a draw outright. New guard test
+  `test_graph_shape_only_one_true_description`. Author sweep (seeds
+  6000000–6001999): 294 hyperbola-keyed draws, 0 offering decay.
+  Shipped diff for this template: q336 only (q333–q335 draws unchanged).
+- **MINOR (`flu_variable_density` SPEC ignored the R exponent) —
+  RESOLVED.** The SPEC now captures the R exponent and requires it to
+  equal the r exponent (`extra` equality check in `_p08_spec`); the
+  R²→R⁹ mutation the reviewer used is rejected (new test
+  `test_variable_density_exponents_must_match`). The Step-6
+  printed-number claim above is corrected to state the test skips
+  exponents and where the identity is enforced instead.
+- **MINOR (SPECs did not read law-selecting conditions) — RESOLVED.**
+  Thirteen SPECs now require the exact printed phrases ("wide open
+  tank", "vertical walls"/"small hole", "vertical cylindrical
+  vessel", "vertical partition", "the flow is steady", "flow is
+  steady and the pressure", "at a steady $", "ideal liquid",
+  "greatest extra pressure", "horizontal jet", "horizontal force",
+  "between horizontal layers", "wide tank"). Author probe: every one
+  of the reviewer's 14 listed mutations (open→sealed, wide→narrow,
+  vertical→horizontal, steady→unsteady, ideal→leaky, greatest→least,
+  horizontal→vertical) is now rejected on every shipped item of its
+  template (0 still verify).
+- **MINOR (`flu_jet_range` stem did not place the hole) — RESOLVED.**
+  Stem now reads "made in the side wall at the edge of the platform",
+  so the jet cannot land on the platform (q221–q224; test FORMULAS
+  lead updated to match).
+- **MINOR (`flu_fall_height` Stokes values unrealistic) — RESOLVED.**
+  New explicit pool: entry Reynolds numbers 8/25 to 3/4 (all < 1), so
+  Stokes' law is realistic at entry; height now asked in mm
+  (½–1⅛ mm answers, SPEC compute and test anchor/FORMULAS updated).
+  Author sweep (2,000 seeds): 0 draws with Re ≥ 1, max Re = 0.75,
+  14 distinct stems (q305–q308 regenerated).
+- **MINOR (wording) — RESOLVED.** "as a fraction, is" removed from
+  `flu_interface_ratio`, `flu_pipe_speed_ratio`, `flu_warm_water_float`
+  and `flu_series_tubes` stems (q125–q128, q153–q156, q177–q180,
+  q325–q328 — whole-number keys/options made the phrase wrong);
+  `flu_ice_melts` trapped-air sentence now appears only in the
+  air-bubble variant (q131 steel-ball stem fixed; SPEC unchanged —
+  it never required the sentence); `flu_warm_water_float` ratio step
+  no longer prints "65/69 = 65/69" (now ρ₁·65 = ρ₂·69 gives the ratio).
+- **MINOR (exclusions pointed at closed units) — RESOLVED in the
+  record text above.** Pendulum-in-liquid and immersed-load wire now
+  read "not covered anywhere" (P03/P06 closed; verified no such
+  templates — P03's pendulum template is the length-period ratio);
+  the "P08 has no SHM" reason is replaced (`flu_float_oscillation`
+  is templated). Raindrop energy loss keeps its P04 reason, now
+  precise: covered in P04 by `drag_work_drop`. Whether the two
+  uncovered types should be authored is the owner's decision; no
+  template added here (counts unchanged).
+- **MINOR outside the range (study-pack error) — NOTED, not fixed
+  here.** `scripts/_build/study_packs/P08.json` (primer PRD03, MCQ02,
+  exam checklist) wrongly says the level rises when ice holding a
+  heavier mass melts / floats in a lighter liquid; correct law:
+  level rises only when the liquid is denser than water, falls when
+  a stone is released (as shipped items q129–q132 and JELET 2022
+  q063 have it). Pre-existing source error outside
+  `8741b8b..36e81a0`; left for a separate owner-approved fix so this
+  remediation stays inside the reviewed range.
+- **Test-suite fixes:** `REMOVED_LEGACY_IDS` prefix corrected
+  P07→P08 (the "never reused" guard could never fail for P08);
+  suite 15 → 17 tests (graph-shape guard, exponent guard), all pass.
+- **Bank diff vs `36e81a0`:** 26 items, confined to the eight touched
+  templates (`flu_interface_ratio` 4, `flu_warm_water_float` 4,
+  `flu_pipe_speed_ratio` 4, `flu_jet_range` 4, `flu_fall_height` 4,
+  `flu_series_tubes` 4, `flu_ice_melts` 1, `flu_graph_shape` 1);
+  totals unchanged (324 Qs, unlimited 4,020); manifest untouched.
+- **Remediation gates:** verify_bank 42/4,020/0 · render 4,020/0 ·
+  corpus 400/400 · solutions 400/400 · tokens 0 findings · bump in
+  sync · exact-four 17/17 · mutation probes above · calibration:
+  regenerated (capacity 22,119 → 22,107; P08 sampled 3,207 → 3,195) · targeted node phase17+phase18: 42/42 pass, exit 0 (incl. both calibration `--check` runs).
+- Milestone (c) mail ID `1a2ad30fafaac8c5` (remediation commit `f276ecf`).
+- **Delta re-review requested** (range `36e81a0..<this commit>`):
+  MAJOR + all in-range MINORs above. Tracker stays NOT STARTED;
+  P08 is **not** DONE until delta APPROVE.
+
+#### Step 8 delta re-review verdict — APPROVE; Step 9 closure (2026-12-23)
+
+- **Delta re-review verdict (reviewer, range `36e81a0..04070d4`): APPROVE** —
+  no blockers/majors remain. All six re-check targets verified
+  independently: `flu_graph_shape` fixed (400-draw sweep exactly one
+  true description; author's 294 hyperbola-keyed/0-decay reproduced;
+  q336 key A only-true, q333–q335 byte-identical; judge raises on a
+  hand-built hyperbola+decay pair; guard test present);
+  `flu_variable_density` exponent equality holds (R²→R⁹ rejected);
+  all 15 Round-1 mutation strings across the 13 phrase SPECs rejected
+  on every shipped item; `flu_jet_range` stems place the hole at the
+  platform edge with keys unchanged; wording fixes verified item by
+  item (q125–q128, q153–q156, q177–q180, q325–q328, q131);
+  exclusion corrections accurate (P03 `pendulum_period_ratio`, no P06
+  immersed-load template, P04 `drag_work_drop`, `flu_float_oscillation`
+  templated). Bank scope confirmed: 26 items in exactly 8 templates,
+  solutions changed for 8 items only (q153–q156, q305–q308), keys
+  A 85 / B 77 / C 83 / D 79, manifest untouched, two linear commits.
+  Gates reproduced green on the delta tree: verify_bank 42/4,020/0 ·
+  render 4,020/0 · exact-four 17/17 · corpus 400/400 · solutions
+  400/400 · tokens 0 findings (627 files) · bump in sync · calibration
+  `--check` in sync (P08 3,195; total 22,107) · targeted node
+  phase17+phase18 42/42 exit 0. Practice matrix not re-run (no
+  front-end/study-pack file changed in the range).
+- **Four non-blocking MINORs — dispositions:**
+  1. *Residual SPEC phrases (optional):* beyond the published Round-1
+     list, mutations on `flu_extra_load_depth` ("sinks"→"floats"),
+     `flu_max_load` ("upright"→"on its side"), `flu_press_diameter`/
+     `flu_rod_balance`/`flu_plate_drag` ("rests on"→"floats under"),
+     `flu_viscosity_from_ball`/`flu_sphere_splits`/`flu_same_mass`/
+     `flu_heat_rate` ("falls"→"rises") and `flu_fall_height`
+     ("above the surface"→"below the surface") still verify with the
+     printed key unchanged. No shipped key is affected. **Accepted
+     as an optional residual** — the Round-1 list is fully fixed;
+     this wider list is recorded here as a known optional tightening
+     for a future SPEC-hardening pass, not fixed in this docs-only
+     closure (post-APPROVE code changes would sit outside the
+     reviewed range).
+  2. *`flu_fall_height` sub-radius heights:* Re 0.32–0.75 < 1 (Stokes
+     sound) but answers 0.32–0.78 mm are shorter than the ball radii;
+     q305/q306 share key ½ and the same option set. **Accepted as an
+     idealisation** — mm-scale fall-to-terminal heights are the
+     physical consequence of Re < 1 at these radii; all keys correct.
+  3. *Tracker wording:* the remediation note's "Tracker stays NOT
+     STARTED" misstated the cell, which read `GATES GREEN — Step 8
+     review pending` (correctly not DONE, but without the
+     Round-1/remediation history P07's row carries). **Resolved by
+     this closure** — the P08 row above now reads DONE (exact-four)
+     with the full Round-1 → remediation → delta APPROVE history.
+  4. *Study-pack error (outside range, still open):*
+     `scripts/_build/study_packs/P08.json` (PRD03, MCQ02, checklist)
+     still teaches level-rises for trapped heavier mass / lighter
+     liquid. Unchanged across `8741b8b..36e81a0`, so outside this
+     unit's reviewed range; **left open for a separate
+     owner-approved fix** (correct law: level rises only when the
+     liquid is denser than water; falls when a stone is released).
+- **Disposition: APPROVED.** Step 8 is complete; **P08 marked DONE
+  (exact-four)** — 77 new templates (68 Tier-1 + 9 Tier-2), bank
+  40→324 Qs, unlimited total 4,020, calibration capacity 22,107.
+  Branch note: the unit was authored on `arena/774f6077-jelet`; this
+  session fast-forwarded `arena/66b577ec-jelet` to `36e81a0` and
+  landed the remediation + this closure there. No PR/merge performed;
+  PR disposition remains the owner's. Infra: sandbox wipe at closure
+  start (HEAD → base `49c43b0`) — recovered via fetch + reset --hard
+  to `04070d4`; worktree clean, docs-only closure.
+- Milestone (d) mail ID `1a2c4ece1a4d39b0` (closure commit `4965edf`).
+
+---
+
+### P09 · Thermal Expansion of Solids — Step 0 inventory (2026-12-20)
+
+- **Baseline:** 4 templates (`linear_expansion`, `area_expansion`,
+  `volume_expansion`, `pendulum_error`), bank 40 Qs (10 each),
+  maxTwelfths 480. Seed offset 14000 (UNITS_ORDER index 5); legacy
+  blocks at seeds 14000/15000/16000/17000.
+- **Survey sources:** repo JELET PYQs (`_data/papers/2022.json`,
+  `2024.json` + unit pack `_data/units/P09.json`, section anchors
+  `linear-areal-volume`, `pendulum-bimetallic`, `liquid-apparent-water`,
+  traps: hole expands photographically, water volume minimum at
+  4 °C, pendulum ½αΔθ × 86,400 s/day); Drive corpora re-downloaded
+  this session: JEE Main Vol2 (P09 block, 22 curated), WBJEE solved
+  2015–2024, WBJEE official 2017–2024 + 2025–2026, JELET 2026 Set A,
+  JELET legacy 2017–2021. JELET legacy and JELET 2026 contain **no**
+  thermal-expansion items (keyword hits are acronyms, pendulum
+  mechanics and series expansions — recorded negative evidence).
+- **Tier 1 — PYQ-backed (12 new):**
+  `thm_flask_mercury` (JELET 2022 q054: flask+mercury, air volume
+  unchanged ⇒ V·3αg = Vm·γr);
+  `thm_wall_stress` (JELET 2022 q065: rod between walls with a gap,
+  stress = E(αΔT − gap/L0));
+  `thm_apparent_compare` (JELET 2024 q048: same liquid, two vessels,
+  αA>αB ⇒ γaA<γaB);
+  `thm_apparent_coeff` (JELET 2024 q048 law + WBJEE 2025 PC Q34:
+  γa = γr − 3αvessel);
+  `thm_apparent_vessel_alpha` (WBJEE 2025 PC Q34: α2 from two apparent
+  coefficients);
+  `thm_composite_rod` (JEE Main 2026 P09-JEE-001: joined rods, total
+  length at raised T);
+  `thm_two_step_relation` (JEE Main 2026 P09-JEE-004: equal-step
+  heating, ΔL2 = ΔL1[1+αΔT]);
+  `thm_hole_diameter` (JEE Main 2023 P09-JEE-014 + pack trap:
+  ΔD = DαΔT);
+  `thm_cube_volume` (JEE Main 2022 P09-JEE-018: surface area → side →
+  ΔV = 3αVΔT);
+  `thm_ring_fit` (JEE Main 2022 P09-JEE-021: ring inner diameter must
+  grow to fit — solve for the heating temperature);
+  `thm_sheet_area_heat` (JEE Main 2025 P09-JEE-007: Q=mcΔT then
+  ΔA = 2αAΔT);
+  `thm_final_length` (WBJEE 2018 SOLVED-027: final length
+  L0(1+αΔT), heating and cooling rows).
+- **Tier 2 — canonical gap-fill (11 new, unit-pack backed):**
+  `thm_overflow_volume` (pack §3: brim-full overflow V·γa·ΔT);
+  `thm_clock_drift` (§2: ½αΔT × 86,400 s/day, sign by heating/cooling;
+  pack MCQ03 values α=2×10^-5, ΔT=20 deliberately excluded);
+  `thm_areal_cubical_from_alpha` (§1: β=2α, γ=3α);
+  `thm_density_heated` (§1 F01: ρ0/(1+γΔT));
+  `thm_constant_difference` (§2 F02: L1α1 = L2α2);
+  `thm_bimetal_side` (§2: high-α metal on the outer convex side on
+  heating, low-α on cooling);
+  `thm_water_anomaly` (§3: volume minimum / density maximum at 4 °C,
+  brim-full vessel overflows both ways);
+  `thm_alpha_from_data` (§1 inverse: α from ΔL, L0, ΔT);
+  `thm_graph_shape` (L/ΔL vs T linearity);
+  `thm_statement_pair`, `thm_assertion_reason` (pack facts/traps).
+- **Tier 3 — excluded with reasons:** the calorimetry/thermometry
+  bulk of the JEE P09 block (geyser gas rate JEE-002, ice mixing
+  JEE-003/013, evaporation balance JEE-005, bullet melting
+  JEE-006/020, waterfall heating JEE-008, ice→steam JEE-009,
+  platinum resistance thermometer JEE-010, temperature-scale
+  conversions JEE-011/012/015, heater timing JEE-016, hammer–nail
+  JEE-017, copper-on-ice JEE-019, constant-volume gas thermometer
+  JEE-022) — heat/thermometry content belonging to P10, not solids
+  expansion; no figure-dependent P09 items exist in the corpora.
+  Numeric anomalous coefficient of water near 4 °C is covered
+  qualitatively by `thm_water_anomaly` (pack trap), not templated
+  numerically.
+- **Target:** 23 new templates → 27 total × 4 = **108 questions**
+  (bank 40 → 108; unlimited total 4,020 → 4,088). Legacy first-four
+  draws retained by seed + ID blocks (q001–004, q011–014, q021–024,
+  q031–034); surplus slots q005–010/015–020/025–030/035–040 retired
+  permanently.
+- Milestone (kickoff) mail ID `1a2c511a49f05bf0`.
+
+---
+
+## P09 · Thermal Expansion of Solids — build evidence (Step 7, pre-review)
+
+Base `6c786d3` on `arena/66b577ec-jelet`. Step-0 inventory above; this entry
+records the build on top of it.
+
+**Correction to the Step-0 plan:** 24 new templates were authored, not 23 —
+the water anomaly became two templates (`thm_density_max_temp`,
+`thm_water_brim`) and `thm_alpha_from_data` is its own tier-2 template.
+Bank 40 -> 112 questions (28 templates x 4), `maxTwelfths` 480 -> 1,344,
+unlimited total 4,020 -> 4,092.
+
+**Tier 1 — PYQ-backed (12):**
+- `thm_flask_mercury` — JELET 2022 q054 (air volume constant; V_Hg = 150 cm^3 anchor)
+- `thm_wall_stress` — JELET 2022 q065 (stress 2x10^8 Pa anchor)
+- `thm_apparent_coeff` — JELET 2024 q048; WBJEE 2025 PC Q34
+- `thm_apparent_vessel_alpha` — WBJEE 2025 PC Q34 (two-vessel apparent coefficients)
+- `thm_apparent_compare` — JELET 2024 q048 (alpha_A > alpha_B => gamma_A^a < gamma_B^a)
+- `thm_composite_rod` — JEE Main 2026 P09-JEE-001
+- `thm_two_step_relation` — JEE Main 2026 P09-JEE-004
+- `thm_sheet_area_heat` — JEE Main 2025 P09-JEE-007
+- `thm_hole_diameter` — JEE Main 2023 P09-JEE-014
+- `thm_cube_volume` — JEE Main 2022 P09-JEE-018 (alpha value re-authored; the corpus
+  OCR value was not copied)
+- `thm_ring_fit` — JEE Main 2022 P09-JEE-021
+- `thm_final_length` — WBJEE 2018 SOLVED-027 (2.0012 m anchor)
+
+**Tier 2 — canonical gap-fill (12), unit-pack scope sections 1-3:**
+numeric `thm_overflow_volume`, `thm_clock_drift`, `thm_areal_cubical_from_alpha`,
+`thm_density_heated`, `thm_constant_difference`, `thm_alpha_from_data`;
+text `thm_bimetal_side`, `thm_density_max_temp`, `thm_water_brim`,
+`thm_graph_shape`, `thm_statement_pair`, `thm_assertion_reason`.
+
+**Tier 3 excluded (recorded):** the 16 JEE Vol.2 "Thermal Properties of Matter"
+items that are calorimetry / temperature scales / gas thermometers belong to
+P10/P11, not P09; none authored.
+
+**Pools:** smallest are `thm_density_max_temp` / `thm_graph_shape` (5 rows) and
+`thm_two_step_relation` (6); every template yields >= 4 unique stems (multiseed
+stress in the regression test). `thm_density_heated` uses a 22-row exact-rational
+pool searched with `Fraction` arithmetic so densities print in <= 2 decimals.
+`thm_final_length` excludes sub-zero final temperatures. `thm_clock_drift`
+excludes the unit-pack MCQ03 values (alpha = 20x10^-6, Delta T = 20).
+
+**Seed-stability:** retained legacy 16 (q001-004, q011-014, q021-024, q031-034)
+byte-identical including solutions (SHA-256 pinned in
+`scripts/generators/test_p09_exactfour.py`); seeds 14000-14300 / 15000-15300 /
+16000, 16100, 16201, 16300 / 17000-17300. Surplus slots retired and never reused;
+new draws take q041-q136. Registry entries appended at the end of the P09 block.
+
+**Gates on the rebuilt tree:** verify_bank 42 files / 4,092 questions / 0 failures ·
+render_check 42 / 4,092 / 0 · verify_corpus 400/400 · verify_solutions_sympy
+400/400 · check_tokens_and_links 0 findings · bump_version --check in sync ·
+exact-four regression 16/16 · SPEC sweep 2,880 fresh draws, 2,880 pass ·
+calibration regenerated (capacity 22,993, was 22,107; unlimited 4,092) ·
+node phase17+18 42/42 (includes calibration --check in sync + tamper test) ·
+check_practice_matrix SKIPPED (puppeteer-core/chromium not installed in sandbox).
+
+**Harness:** `tests/phase17-qa-harness.test.mjs` totals 4020 -> 4092 plus a P09
+per-unit count line (count assertions only).
+
+**Self-review catch (fixed before commit):** rendered-sample review found
+`thm_apparent_compare` / `thm_two_step_relation` / `thm_density_max_temp`
+options double-wrapped as `$$...$$` (values already carried `$...$` into
+`build_options_text`, which wraps again). Option values are now bare; bank
+rebuilt and all gates rerun green on the final tree.
+
+**Known minor for the reviewer:** the `thm_clock_drift` SPEC reads alpha and
+Delta T only; the keyed answer is the drift magnitude, so the direction words
+(rises/falls, loses/gains) are presentational and do not enter the SPEC.
+
+Status: build complete, **pending independent review** (Step 8). Tracker row
+stays pending until the reviewer verdict.
+Build milestone mail ID `1a2c59cf7c380013`.
+
+---
+
+## Step 8 remediation (2026-12-20) — CHANGES REQUIRED addressed
+
+Independent review of range `6c786d3..2f4bf1b` returned **CHANGES REQUIRED**:
+2 MAJOR + 9 MINOR (all 96 new keys independently confirmed correct; all
+reviewer gates green incl. practice matrix 15/15). P09 is **not DONE** until
+delta re-review APPROVE + Step 9. (Session note: the sandbox `.git` was
+reset to the branch base mid-work; recovered by fetch + reset to `2f4bf1b`,
+draft edits re-applied fresh and re-verified — nothing inherited unchecked.)
+
+**MAJOR 1 — originality of the three JELET-anchored Tier-1 stems:**
+`thm_wall_stress` (similarity 0.94 vs jelet-2022-q065), `thm_flask_mercury`
+(0.63 vs jelet-2022-q054) and `thm_apparent_compare` (0.76 vs jelet-2024-q048)
+transcribed the official stems, and the flask/wall pools contained the
+official parameter rows, so a draw could reproduce the official question and
+key. All three stems are reworded into new scenes (rod fitting exactly
+between walls 1–3 mm apart; flask air space invariant however the temperature
+varies; "in which vessel does the liquid appear to expand more?") and the
+pools exclude the official rows: flask (1000, 9, 180) removed (199 rows
+remain); wall α restricted to {12,17,19,20,24,25,30}×10⁻⁶ (62 rows); compare
+pool symmetric {6,9,12,15,18,21}² off-diagonal (30 rows, keys 15 vessel-A /
+15 vessel-B). PYQ traces stay in docstrings only. Guard:
+`test_no_official_pyq_rows_or_stems`.
+
+**MAJOR 2 — `_p09_options` could emit fewer than 4 options** (27/4,800 draws
+short; worst case a 2-option MCQ). Fixed with other-side top-up, gold±1/±2
+pads and a hard length assert; the multi-seed stress test now asserts
+exactly 4 options and exactly one keyed letter on every draw.
+
+**MINORs:** (3) Degenerate keys — density-max gains a contraction ask and a
+100 °C-keyed ask ("smallest density between 0 and 100 degrees Celsius";
+7 rows, phrasings vary; the 4 °C key itself is physical); two-step gains
+decreased/lowers variants (12 rows); compare balanced 15/15 (above).
+(4) "a iron rod" grammar + undefined ΔT in two-step: stem now "a rod of
+<metal>" and defines ΔT; SPEC metal/direction regexes updated in step.
+(5) Physics-word mutations verified — SPEC judges now enforce clock
+(rises↔loses, falls↔gains), final-length direction vs sign(T2−T1),
+water-brim starting temperature (=4 °C) + action whitelist, and two-step
+(dv, dv2, sv) consistency, with the step phrases anchored in `need`.
+(6) Graph-shape density row dropped (`rho(T)` is only approximately linear;
+the linearisation distractor was arguable) — replaced by the exact mass row
+(offset line); "decay" remains only as a distractor shape. (7) Density-max
+overlap with study-pack P09-MCQ06: accepted and recorded here (study-pack
+regeneration is a separate owner task; our asks now vary in phrasing and
+key). (8) Unrealistic parameters: wall α ≤ 30×10⁻⁶; cube S∈{6,24,54}
+(side ≤ 3 m, the JEE-018 anchor scale); sheet masses {0.05, 0.1, 0.2} kg.
+(9) Areal/cubical and alpha-from-data solutions are now two-step.
+(10) Tracker P09 row corrected to 28 templates / 112 Qs (status remains
+not-DONE). (11) Practice matrix: author-skip confirmed (no puppeteer-core
+in sandbox); the reviewer's 15/15 at `2f4bf1b` stands — set structure and
+counts are unchanged by this remediation.
+
+**Gates on the remediation tree:** verify_bank 42 files / 4,092 questions /
+0 failures · render_check 42 / 4,092 / 0 · verify_corpus 400/400 ·
+verify_solutions_sympy 400/400 · check_tokens_and_links 0 findings
+(628 files) · bump_version --check in sync · exact-four regression 17/17
+(new originality guardrail + option-count asserts; legacy 16 hashes still
+byte-identical) · calibration regenerated (capacity 23,001, was 22,993;
+P09 953 -> 961) · node phase17+phase18 42/42 (incl. calibration --check
+sync + tamper test) · check_practice_matrix SKIPPED (puppeteer-core absent;
+see MINOR 11).
+
+Status: remediation complete, **pending delta re-review** (Step 8). Tracker
+stays not-DONE until APPROVE + Step 9.
+Remediation milestone mail ID `1a2caf302e5ae745`.
+
+---
+
+## Step 8 delta re-review (2026-12-20) — 1 MAJOR + 3 MINOR, remediated
+
+Delta re-review of range `2f4bf1b..7088e19` returned **CHANGES REQUIRED**
+(round-1 MAJOR 1/2 confirmed closed — originality similarity 0.94/95-word
+down to 0.56/34, official rows purged, short-option draws 27/4,800 down to
+0/4,800 independently re-swept; reviewer gates incl. full node suite 271/271
+green on `7088e19`). One new blocking MAJOR, introduced by the round-1
+remediation itself, plus 3 MINORs — all fixed below; P09 remains not-DONE
+pending a second delta APPROVE + Step 9.
+
+- **MAJOR — `thm_two_step_relation` cooling rows keyed the heating form.**
+  The round-1 "decreased/lowers" stems define ΔT as a positive amount
+  ("lowers … by the same amount ΔT"), so the correct cooling answer is
+  ΔL₁[1−αΔT], which was not among the options (q110/q111 keyed
+  ΔL₁[1+αΔT]); CONCEPT's "signed ΔT" wording contradicted the stem and
+  `_p09_twostep_judge` returned a fixed string. Fixed (reviewer option b):
+  direction-aware relation sets — heating keys [1+αΔT] with [1−αΔT] among
+  the distractors, cooling keys [1−αΔT] with [1+αΔT] among the distractors —
+  CONCEPT rewritten for the positive-amount convention, sign-slotted
+  solution step, sign-aware judge with both-direction anchor cases, and a
+  direction-swap branch in the fact-swap test. (Numeric spot check: L0=100,
+  α=2×10⁻⁵, ΔT=50 → cooling ΔL₂ = −0.0999 cm = ΔL₁[1−αΔT].)
+- **MINOR — solution step titled "Second increase" on cooling items:**
+  title is now the direction-neutral "Second step" (fixed with the MAJOR).
+- **MINOR — `thm_ring_fit` SPEC accepted a heated→cooled mutation:** added
+  a `dir` word param and `_p09_ring_judge` (asserts "heated" and D>d), plus
+  the "must be heated so that it just fits" need phrase; tamper rejection
+  pinned in the test suite.
+- **MINOR — density-max shipped four still all keyed 4 °C:** pool gains two
+  more distinct 100 °C-keyed asks (9 rows: 6 keying 4 °C, 3 keying 100 °C);
+  shipped q117–q120 now draw two 100 °C keys and two 4 °C keys, pinned by
+  `test_density_max_bank_keys_are_not_degenerate`.
+
+**Gates on the delta-2 tree:** verify_bank 42 files / 4,092 questions /
+0 failures · render_check 42 / 4,092 / 0 · verify_corpus 400/400 ·
+verify_solutions_sympy 400/400 · check_tokens_and_links 0 findings
+(628 files) · bump_version --check in sync · exact-four regression 18/18 ·
+calibration regenerated (capacity 23,013, was 23,001; P09 961 -> 973) ·
+node phase17+phase18 42/42 (incl. calibration --check sync + tamper) ·
+check_practice_matrix SKIPPED author-side (no puppeteer-core; reviewer's
+15/15 at `2f4bf1b` stands, structure unchanged).
+
+Status: delta-2 remediation complete, **pending second delta re-review**.
+Tracker stays not-DONE until APPROVE + Step 9.
+Delta-2 remediation milestone mail ID `1a2cb9af92156a21`.
+
+---
+
+## Step 9 closure (2026-12-20) — P09 DONE (exact-four)
+
+Second delta re-review of range `7088e19..559403a` returned **APPROVE**:
+the round-2 MAJOR (two-step cooling-row sign) fixed and independently
+re-derived, all four delta-1 MINORs closed, reviewer gates on `559403a`
+all green (verify_bank/render 4,092/0 · exact-four 18/18 · corpus and
+solutions 400/400 · tokens 0/628 · bump in sync · calibration --check
+EXIT 0, capacity 23,013 · full node suite 271/271 EXIT 0 · 4,800-draw
+sweep 0 short/multi-key/duplicates · KaTeX 1,283 segments 0 errors ·
+legacy 16 byte-identical · originality max 0.62 generic run vs
+jelet-2024-q048).
+
+Two non-blocking variety MINORs from the approving review are **accepted
+and deferred** (the approved tree `559403a` is closed as-is; neither
+affects any key): (i) `RELS_C` has exactly four cooling relations, so every
+cooling draw offers the same four expressions permuted (a fifth relation
+would vary the sampled set); (ii) the shipped density-max asks form two
+synonym pairs (keys correctly mixed 100 °C/4 °C). Logged for a future
+variety pass alongside the study-pack P09-MCQ06 overlap note.
+
+**P09 is DONE (exact-four):** 12 Tier-1 + 12 Tier-2 new templates, 28
+templates × 4 = 112 questions, legacy first-four byte-identical, unlimited
+total 4,092, calibration capacity 23,013. Tracker row marked DONE.
+Carried caveats: practice matrix author-skip stands (reviewer's 15/15 at
+`2f4bf1b`, structure unchanged); JEE/WBJEE corpora absent from sandbox
+(only the three JELET Tier-1 citations independently checkable);
+study-pack regeneration remains a separate owner task.
+Step 9 closure mail ID `1a2cbf9d41eb0b84`.
