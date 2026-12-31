@@ -419,6 +419,14 @@ PER_TEMPLATE_TPL = {
     "thm_alpha_from_data": 4, "thm_apparent_compare": 4, "thm_two_step_relation": 4,
     "thm_bimetal_side": 4, "thm_density_max_temp": 4, "thm_water_brim": 4, "thm_graph_shape": 4,
     "thm_statement_pair": 4, "thm_assertion_reason": 4,
+    # Phase-20 P10 · Transmission of Heat — exactly four questions per template
+    "stefan_boltzmann": 4, "newton_cooling": 4, "conduction_rate": 4, "compound_bar": 4,
+    "tx_var_k_current": 4, "tx_series_unequal": 4, "tx_conductivity_concept": 4, "tx_junction_temp": 4,
+    "tx_rod_ratio": 4, "tx_wien_peak": 4, "tx_stefan_ratio": 4, "tx_newton_time_ratio": 4,
+    "tx_interface_temp": 4, "tx_net_radiation": 4, "tx_find_conductivity": 4, "tx_heat_transferred": 4,
+    "tx_thermal_resistance": 4, "tx_parallel_current": 4, "tx_series_keq": 4, "tx_newton_absolute": 4,
+    "tx_newton_rate": 4, "tx_stefan_inverse": 4, "tx_stefan_celsius": 4, "tx_kirchhoff_concept": 4,
+    "tx_graph_shape": 4, "tx_conduction_scaling": 4, "tx_statement_pair": 4, "tx_assertion_reason": 4,
 }
 SEED_BASE = 9000
 SEED_STRIDE_TEMPLATE = 1000   # separate seed windows per template
@@ -427,7 +435,7 @@ MAX_RETRIES = 60
 
 # Units normalized to the owner's exact-four amendment: every type in these units
 # must emit exactly 4 questions and pool exhaustion below four is a hard failure.
-EXACT_FOUR_UNITS = {"M01", "M02", "M03", "M04", "M05", "M06", "M07", "M08", "M09", "M10", "M11", "P01", "P02", "P03", "P04", "P05", "P06", "P07", "P08", "P09"}
+EXACT_FOUR_UNITS = {"M01", "M02", "M03", "M04", "M05", "M06", "M07", "M08", "M09", "M10", "M11", "P01", "P02", "P03", "P04", "P05", "P06", "P07", "P08", "P09", "P10"}
 # Legacy types whose original 10-draw ID blocks are preserved when their unit is
 # normalized: only the first four draws keep their shipped IDs; the six surplus
 # slots per block become holes that are NEVER reassigned to different questions
@@ -466,6 +474,7 @@ LEGACY_ID_SLOTS = {
             "sft_capillary_rise", "sft_surface_energy"},
     "P08": {"flu_upthrust", "flu_pressure", "flu_hydraulic", "flu_bernoulli_speed"},
     "P09": {"linear_expansion", "area_expansion", "volume_expansion", "pendulum_error"},
+    "P10": {"stefan_boltzmann", "newton_cooling", "conduction_rate", "compound_bar"},
 }
 LEGACY_SLOT_WIDTH = 10
 # Templates in M04 whose original (ci, id_offset) slots from 7982ecf are pinned

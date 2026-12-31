@@ -1809,6 +1809,134 @@ def _p09_reason_judge(p, opts):
     return r"\text{A and R are true; R explains A}" if about and p["A"].startswith(about) else r"\text{A and R are true; R does not explain A}"
 
 
+# ── Phase 20 P10 — Transmission of Heat SPEC helpers/judges ──────────────────
+# _p10_spec mirrors _p09_spec (# number capture, & word capture, @ skip).
+
+def _p10_spec(need, compute, words=(), text=False, counts=None, **params):
+    return _p09_spec(need, compute, words=words, text=text, counts=counts, **params)
+
+
+def _p10_wien_judge(p):
+    bnm = sp.Rational(29, 10) * 10**6        # Wien constant in nm·K
+    if p["nmform"]:
+        return bnm / p["v"]
+    TK = p["v"] + 273 if p["Cform"] else p["v"]
+    return bnm / TK
+
+
+def _p10_keq_judge(p):
+    if p["series"]:
+        return 2 * p["k1"] * p["k2"] / (p["k1"] + p["k2"])
+    return (p["k1"] + p["k2"]) / 2
+
+
+_P10_COND_GOLDS = {
+    "The thermal conductivity of a rod depends on": r"\text{the material of the rod}",
+    "In steady conduction the heat current depends on": r"\text{conductivity, area, temperature difference and length}",
+    "Doubling the length of a rod, everything else unchanged, makes the steady heat current": r"\text{one-half of its earlier value}",
+    "The SI unit of thermal conductivity is": r"\mathrm{W\,m^{-1}K^{-1}}",
+}
+
+
+def _p10_cond_judge(p, opts):
+    if p["ask"] not in _P10_COND_GOLDS:
+        raise AssertionError(f"P10 conductivity-concept stem {p['ask']!r}")
+    return _P10_COND_GOLDS[p["ask"]]
+
+
+_P10_KIRCHHOFF_GOLDS = {
+    "A perfect black body has emissivity exactly": "1",
+    "Kirchhoff's law says that a surface which absorbs radiation strongly at a wavelength also": r"\text{emits strongly at that wavelength}",
+    "A polished metal surface stays relatively cool in sunlight mainly because it": r"\text{absorbs and emits radiation poorly}",
+    "Good absorbers of thermal radiation are generally": r"\text{good emitters of thermal radiation}",
+}
+
+
+def _p10_kirchhoff_judge(p, opts):
+    if p["ask"] not in _P10_KIRCHHOFF_GOLDS:
+        raise AssertionError(f"P10 kirchhoff-concept stem {p['ask']!r}")
+    return _P10_KIRCHHOFF_GOLDS[p["ask"]]
+
+
+_P10_SHAPES = {
+    "origin": r"\text{a straight line through the origin}",
+    "offset": r"\text{a straight line that does not pass through the origin}",
+    "decay": r"\text{a curve that falls ever more slowly towards zero}",
+    "steep": r"\text{a curve that rises ever more steeply}",
+    "parabola": r"\text{a parabola opening upwards}",
+}
+_P10_GRAPH_FACTS = {
+    ("the power radiated by a black body", "its absolute temperature"): "steep",
+    ("the power radiated by a black body", "the fourth power of its absolute temperature"): "origin",
+    ("the excess temperature of a cooling body", "the time"): "decay",
+    ("the heat current through a rod", "the temperature difference across the rod"): "origin",
+    ("the wavelength of maximum emission", "the absolute temperature"): "decay",
+    ("the heat current through a rod", "the length of the rod"): "decay",
+}
+
+
+def _p10_graph_judge(p, opts):
+    return _P10_SHAPES[_P10_GRAPH_FACTS[p["yy"], p["xx"]]]
+
+
+_P10_FACTS = {
+    "In the steady state the heat current is the same at every cross-section of a joined rod": 1,
+    "The thermal resistance of a rod increases with its length": 1,
+    "A good absorber of radiation is also a good emitter at the same wavelength": 1,
+    "The peak emission wavelength decreases as the temperature rises": 1,
+    "Radiated power is proportional to the fourth power of absolute temperature": 1,
+    "Equal-thickness series slabs have the harmonic mean as equivalent conductivity": 1,
+    "Thermal conductivity depends mainly on the length of the rod": 0,
+    "The heat current through a rod is directly proportional to its length": 0,
+    "A perfect reflector is a strong emitter of thermal radiation": 0,
+    "The peak wavelength is proportional to absolute temperature": 0,
+    "Doubling the absolute temperature doubles the radiated power": 0,
+    "In series slabs the temperature drop is the same across each slab whatever their conductivities": 0,
+}
+
+
+def _p10_pair_judge(p, opts):
+    t = (_P10_FACTS[p["s1"]], _P10_FACTS[p["s2"]])
+    return {(1, 1): r"\text{Both I and II are true}", (1, 0): r"\text{I is true but II is false}",
+            (0, 1): r"\text{I is false but II is true}", (0, 0): r"\text{Both I and II are false}"}[t]
+
+
+_P10_ASSERTIONS = {
+    "A body cools faster the larger its excess temperature above the surroundings": 1,
+    "Two slabs in series carry the same steady heat current at every section": 1,
+    "A black body at higher temperature peaks at a shorter wavelength": 1,
+    "A polished surface is a poor absorber and therefore also a poor emitter": 1,
+    "In series slabs of equal thickness the temperature drops are in the inverse ratio of the conductivities": 1,
+    "Doubling the absolute temperature of a black body doubles its radiated power": 0,
+    "The thermal conductivity of copper rises when the rod is made longer": 0,
+    "The steady heat current through a rod does not depend on its cross-sectional area": 1,
+    "A good absorber of radiation is a good emitter of radiation": 1,
+}
+_P10_REASONS = {
+    "Newton's law makes the cooling rate proportional to the excess temperature": (1, "A body cools faster"),
+    "In steady state no heat accumulates anywhere, so the current is the same throughout": (1, "Two slabs in series"),
+    "Wien's law makes the peak wavelength inversely proportional to absolute temperature": (1, "A black body at higher"),
+    "Kirchhoff's law equates emissivity and absorptivity at each wavelength": (1, "A polished surface"),
+    "The same current flows through both slabs": (1, "In series slabs of equal thickness"),
+    "Radiated power varies as the fourth power of absolute temperature": (1, None),
+    "Conductivity depends on the material and its temperature, not on the rod's dimensions": (1, None),
+    "The heat current is independent of the rod's geometry": (0, None),
+    "Thermal conductivity is a property of the material": (1, None),
+}
+
+
+def _p10_reason_judge(p, opts):
+    a_true, (r_true, about) = _P10_ASSERTIONS[p["A"]], _P10_REASONS[p["R"]]
+    if not a_true:
+        if not r_true:
+            raise AssertionError("P10 assertion-reason row has both sentences false")
+        return r"\text{A is false but R is true}"
+    if not r_true:
+        return r"\text{A is true but R is false}"
+    return r"\text{A and R are true; R explains A}" if about and p["A"].startswith(about) else r"\text{A and R are true; R does not explain A}"
+
+
+
 SPECS = {
     # E07
     "inverting_gain": {
@@ -6903,6 +7031,131 @@ SPECS = {
         s1=r"Statement I: $\text{&}$.", s2=r"Statement II: $\text{&}$."),
     "thm_assertion_reason": _p09_spec(
         ("Choose the correct option.",), _p09_reason_judge, words=("A", "R"), text=True,
+        A=r"Assertion (A): $\text{&}$.", R=r"Reason (R): $\text{&}$."),
+    # Phase-20 P10 exact-four templates: Transmission of Heat.
+    "tx_var_k_current": _p10_spec(
+        ("lagged along its length", "heat current through the bar is (in W)"),
+        lambda p: p["A"] / p["L"] * (p["b"] * (p["T1"] - p["T2"]) + p["g"] * (p["T1"]**2 - p["T2"]**2) / 2),
+        L=r"bar is $#\,\text{m}$ long", A=r"cross-section $#\,\text{m}^2$",
+        T1=r"ends are held at $#\,\text{K}$ and", T2=r"$#\,\text{K}$. Its thermal conductivity varies",
+        b=r"$K=#+", g=r"+#T$ (in"),
+    "tx_series_unequal": _p10_spec(
+        ("joined end to end", "heat current through the bar is (in W)"),
+        lambda p: p["A"] * p["dT"] / (p["l1"] / p["k1"] + p["l2"] / p["k2"]),
+        A=r"uniform cross-section $#\,\text{m}^2$", l1=r"first piece is $#\,\text{m}$ long",
+        k1=r"thermal conductivity $#\,\text{W m}^{-1}\text{K}^{-1}$; the second",
+        l2=r"second is $#\,\text{m}$ long with conductivity",
+        k2=r"with conductivity $#\,\text{W m}^{-1}\text{K}^{-1}$. A temperature difference",
+        dT=r"temperature difference of $#\,\text{K}$ is maintained"),
+    "tx_conductivity_concept": _p10_spec((), _p10_cond_judge, words=("ask",), text=True, ask=r"&"),
+    "tx_junction_temp": _p10_spec(
+        ("welded together at a common junction", "junction temperature is (in"),
+        lambda p: (p["a1"] / p["l1"] * p["t1"] + p["a2"] / p["l2"] * p["t2"] + p["a3"] / p["l3"] * p["t3"])
+                  / (p["a1"] / p["l1"] + p["a2"] / p["l2"] + p["a3"] / p["l3"]),
+        l1=r"Rod 1 is $#\,\text{m}$ long", a1=r"cross-section $#\,\text{cm}^2$ and its far end is held at",
+        t1=r"held at $#^\circ\text{C}$; rod 2 is",
+        l2=r"rod 2 is $#\,\text{m}$ long", a2=r"cross-section $#\,\text{cm}^2$ and its far end is at",
+        t2=r"end is at $#^\circ\text{C}$; rod 3 is",
+        l3=r"rod 3 is $#\,\text{m}$ long", a3=r"rod 3 is @with cross-section $#\,\text{cm}^2$",
+        t3=r"end is at $#^\circ\text{C}$. In the steady state"),
+    "tx_rod_ratio": _p10_spec(
+        ("ratio of the heat currents",),
+        lambda p: p["r1"]**2 * p["l2"] / (p["r2"]**2 * p["l1"]),
+        l1=r"lengths $#\,\text{m}$ and", l2=r"$#\,\text{m}$ and radii",
+        r1=r"radii $#\,\text{cm}$ and", r2=r"$#\,\text{cm}$. In the steady state"),
+    "tx_wien_peak": {
+        "params": {"v": r"(?:is at|at wavelength) \$([\d.]+)"},
+        "counts": {"nmform": r"emits most strongly at wavelength", "Cform": r"\^\\circ\\text\{C\}"},
+        "compute": _p10_wien_judge,
+        "check_stem": lambda s, p: "Wien's law" in s,
+    },
+    "tx_stefan_ratio": _p10_spec(
+        ("The ratio $P_2/P_1$ is",),
+        lambda p: (p["T2"] / p["T1"])**4,
+        T1=r"black body at $#\,\text{K}$ radiates", T2=r"raised to $#\,\text{K}$, the rate becomes"),
+    "tx_newton_time_ratio": _p10_spec(
+        ("Newton's law of cooling applies",),
+        lambda p: (p["Tb"] - p["Tc"]) / (((p["Ta"] - p["Tb"]) / (p["t1"] * ((p["Ta"] + p["Tb"]) / 2 - p["T0"]))) * ((p["Tb"] + p["Tc"]) / 2 - p["T0"])),
+        T0=r"room at $#^\circ\text{C}$. It takes", t1=r"It takes $#\,\text{min}$ to cool from",
+        Ta=r"cool from $#^\circ\text{C}$ to", Tb=r"to $#^\circ\text{C}$. The time it then takes",
+        Tc=r"cool down to $#^\circ\text{C}$ is (in min)"),
+    "tx_interface_temp": _p10_spec(
+        ("temperature of the interface",),
+        lambda p: (p["k1"] * p["t1"] + p["k2"] * p["t2"]) / (p["k1"] + p["k2"]),
+        k1=r"Slab 1 has conductivity $#\,\text{W m}^{-1}\text{K}^{-1}$ and slab 2 has conductivity",
+        k2=r"slab 2 has conductivity $#\,\text{W m}^{-1}\text{K}^{-1}$. The outer face",
+        t1=r"slab 1 is held at $#^\circ\text{C}$ and", t2=r"slab 2 at $#^\circ\text{C}$. In the steady state"),
+    "tx_net_radiation": _p10_spec(
+        ("net rate at which the body radiates",),
+        lambda p: p["e"] * sp.Rational(567, 10**10) * p["A"] * (p["T"]**4 - p["T0"]**4),
+        A=r"area $#\,\text{m}^2$ and emissivity", e=r"emissivity $#$ is at",
+        T=r"is at $#\,\text{K}$ in large surroundings", T0=r"surroundings at $#\,\text{K}$ ($\sigma="),
+    "tx_find_conductivity": _p10_spec(
+        ("thermal conductivity of its material is",),
+        lambda p: p["H"] * p["L"] / (p["A"] * p["dT"]),
+        L=r"thickness $#\,\text{m}$ and face area", A=r"face area $#\,\text{m}^2$ carries",
+        H=r"steady heat current of $#\,\text{W}$ when", dT=r"differ in temperature by $#\,\text{K}$"),
+    "tx_heat_transferred": _p10_spec(
+        ("total heat conducted through it",),
+        lambda p: p["k"] * p["A"] * p["dT"] / p["L"] * p["tmin"] * 60,
+        L=r"thickness $#\,\text{m}$ and face area", A=r"face area $#\,\text{m}^2$ has conductivity",
+        k=r"has conductivity $#\,\text{W m}^{-1}\text{K}^{-1}$ and its faces are held",
+        dT=r"faces are held $#\,\text{K}$ apart", tmin=r"conducted through it in $#\,\text{min}$ is (in J)"),
+    "tx_thermal_resistance": _p10_spec(
+        ("thermal resistance, defined by",),
+        lambda p: p["L"] / (p["k"] * p["A"]),
+        L=r"slab is $#\,\text{m}$ thick", A=r"face area $#\,\text{m}^2$ and conductivity",
+        k=r"conductivity $#\,\text{W m}^{-1}\text{K}^{-1}$. Its thermal resistance"),
+    "tx_parallel_current": _p10_spec(
+        ("total steady heat current taken from the hot reservoir",),
+        lambda p: p["k1"] * p["A1"] * p["dT"] / p["L1"] + p["k2"] * p["A2"] * p["dT"] / p["L2"],
+        dT=r"temperature difference $#\,\text{K}$ across it. Rod 1",
+        k1=r"Rod 1 has conductivity $#\,\text{W m}^{-1}\text{K}^{-1}$, area",
+        A1=r"area $#\,\text{m}^2$ and length", L1=r"length $#\,\text{m}$; rod 2 has conductivity",
+        k2=r"rod 2 has conductivity $#\,\text{W m}^{-1}\text{K}^{-1}$, area",
+        A2=r"area $#\,\text{m}^2$ and length $#\,\text{m}$. The total",
+        L2=r"length $#\,\text{m}$. The total"),
+    "tx_series_keq": _p10_spec(
+        ("equivalent conductivity",),
+        _p10_keq_judge, counts={"series": r"in series\. The equivalent"},
+        k1=r"conductivities $#\,\text{W m}^{-1}\text{K}^{-1}$ and", k2=r"and $#\,\text{W m}^{-1}\text{K}^{-1}$"),
+    "tx_newton_absolute": _p10_spec(
+        ("excess temperature over the surroundings",),
+        lambda p: p["T0"] + (p["Ti"] - p["T0"]) * sp.Rational(1, 2) ** (p["tval"] / p["tau"]),
+        T0=r"surroundings at $#^\circ\text{C}$; its excess", tau=r"halves every $#\,\text{min}$",
+        Ti=r"Starting at $#^\circ\text{C}$, its temperature after", tval=r"temperature after $#\,\text{min}$ is (in"),
+    "tx_newton_rate": _p10_spec(
+        ("instantaneous rate of cooling",),
+        lambda p: (p["Ta"] - p["Tb"]) / (p["t1"] * ((p["Ta"] + p["Tb"]) / 2 - p["T0"])) * (p["Tstar"] - p["T0"]),
+        T0=r"surroundings at $#^\circ\text{C}$ obeying", Ta=r"It cools from $#^\circ\text{C}$ to",
+        Tb=r"to $#^\circ\text{C}$ in", t1=r"in $#\,\text{min}$. Its instantaneous rate",
+        Tstar=r"when it is at $#^\circ\text{C}$ is (in"),
+    "tx_stefan_inverse": _p10_spec(
+        ("emissivity is",),
+        lambda p: p["P"] / (sp.Rational(567, 10**10) * p["A"] * p["T"]**4),
+        A=r"area $#\,\text{m}^2$ at", T=r"at $#\,\text{K}$ radiates", P=r"radiates $#\,\text{W}$ into surroundings"),
+    "tx_stefan_celsius": _p10_spec(
+        (r"radiates into surroundings at $0\,\text{K}$",),
+        lambda p: p["e"] * sp.Rational(567, 10**10) * p["A"] * (p["t"] + 273)**4,
+        A=r"area $#\,\text{m}^2$ and emissivity", e=r"emissivity $#$ is at",
+        t=r"is at $#^\circ\text{C}$ and"),
+    "tx_kirchhoff_concept": _p10_spec((), _p10_kirchhoff_judge, words=("ask",), text=True, ask=r"&"),
+    "tx_graph_shape": _p10_spec(
+        ("every quantity that is not plotted stays fixed",),
+        _p10_graph_judge, words=("yy", "xx"), text=True,
+        yy=r"graph of $\text{&}$ (vertical axis)", xx=r"against $\text{&}$ (horizontal axis)"),
+    "tx_conduction_scaling": _p10_spec(
+        ("all else unchanged",),
+        lambda p: p["H1"] * p["fA"] * p["fdT"] / p["fL"],
+        H1=r"steady heat current of $#\,\text{W}$. A second rod",
+        fA=r"cross-sectional area multiplied by $#$, its length multiplied by",
+        fL=r"length multiplied by $#$ and its end-to-end temperature difference multiplied by",
+        fdT=r"temperature difference multiplied by $#$ (all else unchanged)"),
+    "tx_statement_pair": _p10_spec(
+        ("Choose the correct option.",), _p10_pair_judge, words=("s1", "s2"), text=True,
+        s1=r"Statement I: $\text{&}$.", s2=r"Statement II: $\text{&}$."),
+    "tx_assertion_reason": _p10_spec(
+        ("Choose the correct option.",), _p10_reason_judge, words=("A", "R"), text=True,
         A=r"Assertion (A): $\text{&}$.", R=r"Reason (R): $\text{&}$."),
     # P11
     "thermo_heat": {

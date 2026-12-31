@@ -379,6 +379,13 @@ from .units.P09 import (
 )
 from .units.P10 import (
     P10StefanBoltzmann, P10NewtonCooling, P10ConductionRate, P10CompoundBar,
+    P10VarKCurrent, P10SeriesUnequal, P10ConductivityConcept, P10JunctionTemp,
+    P10RodRatio, P10WienPeak, P10StefanRatio, P10NewtonTimeRatio,
+    P10InterfaceTemp, P10NetRadiation, P10FindConductivity,
+    P10HeatTransferred, P10ThermalResistance, P10ParallelCurrent,
+    P10SeriesKeq, P10NewtonAbsolute, P10NewtonRate, P10StefanInverse,
+    P10StefanCelsius, P10KirchhoffConcept, P10GraphShape,
+    P10ConductionScaling, P10StatementPair, P10AssertionReason,
 )
 
 # (generator_class, template_name)
@@ -1331,4 +1338,29 @@ REGISTRY = [
     (P10NewtonCooling, "newton_cooling"),
     (P10ConductionRate, "conduction_rate"),
     (P10CompoundBar, "compound_bar"),
+    # Phase-20 P10 · Transmission of Heat (appended; legacy order above is untouched)
+    (P10VarKCurrent, "tx_var_k_current"),
+    (P10SeriesUnequal, "tx_series_unequal"),
+    (P10ConductivityConcept, "tx_conductivity_concept"),
+    (P10JunctionTemp, "tx_junction_temp"),
+    (P10RodRatio, "tx_rod_ratio"),
+    (P10WienPeak, "tx_wien_peak"),
+    (P10StefanRatio, "tx_stefan_ratio"),
+    (P10NewtonTimeRatio, "tx_newton_time_ratio"),
+    (P10InterfaceTemp, "tx_interface_temp"),
+    (P10NetRadiation, "tx_net_radiation"),
+    (P10FindConductivity, "tx_find_conductivity"),
+    (P10HeatTransferred, "tx_heat_transferred"),
+    (P10ThermalResistance, "tx_thermal_resistance"),
+    (P10ParallelCurrent, "tx_parallel_current"),
+    (P10SeriesKeq, "tx_series_keq"),
+    (P10NewtonAbsolute, "tx_newton_absolute"),
+    (P10NewtonRate, "tx_newton_rate"),
+    (P10StefanInverse, "tx_stefan_inverse"),
+    (P10StefanCelsius, "tx_stefan_celsius"),
+    (P10KirchhoffConcept, "tx_kirchhoff_concept"),
+    (P10GraphShape, "tx_graph_shape"),
+    (P10ConductionScaling, "tx_conduction_scaling"),
+    (P10StatementPair, "tx_statement_pair"),
+    (P10AssertionReason, "tx_assertion_reason"),
 ]

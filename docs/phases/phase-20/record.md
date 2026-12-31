@@ -6056,3 +6056,71 @@ legacy + 96 new); unlimited total 4,092 → 4,164; calibration regenerated.
 Status: Step 0 complete; authoring next. Tracker counts updated at the
 build commit; DONE only after Step-8 APPROVE + Step 9.
 Kickoff mail ID `1a2cbfe2cc2673d8`.
+
+---
+
+## Phase 20 P10 build (2026-12-31) — 24 new templates, bank 40 → 112
+
+**Inventory outcome:** 10 Tier-1 (5 JELET-verified in-repo + 5 JEE/WBJEE
+standard) + 14 Tier-2 canonical gap-fill = **24 new templates**; 28
+templates × 4 = **112 questions** (16 retained legacy + 96 new).
+Unlimited total 4,092 → **4,164**; calibration capacity 23,013 →
+**23,889**.
+
+**Tier-1 JELET-verified (in-repo PYQs):** `tx_var_k_current`
+(jelet-2022-q053, K = β + γT steady current), `tx_series_unequal`
+(jelet-2024-q049, unequal series pieces), `tx_conductivity_concept`
+(jelet-2024-q051 family widened, 4 rows), `tx_junction_temp`
+(jelet-2024-q068, three-rod junction), `tx_rod_ratio` (jelet-2025-q063,
+H ∝ r²/L ratio).
+
+**Tier-1 JEE/WBJEE standard:** `tx_wien_peak` (K / °C / nm forms),
+`tx_stefan_ratio` (T⁴ ratio), `tx_newton_time_ratio` (successive equal
+drops via mean excess), `tx_interface_temp` (equal-thickness series
+interface), `tx_net_radiation` (eσA(T⁴ − T₀⁴)).
+
+**Tier-2 gap-fill (14):** `tx_find_conductivity` (k from measured H),
+`tx_heat_transferred` (Q = Ht), `tx_thermal_resistance` (R = L/kA),
+`tx_parallel_current` (parallel currents add), `tx_series_keq`
+(harmonic vs arithmetic mean by mode word), `tx_newton_absolute`
+(geometric excess decay), `tx_newton_rate` (instantaneous rate from
+fitted b), `tx_stefan_inverse` (emissivity from P), `tx_stefan_celsius`
+(Kelvin trap), `tx_kirchhoff_concept`, `tx_graph_shape`,
+`tx_conduction_scaling`, `tx_statement_pair`, `tx_assertion_reason`.
+
+**Excluded (Tier 3):** spherical-shell conduction; melting-ice slab
+rates; transient profiles; nonlinear K(T) beyond the linear integrable
+case — as recorded at kickoff.
+
+**The 4 rule:** every template yields exactly 4 (per-template yield
+checked: 28 × 4, no shortfall). Legacy first-four draws byte-identical
+(SHA-256 pinned in `test_p10_exactfour.py`; seeds Stefan
+15000/15100/15200/15300, Newton 16000/16100/16200/16301, conduction
+17000–17300, compound 18000/18103/18202/18301); surplus legacy slots
+q005–010/015–020/025–030/035–040 retired, never reused.
+
+**Originality/study-pack guards:** official JELET parameter rows excluded
+from pools (series-unequal `(1,2,1,2)`, junction `(1,10,1,10,2,20; 0,100,100)`,
+rod-ratio `(1,2,2,3)`); study-pack EX01 `(300,100,100,0)` and EX02
+`(30,80,70,60,5)` value sets excluded — all pinned in the regression test.
+
+**Authoring notes:** table-driven `_P10Table` framework (P09 pattern);
+Wien solutions are direction-aware (nm→K form mirrors the K/°C→nm step);
+`tx_series_keq` stems print no fixed thickness (it cancels); SPECs read
+every printed datum (σ/Wien-b constant prints and the definitional 0 K
+surroundings are treated as fixed print in the perturbation test);
+statement/assertion/graph/concept judges carry independent fact tables
+in `verify_bank.py`.
+
+**Gates:** verify_bank --all 42 files / 4,164 questions / 0 failures ·
+render_check 42 / 4,164 / 0 · verify_corpus 400/400 ·
+verify_solutions_sympy 400/400 · check_tokens_and_links 0 findings
+(629 files) · bump_version --check in sync · calibration regenerated +
+--check EXIT 0 (capacity 23,889) · exact-four regression 17/17 ·
+check_practice_matrix SKIPPED author-side (no puppeteer-core in sandbox;
+exit 0) · full node suite 271/271 EXIT 0 (incl. phase17 harness at 4,164
+and phase18 calibration --check sync).
+
+Status: build complete on the current tree; **pending Step-8 independent
+review** (prompt issued in chat). Tracker stays not-DONE until APPROVE +
+Step 9.
