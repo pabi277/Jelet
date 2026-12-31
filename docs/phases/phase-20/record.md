@@ -5999,3 +5999,59 @@ Carried caveats: practice matrix author-skip stands (reviewer's 15/15 at
 (only the three JELET Tier-1 citations independently checkable);
 study-pack regeneration remains a separate owner task.
 Step 9 closure mail ID `1a2cbf9d41eb0b84`.
+
+---
+
+## Phase 20 P10 kickoff (2026-12-20) — Step 0 survey
+
+Unit: **P10 Transmission of Heat** (PHYS). Baseline: 4 legacy templates
+(`stefan_boltzmann`, `newton_cooling`, `conduction_rate`, `compound_bar`),
+bank 40 questions (10 per template). Exact-four normalization retains the
+first four draws per legacy type — `stefan_boltzmann` q001–q004 (seeds
+15000, 15100, 15200, 15300), `newton_cooling` q011–q014 (16000, 16100,
+16200, 16301), `conduction_rate` q021–q024 (17000, 17100, 17200, 17300),
+`compound_bar` q031–q034 (18000, 18103, 18202, 18301); surplus slots
+q005–010/015–020/025–030/035–040 retired and never reused. Legacy hashes
+pinned in `test_p10_exactfour.py` (to be authored with the build).
+
+**Sources.** JELET in-repo PYQs (5, verified this session):
+`jelet-2022-q053` (heat current in a wire with K = β + γT),
+`jelet-2024-q049` (steady current in a two-segment series rod),
+`jelet-2024-q051` (thermal conductivity depends on the material — concept),
+`jelet-2024-q068` (junction temperature of three rods),
+`jelet-2025-q063` (heat-current ratio of two rods of the same material).
+JEE Main / WBJEE corpora are absent from this sandbox (`google_drive/`
+not present), so JEE/WBJEE Tier-1 traces below rest on standard references
+and cannot be mechanically re-verified here — the same caveat accepted for
+P09. Study-pack avoid-list (no pool row may reproduce these value sets):
+EX01 two-slab interface (K = 300/100 W/m·K, 100 °C → 0 °C) and EX02 Newton
+successive-interval timing (80 → 70 → 60 °C in a 30 °C room, 5 min).
+
+**Target inventory — 24 new templates, all Cat-I exact-four:**
+Tier 1, JELET-verified (5): `tx_var_k_current` (2022-q053),
+`tx_series_unequal` (2024-q049), `tx_conductivity_concept` (2024-q051),
+`tx_junction_temp` (2024-q068), `tx_rod_ratio` (2025-q063).
+Tier 1, JEE/WBJEE standard types (5): `tx_wien_peak` (λmT = b),
+`tx_stefan_ratio` (P ∝ T⁴), `tx_newton_time_ratio` (successive equal drops
+take longer), `tx_interface_temp` (two-slab interface), `tx_net_radiation`
+(eσA(T⁴ − T₀⁴)).
+Tier 2, canonical gap-fill (14): `tx_find_conductivity` (inverse Fourier),
+`tx_heat_transferred` (Q = Ht), `tx_thermal_resistance` (R = L/KA),
+`tx_parallel_current` (parallel slabs share ΔT), `tx_series_keq` (equal-
+thickness series / parallel equivalent K), `tx_newton_absolute` (exact
+exponential absolute temperature), `tx_newton_rate` (instantaneous rate
+from fitted b), `tx_stefan_inverse` (find emissivity), `tx_stefan_celsius`
+(Kelvin-conversion trap), `tx_kirchhoff_concept`, `tx_graph_shape`,
+`tx_conduction_scaling` (H ∝ kAΔT/L scaling), `tx_statement_pair`,
+`tx_assertion_reason`.
+
+**Excluded (Tier 3):** spherical-shell conduction (no clean π-free exact
+pools); melting-ice slab rates (calorimetry/P11 territory); transient
+temperature profiles (no clean closed-form SPEC path); nonlinear K(T)
+beyond the linear integrable case of `jelet-2022-q053`.
+
+**Expected end state:** 28 templates × 4 = 112 questions (16 retained
+legacy + 96 new); unlimited total 4,092 → 4,164; calibration regenerated.
+
+Status: Step 0 complete; authoring next. Tracker counts updated at the
+build commit; DONE only after Step-8 APPROVE + Step 9.
