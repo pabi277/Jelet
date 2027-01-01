@@ -6462,3 +6462,4 @@ the pool changes; regenerated in place — P11 capacity 471→470, total
 
 Status: remediation committed on this branch; **delta re-review
 pending**. Tracker stays NOT STARTED until APPROVE + Step 9.
+Remediation milestone mail ID `1a2d1940c3becf49`.
