@@ -6232,3 +6232,6 @@ readability filter, then regen EXIT 0) · node phase17+phase18 42/42 EXIT 0
 
 Status: delta-2 remediation complete, **pending second delta re-review**.
 Tracker stays not-DONE until APPROVE + Step 9.
+Delta-2 code commit `62d1683`; second delta re-review requested for range
+`628bebc..62d1683` by mail `1a2cff253805f08b` (reply in review thread
+`1a2ccba77b08745b`).
