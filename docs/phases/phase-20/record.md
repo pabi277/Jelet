@@ -6508,3 +6508,54 @@ Status: **P11 DONE (exact-four)** — 28 templates, 112 questions
 Remaining NOT STARTED: E07, P12, C07, C06, P13, P14, P15, C01–C05,
 C08, E01–E06, E08.
 Step-9 closure mail ID `1a2d1ffe630f0ce3`.
+
+## E07 preflight + Step 0 (2026-12-20)
+
+**Environment:** venv `/tmp/pyq_work/venv` (SymPy 1.14.0) confirmed.
+Branch `arena/66b577ec-jelet`, base `e59ce4f` (P11 Step-9 tip).
+
+**Baseline:** 5 legacy templates × 8 = 40 questions (maxTwelfths 576):
+`inverting_gain` (seeds 9000…), `non_inverting_gain` (10000…),
+`virtual_ground_vo` (11000…), `cmrr_db` (12000…), `opamp_facts`
+Cat-II (13000…). Legacy ID blocks are 8-wide contiguous
+(q001–008 / q009–016 / q017–024 / q025–032 / q033–040) — unlike the
+10-wide units, so normalization pins the true offsets
+(`PINNED_TEMPLATE_SLOTS` 0/8/16/24/32) and new items start at q041.
+
+**Study pack:** `_data/units/E07.json` — 3 sections, 3 tagged JELET
+PYQs, key formulas SF01–SF15, 10 self-test MCQs. Paper scan
+(2022–2025, stem-keyword sweep for untagged op-amp items): exactly the
+3 tagged PYQs, no misses. Keys independently re-derived, all agree:
+jelet-2022-q097 comparator conduction angle 120° (key C; vi = 6 sinθ,
+V− = +3 V); jelet-2024-q097 transimpedance Vo = −10 V (key B; 100 mA
+≠ through the decoy 1 kΩ at virtual ground, −0.1 × 100 Ω);
+jelet-2025-q098 non-inverting amp has 0° phase shift (key B).
+
+**Tier 1 (3, PYQ-backed):** `tx_comparator_angle` (2022-q097 text
+variant: sine peak + signed reference → degrees output high/low) ·
+`tx_transimpedance` (2024-q097 text variant: current source into the
+virtual-ground node, decoy ground resistor carrying no current) ·
+`tx_phase_config` (2025-q098 statement variant: configuration ↔ phase
+shift 0°/180°/+90°/−90°).
+
+**Tier 2 gap-fill (19):** `tx_summing_amp` · `tx_subtractor` ·
+`tx_integrator_dc` · `tx_differentiator` · `tx_buffer` ·
+`tx_saturation_clip` · `tx_slew_freq` · `tx_gain_bandwidth` ·
+`tx_cmrr_ratio` · `tx_input_resistance` · `tx_noninverting_vo` ·
+`tx_feedback_fraction` · `tx_schmitt_threshold` ·
+`tx_comparator_sign` · `tx_feedback_current` · `tx_ideal_specs` ·
+`tx_virtual_short` · `tx_config_elements` · `tx_741_specs`.
+
+**Excluded (Tier 3):** figure-only forms of jelet-2022-q097 /
+jelet-2024-q097 (computable text variants authored instead);
+offset-voltage / finite-A_OL correction numerics and transistor-level
+internals (outside tagged E07 scope / E06); frequency-response phase
+numerics beyond configuration identification.
+
+**Target:** 22 new templates → 27 templates × 4 = **108 questions**.
+
+**The 4 rule:** legacy first-four draws byte-identical (SHA-256 +
+seed pins in `test_e07_exactfour.py`); surplus legacy slots
+q005–008/013–016/021–024/029–032/037–040 retired, never reused; new
+items q041+. Official parameter rows excluded from pools:
+comparator (6 V, +3 V), transimpedance (100 mA, 100 Ω, 1 kΩ decoy).
