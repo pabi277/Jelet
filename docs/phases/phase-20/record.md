@@ -6235,3 +6235,34 @@ Tracker stays not-DONE until APPROVE + Step 9.
 Delta-2 code commit `62d1683`; second delta re-review requested for range
 `628bebc..62d1683` by mail `1a2cff253805f08b` (reply in review thread
 `1a2ccba77b08745b`).
+
+---
+
+## Step 9 closure (2027-01-01) — P10 DONE (exact-four)
+
+Second delta re-review of range `628bebc..62d1683` (+ docs `3a366de`)
+returned **APPROVE** (mail `1a2d02ffe60dfdcb`): all four delta-1 findings
+closed and independently re-verified — shipped-bank scan 0 rule violations,
+max shipped denominator 100 (the only 10⁵ is legacy q004, outside the
+guard), 3,800 fresh numeric draws 0 violations, rebuilding the unit from
+the generators reproduces the shipped JSON exactly (112/112 + solutions +
+header), 200-seed sweep 0 failures, rng-forcing row sweep 0 starved rows,
+TEXT-inclusive shape sweep 0 leaks, no key-rank tell (14.9 % smallest /
+15.2 % largest). Reviewer gates on `62d1683` all green (verify_bank/render
+4,164/0 · regression 20/20 · corpus 400/400 · solutions 400/400 · tokens
+0/629 · bump in sync · calibration --check EXIT 0, capacity 23,949 · full
+node suite 271/271 EXIT 0 · legacy 16 byte-identical · manifest unchanged
+112/1,344). One informational note **deferred** (non-blocking): pruning far
+traps reduces per-template option variety in the big-number templates
+(tx_heat_transferred 13→7, tx_stefan_celsius 18→7, tx_thermal_resistance
+99→60 distinct ratio-sets; near-null distractors 973→550 across draws,
+20→11 in the bank) with no key tell — same class as the P09 variety MINORs
+accepted/deferred; logged for a future variety pass.
+`check_practice_matrix` remains unverifiable author- and reviewer-side (no
+puppeteer-core) — standing caveat; structure unchanged since build.
+
+Tracker P10 row marked DONE (exact-four): 28 templates × 4 = 112 questions
+(16 legacy retained byte-identical + 96 new). Chain: build `51fb97a` →
+Step-8 CHANGES REQUIRED at `dca745e` → remediation `56a77de` → delta-1
+CHANGES REQUIRED at `628bebc` → delta-2 remediation `62d1683` → second
+delta **APPROVE** at `3a366de`.
