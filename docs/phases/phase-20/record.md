@@ -6268,3 +6268,60 @@ CHANGES REQUIRED at `628bebc` → delta-2 remediation `62d1683` → second
 delta **APPROVE** at `3a366de`.
 Closure commit `241391e`; closure mail `1a2d04528b3709f1` (reply in review
 thread `1a2ccba77b08745b`).
+
+---
+
+## P11 Thermodynamics — preflight + Step 0 survey (2027-01-01)
+
+Unit picked per execution rule (next physics unit in sequence after P10;
+`UNITS_ORDER` position 25). **Baseline:** 4 legacy templates
+(`thermo_heat` Q=mcΔT, `thermo_internal` ΔU=nCvΔT, `thermo_work_isobaric`
+W=PΔV, `thermo_mayer` Cp=Cv+R), bank 40 Qs (10 each), maxTwelfths 480.
+Study pack `_data/units/P11.json` (Phys-K): 3 sections (zeroth/first law,
+processes, second law/Carnot), 12 tagged JELET PYQs. Drive corpora
+(JEE/WBJEE) are absent in the sandbox; survey mines the in-repo JELET
+papers (`_data/papers/2022–2025.json`, exactly the 12 pack-tagged P11
+items) + canonical scope from the study pack. Every PYQ key independently
+re-derived with SymPy before classification (all 12 agree).
+
+**Tier-1 JELET-backed types (10) → templates** (all stems/numbers
+re-authored; figure-bound originals get computable text variants):
+`tx_first_law_path` (jelet-2025-q057: ΔU path-independence, W₂=Q₂−ΔU) ·
+`tx_isobaric_work_fraction` (jelet-2022-q055: W/Q = 1−1/γ isobaric) ·
+`tx_mixture_gamma` (jelet-2022-q066: γ of mono+diatomic mixture) ·
+`tx_vrms_scaling` (jelet-2023-q047: v_rms depends on T only) ·
+`tx_adiabatic_gamma` (jelet-2023-q048 variant: γ from adiabatic T–V change,
+perfect-power ratios) · `tx_first_law_statement` (jelet-2024-q053:
+first law = conservation of energy) · `tx_adiabat_steepness`
+(jelet-2024-q070 variant: steeper adiabat ⇔ larger γ) ·
+`tx_mixing_temperature` (jelet-2025-q061: third-liquid mixing temperature
+from inferred specific heats) · `tx_heating_curve` (jelet-2025-q062
+variant: heating-curve segments) · `tx_phase_mixing` (jelet-2025-q069
+variant: steam+ice phase equilibrium).
+
+**Tier-2 canonical gap-fill (14) → templates:** `tx_first_law_numeric`
+(ΔU=Q−W sign convention) · `tx_gamma_from_f` (γ=1+2/f) ·
+`tx_isothermal_work` (W=nRT ln(V₂/V₁), ln supplied in stem) ·
+`tx_isochoric_heat` (W=0, ΔQ=nCᵥΔT) · `tx_adiabatic_work`
+(W=nCᵥ(T₁−T₂)) · `tx_carnot_efficiency` (η=1−T꜀/Tʜ, °C→K) ·
+`tx_carnot_work` (W=ηQʜ) · `tx_refrigerator_cop` (COP=T꜀/(Tʜ−T꜀)) ·
+`tx_cyclic_area` (net work = enclosed P–V rectangle area, ΔU=0) ·
+`tx_second_law` (Kelvin–Planck vs Clausius statements) ·
+`tx_free_expansion` (free expansion of ideal gas: ΔT=0) ·
+`tx_adiabatic_temperature` (T₂=T₁(V₁/V₂)^(γ−1), perfect powers) ·
+`tx_bulk_modulus` (K_ad=γP) · `tx_isothermal_split` (isothermal Q=W,
+ΔU=0).
+
+**Tier-3 excluded (recorded):** jelet-2022-q062 (V–T→P–V graph matching —
+figure options cannot render honestly as text); jelet-2025-q058 (P–V
+diagram selection — figure options); jelet-2023-q048 / jelet-2024-q070 in
+their exact figure forms (numbers only in the figure; computable variants
+authored above); van 't Hoff equation (study-pack SF14) — chemical
+equilibrium temperature shift, C05 scope not P11; entropy-change
+computations — not in JELET P11 tagged scope (pack scope: laws,
+processes, Carnot), log-family rendering burden.
+
+**Target:** 4 legacy + 10 tier-1 + 14 tier-2 = **28 templates × 4 = 112
+questions** (legacy first-four retained byte-identical at original IDs;
+new items q041–q136). Unlimited total 4,164 → **4,236**; phase17 harness
+totals + calibration capacity change accordingly (fresh gates required).
