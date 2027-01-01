@@ -6180,3 +6180,55 @@ not-DONE until APPROVE + Step 9.
 Remediation code commit `56a77de`; delta re-review requested for range
 `dca745e..56a77de` by mail `1a2cd36b52628952` (reply in review thread
 `1a2ccba77b08745b`).
+
+---
+
+## Step-8 delta re-review (2026-12-31) — CHANGES REQUIRED → remediation 2
+
+Delta reviewer on `dca745e..628bebc`: **CHANGES REQUIRED** (1 MAJOR, 3 MINOR).
+All round-1 findings verified fixed by the reviewer's own runs (independent
+200-seed sweep 0 failures, rng-forcing row sweep 0 starved rows, originality
+best similarity 0.63 / reworded row 0.37, assertion FT with golds agreeing).
+Delta findings and fixes:
+
+- **MAJOR (new) — unreadable/degenerate options shipped:** with the
+  ≤2-decimal filter gone, explicit traps printed as exact stacked fractions
+  (8 shipped options with denominator > 10⁴: q089–q092, q113–q116; 289 such
+  options over 3,850 fresh draws; some 4–5 orders of magnitude off the key).
+  Fixed with a **scale-relative** readability rule in `_p10_options`
+  (candidates only): reject `x.q > max(10⁴, 100·gold.q)` and
+  `x ∉ [gold/1000, 1000·gold]`. Pads are key multiples, so they always
+  survive — reachability preserved; a flat bound was rejected (it re-starves
+  `tx_stefan_celsius`, whose key numerator is already 8 digits). Author
+  sweep before rebuild: 0/200 failures on all 24 templates, 0 rule violations
+  and 0 options with denominator > 10⁴ over 15,200 numeric options / 4,800
+  draws. Bank redrawn **options-only**: 15 items changed (q081–q083,
+  q086–q092, q113–q116, q119); every stem and key unchanged. New guard
+  `test_no_unreadable_distractors` scans the shipped bank against the same
+  rule.
+- **MINOR — q119 key-shape tell:** Kirchhoff row 1 shipped `1/10, 9/10, 1/2, 1`
+  with the key the only integer on every draw, and
+  `test_no_key_by_shape_leak` skipped TEXT_TEMPLATES. Row reworded to one
+  uniform shape (`100\% / 90\% / 10\% / 50\%`; verifier gold updated to
+  `100\%`); the guard now covers TEXT templates via a shape classifier
+  (pct/frac/int/dec/text) so the leak class cannot hide behind the skip-list.
+- **MINOR — tracker counts stale:** `units-tracker.md` P10 row corrected to
+  10 PYQ (T1) / 14 gap (T2) / 24 new / 28 total templates / 112 bank Qs.
+  Status stays NOT STARTED until APPROVE + Step 9, per workflow.
+- **MINOR — redraws not itemised:** at `628bebc` vs `dca745e`, q053/q055/q056
+  (tx_junction_temp) and q067 (tx_stefan_ratio) hold different drawings —
+  base-seed draws replaced the bumped-seed draws the old filter forced — and
+  ship different keys: q053 60 → 600/7, q055 51 → 460/7, q056 75 → 515/7,
+  q067 16 → 256/81. (Itemised from a direct `dca745e` vs `628bebc` bank
+  diff; the delta mail listed q055's drawing only — its key changed too.)
+
+**Gates on the delta-2 remediation tree:** P10 regression 20/20 (incl. the
+new unreadable-distractor scan and TEXT shape branch) · verify_bank --all
+42 / 4,164 / 0 · render_check 42 / 4,164 / 0 · corpus 400/400 · solutions
+400/400 · tokens/links 630 files / 0 · bump_version in sync · calibration
+regenerated (capacity 23,949; --check flagged the report stale after the
+readability filter, then regen EXIT 0) · node phase17+phase18 42/42 EXIT 0
+(incl. calibration --check + regen-compare sync).
+
+Status: delta-2 remediation complete, **pending second delta re-review**.
+Tracker stays not-DONE until APPROVE + Step 9.

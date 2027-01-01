@@ -195,6 +195,18 @@ def _p10_options(rng, gold, wrong):
         x = sp.nsimplify(x)
         if x <= 0 or x in seen or (gold.is_Rational and not x.is_Rational):
             continue
+        if gold.is_Rational and x.is_Rational:
+            # Readability (Step-8 delta-2 MAJOR): a candidate must stay
+            # readable at the key's scale — no huge exact denominators, no
+            # magnitude orders away from the key. The pads are key multiples,
+            # so they always survive; only degenerate explicit traps (exact
+            # stacked fractions such as 1/50000 or 43734636349047/10^10) are
+            # pruned. A flat bound would re-starve templates whose key itself
+            # carries a large numerator/denominator, hence scale-relative.
+            if x.q > max(10**4, 100 * gold.q):
+                continue
+            if gold > 0 and not (gold / 1000 <= x <= 1000 * gold):
+                continue
         seen.append(x)
         (low if x < gold else high).append(x)
     k = rng.choice([0, 1, 1, 2, 2, 3])
@@ -752,7 +764,7 @@ class P10KirchhoffConcept(_P10Table):
     NAMES = "ask gold o1 o2 o3 why"
     POOL = [
         ("A perfect black body has emissivity exactly",
-         "1", "0.9", "0.1", "0.5",
+         r"100\%", r"90\%", r"10\%", r"50\%",
          "A perfect black body absorbs and emits with emissivity one, the maximum possible."),
         ("Kirchhoff's law says that a surface which absorbs radiation strongly at a wavelength also",
          r"\text{emits strongly at that wavelength}", r"\text{emits weakly at that wavelength}",

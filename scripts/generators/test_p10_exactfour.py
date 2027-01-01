@@ -157,6 +157,21 @@ def _tpl_of(q: dict) -> str:
     return q["key"]["sourceRef"].split("generator ")[1].split(" (")[0]
 
 
+def _text_shape(latex: str) -> str:
+    """Coarse visual shape of a text-template option (Step-8 delta-2):
+    percent, fraction, integer, decimal or free text."""
+    if "%" in latex:
+        return "pct"
+    body = latex.strip().strip("$")
+    if "/" in body:
+        return "frac"
+    if re.fullmatch(r"-?\d+", body):
+        return "int"
+    if re.fullmatch(r"-?\d+\.\d+", body):
+        return "dec"
+    return "text"
+
+
 def _derive(q: dict, tpl: str):
     """Re-derive the expected keyed answer from the stem through the SPEC.
 
@@ -294,7 +309,7 @@ class P10ExactFourRegression(unittest.TestCase):
         self.assertEqual(SPECS["tx_conductivity_concept"]["compute"](
             {"ask": "The SI unit of thermal conductivity is"}, []), r"\mathrm{W\,m^{-1}K^{-1}}")
         self.assertEqual(SPECS["tx_kirchhoff_concept"]["compute"](
-            {"ask": "A perfect black body has emissivity exactly"}, []), "1")
+            {"ask": "A perfect black body has emissivity exactly"}, []), r"100\%")
         self.assertEqual(SPECS["tx_graph_shape"]["compute"](
             {"yy": "the power radiated by a black body", "xx": "its absolute temperature"}, []),
             r"\text{a curve that rises ever more steeply}")
@@ -403,7 +418,31 @@ class P10ExactFourRegression(unittest.TestCase):
     def test_no_key_by_shape_leak(self):
         """The keyed option must not be the only integer (or only fraction)
         among the options (Step-8 delta MINOR: q073's fraction key between
-        three integers)."""
+        three integers; Step-8 delta-2 MINOR: q119's integer key 1 between
+        three fractions, hidden because this guard skipped TEXT_TEMPLATES —
+        the text branch below now covers those templates too)."""
+        for q in self.bank["questions"][16:]:
+            tpl = _tpl_of(q)
+            if tpl in TEXT_TEMPLATES:
+                shapes = [_text_shape(o["latex"]) for o in q["options"]]
+                key_shapes = [s for s, o in zip(shapes, q["options"])
+                              if o["id"] in q["key"]["correct"]]
+                self.assertEqual(len(key_shapes), 1, q["id"])
+                self.assertGreaterEqual(shapes.count(key_shapes[0]), 2,
+                                        f"{q['id']} ({tpl}): key text-shape unique")
+                continue
+            vals = [_parse_value(o["latex"]) for o in q["options"]]
+            keys = [v for v, o in zip(vals, q["options"]) if o["id"] in q["key"]["correct"]]
+            self.assertEqual(len(keys), 1, q["id"])
+            same_shape = sum(1 for v in vals if bool(v.is_Integer) == bool(keys[0].is_Integer))
+            self.assertGreaterEqual(same_shape, 2, f"{q['id']} ({tpl}): key shape unique")
+
+    def test_no_unreadable_distractors(self):
+        """No shipped distractor may be degenerate at the key's scale
+        (Step-8 delta-2 MAJOR: with the <=2-decimal filter dropped, exact
+        stacked fractions with denominators >10^4 and magnitudes orders of
+        magnitude away from the key shipped in q089-q092 and q113-q116;
+        _p10_options now prunes such candidates scale-relatively)."""
         for q in self.bank["questions"][16:]:
             tpl = _tpl_of(q)
             if tpl in TEXT_TEMPLATES:
@@ -411,8 +450,15 @@ class P10ExactFourRegression(unittest.TestCase):
             vals = [_parse_value(o["latex"]) for o in q["options"]]
             keys = [v for v, o in zip(vals, q["options"]) if o["id"] in q["key"]["correct"]]
             self.assertEqual(len(keys), 1, q["id"])
-            same_shape = sum(1 for v in vals if bool(v.is_Integer) == bool(keys[0].is_Integer))
-            self.assertGreaterEqual(same_shape, 2, f"{q['id']} ({tpl}): key shape unique")
+            gold = keys[0]
+            for v, o in zip(vals, q["options"]):
+                if o["id"] in q["key"]["correct"]:
+                    continue
+                self.assertLessEqual(v.q, max(10**4, 100 * gold.q),
+                                     f"{q['id']} ({tpl}): denominator {v} in {o['latex']}")
+                if gold > 0:
+                    self.assertTrue(gold / 1000 <= v <= 1000 * gold,
+                                    f"{q['id']} ({tpl}): magnitude {v} vs key {gold}")
 
     def test_solution_text_has_no_placeholder_or_python_leaks(self):
         leak = re.compile(r"(?<![\^_])\{([a-z])\}")

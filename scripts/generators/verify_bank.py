@@ -1845,7 +1845,7 @@ def _p10_cond_judge(p, opts):
 
 
 _P10_KIRCHHOFF_GOLDS = {
-    "A perfect black body has emissivity exactly": "1",
+    "A perfect black body has emissivity exactly": r"100\%",
     "Kirchhoff's law says that a surface which absorbs radiation strongly at a wavelength also": r"\text{emits strongly at that wavelength}",
     "A polished metal surface stays relatively cool in sunlight mainly because it": r"\text{absorbs and emits radiation poorly}",
     "Good absorbers of thermal radiation are generally": r"\text{good emitters of thermal radiation}",
