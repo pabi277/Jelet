@@ -6463,3 +6463,47 @@ the pool changes; regenerated in place — P11 capacity 471→470, total
 Status: remediation committed on this branch; **delta re-review
 pending**. Tracker stays NOT STARTED until APPROVE + Step 9.
 Remediation milestone mail ID `1a2d1940c3becf49`.
+
+## P11 Step-8 delta APPROVE + Step-9 closure (2026-12-20)
+
+Delta re-review (base `4aeb995`, target `4ff9c41` + `29ff942`):
+**APPROVE** with 2 new minors + 2 cosmetic nits (verdict in chat;
+reviewer mail `1a2d1dd4b7c5d6c6`). Reviewer re-derived the four shipped
+phase-mixing keys by hand (80 / 1120/13 / 40 / 560/11), 200 fresh seeds
+× 6 pool rows with 0 mismatches, 0 options above 100 °C in 800 slots,
+whole-bank max option denominator now 500 (was 20,000), all gates green
+incl. node 271/271 and byte-identical rebuild (137,838 B); only the 8
+intended items + 20 solutions differ from round 1, legacy 16 and the
+manifest untouched.
+
+**Delta minor A — fixed at Step 9:** `tx_first_law_numeric` steps printed
+"ΔU = Q − W" for all three ask directions (q082/q084 arithmetic was
+W = Q − ΔU; q083 was Q = ΔU + W; keys unaffected). Steps now print the
+rearranged relation per kind via a `<rel>` aux. Solutions rebuilt;
+questions file byte-identical (steps-text-only change). Author gates
+re-run: verify_bank --all 42/4,236/0 · render_check 42/4,236/0 ·
+check_tokens_and_links PASSED · bump_version in sync · P11 regression
+19/19 · node suite excl. phase18 269/269 EXIT 0 · calibration --check
+in sync (capacity unchanged).
+
+**Accepted (non-blocking, recorded for future units):**
+- Minor B: after the 100 °C cap, some phase-mixing draws place two
+  distractors within ±2 of the key (quality only — all values correct
+  and ≤100 °C). Future templates with an `OPTION_HI`-style cap should
+  prefer a minimum-gap option filter.
+- Cosmetics: `$1/2$` (vs `\dfrac`) in the vrms factor step; one
+  half-joule option per `tx_isothermal_work` item (from the `gold/2`
+  distractor).
+
+**Record wording corrections (reviewer §1/C):** the jelet-2025-q069
+anchor (5, 10) is regime-excluded under the correct law (formula →
+160 °C, surplus steam, hence the official 100 °C + 1⅔ kg left) — the
+shipped law's 128 °C was impossible there, but the correct formula does
+not "give 100" for that row; pool exclusion + the `0<T<100` assert
+handle it. Round-1 pool temperatures in pool order are
+64, 80, 160/7, 560/11, 1120/13, 40 (shipped q079 is the (1,5) row = 40).
+
+Status: **P11 DONE (exact-four)** — 28 templates, 112 questions
+(4 legacy retained + 24 new × 4). Tracker updated at Step 9.
+Remaining NOT STARTED: E07, P12, C07, C06, P13, P14, P15, C01–C05,
+C08, E01–E06, E08.

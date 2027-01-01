@@ -578,7 +578,9 @@ class P11PhaseMixing(_P11Table):
 
 class P11FirstLawNumeric(_P11Table):
     """Tier 2 — canonical gap-fill (first law ΔU = Q − W, physics convention;
-    three ask directions). The same numeric shape appears as jelet-2022-q084
+    three ask directions; the printed step names the rearranged relation
+    per kind (ΔU = Q − W / W = Q − ΔU / Q = ΔU + W, Step-8 delta minor A).
+    The same numeric shape appears as jelet-2022-q084
     (tagged C05 in the papers); kept Tier-2 here since that item is not
     P11-tagged."""
 
@@ -596,7 +598,7 @@ class P11FirstLawNumeric(_P11Table):
     )
     CONCEPT = r"Physics sign convention: $\Delta Q = \Delta U + W$, so $\Delta U = Q - W$ with $W$ the work done by the gas."
     STEPS = [
-        ("First law", r"Apply $\Delta U = Q - W$ (physics convention) with the stated values: $<eq> = <ans>\,\text{J}$."),
+        ("First law", r"Apply $<rel>$ (physics convention) with the stated values: $<eq> = <ans>\,\text{J}$."),
         ("Result", r"The asked quantity is $<ans>\,\text{J}$."),
     ]
 
@@ -608,15 +610,18 @@ class P11FirstLawNumeric(_P11Table):
             gold = p.q - p.w
             wrong = [p.q + p.w, p.w, p.du]
             eq = f"{p.q} - {p.w}"
+            rel = r"\Delta U = Q - W"
         elif p.kind == 1:
             gold = p.q - p.du
             wrong = [p.q + p.du, p.du, p.w]
             eq = f"{p.q} - {p.du}"
+            rel = r"W = Q - \Delta U"
         else:
             gold = p.du + p.w
             wrong = [p.du - p.w if p.du > p.w else p.du + p.w + 10, p.du, p.w]
             eq = f"{p.du} + {p.w}"
-        return gold, wrong, {"eq": eq}
+            rel = r"Q = \Delta U + W"
+        return gold, wrong, {"eq": eq, "rel": rel}
 
 
 class P11GammaFromF(_P11Table):
