@@ -6399,6 +6399,7 @@ green) · check_tokens_and_links 0 findings (630 files) · bump_version
 check_practice_matrix SKIPPED author-side (no puppeteer-core in
 sandbox; standing caveat).
 
-Status: build complete (this commit); **pending Step-8 independent
+Status: build complete at `edab7ef`; **pending Step-8 independent
 review** (prompt issued in chat). Tracker stays NOT STARTED until
 APPROVE + Step 9 (P10 precedent).
+Build milestone mail ID `1a2d0ae24dd46556`.
