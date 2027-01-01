@@ -435,6 +435,14 @@ PER_TEMPLATE_TPL = {
     "tx_isothermal_work": 4, "tx_isochoric_heat": 4, "tx_adiabatic_work": 4, "tx_carnot_efficiency": 4,
     "tx_carnot_work": 4, "tx_refrigerator_cop": 4, "tx_cyclic_area": 4, "tx_second_law": 4,
     "tx_free_expansion": 4, "tx_adiabatic_temperature": 4, "tx_bulk_modulus": 4, "tx_isothermal_split": 4,
+    # Phase-20 E07 · Analog Circuits (OP-AMP) — exactly four questions per template
+    "inverting_gain": 4, "non_inverting_gain": 4, "virtual_ground_vo": 4, "cmrr_db": 4, "opamp_facts": 4,
+    "tx_comparator_angle": 4, "tx_transimpedance": 4, "tx_phase_config": 4, "tx_summing_amp": 4,
+    "tx_subtractor": 4, "tx_integrator_dc": 4, "tx_differentiator": 4, "tx_buffer": 4,
+    "tx_saturation_clip": 4, "tx_slew_freq": 4, "tx_gain_bandwidth": 4, "tx_cmrr_ratio": 4,
+    "tx_input_resistance": 4, "tx_noninverting_vo": 4, "tx_feedback_fraction": 4,
+    "tx_schmitt_threshold": 4, "tx_comparator_sign": 4, "tx_feedback_current": 4,
+    "tx_ideal_specs": 4, "tx_virtual_short": 4, "tx_config_elements": 4, "tx_741_specs": 4,
 }
 SEED_BASE = 9000
 SEED_STRIDE_TEMPLATE = 1000   # separate seed windows per template
@@ -443,7 +451,7 @@ MAX_RETRIES = 60
 
 # Units normalized to the owner's exact-four amendment: every type in these units
 # must emit exactly 4 questions and pool exhaustion below four is a hard failure.
-EXACT_FOUR_UNITS = {"M01", "M02", "M03", "M04", "M05", "M06", "M07", "M08", "M09", "M10", "M11", "P01", "P02", "P03", "P04", "P05", "P06", "P07", "P08", "P09", "P10", "P11"}
+EXACT_FOUR_UNITS = {"M01", "M02", "M03", "M04", "M05", "M06", "M07", "M08", "M09", "M10", "M11", "P01", "P02", "P03", "P04", "P05", "P06", "P07", "P08", "P09", "P10", "P11", "E07"}
 # Legacy types whose original 10-draw ID blocks are preserved when their unit is
 # normalized: only the first four draws keep their shipped IDs; the six surplus
 # slots per block become holes that are NEVER reassigned to different questions
@@ -484,6 +492,7 @@ LEGACY_ID_SLOTS = {
     "P09": {"linear_expansion", "area_expansion", "volume_expansion", "pendulum_error"},
     "P10": {"stefan_boltzmann", "newton_cooling", "conduction_rate", "compound_bar"},
     "P11": {"thermo_heat", "thermo_internal", "thermo_work_isobaric", "thermo_mayer"},
+    "E07": {"inverting_gain", "non_inverting_gain", "virtual_ground_vo", "cmrr_db", "opamp_facts"},
 }
 LEGACY_SLOT_WIDTH = 10
 # Templates in M04 whose original (ci, id_offset) slots from 7982ecf are pinned
@@ -491,6 +500,17 @@ LEGACY_SLOT_WIDTH = 10
 # retired), so every surviving unlim-M04-qNNN keeps its exact seed, stem,
 # options, key and solution and no retired ID is ever reassigned.
 PINNED_TEMPLATE_SLOTS = {
+    # E07 legacy blocks are 8-wide (not the global LEGACY_SLOT_WIDTH=10): pin the true
+    # offsets so retained first-four draws keep their shipped IDs/seeds, and pin the
+    # first Phase-20 template at offset 40 so new items start at q041 with no hole.
+    "E07": {
+        "inverting_gain": (0, 0),
+        "non_inverting_gain": (1, 8),
+        "virtual_ground_vo": (2, 16),
+        "cmrr_db": (3, 24),
+        "opamp_facts": (4, 32),
+        "tx_comparator_angle": (5, 40),
+    },
     # Step-8 Round 1 removed two P08-scope templates (series capillary flow, q181-q184,
     # and terminal velocity, q189-q192). Their slots stay empty and the later
     # templates keep their seeds and IDs.

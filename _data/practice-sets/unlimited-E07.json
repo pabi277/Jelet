@@ -9,10 +9,10 @@
   "unitIds": [
     "E07"
   ],
-  "questionCount": 40,
-  "maxTwelfths": 576,
-  "recommendedMinutes": 80,
-  "authoringNote": "Procedurally generated, 100% originally authored, SymPy-verified (40 questions).",
+  "questionCount": 108,
+  "maxTwelfths": 1344,
+  "recommendedMinutes": 216,
+  "authoringNote": "Procedurally generated, 100% originally authored, SymPy-verified (108 questions).",
   "questions": [
     {
       "id": "unlim-E07-q001",
@@ -207,200 +207,8 @@
       ]
     },
     {
-      "id": "unlim-E07-q005",
-      "qNumber": 5,
-      "sourceType": "unlimited-unit",
-      "subjectId": "FEEE",
-      "unitId": "E07",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "An inverting OP-AMP has input resistor $R_1=2\\,\\text{k}\\Omega$ and feedback resistor $R_f=12\\,\\text{k}\\Omega$. Its voltage gain $A_v = -R_f/R_1$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$- \\frac{1}{6}$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$6$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$\\frac{1}{6}$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$-6$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "D"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator inverting_gain (seed=9400)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "op-amp",
-        "inverting",
-        "gain"
-      ]
-    },
-    {
-      "id": "unlim-E07-q006",
-      "qNumber": 6,
-      "sourceType": "unlimited-unit",
-      "subjectId": "FEEE",
-      "unitId": "E07",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "An inverting OP-AMP has input resistor $R_1=5\\,\\text{k}\\Omega$ and feedback resistor $R_f=10\\,\\text{k}\\Omega$. Its voltage gain $A_v = -R_f/R_1$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$- \\frac{1}{2}$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$\\frac{1}{2}$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$-2$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$2$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "C"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator inverting_gain (seed=9500)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "op-amp",
-        "inverting",
-        "gain"
-      ]
-    },
-    {
-      "id": "unlim-E07-q007",
-      "qNumber": 7,
-      "sourceType": "unlimited-unit",
-      "subjectId": "FEEE",
-      "unitId": "E07",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "An inverting OP-AMP has input resistor $R_1=10\\,\\text{k}\\Omega$ and feedback resistor $R_f=30\\,\\text{k}\\Omega$. Its voltage gain $A_v = -R_f/R_1$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$-3$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$- \\frac{1}{3}$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$3$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$\\frac{1}{3}$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "A"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator inverting_gain (seed=9600)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "op-amp",
-        "inverting",
-        "gain"
-      ]
-    },
-    {
-      "id": "unlim-E07-q008",
-      "qNumber": 8,
-      "sourceType": "unlimited-unit",
-      "subjectId": "FEEE",
-      "unitId": "E07",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "An inverting OP-AMP has input resistor $R_1=10\\,\\text{k}\\Omega$ and feedback resistor $R_f=4\\,\\text{k}\\Omega$. Its voltage gain $A_v = -R_f/R_1$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$\\frac{5}{2}$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$\\frac{2}{5}$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$- \\frac{5}{2}$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$- \\frac{2}{5}$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "D"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator inverting_gain (seed=9700)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "op-amp",
-        "inverting",
-        "gain"
-      ]
-    },
-    {
       "id": "unlim-E07-q009",
-      "qNumber": 9,
+      "qNumber": 5,
       "sourceType": "unlimited-unit",
       "subjectId": "FEEE",
       "unitId": "E07",
@@ -448,7 +256,7 @@
     },
     {
       "id": "unlim-E07-q010",
-      "qNumber": 10,
+      "qNumber": 6,
       "sourceType": "unlimited-unit",
       "subjectId": "FEEE",
       "unitId": "E07",
@@ -496,7 +304,7 @@
     },
     {
       "id": "unlim-E07-q011",
-      "qNumber": 11,
+      "qNumber": 7,
       "sourceType": "unlimited-unit",
       "subjectId": "FEEE",
       "unitId": "E07",
@@ -544,7 +352,7 @@
     },
     {
       "id": "unlim-E07-q012",
-      "qNumber": 12,
+      "qNumber": 8,
       "sourceType": "unlimited-unit",
       "subjectId": "FEEE",
       "unitId": "E07",
@@ -591,200 +399,8 @@
       ]
     },
     {
-      "id": "unlim-E07-q013",
-      "qNumber": 13,
-      "sourceType": "unlimited-unit",
-      "subjectId": "FEEE",
-      "unitId": "E07",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A non-inverting OP-AMP has $R_1=10\\,\\text{k}\\Omega$ and $R_f=1\\,\\text{k}\\Omega$. Its voltage gain $A_v = 1 + R_f/R_1$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$\\frac{11}{10}$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$- \\frac{11}{10}$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$\\frac{1}{10}$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$\\frac{9}{10}$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "A"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator non_inverting_gain (seed=10400)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "op-amp",
-        "non-inverting",
-        "gain"
-      ]
-    },
-    {
-      "id": "unlim-E07-q014",
-      "qNumber": 14,
-      "sourceType": "unlimited-unit",
-      "subjectId": "FEEE",
-      "unitId": "E07",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A non-inverting OP-AMP has $R_1=10\\,\\text{k}\\Omega$ and $R_f=9\\,\\text{k}\\Omega$. Its voltage gain $A_v = 1 + R_f/R_1$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$- \\frac{19}{10}$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$\\frac{9}{10}$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$\\frac{1}{10}$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$\\frac{19}{10}$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "D"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator non_inverting_gain (seed=10500)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "op-amp",
-        "non-inverting",
-        "gain"
-      ]
-    },
-    {
-      "id": "unlim-E07-q015",
-      "qNumber": 15,
-      "sourceType": "unlimited-unit",
-      "subjectId": "FEEE",
-      "unitId": "E07",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A non-inverting OP-AMP has $R_1=3\\,\\text{k}\\Omega$ and $R_f=19\\,\\text{k}\\Omega$. Its voltage gain $A_v = 1 + R_f/R_1$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$\\frac{19}{3}$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$\\frac{22}{3}$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$- \\frac{22}{3}$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$- \\frac{16}{3}$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "B"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator non_inverting_gain (seed=10600)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "op-amp",
-        "non-inverting",
-        "gain"
-      ]
-    },
-    {
-      "id": "unlim-E07-q016",
-      "qNumber": 16,
-      "sourceType": "unlimited-unit",
-      "subjectId": "FEEE",
-      "unitId": "E07",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A non-inverting OP-AMP has $R_1=2\\,\\text{k}\\Omega$ and $R_f=9\\,\\text{k}\\Omega$. Its voltage gain $A_v = 1 + R_f/R_1$ is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$\\frac{9}{2}$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$\\frac{11}{2}$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$- \\frac{7}{2}$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$- \\frac{11}{2}$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "B"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator non_inverting_gain (seed=10700)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "op-amp",
-        "non-inverting",
-        "gain"
-      ]
-    },
-    {
       "id": "unlim-E07-q017",
-      "qNumber": 17,
+      "qNumber": 9,
       "sourceType": "unlimited-unit",
       "subjectId": "FEEE",
       "unitId": "E07",
@@ -832,7 +448,7 @@
     },
     {
       "id": "unlim-E07-q018",
-      "qNumber": 18,
+      "qNumber": 10,
       "sourceType": "unlimited-unit",
       "subjectId": "FEEE",
       "unitId": "E07",
@@ -880,7 +496,7 @@
     },
     {
       "id": "unlim-E07-q019",
-      "qNumber": 19,
+      "qNumber": 11,
       "sourceType": "unlimited-unit",
       "subjectId": "FEEE",
       "unitId": "E07",
@@ -928,7 +544,7 @@
     },
     {
       "id": "unlim-E07-q020",
-      "qNumber": 20,
+      "qNumber": 12,
       "sourceType": "unlimited-unit",
       "subjectId": "FEEE",
       "unitId": "E07",
@@ -975,200 +591,8 @@
       ]
     },
     {
-      "id": "unlim-E07-q021",
-      "qNumber": 21,
-      "sourceType": "unlimited-unit",
-      "subjectId": "FEEE",
-      "unitId": "E07",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "In an inverting amplifier $R_1=4\\,\\text{k}\\Omega$, $R_f=6\\,\\text{k}\\Omega$ with input $V_{\\text{in}}=2\\,\\text{V}$, the output voltage $V_o = -R_f V_{\\text{in}}/R_1$ is (in V)",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$\\frac{4}{3}$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$-3$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$3$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$- \\frac{4}{3}$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "B"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator virtual_ground_vo (seed=11401)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "op-amp",
-        "virtual-ground",
-        "output-voltage"
-      ]
-    },
-    {
-      "id": "unlim-E07-q022",
-      "qNumber": 22,
-      "sourceType": "unlimited-unit",
-      "subjectId": "FEEE",
-      "unitId": "E07",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "In an inverting amplifier $R_1=2\\,\\text{k}\\Omega$, $R_f=4\\,\\text{k}\\Omega$ with input $V_{\\text{in}}=3\\,\\text{V}$, the output voltage $V_o = -R_f V_{\\text{in}}/R_1$ is (in V)",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$- \\frac{3}{2}$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$6$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$\\frac{3}{2}$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$-6$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "D"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator virtual_ground_vo (seed=11501)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "op-amp",
-        "virtual-ground",
-        "output-voltage"
-      ]
-    },
-    {
-      "id": "unlim-E07-q023",
-      "qNumber": 23,
-      "sourceType": "unlimited-unit",
-      "subjectId": "FEEE",
-      "unitId": "E07",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "In an inverting amplifier $R_1=2\\,\\text{k}\\Omega$, $R_f=6\\,\\text{k}\\Omega$ with input $V_{\\text{in}}=3\\,\\text{V}$, the output voltage $V_o = -R_f V_{\\text{in}}/R_1$ is (in V)",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$9$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$-1$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$1$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$-9$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "D"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator virtual_ground_vo (seed=11600)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "op-amp",
-        "virtual-ground",
-        "output-voltage"
-      ]
-    },
-    {
-      "id": "unlim-E07-q024",
-      "qNumber": 24,
-      "sourceType": "unlimited-unit",
-      "subjectId": "FEEE",
-      "unitId": "E07",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "In an inverting amplifier $R_1=5\\,\\text{k}\\Omega$, $R_f=4\\,\\text{k}\\Omega$ with input $V_{\\text{in}}=1\\,\\text{V}$, the output voltage $V_o = -R_f V_{\\text{in}}/R_1$ is (in V)",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$\\frac{4}{5}$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$\\frac{5}{4}$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$- \\frac{5}{4}$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$- \\frac{4}{5}$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "D"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator virtual_ground_vo (seed=11700)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "op-amp",
-        "virtual-ground",
-        "output-voltage"
-      ]
-    },
-    {
       "id": "unlim-E07-q025",
-      "qNumber": 25,
+      "qNumber": 13,
       "sourceType": "unlimited-unit",
       "subjectId": "FEEE",
       "unitId": "E07",
@@ -1216,7 +640,7 @@
     },
     {
       "id": "unlim-E07-q026",
-      "qNumber": 26,
+      "qNumber": 14,
       "sourceType": "unlimited-unit",
       "subjectId": "FEEE",
       "unitId": "E07",
@@ -1264,7 +688,7 @@
     },
     {
       "id": "unlim-E07-q027",
-      "qNumber": 27,
+      "qNumber": 15,
       "sourceType": "unlimited-unit",
       "subjectId": "FEEE",
       "unitId": "E07",
@@ -1312,7 +736,7 @@
     },
     {
       "id": "unlim-E07-q028",
-      "qNumber": 28,
+      "qNumber": 16,
       "sourceType": "unlimited-unit",
       "subjectId": "FEEE",
       "unitId": "E07",
@@ -1359,200 +783,8 @@
       ]
     },
     {
-      "id": "unlim-E07-q029",
-      "qNumber": 29,
-      "sourceType": "unlimited-unit",
-      "subjectId": "FEEE",
-      "unitId": "E07",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "An OP-AMP has differential gain $A_d=1000$ and common-mode gain $A_c=1$. Its CMRR in decibels, $20\\log_{10}(A_d/A_c)$, is (in dB)",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$60$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$80$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$40$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$100$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "A"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator cmrr_db (seed=12400)"
-      },
-      "difficulty": "hard",
-      "tags": [
-        "op-amp",
-        "cmrr",
-        "decibel"
-      ]
-    },
-    {
-      "id": "unlim-E07-q030",
-      "qNumber": 30,
-      "sourceType": "unlimited-unit",
-      "subjectId": "FEEE",
-      "unitId": "E07",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "An OP-AMP has differential gain $A_d=100$ and common-mode gain $A_c=10$. Its CMRR in decibels, $20\\log_{10}(A_d/A_c)$, is (in dB)",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$0$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$60$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$20$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$40$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "C"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator cmrr_db (seed=12500)"
-      },
-      "difficulty": "hard",
-      "tags": [
-        "op-amp",
-        "cmrr",
-        "decibel"
-      ]
-    },
-    {
-      "id": "unlim-E07-q031",
-      "qNumber": 31,
-      "sourceType": "unlimited-unit",
-      "subjectId": "FEEE",
-      "unitId": "E07",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "An OP-AMP has differential gain $A_d=1000$ and common-mode gain $A_c=100$. Its CMRR in decibels, $20\\log_{10}(A_d/A_c)$, is (in dB)",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$0$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$60$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$20$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$40$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "C"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator cmrr_db (seed=12600)"
-      },
-      "difficulty": "hard",
-      "tags": [
-        "op-amp",
-        "cmrr",
-        "decibel"
-      ]
-    },
-    {
-      "id": "unlim-E07-q032",
-      "qNumber": 32,
-      "sourceType": "unlimited-unit",
-      "subjectId": "FEEE",
-      "unitId": "E07",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "An OP-AMP has differential gain $A_d=100000$ and common-mode gain $A_c=10$. Its CMRR in decibels, $20\\log_{10}(A_d/A_c)$, is (in dB)",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$120$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$60$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$80$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$100$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "C"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator cmrr_db (seed=12704)"
-      },
-      "difficulty": "hard",
-      "tags": [
-        "op-amp",
-        "cmrr",
-        "decibel"
-      ]
-    },
-    {
       "id": "unlim-E07-q033",
-      "qNumber": 33,
+      "qNumber": 17,
       "sourceType": "unlimited-unit",
       "subjectId": "FEEE",
       "unitId": "E07",
@@ -1601,7 +833,7 @@
     },
     {
       "id": "unlim-E07-q034",
-      "qNumber": 34,
+      "qNumber": 18,
       "sourceType": "unlimited-unit",
       "subjectId": "FEEE",
       "unitId": "E07",
@@ -1651,7 +883,7 @@
     },
     {
       "id": "unlim-E07-q035",
-      "qNumber": 35,
+      "qNumber": 19,
       "sourceType": "unlimited-unit",
       "subjectId": "FEEE",
       "unitId": "E07",
@@ -1701,7 +933,7 @@
     },
     {
       "id": "unlim-E07-q036",
-      "qNumber": 36,
+      "qNumber": 20,
       "sourceType": "unlimited-unit",
       "subjectId": "FEEE",
       "unitId": "E07",
@@ -1749,202 +981,4215 @@
       ]
     },
     {
-      "id": "unlim-E07-q037",
+      "id": "unlim-E07-q041",
+      "qNumber": 21,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An open-loop comparator has $v_+ = 12\\sin\\theta$ V ($\\theta$ in degrees) and the reference $v_- = 6$ V. The angle (in degrees) for which the output is low during one cycle is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$360$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$240$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$320$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$120$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_comparator_angle (seed=14000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "op-amp",
+        "comparator",
+        "conduction-angle"
+      ]
+    },
+    {
+      "id": "unlim-E07-q042",
+      "qNumber": 22,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An open-loop comparator has $v_+ = 8\\sin\\theta$ V ($\\theta$ in degrees) and the reference $v_- = 4$ V. The angle (in degrees) for which the output is high during one cycle is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$240$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$160$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$120$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$180$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_comparator_angle (seed=14100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "op-amp",
+        "comparator",
+        "conduction-angle"
+      ]
+    },
+    {
+      "id": "unlim-E07-q043",
+      "qNumber": 23,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An open-loop comparator has $v_+ = 10\\sin\\theta$ V ($\\theta$ in degrees) and the reference $v_- = 5\\sqrt{3}$ V. The angle (in degrees) for which the output is high during one cycle is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$40$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$45$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$30$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$60$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_comparator_angle (seed=14200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "op-amp",
+        "comparator",
+        "conduction-angle"
+      ]
+    },
+    {
+      "id": "unlim-E07-q044",
+      "qNumber": 24,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An open-loop comparator has $v_+ = 8\\sin\\theta$ V ($\\theta$ in degrees) and the reference $v_- = -4$ V. The angle (in degrees) for which the output is low during one cycle is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$180$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$240$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$120$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$160$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_comparator_angle (seed=14300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "op-amp",
+        "comparator",
+        "conduction-angle"
+      ]
+    },
+    {
+      "id": "unlim-E07-q045",
+      "qNumber": 25,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A constant current source pushes $10\\,\\text{mA}$ into the inverting node of an ideal op-amp. A $1000\\,\\Omega$ resistor connects that node to ground, and a $330\\,\\Omega$ feedback resistor connects the output back to the node. The $+$ input is grounded. The output voltage $v_o$ is (in V)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$- \\frac{33}{10}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{33}{10}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$- \\frac{33}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-10$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_transimpedance (seed=15000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "op-amp",
+        "virtual-ground",
+        "current-to-voltage"
+      ]
+    },
+    {
+      "id": "unlim-E07-q046",
+      "qNumber": 26,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A constant current source pushes $25\\,\\text{mA}$ into the inverting node of an ideal op-amp. A $470\\,\\Omega$ resistor connects that node to ground, and a $120\\,\\Omega$ feedback resistor connects the output back to the node. The $+$ input is grounded. The output voltage $v_o$ is (in V)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-6$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-3$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$- \\frac{47}{4}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_transimpedance (seed=15100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "op-amp",
+        "virtual-ground",
+        "current-to-voltage"
+      ]
+    },
+    {
+      "id": "unlim-E07-q047",
+      "qNumber": 27,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A constant current source pushes $5\\,\\text{mA}$ into the inverting node of an ideal op-amp. A $470\\,\\Omega$ resistor connects that node to ground, and a $1000\\,\\Omega$ feedback resistor connects the output back to the node. The $+$ input is grounded. The output voltage $v_o$ is (in V)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$- \\frac{47}{20}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$- \\frac{1}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-5$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_transimpedance (seed=15201)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "op-amp",
+        "virtual-ground",
+        "current-to-voltage"
+      ]
+    },
+    {
+      "id": "unlim-E07-q048",
+      "qNumber": 28,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A constant current source pushes $50\\,\\text{mA}$ into the inverting node of an ideal op-amp. A $1000\\,\\Omega$ resistor connects that node to ground, and a $200\\,\\Omega$ feedback resistor connects the output back to the node. The $+$ input is grounded. The output voltage $v_o$ is (in V)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-1$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-10$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-50$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_transimpedance (seed=15300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "op-amp",
+        "virtual-ground",
+        "current-to-voltage"
+      ]
+    },
+    {
+      "id": "unlim-E07-q049",
+      "qNumber": 29,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Which op-amp configuration gives an output exactly inverted relative to the input (a $180^\\circ$ phase shift)?",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{integrator}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{non-inverting amplifier}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{differentiator}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{inverting amplifier}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_phase_config (seed=16000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "op-amp",
+        "phase-shift",
+        "concept"
+      ]
+    },
+    {
+      "id": "unlim-E07-q050",
+      "qNumber": 30,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Which op-amp configuration gives an output exactly in phase with the input (a $0^\\circ$ phase shift)?",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{non-inverting amplifier}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{differentiator}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{inverting amplifier}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{integrator}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_phase_config (seed=16101)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "op-amp",
+        "phase-shift",
+        "concept"
+      ]
+    },
+    {
+      "id": "unlim-E07-q051",
+      "qNumber": 31,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Which op-amp configuration gives an output that leads the input by $90^\\circ$?",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{differentiator}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{non-inverting amplifier}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{inverting amplifier}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{integrator}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_phase_config (seed=16201)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "op-amp",
+        "phase-shift",
+        "concept"
+      ]
+    },
+    {
+      "id": "unlim-E07-q052",
+      "qNumber": 32,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Which op-amp configuration gives an output that lags the input by $90^\\circ$?",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{integrator}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{differentiator}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{inverting amplifier}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{non-inverting amplifier}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_phase_config (seed=16303)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "op-amp",
+        "phase-shift",
+        "concept"
+      ]
+    },
+    {
+      "id": "unlim-E07-q053",
+      "qNumber": 33,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An inverting summing amplifier has input $v_1 = 1$ V through $R_1 = 5\\,\\text{k}\\Omega$, input $v_2 = 3$ V through $R_2 = 15\\,\\text{k}\\Omega$, and feedback resistor $R_f = 10\\,\\text{k}\\Omega$. The output voltage is (in V)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-8$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_summing_amp (seed=17000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "op-amp",
+        "summing",
+        "inverting"
+      ]
+    },
+    {
+      "id": "unlim-E07-q054",
+      "qNumber": 34,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An inverting summing amplifier has input $v_1 = 1$ V through $R_1 = 10\\,\\text{k}\\Omega$, input $v_2 = 2$ V through $R_2 = 10\\,\\text{k}\\Omega$, and feedback resistor $R_f = 10\\,\\text{k}\\Omega$. The output voltage is (in V)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-6$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-3$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_summing_amp (seed=17100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "op-amp",
+        "summing",
+        "inverting"
+      ]
+    },
+    {
+      "id": "unlim-E07-q055",
+      "qNumber": 35,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An inverting summing amplifier has input $v_1 = 3$ V through $R_1 = 10\\,\\text{k}\\Omega$, input $v_2 = 2$ V through $R_2 = 10\\,\\text{k}\\Omega$, and feedback resistor $R_f = 5\\,\\text{k}\\Omega$. The output voltage is (in V)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{5}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$- \\frac{15}{4}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-5$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$- \\frac{5}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_summing_amp (seed=17202)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "op-amp",
+        "summing",
+        "inverting"
+      ]
+    },
+    {
+      "id": "unlim-E07-q056",
+      "qNumber": 36,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An inverting summing amplifier has input $v_1 = 3$ V through $R_1 = 10\\,\\text{k}\\Omega$, input $v_2 = 1$ V through $R_2 = 10\\,\\text{k}\\Omega$, and feedback resistor $R_f = 20\\,\\text{k}\\Omega$. The output voltage is (in V)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-16$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-12$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-8$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$8$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_summing_amp (seed=17300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "op-amp",
+        "summing",
+        "inverting"
+      ]
+    },
+    {
+      "id": "unlim-E07-q057",
       "qNumber": 37,
       "sourceType": "unlimited-unit",
       "subjectId": "FEEE",
       "unitId": "E07",
-      "category": 2,
-      "fullTwelfths": 24,
-      "negativeTwelfths": 0,
-      "stemLatex": "For an ideal inverting OP-AMP with $R_f=12\\,\\text{k}\\Omega$ and $R_1=10\\,\\text{k}\\Omega$, which of the following statements are correct?",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A subtractor amplifier has matched resistor pairs giving a differential gain of $10$. With $v_1 = 2$ V at the inverting-side input and $v_2 = 5$ V at the non-inverting-side input, the output voltage is (in V)",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$\\text{The output is inverted relative to the input}$",
+          "latex": "$60$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$\\text{There is no phase shift between input and output}$",
+          "latex": "$70$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$\\text{Input impedance is approximately } R_1$",
+          "latex": "$45$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$\\text{The magnitude of the gain } |A_v| > 1$",
+          "latex": "$30$",
           "figure": null
         }
       ],
       "key": {
         "status": "active",
         "correct": [
-          "A",
-          "C",
           "D"
         ],
         "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator opamp_facts (seed=13400)"
+        "sourceRef": "Unlimited generator tx_subtractor (seed=18000)"
       },
       "difficulty": "medium",
       "tags": [
         "op-amp",
-        "statements",
-        "category-2"
+        "subtractor",
+        "differential"
       ]
     },
     {
-      "id": "unlim-E07-q038",
+      "id": "unlim-E07-q058",
       "qNumber": 38,
       "sourceType": "unlimited-unit",
       "subjectId": "FEEE",
       "unitId": "E07",
-      "category": 2,
-      "fullTwelfths": 24,
-      "negativeTwelfths": 0,
-      "stemLatex": "For an ideal inverting OP-AMP with $R_f=1\\,\\text{k}\\Omega$ and $R_1=4\\,\\text{k}\\Omega$, which of the following statements are correct?",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A subtractor amplifier has matched resistor pairs giving a differential gain of $2$. With $v_1 = 3$ V at the inverting-side input and $v_2 = 7$ V at the non-inverting-side input, the output voltage is (in V)",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$\\text{There is no phase shift between input and output}$",
+          "latex": "$8$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$\\text{The magnitude of the gain } |A_v| > 1$",
+          "latex": "$-8$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$\\text{Input impedance is approximately } R_1$",
+          "latex": "$20$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$\\text{The output is inverted relative to the input}$",
+          "latex": "$4$",
           "figure": null
         }
       ],
       "key": {
         "status": "active",
         "correct": [
-          "C",
-          "D"
+          "A"
         ],
         "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator opamp_facts (seed=13501)"
+        "sourceRef": "Unlimited generator tx_subtractor (seed=18100)"
       },
       "difficulty": "medium",
       "tags": [
         "op-amp",
-        "statements",
-        "category-2"
+        "subtractor",
+        "differential"
       ]
     },
     {
-      "id": "unlim-E07-q039",
+      "id": "unlim-E07-q059",
       "qNumber": 39,
       "sourceType": "unlimited-unit",
       "subjectId": "FEEE",
       "unitId": "E07",
-      "category": 2,
-      "fullTwelfths": 24,
-      "negativeTwelfths": 0,
-      "stemLatex": "For an ideal inverting OP-AMP with $R_f=20\\,\\text{k}\\Omega$ and $R_1=2\\,\\text{k}\\Omega$, which of the following statements are correct?",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A subtractor amplifier has matched resistor pairs giving a differential gain of $5$. With $v_1 = 3$ V at the inverting-side input and $v_2 = 1$ V at the non-inverting-side input, the output voltage is (in V)",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$\\text{There is no phase shift between input and output}$",
+          "latex": "$-20$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$\\text{The magnitude of the gain } |A_v| > 1$",
+          "latex": "$-10$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$\\text{Input impedance is approximately } R_1$",
+          "latex": "$10$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$\\text{The output is inverted relative to the input}$",
+          "latex": "$20$",
           "figure": null
         }
       ],
       "key": {
         "status": "active",
         "correct": [
-          "B",
-          "C",
-          "D"
+          "B"
         ],
         "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator opamp_facts (seed=13600)"
+        "sourceRef": "Unlimited generator tx_subtractor (seed=18201)"
       },
       "difficulty": "medium",
       "tags": [
         "op-amp",
-        "statements",
-        "category-2"
+        "subtractor",
+        "differential"
       ]
     },
     {
-      "id": "unlim-E07-q040",
+      "id": "unlim-E07-q060",
       "qNumber": 40,
       "sourceType": "unlimited-unit",
       "subjectId": "FEEE",
       "unitId": "E07",
-      "category": 2,
-      "fullTwelfths": 24,
-      "negativeTwelfths": 0,
-      "stemLatex": "For an ideal inverting OP-AMP with $R_f=12\\,\\text{k}\\Omega$ and $R_1=5\\,\\text{k}\\Omega$, which of the following statements are correct?",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A subtractor amplifier has matched resistor pairs giving a differential gain of $4$. With $v_1 = 5$ V at the inverting-side input and $v_2 = 2$ V at the non-inverting-side input, the output voltage is (in V)",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$\\text{There is no phase shift between input and output}$",
+          "latex": "$-24$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$\\text{Input impedance is approximately } R_1$",
+          "latex": "$28$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$\\text{The output is inverted relative to the input}$",
+          "latex": "$12$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$\\text{The magnitude of the gain } |A_v| > 1$",
+          "latex": "$-12$",
           "figure": null
         }
       ],
       "key": {
         "status": "active",
         "correct": [
-          "B",
-          "C",
           "D"
         ],
         "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator opamp_facts (seed=13700)"
+        "sourceRef": "Unlimited generator tx_subtractor (seed=18302)"
       },
       "difficulty": "medium",
       "tags": [
         "op-amp",
-        "statements",
-        "category-2"
+        "subtractor",
+        "differential"
+      ]
+    },
+    {
+      "id": "unlim-E07-q061",
+      "qNumber": 41,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An op-amp integrator has $R = 10\\,\\text{k}\\Omega$ and $C = 10\\,\\mu\\text{F}$, with the output starting at $0$ V. A DC input $v_{in} = 2$ V is applied at $t = 0$. The output voltage after $0.5$ s is (in V)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-1$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-5$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-10$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_integrator_dc (seed=19000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "op-amp",
+        "integrator"
+      ]
+    },
+    {
+      "id": "unlim-E07-q062",
+      "qNumber": 42,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An op-amp integrator has $R = 10\\,\\text{k}\\Omega$ and $C = 20\\,\\mu\\text{F}$, with the output starting at $0$ V. A DC input $v_{in} = 3$ V is applied at $t = 0$. The output voltage after $1$ s is (in V)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-30$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-15$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$15$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-150$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_integrator_dc (seed=19100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "op-amp",
+        "integrator"
+      ]
+    },
+    {
+      "id": "unlim-E07-q063",
+      "qNumber": 43,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An op-amp integrator has $R = 20\\,\\text{k}\\Omega$ and $C = 50\\,\\mu\\text{F}$, with the output starting at $0$ V. A DC input $v_{in} = 3$ V is applied at $t = 0$. The output voltage after $1$ s is (in V)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-3$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-6$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-30$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$3$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_integrator_dc (seed=19201)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "op-amp",
+        "integrator"
+      ]
+    },
+    {
+      "id": "unlim-E07-q064",
+      "qNumber": 44,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An op-amp integrator has $R = 50\\,\\text{k}\\Omega$ and $C = 20\\,\\mu\\text{F}$, with the output starting at $0$ V. A DC input $v_{in} = 4$ V is applied at $t = 0$. The output voltage after $0.5$ s is (in V)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-2$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-20$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-4$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$2$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_integrator_dc (seed=19302)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "op-amp",
+        "integrator"
+      ]
+    },
+    {
+      "id": "unlim-E07-q065",
+      "qNumber": 45,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An op-amp differentiator has $R = 20\\,\\text{k}\\Omega$ and $C = 10\\,\\mu\\text{F}$. Its input is a ramp increasing at $10$ V/s. The output voltage is (in V)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-2$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-10$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-1$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$2$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_differentiator (seed=20000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "op-amp",
+        "differentiator"
+      ]
+    },
+    {
+      "id": "unlim-E07-q066",
+      "qNumber": 46,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An op-amp differentiator has $R = 10\\,\\text{k}\\Omega$ and $C = 10\\,\\mu\\text{F}$. Its input is a ramp increasing at $5$ V/s. The output voltage is (in V)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$- \\frac{1}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-5$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-50$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_differentiator (seed=20100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "op-amp",
+        "differentiator"
+      ]
+    },
+    {
+      "id": "unlim-E07-q067",
+      "qNumber": 47,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An op-amp differentiator has $R = 10\\,\\text{k}\\Omega$ and $C = 20\\,\\mu\\text{F}$. Its input is a ramp increasing at $5$ V/s. The output voltage is (in V)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$- \\frac{1}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-1$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$1$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_differentiator (seed=20200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "op-amp",
+        "differentiator"
+      ]
+    },
+    {
+      "id": "unlim-E07-q068",
+      "qNumber": 48,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An op-amp differentiator has $R = 100\\,\\text{k}\\Omega$ and $C = 100\\,\\mu\\text{F}$. Its input is a ramp increasing at $1$ V/s. The output voltage is (in V)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-15$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-20$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-10$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_differentiator (seed=20301)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "op-amp",
+        "differentiator"
+      ]
+    },
+    {
+      "id": "unlim-E07-q069",
+      "qNumber": 49,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A source of $2$ V with series resistance $10\\,\\text{k}\\Omega$ drives an ideal voltage follower (buffer). The output voltage is (in V)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-2$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_buffer (seed=21000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "op-amp",
+        "buffer",
+        "follower"
+      ]
+    },
+    {
+      "id": "unlim-E07-q070",
+      "qNumber": 50,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A source of $6$ V with series resistance $10\\,\\text{k}\\Omega$ drives an ideal voltage follower (buffer). The output voltage is (in V)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$9$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$12$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_buffer (seed=21100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "op-amp",
+        "buffer",
+        "follower"
+      ]
+    },
+    {
+      "id": "unlim-E07-q071",
+      "qNumber": 51,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A source of $4$ V with series resistance $1\\,\\text{k}\\Omega$ drives an ideal voltage follower (buffer). The output voltage is (in V)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-4$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$8$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_buffer (seed=21204)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "op-amp",
+        "buffer",
+        "follower"
+      ]
+    },
+    {
+      "id": "unlim-E07-q072",
+      "qNumber": 52,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A source of $1$ V with series resistance $4\\,\\text{k}\\Omega$ drives an ideal voltage follower (buffer). The output voltage is (in V)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-1$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_buffer (seed=21300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "op-amp",
+        "buffer",
+        "follower"
+      ]
+    },
+    {
+      "id": "unlim-E07-q073",
+      "qNumber": 53,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "In a non-inverting amplifier with $R_1 = 1\\,\\text{k}\\Omega$, $R_f = 10\\,\\text{k}\\Omega$ and $\\pm12$ V rails, the input is $v_{in} = -2$ V. The output voltage is (in V)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-24$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$12$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-22$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-12$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_saturation_clip (seed=22000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "op-amp",
+        "saturation",
+        "rails"
+      ]
+    },
+    {
+      "id": "unlim-E07-q074",
+      "qNumber": 54,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "In an inverting amplifier with $R_1 = 1\\,\\text{k}\\Omega$, $R_f = 20\\,\\text{k}\\Omega$ and $\\pm15$ V rails, the input is $v_{in} = 1$ V. The output voltage is (in V)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$15$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-20$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-15$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-30$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_saturation_clip (seed=22100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "op-amp",
+        "saturation",
+        "rails"
+      ]
+    },
+    {
+      "id": "unlim-E07-q075",
+      "qNumber": 55,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "In an inverting amplifier with $R_1 = 4\\,\\text{k}\\Omega$, $R_f = 36\\,\\text{k}\\Omega$ and $\\pm10$ V rails, the input is $v_{in} = -3$ V. The output voltage is (in V)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$27$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-10$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$5$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_saturation_clip (seed=22202)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "op-amp",
+        "saturation",
+        "rails"
+      ]
+    },
+    {
+      "id": "unlim-E07-q076",
+      "qNumber": 56,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "In an inverting amplifier with $R_1 = 2\\,\\text{k}\\Omega$, $R_f = 18\\,\\text{k}\\Omega$ and $\\pm12$ V rails, the input is $v_{in} = 2$ V. The output voltage is (in V)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-24$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-16$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-12$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-18$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_saturation_clip (seed=22300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "op-amp",
+        "saturation",
+        "rails"
+      ]
+    },
+    {
+      "id": "unlim-E07-q077",
+      "qNumber": 57,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An op-amp has slew rate $1\\,\\text{V}/\\mu\\text{s}$. The highest frequency (in kHz) at which it can reproduce an undistorted sine wave of peak voltage $10$ V is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$100$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$50$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{50}{\\pi}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{25}{\\pi}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_slew_freq (seed=23000)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "op-amp",
+        "slew-rate"
+      ]
+    },
+    {
+      "id": "unlim-E07-q078",
+      "qNumber": 58,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An op-amp has slew rate $0.5\\,\\text{V}/\\mu\\text{s}$. The highest frequency (in kHz) at which it can reproduce an undistorted sine wave of peak voltage $5$ V is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{25}{\\pi}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{50}{\\pi}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$100$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$50$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_slew_freq (seed=23100)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "op-amp",
+        "slew-rate"
+      ]
+    },
+    {
+      "id": "unlim-E07-q079",
+      "qNumber": 59,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An op-amp has slew rate $0.5\\,\\text{V}/\\mu\\text{s}$. The highest frequency (in kHz) at which it can reproduce an undistorted sine wave of peak voltage $2$ V is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$250$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{125}{\\pi}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{125}{2 \\cdot \\pi}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{250}{3 \\cdot \\pi}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_slew_freq (seed=23200)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "op-amp",
+        "slew-rate"
+      ]
+    },
+    {
+      "id": "unlim-E07-q080",
+      "qNumber": 60,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An op-amp has slew rate $2\\,\\text{V}/\\mu\\text{s}$. The highest frequency (in kHz) at which it can reproduce an undistorted sine wave of peak voltage $5$ V is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$400$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{100}{\\pi}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$200$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{200}{\\pi}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_slew_freq (seed=23301)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "op-amp",
+        "slew-rate"
+      ]
+    },
+    {
+      "id": "unlim-E07-q081",
+      "qNumber": 61,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An op-amp has unity-gain bandwidth $5$ MHz. Used with a closed-loop bandwidth of $50$ kHz, its closed-loop gain is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$50$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$250$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$75$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$100$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_gain_bandwidth (seed=24000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "op-amp",
+        "gain-bandwidth"
+      ]
+    },
+    {
+      "id": "unlim-E07-q082",
+      "qNumber": 62,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An op-amp has unity-gain bandwidth $1$ MHz. Used with a closed-loop bandwidth of $20$ kHz, its closed-loop gain is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$50$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$100$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$1000$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_gain_bandwidth (seed=24100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "op-amp",
+        "gain-bandwidth"
+      ]
+    },
+    {
+      "id": "unlim-E07-q083",
+      "qNumber": 63,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An op-amp has unity-gain bandwidth $2$ MHz. Used with a closed-loop bandwidth of $40$ kHz, its closed-loop gain is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$50$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$40$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$80$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$2000$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_gain_bandwidth (seed=24200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "op-amp",
+        "gain-bandwidth"
+      ]
+    },
+    {
+      "id": "unlim-E07-q084",
+      "qNumber": 64,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An op-amp has unity-gain bandwidth $2$ MHz. Used at a closed-loop gain of $50$, its closed-loop bandwidth is (in kHz)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2000$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$50$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$40$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_gain_bandwidth (seed=24300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "op-amp",
+        "gain-bandwidth"
+      ]
+    },
+    {
+      "id": "unlim-E07-q085",
+      "qNumber": 65,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An op-amp has differential gain $A_d = 10^{5}$ and common-mode gain $A_{cm} = 10$. Its CMRR (the linear ratio $|A_d/A_{cm}|$) is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$100$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$1000$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$10000$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$5000$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_cmrr_ratio (seed=25000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "op-amp",
+        "cmrr"
+      ]
+    },
+    {
+      "id": "unlim-E07-q086",
+      "qNumber": 66,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An op-amp has differential gain $A_d = 10^{3}$ and common-mode gain $A_{cm} = 2$. Its CMRR (the linear ratio $|A_d/A_{cm}|$) is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1000$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$60$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$750$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$500$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_cmrr_ratio (seed=25101)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "op-amp",
+        "cmrr"
+      ]
+    },
+    {
+      "id": "unlim-E07-q087",
+      "qNumber": 67,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An op-amp has differential gain $A_d = 10^{6}$ and common-mode gain $A_{cm} = 0.5$. Its CMRR (the linear ratio $|A_d/A_{cm}|$) is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4000000$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2000000$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$200000$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$1000000$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_cmrr_ratio (seed=25200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "op-amp",
+        "cmrr"
+      ]
+    },
+    {
+      "id": "unlim-E07-q088",
+      "qNumber": 68,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An op-amp has differential gain $A_d = 10^{4}$ and common-mode gain $A_{cm} = 0.5$. Its CMRR (the linear ratio $|A_d/A_{cm}|$) is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$40000$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$30000$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$60000$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$20000$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_cmrr_ratio (seed=25303)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "op-amp",
+        "cmrr"
+      ]
+    },
+    {
+      "id": "unlim-E07-q089",
+      "qNumber": 69,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An inverting amplifier has input resistor $R_1 = 5\\,\\text{k}\\Omega$ and feedback resistor $R_f = 10\\,\\text{k}\\Omega$. The resistance seen by the source driving the input is (in $\\text{k}\\Omega$)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$15$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$5$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_input_resistance (seed=26000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "op-amp",
+        "inverting",
+        "input-resistance"
+      ]
+    },
+    {
+      "id": "unlim-E07-q090",
+      "qNumber": 70,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An inverting amplifier has input resistor $R_1 = 20\\,\\text{k}\\Omega$ and feedback resistor $R_f = 100\\,\\text{k}\\Omega$. The resistance seen by the source driving the input is (in $\\text{k}\\Omega$)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$15$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$100$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$20$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_input_resistance (seed=26100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "op-amp",
+        "inverting",
+        "input-resistance"
+      ]
+    },
+    {
+      "id": "unlim-E07-q091",
+      "qNumber": 71,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An inverting amplifier has input resistor $R_1 = 1\\,\\text{k}\\Omega$ and feedback resistor $R_f = 9\\,\\text{k}\\Omega$. The resistance seen by the source driving the input is (in $\\text{k}\\Omega$)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$9$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-1$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-2$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_input_resistance (seed=26200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "op-amp",
+        "inverting",
+        "input-resistance"
+      ]
+    },
+    {
+      "id": "unlim-E07-q092",
+      "qNumber": 72,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An inverting amplifier has input resistor $R_1 = 10\\,\\text{k}\\Omega$ and feedback resistor $R_f = 47\\,\\text{k}\\Omega$. The resistance seen by the source driving the input is (in $\\text{k}\\Omega$)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$47$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$57$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_input_resistance (seed=26301)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "op-amp",
+        "inverting",
+        "input-resistance"
+      ]
+    },
+    {
+      "id": "unlim-E07-q093",
+      "qNumber": 73,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A non-inverting amplifier has $R_1 = 1\\,\\text{k}\\Omega$ and $R_f = 9\\,\\text{k}\\Omega$. With input $v_{in} = 2$ V, the output voltage is (in V)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$18$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$30$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$40$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_noninverting_vo (seed=27000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "op-amp",
+        "non-inverting"
+      ]
+    },
+    {
+      "id": "unlim-E07-q094",
+      "qNumber": 74,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A non-inverting amplifier has $R_1 = 2\\,\\text{k}\\Omega$ and $R_f = 8\\,\\text{k}\\Omega$. With input $v_{in} = 3$ V, the output voltage is (in V)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$30$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$12$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$15$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-15$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_noninverting_vo (seed=27100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "op-amp",
+        "non-inverting"
+      ]
+    },
+    {
+      "id": "unlim-E07-q095",
+      "qNumber": 75,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A non-inverting amplifier has $R_1 = 1\\,\\text{k}\\Omega$ and $R_f = 4\\,\\text{k}\\Omega$. With input $v_{in} = 1$ V, the output voltage is (in V)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-5$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_noninverting_vo (seed=27200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "op-amp",
+        "non-inverting"
+      ]
+    },
+    {
+      "id": "unlim-E07-q096",
+      "qNumber": 76,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A non-inverting amplifier has $R_1 = 3\\,\\text{k}\\Omega$ and $R_f = 12\\,\\text{k}\\Omega$. With input $v_{in} = 1$ V, the output voltage is (in V)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$4$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-5$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$2$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_noninverting_vo (seed=27300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "op-amp",
+        "non-inverting"
+      ]
+    },
+    {
+      "id": "unlim-E07-q097",
+      "qNumber": 77,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The feedback network of a non-inverting amplifier has $R_f = 18\\,\\text{k}\\Omega$ from the output to the inverting node and $R_1 = 2\\,\\text{k}\\Omega$ from that node to ground. The fraction of the output voltage fed back to the inverting node is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{10}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{20}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{9}{10}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{15}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_feedback_fraction (seed=28000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "op-amp",
+        "feedback",
+        "beta"
+      ]
+    },
+    {
+      "id": "unlim-E07-q098",
+      "qNumber": 78,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The feedback network of a non-inverting amplifier has $R_f = 7\\,\\text{k}\\Omega$ from the output to the inverting node and $R_1 = 3\\,\\text{k}\\Omega$ from that node to ground. The fraction of the output voltage fed back to the inverting node is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{7}{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{3}{10}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{7}{10}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$1$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_feedback_fraction (seed=28100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "op-amp",
+        "feedback",
+        "beta"
+      ]
+    },
+    {
+      "id": "unlim-E07-q099",
+      "qNumber": 79,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The feedback network of a non-inverting amplifier has $R_f = 40\\,\\text{k}\\Omega$ from the output to the inverting node and $R_1 = 10\\,\\text{k}\\Omega$ from that node to ground. The fraction of the output voltage fed back to the inverting node is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{2}{15}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{4}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{10}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_feedback_fraction (seed=28204)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "op-amp",
+        "feedback",
+        "beta"
+      ]
+    },
+    {
+      "id": "unlim-E07-q100",
+      "qNumber": 80,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The feedback network of a non-inverting amplifier has $R_f = 5\\,\\text{k}\\Omega$ from the output to the inverting node and $R_1 = 5\\,\\text{k}\\Omega$ from that node to ground. The fraction of the output voltage fed back to the inverting node is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{3}{4}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{4}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$1$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_feedback_fraction (seed=28300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "op-amp",
+        "feedback",
+        "beta"
+      ]
+    },
+    {
+      "id": "unlim-E07-q101",
+      "qNumber": 81,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An inverting Schmitt trigger saturates at $\\pm15$ V. Its positive-feedback divider has $R_1 = 2\\,\\text{k}\\Omega$ from the non-inverting input to ground and $R_f = 18\\,\\text{k}\\Omega$ from the output to the non-inverting input. The upper threshold voltage is (in V)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$- \\frac{3}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{3}{4}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{3}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{27}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_schmitt_threshold (seed=29000)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "op-amp",
+        "schmitt",
+        "hysteresis"
+      ]
+    },
+    {
+      "id": "unlim-E07-q102",
+      "qNumber": 82,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An inverting Schmitt trigger saturates at $\\pm9$ V. Its positive-feedback divider has $R_1 = 1\\,\\text{k}\\Omega$ from the non-inverting input to ground and $R_f = 8\\,\\text{k}\\Omega$ from the output to the non-inverting input. The upper threshold voltage is (in V)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$8$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$9$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_schmitt_threshold (seed=29101)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "op-amp",
+        "schmitt",
+        "hysteresis"
+      ]
+    },
+    {
+      "id": "unlim-E07-q103",
+      "qNumber": 83,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An inverting Schmitt trigger saturates at $\\pm12$ V. Its positive-feedback divider has $R_1 = 3\\,\\text{k}\\Omega$ from the non-inverting input to ground and $R_f = 7\\,\\text{k}\\Omega$ from the output to the non-inverting input. The upper threshold voltage is (in V)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{18}{5}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{42}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$- \\frac{18}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$12$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_schmitt_threshold (seed=29200)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "op-amp",
+        "schmitt",
+        "hysteresis"
+      ]
+    },
+    {
+      "id": "unlim-E07-q104",
+      "qNumber": 84,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An inverting Schmitt trigger saturates at $\\pm15$ V. Its positive-feedback divider has $R_1 = 1\\,\\text{k}\\Omega$ from the non-inverting input to ground and $R_f = 9\\,\\text{k}\\Omega$ from the output to the non-inverting input. The upper threshold voltage is (in V)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{3}{4}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{3}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$- \\frac{3}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_schmitt_threshold (seed=29300)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "op-amp",
+        "schmitt",
+        "hysteresis"
+      ]
+    },
+    {
+      "id": "unlim-E07-q105",
+      "qNumber": 85,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An open-loop comparator (ideal op-amp, no feedback) has rails $\\pm15$ V, with $v_+ = 7$ V and $v_- = 3$ V. The output voltage is (in V)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$30$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$15$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$45$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_comparator_sign (seed=30000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "op-amp",
+        "comparator"
+      ]
+    },
+    {
+      "id": "unlim-E07-q106",
+      "qNumber": 86,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An open-loop comparator (ideal op-amp, no feedback) has rails $\\pm10$ V, with $v_+ = 0$ V and $v_- = 4$ V. The output voltage is (in V)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-30$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-10$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$-20$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-15$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_comparator_sign (seed=30100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "op-amp",
+        "comparator"
+      ]
+    },
+    {
+      "id": "unlim-E07-q107",
+      "qNumber": 87,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An open-loop comparator (ideal op-amp, no feedback) has rails $\\pm12$ V, with $v_+ = 4$ V and $v_- = 1$ V. The output voltage is (in V)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-12$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$12$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$18$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$24$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_comparator_sign (seed=30200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "op-amp",
+        "comparator"
+      ]
+    },
+    {
+      "id": "unlim-E07-q108",
+      "qNumber": 88,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An open-loop comparator (ideal op-amp, no feedback) has rails $\\pm10$ V, with $v_+ = 3$ V and $v_- = 8$ V. The output voltage is (in V)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$-20$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$-15$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$-10$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_comparator_sign (seed=30302)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "op-amp",
+        "comparator"
+      ]
+    },
+    {
+      "id": "unlim-E07-q109",
+      "qNumber": 89,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "In an inverting amplifier with $R_1 = 3\\,\\text{k}\\Omega$, $R_f = 10\\,\\text{k}\\Omega$ and input $v_{in} = 9$ V, the current through the feedback resistor is (in mA)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{9}{10}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$6$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{9}{13}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_feedback_current (seed=31000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "op-amp",
+        "virtual-ground",
+        "current"
+      ]
+    },
+    {
+      "id": "unlim-E07-q110",
+      "qNumber": 90,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "In an inverting amplifier with $R_1 = 4\\,\\text{k}\\Omega$, $R_f = 20\\,\\text{k}\\Omega$ and input $v_{in} = 1$ V, the current through the feedback resistor is (in mA)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{24}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{4}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{20}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_feedback_current (seed=31100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "op-amp",
+        "virtual-ground",
+        "current"
+      ]
+    },
+    {
+      "id": "unlim-E07-q111",
+      "qNumber": 91,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "In an inverting amplifier with $R_1 = 10\\,\\text{k}\\Omega$, $R_f = 47\\,\\text{k}\\Omega$ and input $v_{in} = 5$ V, the current through the feedback resistor is (in mA)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{3}{4}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{5}{47}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_feedback_current (seed=31202)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "op-amp",
+        "virtual-ground",
+        "current"
+      ]
+    },
+    {
+      "id": "unlim-E07-q112",
+      "qNumber": 92,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "In an inverting amplifier with $R_1 = 3\\,\\text{k}\\Omega$, $R_f = 20\\,\\text{k}\\Omega$ and input $v_{in} = 6$ V, the current through the feedback resistor is (in mA)",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{3}{10}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$4$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_feedback_current (seed=31304)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "op-amp",
+        "virtual-ground",
+        "current"
+      ]
+    },
+    {
+      "id": "unlim-E07-q113",
+      "qNumber": 93,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The CMRR of an ideal op-amp is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$10^5$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$0$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$10^3$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\infty$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_ideal_specs (seed=32000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "op-amp",
+        "ideal",
+        "specs",
+        "concept"
+      ]
+    },
+    {
+      "id": "unlim-E07-q114",
+      "qNumber": 94,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Which set correctly lists the idealized properties of an op-amp?",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{infinite open-loop gain, infinite input resistance, zero output resistance}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{open-loop gain } 10^3\\text{, input resistance } 1\\,\\text{k}\\Omega\\text{, output resistance } 1\\,\\text{k}\\Omega$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{open-loop gain } 100\\text{, zero input resistance, zero output resistance}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{finite gain of } 10^5\\text{, input resistance of } 2\\,\\text{M}\\Omega\\text{, output resistance of } 75\\,\\Omega$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_ideal_specs (seed=32100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "op-amp",
+        "ideal",
+        "specs",
+        "concept"
+      ]
+    },
+    {
+      "id": "unlim-E07-q115",
+      "qNumber": 95,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An ideal op-amp draws input current",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{a current set by } R_{in}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{exactly zero}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{the full feedback-resistor current}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{a small bias current of a few nA}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_ideal_specs (seed=32200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "op-amp",
+        "ideal",
+        "specs",
+        "concept"
+      ]
+    },
+    {
+      "id": "unlim-E07-q116",
+      "qNumber": 96,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Which of the following is NOT a property of an ideal op-amp?",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{zero input current}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{zero output resistance}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{an output resistance of } 75\\,\\Omega$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{infinite open-loop differential gain}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_ideal_specs (seed=32303)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "op-amp",
+        "ideal",
+        "specs",
+        "concept"
+      ]
+    },
+    {
+      "id": "unlim-E07-q117",
+      "qNumber": 97,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For an op-amp with very large (but finite) open-loop gain, the virtual-short relation $v_- \\\\approx v_+$ holds when",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{positive feedback is applied}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{negative feedback is applied and the output is not saturated}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{the op-amp is used open-loop as a comparator}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{the output is clipped at a supply rail}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_virtual_short (seed=33000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "op-amp",
+        "virtual-short",
+        "concept"
+      ]
+    },
+    {
+      "id": "unlim-E07-q118",
+      "qNumber": 98,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Which condition destroys the virtual-short approximation?",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{a negative-feedback connection to the inverting input}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{a grounded non-inverting input in a linear amplifier}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{a large feedback resistor}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{positive feedback driving the output into saturation}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_virtual_short (seed=33101)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "op-amp",
+        "virtual-short",
+        "concept"
+      ]
+    },
+    {
+      "id": "unlim-E07-q119",
+      "qNumber": 99,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "In an inverting amplifier with the $+$ input grounded, the inverting-node voltage is approximately",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{the output voltage}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{0 V (a virtual ground)}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{the input voltage}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{half the supply voltage}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_virtual_short (seed=33203)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "op-amp",
+        "virtual-short",
+        "concept"
+      ]
+    },
+    {
+      "id": "unlim-E07-q120",
+      "qNumber": 100,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The virtual-short condition $v_- = v_+$ rests on the ideal assumption that the op-amp inputs draw",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{the full input current}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{a current set by the feedback resistor}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{equal currents}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{no current}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_virtual_short (seed=33302)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "op-amp",
+        "virtual-short",
+        "concept"
+      ]
+    },
+    {
+      "id": "unlim-E07-q121",
+      "qNumber": 101,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An op-amp used with no feedback network at all works as",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{an integrator}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{a non-inverting amplifier}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{a comparator}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{a voltage follower}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_config_elements (seed=34000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "op-amp",
+        "integrator",
+        "differentiator",
+        "configurations",
+        "concept"
+      ]
+    },
+    {
+      "id": "unlim-E07-q122",
+      "qNumber": 102,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An op-amp with $R_f = 0$ (output tied straight back to the inverting input) works as",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{a comparator}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{a latch}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{an inverting amplifier of gain } -1$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{a voltage follower (buffer)}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_config_elements (seed=34100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "op-amp",
+        "integrator",
+        "differentiator",
+        "configurations",
+        "concept"
+      ]
+    },
+    {
+      "id": "unlim-E07-q123",
+      "qNumber": 103,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A square-wave input is applied to an op-amp differentiator. The output waveform consists of",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{a slowly rising ramp}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{a triangular wave}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{a square wave, inverted}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{narrow spikes at each edge}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_config_elements (seed=34203)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "op-amp",
+        "integrator",
+        "differentiator",
+        "configurations",
+        "concept"
+      ]
+    },
+    {
+      "id": "unlim-E07-q124",
+      "qNumber": 104,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A square-wave input is applied to an op-amp integrator. The output waveform is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{a square wave, inverted}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{a triangular wave}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{a sine wave}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{narrow spikes at the edges}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_config_elements (seed=34302)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "op-amp",
+        "integrator",
+        "differentiator",
+        "configurations",
+        "concept"
+      ]
+    },
+    {
+      "id": "unlim-E07-q125",
+      "qNumber": 105,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The open-loop differential gain of a typical 741 op-amp is about",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$200$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2 \\times 10^5$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$2 \\times 10^7$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$2 \\times 10^3$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_741_specs (seed=35000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "op-amp",
+        "741",
+        "specs",
+        "concept"
+      ]
+    },
+    {
+      "id": "unlim-E07-q126",
+      "qNumber": 106,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The slew rate of a typical 741 op-amp is about",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{5 V}/\\mu\\text{s}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{0.5 V}/\\mu\\text{s}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{50 V}/\\mu\\text{s}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{500 V}/\\mu\\text{s}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_741_specs (seed=35100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "op-amp",
+        "741",
+        "specs",
+        "concept"
+      ]
+    },
+    {
+      "id": "unlim-E07-q127",
+      "qNumber": 107,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The output resistance of a typical 741 op-amp is about",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{75 k}\\Omega$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{7.5 k}\\Omega$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{75 }\\Omega$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{0.75 }\\Omega$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_741_specs (seed=35200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "op-amp",
+        "741",
+        "specs",
+        "concept"
+      ]
+    },
+    {
+      "id": "unlim-E07-q128",
+      "qNumber": 108,
+      "sourceType": "unlimited-unit",
+      "subjectId": "FEEE",
+      "unitId": "E07",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The input resistance of a typical 741 op-amp is about",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{20 }\\Omega$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{2 k}\\Omega$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{2 M}\\Omega$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{200 M}\\Omega$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_741_specs (seed=35300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "op-amp",
+        "741",
+        "specs",
+        "concept"
       ]
     }
   ]

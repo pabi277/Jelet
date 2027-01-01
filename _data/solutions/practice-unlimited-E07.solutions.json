@@ -81,86 +81,6 @@
         "note": "sympy: Av = -Rf/R1 = -6/5; options = ['- \\\\frac{6}{5}', '\\\\frac{6}{5}', '\\\\frac{5}{6}', '- \\\\frac{5}{6}']."
       }
     },
-    "unlim-E07-q005": {
-      "conceptSummary": "Inverting amplifier gain is $A_v = -R_f/R_1$ (virtual-ground, no inversion sign error).",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Apply the inverting gain formula",
-          "bodyLatex": "$A_v = -\\dfrac{R_f}{R_1} = -\\dfrac{12}{2} = -6$."
-        },
-        {
-          "stepNumber": 2,
-          "title": "Reject distractors",
-          "bodyLatex": "The positive gain $+6$, the reciprocal $-\\frac{1}{6}$ and $+\\frac{1}{6}$ are common sign/reciprocal mistakes."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: Av = -Rf/R1 = -6; options = ['-6', '6', '\\\\frac{1}{6}', '- \\\\frac{1}{6}']."
-      }
-    },
-    "unlim-E07-q006": {
-      "conceptSummary": "Inverting amplifier gain is $A_v = -R_f/R_1$ (virtual-ground, no inversion sign error).",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Apply the inverting gain formula",
-          "bodyLatex": "$A_v = -\\dfrac{R_f}{R_1} = -\\dfrac{10}{5} = -2$."
-        },
-        {
-          "stepNumber": 2,
-          "title": "Reject distractors",
-          "bodyLatex": "The positive gain $+2$, the reciprocal $-\\frac{1}{2}$ and $+\\frac{1}{2}$ are common sign/reciprocal mistakes."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: Av = -Rf/R1 = -2; options = ['-2', '2', '\\\\frac{1}{2}', '- \\\\frac{1}{2}']."
-      }
-    },
-    "unlim-E07-q007": {
-      "conceptSummary": "Inverting amplifier gain is $A_v = -R_f/R_1$ (virtual-ground, no inversion sign error).",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Apply the inverting gain formula",
-          "bodyLatex": "$A_v = -\\dfrac{R_f}{R_1} = -\\dfrac{30}{10} = -3$."
-        },
-        {
-          "stepNumber": 2,
-          "title": "Reject distractors",
-          "bodyLatex": "The positive gain $+3$, the reciprocal $-\\frac{1}{3}$ and $+\\frac{1}{3}$ are common sign/reciprocal mistakes."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: Av = -Rf/R1 = -3; options = ['-3', '3', '\\\\frac{1}{3}', '- \\\\frac{1}{3}']."
-      }
-    },
-    "unlim-E07-q008": {
-      "conceptSummary": "Inverting amplifier gain is $A_v = -R_f/R_1$ (virtual-ground, no inversion sign error).",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Apply the inverting gain formula",
-          "bodyLatex": "$A_v = -\\dfrac{R_f}{R_1} = -\\dfrac{4}{10} = - \\frac{2}{5}$."
-        },
-        {
-          "stepNumber": 2,
-          "title": "Reject distractors",
-          "bodyLatex": "The positive gain $+\\frac{2}{5}$, the reciprocal $-\\frac{5}{2}$ and $+\\frac{5}{2}$ are common sign/reciprocal mistakes."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: Av = -Rf/R1 = -2/5; options = ['- \\\\frac{2}{5}', '\\\\frac{2}{5}', '\\\\frac{5}{2}', '- \\\\frac{5}{2}']."
-      }
-    },
     "unlim-E07-q009": {
       "conceptSummary": "Non-inverting gain is $A_v = 1 + R_f/R_1$ (always $\\ge 1$).",
       "steps": [
@@ -219,66 +139,6 @@
         "method": "sympy",
         "verifiedAt": "2026-11-28",
         "note": "sympy: Av = 1 + Rf/R1 = 5."
-      }
-    },
-    "unlim-E07-q013": {
-      "conceptSummary": "Non-inverting gain is $A_v = 1 + R_f/R_1$ (always $\\ge 1$).",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Apply the formula",
-          "bodyLatex": "$A_v = 1 + \\dfrac{R_f}{R_1} = 1 + \\dfrac{1}{10} = \\frac{11}{10}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: Av = 1 + Rf/R1 = 11/10."
-      }
-    },
-    "unlim-E07-q014": {
-      "conceptSummary": "Non-inverting gain is $A_v = 1 + R_f/R_1$ (always $\\ge 1$).",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Apply the formula",
-          "bodyLatex": "$A_v = 1 + \\dfrac{R_f}{R_1} = 1 + \\dfrac{9}{10} = \\frac{19}{10}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: Av = 1 + Rf/R1 = 19/10."
-      }
-    },
-    "unlim-E07-q015": {
-      "conceptSummary": "Non-inverting gain is $A_v = 1 + R_f/R_1$ (always $\\ge 1$).",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Apply the formula",
-          "bodyLatex": "$A_v = 1 + \\dfrac{R_f}{R_1} = 1 + \\dfrac{19}{3} = \\frac{22}{3}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: Av = 1 + Rf/R1 = 22/3."
-      }
-    },
-    "unlim-E07-q016": {
-      "conceptSummary": "Non-inverting gain is $A_v = 1 + R_f/R_1$ (always $\\ge 1$).",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Apply the formula",
-          "bodyLatex": "$A_v = 1 + \\dfrac{R_f}{R_1} = 1 + \\dfrac{9}{2} = \\frac{11}{2}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: Av = 1 + Rf/R1 = 11/2."
       }
     },
     "unlim-E07-q017": {
@@ -361,86 +221,6 @@
         "note": "sympy: Vo = -Rf*Vin/R1 = -15 V."
       }
     },
-    "unlim-E07-q021": {
-      "conceptSummary": "Virtual ground: $V_- \\approx 0$, so $I = V_{in}/R_1$ (mA) and $V_o = -I R_f = -R_f V_{in}/R_1$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Input current",
-          "bodyLatex": "$I = \\dfrac{V_{\\text{in}}}{R_1} = \\dfrac{2\\,\\text{V}}{4\\,\\text{k}\\Omega} = \\dfrac{2}{4}\\,\\text{mA}$."
-        },
-        {
-          "stepNumber": 2,
-          "title": "Output voltage",
-          "bodyLatex": "$V_o = -I R_f = -\\dfrac{6\\cdot2}{4}\\,\\text{V} = -3\\,\\text{V}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: Vo = -Rf*Vin/R1 = -3 V."
-      }
-    },
-    "unlim-E07-q022": {
-      "conceptSummary": "Virtual ground: $V_- \\approx 0$, so $I = V_{in}/R_1$ (mA) and $V_o = -I R_f = -R_f V_{in}/R_1$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Input current",
-          "bodyLatex": "$I = \\dfrac{V_{\\text{in}}}{R_1} = \\dfrac{3\\,\\text{V}}{2\\,\\text{k}\\Omega} = \\dfrac{3}{2}\\,\\text{mA}$."
-        },
-        {
-          "stepNumber": 2,
-          "title": "Output voltage",
-          "bodyLatex": "$V_o = -I R_f = -\\dfrac{4\\cdot3}{2}\\,\\text{V} = -6\\,\\text{V}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: Vo = -Rf*Vin/R1 = -6 V."
-      }
-    },
-    "unlim-E07-q023": {
-      "conceptSummary": "Virtual ground: $V_- \\approx 0$, so $I = V_{in}/R_1$ (mA) and $V_o = -I R_f = -R_f V_{in}/R_1$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Input current",
-          "bodyLatex": "$I = \\dfrac{V_{\\text{in}}}{R_1} = \\dfrac{3\\,\\text{V}}{2\\,\\text{k}\\Omega} = \\dfrac{3}{2}\\,\\text{mA}$."
-        },
-        {
-          "stepNumber": 2,
-          "title": "Output voltage",
-          "bodyLatex": "$V_o = -I R_f = -\\dfrac{6\\cdot3}{2}\\,\\text{V} = -9\\,\\text{V}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: Vo = -Rf*Vin/R1 = -9 V."
-      }
-    },
-    "unlim-E07-q024": {
-      "conceptSummary": "Virtual ground: $V_- \\approx 0$, so $I = V_{in}/R_1$ (mA) and $V_o = -I R_f = -R_f V_{in}/R_1$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Input current",
-          "bodyLatex": "$I = \\dfrac{V_{\\text{in}}}{R_1} = \\dfrac{1\\,\\text{V}}{5\\,\\text{k}\\Omega} = \\dfrac{1}{5}\\,\\text{mA}$."
-        },
-        {
-          "stepNumber": 2,
-          "title": "Output voltage",
-          "bodyLatex": "$V_o = -I R_f = -\\dfrac{4\\cdot1}{5}\\,\\text{V} = - \\frac{4}{5}\\,\\text{V}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: Vo = -Rf*Vin/R1 = -4/5 V."
-      }
-    },
     "unlim-E07-q025": {
       "conceptSummary": "CMRR = $A_d/A_c$; in dB, $20\\log_{10}(\\text{CMRR})$.",
       "steps": [
@@ -519,86 +299,6 @@
         "method": "sympy",
         "verifiedAt": "2026-11-28",
         "note": "sympy: 20*log10(Ad/Ac) = 100 dB."
-      }
-    },
-    "unlim-E07-q029": {
-      "conceptSummary": "CMRR = $A_d/A_c$; in dB, $20\\log_{10}(\\text{CMRR})$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "CMRR ratio",
-          "bodyLatex": "$\\text{CMRR} = \\dfrac{A_d}{A_c} = 1000$."
-        },
-        {
-          "stepNumber": 2,
-          "title": "Convert to dB",
-          "bodyLatex": "$20\\log_{10}(1000) = 60\\,\\text{dB}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: 20*log10(Ad/Ac) = 60 dB."
-      }
-    },
-    "unlim-E07-q030": {
-      "conceptSummary": "CMRR = $A_d/A_c$; in dB, $20\\log_{10}(\\text{CMRR})$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "CMRR ratio",
-          "bodyLatex": "$\\text{CMRR} = \\dfrac{A_d}{A_c} = 10$."
-        },
-        {
-          "stepNumber": 2,
-          "title": "Convert to dB",
-          "bodyLatex": "$20\\log_{10}(10) = 20\\,\\text{dB}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: 20*log10(Ad/Ac) = 20 dB."
-      }
-    },
-    "unlim-E07-q031": {
-      "conceptSummary": "CMRR = $A_d/A_c$; in dB, $20\\log_{10}(\\text{CMRR})$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "CMRR ratio",
-          "bodyLatex": "$\\text{CMRR} = \\dfrac{A_d}{A_c} = 10$."
-        },
-        {
-          "stepNumber": 2,
-          "title": "Convert to dB",
-          "bodyLatex": "$20\\log_{10}(10) = 20\\,\\text{dB}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: 20*log10(Ad/Ac) = 20 dB."
-      }
-    },
-    "unlim-E07-q032": {
-      "conceptSummary": "CMRR = $A_d/A_c$; in dB, $20\\log_{10}(\\text{CMRR})$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "CMRR ratio",
-          "bodyLatex": "$\\text{CMRR} = \\dfrac{A_d}{A_c} = 10000$."
-        },
-        {
-          "stepNumber": 2,
-          "title": "Convert to dB",
-          "bodyLatex": "$20\\log_{10}(10000) = 80\\,\\text{dB}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: 20*log10(Ad/Ac) = 80 dB."
       }
     },
     "unlim-E07-q033": {
@@ -681,84 +381,1624 @@
         "note": "sympy: |Av|=1, inverted=True, no-phase=False, Zin~R1=True."
       }
     },
-    "unlim-E07-q037": {
-      "conceptSummary": "Inverting amp: $A_v = -R_f/R_1$; output is inverted (180° phase shift); input impedance $\\approx R_1$; $|A_v|>1$ only when $R_f>R_1$.",
+    "unlim-E07-q041": {
+      "conceptSummary": "An open-loop comparator output is high exactly when $v_+ > v_-$. With $v_+ = V_m\\sin\\theta$ that inequality holds over one angular span per cycle.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Gain magnitude",
-          "bodyLatex": "$A_v = -\\dfrac{R_f}{R_1} = -\\dfrac{12}{10}$, so $|A_v| = \\left|-\\dfrac{12}{10}\\right| = \\frac{6}{5}$. Hence $|A_v| > 1$ is true for these values."
+          "title": "Threshold angles",
+          "bodyLatex": "High requires $\\sin\\theta > \\frac{1}{2}$, i.e. $\\theta$ between $30^\\circ$ and $150^\\circ$ — a high span of $120^\\circ$."
         },
         {
           "stepNumber": 2,
-          "title": "Phase & input impedance",
-          "bodyLatex": "An inverting amplifier produces a $180^\\circ$ phase shift (so 'no phase shift' is false), and its input impedance is $\\approx R_1$."
+          "title": "Asked span",
+          "bodyLatex": "The asked span is $240^\\circ$ per cycle (high $120^\\circ$; low $= 360^\\circ - 120^\\circ$)."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: |Av|=6/5, inverted=True, no-phase=False, Zin~R1=True."
+        "note": "sympy: 240."
       }
     },
-    "unlim-E07-q038": {
-      "conceptSummary": "Inverting amp: $A_v = -R_f/R_1$; output is inverted (180° phase shift); input impedance $\\approx R_1$; $|A_v|>1$ only when $R_f>R_1$.",
+    "unlim-E07-q042": {
+      "conceptSummary": "An open-loop comparator output is high exactly when $v_+ > v_-$. With $v_+ = V_m\\sin\\theta$ that inequality holds over one angular span per cycle.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Gain magnitude",
-          "bodyLatex": "$A_v = -\\dfrac{R_f}{R_1} = -\\dfrac{1}{4}$, so $|A_v| = \\left|-\\dfrac{1}{4}\\right| = \\frac{1}{4}$. Hence $|A_v| > 1$ is false for these values."
+          "title": "Threshold angles",
+          "bodyLatex": "High requires $\\sin\\theta > \\frac{1}{2}$, i.e. $\\theta$ between $30^\\circ$ and $150^\\circ$ — a high span of $120^\\circ$."
         },
         {
           "stepNumber": 2,
-          "title": "Phase & input impedance",
-          "bodyLatex": "An inverting amplifier produces a $180^\\circ$ phase shift (so 'no phase shift' is false), and its input impedance is $\\approx R_1$."
+          "title": "Asked span",
+          "bodyLatex": "The asked span is $120^\\circ$ per cycle (high $120^\\circ$; low $= 360^\\circ - 120^\\circ$)."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: |Av|=1/4, inverted=True, no-phase=False, Zin~R1=True."
+        "note": "sympy: 120."
       }
     },
-    "unlim-E07-q039": {
-      "conceptSummary": "Inverting amp: $A_v = -R_f/R_1$; output is inverted (180° phase shift); input impedance $\\approx R_1$; $|A_v|>1$ only when $R_f>R_1$.",
+    "unlim-E07-q043": {
+      "conceptSummary": "An open-loop comparator output is high exactly when $v_+ > v_-$. With $v_+ = V_m\\sin\\theta$ that inequality holds over one angular span per cycle.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Gain magnitude",
-          "bodyLatex": "$A_v = -\\dfrac{R_f}{R_1} = -\\dfrac{20}{2}$, so $|A_v| = \\left|-\\dfrac{20}{2}\\right| = 10$. Hence $|A_v| > 1$ is true for these values."
+          "title": "Threshold angles",
+          "bodyLatex": "High requires $\\sin\\theta > \\frac{\\sqrt{3}}{2}$, i.e. $\\theta$ between $60^\\circ$ and $120^\\circ$ — a high span of $60^\\circ$."
         },
         {
           "stepNumber": 2,
-          "title": "Phase & input impedance",
-          "bodyLatex": "An inverting amplifier produces a $180^\\circ$ phase shift (so 'no phase shift' is false), and its input impedance is $\\approx R_1$."
+          "title": "Asked span",
+          "bodyLatex": "The asked span is $60^\\circ$ per cycle (high $60^\\circ$; low $= 360^\\circ - 60^\\circ$)."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: |Av|=10, inverted=True, no-phase=False, Zin~R1=True."
+        "note": "sympy: 60."
       }
     },
-    "unlim-E07-q040": {
-      "conceptSummary": "Inverting amp: $A_v = -R_f/R_1$; output is inverted (180° phase shift); input impedance $\\approx R_1$; $|A_v|>1$ only when $R_f>R_1$.",
+    "unlim-E07-q044": {
+      "conceptSummary": "An open-loop comparator output is high exactly when $v_+ > v_-$. With $v_+ = V_m\\sin\\theta$ that inequality holds over one angular span per cycle.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Gain magnitude",
-          "bodyLatex": "$A_v = -\\dfrac{R_f}{R_1} = -\\dfrac{12}{5}$, so $|A_v| = \\left|-\\dfrac{12}{5}\\right| = \\frac{12}{5}$. Hence $|A_v| > 1$ is true for these values."
+          "title": "Threshold angles",
+          "bodyLatex": "High requires $\\sin\\theta > - \\frac{1}{2}$, i.e. $\\theta$ between $-30^\\circ$ and $210^\\circ$ — a high span of $240^\\circ$."
         },
         {
           "stepNumber": 2,
-          "title": "Phase & input impedance",
-          "bodyLatex": "An inverting amplifier produces a $180^\\circ$ phase shift (so 'no phase shift' is false), and its input impedance is $\\approx R_1$."
+          "title": "Asked span",
+          "bodyLatex": "The asked span is $120^\\circ$ per cycle (high $240^\\circ$; low $= 360^\\circ - 240^\\circ$)."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: |Av|=12/5, inverted=True, no-phase=False, Zin~R1=True."
+        "note": "sympy: 120."
+      }
+    },
+    "unlim-E07-q045": {
+      "conceptSummary": "With the $+$ input grounded, negative feedback holds the inverting node at virtual ground ($0$ V), so the resistor to ground carries no current and the whole source current flows through the feedback resistor.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Node current",
+          "bodyLatex": "The inverting node sits at $0$ V, so the $1000\\,\\Omega$ resistor to ground carries no current. All $10\\,\\text{mA} = \\frac{1}{100}$ A flows through $R_f$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Output",
+          "bodyLatex": "$v_o = -I R_f = -\\frac{1}{100} \\times 330 = - \\frac{33}{10}$ V."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: -33/10."
+      }
+    },
+    "unlim-E07-q046": {
+      "conceptSummary": "With the $+$ input grounded, negative feedback holds the inverting node at virtual ground ($0$ V), so the resistor to ground carries no current and the whole source current flows through the feedback resistor.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Node current",
+          "bodyLatex": "The inverting node sits at $0$ V, so the $470\\,\\Omega$ resistor to ground carries no current. All $25\\,\\text{mA} = \\frac{1}{40}$ A flows through $R_f$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Output",
+          "bodyLatex": "$v_o = -I R_f = -\\frac{1}{40} \\times 120 = -3$ V."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: -3."
+      }
+    },
+    "unlim-E07-q047": {
+      "conceptSummary": "With the $+$ input grounded, negative feedback holds the inverting node at virtual ground ($0$ V), so the resistor to ground carries no current and the whole source current flows through the feedback resistor.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Node current",
+          "bodyLatex": "The inverting node sits at $0$ V, so the $470\\,\\Omega$ resistor to ground carries no current. All $5\\,\\text{mA} = \\frac{1}{200}$ A flows through $R_f$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Output",
+          "bodyLatex": "$v_o = -I R_f = -\\frac{1}{200} \\times 1000 = -5$ V."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: -5."
+      }
+    },
+    "unlim-E07-q048": {
+      "conceptSummary": "With the $+$ input grounded, negative feedback holds the inverting node at virtual ground ($0$ V), so the resistor to ground carries no current and the whole source current flows through the feedback resistor.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Node current",
+          "bodyLatex": "The inverting node sits at $0$ V, so the $1000\\,\\Omega$ resistor to ground carries no current. All $50\\,\\text{mA} = \\frac{1}{20}$ A flows through $R_f$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Output",
+          "bodyLatex": "$v_o = -I R_f = -\\frac{1}{20} \\times 200 = -10$ V."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: -10."
+      }
+    },
+    "unlim-E07-q049": {
+      "conceptSummary": "The phase shift is the argument of the closed-loop gain.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Fact",
+          "bodyLatex": "Inverting gain $-R_f/R_1$ is real and negative: $180^\\circ$. The non-inverting gain is positive ($0^\\circ$), the integrator $+90^\\circ$, the differentiator $-90^\\circ$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: \\text{inverting amplifier}."
+      }
+    },
+    "unlim-E07-q050": {
+      "conceptSummary": "The phase shift is the argument of the closed-loop gain.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Fact",
+          "bodyLatex": "Non-inverting gain $1 + R_f/R_1$ is real and positive: $0^\\circ$. Inverting is $180^\\circ$, the integrator $+90^\\circ$ (gain $j/\\omega RC$), the differentiator $-90^\\circ$ (gain $-j\\omega RC$)."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: \\text{non-inverting amplifier}."
+      }
+    },
+    "unlim-E07-q051": {
+      "conceptSummary": "The phase shift is the argument of the closed-loop gain.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Fact",
+          "bodyLatex": "Integrator gain $-1/(j\\omega RC) = j/(\\omega RC)$ is positive imaginary: $+90^\\circ$. The differentiator gain $-j\\omega RC$ gives $-90^\\circ$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: \\text{integrator}."
+      }
+    },
+    "unlim-E07-q052": {
+      "conceptSummary": "The phase shift is the argument of the closed-loop gain.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Fact",
+          "bodyLatex": "Differentiator gain $-j\\omega RC$ is negative imaginary: $-90^\\circ$. The integrator gain $j/(\\omega RC)$ gives $+90^\\circ$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: \\text{differentiator}."
+      }
+    },
+    "unlim-E07-q053": {
+      "conceptSummary": "At the virtual-ground node the input currents add, and all of them flow through $R_f$: $v_o = -R_f\\left(\\dfrac{v_1}{R_1} + \\dfrac{v_2}{R_2}\\right)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Input currents",
+          "bodyLatex": "$i_1 = \\dfrac{1}{5} = \\frac{1}{5}$ mA and $i_2 = \\dfrac{3}{15} = \\frac{1}{5}$ mA."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Output",
+          "bodyLatex": "$v_o = -R_f(i_1 + i_2) = -10(\\frac{1}{5} + \\frac{1}{5}) = -4$ V."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: -4."
+      }
+    },
+    "unlim-E07-q054": {
+      "conceptSummary": "At the virtual-ground node the input currents add, and all of them flow through $R_f$: $v_o = -R_f\\left(\\dfrac{v_1}{R_1} + \\dfrac{v_2}{R_2}\\right)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Input currents",
+          "bodyLatex": "$i_1 = \\dfrac{1}{10} = \\frac{1}{10}$ mA and $i_2 = \\dfrac{2}{10} = \\frac{1}{5}$ mA."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Output",
+          "bodyLatex": "$v_o = -R_f(i_1 + i_2) = -10(\\frac{1}{10} + \\frac{1}{5}) = -3$ V."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: -3."
+      }
+    },
+    "unlim-E07-q055": {
+      "conceptSummary": "At the virtual-ground node the input currents add, and all of them flow through $R_f$: $v_o = -R_f\\left(\\dfrac{v_1}{R_1} + \\dfrac{v_2}{R_2}\\right)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Input currents",
+          "bodyLatex": "$i_1 = \\dfrac{3}{10} = \\frac{3}{10}$ mA and $i_2 = \\dfrac{2}{10} = \\frac{1}{5}$ mA."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Output",
+          "bodyLatex": "$v_o = -R_f(i_1 + i_2) = -5(\\frac{3}{10} + \\frac{1}{5}) = - \\frac{5}{2}$ V."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: -5/2."
+      }
+    },
+    "unlim-E07-q056": {
+      "conceptSummary": "At the virtual-ground node the input currents add, and all of them flow through $R_f$: $v_o = -R_f\\left(\\dfrac{v_1}{R_1} + \\dfrac{v_2}{R_2}\\right)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Input currents",
+          "bodyLatex": "$i_1 = \\dfrac{3}{10} = \\frac{3}{10}$ mA and $i_2 = \\dfrac{1}{10} = \\frac{1}{10}$ mA."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Output",
+          "bodyLatex": "$v_o = -R_f(i_1 + i_2) = -20(\\frac{3}{10} + \\frac{1}{10}) = -8$ V."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: -8."
+      }
+    },
+    "unlim-E07-q057": {
+      "conceptSummary": "With matched ratios the subtractor gives $v_o = k(v_2 - v_1)$: the non-inverting-side input minus the inverting-side input, times the gain.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Difference",
+          "bodyLatex": "$v_2 - v_1 = 5 - 2 = 3$ V."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Amplify",
+          "bodyLatex": "$v_o = 10 \\times 3 = 30$ V."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 30."
+      }
+    },
+    "unlim-E07-q058": {
+      "conceptSummary": "With matched ratios the subtractor gives $v_o = k(v_2 - v_1)$: the non-inverting-side input minus the inverting-side input, times the gain.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Difference",
+          "bodyLatex": "$v_2 - v_1 = 7 - 3 = 4$ V."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Amplify",
+          "bodyLatex": "$v_o = 2 \\times 4 = 8$ V."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 8."
+      }
+    },
+    "unlim-E07-q059": {
+      "conceptSummary": "With matched ratios the subtractor gives $v_o = k(v_2 - v_1)$: the non-inverting-side input minus the inverting-side input, times the gain.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Difference",
+          "bodyLatex": "$v_2 - v_1 = 1 - 3 = -2$ V."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Amplify",
+          "bodyLatex": "$v_o = 5 \\times -2 = -10$ V."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: -10."
+      }
+    },
+    "unlim-E07-q060": {
+      "conceptSummary": "With matched ratios the subtractor gives $v_o = k(v_2 - v_1)$: the non-inverting-side input minus the inverting-side input, times the gain.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Difference",
+          "bodyLatex": "$v_2 - v_1 = 2 - 5 = -3$ V."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Amplify",
+          "bodyLatex": "$v_o = 4 \\times -3 = -12$ V."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: -12."
+      }
+    },
+    "unlim-E07-q061": {
+      "conceptSummary": "The inverting integrator gives $v_o(t) = -\\dfrac{1}{RC}\\int_0^t v_{in}\\,dt$; for DC input the output ramps linearly at $-v_{in}/(RC)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Time constant",
+          "bodyLatex": "$RC = 10 \\times 10 \\times 10^{-3} = \\frac{1}{10}$ s."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Ramp",
+          "bodyLatex": "$v_o = -\\dfrac{v_{in} \\cdot t}{RC} = -\\dfrac{2 \\times 0.5}{\\frac{1}{10}} = -10$ V."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: -10."
+      }
+    },
+    "unlim-E07-q062": {
+      "conceptSummary": "The inverting integrator gives $v_o(t) = -\\dfrac{1}{RC}\\int_0^t v_{in}\\,dt$; for DC input the output ramps linearly at $-v_{in}/(RC)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Time constant",
+          "bodyLatex": "$RC = 10 \\times 20 \\times 10^{-3} = \\frac{1}{5}$ s."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Ramp",
+          "bodyLatex": "$v_o = -\\dfrac{v_{in} \\cdot t}{RC} = -\\dfrac{3 \\times 1}{\\frac{1}{5}} = -15$ V."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: -15."
+      }
+    },
+    "unlim-E07-q063": {
+      "conceptSummary": "The inverting integrator gives $v_o(t) = -\\dfrac{1}{RC}\\int_0^t v_{in}\\,dt$; for DC input the output ramps linearly at $-v_{in}/(RC)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Time constant",
+          "bodyLatex": "$RC = 20 \\times 50 \\times 10^{-3} = 1$ s."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Ramp",
+          "bodyLatex": "$v_o = -\\dfrac{v_{in} \\cdot t}{RC} = -\\dfrac{3 \\times 1}{1} = -3$ V."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: -3."
+      }
+    },
+    "unlim-E07-q064": {
+      "conceptSummary": "The inverting integrator gives $v_o(t) = -\\dfrac{1}{RC}\\int_0^t v_{in}\\,dt$; for DC input the output ramps linearly at $-v_{in}/(RC)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Time constant",
+          "bodyLatex": "$RC = 50 \\times 20 \\times 10^{-3} = 1$ s."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Ramp",
+          "bodyLatex": "$v_o = -\\dfrac{v_{in} \\cdot t}{RC} = -\\dfrac{4 \\times 0.5}{1} = -2$ V."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: -2."
+      }
+    },
+    "unlim-E07-q065": {
+      "conceptSummary": "The inverting differentiator gives $v_o = -RC\\,\\dfrac{dv_{in}}{dt}$; for a ramp input the output is a constant proportional to the slope.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Time constant",
+          "bodyLatex": "$RC = 20 \\times 10 \\times 10^{-3} = \\frac{1}{5}$ s."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Output",
+          "bodyLatex": "$v_o = -RC \\times 10 = -2$ V."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: -2."
+      }
+    },
+    "unlim-E07-q066": {
+      "conceptSummary": "The inverting differentiator gives $v_o = -RC\\,\\dfrac{dv_{in}}{dt}$; for a ramp input the output is a constant proportional to the slope.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Time constant",
+          "bodyLatex": "$RC = 10 \\times 10 \\times 10^{-3} = \\frac{1}{10}$ s."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Output",
+          "bodyLatex": "$v_o = -RC \\times 5 = - \\frac{1}{2}$ V."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: -1/2."
+      }
+    },
+    "unlim-E07-q067": {
+      "conceptSummary": "The inverting differentiator gives $v_o = -RC\\,\\dfrac{dv_{in}}{dt}$; for a ramp input the output is a constant proportional to the slope.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Time constant",
+          "bodyLatex": "$RC = 10 \\times 20 \\times 10^{-3} = \\frac{1}{5}$ s."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Output",
+          "bodyLatex": "$v_o = -RC \\times 5 = -1$ V."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: -1."
+      }
+    },
+    "unlim-E07-q068": {
+      "conceptSummary": "The inverting differentiator gives $v_o = -RC\\,\\dfrac{dv_{in}}{dt}$; for a ramp input the output is a constant proportional to the slope.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Time constant",
+          "bodyLatex": "$RC = 100 \\times 100 \\times 10^{-3} = 10$ s."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Output",
+          "bodyLatex": "$v_o = -RC \\times 1 = -10$ V."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: -10."
+      }
+    },
+    "unlim-E07-q069": {
+      "conceptSummary": "The voltage follower has $R_f = 0$ (output tied to the inverting input), so its gain is $1 + R_f/R_1 = 1$ exactly.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Follower gain",
+          "bodyLatex": "$A_v = 1 + \\dfrac{0}{R_1} = 1$, so $v_o = v_{in}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "No drop",
+          "bodyLatex": "The ideal input draws no current, so there is no drop across the $10\\,\\text{k}\\Omega$ source resistance: $v_o = 2$ V."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 2."
+      }
+    },
+    "unlim-E07-q070": {
+      "conceptSummary": "The voltage follower has $R_f = 0$ (output tied to the inverting input), so its gain is $1 + R_f/R_1 = 1$ exactly.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Follower gain",
+          "bodyLatex": "$A_v = 1 + \\dfrac{0}{R_1} = 1$, so $v_o = v_{in}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "No drop",
+          "bodyLatex": "The ideal input draws no current, so there is no drop across the $10\\,\\text{k}\\Omega$ source resistance: $v_o = 6$ V."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 6."
+      }
+    },
+    "unlim-E07-q071": {
+      "conceptSummary": "The voltage follower has $R_f = 0$ (output tied to the inverting input), so its gain is $1 + R_f/R_1 = 1$ exactly.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Follower gain",
+          "bodyLatex": "$A_v = 1 + \\dfrac{0}{R_1} = 1$, so $v_o = v_{in}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "No drop",
+          "bodyLatex": "The ideal input draws no current, so there is no drop across the $1\\,\\text{k}\\Omega$ source resistance: $v_o = 4$ V."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 4."
+      }
+    },
+    "unlim-E07-q072": {
+      "conceptSummary": "The voltage follower has $R_f = 0$ (output tied to the inverting input), so its gain is $1 + R_f/R_1 = 1$ exactly.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Follower gain",
+          "bodyLatex": "$A_v = 1 + \\dfrac{0}{R_1} = 1$, so $v_o = v_{in}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "No drop",
+          "bodyLatex": "The ideal input draws no current, so there is no drop across the $4\\,\\text{k}\\Omega$ source resistance: $v_o = 1$ V."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 1."
+      }
+    },
+    "unlim-E07-q073": {
+      "conceptSummary": "First compute the ideal linear output; no real output can exceed the supply rails, so an ideal value beyond a rail is clipped to that rail.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Ideal output",
+          "bodyLatex": "$v_o^{\\text{ideal}} = \\left(1 + \\dfrac{10}{1}\\right) \\times -2 = -22$ V."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Clipping",
+          "bodyLatex": "The ideal $-22$ V lies beyond the $12$ V rail, so the output saturates at $-12$ V."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: -12."
+      }
+    },
+    "unlim-E07-q074": {
+      "conceptSummary": "First compute the ideal linear output; no real output can exceed the supply rails, so an ideal value beyond a rail is clipped to that rail.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Ideal output",
+          "bodyLatex": "$v_o^{\\text{ideal}} = -\\dfrac{20}{1} \\times 1 = -20$ V."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Clipping",
+          "bodyLatex": "The ideal $-20$ V lies beyond the $15$ V rail, so the output saturates at $-15$ V."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: -15."
+      }
+    },
+    "unlim-E07-q075": {
+      "conceptSummary": "First compute the ideal linear output; no real output can exceed the supply rails, so an ideal value beyond a rail is clipped to that rail.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Ideal output",
+          "bodyLatex": "$v_o^{\\text{ideal}} = -\\dfrac{36}{4} \\times -3 = 27$ V."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Clipping",
+          "bodyLatex": "The ideal $27$ V lies beyond the $10$ V rail, so the output saturates at $10$ V."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 10."
+      }
+    },
+    "unlim-E07-q076": {
+      "conceptSummary": "First compute the ideal linear output; no real output can exceed the supply rails, so an ideal value beyond a rail is clipped to that rail.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Ideal output",
+          "bodyLatex": "$v_o^{\\text{ideal}} = -\\dfrac{18}{2} \\times 2 = -18$ V."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Clipping",
+          "bodyLatex": "The ideal $-18$ V lies beyond the $12$ V rail, so the output saturates at $-12$ V."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: -12."
+      }
+    },
+    "unlim-E07-q077": {
+      "conceptSummary": "A sine wave peaks at slope $2\\pi f V_m$; undistorted reproduction needs $2\\pi f V_m \\le \\text{SR}$, so $f_{max} = \\text{SR}/(2\\pi V_m)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Convert SR",
+          "bodyLatex": "$\\text{SR} = 1 \\times 10^6 = 1000000$ V/s."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Limit",
+          "bodyLatex": "$f_{max} = \\dfrac{1000000}{2\\pi \\times 10} = \\frac{50}{\\pi}$ kHz."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 50/pi."
+      }
+    },
+    "unlim-E07-q078": {
+      "conceptSummary": "A sine wave peaks at slope $2\\pi f V_m$; undistorted reproduction needs $2\\pi f V_m \\le \\text{SR}$, so $f_{max} = \\text{SR}/(2\\pi V_m)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Convert SR",
+          "bodyLatex": "$\\text{SR} = 0.5 \\times 10^6 = 500000$ V/s."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Limit",
+          "bodyLatex": "$f_{max} = \\dfrac{500000}{2\\pi \\times 5} = \\frac{50}{\\pi}$ kHz."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 50/pi."
+      }
+    },
+    "unlim-E07-q079": {
+      "conceptSummary": "A sine wave peaks at slope $2\\pi f V_m$; undistorted reproduction needs $2\\pi f V_m \\le \\text{SR}$, so $f_{max} = \\text{SR}/(2\\pi V_m)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Convert SR",
+          "bodyLatex": "$\\text{SR} = 0.5 \\times 10^6 = 500000$ V/s."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Limit",
+          "bodyLatex": "$f_{max} = \\dfrac{500000}{2\\pi \\times 2} = \\frac{125}{\\pi}$ kHz."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 125/pi."
+      }
+    },
+    "unlim-E07-q080": {
+      "conceptSummary": "A sine wave peaks at slope $2\\pi f V_m$; undistorted reproduction needs $2\\pi f V_m \\le \\text{SR}$, so $f_{max} = \\text{SR}/(2\\pi V_m)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Convert SR",
+          "bodyLatex": "$\\text{SR} = 2 \\times 10^6 = 2000000$ V/s."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Limit",
+          "bodyLatex": "$f_{max} = \\dfrac{2000000}{2\\pi \\times 5} = \\frac{200}{\\pi}$ kHz."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 200/pi."
+      }
+    },
+    "unlim-E07-q081": {
+      "conceptSummary": "For a given op-amp the gain-bandwidth product is constant: $A_{CL} \\times \\text{BW} = f_t$. Raising the gain lowers the bandwidth in proportion.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Product",
+          "bodyLatex": "$f_t = 5000$ kHz $= A_{CL} \\times \\text{BW}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Asked value",
+          "bodyLatex": "$A_{CL} = \\dfrac{5000}{50} = 100$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 100."
+      }
+    },
+    "unlim-E07-q082": {
+      "conceptSummary": "For a given op-amp the gain-bandwidth product is constant: $A_{CL} \\times \\text{BW} = f_t$. Raising the gain lowers the bandwidth in proportion.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Product",
+          "bodyLatex": "$f_t = 1000$ kHz $= A_{CL} \\times \\text{BW}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Asked value",
+          "bodyLatex": "$A_{CL} = \\dfrac{1000}{20} = 50$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 50."
+      }
+    },
+    "unlim-E07-q083": {
+      "conceptSummary": "For a given op-amp the gain-bandwidth product is constant: $A_{CL} \\times \\text{BW} = f_t$. Raising the gain lowers the bandwidth in proportion.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Product",
+          "bodyLatex": "$f_t = 2000$ kHz $= A_{CL} \\times \\text{BW}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Asked value",
+          "bodyLatex": "$A_{CL} = \\dfrac{2000}{40} = 50$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 50."
+      }
+    },
+    "unlim-E07-q084": {
+      "conceptSummary": "For a given op-amp the gain-bandwidth product is constant: $A_{CL} \\times \\text{BW} = f_t$. Raising the gain lowers the bandwidth in proportion.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Product",
+          "bodyLatex": "$f_t = 2000$ kHz $= A_{CL} \\times \\text{BW}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Asked value",
+          "bodyLatex": "$\\text{BW} = \\dfrac{2000}{50} = 40$ kHz."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 40."
+      }
+    },
+    "unlim-E07-q085": {
+      "conceptSummary": "$\\text{CMRR} = |A_d/A_{cm}|$ as a plain (linear) ratio — not decibels.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Ratio",
+          "bodyLatex": "$\\text{CMRR} = \\dfrac{10^{5}}{10} = 10000$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 10000."
+      }
+    },
+    "unlim-E07-q086": {
+      "conceptSummary": "$\\text{CMRR} = |A_d/A_{cm}|$ as a plain (linear) ratio — not decibels.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Ratio",
+          "bodyLatex": "$\\text{CMRR} = \\dfrac{10^{3}}{2} = 500$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 500."
+      }
+    },
+    "unlim-E07-q087": {
+      "conceptSummary": "$\\text{CMRR} = |A_d/A_{cm}|$ as a plain (linear) ratio — not decibels.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Ratio",
+          "bodyLatex": "$\\text{CMRR} = \\dfrac{10^{6}}{0.5} = 2000000$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 2000000."
+      }
+    },
+    "unlim-E07-q088": {
+      "conceptSummary": "$\\text{CMRR} = |A_d/A_{cm}|$ as a plain (linear) ratio — not decibels.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Ratio",
+          "bodyLatex": "$\\text{CMRR} = \\dfrac{10^{4}}{0.5} = 20000$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 20000."
+      }
+    },
+    "unlim-E07-q089": {
+      "conceptSummary": "The inverting node is a virtual ground, so the source drives $R_1$ into a point at $0$ V: the input resistance is exactly $R_1$, whatever $R_f$ is.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Virtual ground",
+          "bodyLatex": "The source sees $R_1$ tied between its terminal and virtual ground ($0$ V)."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Seen resistance",
+          "bodyLatex": "$R_{in} = R_1 = 5$ k$\\Omega$, independent of $R_f = 10$ k$\\Omega$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 5."
+      }
+    },
+    "unlim-E07-q090": {
+      "conceptSummary": "The inverting node is a virtual ground, so the source drives $R_1$ into a point at $0$ V: the input resistance is exactly $R_1$, whatever $R_f$ is.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Virtual ground",
+          "bodyLatex": "The source sees $R_1$ tied between its terminal and virtual ground ($0$ V)."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Seen resistance",
+          "bodyLatex": "$R_{in} = R_1 = 20$ k$\\Omega$, independent of $R_f = 100$ k$\\Omega$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 20."
+      }
+    },
+    "unlim-E07-q091": {
+      "conceptSummary": "The inverting node is a virtual ground, so the source drives $R_1$ into a point at $0$ V: the input resistance is exactly $R_1$, whatever $R_f$ is.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Virtual ground",
+          "bodyLatex": "The source sees $R_1$ tied between its terminal and virtual ground ($0$ V)."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Seen resistance",
+          "bodyLatex": "$R_{in} = R_1 = 1$ k$\\Omega$, independent of $R_f = 9$ k$\\Omega$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 1."
+      }
+    },
+    "unlim-E07-q092": {
+      "conceptSummary": "The inverting node is a virtual ground, so the source drives $R_1$ into a point at $0$ V: the input resistance is exactly $R_1$, whatever $R_f$ is.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Virtual ground",
+          "bodyLatex": "The source sees $R_1$ tied between its terminal and virtual ground ($0$ V)."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Seen resistance",
+          "bodyLatex": "$R_{in} = R_1 = 10$ k$\\Omega$, independent of $R_f = 47$ k$\\Omega$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 10."
+      }
+    },
+    "unlim-E07-q093": {
+      "conceptSummary": "Non-inverting gain is $1 + R_f/R_1$ — the $+1$ never drops out, so the gain can never be below $1$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Gain",
+          "bodyLatex": "$A_v = 1 + \\dfrac{9}{1} = 10$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Output",
+          "bodyLatex": "$v_o = 10 \\times 2 = 20$ V."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 20."
+      }
+    },
+    "unlim-E07-q094": {
+      "conceptSummary": "Non-inverting gain is $1 + R_f/R_1$ — the $+1$ never drops out, so the gain can never be below $1$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Gain",
+          "bodyLatex": "$A_v = 1 + \\dfrac{8}{2} = 5$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Output",
+          "bodyLatex": "$v_o = 5 \\times 3 = 15$ V."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 15."
+      }
+    },
+    "unlim-E07-q095": {
+      "conceptSummary": "Non-inverting gain is $1 + R_f/R_1$ — the $+1$ never drops out, so the gain can never be below $1$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Gain",
+          "bodyLatex": "$A_v = 1 + \\dfrac{4}{1} = 5$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Output",
+          "bodyLatex": "$v_o = 5 \\times 1 = 5$ V."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 5."
+      }
+    },
+    "unlim-E07-q096": {
+      "conceptSummary": "Non-inverting gain is $1 + R_f/R_1$ — the $+1$ never drops out, so the gain can never be below $1$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Gain",
+          "bodyLatex": "$A_v = 1 + \\dfrac{12}{3} = 5$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Output",
+          "bodyLatex": "$v_o = 5 \\times 1 = 5$ V."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 5."
+      }
+    },
+    "unlim-E07-q097": {
+      "conceptSummary": "The inverting node samples the output through the divider $\\beta = R_1/(R_1 + R_f)$; the closed-loop gain is $1/\\beta$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Divider",
+          "bodyLatex": "$\\beta = \\dfrac{R_1}{R_1 + R_f} = \\dfrac{2}{2 + 18} = \\frac{1}{10}$"
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 1/10."
+      }
+    },
+    "unlim-E07-q098": {
+      "conceptSummary": "The inverting node samples the output through the divider $\\beta = R_1/(R_1 + R_f)$; the closed-loop gain is $1/\\beta$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Divider",
+          "bodyLatex": "$\\beta = \\dfrac{R_1}{R_1 + R_f} = \\dfrac{3}{3 + 7} = \\frac{3}{10}$"
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 3/10."
+      }
+    },
+    "unlim-E07-q099": {
+      "conceptSummary": "The inverting node samples the output through the divider $\\beta = R_1/(R_1 + R_f)$; the closed-loop gain is $1/\\beta$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Divider",
+          "bodyLatex": "$\\beta = \\dfrac{R_1}{R_1 + R_f} = \\dfrac{10}{10 + 40} = \\frac{1}{5}$"
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 1/5."
+      }
+    },
+    "unlim-E07-q100": {
+      "conceptSummary": "The inverting node samples the output through the divider $\\beta = R_1/(R_1 + R_f)$; the closed-loop gain is $1/\\beta$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Divider",
+          "bodyLatex": "$\\beta = \\dfrac{R_1}{R_1 + R_f} = \\dfrac{5}{5 + 5} = \\frac{1}{2}$"
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 1/2."
+      }
+    },
+    "unlim-E07-q101": {
+      "conceptSummary": "Positive feedback holds $v_+ = \\beta v_o$ with $\\beta = R_1/(R_1 + R_f)$. The input trips the output when it crosses $v_+$: thresholds $\\pm\\beta V_{sat}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Divider fraction",
+          "bodyLatex": "$\\beta = \\dfrac{2}{2 + 18} = \\frac{1}{10}$"
+        },
+        {
+          "stepNumber": 2,
+          "title": "Upper threshold",
+          "bodyLatex": "$V_{UT} = +\\beta V_{sat} = \\frac{1}{10} \\times 15 = \\frac{3}{2}$ V."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 3/2."
+      }
+    },
+    "unlim-E07-q102": {
+      "conceptSummary": "Positive feedback holds $v_+ = \\beta v_o$ with $\\beta = R_1/(R_1 + R_f)$. The input trips the output when it crosses $v_+$: thresholds $\\pm\\beta V_{sat}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Divider fraction",
+          "bodyLatex": "$\\beta = \\dfrac{1}{1 + 8} = \\frac{1}{9}$"
+        },
+        {
+          "stepNumber": 2,
+          "title": "Upper threshold",
+          "bodyLatex": "$V_{UT} = +\\beta V_{sat} = \\frac{1}{9} \\times 9 = 1$ V."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 1."
+      }
+    },
+    "unlim-E07-q103": {
+      "conceptSummary": "Positive feedback holds $v_+ = \\beta v_o$ with $\\beta = R_1/(R_1 + R_f)$. The input trips the output when it crosses $v_+$: thresholds $\\pm\\beta V_{sat}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Divider fraction",
+          "bodyLatex": "$\\beta = \\dfrac{3}{3 + 7} = \\frac{3}{10}$"
+        },
+        {
+          "stepNumber": 2,
+          "title": "Upper threshold",
+          "bodyLatex": "$V_{UT} = +\\beta V_{sat} = \\frac{3}{10} \\times 12 = \\frac{18}{5}$ V."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 18/5."
+      }
+    },
+    "unlim-E07-q104": {
+      "conceptSummary": "Positive feedback holds $v_+ = \\beta v_o$ with $\\beta = R_1/(R_1 + R_f)$. The input trips the output when it crosses $v_+$: thresholds $\\pm\\beta V_{sat}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Divider fraction",
+          "bodyLatex": "$\\beta = \\dfrac{1}{1 + 9} = \\frac{1}{10}$"
+        },
+        {
+          "stepNumber": 2,
+          "title": "Upper threshold",
+          "bodyLatex": "$V_{UT} = +\\beta V_{sat} = \\frac{1}{10} \\times 15 = \\frac{3}{2}$ V."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 3/2."
+      }
+    },
+    "unlim-E07-q105": {
+      "conceptSummary": "Open loop, the output saturates at the rail whose sign matches the differential input $v_d = v_+ - v_-$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Differential input",
+          "bodyLatex": "$v_d = v_+ - v_- = 7 - 3 = 4$ V, which is positive."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Saturation",
+          "bodyLatex": "The output saturates at $15$ V."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 15."
+      }
+    },
+    "unlim-E07-q106": {
+      "conceptSummary": "Open loop, the output saturates at the rail whose sign matches the differential input $v_d = v_+ - v_-$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Differential input",
+          "bodyLatex": "$v_d = v_+ - v_- = 0 - 4 = -4$ V, which is negative."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Saturation",
+          "bodyLatex": "The output saturates at $-10$ V."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: -10."
+      }
+    },
+    "unlim-E07-q107": {
+      "conceptSummary": "Open loop, the output saturates at the rail whose sign matches the differential input $v_d = v_+ - v_-$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Differential input",
+          "bodyLatex": "$v_d = v_+ - v_- = 4 - 1 = 3$ V, which is positive."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Saturation",
+          "bodyLatex": "The output saturates at $12$ V."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 12."
+      }
+    },
+    "unlim-E07-q108": {
+      "conceptSummary": "Open loop, the output saturates at the rail whose sign matches the differential input $v_d = v_+ - v_-$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Differential input",
+          "bodyLatex": "$v_d = v_+ - v_- = 3 - 8 = -5$ V, which is negative."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Saturation",
+          "bodyLatex": "The output saturates at $-10$ V."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: -10."
+      }
+    },
+    "unlim-E07-q109": {
+      "conceptSummary": "At virtual ground the whole input current $v_{in}/R_1$ must flow through $R_f$, because the ideal op-amp input itself takes no current.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Input current",
+          "bodyLatex": "$I_1 = \\dfrac{v_{in}}{R_1} = \\dfrac{9}{3} = 3$ mA."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Feedback current",
+          "bodyLatex": "No current enters the op-amp input, so $I_f = I_1 = 3$ mA (independent of $R_f$)."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 3."
+      }
+    },
+    "unlim-E07-q110": {
+      "conceptSummary": "At virtual ground the whole input current $v_{in}/R_1$ must flow through $R_f$, because the ideal op-amp input itself takes no current.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Input current",
+          "bodyLatex": "$I_1 = \\dfrac{v_{in}}{R_1} = \\dfrac{1}{4} = \\frac{1}{4}$ mA."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Feedback current",
+          "bodyLatex": "No current enters the op-amp input, so $I_f = I_1 = \\frac{1}{4}$ mA (independent of $R_f$)."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 1/4."
+      }
+    },
+    "unlim-E07-q111": {
+      "conceptSummary": "At virtual ground the whole input current $v_{in}/R_1$ must flow through $R_f$, because the ideal op-amp input itself takes no current.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Input current",
+          "bodyLatex": "$I_1 = \\dfrac{v_{in}}{R_1} = \\dfrac{5}{10} = \\frac{1}{2}$ mA."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Feedback current",
+          "bodyLatex": "No current enters the op-amp input, so $I_f = I_1 = \\frac{1}{2}$ mA (independent of $R_f$)."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 1/2."
+      }
+    },
+    "unlim-E07-q112": {
+      "conceptSummary": "At virtual ground the whole input current $v_{in}/R_1$ must flow through $R_f$, because the ideal op-amp input itself takes no current.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Input current",
+          "bodyLatex": "$I_1 = \\dfrac{v_{in}}{R_1} = \\dfrac{6}{3} = 2$ mA."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Feedback current",
+          "bodyLatex": "No current enters the op-amp input, so $I_f = I_1 = 2$ mA (independent of $R_f$)."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 2."
+      }
+    },
+    "unlim-E07-q113": {
+      "conceptSummary": "Ideal op-amp: $A_{OL} = \\infty$, $R_{in} = \\infty$, $R_{out} = 0$, BW $= \\infty$, CMRR $= \\infty$, SR $= \\infty$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Fact",
+          "bodyLatex": "An ideal op-amp has $A_{cm} = 0$ with $A_d = \\infty$, so CMRR $= |A_d/A_{cm}| = \\infty$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: \\infty."
+      }
+    },
+    "unlim-E07-q114": {
+      "conceptSummary": "Ideal op-amp: $A_{OL} = \\infty$, $R_{in} = \\infty$, $R_{out} = 0$, BW $= \\infty$, CMRR $= \\infty$, SR $= \\infty$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Fact",
+          "bodyLatex": "The ideal op-amp has $A_{OL} = \\infty$, $R_{in} = \\infty$, $R_{out} = 0$ (and infinite bandwidth, CMRR and slew rate). The last set is a real 741, not the ideal."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: \\text{infinite open-loop gain, infinite input resistance, zero output resistance}."
+      }
+    },
+    "unlim-E07-q115": {
+      "conceptSummary": "Ideal op-amp: $A_{OL} = \\infty$, $R_{in} = \\infty$, $R_{out} = 0$, BW $= \\infty$, CMRR $= \\infty$, SR $= \\infty$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Fact",
+          "bodyLatex": "$R_{in} = \\infty$ idealises the input current to exactly zero; feedback current flows through $R_f$, never into the input terminal."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: \\text{exactly zero}."
+      }
+    },
+    "unlim-E07-q116": {
+      "conceptSummary": "Ideal op-amp: $A_{OL} = \\infty$, $R_{in} = \\infty$, $R_{out} = 0$, BW $= \\infty$, CMRR $= \\infty$, SR $= \\infty$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Fact",
+          "bodyLatex": "$75\\,\\Omega$ is a typical real (741) output resistance. The ideal op-amp has $R_{out} = 0$, $R_{in} = \\infty$ (hence zero input current) and $A_{OL} = \\infty$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: \\text{an output resistance of } 75\\,\\Omega."
+      }
+    },
+    "unlim-E07-q117": {
+      "conceptSummary": "Virtual short: $v_- = v_+$ with $i_- = i_+ = 0$ — only under negative feedback in the linear region.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Fact",
+          "bodyLatex": "Only negative feedback (output fed back to the $-$ input) with an unsaturated output forces $v_d = v_o/A_{OL} \\approx 0$. Positive feedback or saturation breaks it."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: \\text{negative feedback is applied and the output is not saturated}."
+      }
+    },
+    "unlim-E07-q118": {
+      "conceptSummary": "Virtual short: $v_- = v_+$ with $i_- = i_+ = 0$ — only under negative feedback in the linear region.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Fact",
+          "bodyLatex": "Positive feedback drives $v_d$ away from zero and saturates the output; the virtual short is a negative-feedback, linear-regime result."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: \\text{positive feedback driving the output into saturation}."
+      }
+    },
+    "unlim-E07-q119": {
+      "conceptSummary": "Virtual short: $v_- = v_+$ with $i_- = i_+ = 0$ — only under negative feedback in the linear region.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Fact",
+          "bodyLatex": "With $v_+ = 0$ and negative feedback, $v_- \\approx v_+ = 0$ — a virtual ground: at 0 V, though no current flows to earth."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: \\text{0 V (a virtual ground)}."
+      }
+    },
+    "unlim-E07-q120": {
+      "conceptSummary": "Virtual short: $v_- = v_+$ with $i_- = i_+ = 0$ — only under negative feedback in the linear region.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Fact",
+          "bodyLatex": "Ideal inputs draw no current ($i_- = i_+ = 0$); that is why the whole input-resistor current flows through $R_f$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: \\text{no current}."
+      }
+    },
+    "unlim-E07-q121": {
+      "conceptSummary": "The element swap identifies the circuit: feedback $C$ integrates; input $C$ differentiates; no feedback compares; $R_f = 0$ follows.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Fact",
+          "bodyLatex": "Open loop, any small $v_d$ drives the output to a rail by the sign of $v_d$ — comparator action."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: \\text{a comparator}."
+      }
+    },
+    "unlim-E07-q122": {
+      "conceptSummary": "The element swap identifies the circuit: feedback $C$ integrates; input $C$ differentiates; no feedback compares; $R_f = 0$ follows.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Fact",
+          "bodyLatex": "Gain $1 + R_f/R_1 = 1$: a buffer/voltage follower with unity gain and very high input resistance."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: \\text{a voltage follower (buffer)}."
+      }
+    },
+    "unlim-E07-q123": {
+      "conceptSummary": "The element swap identifies the circuit: feedback $C$ integrates; input $C$ differentiates; no feedback compares; $R_f = 0$ follows.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Fact",
+          "bodyLatex": "Differentiating a square wave gives impulses at its edges. A triangular output is what an integrator produces."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: \\text{narrow spikes at each edge}."
+      }
+    },
+    "unlim-E07-q124": {
+      "conceptSummary": "The element swap identifies the circuit: feedback $C$ integrates; input $C$ differentiates; no feedback compares; $R_f = 0$ follows.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Fact",
+          "bodyLatex": "Integrating a square wave (constant slopes of alternating sign) gives a triangular wave. Narrow spikes are the differentiator's output."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: \\text{a triangular wave}."
+      }
+    },
+    "unlim-E07-q125": {
+      "conceptSummary": "Typical 741: $A_{OL} \\\\sim 10^5$, $R_{in} \\\\sim 2\\\\,\\\\text{M}\\\\Omega$, $R_{out} \\\\sim 75\\\\,\\\\Omega$, SR $\\\\approx 0.5\\\\,\\\\text{V}/\\\\mu\\\\text{s}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Fact",
+          "bodyLatex": "A 741 has $A_{OL} \\approx 2 \\times 10^5$ (about 106 dB)."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 2 \\times 10^5."
+      }
+    },
+    "unlim-E07-q126": {
+      "conceptSummary": "Typical 741: $A_{OL} \\\\sim 10^5$, $R_{in} \\\\sim 2\\\\,\\\\text{M}\\\\Omega$, $R_{out} \\\\sim 75\\\\,\\\\Omega$, SR $\\\\approx 0.5\\\\,\\\\text{V}/\\\\mu\\\\text{s}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Fact",
+          "bodyLatex": "A 741 slews at only about $0.5\\,\\text{V}/\\mu\\text{s}$ — far below modern op-amps."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: \\text{0.5 V}/\\mu\\text{s}."
+      }
+    },
+    "unlim-E07-q127": {
+      "conceptSummary": "Typical 741: $A_{OL} \\\\sim 10^5$, $R_{in} \\\\sim 2\\\\,\\\\text{M}\\\\Omega$, $R_{out} \\\\sim 75\\\\,\\\\Omega$, SR $\\\\approx 0.5\\\\,\\\\text{V}/\\\\mu\\\\text{s}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Fact",
+          "bodyLatex": "A 741 has $R_{out} \\approx 75\\,\\Omega$ open-loop (near zero closed-loop)."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: \\text{75 }\\Omega."
+      }
+    },
+    "unlim-E07-q128": {
+      "conceptSummary": "Typical 741: $A_{OL} \\\\sim 10^5$, $R_{in} \\\\sim 2\\\\,\\\\text{M}\\\\Omega$, $R_{out} \\\\sim 75\\\\,\\\\Omega$, SR $\\\\approx 0.5\\\\,\\\\text{V}/\\\\mu\\\\text{s}$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Fact",
+          "bodyLatex": "A 741 (bipolar inputs) has $R_{in} \\approx 2\\,\\text{M}\\Omega$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: \\text{2 M}\\Omega."
       }
     }
   }

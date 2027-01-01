@@ -6560,3 +6560,63 @@ q005–008/013–016/021–024/029–032/037–040 retired, never reused; new
 items q041+. Official parameter rows excluded from pools:
 comparator (6 V, +3 V), transimpedance (100 mA, 100 Ω, 1 kΩ decoy).
 Kickoff mail ID `1a2d202594386bfd`.
+
+## E07 build (2026-12-20)
+
+**Tier 1 (3, PYQ-backed):** `tx_comparator_angle` (jelet-2022-q097 text
+variant: sine peak + signed reference, degrees output high/low; √3-coefficient
+rows included) · `tx_transimpedance` (jelet-2024-q097 text variant: current
+source into the virtual-ground node, ground resistor as decoy) ·
+`tx_phase_config` (jelet-2025-q098 statement variant, reworded; four phase
+shifts as asks).
+
+**Tier 2 gap-fill (19):** `tx_summing_amp` · `tx_subtractor` ·
+`tx_integrator_dc` · `tx_differentiator` · `tx_buffer` ·
+`tx_saturation_clip` · `tx_slew_freq` · `tx_gain_bandwidth` ·
+`tx_cmrr_ratio` · `tx_input_resistance` · `tx_noninverting_vo` ·
+`tx_feedback_fraction` · `tx_schmitt_threshold` · `tx_comparator_sign` ·
+`tx_feedback_current` · `tx_ideal_specs` · `tx_virtual_short` ·
+`tx_config_elements` · `tx_741_specs`.
+
+**The 4 rule:** every template yields exactly 4 (27 × 4 = 108). Legacy
+first-four draws byte-identical (SHA-256 + seeds pinned in
+`test_e07_exactfour.py`; seeds inverting 9000/9100/9202/9303,
+non-inverting 10000/10100/10201/10302, virtual-ground
+11000/11100/11200/11301, cmrr 12000/12100/12200/12300, facts
+13000/13100/13200/13300). Legacy blocks are 8-wide, so offsets are pinned
+(0/8/16/24/32) and the first new template is pinned at offset 40 — new
+items start at q041, no hole; surplus slots q005–008/013–016/021–024/
+029–032/037–040 retired, never reused.
+
+**Originality guards:** official parameter rows excluded from pools
+(comparator (6 V, +3 V) jelet-2022-q097; transimpedance (100 mA, 100 Ω,
+1 kΩ) jelet-2024-q097 — test-guarded, incl. the co-occurrence check);
+official stem texts absent from shipped items (test-guarded).
+
+**Authoring notes:** table-driven `_E07Table` framework (P10/P11 pattern)
+with a signed-aware `_e07_options` (inverting outputs are negative; P11's
+positivity filter would wrongly prune them). `OPTION_HI = 360` on
+`tx_comparator_angle` keeps conduction-angle options inside one cycle.
+Slew-rate keys print as readable fractions over π (asked in kHz).
+Saturation-clip and comparator-sign keys are locally insensitive to their
+input/resistor params (clip/sign regimes) — the SPEC judges assert the
+regime, and the tamper test exempts those params (crossing-value tamper
+for comparator inputs). Decoy parameters (transimpedance ground resistor,
+buffer source resistance, input-resistance/feedback-current Rf) are
+deliberate and documented in the templates. Statement judges carry
+independent fact tables in `verify_bank.py`.
+
+**Gates:** verify_bank --all 42 files / 4,304 questions / 0 failures ·
+render_check 42 / 4,304 / 0 · verify_corpus 400/400 ·
+verify_solutions_sympy 400/400 (pre-existing 2025-Q39 corpus note, gate
+green) · check_tokens_and_links PASSED (632 files) · bump_version
+--check in sync · calibration regenerated (capacity 24,359 → 24,736;
+shipped total 4,304) + --check in sync · exact-four regression 15/15 ·
+P11 guard 19/19 · P10 guard 20/20 · full node suite excl. phase18
+269/269 EXIT 0 (phase17 harness totals updated 4,236 → 4,304) ·
+check_practice_matrix SKIPPED author-side (no puppeteer-core in sandbox;
+standing caveat).
+
+Status: build complete; **pending Step-8 independent review** (prompt
+issued in chat). Tracker stays NOT STARTED until APPROVE + Step 9
+(P10/P11 precedent).

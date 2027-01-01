@@ -1945,6 +1945,126 @@ def _p11_isothermal_work_judge(p):
     return sp.Integer(int(x + sp.Rational(1, 2))) if x >= 0 else -sp.Integer(int(-x + sp.Rational(1, 2)))
 
 
+def _e07_spec(need, compute, words=(), text=False, counts=None, raw=None, rawnames=(), optional=None, **params):
+    """_p09_spec wrapper: raw single-group regex overrides, string-kept raw
+    params (spec["raw"]), and optional defaults for params absent in some
+    stem variants (mirrors _p11_spec, plus rawnames)."""
+    spec = _p09_spec(need, compute, words=words, text=text, counts=counts, **params)
+    if raw:
+        spec["params"].update(raw)
+    if rawnames:
+        spec["raw"] = tuple(rawnames)
+    if optional:
+        spec["optional"] = optional
+    return spec
+
+
+def _e07_vrefp(s):
+    """Parse the printed comparator reference: a signed integer, or '<n>\\sqrt{3}'."""
+    t = s.strip()
+    m = re.fullmatch(r"(\d+)\\sqrt\{3\}", t)
+    if m:
+        return sp.Integer(int(m.group(1))) * sp.sqrt(3)
+    return sp.Rational(t)
+
+
+def _e07_comparator_angle_judge(p):
+    vref = p["vrefp"]   # numeric path: _latex_num parses signed ints and n*sqrt(3)
+    high = 180 - 2 * sp.deg(sp.asin(vref / p["vm"]))
+    return sp.simplify(360 - high) if p["lo"] else sp.simplify(high)
+
+
+def _e07_saturation_judge(p):
+    if p["cfg0"]:
+        ideal = (1 + p["rf"] / p["r1"]) * p["vin"]
+    else:
+        ideal = -(p["rf"] / p["r1"]) * p["vin"]
+    if abs(ideal) <= p["vsat"]:
+        raise AssertionError(f"E07 saturation-clip: ideal {ideal} inside the rails {p['vsat']}")
+    return p["vsat"] if ideal > 0 else -p["vsat"]
+
+
+def _e07_gain_bandwidth_judge(p):
+    ftk = p["ft"] * 1000
+    if p["kbw"] and p["kgain"]:
+        raise AssertionError("E07 gain-bandwidth: both ask flags set")
+    if p["kbw"]:
+        return ftk / p["gain"]
+    return ftk / p["bw"]
+
+
+_E07_PHASE_GOLDS = {
+    'Which op-amp configuration gives an output exactly in phase with the input (a $0^\\circ$ phase shift)?': '\\text{non-inverting amplifier}',
+    'Which op-amp configuration gives an output exactly inverted relative to the input (a $180^\\circ$ phase shift)?': '\\text{inverting amplifier}',
+    'Which op-amp configuration gives an output that leads the input by $90^\\circ$?': '\\text{integrator}',
+    'Which op-amp configuration gives an output that lags the input by $90^\\circ$?': '\\text{differentiator}',
+}
+
+
+def _e07_phase_judge(p, opts=None):
+    if p["ask"] not in _E07_PHASE_GOLDS:
+        raise AssertionError(f"E07 phase-config stem {p['ask']!r}")
+    return _E07_PHASE_GOLDS[p["ask"]]
+
+
+_E07_IDEAL_GOLDS = {
+    'Which set correctly lists the idealized properties of an op-amp?': '\\text{infinite open-loop gain, infinite input resistance, zero output resistance}',
+    'Which of the following is NOT a property of an ideal op-amp?': '\\text{an output resistance of } 75\\,\\Omega',
+    'The CMRR of an ideal op-amp is': '\\infty',
+    'An ideal op-amp draws input current': '\\text{exactly zero}',
+}
+
+
+def _e07_ideal_judge(p, opts=None):
+    if p["ask"] not in _E07_IDEAL_GOLDS:
+        raise AssertionError(f"E07 ideal-specs stem {p['ask']!r}")
+    return _E07_IDEAL_GOLDS[p["ask"]]
+
+
+_E07_VIRTUAL_GOLDS = {
+    'For an op-amp with very large (but finite) open-loop gain, the virtual-short relation $v_- \\\\approx v_+$ holds when': '\\text{negative feedback is applied and the output is not saturated}',
+    'Which condition destroys the virtual-short approximation?': '\\text{positive feedback driving the output into saturation}',
+    'In an inverting amplifier with the $+$ input grounded, the inverting-node voltage is approximately': '\\text{0 V (a virtual ground)}',
+    'The virtual-short condition $v_- = v_+$ rests on the ideal assumption that the op-amp inputs draw': '\\text{no current}',
+}
+
+
+def _e07_virtual_judge(p, opts=None):
+    if p["ask"] not in _E07_VIRTUAL_GOLDS:
+        raise AssertionError(f"E07 virtual-short stem {p['ask']!r}")
+    return _E07_VIRTUAL_GOLDS[p["ask"]]
+
+
+_E07_CONFIG_GOLDS = {
+    'Replacing the feedback resistor $R_f$ by a capacitor in an inverting amplifier produces': '\\text{an integrator}',
+    'Replacing the input resistor $R_1$ by a capacitor in an inverting amplifier produces': '\\text{a differentiator}',
+    'An op-amp with $R_f = 0$ (output tied straight back to the inverting input) works as': '\\text{a voltage follower (buffer)}',
+    'An op-amp used with no feedback network at all works as': '\\text{a comparator}',
+    'A square-wave input is applied to an op-amp integrator. The output waveform is': '\\text{a triangular wave}',
+    'A square-wave input is applied to an op-amp differentiator. The output waveform consists of': '\\text{narrow spikes at each edge}',
+}
+
+
+def _e07_config_judge(p, opts=None):
+    if p["ask"] not in _E07_CONFIG_GOLDS:
+        raise AssertionError(f"E07 config-elements stem {p['ask']!r}")
+    return _E07_CONFIG_GOLDS[p["ask"]]
+
+
+_E07_741_GOLDS = {
+    'The slew rate of a typical 741 op-amp is about': '\\text{0.5 V}/\\mu\\text{s}',
+    'The open-loop differential gain of a typical 741 op-amp is about': '2 \\times 10^5',
+    'The input resistance of a typical 741 op-amp is about': '\\text{2 M}\\Omega',
+    'The output resistance of a typical 741 op-amp is about': '\\text{75 }\\Omega',
+}
+
+
+def _e07_741_judge(p, opts=None):
+    if p["ask"] not in _E07_741_GOLDS:
+        raise AssertionError(f"E07 741-specs stem {p['ask']!r}")
+    return _E07_741_GOLDS[p["ask"]]
+
+
 def _p11_refrigerator_judge(p):
     if p["mode1"]:
         thk, tck = p["th"], p["tc"]
@@ -7426,6 +7546,89 @@ SPECS = {
         ("In an isothermal expansion, an ideal gas",),
         lambda p: p["qa"] + p["qw"], optional={"qa": 0, "qw": 0},
         qa=r"absorbs $#\,\text{J}$ of heat", qw=r"does $#\,\text{J}$ of work"),
+    # E07 Phase-20 tx templates
+    "tx_comparator_angle": _e07_spec(
+        ("open-loop comparator",), _e07_comparator_angle_judge,
+        counts={"lo": r"output is low"},
+        raw={"vrefp": r"reference \$v_- = ([^$]+)\$"},
+        vm=r"$v_+ = #\sin\theta$"),
+    "tx_transimpedance": _e07_spec(
+        ("inverting node", "feedback resistor"),
+        lambda p: -p["cur"] * p["rf"] / 1000,
+        cur=r"pushes $#\,\text{mA}$", rg=r"A $#\,\Omega$ resistor connects",
+        rf=r"$#\,\Omega$ feedback resistor connects"),
+    "tx_phase_config": _e07_spec((), _e07_phase_judge, words=("ask",), text=True, ask=r"&"),
+    "tx_summing_amp": _e07_spec(
+        ("summing amplifier",),
+        lambda p: -p["rf"] * (p["v1"] / p["r1"] + p["v2"] / p["r2"]),
+        v1=r"$v_1 = #$", v2=r"$v_2 = #$", r1=r"$R_1 = #\,\text{k}\Omega$",
+        r2=r"$R_2 = #\,\text{k}\Omega$", rf=r"$R_f = #\,\text{k}\Omega$"),
+    "tx_subtractor": _e07_spec(
+        ("subtractor amplifier",),
+        lambda p: p["k"] * (p["v2"] - p["v1"]),
+        k=r"differential gain of $#$", v1=r"$v_1 = #$", v2=r"$v_2 = #$"),
+    "tx_integrator_dc": _e07_spec(
+        ("integrator has", "DC input"),
+        lambda p: -p["vin"] * p["t"] / (p["r"] * p["c"] / 1000),
+        vin=r"$v_{in} = #$", r=r"$R = #\,\text{k}\Omega$",
+        c=r"$C = #\,\mu\text{F}$", t=r"after $#$ s"),
+    "tx_differentiator": _e07_spec(
+        ("differentiator has",),
+        lambda p: -(p["r"] * p["c"] / 1000) * p["slope"],
+        r=r"$R = #\,\text{k}\Omega$", c=r"$C = #\,\mu\text{F}$",
+        slope=r"increasing at $#$ V/s"),
+    "tx_buffer": _e07_spec(
+        ("voltage follower (buffer)",), lambda p: p["vin"],
+        vin=r"A source of $#$ V"),
+    "tx_saturation_clip": _e07_spec(
+        ("rails",), _e07_saturation_judge,
+        counts={"cfg0": r"non-inverting amplifier"},
+        raw={"vin": r"v_\{in\} = (-?[\d.]+)"},
+        r1=r"$R_1 = #\,\text{k}\Omega$", rf=r"$R_f = #\,\text{k}\Omega$",
+        vsat=r"$\pm#$"),
+    "tx_slew_freq": _e07_spec(
+        ("slew rate",), lambda p: p["sr"] * 1000 / (2 * sp.pi * p["vm"]),
+        sr=r"slew rate $#\,\text{V}/\mu\text{s}$", vm=r"peak voltage $#$ V"),
+    "tx_gain_bandwidth": _e07_spec(
+        ("unity-gain bandwidth",), _e07_gain_bandwidth_judge,
+        counts={"kbw": r"closed-loop bandwidth is", "kgain": r"closed-loop gain is"},
+        optional={"gain": 0, "bw": 0},
+        ft=r"unity-gain bandwidth $#$ MHz", gain=r"closed-loop gain of $#$",
+        bw=r"closed-loop bandwidth of $#$ kHz"),
+    "tx_cmrr_ratio": _e07_spec(
+        ("common-mode gain",), lambda p: (10 ** p["p"]) / p["ac"],
+        p=r"$A_d = 10^{#}$", ac=r"$A_{cm} = #$"),
+    "tx_input_resistance": _e07_spec(
+        ("inverting amplifier has input resistor",), lambda p: p["r1"],
+        r1=r"$R_1 = #\,\text{k}\Omega$", rf=r"$R_f = #\,\text{k}\Omega$"),
+    "tx_noninverting_vo": _e07_spec(
+        ("non-inverting amplifier has",),
+        lambda p: (1 + p["rf"] / p["r1"]) * p["vin"],
+        vin=r"$v_{in} = #$", r1=r"$R_1 = #\,\text{k}\Omega$",
+        rf=r"$R_f = #\,\text{k}\Omega$"),
+    "tx_feedback_fraction": _e07_spec(
+        ("feedback network of a non-inverting amplifier",),
+        lambda p: p["r1"] / (p["r1"] + p["rf"]),
+        rf=r"$R_f = #\,\text{k}\Omega$ from the output",
+        r1=r"$R_1 = #\,\text{k}\Omega$ from that node"),
+    "tx_schmitt_threshold": _e07_spec(
+        ("Schmitt trigger",),
+        lambda p: p["vsat"] * p["r1"] / (p["r1"] + p["rf"]),
+        vsat=r"saturates at $\pm#$ V",
+        r1=r"$R_1 = #\,\text{k}\Omega$ from the non-inverting input to ground",
+        rf=r"$R_f = #\,\text{k}\Omega$ from the output"),
+    "tx_comparator_sign": _e07_spec(
+        ("open-loop comparator",),
+        lambda p: p["vsat"] if p["vp"] > p["vm"] else -p["vsat"],
+        vp=r"$v_+ = #$", vm=r"$v_- = #$", vsat=r"$\pm#$"),
+    "tx_feedback_current": _e07_spec(
+        ("inverting amplifier with",), lambda p: p["vin"] / p["r1"],
+        vin=r"$v_{in} = #$", r1=r"$R_1 = #\,\text{k}\Omega$",
+        rf=r"$R_f = #\,\text{k}\Omega$"),
+    "tx_ideal_specs": _e07_spec((), _e07_ideal_judge, words=("ask",), text=True, ask=r"&"),
+    "tx_virtual_short": _e07_spec((), _e07_virtual_judge, words=("ask",), text=True, ask=r"&"),
+    "tx_config_elements": _e07_spec((), _e07_config_judge, words=("ask",), text=True, ask=r"&"),
+    "tx_741_specs": _e07_spec((), _e07_741_judge, words=("ask",), text=True, ask=r"&"),
     # P11
     "thermo_heat": {
         "params": {"m": r"\$m=(\d+)", "c": r"\$c=(\d+)", "dT": r"\\Delta T=(\d+)"},

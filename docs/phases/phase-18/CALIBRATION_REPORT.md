@@ -76,14 +76,14 @@ matrix before-pool + unlimited bank. No `—` placeholders: every unit has a ful
 | E04 | FEEE | DC Sources & Circuits | 11 | 2 | 26 | 0 | 120 | 159 | 40 | 199 |
 | E05 | FEEE | AC Sources & Circuits | 7 | 2 | 11 | 0 | 109 | 129 | 40 | 169 |
 | E06 | FEEE | Basic Semiconductor Devices | 5 | 1 | 1 | 0 | 34 | 41 | 40 | 81 |
-| E07 | FEEE | Analog Circuits (OP-AMP) | 3 | 1 | 0 | 0 | 0 | 4 | 40 | 44 |
+| E07 | FEEE | Analog Circuits (OP-AMP) | 3 | 1 | 0 | 0 | 0 | 4 | 108 | 112 |
 | E08 | FEEE | Digital Electronics | 4 | 0 | 81 | 0 | 3 | 88 | 44 | 132 |
-| **TOTAL** | **ALL** | **42 units** | **400** | **100** | **800** | **1119** | **6937** | **9356** | **4236** | **13592** |
+| **TOTAL** | **ALL** | **42 units** | **400** | **100** | **800** | **1119** | **6937** | **9356** | **4304** | **13660** |
 
 ### Two consistent totals
 
-- **In-Repo Verified Pool:** 400 → 4,636 (repo official PYQs + unlimited bank)
-- **Full Combined Pool:** 9,356 → 13,592 (9,356 matrix + unlimited bank)
+- **In-Repo Verified Pool:** 400 → 4,704 (repo official PYQs + unlimited bank)
+- **Full Combined Pool:** 9,356 → 13,660 (9,356 matrix + unlimited bank)
 
 **Repo cross-check:** ✅ all 42 units' matrix Repo column matches
 `_data/units/*.json` `pyqIds` (400/400 resolve to real paper questions).
@@ -97,7 +97,7 @@ matrix before-pool + unlimited bank. No `—` placeholders: every unit has a ful
 | P12 | 30 | +40 | 70 | Yes | ✅ Yes |
 | C06 | 29 | +40 | 69 | Yes | ✅ Yes |
 | E03 | 18 | +40 | 58 | Yes | ✅ Yes |
-| E07 | 4 | +40 | 44 | Yes | ✅ Yes |
+| E07 | 4 | +108 | 112 | Yes | ✅ Yes |
 
 Every previously scarce unit now clears the **≥40 verified-Qs** target. No unit
 remains under target; no remediation plan is required for the ≥40 floor.
@@ -149,9 +149,9 @@ Difficulty = `easy` / `medium` / `hard`. Category = `1` (single-correct, +12/-3)
 | E04 | 10 | 30 | 0 | 40 | 0 | 40 |
 | E05 | 10 | 20 | 10 | 40 | 0 | 40 |
 | E06 | 10 | 20 | 10 | 40 | 0 | 40 |
-| E07 | 16 | 16 | 8 | 32 | 8 | 40 |
+| E07 | 44 | 52 | 12 | 104 | 4 | 108 |
 | E08 | 26 | 18 | 0 | 20 | 24 | 44 |
-| **Total** | **1158** | **2214** | **864** | **4204** | **32** | **4236** |
+| **Total** | **1186** | **2250** | **868** | **4276** | **28** | **4304** |
 
 **Category-II coverage (candidly):** only **2/42** units ship any Cat-II item;
 **40/42** units have **zero** Cat-II items. For those units, the twist
@@ -181,7 +181,7 @@ bounds on draws — they are not evidence of achieved or reachable variety.**
 | C04 | 40 | C05 | 40 | C06 | 40 |
 | C07 | 40 | C08 | 40 | E01 | 40 |
 | E02 | 40 | E03 | 40 | E04 | 40 |
-| E05 | 40 | E06 | 40 | E07 | 40 |
+| E05 | 40 | E06 | 40 | E07 | 108 |
 | E08 | 44 | M01 | 148 | M02 | 164 |
 | M03 | 168 | M04 | 184 | M05 | 112 |
 | M06 | 224 | M07 | 160 | M08 | 88 |
@@ -192,7 +192,7 @@ bounds on draws — they are not evidence of achieved or reachable variety.**
 | P10 | 112 | P11 | 112 | P12 | 40 |
 | P13 | 40 | P14 | 40 | P15 | 40 |
 
-**Shipped total: 4,236 verified questions** across 42 units (40 per unit, 44 for E08).
+**Shipped total: 4,304 verified questions** across 42 units (40 per unit, 44 for E08).
 
 ### 4b. Sampled generator item count (distinct items found in a seed sample)
 
@@ -246,9 +246,9 @@ produce, not a proven upper or lower bound on its true parameter space.
 | E04 | 40 | 52 | ✅ |
 | E05 | 40 | 60 | ✅ |
 | E06 | 40 | 50 | ✅ |
-| E07 | 40 | 127 | ✅ |
+| E07 | 108 | 504 | ✅ |
 | E08 | 44 | 44 | ✅ |
-| **Total** | **4,236** | **24,359** | |
+| **Total** | **4,304** | **24,736** | |
 
 **Limitations:** the sample covers only seeds 0–49 per generator class. The
 true number of producible distinct items is **at least** this sample and
@@ -333,7 +333,7 @@ for reachable draws.
 | E04 | 40 | 847,660,528 | 137,846,528,820 | 847,660,528 | 0 (B>N) | 3,075,990,524,006,400 | 335,367,096,786,357,081,410,764,800,000 | 224,844,379,201,911,853,600,532,206,127,677,440,000,000 |
 | E05 | 40 | 847,660,528 | 137,846,528,820 | 847,660,528 | 0 (B>N) | 3,075,990,524,006,400 | 335,367,096,786,357,081,410,764,800,000 | 224,844,379,201,911,853,600,532,206,127,677,440,000,000 |
 | E06 | 40 | 847,660,528 | 137,846,528,820 | 847,660,528 | 0 (B>N) | 3,075,990,524,006,400 | 335,367,096,786,357,081,410,764,800,000 | 224,844,379,201,911,853,600,532,206,127,677,440,000,000 |
-| E07 | 40 | 847,660,528 | 137,846,528,820 | 847,660,528 | 0 (B>N) | 3,075,990,524,006,400 | 335,367,096,786,357,081,410,764,800,000 | 224,844,379,201,911,853,600,532,206,127,677,440,000,000 |
+| E07 | 108 | 38,722,819,230,810 | 2,935,422,176,870,551,905,810 | 440,988,985,822,461,767,289,318,384 | 18,529,000,879,706,807,531,602,016,459,016 | 140,517,366,424,763,328,000 | 7,141,594,508,954,609,861,035,790,155,122,278,400,000 | 116,973,589,635,085,761,433,781,635,721,953,343,401,790,173,159,096,320,000,000 |
 | E08 | 44 | 2,481,256,778 | 1,761,039,350,070 | 114,955,808,528 | 0 (B>N) | 9,003,984,596,006,400 | 4,284,436,171,263,387,931,356,364,800,000 | 30,492,356,964,074,661,376,749,098,415,622,717,440,000,000 |
 
 **Interpretation — what the shipped client actually offers:** the client samples
@@ -397,7 +397,7 @@ can return the same 40 questions in different orders.
 | E04 | 159 | 40 | 199 | ✅ |
 | E05 | 129 | 40 | 169 | ✅ |
 | E06 | 41 | 40 | 81 | ✅ |
-| E07 | 4 | 40 | 44 | ✅ |
+| E07 | 4 | 108 | 112 | ✅ |
 | E08 | 88 | 44 | 132 | ✅ |
 
 **Result:** ✅ **All 42 units meet the ≥40 verified-Qs target.** No unit is under
