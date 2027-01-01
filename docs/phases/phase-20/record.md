@@ -6559,3 +6559,4 @@ seed pins in `test_e07_exactfour.py`); surplus legacy slots
 q005–008/013–016/021–024/029–032/037–040 retired, never reused; new
 items q041+. Official parameter rows excluded from pools:
 comparator (6 V, +3 V), transimpedance (100 mA, 100 Ω, 1 kΩ decoy).
+Kickoff mail ID `1a2d202594386bfd`.
