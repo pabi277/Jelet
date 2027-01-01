@@ -6266,3 +6266,5 @@ Tracker P10 row marked DONE (exact-four): 28 templates × 4 = 112 questions
 Step-8 CHANGES REQUIRED at `dca745e` → remediation `56a77de` → delta-1
 CHANGES REQUIRED at `628bebc` → delta-2 remediation `62d1683` → second
 delta **APPROVE** at `3a366de`.
+Closure commit `241391e`; closure mail `1a2d04528b3709f1` (reply in review
+thread `1a2ccba77b08745b`).
