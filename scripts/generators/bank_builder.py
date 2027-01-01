@@ -427,6 +427,14 @@ PER_TEMPLATE_TPL = {
     "tx_thermal_resistance": 4, "tx_parallel_current": 4, "tx_series_keq": 4, "tx_newton_absolute": 4,
     "tx_newton_rate": 4, "tx_stefan_inverse": 4, "tx_stefan_celsius": 4, "tx_kirchhoff_concept": 4,
     "tx_graph_shape": 4, "tx_conduction_scaling": 4, "tx_statement_pair": 4, "tx_assertion_reason": 4,
+    # Phase-20 P11 · Thermodynamics — exactly four questions per template
+    "thermo_heat": 4, "thermo_internal": 4, "thermo_work_isobaric": 4, "thermo_mayer": 4,
+    "tx_first_law_path": 4, "tx_isobaric_work_fraction": 4, "tx_mixture_gamma": 4, "tx_vrms_scaling": 4,
+    "tx_adiabatic_gamma": 4, "tx_first_law_statement": 4, "tx_adiabat_steepness": 4, "tx_mixing_temperature": 4,
+    "tx_heating_curve": 4, "tx_phase_mixing": 4, "tx_first_law_numeric": 4, "tx_gamma_from_f": 4,
+    "tx_isothermal_work": 4, "tx_isochoric_heat": 4, "tx_adiabatic_work": 4, "tx_carnot_efficiency": 4,
+    "tx_carnot_work": 4, "tx_refrigerator_cop": 4, "tx_cyclic_area": 4, "tx_second_law": 4,
+    "tx_free_expansion": 4, "tx_adiabatic_temperature": 4, "tx_bulk_modulus": 4, "tx_isothermal_split": 4,
 }
 SEED_BASE = 9000
 SEED_STRIDE_TEMPLATE = 1000   # separate seed windows per template
@@ -435,7 +443,7 @@ MAX_RETRIES = 60
 
 # Units normalized to the owner's exact-four amendment: every type in these units
 # must emit exactly 4 questions and pool exhaustion below four is a hard failure.
-EXACT_FOUR_UNITS = {"M01", "M02", "M03", "M04", "M05", "M06", "M07", "M08", "M09", "M10", "M11", "P01", "P02", "P03", "P04", "P05", "P06", "P07", "P08", "P09", "P10"}
+EXACT_FOUR_UNITS = {"M01", "M02", "M03", "M04", "M05", "M06", "M07", "M08", "M09", "M10", "M11", "P01", "P02", "P03", "P04", "P05", "P06", "P07", "P08", "P09", "P10", "P11"}
 # Legacy types whose original 10-draw ID blocks are preserved when their unit is
 # normalized: only the first four draws keep their shipped IDs; the six surplus
 # slots per block become holes that are NEVER reassigned to different questions
@@ -475,6 +483,7 @@ LEGACY_ID_SLOTS = {
     "P08": {"flu_upthrust", "flu_pressure", "flu_hydraulic", "flu_bernoulli_speed"},
     "P09": {"linear_expansion", "area_expansion", "volume_expansion", "pendulum_error"},
     "P10": {"stefan_boltzmann", "newton_cooling", "conduction_rate", "compound_bar"},
+    "P11": {"thermo_heat", "thermo_internal", "thermo_work_isobaric", "thermo_mayer"},
 }
 LEGACY_SLOT_WIDTH = 10
 # Templates in M04 whose original (ci, id_offset) slots from 7982ecf are pinned

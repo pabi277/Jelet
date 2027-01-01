@@ -6326,3 +6326,79 @@ questions** (legacy first-four retained byte-identical at original IDs;
 new items q041–q136). Unlimited total 4,164 → **4,236**; phase17 harness
 totals + calibration capacity change accordingly (fresh gates required).
 Preflight committed `a805e3e`; kickoff mail `1a2d04a0ea5103e5`.
+
+## Phase 20 P11 build (2027-01-01) — 24 new templates, bank 40 → 112
+
+**Inventory outcome:** 10 Tier-1 (JELET PYQ-backed, in-repo verified) +
+14 Tier-2 canonical gap-fill = **24 new templates**; 28 templates × 4 =
+**112 questions** (16 retained legacy + 96 new). Unlimited total
+4,164 → **4,236**; calibration capacity 23,949 → **24,360**.
+
+**Tier-1 JELET-backed (10):** `tx_first_law_path` (jelet-2025-q057, ΔU
+state function across two paths) · `tx_isobaric_work_fraction`
+(jelet-2022-q055 figure → text variant, γ printed) ·
+`tx_mixture_gamma` (jelet-2022-q066) · `tx_vrms_scaling`
+(jelet-2023-q047) · `tx_adiabatic_gamma` (jelet-2023-q048 figure → text
+variant, TV^(γ−1) = const) · `tx_first_law_statement` (jelet-2024-q053
+family) · `tx_adiabat_steepness` (jelet-2024-q070 figure → text
+variant) · `tx_mixing_temperature` (jelet-2025-q061) ·
+`tx_heating_curve` (jelet-2025-q062 figure → text variant) ·
+`tx_phase_mixing` (jelet-2025-q069 single-correct variant).
+
+**Tier-2 gap-fill (14):** `tx_first_law_numeric` (ΔU = Q − W) ·
+`tx_gamma_from_f` (γ = 1 + 2/f) · `tx_isothermal_work` (W = nRT ln(V₂/V₁),
+ln supplied in stem) · `tx_isochoric_heat` (ΔQ = nCᵥΔT) ·
+`tx_adiabatic_work` · `tx_carnot_efficiency` · `tx_carnot_work` ·
+`tx_refrigerator_cop` · `tx_cyclic_area` · `tx_second_law` ·
+`tx_free_expansion` · `tx_adiabatic_temperature` · `tx_bulk_modulus` ·
+`tx_isothermal_split`.
+
+**Excluded (Tier 3):** figure-only forms of jelet-2023-q048 /
+jelet-2024-q070 / jelet-2025-q062 (computable text variants authored);
+jelet-2022-q062 + jelet-2025-q058 (figure/graph options); van 't Hoff
+(C05 scope); entropy computations (outside tagged P11 scope) — as
+recorded at Step 0.
+
+**The 4 rule:** every template yields exactly 4 (28 × 4, no shortfall).
+Legacy first-four draws byte-identical (SHA-256 pinned in
+`test_p11_exactfour.py`; seeds heat 34000/34100/34202/34300, internal
+35000/35101/35200/35300, work_isobaric 36000/36101/36200/36300, mayer
+37000/37100/37200/37300); surplus legacy slots q005–010/015–020/025–030/
+035–040 retired, never reused.
+
+**Originality/study-pack guards:** official JELET parameter rows
+excluded from pools (first-law-path (200, 80, 144) jelet-2025-q057;
+mixing (10, 15, 20, 13, 16) jelet-2025-q061; phase-mixing (5, 10)
+jelet-2025-q069; mixture (1, 1) jelet-2022-q066 — replaced by (2, 2),
+same γ = 3/2); official stem texts absent from shipped items. One
+documented exception: the monoatomic ΔW row of
+`tx_isobaric_work_fraction` keeps the canonical γ = 5/3 case that
+jelet-2022-q055 poses through a figure; our stem prints γ numerically
+and reproduces no stem or option text.
+
+**Authoring notes:** table-driven `_P11Table` framework (P10 pattern);
+stems print rationals as `\dfrac{a}{b}`, which `_latex_num` cannot
+parse — the SPECs capture them as strings and parse in the judges
+(`_p11_frac`); options stay exact rationals (`_p11_clean` stops
+`sp.nsimplify` rewriting a rational into an unreadable radical product,
+caught during authoring on `tx_isothermal_work`). Mode selection is
+cross-checked judge-side: `tx_first_law_numeric` kind flags,
+`tx_vrms_scaling` five change-phrase flags (exactly one must hold),
+`tx_gamma_from_f` f-digit-or-shape token, `tx_isothermal_work` both ln
+prints (volume factor, `\ln` argument, printed value must agree).
+Statement/concept judges carry independent fact tables in
+`verify_bank.py`.
+
+**Gates:** verify_bank --all 42 files / 4,236 questions / 0 failures ·
+render_check 42 / 4,236 / 0 · verify_corpus 400/400 ·
+verify_solutions_sympy 400/400 (pre-existing 2025-Q39 corpus note, gate
+green) · check_tokens_and_links 0 findings (630 files) · bump_version
+--check in sync · calibration regenerated (capacity 24,360) + phase18
+--check sync · exact-four regression 19/19 · P10 regression guard 20/20
+· full node suite 271/271 EXIT 0 (incl. phase17 harness at 4,236) ·
+check_practice_matrix SKIPPED author-side (no puppeteer-core in
+sandbox; standing caveat).
+
+Status: build complete (this commit); **pending Step-8 independent
+review** (prompt issued in chat). Tracker stays NOT STARTED until
+APPROVE + Step 9 (P10 precedent).

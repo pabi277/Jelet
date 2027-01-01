@@ -1858,6 +1858,169 @@ def _p10_kirchhoff_judge(p, opts):
     return _P10_KIRCHHOFF_GOLDS[p["ask"]]
 
 
+# ── Phase 20 P11 — Thermodynamics SPEC helpers/judges ────────────────────────
+# Stems print rationals as \dfrac{a}{b}; _latex_num cannot parse \dfrac, so
+# fraction-bearing params are captured as strings and parsed by _p11_frac.
+
+def _p11_frac(s):
+    """Parse a stem-printed rational: \\dfrac{a}{b} or a plain integer."""
+    t = s.strip()
+    m = re.fullmatch(r"\\dfrac\{(\d+)\}\{(\d+)\}", t)
+    if m:
+        return sp.Rational(int(m.group(1)), int(m.group(2)))
+    m = re.fullmatch(r"(\d+)", t)
+    if m:
+        return sp.Integer(int(m.group(1)))
+    raise AssertionError(f"P11: unparseable printed rational {s!r}")
+
+
+def _p11_spec(need, compute, words=(), text=False, counts=None, raw=None, optional=None, **params):
+    """_p09_spec wrapper: raw single-group regex overrides plus optional
+    numeric defaults for params absent in some stem variants."""
+    spec = _p09_spec(need, compute, words=words, text=text, counts=counts, **params)
+    if raw:
+        spec["params"].update(raw)
+    if optional:
+        spec["optional"] = optional
+    return spec
+
+
+def _p11_isobaric_judge(p):
+    g = _p11_frac(p["gamma"])
+    return 1 / g if p["code"] else 1 - 1 / g
+
+
+def _p11_adiabatic_gamma_judge(p):
+    vf = _p11_frac(p["vf"])          # V2/V1 as printed in the stem
+    return 1 + sp.log(p["t2"] / p["t1"]) / sp.log(1 / vf)
+
+
+def _p11_adiabatic_temperature_judge(p):
+    g = _p11_frac(p["gamma"])
+    vf = _p11_frac(p["vf"])          # V2/V1 as printed in the stem
+    return p["t1"] * (1 / vf) ** (g - 1)
+
+
+_P11_VRMS_FACTORS = {"press": sp.Integer(1), "m4": sp.Integer(2), "m9": sp.Integer(3),
+                     "r4": sp.Rational(1, 2), "r9": sp.Rational(1, 3)}
+
+
+def _p11_vrms_judge(p):
+    flags = [k for k in ("press", "m4", "m9", "r4", "r9") if p[k]]
+    if len(flags) != 1:
+        raise AssertionError(f"P11 vrms-scaling flags {flags}")
+    return p["v"] * _P11_VRMS_FACTORS[flags[0]]
+
+
+def _p11_gamma_from_f_judge(p):
+    s = p["fshape"]
+    fmap = {"monoatomic": 3, "rigid diatomic": 5, "polyatomic": 6}
+    if s.isdigit():
+        f = int(s)
+    elif s in fmap:
+        f = fmap[s]
+    else:
+        raise AssertionError(f"P11 gamma-from-f token {s!r}")
+    return 1 + sp.Rational(2, f)
+
+
+def _p11_first_law_numeric_judge(p):
+    if p["k2"]:
+        if not p["k1"]:
+            raise AssertionError("P11 first-law-numeric kind flag mismatch (k2 without du)")
+        return p["du"] + p["w"]
+    if p["k1"]:
+        return p["q"] - p["du"]
+    return p["q"] - p["w"]
+
+
+def _p11_isothermal_work_judge(p):
+    # The volume factor, the argument of the printed ln, and its printed
+    # value must agree (2 <-> ln 2 = 0.693, 3 <-> ln 3 = 1.099); trebling any
+    # one print alone is rejected.
+    if p["lnarg"] != p["lnv"] or (p["lnv"], p["lnval"]) not in ((2, sp.Rational(693, 1000)), (3, sp.Rational(1099, 1000))):
+        raise AssertionError(f"P11 isothermal-work ln prints {p['lnv']}, {p['lnarg']}, {p['lnval']}")
+    return p["n"] * sp.Rational(8314, 1000) * p["T"] * p["lnval"]
+
+
+def _p11_refrigerator_judge(p):
+    if p["mode1"]:
+        thk, tck = p["th"], p["tc"]
+    else:
+        thk, tck = p["th"] + 273, p["tc"] + 273
+    return tck / (thk - tck)
+
+
+_P11_FIRST_LAW_GOLDS = {
+    "Which quantity does the first law of thermodynamics state is conserved in every process?": r"\text{energy}",
+    "The Zeroth law of thermodynamics introduces and defines": r"\text{temperature, through thermal equilibrium}",
+    "In the physics sign convention ΔQ = ΔU + W, the term W denotes": r"\text{the work done by the system}",
+    "For an ideal gas, internal energy U depends on": r"\text{temperature only}",
+}
+
+
+def _p11_first_law_statement_judge(p, opts):
+    if p["ask"] not in _P11_FIRST_LAW_GOLDS:
+        raise AssertionError(f"P11 first-law-statement stem {p['ask']!r}")
+    return _P11_FIRST_LAW_GOLDS[p["ask"]]
+
+
+_P11_ADIABAT_GOLDS = {
+    "On a P–V diagram, adiabats for helium and for nitrogen pass through a common point. The steeper adiabat is the one for": r"\text{helium}",
+    "On a P–V diagram, adiabats for argon and for oxygen pass through a common point. The steeper adiabat is the one for": r"\text{argon}",
+    "On a P–V diagram, adiabats for neon and for carbon dioxide pass through a common point. The shallower adiabat is the one for": r"\text{carbon dioxide}",
+    "On a P–V diagram, adiabats for hydrogen and for helium pass through a common point. The shallower adiabat is the one for": r"\text{hydrogen}",
+}
+
+
+def _p11_adiabat_judge(p, opts):
+    if p["ask"] not in _P11_ADIABAT_GOLDS:
+        raise AssertionError(f"P11 adiabat-steepness stem {p['ask']!r}")
+    return _P11_ADIABAT_GOLDS[p["ask"]]
+
+
+_P11_HEATING_GOLDS = {
+    "On a temperature versus heat-supplied graph for a substance heated at a steady rate, a horizontal segment represents": r"\text{a change of state at constant temperature}",
+    "On a temperature versus heat-supplied graph, the slope of a sloping segment in a single phase is governed by": r"\text{the reciprocal of the heat capacity}",
+    "On a temperature versus heat-supplied graph, a steeper sloping segment (same mass) indicates": r"\text{a smaller heat capacity}",
+    "On a temperature versus heat-supplied graph, a flat segment after a sloping liquid segment represents": r"\text{boiling at constant temperature}",
+}
+
+
+def _p11_heating_curve_judge(p, opts):
+    if p["ask"] not in _P11_HEATING_GOLDS:
+        raise AssertionError(f"P11 heating-curve stem {p['ask']!r}")
+    return _P11_HEATING_GOLDS[p["ask"]]
+
+
+_P11_SECOND_LAW_GOLDS = {
+    "Which of the following is the Kelvin–Planck statement of the second law?": r"\text{no cyclic engine can convert heat entirely into work}",
+    "Which of the following is the Clausius statement of the second law?": r"\text{heat never flows from cold to hot by itself}",
+    "A proposed engine absorbs heat from a single reservoir and converts it entirely into work in a cycle. This device is impossible because it violates": r"\text{the Kelvin–Planck statement}",
+    "A proposed device transfers heat from a cold body to a hot body with no work input and no other change. This device is impossible because it violates": r"\text{the Clausius statement}",
+}
+
+
+def _p11_second_law_judge(p, opts):
+    if p["ask"] not in _P11_SECOND_LAW_GOLDS:
+        raise AssertionError(f"P11 second-law stem {p['ask']!r}")
+    return _P11_SECOND_LAW_GOLDS[p["ask"]]
+
+
+_P11_FREE_EXPANSION_GOLDS = {
+    "An ideal gas expands freely into an evacuated chamber (no external pressure). Its temperature": r"\text{remains unchanged}",
+    "In the free expansion of an ideal gas into vacuum, the change in internal energy ΔU is": r"\text{zero}",
+    "For the free expansion of an ideal gas, the relation PV^γ = const": r"\text{does not apply, as the process is irreversible}",
+    "In a free expansion, the heat absorbed Q and the work done by the gas W are": r"\text{Q = 0 and W = 0}",
+}
+
+
+def _p11_free_expansion_judge(p, opts):
+    if p["ask"] not in _P11_FREE_EXPANSION_GOLDS:
+        raise AssertionError(f"P11 free-expansion stem {p['ask']!r}")
+    return _P11_FREE_EXPANSION_GOLDS[p["ask"]]
+
+
 _P10_SHAPES = {
     "origin": r"\text{a straight line through the origin}",
     "offset": r"\text{a straight line that does not pass through the origin}",
@@ -7157,6 +7320,110 @@ SPECS = {
     "tx_assertion_reason": _p10_spec(
         ("Choose the correct option.",), _p10_reason_judge, words=("A", "R"), text=True,
         A=r"Assertion (A): $\text{&}$.", R=r"Reason (R): $\text{&}$."),
+    # Phase-20 P11 exact-four templates: Thermodynamics.
+    "tx_first_law_path": _p11_spec(
+        ("path 2 it absorbs", "The work done by the gas along path 2 is"),
+        lambda p: p["q2"] - (p["q1"] - p["w1"]),
+        q1=r"absorbing $#\,\text{J}$ of heat and doing", w1=r"doing $#\,\text{J}$ of work",
+        q2=r"Along path 2 it absorbs $#\,\text{J}$ of heat"),
+    "tx_isobaric_work_fraction": _p11_spec(
+        ("expands at constant pressure,", "absorbing heat"), _p11_isobaric_judge,
+        words=("gamma",), counts={"code": r"\\Delta U"},
+        raw={"gamma": r"\\gamma = (\\dfrac\{\d+\}\{\d+\})"}),
+    "tx_mixture_gamma": _p11_spec(
+        ("mixture of", "adiabatic index"),
+        lambda p: ((p["n1"] * sp.Rational(3, 2) + p["n2"] * sp.Rational(5, 2)) / (p["n1"] + p["n2"]) + 1)
+                  / ((p["n1"] * sp.Rational(3, 2) + p["n2"] * sp.Rational(5, 2)) / (p["n1"] + p["n2"])),
+        n1=r"mixture of $#\,\text{mol}$ of a monoatomic", n2=r"and $#\,\text{mol}$ of a rigid diatomic"),
+    "tx_vrms_scaling": _p11_spec(
+        ("root-mean-square speed of the molecules", "the root-mean-square speed becomes"),
+        _p11_vrms_judge,
+        counts={"press": r"pressure is made \$[23]\$ times", "m4": r"temperature is made \$4\$ times",
+                "m9": r"temperature is made \$9\$ times", "r4": r"reduced to \$\\dfrac\{1\}\{4\}\$",
+                "r9": r"reduced to \$\\dfrac\{1\}\{9\}\$"},
+        v=r"ideal gas is $#\,\text{m/s}$"),
+    "tx_adiabatic_gamma": _p11_spec(
+        ("reversible adiabatic change",), _p11_adiabatic_gamma_judge, words=("vf",),
+        raw={"vf": r"volume becomes \$(\\dfrac\{\d+\}\{\d+\}|\d+)\$"},
+        t1=r"gas at $#\,\text{K}$ undergoes", t2=r"temperature ends at $#\,\text{K}$"),
+    "tx_first_law_statement": _p11_spec((), _p11_first_law_statement_judge, words=("ask",), text=True, ask=r"&"),
+    "tx_adiabat_steepness": _p11_spec((), _p11_adiabat_judge, words=("ask",), text=True, ask=r"&"),
+    "tx_mixing_temperature": _p11_spec(
+        ("Equal masses of A and B mixed together settle at", "equal masses of A and C are mixed is"),
+        lambda p: (((p["tb"] - p["tab"]) / (p["tab"] - p["ta"])) * p["ta"]
+                   + ((p["tbc"] - p["tb"]) / (p["tc"] - p["tbc"])) * p["tc"])
+                  / ((p["tb"] - p["tab"]) / (p["tab"] - p["ta"]) + (p["tbc"] - p["tb"]) / (p["tc"] - p["tbc"])),
+        ta=r"Liquid A is at $#^\circ\text{C}$", tb=r"liquid B at $#^\circ\text{C}$",
+        tc=r"liquid C at $#^\circ\text{C}$",
+        tab=r"settle at $#^\circ\text{C}$, and equal masses of B and C",
+        tbc=r"settle at $#^\circ\text{C}$. The temperature when"),
+    "tx_heating_curve": _p11_spec((), _p11_heating_curve_judge, words=("ask",), text=True, ask=r"&"),
+    "tx_phase_mixing": _p11_spec(
+        (r"of steam at $100^\circ\text{C}$ is mixed with", "insulated vessel",
+         "$L_F = 80", "$L_V = 540", "final equilibrium"),
+        lambda p: (p["ms"] * 540 - p["mi"] * 80) / (p["ms"] + p["mi"]),
+        ms=r"$#\,\text{kg}$ of steam", mi=r"mixed with $#\,\text{kg}$ of ice"),
+    "tx_first_law_numeric": _p11_spec(
+        ("ideal-gas system", "internal energy"), _p11_first_law_numeric_judge,
+        counts={"k2": r"system does \$", "k1": r"internal energy changes by"},
+        optional={"q": 0, "w": 0, "du": 0},
+        q=r"absorbs $#\,\text{J}$ of heat", w=r"does $#\,\text{J}$ of work",
+        du=r"$\Delta U = #\,\text{J}$"),
+    "tx_gamma_from_f": _p11_spec(
+        ("adiabatic index",), _p11_gamma_from_f_judge, words=("fshape",),
+        raw={"fshape": r"(\d+|monoatomic|rigid diatomic|polyatomic)"}),
+    "tx_isothermal_work": _p11_spec(
+        ("expands isothermally until its volume is", "the work done by the gas is"),
+        _p11_isothermal_work_judge,
+        raw={"lnval": r"\\ln \d+ = ([\d.]+)", "lnarg": r"\\ln (\d+) ="},
+        n=r"$#$ mol of an ideal gas", T=r"gas at $#\,\text{K}$ expands",
+        lnv=r"volume is $#$ times"),
+    "tx_isochoric_heat": _p11_spec(
+        ("rigid vessel", "The heat absorbed is"),
+        lambda p: p["n"] * (p["f"] / 2 * sp.Rational(8314, 1000)) * p["dt"],
+        n=r"$#$ mol of a", f=r"($f = #$) in a rigid vessel",
+        dt=r"$\Delta T = #\,\text{K}$"),
+    "tx_adiabatic_work": _p11_spec(
+        ("expands adiabatically, its temperature falling from", "The work done"),
+        lambda p: p["n"] * (p["f"] / 2 * sp.Rational(8314, 1000)) * (p["t1"] - p["t2"]),
+        n=r"$#$ mol of an ideal gas with", f=r"with $f = #$ degrees of freedom",
+        t1=r"falling from $#\,\text{K}$ to", t2=r"to $#\,\text{K}$. The work done"),
+    "tx_carnot_efficiency": _p11_spec(
+        ("A Carnot engine works between a source at", "Its efficiency is"),
+        lambda p: 1 - (p["tc"] + 273) / (p["th"] + 273),
+        th=r"source at $#^\circ\text{C}$", tc=r"sink at $#^\circ\text{C}$"),
+    "tx_carnot_work": _p11_spec(
+        ("per cycle. The work output", "from the source per cycle"),
+        lambda p: (1 - (p["tc"] + 273) / (p["th"] + 273)) * p["qh"],
+        th=r"between $#^\circ\text{C}$ and", tc=r"and $#^\circ\text{C}$ absorbs",
+        qh=r"absorbs $#\,\text{J}$ of heat"),
+    "tx_refrigerator_cop": _p11_spec(
+        ("Carnot refrigerator works between", "coefficient of performance"),
+        _p11_refrigerator_judge, counts={"mode1": r"\\,\\text\{K\}\$ and"},
+        raw={"th": r"between \$([\d.]+)(?:\^\\circ\\text\{C\}|\\,\\text\{K\})\$",
+             "tc": r"and \$([\d.]+)(?:\^\\circ\\text\{C\}|\\,\\text\{K\})\$"}),
+    "tx_cyclic_area": _p11_spec(
+        ("clockwise rectangular cycle", "net work done by the gas in one cycle is"),
+        lambda p: (p["p2"] - p["p1"]) * (p["v2"] - p["v1"]) * 100000,
+        p1=r"rises from $# \times 10^5", p2=r"to $# \times 10^5\,\text{Pa}$ and",
+        v1=r"volume from $#\,\text{m}^3$ to", v2=r"to $#\,\text{m}^3$. The net work"),
+    "tx_second_law": _p11_spec((), _p11_second_law_judge, words=("ask",), text=True, ask=r"&"),
+    "tx_free_expansion": _p11_spec((), _p11_free_expansion_judge, words=("ask",), text=True, ask=r"&"),
+    "tx_adiabatic_temperature": _p11_spec(
+        ("adiabatically until its volume is",), _p11_adiabatic_temperature_judge,
+        words=("gamma", "vf"),
+        raw={"gamma": r"\\gamma = (\\dfrac\{\d+\}\{\d+\})",
+             "vf": r"volume is \$(\\dfrac\{\d+\}\{\d+\}|\d+)\$"},
+        t1=r"at $#\,\text{K}$"),
+    "tx_bulk_modulus": _p11_spec(
+        ("adiabatic bulk modulus is",),
+        lambda p: _p11_frac(p["gamma"]) * p["pbar"], words=("gamma",),
+        raw={"gamma": r"\\gamma = (\\dfrac\{\d+\}\{\d+\})"},
+        pbar=r"pressure of $#\,\text{bar}$"),
+    "tx_isothermal_split": _p11_spec(
+        ("In an isothermal expansion, an ideal gas",),
+        lambda p: p["qa"] + p["qw"], optional={"qa": 0, "qw": 0},
+        qa=r"absorbs $#\,\text{J}$ of heat", qw=r"does $#\,\text{J}$ of work"),
     # P11
     "thermo_heat": {
         "params": {"m": r"\$m=(\d+)", "c": r"\$c=(\d+)", "dT": r"\\Delta T=(\d+)"},

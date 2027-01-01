@@ -9,10 +9,10 @@
   "unitIds": [
     "P11"
   ],
-  "questionCount": 40,
-  "maxTwelfths": 480,
-  "recommendedMinutes": 80,
-  "authoringNote": "Procedurally generated, 100% originally authored, SymPy-verified (40 questions).",
+  "questionCount": 112,
+  "maxTwelfths": 1344,
+  "recommendedMinutes": 224,
+  "authoringNote": "Procedurally generated, 100% originally authored, SymPy-verified (112 questions).",
   "questions": [
     {
       "id": "unlim-P11-q001",
@@ -203,290 +203,8 @@
       ]
     },
     {
-      "id": "unlim-P11-q005",
-      "qNumber": 5,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P11",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A mass $m=5\\,\\text{kg}$ is heated with specific heat $c=4\\,\\text{J/(kg}\\cdot\\text{K)}$ through a temperature rise $\\Delta T=3\\,\\text{K}$. The heat $Q$ supplied is (SI units throughout)",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$61$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$60$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$20$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$30$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "B"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator thermo_heat (seed=34400)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "thermodynamics",
-        "heat"
-      ]
-    },
-    {
-      "id": "unlim-P11-q006",
-      "qNumber": 6,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P11",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A mass $m=3\\,\\text{kg}$ is heated with specific heat $c=2\\,\\text{J/(kg}\\cdot\\text{K)}$ through a temperature rise $\\Delta T=2\\,\\text{K}$. The heat $Q$ supplied is (SI units throughout)",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$12$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$13$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$14$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$11$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "A"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator thermo_heat (seed=34500)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "thermodynamics",
-        "heat"
-      ]
-    },
-    {
-      "id": "unlim-P11-q007",
-      "qNumber": 7,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P11",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A mass $m=4\\,\\text{kg}$ is heated with specific heat $c=4\\,\\text{J/(kg}\\cdot\\text{K)}$ through a temperature rise $\\Delta T=2\\,\\text{K}$. The heat $Q$ supplied is (SI units throughout)",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$33$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$32$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$31$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$34$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "B"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator thermo_heat (seed=34600)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "thermodynamics",
-        "heat"
-      ]
-    },
-    {
-      "id": "unlim-P11-q008",
-      "qNumber": 8,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P11",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A mass $m=4\\,\\text{kg}$ is heated with specific heat $c=2\\,\\text{J/(kg}\\cdot\\text{K)}$ through a temperature rise $\\Delta T=2\\,\\text{K}$. The heat $Q$ supplied is (SI units throughout)",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$17$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$15$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$16$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$18$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "C"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator thermo_heat (seed=34701)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "thermodynamics",
-        "heat"
-      ]
-    },
-    {
-      "id": "unlim-P11-q009",
-      "qNumber": 9,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P11",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A mass $m=3\\,\\text{kg}$ is heated with specific heat $c=2\\,\\text{J/(kg}\\cdot\\text{K)}$ through a temperature rise $\\Delta T=3\\,\\text{K}$. The heat $Q$ supplied is (SI units throughout)",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$19$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$6$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$9$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$18$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "D"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator thermo_heat (seed=34802)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "thermodynamics",
-        "heat"
-      ]
-    },
-    {
-      "id": "unlim-P11-q010",
-      "qNumber": 10,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P11",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A mass $m=2\\,\\text{kg}$ is heated with specific heat $c=2\\,\\text{J/(kg}\\cdot\\text{K)}$ through a temperature rise $\\Delta T=3\\,\\text{K}$. The heat $Q$ supplied is (SI units throughout)",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$6$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$13$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$4$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$12$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "D"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator thermo_heat (seed=34902)"
-      },
-      "difficulty": "easy",
-      "tags": [
-        "thermodynamics",
-        "heat"
-      ]
-    },
-    {
       "id": "unlim-P11-q011",
-      "qNumber": 11,
+      "qNumber": 5,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P11",
@@ -533,7 +251,7 @@
     },
     {
       "id": "unlim-P11-q012",
-      "qNumber": 12,
+      "qNumber": 6,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P11",
@@ -580,7 +298,7 @@
     },
     {
       "id": "unlim-P11-q013",
-      "qNumber": 13,
+      "qNumber": 7,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P11",
@@ -627,7 +345,7 @@
     },
     {
       "id": "unlim-P11-q014",
-      "qNumber": 14,
+      "qNumber": 8,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P11",
@@ -673,290 +391,8 @@
       ]
     },
     {
-      "id": "unlim-P11-q015",
-      "qNumber": 15,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P11",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "An ideal gas has $n=3$ moles, molar heat capacity at constant volume $C_v=3\\,\\text{J/(mol}\\cdot\\text{K)}$ and is heated through $\\Delta T=4\\,\\text{K}$. The change in internal energy $\\Delta U$ is (SI units throughout)",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$9$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$37$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$36$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$18$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "C"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator thermo_internal (seed=35400)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "thermodynamics",
-        "internal-energy"
-      ]
-    },
-    {
-      "id": "unlim-P11-q016",
-      "qNumber": 16,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P11",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "An ideal gas has $n=2$ moles, molar heat capacity at constant volume $C_v=3\\,\\text{J/(mol}\\cdot\\text{K)}$ and is heated through $\\Delta T=2\\,\\text{K}$. The change in internal energy $\\Delta U$ is (SI units throughout)",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$12$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$13$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$14$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$11$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "A"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator thermo_internal (seed=35500)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "thermodynamics",
-        "internal-energy"
-      ]
-    },
-    {
-      "id": "unlim-P11-q017",
-      "qNumber": 17,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P11",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "An ideal gas has $n=1$ moles, molar heat capacity at constant volume $C_v=5\\,\\text{J/(mol}\\cdot\\text{K)}$ and is heated through $\\Delta T=4\\,\\text{K}$. The change in internal energy $\\Delta U$ is (SI units throughout)",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$5$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$10$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$20$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$21$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "C"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator thermo_internal (seed=35600)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "thermodynamics",
-        "internal-energy"
-      ]
-    },
-    {
-      "id": "unlim-P11-q018",
-      "qNumber": 18,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P11",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "An ideal gas has $n=1$ moles, molar heat capacity at constant volume $C_v=3\\,\\text{J/(mol}\\cdot\\text{K)}$ and is heated through $\\Delta T=4\\,\\text{K}$. The change in internal energy $\\Delta U$ is (SI units throughout)",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$13$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$12$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$3$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$6$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "B"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator thermo_internal (seed=35700)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "thermodynamics",
-        "internal-energy"
-      ]
-    },
-    {
-      "id": "unlim-P11-q019",
-      "qNumber": 19,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P11",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "An ideal gas has $n=3$ moles, molar heat capacity at constant volume $C_v=3\\,\\text{J/(mol}\\cdot\\text{K)}$ and is heated through $\\Delta T=2\\,\\text{K}$. The change in internal energy $\\Delta U$ is (SI units throughout)",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$19$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$20$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$17$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$18$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "D"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator thermo_internal (seed=35807)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "thermodynamics",
-        "internal-energy"
-      ]
-    },
-    {
-      "id": "unlim-P11-q020",
-      "qNumber": 20,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P11",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "An ideal gas has $n=2$ moles, molar heat capacity at constant volume $C_v=3\\,\\text{J/(mol}\\cdot\\text{K)}$ and is heated through $\\Delta T=4\\,\\text{K}$. The change in internal energy $\\Delta U$ is (SI units throughout)",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$6$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$12$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$24$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$25$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "C"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator thermo_internal (seed=35902)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "thermodynamics",
-        "internal-energy"
-      ]
-    },
-    {
       "id": "unlim-P11-q021",
-      "qNumber": 21,
+      "qNumber": 9,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P11",
@@ -1003,7 +439,7 @@
     },
     {
       "id": "unlim-P11-q022",
-      "qNumber": 22,
+      "qNumber": 10,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P11",
@@ -1050,7 +486,7 @@
     },
     {
       "id": "unlim-P11-q023",
-      "qNumber": 23,
+      "qNumber": 11,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P11",
@@ -1097,7 +533,7 @@
     },
     {
       "id": "unlim-P11-q024",
-      "qNumber": 24,
+      "qNumber": 12,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P11",
@@ -1143,290 +579,8 @@
       ]
     },
     {
-      "id": "unlim-P11-q025",
-      "qNumber": 25,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P11",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A gas expands at constant pressure $P=5\\,\\text{Pa}$ through a volume change $\\Delta V=5\\,\\text{m}^3$. The work $W$ done by the gas is (SI units throughout)",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$\\frac{25}{2}$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$10$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$26$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$25$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "D"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator thermo_work_isobaric (seed=36400)"
-      },
-      "difficulty": "hard",
-      "tags": [
-        "thermodynamics",
-        "work"
-      ]
-    },
-    {
-      "id": "unlim-P11-q026",
-      "qNumber": 26,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P11",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A gas expands at constant pressure $P=5\\,\\text{Pa}$ through a volume change $\\Delta V=2\\,\\text{m}^3$. The work $W$ done by the gas is (SI units throughout)",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$5$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$7$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$10$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$11$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "C"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator thermo_work_isobaric (seed=36501)"
-      },
-      "difficulty": "hard",
-      "tags": [
-        "thermodynamics",
-        "work"
-      ]
-    },
-    {
-      "id": "unlim-P11-q027",
-      "qNumber": 27,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P11",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A gas expands at constant pressure $P=3\\,\\text{Pa}$ through a volume change $\\Delta V=3\\,\\text{m}^3$. The work $W$ done by the gas is (SI units throughout)",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$6$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$\\frac{9}{2}$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$10$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$9$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "D"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator thermo_work_isobaric (seed=36603)"
-      },
-      "difficulty": "hard",
-      "tags": [
-        "thermodynamics",
-        "work"
-      ]
-    },
-    {
-      "id": "unlim-P11-q028",
-      "qNumber": 28,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P11",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A gas expands at constant pressure $P=2\\,\\text{Pa}$ through a volume change $\\Delta V=2\\,\\text{m}^3$. The work $W$ done by the gas is (SI units throughout)",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$4$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$6$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$5$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$3$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "A"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator thermo_work_isobaric (seed=36700)"
-      },
-      "difficulty": "hard",
-      "tags": [
-        "thermodynamics",
-        "work"
-      ]
-    },
-    {
-      "id": "unlim-P11-q029",
-      "qNumber": 29,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P11",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A gas expands at constant pressure $P=2\\,\\text{Pa}$ through a volume change $\\Delta V=4\\,\\text{m}^3$. The work $W$ done by the gas is (SI units throughout)",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$8$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$9$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$6$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$4$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "A"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator thermo_work_isobaric (seed=36802)"
-      },
-      "difficulty": "hard",
-      "tags": [
-        "thermodynamics",
-        "work"
-      ]
-    },
-    {
-      "id": "unlim-P11-q030",
-      "qNumber": 30,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P11",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A gas expands at constant pressure $P=5\\,\\text{Pa}$ through a volume change $\\Delta V=3\\,\\text{m}^3$. The work $W$ done by the gas is (SI units throughout)",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$8$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$\\frac{15}{2}$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$16$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$15$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "D"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator thermo_work_isobaric (seed=36900)"
-      },
-      "difficulty": "hard",
-      "tags": [
-        "thermodynamics",
-        "work"
-      ]
-    },
-    {
       "id": "unlim-P11-q031",
-      "qNumber": 31,
+      "qNumber": 13,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P11",
@@ -1473,7 +627,7 @@
     },
     {
       "id": "unlim-P11-q032",
-      "qNumber": 32,
+      "qNumber": 14,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P11",
@@ -1520,7 +674,7 @@
     },
     {
       "id": "unlim-P11-q033",
-      "qNumber": 33,
+      "qNumber": 15,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P11",
@@ -1567,7 +721,7 @@
     },
     {
       "id": "unlim-P11-q034",
-      "qNumber": 34,
+      "qNumber": 16,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P11",
@@ -1613,129 +767,35 @@
       ]
     },
     {
-      "id": "unlim-P11-q035",
-      "qNumber": 35,
+      "id": "unlim-P11-q041",
+      "qNumber": 17,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P11",
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "For an ideal gas the molar heat capacity at constant volume is $C_v=22\\,\\text{J/(mol}\\cdot\\text{K)}$ and $R=8.314\\,\\text{J/(mol}\\cdot\\text{K)}$. The molar heat capacity at constant pressure $C_p$ is (SI units throughout)",
+      "stemLatex": "A gas is taken from state $A$ to state $B$ along path 1, absorbing $400\\,\\text{J}$ of heat and doing $150\\,\\text{J}$ of work. Along path 2 it absorbs $320\\,\\text{J}$ of heat. The work done by the gas along path 2 is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$23$",
+          "latex": "$70$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$22$",
+          "latex": "$35$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$\\frac{14657}{500}$",
+          "latex": "$56$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$\\frac{15157}{500}$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "D"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator thermo_mayer (seed=37400)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "thermodynamics",
-        "mayer"
-      ]
-    },
-    {
-      "id": "unlim-P11-q036",
-      "qNumber": 36,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P11",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "For an ideal gas the molar heat capacity at constant volume is $C_v=30\\,\\text{J/(mol}\\cdot\\text{K)}$ and $R=8.314\\,\\text{J/(mol}\\cdot\\text{K)}$. The molar heat capacity at constant pressure $C_p$ is (SI units throughout)",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$31$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$\\frac{19157}{500}$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$\\frac{18657}{500}$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$30$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "B"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator thermo_mayer (seed=37500)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "thermodynamics",
-        "mayer"
-      ]
-    },
-    {
-      "id": "unlim-P11-q037",
-      "qNumber": 37,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P11",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "For an ideal gas the molar heat capacity at constant volume is $C_v=20\\,\\text{J/(mol}\\cdot\\text{K)}$ and $R=8.314\\,\\text{J/(mol}\\cdot\\text{K)}$. The molar heat capacity at constant pressure $C_p$ is (SI units throughout)",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$\\frac{14157}{500}$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$20$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$\\frac{13657}{500}$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$21$",
+          "latex": "$250$",
           "figure": null
         }
       ],
@@ -1745,44 +805,281 @@
           "A"
         ],
         "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator thermo_mayer (seed=37600)"
+        "sourceRef": "Unlimited generator tx_first_law_path (seed=38000)"
       },
       "difficulty": "medium",
       "tags": [
         "thermodynamics",
-        "mayer"
+        "first-law"
       ]
     },
     {
-      "id": "unlim-P11-q038",
-      "qNumber": 38,
+      "id": "unlim-P11-q042",
+      "qNumber": 18,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P11",
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "For an ideal gas the molar heat capacity at constant volume is $C_v=8\\,\\text{J/(mol}\\cdot\\text{K)}$ and $R=8.314\\,\\text{J/(mol}\\cdot\\text{K)}$. The molar heat capacity at constant pressure $C_p$ is (SI units throughout)",
+      "stemLatex": "A gas is taken from state $A$ to state $B$ along path 1, absorbing $220\\,\\text{J}$ of heat and doing $70\\,\\text{J}$ of work. Along path 2 it absorbs $190\\,\\text{J}$ of heat. The work done by the gas along path 2 is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$\\frac{7657}{500}$",
+          "latex": "$70$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$\\frac{8157}{500}$",
+          "latex": "$120$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$8$",
+          "latex": "$150$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$9$",
+          "latex": "$40$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_first_law_path (seed=38100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermodynamics",
+        "first-law"
+      ]
+    },
+    {
+      "id": "unlim-P11-q043",
+      "qNumber": 19,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A gas is taken from state $A$ to state $B$ along path 1, absorbing $360\\,\\text{J}$ of heat and doing $140\\,\\text{J}$ of work. Along path 2 it absorbs $260\\,\\text{J}$ of heat. The work done by the gas along path 2 is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$140$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$220$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$40$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_first_law_path (seed=38200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermodynamics",
+        "first-law"
+      ]
+    },
+    {
+      "id": "unlim-P11-q044",
+      "qNumber": 20,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A gas is taken from state $A$ to state $B$ along path 1, absorbing $250\\,\\text{J}$ of heat and doing $90\\,\\text{J}$ of work. Along path 2 it absorbs $185\\,\\text{J}$ of heat. The work done by the gas along path 2 is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$25$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$160$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$90$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$20$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_first_law_path (seed=38300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermodynamics",
+        "first-law"
+      ]
+    },
+    {
+      "id": "unlim-P11-q045",
+      "qNumber": 21,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An ideal rigid diatomic gas with adiabatic index $\\gamma = \\dfrac{7}{5}$ expands at constant pressure, absorbing heat $\\Delta Q$. The ratio $\\dfrac{\\Delta W}{\\Delta Q}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{7}{5}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{5}{7}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{7}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{2}{7}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_isobaric_work_fraction (seed=39000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermodynamics",
+        "first-law",
+        "isobaric"
+      ]
+    },
+    {
+      "id": "unlim-P11-q046",
+      "qNumber": 22,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An ideal monoatomic gas with adiabatic index $\\gamma = \\dfrac{5}{3}$ expands at constant pressure, absorbing heat $\\Delta Q$. The ratio $\\dfrac{\\Delta W}{\\Delta Q}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{5}{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{3}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{2}{5}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_isobaric_work_fraction (seed=39103)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermodynamics",
+        "first-law",
+        "isobaric"
+      ]
+    },
+    {
+      "id": "unlim-P11-q047",
+      "qNumber": 23,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An ideal monoatomic gas with adiabatic index $\\gamma = \\dfrac{5}{3}$ expands at constant pressure, absorbing heat $\\Delta Q$. The ratio $\\dfrac{\\Delta U}{\\Delta Q}$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{5}{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{3}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{2}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{2}$",
           "figure": null
         }
       ],
@@ -1792,44 +1089,669 @@
           "B"
         ],
         "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator thermo_mayer (seed=37703)"
+        "sourceRef": "Unlimited generator tx_isobaric_work_fraction (seed=39200)"
       },
       "difficulty": "medium",
       "tags": [
         "thermodynamics",
-        "mayer"
+        "first-law",
+        "isobaric"
       ]
     },
     {
-      "id": "unlim-P11-q039",
-      "qNumber": 39,
+      "id": "unlim-P11-q048",
+      "qNumber": 24,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
       "unitId": "P11",
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "For an ideal gas the molar heat capacity at constant volume is $C_v=28\\,\\text{J/(mol}\\cdot\\text{K)}$ and $R=8.314\\,\\text{J/(mol}\\cdot\\text{K)}$. The molar heat capacity at constant pressure $C_p$ is (SI units throughout)",
+      "stemLatex": "An ideal rigid diatomic gas with adiabatic index $\\gamma = \\dfrac{7}{5}$ expands at constant pressure, absorbing heat $\\Delta Q$. The ratio $\\dfrac{\\Delta U}{\\Delta Q}$ is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$28$",
+          "latex": "$\\frac{7}{5}$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$\\frac{17657}{500}$",
+          "latex": "$\\frac{5}{7}$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$\\frac{18157}{500}$",
+          "latex": "$\\frac{15}{14}$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$29$",
+          "latex": "$\\frac{10}{7}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_isobaric_work_fraction (seed=39300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermodynamics",
+        "first-law",
+        "isobaric"
+      ]
+    },
+    {
+      "id": "unlim-P11-q049",
+      "qNumber": 25,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A closed vessel holds a mixture of $2\\,\\text{mol}$ of a monoatomic ideal gas and $3\\,\\text{mol}$ of a rigid diatomic ideal gas. The adiabatic index $\\gamma = C_P/C_V$ of the mixture is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{31}{42}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{31}{21}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{113}{75}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{7}{5}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_mixture_gamma (seed=40000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermodynamics",
+        "gamma",
+        "mixture"
+      ]
+    },
+    {
+      "id": "unlim-P11-q050",
+      "qNumber": 26,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A closed vessel holds a mixture of $2\\,\\text{mol}$ of a monoatomic ideal gas and $1\\,\\text{mol}$ of a rigid diatomic ideal gas. The adiabatic index $\\gamma = C_P/C_V$ of the mixture is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{7}{5}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{17}{22}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{71}{45}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{17}{11}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_mixture_gamma (seed=40100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermodynamics",
+        "gamma",
+        "mixture"
+      ]
+    },
+    {
+      "id": "unlim-P11-q051",
+      "qNumber": 27,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A closed vessel holds a mixture of $3\\,\\text{mol}$ of a monoatomic ideal gas and $1\\,\\text{mol}$ of a rigid diatomic ideal gas. The adiabatic index $\\gamma = C_P/C_V$ of the mixture is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{7}{5}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{22}{21}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{11}{14}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{11}{7}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_mixture_gamma (seed=40200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermodynamics",
+        "gamma",
+        "mixture"
+      ]
+    },
+    {
+      "id": "unlim-P11-q052",
+      "qNumber": 28,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A closed vessel holds a mixture of $1\\,\\text{mol}$ of a monoatomic ideal gas and $3\\,\\text{mol}$ of a rigid diatomic ideal gas. The adiabatic index $\\gamma = C_P/C_V$ of the mixture is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{7}{5}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{22}{15}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{5}{3}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{13}{9}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_mixture_gamma (seed=40301)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermodynamics",
+        "gamma",
+        "mixture"
+      ]
+    },
+    {
+      "id": "unlim-P11-q053",
+      "qNumber": 29,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The root-mean-square speed of the molecules of an ideal gas is $150\\,\\text{m/s}$. If the temperature is made $9$ times, the root-mean-square speed becomes",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$450$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$900$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$150$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$1350$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_vrms_scaling (seed=41000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "thermodynamics",
+        "kinetic-theory",
+        "rms-speed"
+      ]
+    },
+    {
+      "id": "unlim-P11-q054",
+      "qNumber": 30,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The root-mean-square speed of the molecules of an ideal gas is $250\\,\\text{m/s}$. If the pressure is made $2$ times, the temperature remaining constant, the root-mean-square speed becomes",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$750$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$500$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$375$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$250$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_vrms_scaling (seed=41101)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "thermodynamics",
+        "kinetic-theory",
+        "rms-speed"
+      ]
+    },
+    {
+      "id": "unlim-P11-q055",
+      "qNumber": 31,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The root-mean-square speed of the molecules of an ideal gas is $400\\,\\text{m/s}$. If the temperature is reduced to $\\dfrac{1}{4}$ of its initial value, the root-mean-square speed becomes",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$100$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$200$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$800$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$400$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_vrms_scaling (seed=41200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "thermodynamics",
+        "kinetic-theory",
+        "rms-speed"
+      ]
+    },
+    {
+      "id": "unlim-P11-q056",
+      "qNumber": 32,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The root-mean-square speed of the molecules of an ideal gas is $200\\,\\text{m/s}$. If the temperature is made $4$ times, the root-mean-square speed becomes",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$300$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$400$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$200$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$100$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_vrms_scaling (seed=41300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "thermodynamics",
+        "kinetic-theory",
+        "rms-speed"
+      ]
+    },
+    {
+      "id": "unlim-P11-q057",
+      "qNumber": 33,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An ideal gas at $1200\\,\\text{K}$ undergoes a reversible adiabatic change in which its volume becomes $8$ times the initial volume; the temperature ends at $300\\,\\text{K}$. The adiabatic index $\\gamma$ of the gas is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{5}{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{3}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{2}{3}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{5}{6}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_adiabatic_gamma (seed=42000)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "thermodynamics",
+        "adiabatic",
+        "gamma"
+      ]
+    },
+    {
+      "id": "unlim-P11-q058",
+      "qNumber": 34,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An ideal gas at $350\\,\\text{K}$ undergoes a reversible adiabatic change in which its volume becomes $\\dfrac{1}{27}$ of the initial volume; the temperature ends at $1050\\,\\text{K}$. The adiabatic index $\\gamma$ of the gas is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{4}{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{1}{3}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{2}{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_adiabatic_gamma (seed=42100)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "thermodynamics",
+        "adiabatic",
+        "gamma"
+      ]
+    },
+    {
+      "id": "unlim-P11-q059",
+      "qNumber": 35,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An ideal gas at $300\\,\\text{K}$ undergoes a reversible adiabatic change in which its volume becomes $\\dfrac{1}{32}$ of the initial volume; the temperature ends at $1200\\,\\text{K}$. The adiabatic index $\\gamma$ of the gas is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{7}{10}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{5}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{2}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{7}{5}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_adiabatic_gamma (seed=42200)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "thermodynamics",
+        "adiabatic",
+        "gamma"
+      ]
+    },
+    {
+      "id": "unlim-P11-q060",
+      "qNumber": 36,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An ideal gas at $300\\,\\text{K}$ undergoes a reversible adiabatic change in which its volume becomes $\\dfrac{1}{8}$ of the initial volume; the temperature ends at $1200\\,\\text{K}$. The adiabatic index $\\gamma$ of the gas is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{3}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{5}{3}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{10}{3}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{2}{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_adiabatic_gamma (seed=42301)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "thermodynamics",
+        "adiabatic",
+        "gamma"
+      ]
+    },
+    {
+      "id": "unlim-P11-q061",
+      "qNumber": 37,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Which quantity does the first law of thermodynamics state is conserved in every process?",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{charge}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{entropy}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{energy}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{momentum}$",
           "figure": null
         }
       ],
@@ -1839,16 +1761,113 @@
           "C"
         ],
         "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator thermo_mayer (seed=37805)"
+        "sourceRef": "Unlimited generator tx_first_law_statement (seed=43000)"
       },
-      "difficulty": "medium",
+      "difficulty": "easy",
       "tags": [
         "thermodynamics",
-        "mayer"
+        "first-law",
+        "concept"
       ]
     },
     {
-      "id": "unlim-P11-q040",
+      "id": "unlim-P11-q062",
+      "qNumber": 38,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "The Zeroth law of thermodynamics introduces and defines",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{heat capacity, through calorimetry}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{work, through a moving piston}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{temperature, through thermal equilibrium}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{entropy, through reversible paths}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_first_law_statement (seed=43100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "thermodynamics",
+        "first-law",
+        "concept"
+      ]
+    },
+    {
+      "id": "unlim-P11-q063",
+      "qNumber": 39,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For an ideal gas, internal energy U depends on",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{the process path taken}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{pressure and volume separately}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{the container's shape}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{temperature only}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_first_law_statement (seed=43200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "thermodynamics",
+        "first-law",
+        "concept"
+      ]
+    },
+    {
+      "id": "unlim-P11-q064",
       "qNumber": 40,
       "sourceType": "unlimited-unit",
       "subjectId": "PHYS",
@@ -1856,27 +1875,173 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "For an ideal gas the molar heat capacity at constant volume is $C_v=15\\,\\text{J/(mol}\\cdot\\text{K)}$ and $R=8.314\\,\\text{J/(mol}\\cdot\\text{K)}$. The molar heat capacity at constant pressure $C_p$ is (SI units throughout)",
+      "stemLatex": "In the physics sign convention ΔQ = ΔU + W, the term W denotes",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$\\frac{11157}{500}$",
+          "latex": "$\\text{the work done on the system}$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$\\frac{11657}{500}$",
+          "latex": "$\\text{the change in entropy of the system}$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$15$",
+          "latex": "$\\text{the heat rejected by the system}$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$16$",
+          "latex": "$\\text{the work done by the system}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_first_law_statement (seed=43306)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "thermodynamics",
+        "first-law",
+        "concept"
+      ]
+    },
+    {
+      "id": "unlim-P11-q065",
+      "qNumber": 41,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "On a P–V diagram, adiabats for hydrogen and for helium pass through a common point. The shallower adiabat is the one for",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{helium}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{neither; both curves coincide}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{it cannot be decided from the diagram}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{hydrogen}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_adiabat_steepness (seed=44000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "thermodynamics",
+        "adiabatic",
+        "gamma",
+        "concept"
+      ]
+    },
+    {
+      "id": "unlim-P11-q066",
+      "qNumber": 42,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "On a P–V diagram, adiabats for neon and for carbon dioxide pass through a common point. The shallower adiabat is the one for",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{neither; both curves coincide}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{it cannot be decided from the diagram}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{neon}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{carbon dioxide}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_adiabat_steepness (seed=44100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "thermodynamics",
+        "adiabatic",
+        "gamma",
+        "concept"
+      ]
+    },
+    {
+      "id": "unlim-P11-q067",
+      "qNumber": 43,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "On a P–V diagram, adiabats for helium and for nitrogen pass through a common point. The steeper adiabat is the one for",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{it cannot be decided from the diagram}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{helium}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{nitrogen}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{neither; both curves coincide}$",
           "figure": null
         }
       ],
@@ -1886,12 +2051,3327 @@
           "B"
         ],
         "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator thermo_mayer (seed=37910)"
+        "sourceRef": "Unlimited generator tx_adiabat_steepness (seed=44200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "thermodynamics",
+        "adiabatic",
+        "gamma",
+        "concept"
+      ]
+    },
+    {
+      "id": "unlim-P11-q068",
+      "qNumber": 44,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "On a P–V diagram, adiabats for argon and for oxygen pass through a common point. The steeper adiabat is the one for",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{it cannot be decided from the diagram}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{oxygen}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{neither; both curves coincide}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{argon}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_adiabat_steepness (seed=44313)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "thermodynamics",
+        "adiabatic",
+        "gamma",
+        "concept"
+      ]
+    },
+    {
+      "id": "unlim-P11-q069",
+      "qNumber": 45,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Liquid A is at $12^\\circ\\text{C}$, liquid B at $18^\\circ\\text{C}$ and liquid C at $27^\\circ\\text{C}$. Equal masses of A and B mixed together settle at $15^\\circ\\text{C}$, and equal masses of B and C mixed together settle at $22^\\circ\\text{C}$. The temperature when equal masses of A and C are mixed is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{39}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{112}{3}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$22$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{56}{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_mixing_temperature (seed=45000)"
       },
       "difficulty": "medium",
       "tags": [
         "thermodynamics",
-        "mayer"
+        "calorimetry",
+        "mixing"
+      ]
+    },
+    {
+      "id": "unlim-P11-q070",
+      "qNumber": 46,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Liquid A is at $5^\\circ\\text{C}$, liquid B at $15^\\circ\\text{C}$ and liquid C at $25^\\circ\\text{C}$. Equal masses of A and B mixed together settle at $10^\\circ\\text{C}$, and equal masses of B and C mixed together settle at $19^\\circ\\text{C}$. The temperature when equal masses of A and C are mixed is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$11$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$13$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$12$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$10$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_mixing_temperature (seed=45100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermodynamics",
+        "calorimetry",
+        "mixing"
+      ]
+    },
+    {
+      "id": "unlim-P11-q071",
+      "qNumber": 47,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Liquid A is at $10^\\circ\\text{C}$, liquid B at $20^\\circ\\text{C}$ and liquid C at $30^\\circ\\text{C}$. Equal masses of A and B mixed together settle at $15^\\circ\\text{C}$, and equal masses of B and C mixed together settle at $24^\\circ\\text{C}$. The temperature when equal masses of A and C are mixed is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$9$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$12$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$18$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$15$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_mixing_temperature (seed=45200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermodynamics",
+        "calorimetry",
+        "mixing"
+      ]
+    },
+    {
+      "id": "unlim-P11-q072",
+      "qNumber": 48,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Liquid A is at $15^\\circ\\text{C}$, liquid B at $25^\\circ\\text{C}$ and liquid C at $35^\\circ\\text{C}$. Equal masses of A and B mixed together settle at $20^\\circ\\text{C}$, and equal masses of B and C mixed together settle at $29^\\circ\\text{C}$. The temperature when equal masses of A and C are mixed is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$29$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$25$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$23$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_mixing_temperature (seed=45302)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermodynamics",
+        "calorimetry",
+        "mixing"
+      ]
+    },
+    {
+      "id": "unlim-P11-q073",
+      "qNumber": 49,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "On a temperature versus heat-supplied graph, a flat segment after a sloping liquid segment represents",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{the vapour cooling down}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{boiling at constant temperature}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{the liquid warming up}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{no heat being supplied}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_heating_curve (seed=46000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "thermodynamics",
+        "heating-curve",
+        "concept"
+      ]
+    },
+    {
+      "id": "unlim-P11-q074",
+      "qNumber": 50,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "On a temperature versus heat-supplied graph, the slope of a sloping segment in a single phase is governed by",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{the latent heat of the substance}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{the melting point of the substance}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{the rate of heat supply}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{the reciprocal of the heat capacity}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_heating_curve (seed=46100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "thermodynamics",
+        "heating-curve",
+        "concept"
+      ]
+    },
+    {
+      "id": "unlim-P11-q075",
+      "qNumber": 51,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "On a temperature versus heat-supplied graph, a steeper sloping segment (same mass) indicates",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{a larger heat capacity}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{a smaller heat capacity}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{a higher latent heat}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{a lower melting point}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_heating_curve (seed=46200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "thermodynamics",
+        "heating-curve",
+        "concept"
+      ]
+    },
+    {
+      "id": "unlim-P11-q076",
+      "qNumber": 52,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "On a temperature versus heat-supplied graph for a substance heated at a steady rate, a horizontal segment represents",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{the substance warming up steadily}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{a change of state at constant temperature}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{the substance cooling down}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{heat being lost to the surroundings}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_heating_curve (seed=46300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "thermodynamics",
+        "heating-curve",
+        "concept"
+      ]
+    },
+    {
+      "id": "unlim-P11-q077",
+      "qNumber": 53,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "$2\\,\\text{kg}$ of steam at $100^\\circ\\text{C}$ is mixed with $6\\,\\text{kg}$ of ice at $0^\\circ\\text{C}$ in an insulated vessel. Given $S_{\\text{water}} = 1\\,\\text{cal/g}^\\circ\\text{C}$, $L_F = 80\\,\\text{cal/g}$ and $L_V = 540\\,\\text{cal/g}$, the final equilibrium temperature of the mixture is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$100$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$75$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$150$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$135$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_phase_mixing (seed=47000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermodynamics",
+        "calorimetry",
+        "phase-change"
+      ]
+    },
+    {
+      "id": "unlim-P11-q078",
+      "qNumber": 54,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "$2\\,\\text{kg}$ of steam at $100^\\circ\\text{C}$ is mixed with $9\\,\\text{kg}$ of ice at $0^\\circ\\text{C}$ in an insulated vessel. Given $S_{\\text{water}} = 1\\,\\text{cal/g}^\\circ\\text{C}$, $L_F = 80\\,\\text{cal/g}$ and $L_V = 540\\,\\text{cal/g}$, the final equilibrium temperature of the mixture is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{360}{11}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1080}{11}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{740}{11}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{180}{11}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_phase_mixing (seed=47100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermodynamics",
+        "calorimetry",
+        "phase-change"
+      ]
+    },
+    {
+      "id": "unlim-P11-q079",
+      "qNumber": 55,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "$3\\,\\text{kg}$ of steam at $100^\\circ\\text{C}$ is mixed with $10\\,\\text{kg}$ of ice at $0^\\circ\\text{C}$ in an insulated vessel. Given $S_{\\text{water}} = 1\\,\\text{cal/g}^\\circ\\text{C}$, $L_F = 80\\,\\text{cal/g}$ and $L_V = 540\\,\\text{cal/g}$, the final equilibrium temperature of the mixture is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{410}{13}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{820}{13}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{480}{13}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1640}{39}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_phase_mixing (seed=47200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermodynamics",
+        "calorimetry",
+        "phase-change"
+      ]
+    },
+    {
+      "id": "unlim-P11-q080",
+      "qNumber": 56,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "$4\\,\\text{kg}$ of steam at $100^\\circ\\text{C}$ is mixed with $12\\,\\text{kg}$ of ice at $0^\\circ\\text{C}$ in an insulated vessel. Given $S_{\\text{water}} = 1\\,\\text{cal/g}^\\circ\\text{C}$, $L_F = 80\\,\\text{cal/g}$ and $L_V = 540\\,\\text{cal/g}$, the final equilibrium temperature of the mixture is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$25$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$60$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$75$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$50$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_phase_mixing (seed=47300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermodynamics",
+        "calorimetry",
+        "phase-change"
+      ]
+    },
+    {
+      "id": "unlim-P11-q081",
+      "qNumber": 57,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An ideal-gas system absorbs $320\\,\\text{J}$ of heat and does $140\\,\\text{J}$ of work. Its change in internal energy $\\Delta U$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$180$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$460$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$360$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$140$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_first_law_numeric (seed=48000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "thermodynamics",
+        "first-law"
+      ]
+    },
+    {
+      "id": "unlim-P11-q082",
+      "qNumber": 58,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An ideal-gas system absorbs $420\\,\\text{J}$ of heat and its internal energy changes by $\\Delta U = 250\\,\\text{J}$. The work done by the system is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$670$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$170$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$136$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$85$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_first_law_numeric (seed=48101)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "thermodynamics",
+        "first-law"
+      ]
+    },
+    {
+      "id": "unlim-P11-q083",
+      "qNumber": 59,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An ideal-gas system does $85\\,\\text{J}$ of work and its internal energy changes by $\\Delta U = 160\\,\\text{J}$. The heat absorbed by the system is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$490$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$735$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$75$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$245$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_first_law_numeric (seed=48200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "thermodynamics",
+        "first-law"
+      ]
+    },
+    {
+      "id": "unlim-P11-q084",
+      "qNumber": 60,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An ideal-gas system absorbs $260\\,\\text{J}$ of heat and its internal energy changes by $\\Delta U = 150\\,\\text{J}$. The work done by the system is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$110$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$410$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$150$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$220$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_first_law_numeric (seed=48300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "thermodynamics",
+        "first-law"
+      ]
+    },
+    {
+      "id": "unlim-P11-q085",
+      "qNumber": 61,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An ideal gas has $3$ degrees of freedom per molecule. Its adiabatic index $\\gamma = C_P/C_V$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{5}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{5}{3}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{10}{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_gamma_from_f (seed=49000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "thermodynamics",
+        "gamma",
+        "degrees-of-freedom"
+      ]
+    },
+    {
+      "id": "unlim-P11-q086",
+      "qNumber": 62,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A rigid diatomic ideal gas (rigid molecules) has adiabatic index $\\gamma = C_P/C_V$ equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{26}{15}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{14}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{5}{7}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{7}{5}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_gamma_from_f (seed=49100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "thermodynamics",
+        "gamma",
+        "degrees-of-freedom"
+      ]
+    },
+    {
+      "id": "unlim-P11-q087",
+      "qNumber": 63,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An ideal gas has $6$ degrees of freedom per molecule. Its adiabatic index $\\gamma = C_P/C_V$ is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{4}{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{5}{3}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{8}{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_gamma_from_f (seed=49203)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "thermodynamics",
+        "gamma",
+        "degrees-of-freedom"
+      ]
+    },
+    {
+      "id": "unlim-P11-q088",
+      "qNumber": 64,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A monoatomic ideal gas (rigid molecules) has adiabatic index $\\gamma = C_P/C_V$ equal to",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{3}{5}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{2}{3}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{5}{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_gamma_from_f (seed=49300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "thermodynamics",
+        "gamma",
+        "degrees-of-freedom"
+      ]
+    },
+    {
+      "id": "unlim-P11-q089",
+      "qNumber": 65,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "$1$ mol of an ideal gas at $400\\,\\text{K}$ expands isothermally until its volume is $3$ times the initial volume. Taking $\\ln 3 = 1.099$ (with $R = 8.314\\,\\text{J mol}^{-1}\\text{K}^{-1}$), the work done by the gas is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{4568543}{1250}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{4568543}{625}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{13705629}{2500}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{33256}{5}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_isothermal_work (seed=50000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermodynamics",
+        "isothermal",
+        "work"
+      ]
+    },
+    {
+      "id": "unlim-P11-q090",
+      "qNumber": 66,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "$1$ mol of an ideal gas at $300\\,\\text{K}$ expands isothermally until its volume is $3$ times the initial volume. Taking $\\ln 3 = 1.099$ (with $R = 8.314\\,\\text{J mol}^{-1}\\text{K}^{-1}$), the work done by the gas is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{24942}{5}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{12471}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{13705629}{10000}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{13705629}{5000}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_isothermal_work (seed=50100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermodynamics",
+        "isothermal",
+        "work"
+      ]
+    },
+    {
+      "id": "unlim-P11-q091",
+      "qNumber": 67,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "$2$ mol of an ideal gas at $300\\,\\text{K}$ expands isothermally until its volume is $2$ times the initial volume. Taking $\\ln 2 = 0.693$ (with $R = 8.314\\,\\text{J mol}^{-1}\\text{K}^{-1}$), the work done by the gas is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{8642403}{5000}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{24942}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{8642403}{2500}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{8642403}{1250}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_isothermal_work (seed=50200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermodynamics",
+        "isothermal",
+        "work"
+      ]
+    },
+    {
+      "id": "unlim-P11-q092",
+      "qNumber": 68,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "$3$ mol of an ideal gas at $300\\,\\text{K}$ expands isothermally until its volume is $2$ times the initial volume. Taking $\\ln 2 = 0.693$ (with $R = 8.314\\,\\text{J mol}^{-1}\\text{K}^{-1}$), the work done by the gas is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{25927209}{5000}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{25927209}{10000}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{77781627}{20000}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{8642403}{2500}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_isothermal_work (seed=50300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermodynamics",
+        "isothermal",
+        "work"
+      ]
+    },
+    {
+      "id": "unlim-P11-q093",
+      "qNumber": 69,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "$2$ mol of a monoatomic ideal gas ($f = 3$) in a rigid vessel ($R = 8.314\\,\\text{J mol}^{-1}\\text{K}^{-1}$) is heated through $\\Delta T = 50\\,\\text{K}$. The heat absorbed is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{37413}{40}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{12471}{10}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{4157}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{12471}{20}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_isochoric_heat (seed=51000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermodynamics",
+        "isochoric",
+        "heat"
+      ]
+    },
+    {
+      "id": "unlim-P11-q094",
+      "qNumber": 70,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "$4$ mol of a monoatomic ideal gas ($f = 3$) in a rigid vessel ($R = 8.314\\,\\text{J mol}^{-1}\\text{K}^{-1}$) is heated through $\\Delta T = 25\\,\\text{K}$. The heat absorbed is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{4157}{5}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{12471}{10}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{12471}{20}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{4157}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_isochoric_heat (seed=51100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermodynamics",
+        "isochoric",
+        "heat"
+      ]
+    },
+    {
+      "id": "unlim-P11-q095",
+      "qNumber": 71,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "$2$ mol of a rigid diatomic ideal gas ($f = 5$) in a rigid vessel ($R = 8.314\\,\\text{J mol}^{-1}\\text{K}^{-1}$) is heated through $\\Delta T = 60\\,\\text{K}$. The heat absorbed is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{8314}{5}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{12471}{10}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{12471}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{87297}{25}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_isochoric_heat (seed=51200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermodynamics",
+        "isochoric",
+        "heat"
+      ]
+    },
+    {
+      "id": "unlim-P11-q096",
+      "qNumber": 72,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "$1$ mol of a rigid diatomic ideal gas ($f = 5$) in a rigid vessel ($R = 8.314\\,\\text{J mol}^{-1}\\text{K}^{-1}$) is heated through $\\Delta T = 40\\,\\text{K}$. The heat absorbed is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{4157}{4}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{29099}{25}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{4157}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{4157}{10}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_isochoric_heat (seed=51300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermodynamics",
+        "isochoric",
+        "heat"
+      ]
+    },
+    {
+      "id": "unlim-P11-q097",
+      "qNumber": 73,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "$2$ mol of an ideal gas with $f = 5$ degrees of freedom ($R = 8.314\\,\\text{J mol}^{-1}\\text{K}^{-1}$) expands adiabatically, its temperature falling from $600\\,\\text{K}$ to $350\\,\\text{K}$. The work done by the gas is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$20785$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{20785}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{29099}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{20785}{4}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_adiabatic_work (seed=52000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermodynamics",
+        "adiabatic",
+        "work"
+      ]
+    },
+    {
+      "id": "unlim-P11-q098",
+      "qNumber": 74,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "$1$ mol of an ideal gas with $f = 3$ degrees of freedom ($R = 8.314\\,\\text{J mol}^{-1}\\text{K}^{-1}$) expands adiabatically, its temperature falling from $500\\,\\text{K}$ to $300\\,\\text{K}$. The work done by the gas is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{12471}{5}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$4157$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{12471}{10}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{8314}{5}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_adiabatic_work (seed=52100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermodynamics",
+        "adiabatic",
+        "work"
+      ]
+    },
+    {
+      "id": "unlim-P11-q099",
+      "qNumber": 75,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "$1$ mol of an ideal gas with $f = 5$ degrees of freedom ($R = 8.314\\,\\text{J mol}^{-1}\\text{K}^{-1}$) expands adiabatically, its temperature falling from $800\\,\\text{K}$ to $500\\,\\text{K}$. The work done by the gas is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{12471}{4}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$4157$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{12471}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{37413}{8}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_adiabatic_work (seed=52200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermodynamics",
+        "adiabatic",
+        "work"
+      ]
+    },
+    {
+      "id": "unlim-P11-q100",
+      "qNumber": 76,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "$2$ mol of an ideal gas with $f = 3$ degrees of freedom ($R = 8.314\\,\\text{J mol}^{-1}\\text{K}^{-1}$) expands adiabatically, its temperature falling from $700\\,\\text{K}$ to $500\\,\\text{K}$. The work done by the gas is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$8314$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{37413}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{49884}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{24942}{5}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_adiabatic_work (seed=52301)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermodynamics",
+        "adiabatic",
+        "work"
+      ]
+    },
+    {
+      "id": "unlim-P11-q101",
+      "qNumber": 77,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A Carnot engine works between a source at $177^\\circ\\text{C}$ and a sink at $77^\\circ\\text{C}$. Its efficiency is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{1}{9}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{7}{9}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{2}{9}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{100}{177}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_carnot_efficiency (seed=53000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "thermodynamics",
+        "carnot",
+        "efficiency"
+      ]
+    },
+    {
+      "id": "unlim-P11-q102",
+      "qNumber": 78,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A Carnot engine works between a source at $277^\\circ\\text{C}$ and a sink at $27^\\circ\\text{C}$. Its efficiency is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{6}{11}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{7}{13}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{5}{11}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{250}{277}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_carnot_efficiency (seed=53100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "thermodynamics",
+        "carnot",
+        "efficiency"
+      ]
+    },
+    {
+      "id": "unlim-P11-q103",
+      "qNumber": 79,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A Carnot engine works between a source at $327^\\circ\\text{C}$ and a sink at $127^\\circ\\text{C}$. Its efficiency is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{2}{3}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{6}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{200}{327}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{1}{3}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_carnot_efficiency (seed=53202)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "thermodynamics",
+        "carnot",
+        "efficiency"
+      ]
+    },
+    {
+      "id": "unlim-P11-q104",
+      "qNumber": 80,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A Carnot engine works between a source at $97^\\circ\\text{C}$ and a sink at $37^\\circ\\text{C}$. Its efficiency is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{16}{47}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{6}{37}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{60}{97}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{31}{37}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_carnot_efficiency (seed=53302)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "thermodynamics",
+        "carnot",
+        "efficiency"
+      ]
+    },
+    {
+      "id": "unlim-P11-q105",
+      "qNumber": 81,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A Carnot engine working between $97^\\circ\\text{C}$ and $37^\\circ\\text{C}$ absorbs $740\\,\\text{J}$ of heat from the source per cycle. The work output per cycle is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$120$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$620$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$60$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$240$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_carnot_work (seed=54000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermodynamics",
+        "carnot",
+        "engine"
+      ]
+    },
+    {
+      "id": "unlim-P11-q106",
+      "qNumber": 82,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A Carnot engine working between $177^\\circ\\text{C}$ and $27^\\circ\\text{C}$ absorbs $750\\,\\text{J}$ of heat from the source per cycle. The work output per cycle is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{37500}{59}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$125$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$500$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$250$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_carnot_work (seed=54100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermodynamics",
+        "carnot",
+        "engine"
+      ]
+    },
+    {
+      "id": "unlim-P11-q107",
+      "qNumber": 83,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A Carnot engine working between $277^\\circ\\text{C}$ and $77^\\circ\\text{C}$ absorbs $1050\\,\\text{J}$ of heat from the source per cycle. The work output per cycle is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{2800}{11}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{7350}{11}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{4200}{11}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{2100}{11}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_carnot_work (seed=54200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermodynamics",
+        "carnot",
+        "engine"
+      ]
+    },
+    {
+      "id": "unlim-P11-q108",
+      "qNumber": 84,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A Carnot engine working between $227^\\circ\\text{C}$ and $127^\\circ\\text{C}$ absorbs $900\\,\\text{J}$ of heat from the source per cycle. The work output per cycle is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$90$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$180$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$720$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$120$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_carnot_work (seed=54304)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermodynamics",
+        "carnot",
+        "engine"
+      ]
+    },
+    {
+      "id": "unlim-P11-q109",
+      "qNumber": 85,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A Carnot refrigerator works between $177^\\circ\\text{C}$ and $77^\\circ\\text{C}$. Its coefficient of performance is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{2}{9}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{9}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{7}{2}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$7$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_refrigerator_cop (seed=55000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermodynamics",
+        "carnot",
+        "refrigerator",
+        "cop"
+      ]
+    },
+    {
+      "id": "unlim-P11-q110",
+      "qNumber": 86,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A Carnot refrigerator works between $227^\\circ\\text{C}$ and $27^\\circ\\text{C}$. Its coefficient of performance is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{5}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{3}{2}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{9}{4}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$3$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_refrigerator_cop (seed=55101)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermodynamics",
+        "carnot",
+        "refrigerator",
+        "cop"
+      ]
+    },
+    {
+      "id": "unlim-P11-q111",
+      "qNumber": 87,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A Carnot refrigerator works between $500\\,\\text{K}$ and $300\\,\\text{K}$. Its coefficient of performance is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{3}{2}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{2}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{5}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_refrigerator_cop (seed=55201)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermodynamics",
+        "carnot",
+        "refrigerator",
+        "cop"
+      ]
+    },
+    {
+      "id": "unlim-P11-q112",
+      "qNumber": 88,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A Carnot refrigerator works between $400\\,\\text{K}$ and $300\\,\\text{K}$. Its coefficient of performance is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{1}{4}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$3$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$1$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_refrigerator_cop (seed=55301)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermodynamics",
+        "carnot",
+        "refrigerator",
+        "cop"
+      ]
+    },
+    {
+      "id": "unlim-P11-q113",
+      "qNumber": 89,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An ideal gas describes a clockwise rectangular cycle $A \\to B \\to C \\to D \\to A$ on a P–V diagram: its pressure rises from $2 \\times 10^5\\,\\text{Pa}$ to $5 \\times 10^5\\,\\text{Pa}$ and its volume from $1\\,\\text{m}^3$ to $3\\,\\text{m}^3$. The net work done by the gas in one cycle is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$600000$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$500000$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$1300000$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$300000$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_cyclic_area (seed=56000)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermodynamics",
+        "cyclic",
+        "work"
+      ]
+    },
+    {
+      "id": "unlim-P11-q114",
+      "qNumber": 90,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An ideal gas describes a clockwise rectangular cycle $A \\to B \\to C \\to D \\to A$ on a P–V diagram: its pressure rises from $1 \\times 10^5\\,\\text{Pa}$ to $4 \\times 10^5\\,\\text{Pa}$ and its volume from $2\\,\\text{m}^3$ to $6\\,\\text{m}^3$. The net work done by the gas in one cycle is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$2200000$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$600000$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$700000$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$1200000$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_cyclic_area (seed=56100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermodynamics",
+        "cyclic",
+        "work"
+      ]
+    },
+    {
+      "id": "unlim-P11-q115",
+      "qNumber": 91,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An ideal gas describes a clockwise rectangular cycle $A \\to B \\to C \\to D \\to A$ on a P–V diagram: its pressure rises from $2 \\times 10^5\\,\\text{Pa}$ to $4 \\times 10^5\\,\\text{Pa}$ and its volume from $3\\,\\text{m}^3$ to $6\\,\\text{m}^3$. The net work done by the gas in one cycle is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1200000$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$1800000$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$600000$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$500000$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_cyclic_area (seed=56200)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermodynamics",
+        "cyclic",
+        "work"
+      ]
+    },
+    {
+      "id": "unlim-P11-q116",
+      "qNumber": 92,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An ideal gas describes a clockwise rectangular cycle $A \\to B \\to C \\to D \\to A$ on a P–V diagram: its pressure rises from $3 \\times 10^5\\,\\text{Pa}$ to $5 \\times 10^5\\,\\text{Pa}$ and its volume from $2\\,\\text{m}^3$ to $7\\,\\text{m}^3$. The net work done by the gas in one cycle is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1000000$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$750000$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$500000$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$700000$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_cyclic_area (seed=56300)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "thermodynamics",
+        "cyclic",
+        "work"
+      ]
+    },
+    {
+      "id": "unlim-P11-q117",
+      "qNumber": 93,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A proposed engine absorbs heat from a single reservoir and converts it entirely into work in a cycle. This device is impossible because it violates",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{the Clausius statement}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{the Zeroth law}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{Mayer's relation}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{the Kelvin–Planck statement}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_second_law (seed=57000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "thermodynamics",
+        "second-law",
+        "concept"
+      ]
+    },
+    {
+      "id": "unlim-P11-q118",
+      "qNumber": 94,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Which of the following is the Kelvin–Planck statement of the second law?",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{entropy of an isolated system never decreases}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{energy is conserved in every process}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{heat never flows from cold to hot by itself}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{no cyclic engine can convert heat entirely into work}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_second_law (seed=57100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "thermodynamics",
+        "second-law",
+        "concept"
+      ]
+    },
+    {
+      "id": "unlim-P11-q119",
+      "qNumber": 95,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A proposed device transfers heat from a cold body to a hot body with no work input and no other change. This device is impossible because it violates",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{the Clausius statement}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{the Kelvin–Planck statement}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{the first law}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{the Zeroth law}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_second_law (seed=57200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "thermodynamics",
+        "second-law",
+        "concept"
+      ]
+    },
+    {
+      "id": "unlim-P11-q120",
+      "qNumber": 96,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "Which of the following is the Clausius statement of the second law?",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{internal energy is a state function}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{absolute zero cannot be reached in finite steps}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{heat never flows from cold to hot by itself}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{no cyclic engine can convert heat entirely into work}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_second_law (seed=57301)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "thermodynamics",
+        "second-law",
+        "concept"
+      ]
+    },
+    {
+      "id": "unlim-P11-q121",
+      "qNumber": 97,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "In the free expansion of an ideal gas into vacuum, the change in internal energy ΔU is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{equal to the work done by the gas}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{positive}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{zero}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{negative}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_free_expansion (seed=58000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "thermodynamics",
+        "free-expansion",
+        "concept"
+      ]
+    },
+    {
+      "id": "unlim-P11-q122",
+      "qNumber": 98,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "In a free expansion, the heat absorbed Q and the work done by the gas W are",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{Q = 0 and W = 0}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{Q = 0 and W > 0}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{Q > 0 and W = 0}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{Q > 0 and W > 0}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_free_expansion (seed=58100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "thermodynamics",
+        "free-expansion",
+        "concept"
+      ]
+    },
+    {
+      "id": "unlim-P11-q123",
+      "qNumber": 99,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "For the free expansion of an ideal gas, the relation PV^γ = const",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{applies only for monoatomic gases}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{applies only above room temperature}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{applies exactly, as in any adiabatic change}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{does not apply, as the process is irreversible}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "D"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_free_expansion (seed=58201)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "thermodynamics",
+        "free-expansion",
+        "concept"
+      ]
+    },
+    {
+      "id": "unlim-P11-q124",
+      "qNumber": 100,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An ideal gas expands freely into an evacuated chamber (no external pressure). Its temperature",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\text{rises}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\text{falls}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\text{remains unchanged}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\text{cannot be decided without the equation of state}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_free_expansion (seed=58300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "thermodynamics",
+        "free-expansion",
+        "concept"
+      ]
+    },
+    {
+      "id": "unlim-P11-q125",
+      "qNumber": 101,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An ideal gas ($\\gamma = \\dfrac{7}{5}$) at $300\\,\\text{K}$ is compressed reversibly and adiabatically until its volume is $\\dfrac{1}{32}$ of the initial volume. Its final temperature is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$2400$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$1200$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$9600$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$300$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_adiabatic_temperature (seed=59000)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "thermodynamics",
+        "adiabatic",
+        "temperature"
+      ]
+    },
+    {
+      "id": "unlim-P11-q126",
+      "qNumber": 102,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An ideal gas ($\\gamma = \\dfrac{7}{5}$) at $1400\\,\\text{K}$ expands reversibly and adiabatically until its volume is $32$ times the initial volume. Its final temperature is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$525$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$700$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$350$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$1400$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_adiabatic_temperature (seed=59100)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "thermodynamics",
+        "adiabatic",
+        "temperature"
+      ]
+    },
+    {
+      "id": "unlim-P11-q127",
+      "qNumber": 103,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An ideal gas ($\\gamma = \\dfrac{4}{3}$) at $1050\\,\\text{K}$ expands reversibly and adiabatically until its volume is $27$ times the initial volume. Its final temperature is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1050$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$350$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$175$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{350}{9}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_adiabatic_temperature (seed=59201)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "thermodynamics",
+        "adiabatic",
+        "temperature"
+      ]
+    },
+    {
+      "id": "unlim-P11-q128",
+      "qNumber": 104,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "An ideal gas ($\\gamma = \\dfrac{5}{3}$) at $1200\\,\\text{K}$ expands reversibly and adiabatically until its volume is $8$ times the initial volume. Its final temperature is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$300$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$200$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$150$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$1200$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_adiabatic_temperature (seed=59303)"
+      },
+      "difficulty": "hard",
+      "tags": [
+        "thermodynamics",
+        "adiabatic",
+        "temperature"
+      ]
+    },
+    {
+      "id": "unlim-P11-q129",
+      "qNumber": 105,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A rigid diatomic ideal gas ($\\gamma = \\dfrac{7}{5}$) is at a pressure of $2\\,\\text{bar}$. Its adiabatic bulk modulus is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$2$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{14}{5}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{7}{5}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{28}{15}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_bulk_modulus (seed=60000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "thermodynamics",
+        "adiabatic",
+        "bulk-modulus"
+      ]
+    },
+    {
+      "id": "unlim-P11-q130",
+      "qNumber": 106,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A monoatomic ideal gas ($\\gamma = \\dfrac{5}{3}$) is at a pressure of $2\\,\\text{bar}$. Its adiabatic bulk modulus is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$\\frac{50}{9}$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{5}{3}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{10}{3}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$2$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_bulk_modulus (seed=60100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "thermodynamics",
+        "adiabatic",
+        "bulk-modulus"
+      ]
+    },
+    {
+      "id": "unlim-P11-q131",
+      "qNumber": 107,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A monoatomic ideal gas ($\\gamma = \\dfrac{5}{3}$) is at a pressure of $1\\,\\text{bar}$. Its adiabatic bulk modulus is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{5}{6}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{5}{3}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{25}{9}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_bulk_modulus (seed=60202)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "thermodynamics",
+        "adiabatic",
+        "bulk-modulus"
+      ]
+    },
+    {
+      "id": "unlim-P11-q132",
+      "qNumber": 108,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A polyatomic ideal gas ($\\gamma = \\dfrac{4}{3}$) is at a pressure of $5\\,\\text{bar}$. Its adiabatic bulk modulus is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$5$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$\\frac{20}{3}$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$\\frac{40}{3}$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{80}{9}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_bulk_modulus (seed=60300)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "thermodynamics",
+        "adiabatic",
+        "bulk-modulus"
+      ]
+    },
+    {
+      "id": "unlim-P11-q133",
+      "qNumber": 109,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "In an isothermal expansion, an ideal gas does $560\\,\\text{J}$ of work. The heat absorbed by the gas is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$1120$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$560$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$570$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$280$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_isothermal_split (seed=61000)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "thermodynamics",
+        "isothermal",
+        "first-law"
+      ]
+    },
+    {
+      "id": "unlim-P11-q134",
+      "qNumber": 110,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "In an isothermal expansion, an ideal gas does $190\\,\\text{J}$ of work. The heat absorbed by the gas is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$380$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$152$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$190$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$95$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "C"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_isothermal_split (seed=61100)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "thermodynamics",
+        "isothermal",
+        "first-law"
+      ]
+    },
+    {
+      "id": "unlim-P11-q135",
+      "qNumber": 111,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "In an isothermal expansion, an ideal gas absorbs $275\\,\\text{J}$ of heat. The work done by the gas is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$285$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$275$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$550$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$\\frac{275}{2}$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "B"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_isothermal_split (seed=61200)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "thermodynamics",
+        "isothermal",
+        "first-law"
+      ]
+    },
+    {
+      "id": "unlim-P11-q136",
+      "qNumber": 112,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P11",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "In an isothermal expansion, an ideal gas absorbs $450\\,\\text{J}$ of heat. The work done by the gas is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$450$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$225$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$900$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$300$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_isothermal_split (seed=61301)"
+      },
+      "difficulty": "easy",
+      "tags": [
+        "thermodynamics",
+        "isothermal",
+        "first-law"
       ]
     }
   ]
