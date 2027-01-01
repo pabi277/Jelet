@@ -170,11 +170,18 @@ def _p11_clean(x):
     return x if x.is_Rational else sp.nsimplify(x)
 
 
-def _p11_options(rng, gold, wrong):
+def _p11_round_int(x):
+    """Round to the nearest integer, half up (inputs are positive here)."""
+    return sp.Integer(int(x + sp.Rational(1, 2))) if x >= 0 else -sp.Integer(int(-x + sp.Rational(1, 2)))
+
+
+def _p11_options(rng, gold, wrong, hi=None):
     """Key plus three wrong values. The number of options below the key is drawn
     at random, so the size rank of the key carries no information. The wrong
     answers of the template come first; simple multiples of the key fill gaps.
-    Always exactly three distractors (top-up from the other side)."""
+    Always exactly three distractors (top-up from the other side). With hi set,
+    candidates above hi are pruned (physically impossible options, e.g. a
+    mixing temperature above 100 °C)."""
     gold = _p11_clean(gold)
     pads = [gold * sp.Rational(n, d) for n, d in ((1, 2), (2, 1), (3, 2), (2, 3), (3, 4), (4, 3), (3, 1), (1, 3), (1, 4), (4, 1), (5, 4), (4, 5), (5, 2), (2, 5))]
     if gold.is_Integer:
@@ -183,7 +190,7 @@ def _p11_options(rng, gold, wrong):
     seen, low, high = [gold], [], []
     for x in list(wrong) + pads:
         x = _p11_clean(x)
-        if x <= 0 or x in seen or (gold.is_Rational and not x.is_Rational):
+        if x <= 0 or x in seen or (hi is not None and x > hi) or (gold.is_Rational and not x.is_Rational):
             continue
         if gold.is_Rational and x.is_Rational:
             # Readability (Step-8 delta-2 lesson from P10): a candidate must stay
@@ -217,6 +224,7 @@ class _P11Table(BaseGenerator):
 
     unit_id = "P11"; subject_id = "PHYS"
     NAMES = ""; POOL = (); STEM = ""; CONCEPT = ""; STEPS = ()
+    OPTION_HI = None   # optional upper bound pruning impossible distractors
 
     def stem_text(self, p):
         return self.STEM
@@ -225,7 +233,7 @@ class _P11Table(BaseGenerator):
         raise NotImplementedError
 
     def options(self, rng, p, gold, wrong):
-        return _p11_options(rng, gold, wrong)
+        return _p11_options(rng, gold, wrong, hi=self.OPTION_HI)
 
     def make(self, rng: SeededRNG):
         row = rng.choice(self.POOL)
@@ -314,7 +322,7 @@ class P11MixtureGamma(_P11Table):
 
     template = "tx_mixture_gamma"; difficulty = "medium"; tags = ["thermodynamics", "gamma", "mixture"]
     NAMES = "n1 n2"
-    POOL = [(2, 2), (1, 2), (2, 1), (3, 1), (1, 3), (2, 3)]
+    POOL = [(3, 2), (1, 2), (2, 1), (3, 1), (1, 3), (2, 3)]
     STEM = (r"A closed vessel holds a mixture of $<n1>\,\text{mol}$ of a monoatomic ideal gas "
             r"and $<n2>\,\text{mol}$ of a rigid diatomic ideal gas. The adiabatic index "
             r"$\gamma = C_P/C_V$ of the mixture is")
@@ -354,8 +362,8 @@ class P11VrmsScaling(_P11Table):
     CONCEPT = (r"For an ideal gas $v_{\text{rms}} = \sqrt{3RT/M}$: it depends on the absolute "
                r"temperature only, never on pressure or density at fixed $T$.")
     STEPS = [
-        ("Temperature scaling", r"$v_{\text{rms}} \propto \sqrt{T}$ at fixed gas; a pressure change at constant $T$ leaves it untouched."),
-        ("New speed", r"Initial $<v>\,\text{m/s}$ becomes $<ans>\,\text{m/s}$."),
+        ("Temperature scaling", r"$v_{\text{rms}} \propto \sqrt{T}$ at fixed gas; a pressure change at constant $T$ leaves it untouched. Here the speed is multiplied by the factor $<fac>$."),
+        ("New speed", r"$v' = <v> \times <fac> = <ans>\,\text{m/s}$."),
     ]
 
     def solve(self, p):
@@ -534,33 +542,45 @@ class P11HeatingCurve(_P11Table):
 
 class P11PhaseMixing(_P11Table):
     """Tier 1 — PYQ-backed (JELET 2025 q069, multi-correct steam+ice form;
-    single-correct variant: final equilibrium temperature). Numbers re-drawn;
-    all rows satisfy: all steam condenses and all ice melts."""
+    single-correct variant: final equilibrium temperature). Heat balance:
+    the steam side releases latent heat PLUS cooling of the condensate from
+    100 °C to T, i.e. ms[540 + (100 − T)] = mi[80 + T] (S = 1 cal/g°C);
+    forgetting the condensate-cooling term is the designed trap (and was
+    the round-1 build's own error, caught at Step 8). Numbers re-drawn;
+    every pool row sits strictly inside the all-condense/all-melt regime
+    (solve asserts 0 < T < 100). Distractors are capped at 100 °C."""
 
     template = "tx_phase_mixing"; difficulty = "medium"; tags = ["thermodynamics", "calorimetry", "phase-change"]
     NAMES = "ms mi"
-    POOL = [(1, 4), (2, 6), (1, 6), (4, 12), (2, 9), (3, 10)]
+    OPTION_HI = 100
+    POOL = [(1, 4), (2, 7), (1, 6), (2, 9), (3, 10), (1, 5)]
     STEM = (r"$<ms>\,\text{kg}$ of steam at $100^\circ\text{C}$ is mixed with $<mi>\,\text{kg}$ of ice "
             r"at $0^\circ\text{C}$ in an insulated vessel. Given $S_{\text{water}} = 1\,\text{cal/g}^\circ\text{C}$, "
             r"$L_F = 80\,\text{cal/g}$ and $L_V = 540\,\text{cal/g}$, the final equilibrium "
             r"temperature of the mixture is")
-    CONCEPT = (r"Heat lost by the condensing steam melts the ice and warms the water: "
-               r"$m_s L_V = m_i L_F + (m_s + m_i) S T$ in consistent units.")
+    CONCEPT = (r"Heat lost by the condensing steam — latent heat plus cooling of the "
+               r"condensate from $100^\circ\text{C}$ down to the final $T$ — melts the ice "
+               r"and warms its water: $m_s[540 + (100-T)] = m_i[80+T]$ (kcal, "
+               r"$S = 1\,\text{cal/g}^\circ\text{C}$).")
     STEPS = [
-        ("Heat balance", r"Condensing $<ms>\,\text{kg}$ steam releases $<ms> \times 540$ kcal; melting $<mi>\,\text{kg}$ ice takes $<mi> \times 80$ kcal; the excess warms all the water."),
-        ("Equilibrium", r"$T = (<cn> - <ml>)/(<ms> + <mi>) = <ans>^\circ\text{C}$ with $S = 1\,\text{cal/g}^\circ\text{C}$."),
+        ("Heat balance", r"Condensing $<ms>\,\text{kg}$ of steam releases $<ms> \times 540$ kcal, and cooling that condensate to the final $T$ releases a further $<ms>(100-T)$ kcal. Melting $<mi>\,\text{kg}$ of ice takes $<mi> \times 80$ kcal, and warming the melt water to $T$ takes $<mi>T$ kcal."),
+        ("Equilibrium", r"$<ms>[540+(100-T)] = <mi>[80+T]$, so $T = (<cn> - <ml>)/(<ms> + <mi>) = <ans>^\circ\text{C}$."),
     ]
 
     def solve(self, p):
-        cn = p.ms * 540
-        ml = p.mi * 80
-        gold = (cn - ml) / (p.ms + p.mi)
-        return gold, [cn / (p.ms + p.mi), sp.Rational(100, 1) - gold, (cn - ml) / p.mi], {"cn": cn, "ml": ml}
+        # ms[540 + (100-T)] = mi[80 + T]  =>  T = (640 ms - 80 mi)/(ms + mi)
+        gold = (640 * p.ms - 80 * p.mi) / (p.ms + p.mi)
+        assert 0 < gold < 100, "phase-mixing pool row outside the all-condense/all-melt regime"
+        old_law = (540 * p.ms - 80 * p.mi) / (p.ms + p.mi)   # condensate cooling forgotten
+        forgot_melt = 640 * p.ms / (p.ms + p.mi)             # latent heat of fusion forgotten
+        return gold, [old_law, forgot_melt, 100 - gold], {"cn": 640 * p.ms, "ml": 80 * p.mi}
 
 
 class P11FirstLawNumeric(_P11Table):
     """Tier 2 — canonical gap-fill (first law ΔU = Q − W, physics convention;
-    three ask directions)."""
+    three ask directions). The same numeric shape appears as jelet-2022-q084
+    (tagged C05 in the papers); kept Tier-2 here since that item is not
+    P11-tagged."""
 
     template = "tx_first_law_numeric"; difficulty = "easy"; tags = ["thermodynamics", "first-law"]
     NAMES = "kind q w du"
@@ -576,7 +596,7 @@ class P11FirstLawNumeric(_P11Table):
     )
     CONCEPT = r"Physics sign convention: $\Delta Q = \Delta U + W$, so $\Delta U = Q - W$ with $W$ the work done by the gas."
     STEPS = [
-        ("First law", r"Apply $\Delta U = Q - W$ with the stated values."),
+        ("First law", r"Apply $\Delta U = Q - W$ (physics convention) with the stated values: $<eq> = <ans>\,\text{J}$."),
         ("Result", r"The asked quantity is $<ans>\,\text{J}$."),
     ]
 
@@ -587,13 +607,16 @@ class P11FirstLawNumeric(_P11Table):
         if p.kind == 0:
             gold = p.q - p.w
             wrong = [p.q + p.w, p.w, p.du]
+            eq = f"{p.q} - {p.w}"
         elif p.kind == 1:
             gold = p.q - p.du
             wrong = [p.q + p.du, p.du, p.w]
+            eq = f"{p.q} - {p.du}"
         else:
             gold = p.du + p.w
             wrong = [p.du - p.w if p.du > p.w else p.du + p.w + 10, p.du, p.w]
-        return gold, wrong, {}
+            eq = f"{p.du} + {p.w}"
+        return gold, wrong, {"eq": eq}
 
 
 class P11GammaFromF(_P11Table):
@@ -640,12 +663,15 @@ class P11IsothermalWork(_P11Table):
                r"$W = \int P\,dV = nRT\ln(V_2/V_1)$.")
     STEPS = [
         ("Isothermal work", r"$W = nRT\ln(V_2/V_1) = <n> \times 8.314 \times <T> \times <lnval>$."),
-        ("Work", r"$W = <ans>\,\text{J}$."),
+        ("Work", r"$W \approx <ans>\,\text{J}$ (nearest joule; the printed logarithm has three decimals)."),
     ]
 
     def solve(self, p):
-        gold = p.n * R * p.T * p.lnval
-        return gold, [p.n * R * p.T * (p.lnv - 1), p.n * R * p.T, gold / 2], {}
+        # Inputs carry 3-4 significant figures; the key is rounded to the
+        # nearest joule rather than printed as a many-digit exact fraction.
+        gold = _p11_round_int(p.n * R * p.T * p.lnval)
+        wrong = [_p11_round_int(p.n * R * p.T * (p.lnv - 1)), _p11_round_int(p.n * R * p.T), gold / 2]
+        return gold, wrong, {}
 
 
 class P11IsochoricHeat(_P11Table):
@@ -962,7 +988,7 @@ class P11IsothermalSplit(_P11Table):
     CONCEPT = (r"For an ideal gas $U$ depends on $T$ only, so isothermally $\Delta U = 0$ and "
                r"$Q = W$ by the first law.")
     STEPS = [
-        ("Isothermal split", r"$\Delta U = 0$ forces $Q = W$."),
+        ("Isothermal split", r"$\Delta U = 0$ forces $Q = W$: <split>."),
         ("Asked quantity", r"It equals $<ans>\,\text{J}$."),
     ]
 
@@ -970,4 +996,8 @@ class P11IsothermalSplit(_P11Table):
         return self.STEMS[int(p.kind)]
 
     def solve(self, p):
-        return p.q, [p.q / 2, 2 * p.q, p.q + 10], {}
+        if p.kind == 0:
+            split = f"the absorbed heat is ${p.q}\\,\\text{{J}}$, and that is exactly the work done by the gas"
+        else:
+            split = f"the work done by the gas is ${p.q}\\,\\text{{J}}$, and that is exactly the heat absorbed"
+        return p.q, [p.q / 2, 2 * p.q, p.q + 10], {"split": split}

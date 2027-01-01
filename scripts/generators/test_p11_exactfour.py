@@ -126,7 +126,8 @@ def _gff(s):
 
 def _iso_work(s):
     lnval = sp.Rational(re.search(r"\\ln \d+ = ([\d.]+)", s).group(1))
-    return _read("^", s) * sp.Rational(8314, 1000) * _read("gas at $", s) * lnval
+    x = _read("^", s) * sp.Rational(8314, 1000) * _read("gas at $", s) * lnval
+    return sp.Integer(int(x + sp.Rational(1, 2)))   # key is rounded to the nearest joule
 
 
 def _fridge(s):
@@ -152,7 +153,7 @@ FORMULAS = {
     "tx_adiabatic_gamma": lambda v, s: 1 + sp.log(v("temperature ends at $") / v("gas at $"))
                                       / sp.log(1 / v("volume becomes $")),
     "tx_mixing_temperature": lambda v, s: _mix_temp(s),
-    "tx_phase_mixing": lambda v, s: (540 * v("^") - 80 * v("mixed with $")) / (v("^") + v("mixed with $")),
+    "tx_phase_mixing": lambda v, s: (640 * v("^") - 80 * v("mixed with $")) / (v("^") + v("mixed with $")),
     "tx_first_law_numeric": lambda v, s: _fln(s),
     "tx_gamma_from_f": lambda v, s: _gff(s),
     "tx_isothermal_work": lambda v, s: _iso_work(s),
@@ -317,8 +318,13 @@ class P11ExactFourRegression(unittest.TestCase):
             ("tx_adiabatic_gamma", {"t1": 300, "t2": 1200, "vf": r"\dfrac{1}{8}"}, F(5, 3)),
             ("tx_adiabatic_gamma", {"t1": 1200, "t2": 300, "vf": "8"}, F(5, 3)),
             ("tx_mixing_temperature", {"ta": 10, "tb": 15, "tc": 20, "tab": 13, "tbc": 16}, F(140, 11)),  # JELET 2025 q061 (key A)
-            ("tx_phase_mixing", {"ms": 1, "mi": 4}, 44),
-            ("tx_phase_mixing", {"ms": 2, "mi": 6}, 75),
+            # Hand-derived calorie balances (Step-8 round-1 BLOCKER: forgetting
+            # condensate cooling 100->T shared by generator/SPEC/test hid the
+            # wrong law; anchors now come from the arithmetic itself):
+            # (1,4): 540 + (100-T) = 4*(80+T)  ->  320 = 5T  ->  T = 64
+            ("tx_phase_mixing", {"ms": 1, "mi": 4}, 64),
+            # (2,9): 2*540 + 2*(100-T) = 9*(80+T)  ->  560 = 11T  ->  T = 560/11
+            ("tx_phase_mixing", {"ms": 2, "mi": 9}, F(560, 11)),
             ("tx_first_law_numeric", {"q": 250, "w": 90, "du": 0, "k1": 0, "k2": 0}, 160),
             ("tx_first_law_numeric", {"q": 300, "w": 0, "du": 190, "k1": 1, "k2": 0}, 110),
             ("tx_first_law_numeric", {"q": 0, "w": 140, "du": 230, "k1": 1, "k2": 1}, 370),
@@ -346,9 +352,10 @@ class P11ExactFourRegression(unittest.TestCase):
         for tpl, params, expected in cases:
             self.assertEqual(sp.simplify(SPECS[tpl]["compute"](params) - expected), 0, tpl)
         # isothermal work with the printed constants: 1 * 8.314 * 300 * 0.693
+        # = 1728.4806, keyed rounded to the nearest joule
         iso = SPECS["tx_isothermal_work"]["compute"](
             {"n": sp.Integer(1), "T": sp.Integer(300), "lnv": sp.Integer(2), "lnarg": sp.Integer(2), "lnval": F(693, 1000)})
-        self.assertEqual(sp.simplify(iso - F(8642403, 5000)), 0)
+        self.assertEqual(sp.simplify(iso - 1728), 0)
         # text judges on JELET-shaped asks (2024-q053, 2024-q070)
         self.assertEqual(_p11_first_law_statement_judge(
             {"ask": "Which quantity does the first law of thermodynamics state is conserved in every process?"}, []),
@@ -685,6 +692,7 @@ class P11ExactFourRegression(unittest.TestCase):
         self.assertNotIn((10, 15, 20, 13, 16), P11.P11MixingTemperature.POOL)  # jelet-2025-q061
         self.assertNotIn((5, 10), P11.P11PhaseMixing.POOL)                  # jelet-2025-q069 (ms,mi)
         self.assertNotIn((1, 1), P11.P11MixtureGamma.POOL)                  # jelet-2022-q066 (1 mol + 1 mol)
+        self.assertNotIn((2, 2), P11.P11MixtureGamma.POOL)                  # jelet-2022-q066 at 2x scale (Step-8 minor)
         # no official stem text in any shipped stem
         for q in self.bank["questions"]:
             stem = q["stemLatex"]

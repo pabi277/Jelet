@@ -487,12 +487,12 @@
         {
           "stepNumber": 1,
           "title": "Temperature scaling",
-          "bodyLatex": "$v_{\\text{rms}} \\propto \\sqrt{T}$ at fixed gas; a pressure change at constant $T$ leaves it untouched."
+          "bodyLatex": "$v_{\\text{rms}} \\propto \\sqrt{T}$ at fixed gas; a pressure change at constant $T$ leaves it untouched. Here the speed is multiplied by the factor $3$."
         },
         {
           "stepNumber": 2,
           "title": "New speed",
-          "bodyLatex": "Initial $150\\,\\text{m/s}$ becomes $450\\,\\text{m/s}$."
+          "bodyLatex": "$v' = 150 \\times 3 = 450\\,\\text{m/s}$."
         }
       ],
       "verification": {
@@ -507,12 +507,12 @@
         {
           "stepNumber": 1,
           "title": "Temperature scaling",
-          "bodyLatex": "$v_{\\text{rms}} \\propto \\sqrt{T}$ at fixed gas; a pressure change at constant $T$ leaves it untouched."
+          "bodyLatex": "$v_{\\text{rms}} \\propto \\sqrt{T}$ at fixed gas; a pressure change at constant $T$ leaves it untouched. Here the speed is multiplied by the factor $1$."
         },
         {
           "stepNumber": 2,
           "title": "New speed",
-          "bodyLatex": "Initial $250\\,\\text{m/s}$ becomes $250\\,\\text{m/s}$."
+          "bodyLatex": "$v' = 250 \\times 1 = 250\\,\\text{m/s}$."
         }
       ],
       "verification": {
@@ -527,12 +527,12 @@
         {
           "stepNumber": 1,
           "title": "Temperature scaling",
-          "bodyLatex": "$v_{\\text{rms}} \\propto \\sqrt{T}$ at fixed gas; a pressure change at constant $T$ leaves it untouched."
+          "bodyLatex": "$v_{\\text{rms}} \\propto \\sqrt{T}$ at fixed gas; a pressure change at constant $T$ leaves it untouched. Here the speed is multiplied by the factor $1/2$."
         },
         {
           "stepNumber": 2,
           "title": "New speed",
-          "bodyLatex": "Initial $400\\,\\text{m/s}$ becomes $200\\,\\text{m/s}$."
+          "bodyLatex": "$v' = 400 \\times 1/2 = 200\\,\\text{m/s}$."
         }
       ],
       "verification": {
@@ -547,12 +547,12 @@
         {
           "stepNumber": 1,
           "title": "Temperature scaling",
-          "bodyLatex": "$v_{\\text{rms}} \\propto \\sqrt{T}$ at fixed gas; a pressure change at constant $T$ leaves it untouched."
+          "bodyLatex": "$v_{\\text{rms}} \\propto \\sqrt{T}$ at fixed gas; a pressure change at constant $T$ leaves it untouched. Here the speed is multiplied by the factor $2$."
         },
         {
           "stepNumber": 2,
           "title": "New speed",
-          "bodyLatex": "Initial $200\\,\\text{m/s}$ becomes $400\\,\\text{m/s}$."
+          "bodyLatex": "$v' = 200 \\times 2 = 400\\,\\text{m/s}$."
         }
       ],
       "verification": {
@@ -902,83 +902,83 @@
       }
     },
     "unlim-P11-q077": {
-      "conceptSummary": "Heat lost by the condensing steam melts the ice and warms the water: $m_s L_V = m_i L_F + (m_s + m_i) S T$ in consistent units.",
+      "conceptSummary": "Heat lost by the condensing steam — latent heat plus cooling of the condensate from $100^\\circ\\text{C}$ down to the final $T$ — melts the ice and warms its water: $m_s[540 + (100-T)] = m_i[80+T]$ (kcal, $S = 1\\,\\text{cal/g}^\\circ\\text{C}$).",
       "steps": [
         {
           "stepNumber": 1,
           "title": "Heat balance",
-          "bodyLatex": "Condensing $2\\,\\text{kg}$ steam releases $2 \\times 540$ kcal; melting $6\\,\\text{kg}$ ice takes $6 \\times 80$ kcal; the excess warms all the water."
+          "bodyLatex": "Condensing $2\\,\\text{kg}$ of steam releases $2 \\times 540$ kcal, and cooling that condensate to the final $T$ releases a further $2(100-T)$ kcal. Melting $7\\,\\text{kg}$ of ice takes $7 \\times 80$ kcal, and warming the melt water to $T$ takes $7T$ kcal."
         },
         {
           "stepNumber": 2,
           "title": "Equilibrium",
-          "bodyLatex": "$T = (1080 - 480)/(2 + 6) = 75^\\circ\\text{C}$ with $S = 1\\,\\text{cal/g}^\\circ\\text{C}$."
+          "bodyLatex": "$2[540+(100-T)] = 7[80+T]$, so $T = (1280 - 560)/(2 + 7) = 80^\\circ\\text{C}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: 75."
+        "note": "sympy: 80."
       }
     },
     "unlim-P11-q078": {
-      "conceptSummary": "Heat lost by the condensing steam melts the ice and warms the water: $m_s L_V = m_i L_F + (m_s + m_i) S T$ in consistent units.",
+      "conceptSummary": "Heat lost by the condensing steam — latent heat plus cooling of the condensate from $100^\\circ\\text{C}$ down to the final $T$ — melts the ice and warms its water: $m_s[540 + (100-T)] = m_i[80+T]$ (kcal, $S = 1\\,\\text{cal/g}^\\circ\\text{C}$).",
       "steps": [
         {
           "stepNumber": 1,
           "title": "Heat balance",
-          "bodyLatex": "Condensing $2\\,\\text{kg}$ steam releases $2 \\times 540$ kcal; melting $9\\,\\text{kg}$ ice takes $9 \\times 80$ kcal; the excess warms all the water."
+          "bodyLatex": "Condensing $3\\,\\text{kg}$ of steam releases $3 \\times 540$ kcal, and cooling that condensate to the final $T$ releases a further $3(100-T)$ kcal. Melting $10\\,\\text{kg}$ of ice takes $10 \\times 80$ kcal, and warming the melt water to $T$ takes $10T$ kcal."
         },
         {
           "stepNumber": 2,
           "title": "Equilibrium",
-          "bodyLatex": "$T = (1080 - 720)/(2 + 9) = \\frac{360}{11}^\\circ\\text{C}$ with $S = 1\\,\\text{cal/g}^\\circ\\text{C}$."
+          "bodyLatex": "$3[540+(100-T)] = 10[80+T]$, so $T = (1920 - 800)/(3 + 10) = \\frac{1120}{13}^\\circ\\text{C}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: 360/11."
+        "note": "sympy: 1120/13."
       }
     },
     "unlim-P11-q079": {
-      "conceptSummary": "Heat lost by the condensing steam melts the ice and warms the water: $m_s L_V = m_i L_F + (m_s + m_i) S T$ in consistent units.",
+      "conceptSummary": "Heat lost by the condensing steam — latent heat plus cooling of the condensate from $100^\\circ\\text{C}$ down to the final $T$ — melts the ice and warms its water: $m_s[540 + (100-T)] = m_i[80+T]$ (kcal, $S = 1\\,\\text{cal/g}^\\circ\\text{C}$).",
       "steps": [
         {
           "stepNumber": 1,
           "title": "Heat balance",
-          "bodyLatex": "Condensing $3\\,\\text{kg}$ steam releases $3 \\times 540$ kcal; melting $10\\,\\text{kg}$ ice takes $10 \\times 80$ kcal; the excess warms all the water."
+          "bodyLatex": "Condensing $1\\,\\text{kg}$ of steam releases $1 \\times 540$ kcal, and cooling that condensate to the final $T$ releases a further $1(100-T)$ kcal. Melting $5\\,\\text{kg}$ of ice takes $5 \\times 80$ kcal, and warming the melt water to $T$ takes $5T$ kcal."
         },
         {
           "stepNumber": 2,
           "title": "Equilibrium",
-          "bodyLatex": "$T = (1620 - 800)/(3 + 10) = \\frac{820}{13}^\\circ\\text{C}$ with $S = 1\\,\\text{cal/g}^\\circ\\text{C}$."
+          "bodyLatex": "$1[540+(100-T)] = 5[80+T]$, so $T = (640 - 400)/(1 + 5) = 40^\\circ\\text{C}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: 820/13."
+        "note": "sympy: 40."
       }
     },
     "unlim-P11-q080": {
-      "conceptSummary": "Heat lost by the condensing steam melts the ice and warms the water: $m_s L_V = m_i L_F + (m_s + m_i) S T$ in consistent units.",
+      "conceptSummary": "Heat lost by the condensing steam — latent heat plus cooling of the condensate from $100^\\circ\\text{C}$ down to the final $T$ — melts the ice and warms its water: $m_s[540 + (100-T)] = m_i[80+T]$ (kcal, $S = 1\\,\\text{cal/g}^\\circ\\text{C}$).",
       "steps": [
         {
           "stepNumber": 1,
           "title": "Heat balance",
-          "bodyLatex": "Condensing $4\\,\\text{kg}$ steam releases $4 \\times 540$ kcal; melting $12\\,\\text{kg}$ ice takes $12 \\times 80$ kcal; the excess warms all the water."
+          "bodyLatex": "Condensing $2\\,\\text{kg}$ of steam releases $2 \\times 540$ kcal, and cooling that condensate to the final $T$ releases a further $2(100-T)$ kcal. Melting $9\\,\\text{kg}$ of ice takes $9 \\times 80$ kcal, and warming the melt water to $T$ takes $9T$ kcal."
         },
         {
           "stepNumber": 2,
           "title": "Equilibrium",
-          "bodyLatex": "$T = (2160 - 960)/(4 + 12) = 75^\\circ\\text{C}$ with $S = 1\\,\\text{cal/g}^\\circ\\text{C}$."
+          "bodyLatex": "$2[540+(100-T)] = 9[80+T]$, so $T = (1280 - 720)/(2 + 9) = \\frac{560}{11}^\\circ\\text{C}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: 75."
+        "note": "sympy: 560/11."
       }
     },
     "unlim-P11-q081": {
@@ -987,7 +987,7 @@
         {
           "stepNumber": 1,
           "title": "First law",
-          "bodyLatex": "Apply $\\Delta U = Q - W$ with the stated values."
+          "bodyLatex": "Apply $\\Delta U = Q - W$ (physics convention) with the stated values: $320 - 140 = 180\\,\\text{J}$."
         },
         {
           "stepNumber": 2,
@@ -1007,7 +1007,7 @@
         {
           "stepNumber": 1,
           "title": "First law",
-          "bodyLatex": "Apply $\\Delta U = Q - W$ with the stated values."
+          "bodyLatex": "Apply $\\Delta U = Q - W$ (physics convention) with the stated values: $420 - 250 = 170\\,\\text{J}$."
         },
         {
           "stepNumber": 2,
@@ -1027,7 +1027,7 @@
         {
           "stepNumber": 1,
           "title": "First law",
-          "bodyLatex": "Apply $\\Delta U = Q - W$ with the stated values."
+          "bodyLatex": "Apply $\\Delta U = Q - W$ (physics convention) with the stated values: $160 + 85 = 245\\,\\text{J}$."
         },
         {
           "stepNumber": 2,
@@ -1047,7 +1047,7 @@
         {
           "stepNumber": 1,
           "title": "First law",
-          "bodyLatex": "Apply $\\Delta U = Q - W$ with the stated values."
+          "bodyLatex": "Apply $\\Delta U = Q - W$ (physics convention) with the stated values: $260 - 150 = 110\\,\\text{J}$."
         },
         {
           "stepNumber": 2,
@@ -1152,13 +1152,13 @@
         {
           "stepNumber": 2,
           "title": "Work",
-          "bodyLatex": "$W = \\frac{4568543}{1250}\\,\\text{J}$."
+          "bodyLatex": "$W \\approx 3655\\,\\text{J}$ (nearest joule; the printed logarithm has three decimals)."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: 4568543/1250."
+        "note": "sympy: 3655."
       }
     },
     "unlim-P11-q090": {
@@ -1172,13 +1172,13 @@
         {
           "stepNumber": 2,
           "title": "Work",
-          "bodyLatex": "$W = \\frac{13705629}{5000}\\,\\text{J}$."
+          "bodyLatex": "$W \\approx 2741\\,\\text{J}$ (nearest joule; the printed logarithm has three decimals)."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: 13705629/5000."
+        "note": "sympy: 2741."
       }
     },
     "unlim-P11-q091": {
@@ -1192,13 +1192,13 @@
         {
           "stepNumber": 2,
           "title": "Work",
-          "bodyLatex": "$W = \\frac{8642403}{2500}\\,\\text{J}$."
+          "bodyLatex": "$W \\approx 3457\\,\\text{J}$ (nearest joule; the printed logarithm has three decimals)."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: 8642403/2500."
+        "note": "sympy: 3457."
       }
     },
     "unlim-P11-q092": {
@@ -1212,13 +1212,13 @@
         {
           "stepNumber": 2,
           "title": "Work",
-          "bodyLatex": "$W = \\frac{25927209}{5000}\\,\\text{J}$."
+          "bodyLatex": "$W \\approx 5185\\,\\text{J}$ (nearest joule; the printed logarithm has three decimals)."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: 25927209/5000."
+        "note": "sympy: 5185."
       }
     },
     "unlim-P11-q093": {
@@ -1987,7 +1987,7 @@
         {
           "stepNumber": 1,
           "title": "Isothermal split",
-          "bodyLatex": "$\\Delta U = 0$ forces $Q = W$."
+          "bodyLatex": "$\\Delta U = 0$ forces $Q = W$: the work done by the gas is $560\\,\\text{J}$, and that is exactly the heat absorbed."
         },
         {
           "stepNumber": 2,
@@ -2007,7 +2007,7 @@
         {
           "stepNumber": 1,
           "title": "Isothermal split",
-          "bodyLatex": "$\\Delta U = 0$ forces $Q = W$."
+          "bodyLatex": "$\\Delta U = 0$ forces $Q = W$: the work done by the gas is $190\\,\\text{J}$, and that is exactly the heat absorbed."
         },
         {
           "stepNumber": 2,
@@ -2027,7 +2027,7 @@
         {
           "stepNumber": 1,
           "title": "Isothermal split",
-          "bodyLatex": "$\\Delta U = 0$ forces $Q = W$."
+          "bodyLatex": "$\\Delta U = 0$ forces $Q = W$: the absorbed heat is $275\\,\\text{J}$, and that is exactly the work done by the gas."
         },
         {
           "stepNumber": 2,
@@ -2047,7 +2047,7 @@
         {
           "stepNumber": 1,
           "title": "Isothermal split",
-          "bodyLatex": "$\\Delta U = 0$ forces $Q = W$."
+          "bodyLatex": "$\\Delta U = 0$ forces $Q = W$: the absorbed heat is $450\\,\\text{J}$, and that is exactly the work done by the gas."
         },
         {
           "stepNumber": 2,

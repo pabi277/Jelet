@@ -6403,3 +6403,62 @@ Status: build complete at `edab7ef`; **pending Step-8 independent
 review** (prompt issued in chat). Tracker stays NOT STARTED until
 APPROVE + Step 9 (P10 precedent).
 Build milestone mail ID `1a2d0ae24dd46556`.
+
+## P11 Step-8 round-1 remediation (2026-12-20)
+
+Reviewer verdict: CHANGES REQUIRED — 1 BLOCKER + 7 MINOR (mail
+`1a2d0ead38b3c551`); all other gates green at `edab7ef` (92/96 keys
+hand-re-derived, ~3,000 machine draws, rebuild byte-identical).
+
+**BLOCKER — `tx_phase_mixing` heat law wrong.** The shipped law
+`T = (540·m_s − 80·m_i)/(m_s + m_i)` drops the condensate cooling term
+`m_s·(100 − T)`; the correct balance
+`m_s[540 + (100 − T)] = m_i[80 + T]` gives
+`T = (640·m_s − 80·m_i)/(m_s + m_i)`. Mis-keyed shipped items:
+q077 (key 75, correct 100), q078 (360/11 vs 560/11), q079 (820/13 vs
+1120/13), q080 (75 vs 100). The template's own anchor jelet-2025-q069
+(5 kg + 10 kg → 100 °C) contradicts the shipped law (128 °C). Generator,
+verify SPEC, and test FORMULAS all encoded the same wrong law, so every
+author gate stayed green — the test anchors/pins now carry hand-derived
+calorie balances (`(1,4) → 64`, `(2,9) → 560/11`) instead of generator
+outputs, and `solve()` asserts `0 < T < 100`. Pool re-tuned (old rows
+(2,6)/(4,12) land exactly on 100 °C under the correct law):
+`[(1,4),(2,7),(1,6),(2,9),(3,10),(1,5)]` → T = 64, 80, 40, 560/11,
+1120/13, 160/7. Distractors now include the old-law value as the
+designed trap. SPEC lambda and test FORMULA corrected to 640.
+
+**Minors fixed:**
+- Impossible options above 100 °C on q077 pruned (`OPTION_HI = 100`
+  threaded through `_p11_options(..., hi=)`), key and pads unaffected.
+- `tx_isothermal_work` false-precision keys (q089–q092, e.g.
+  `4568543/1250`): key and distractors rounded to the nearest joule
+  (half-up); SPEC judge and test second-path reader round identically;
+  step text states the rounding and why.
+- Thin steps enriched on the 12 numeric items: `tx_vrms_scaling`
+  (q053–q056, printed `<fac>` factor), `tx_first_law_numeric`
+  (q081–q084, printed `<eq>` arithmetic; docstring now notes the shape
+  matches C05-tagged jelet-2022-q084 — kept Tier-2 as that item is not
+  P11-tagged), `tx_isothermal_split` (q133–q136, printed `<split>`).
+- Mixture-gamma pool row (2,2) — the jelet-2022-q066 (1,1) row at 2×
+  scale, reachable but unshipped — replaced by (3,2); test guard added.
+
+**Accepted as-is:** `tx_isobaric_work_fraction` q046 2/5 figure overlap
+(documented at build; reviewer accepted).
+
+**Authoring catch during re-gating:** the enriched steps first shipped
+with two unbalanced `$` spans (vrms `<fac>` unclosed; isothermal-split
+`<split>` opened inside math) — caught by verify_bank's dollar-pairing
+check on the rebuild; fixed, rebuilt, gates re-run clean.
+
+**Gates (round-1 remediation):** verify_bank --all 42 / 4,236 / 0 ·
+render_check 42 / 4,236 / 0 · verify_corpus 400/400 ·
+verify_solutions_sympy 400/400 (pre-existing 2025-Q39 note) ·
+check_tokens_and_links PASSED (630 files) · bump_version --check in
+sync · exact-four regression 19/19 · P10 regression guard 20/20 ·
+node suite excl. phase18 269/269 EXIT 0 · phase18 tamper test pass
+(test 1's --check assertion flagged the committed report stale after
+the pool changes; regenerated in place — P11 capacity 471→470, total
+24,360→24,359, shipped total unchanged 4,236 — direct --check EXIT 0).
+
+Status: remediation committed on this branch; **delta re-review
+pending**. Tracker stays NOT STARTED until APPROVE + Step 9.

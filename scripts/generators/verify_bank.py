@@ -1937,10 +1937,12 @@ def _p11_first_law_numeric_judge(p):
 def _p11_isothermal_work_judge(p):
     # The volume factor, the argument of the printed ln, and its printed
     # value must agree (2 <-> ln 2 = 0.693, 3 <-> ln 3 = 1.099); trebling any
-    # one print alone is rejected.
+    # one print alone is rejected. The key is the exact product rounded to
+    # the nearest joule (the generator prints three-decimal logarithms).
     if p["lnarg"] != p["lnv"] or (p["lnv"], p["lnval"]) not in ((2, sp.Rational(693, 1000)), (3, sp.Rational(1099, 1000))):
         raise AssertionError(f"P11 isothermal-work ln prints {p['lnv']}, {p['lnarg']}, {p['lnval']}")
-    return p["n"] * sp.Rational(8314, 1000) * p["T"] * p["lnval"]
+    x = p["n"] * sp.Rational(8314, 1000) * p["T"] * p["lnval"]
+    return sp.Integer(int(x + sp.Rational(1, 2))) if x >= 0 else -sp.Integer(int(-x + sp.Rational(1, 2)))
 
 
 def _p11_refrigerator_judge(p):
@@ -7361,7 +7363,7 @@ SPECS = {
     "tx_phase_mixing": _p11_spec(
         (r"of steam at $100^\circ\text{C}$ is mixed with", "insulated vessel",
          "$L_F = 80", "$L_V = 540", "final equilibrium"),
-        lambda p: (p["ms"] * 540 - p["mi"] * 80) / (p["ms"] + p["mi"]),
+        lambda p: (p["ms"] * 640 - p["mi"] * 80) / (p["ms"] + p["mi"]),
         ms=r"$#\,\text{kg}$ of steam", mi=r"mixed with $#\,\text{kg}$ of ice"),
     "tx_first_law_numeric": _p11_spec(
         ("ideal-gas system", "internal energy"), _p11_first_law_numeric_judge,
