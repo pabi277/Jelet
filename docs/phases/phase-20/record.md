@@ -6325,3 +6325,4 @@ processes, Carnot), log-family rendering burden.
 questions** (legacy first-four retained byte-identical at original IDs;
 new items q041–q136). Unlimited total 4,164 → **4,236**; phase17 harness
 totals + calibration capacity change accordingly (fresh gates required).
+Preflight committed `a805e3e`; kickoff mail `1a2d04a0ea5103e5`.
