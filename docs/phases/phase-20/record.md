@@ -6748,3 +6748,4 @@ Unlimited total 4,304 → **4,368**; phase17 harness totals + calibration
 capacity change accordingly (fresh gates required).
 
 Status: Step 0 complete; authoring next. Tracker counts updated at build.
+Kickoff mail ID `1a2d5162642f883a`.
