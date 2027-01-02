@@ -2268,7 +2268,7 @@ _P12_WATER_GOLDS = {
     'When a concave mirror is placed wholly beneath the surface of water, its focal length there, as compared with in air, is': '\\text{unchanged}',
     'A convex mirror works in air, and is then taken completely under oil. Its focal length': '\\text{remains unchanged}',
     "Unlike a lens, a spherical mirror's focal length when immersed in a liquid is": '\\text{unchanged}',
-    'A spherical mirror whose radius of curvature measures 40 cm is lowered under water. The magnitude of its focal length there is': '\\text{still 20 cm}',
+    'A spherical mirror whose radius of curvature measures 50 cm is lowered under water. The magnitude of its focal length there is': '\\text{still 25 cm}',
 }
 
 def _p12_water_judge(p, opts):
@@ -2279,7 +2279,7 @@ def _p12_water_judge(p, opts):
 _P12_CONVEX_NATURE_GOLDS = {
     'A real object is placed at an arbitrary distance in front of a convex mirror. The image formed is always': '\\text{virtual, upright and diminished}',
     'An object beyond the focal point of a convex mirror forms an image that is': '\\text{virtual, upright and diminished}',
-    'An object between the pole and the focus of a convex mirror forms an image that is': '\\text{virtual, upright and diminished}',
+    'A real object close to the pole of a convex mirror, well within its focal length, forms an image that is': '\\text{virtual, upright and diminished}',
     'For any real object position, the image given by a convex mirror is': '\\text{virtual, upright and diminished}',
 }
 
@@ -2290,6 +2290,12 @@ def _p12_convex_nature_judge(p, opts):
 
 def _p12_nonint_judge(p):
     return sp.Integer(int(sp.floor(360 / p["th"])))
+
+
+def _p12_angle_from_images_judge(p):
+    if not p["int360"]:
+        raise AssertionError("P12 angle-from-images: integer-m clause missing")
+    return sp.Rational(360, 1) / (p["n"] + 1)
 
 
 SPECS = {
@@ -2339,7 +2345,7 @@ SPECS = {
     "tx_mirror_rotation": _p12_spec(
         ("incoming ray stays put", "reflected ray swing"),
         lambda p: 2 * p["th"],
-        th=r"turned through $#^\circ$ about an axis lying"),
+        th=r"turned through $#^\circ$ about an axis perpendicular"),
     "tx_image_approach_speed": _p12_spec(
         ("fixed plane mirror", "approach the walker"),
         lambda p: 2 * p["v"],
@@ -2354,10 +2360,10 @@ SPECS = {
         lambda p: p["H"] / 2,
         H=r"by a $#\,\text{cm}$ tall person",
         d=r"standing $#\,\text{cm}$ away"),
-    "tx_periscope_deviation": _p12_spec(
-        ("two parallel plane mirrors", "total deviation"),
-        lambda p: 360 - 4 * p["i"],
-        i=r"incidence angle $i = #^\circ$"),
+    "tx_two_mirror_deviation": _p12_spec(
+        ("two plane mirrors inclined", "angle between the incident ray and the emergent ray"),
+        lambda p: 360 - 2 * p["th"],
+        th=r"$\theta = #^\circ$"),
     "tx_parallel_mirror_images": _p12_spec((), _p12_parallel_judge, words=("ask",), text=True, ask=r"&"),
     "tx_lateral_inversion": _p12_spec((), _p12_lateral_judge, words=("ask",), text=True, ask=r"&"),
     "tx_inclined_images_odd": _p12_spec(
@@ -2370,7 +2376,8 @@ SPECS = {
         th=r"$\theta = #^\circ$"),
     "tx_mirror_angle_from_images": _p12_spec(
         ("angle bisector", "exactly"),
-        lambda p: sp.Rational(360, 1) / (p["n"] + 1),
+        _p12_angle_from_images_judge,
+        counts={"int360": r"360\^\\circ/\\theta\$ an integer"},
         n=r"forms exactly $#$ images"),
     "tx_focal_from_radius": _p12_spec(
         ("radius of curvature", "focal length, in magnitude"),

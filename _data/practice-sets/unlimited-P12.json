@@ -1120,7 +1120,7 @@
       "options": [
         {
           "id": "A",
-          "latex": "$90$",
+          "latex": "$80$",
           "figure": null
         },
         {
@@ -1135,7 +1135,7 @@
         },
         {
           "id": "D",
-          "latex": "$120$",
+          "latex": "$90$",
           "figure": null
         }
       ],
@@ -1163,7 +1163,7 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "While the incoming ray stays put, a plane mirror is turned through $10^\\circ$ about an axis lying in its surface. Through what angle does the reflected ray swing?",
+      "stemLatex": "While the incoming ray stays put, a plane mirror is turned through $10^\\circ$ about an axis perpendicular to the plane of incidence and lying in its surface. Through what angle does the reflected ray swing?",
       "stemFigure": null,
       "options": [
         {
@@ -1211,7 +1211,7 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "While the incoming ray stays put, a plane mirror is turned through $8^\\circ$ about an axis lying in its surface. Through what angle does the reflected ray swing?",
+      "stemLatex": "While the incoming ray stays put, a plane mirror is turned through $8^\\circ$ about an axis perpendicular to the plane of incidence and lying in its surface. Through what angle does the reflected ray swing?",
       "stemFigure": null,
       "options": [
         {
@@ -1259,7 +1259,7 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "While the incoming ray stays put, a plane mirror is turned through $3^\\circ$ about an axis lying in its surface. Through what angle does the reflected ray swing?",
+      "stemLatex": "While the incoming ray stays put, a plane mirror is turned through $3^\\circ$ about an axis perpendicular to the plane of incidence and lying in its surface. Through what angle does the reflected ray swing?",
       "stemFigure": null,
       "options": [
         {
@@ -1307,7 +1307,7 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "While the incoming ray stays put, a plane mirror is turned through $15^\\circ$ about an axis lying in its surface. Through what angle does the reflected ray swing?",
+      "stemLatex": "While the incoming ray stays put, a plane mirror is turned through $15^\\circ$ about an axis perpendicular to the plane of incidence and lying in its surface. Through what angle does the reflected ray swing?",
       "stemFigure": null,
       "options": [
         {
@@ -1931,70 +1931,22 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "A ray reflects successively from two parallel plane mirrors (as in a periscope), meeting each mirror at an incidence angle $i = 65^\\circ$. The total deviation after the two reflections is",
+      "stemLatex": "A ray of light reflects successively from two plane mirrors inclined at an angle of $\\theta = 135^\\circ$ to each other. The angle between the incident ray and the emergent ray is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$100$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$50$",
-          "figure": null
-        },
-        {
-          "id": "C",
-          "latex": "$150$",
-          "figure": null
-        },
-        {
-          "id": "D",
-          "latex": "$115$",
-          "figure": null
-        }
-      ],
-      "key": {
-        "status": "active",
-        "correct": [
-          "A"
-        ],
-        "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator tx_periscope_deviation (seed=20000)"
-      },
-      "difficulty": "medium",
-      "tags": [
-        "reflection",
-        "deviation",
-        "periscope"
-      ]
-    },
-    {
-      "id": "unlim-P12-q066",
-      "qNumber": 42,
-      "sourceType": "unlimited-unit",
-      "subjectId": "PHYS",
-      "unitId": "P12",
-      "category": 1,
-      "fullTwelfths": 12,
-      "negativeTwelfths": 3,
-      "stemLatex": "A ray reflects successively from two parallel plane mirrors (as in a periscope), meeting each mirror at an incidence angle $i = 45^\\circ$. The total deviation after the two reflections is",
-      "stemFigure": null,
-      "options": [
-        {
-          "id": "A",
-          "latex": "$180$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$120$",
-          "figure": null
-        },
-        {
-          "id": "C",
           "latex": "$90$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$45$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$180$",
           "figure": null
         },
         {
@@ -2009,13 +1961,61 @@
           "A"
         ],
         "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator tx_periscope_deviation (seed=20100)"
+        "sourceRef": "Unlimited generator tx_two_mirror_deviation (seed=20000)"
       },
       "difficulty": "medium",
       "tags": [
         "reflection",
         "deviation",
-        "periscope"
+        "two-mirrors"
+      ]
+    },
+    {
+      "id": "unlim-P12-q066",
+      "qNumber": 42,
+      "sourceType": "unlimited-unit",
+      "subjectId": "PHYS",
+      "unitId": "P12",
+      "category": 1,
+      "fullTwelfths": 12,
+      "negativeTwelfths": 3,
+      "stemLatex": "A ray of light reflects successively from two plane mirrors inclined at an angle of $\\theta = 100^\\circ$ to each other. The angle between the incident ray and the emergent ray is",
+      "stemFigure": null,
+      "options": [
+        {
+          "id": "A",
+          "latex": "$160$",
+          "figure": null
+        },
+        {
+          "id": "B",
+          "latex": "$80$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
+          "id": "D",
+          "latex": "$100$",
+          "figure": null
+        }
+      ],
+      "key": {
+        "status": "active",
+        "correct": [
+          "A"
+        ],
+        "keyTier": "sympy-verified-original",
+        "sourceRef": "Unlimited generator tx_two_mirror_deviation (seed=20100)"
+      },
+      "difficulty": "medium",
+      "tags": [
+        "reflection",
+        "deviation",
+        "two-mirrors"
       ]
     },
     {
@@ -2027,27 +2027,27 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "A ray reflects successively from two parallel plane mirrors (as in a periscope), meeting each mirror at an incidence angle $i = 70^\\circ$. The total deviation after the two reflections is",
+      "stemLatex": "A ray of light reflects successively from two plane mirrors inclined at an angle of $\\theta = 150^\\circ$ to each other. The angle between the incident ray and the emergent ray is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$120$",
+          "latex": "$90$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$160$",
+          "latex": "$150$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$80$",
+          "latex": "$60$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$110$",
+          "latex": "$120$",
           "figure": null
         }
       ],
@@ -2057,13 +2057,13 @@
           "C"
         ],
         "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator tx_periscope_deviation (seed=20200)"
+        "sourceRef": "Unlimited generator tx_two_mirror_deviation (seed=20200)"
       },
       "difficulty": "medium",
       "tags": [
         "reflection",
         "deviation",
-        "periscope"
+        "two-mirrors"
       ]
     },
     {
@@ -2075,27 +2075,27 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "A ray reflects successively from two parallel plane mirrors (as in a periscope), meeting each mirror at an incidence angle $i = 75^\\circ$. The total deviation after the two reflections is",
+      "stemLatex": "A ray of light reflects successively from two plane mirrors inclined at an angle of $\\theta = 160^\\circ$ to each other. The angle between the incident ray and the emergent ray is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$105$",
+          "latex": "$140$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$40$",
-          "figure": null
-        },
-        {
-          "id": "C",
           "latex": "$30$",
           "figure": null
         },
         {
+          "id": "C",
+          "latex": "$20$",
+          "figure": null
+        },
+        {
           "id": "D",
-          "latex": "$60$",
+          "latex": "$40$",
           "figure": null
         }
       ],
@@ -2105,13 +2105,13 @@
           "D"
         ],
         "keyTier": "sympy-verified-original",
-        "sourceRef": "Unlimited generator tx_periscope_deviation (seed=20301)"
+        "sourceRef": "Unlimited generator tx_two_mirror_deviation (seed=20301)"
       },
       "difficulty": "medium",
       "tags": [
         "reflection",
         "deviation",
-        "periscope"
+        "two-mirrors"
       ]
     },
     {
@@ -2511,27 +2511,27 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "Two plane mirrors are inclined at an angle $\\theta = 40^\\circ$. An object is placed between the mirrors, closer to one mirror than to the other. The number of images formed is",
+      "stemLatex": "Two plane mirrors are inclined at an angle $\\theta = 24^\\circ$. An object is placed between the mirrors, not on the angle bisector. The number of images formed is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$10$",
+          "latex": "$16$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$18$",
+          "latex": "$30$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$9$",
+          "latex": "$15$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$8$",
+          "latex": "$14$",
           "figure": null
         }
       ],
@@ -2887,7 +2887,7 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "An object is placed on the angle bisector of two inclined plane mirrors and forms exactly $9$ images. The angle between the mirrors is",
+      "stemLatex": "An object is placed on the angle bisector of two inclined plane mirrors and forms exactly $9$ images, with $360^\\circ/\\theta$ an integer. The angle between the mirrors is",
       "stemFigure": null,
       "options": [
         {
@@ -2934,7 +2934,7 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "An object is placed on the angle bisector of two inclined plane mirrors and forms exactly $7$ images. The angle between the mirrors is",
+      "stemLatex": "An object is placed on the angle bisector of two inclined plane mirrors and forms exactly $7$ images, with $360^\\circ/\\theta$ an integer. The angle between the mirrors is",
       "stemFigure": null,
       "options": [
         {
@@ -2981,7 +2981,7 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "An object is placed on the angle bisector of two inclined plane mirrors and forms exactly $11$ images. The angle between the mirrors is",
+      "stemLatex": "An object is placed on the angle bisector of two inclined plane mirrors and forms exactly $11$ images, with $360^\\circ/\\theta$ an integer. The angle between the mirrors is",
       "stemFigure": null,
       "options": [
         {
@@ -3028,7 +3028,7 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "An object is placed on the angle bisector of two inclined plane mirrors and forms exactly $5$ images. The angle between the mirrors is",
+      "stemLatex": "An object is placed on the angle bisector of two inclined plane mirrors and forms exactly $5$ images, with $360^\\circ/\\theta$ an integer. The angle between the mirrors is",
       "stemFigure": null,
       "options": [
         {
@@ -4843,27 +4843,27 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "A concave mirror of focal length $20\\,\\text{cm}$ forms a real image $60\\,\\text{cm}$ in front of it. The object distance from the mirror is",
+      "stemLatex": "A concave mirror of focal length $15\\,\\text{cm}$ forms a real image $60\\,\\text{cm}$ in front of it. The object distance from the mirror is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$30$",
-          "figure": null
-        },
-        {
-          "id": "B",
-          "latex": "$40$",
-          "figure": null
-        },
-        {
-          "id": "C",
           "latex": "$20$",
           "figure": null
         },
         {
+          "id": "B",
+          "latex": "$45$",
+          "figure": null
+        },
+        {
+          "id": "C",
+          "latex": "$10$",
+          "figure": null
+        },
+        {
           "id": "D",
-          "latex": "$15$",
+          "latex": "$12$",
           "figure": null
         }
       ],
@@ -5083,27 +5083,27 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "A spherical mirror whose radius of curvature measures 40 cm is lowered under water. The magnitude of its focal length there is",
+      "stemLatex": "A spherical mirror whose radius of curvature measures 50 cm is lowered under water. The magnitude of its focal length there is",
       "stemFigure": null,
       "options": [
         {
           "id": "A",
-          "latex": "$\\text{still 20 cm}$",
+          "latex": "$\\text{still 25 cm}$",
           "figure": null
         },
         {
           "id": "B",
-          "latex": "$\\text{exactly 40 cm}$",
+          "latex": "$\\text{exactly 50 cm}$",
           "figure": null
         },
         {
           "id": "C",
-          "latex": "$\\text{more than 20 cm}$",
+          "latex": "$\\text{more than 25 cm}$",
           "figure": null
         },
         {
           "id": "D",
-          "latex": "$\\text{less than 20 cm}$",
+          "latex": "$\\text{less than 25 cm}$",
           "figure": null
         }
       ],
@@ -5326,7 +5326,7 @@
       "category": 1,
       "fullTwelfths": 12,
       "negativeTwelfths": 3,
-      "stemLatex": "An object between the pole and the focus of a convex mirror forms an image that is",
+      "stemLatex": "A real object close to the pole of a convex mirror, well within its focal length, forms an image that is",
       "stemFigure": null,
       "options": [
         {

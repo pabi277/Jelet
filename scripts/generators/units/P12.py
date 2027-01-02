@@ -204,6 +204,7 @@ class _P12Table(BaseGenerator):
     NAMES = ""; POOL = (); STEM = ""; CONCEPT = ""; STEPS = ()
     OPTION_HI = None   # optional upper bound pruning impossible distractors
     SIGNED = False     # signed Cartesian templates keep negative options
+    DEDUP_BY = None    # pool slot whose value alone defines problem identity, if set
 
     def stem_text(self, p):
         return self.STEM
@@ -230,7 +231,7 @@ class _P12Table(BaseGenerator):
                           for i, (t, b) in enumerate(self.STEPS, start=1)],
                 "verification_note": _p12_fill("sympy: <ans>.", {"ans": str(gold)}),
             },
-            "dedup_key": row,
+            "dedup_key": shown[self.DEDUP_BY] if self.DEDUP_BY else row,
         }
 
 
@@ -262,7 +263,7 @@ class P12GrazingReflectionAngle(_P12Table):
     when the angle with the surface is given; pack SF01)."""
 
     template = "tx_grazing_reflection_angle"; difficulty = "easy"; tags = ["reflection", "angle-of-incidence", "plane-mirror"]
-    OPTION_HI = 180
+    OPTION_HI = 90
     NAMES = "ts"
     POOL = [(15,), (20,), (25,), (30,), (35,), (40,), (50,), (60,)]
     STEM = (r"A light ray strikes a plane mirror, making an angle of $<ts>^\circ$ with the mirror "
@@ -288,7 +289,8 @@ class P12MirrorRotation(_P12Table):
     NAMES = "th"
     POOL = [(3,), (6,), (8,), (10,), (12,), (15,), (18,), (20,)]
     STEM = (r"While the incoming ray stays put, a plane mirror is turned through $<th>^\circ$ "
-            r"about an axis lying in its surface. Through what angle does the reflected ray swing?")
+            r"about an axis perpendicular to the plane of incidence and lying in its surface. "
+            r"Through what angle does the reflected ray swing?")
     CONCEPT = (r"Rotating the mirror by $\theta$ rotates the normal by $\theta$ as well, so the "
                r"reflected ray swings by $2\theta$ — mirrors double angles.")
     STEPS = [
@@ -368,27 +370,32 @@ class P12MinMirrorHeight(_P12Table):
         return gold, [p.H, p.H / 4, p.H - 20], {}
 
 
-class P12PeriscopeDeviation(_P12Table):
-    """Tier 2 — canonical gap-fill (two successive reflections from parallel
-    mirrors at the same incidence: total deviation 360 - 4i; pack SF14)."""
+class P12TwoMirrorDeviation(_P12Table):
+    """Tier 2 — canonical gap-fill (successive same-sense reflections from two
+    mirrors inclined at theta: the emergent ray is turned by 2*theta, so for
+    obtuse theta the angle between incident and emergent rays is
+    360 degrees - 2*theta; pack SF14 corrected — successive turns add only
+    when same-sense, unlike parallel periscope mirrors where turns cancel)."""
 
-    template = "tx_periscope_deviation"; difficulty = "medium"; tags = ["reflection", "deviation", "periscope"]
+    template = "tx_two_mirror_deviation"; difficulty = "medium"; tags = ["reflection", "deviation", "two-mirrors"]
     OPTION_HI = 180
-    NAMES = "i"
-    POOL = [(45,), (50,), (60,), (65,), (70,), (75,)]
-    STEM = (r"A ray reflects successively from two parallel plane mirrors (as in a periscope), "
-            r"meeting each mirror at an incidence angle $i = <i>^\circ$. The total deviation "
-            r"after the two reflections is")
-    CONCEPT = (r"Each reflection deviates the ray by $180^\circ - 2i$, and for parallel mirrors the "
-               r"second incidence equals the first, so the turns add: $\delta_{total} = 2(180^\circ - 2i)$.")
+    NAMES = "th"
+    POOL = [(100,), (110,), (120,), (135,), (150,), (160,)]
+    STEM = (r"A ray of light reflects successively from two plane mirrors inclined at an angle of "
+            r"$\theta = <th>^\circ$ to each other. The angle between the incident ray and the "
+            r"emergent ray is")
+    CONCEPT = (r"Each reflection turns the ray the same way when it strikes the two mirrors in "
+               r"succession; composing the two reflections turns the ray by twice the angle "
+               r"between the mirrors, $2\theta$. For obtuse $\theta$ the (smaller) angle between "
+               r"the incident and emergent rays is therefore $360^\circ - 2\theta$.")
     STEPS = [
-        ("One reflection", r"Each mirror turns the ray by $180^\circ - 2 \times <i>^\circ = <one>^\circ$."),
-        ("Two reflections", r"Total deviation $= 2 \times <one>^\circ = <ans>^\circ$."),
+        ("Two reflections", r"The composed turn is twice the mirror angle: $2 \times <th>^\circ = <turn>^\circ$."),
+        ("Angle between rays", r"$\theta$ is obtuse, so the angle between incident and emergent rays is $360^\circ - <turn>^\circ = <ans>^\circ$."),
     ]
 
     def solve(self, p):
-        gold = 360 - 4 * p.i
-        return gold, [180 - 2 * p.i, 4 * p.i, 180 - p.i], {"one": 180 - 2 * p.i}
+        gold = 360 - 2 * p.th
+        return gold, [2 * p.th - 180, p.th, gold / 2], {"turn": 2 * p.th}
 
 
 class P12ParallelMirrorImages(_P12Table):
@@ -458,11 +465,12 @@ class P12InclinedImagesOdd(_P12Table):
     bisector gives N = m images; pack SF07/PRD03)."""
 
     template = "tx_inclined_images_odd"; difficulty = "medium"; tags = ["inclined-mirrors", "number-of-images"]
+    DEDUP_BY = "th"
     NAMES = "th place"
     POOL = [
         (120, "not on the angle bisector"), (72, "closer to one mirror than to the other"),
         (40, "not on the angle bisector"), (24, "closer to one mirror than to the other"),
-        (72, "not on the angle bisector"), (40, "closer to one mirror than to the other"),
+        (120, "closer to one mirror than to the other"), (24, "not on the angle bisector"),
     ]
     STEM = (r"Two plane mirrors are inclined at an angle $\theta = <th>^\circ$. An object is placed "
             r"between the mirrors, <place>. The number of images formed is")
@@ -508,7 +516,8 @@ class P12MirrorAngleFromImages(_P12Table):
     NAMES = "n"
     POOL = [(3,), (5,), (7,), (9,), (11,)]
     STEM = (r"An object is placed on the angle bisector of two inclined plane mirrors and forms "
-            r"exactly $<n>$ images. The angle between the mirrors is")
+            r"exactly $<n>$ images, with $360^\circ/\theta$ an integer. The angle between the "
+            r"mirrors is")
     CONCEPT = (r"On the bisector the count is $N = m - 1$ with $m = 360^\circ/\theta$; hence "
                r"$m = N + 1$ and $\theta = 360^\circ/(N+1)$ (here $N + 1$ is even, as required).")
     STEPS = [
@@ -701,15 +710,16 @@ class P12ConcaveAtCentreDistance(_P12Table):
 
 class P12ImageHeight(_P12Table):
     """Tier 2 — canonical gap-fill (image height = object height times the
-    magnification magnitude for a real concave image beyond 2f)."""
+    magnification magnitude for a real concave image, u > f)."""
 
     template = "tx_image_height"; difficulty = "medium"; tags = ["concave-mirror", "magnification", "image-size"]
     NAMES = "h f u"
     POOL = [(6, 20, 50), (8, 10, 30), (5, 20, 30), (9, 15, 45), (4, 12, 40), (10, 20, 60)]
     STEM = (r"An object $<h>\,\text{cm}$ tall stands $<u>\,\text{cm}$ in front of a concave mirror "
             r"of focal length $<f>\,\text{cm}$. The height of the real image formed is")
-    CONCEPT = (r"For an object beyond $2f$, $|m| = f/(u-f) < 1$; the image height is "
-               r"$h_i = |m| \times h_o$.")
+    CONCEPT = (r"The image is real, so its height is $h_i = |m| \times h_o$ with "
+                r"$|m| = f/(u-f)$ for a concave mirror; $|m|$ above or below 1 sizes the "
+                r"image up or down accordingly.")
     STEPS = [
         ("Magnification", r"$|m| = f/(u-f) = <f>/(<u>-<f>) = <mm>$."),
         ("Image height", r"$h_i = |m| \times <h> = <ans>\,\text{cm}$."),
@@ -726,7 +736,7 @@ class P12ObjectDistanceFromImage(_P12Table):
 
     template = "tx_object_distance_from_image"; difficulty = "medium"; tags = ["concave-mirror", "mirror-formula", "inverse-problem"]
     NAMES = "f v"
-    POOL = [(20, 60), (20, 40), (15, 45), (10, 30), (12, 48), (25, 75)]
+    POOL = [(15, 60), (20, 40), (15, 45), (10, 30), (12, 48), (25, 75)]
     STEM = (r"A concave mirror of focal length $<f>\,\text{cm}$ forms a real image "
             r"$<v>\,\text{cm}$ in front of it. The object distance from the mirror is")
     CONCEPT = (r"In magnitudes $1/u = 1/f - 1/v$ for the real-image case, so "
@@ -757,9 +767,9 @@ class P12MirrorInWater(_P12Table):
         ("Unlike a lens, a spherical mirror's focal length when immersed in a liquid is",
          r"\text{unchanged}", r"\text{larger by the refractive index}", r"\text{smaller by the refractive index}", r"\text{zero}",
          "Lenses refract, so their power depends on the medium; mirrors only reflect, leaving $f = R/2$ untouched."),
-        ("A spherical mirror whose radius of curvature measures 40 cm is lowered under water. The magnitude of its focal length there is",
-         r"\text{still 20 cm}", r"\text{more than 20 cm}", r"\text{less than 20 cm}", r"\text{exactly 40 cm}",
-         "$|f| = R/2 = 20\\ \\text{cm}$ in any medium; reflection ignores the surrounding liquid."),
+        ("A spherical mirror whose radius of curvature measures 50 cm is lowered under water. The magnitude of its focal length there is",
+         r"\text{still 25 cm}", r"\text{more than 25 cm}", r"\text{less than 25 cm}", r"\text{exactly 50 cm}",
+         "$|f| = R/2 = 25\\ \\text{cm}$ in any medium; reflection ignores the surrounding liquid."),
     ]
     STEM = r"<ask>"
     CONCEPT = r"Reflection occurs at the surface and $f = R/2$ is purely geometric, so immersion cannot change a mirror's focal length."
@@ -786,7 +796,7 @@ class P12ConvexImageNature(_P12Table):
         ("An object beyond the focal point of a convex mirror forms an image that is",
          r"\text{virtual, upright and diminished}", r"\text{real and inverted}", r"\text{upright and enlarged}", r"\text{formed at infinity}",
          "The image lies between pole and focus behind the mirror: virtual, erect and smaller than the object."),
-        ("An object between the pole and the focus of a convex mirror forms an image that is",
+        ("A real object close to the pole of a convex mirror, well within its focal length, forms an image that is",
          r"\text{virtual, upright and diminished}", r"\text{real, inverted and enlarged}", r"\text{virtual, inverted and enlarged}", r"\text{real and upright}",
          "Every real-object position gives $0 < m < 1$, so the image stays virtual, upright and diminished."),
         ("For any real object position, the image given by a convex mirror is",

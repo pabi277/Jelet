@@ -742,83 +742,83 @@
       }
     },
     "unlim-P12-q065": {
-      "conceptSummary": "Each reflection deviates the ray by $180^\\circ - 2i$, and for parallel mirrors the second incidence equals the first, so the turns add: $\\delta_{total} = 2(180^\\circ - 2i)$.",
+      "conceptSummary": "Each reflection turns the ray the same way when it strikes the two mirrors in succession; composing the two reflections turns the ray by twice the angle between the mirrors, $2\\theta$. For obtuse $\\theta$ the (smaller) angle between the incident and emergent rays is therefore $360^\\circ - 2\\theta$.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "One reflection",
-          "bodyLatex": "Each mirror turns the ray by $180^\\circ - 2 \\times 65^\\circ = 50^\\circ$."
+          "title": "Two reflections",
+          "bodyLatex": "The composed turn is twice the mirror angle: $2 \\times 135^\\circ = 270^\\circ$."
         },
         {
           "stepNumber": 2,
-          "title": "Two reflections",
-          "bodyLatex": "Total deviation $= 2 \\times 50^\\circ = 100^\\circ$."
+          "title": "Angle between rays",
+          "bodyLatex": "$\\theta$ is obtuse, so the angle between incident and emergent rays is $360^\\circ - 270^\\circ = 90^\\circ$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: 100."
+        "note": "sympy: 90."
       }
     },
     "unlim-P12-q066": {
-      "conceptSummary": "Each reflection deviates the ray by $180^\\circ - 2i$, and for parallel mirrors the second incidence equals the first, so the turns add: $\\delta_{total} = 2(180^\\circ - 2i)$.",
+      "conceptSummary": "Each reflection turns the ray the same way when it strikes the two mirrors in succession; composing the two reflections turns the ray by twice the angle between the mirrors, $2\\theta$. For obtuse $\\theta$ the (smaller) angle between the incident and emergent rays is therefore $360^\\circ - 2\\theta$.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "One reflection",
-          "bodyLatex": "Each mirror turns the ray by $180^\\circ - 2 \\times 45^\\circ = 90^\\circ$."
+          "title": "Two reflections",
+          "bodyLatex": "The composed turn is twice the mirror angle: $2 \\times 100^\\circ = 200^\\circ$."
         },
         {
           "stepNumber": 2,
-          "title": "Two reflections",
-          "bodyLatex": "Total deviation $= 2 \\times 90^\\circ = 180^\\circ$."
+          "title": "Angle between rays",
+          "bodyLatex": "$\\theta$ is obtuse, so the angle between incident and emergent rays is $360^\\circ - 200^\\circ = 160^\\circ$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: 180."
+        "note": "sympy: 160."
       }
     },
     "unlim-P12-q067": {
-      "conceptSummary": "Each reflection deviates the ray by $180^\\circ - 2i$, and for parallel mirrors the second incidence equals the first, so the turns add: $\\delta_{total} = 2(180^\\circ - 2i)$.",
+      "conceptSummary": "Each reflection turns the ray the same way when it strikes the two mirrors in succession; composing the two reflections turns the ray by twice the angle between the mirrors, $2\\theta$. For obtuse $\\theta$ the (smaller) angle between the incident and emergent rays is therefore $360^\\circ - 2\\theta$.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "One reflection",
-          "bodyLatex": "Each mirror turns the ray by $180^\\circ - 2 \\times 70^\\circ = 40^\\circ$."
+          "title": "Two reflections",
+          "bodyLatex": "The composed turn is twice the mirror angle: $2 \\times 150^\\circ = 300^\\circ$."
         },
         {
           "stepNumber": 2,
-          "title": "Two reflections",
-          "bodyLatex": "Total deviation $= 2 \\times 40^\\circ = 80^\\circ$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: 80."
-      }
-    },
-    "unlim-P12-q068": {
-      "conceptSummary": "Each reflection deviates the ray by $180^\\circ - 2i$, and for parallel mirrors the second incidence equals the first, so the turns add: $\\delta_{total} = 2(180^\\circ - 2i)$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "One reflection",
-          "bodyLatex": "Each mirror turns the ray by $180^\\circ - 2 \\times 75^\\circ = 30^\\circ$."
-        },
-        {
-          "stepNumber": 2,
-          "title": "Two reflections",
-          "bodyLatex": "Total deviation $= 2 \\times 30^\\circ = 60^\\circ$."
+          "title": "Angle between rays",
+          "bodyLatex": "$\\theta$ is obtuse, so the angle between incident and emergent rays is $360^\\circ - 300^\\circ = 60^\\circ$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
         "note": "sympy: 60."
+      }
+    },
+    "unlim-P12-q068": {
+      "conceptSummary": "Each reflection turns the ray the same way when it strikes the two mirrors in succession; composing the two reflections turns the ray by twice the angle between the mirrors, $2\\theta$. For obtuse $\\theta$ the (smaller) angle between the incident and emergent rays is therefore $360^\\circ - 2\\theta$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Two reflections",
+          "bodyLatex": "The composed turn is twice the mirror angle: $2 \\times 160^\\circ = 320^\\circ$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Angle between rays",
+          "bodyLatex": "$\\theta$ is obtuse, so the angle between incident and emergent rays is $360^\\circ - 320^\\circ = 40^\\circ$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 40."
       }
     },
     "unlim-P12-q069": {
@@ -947,18 +947,18 @@
         {
           "stepNumber": 1,
           "title": "Compute m",
-          "bodyLatex": "$m = 360^\\circ / 40^\\circ = 9$, an odd integer."
+          "bodyLatex": "$m = 360^\\circ / 24^\\circ = 15$, an odd integer."
         },
         {
           "stepNumber": 2,
           "title": "Odd off-bisector rule",
-          "bodyLatex": "$N = m = 9$."
+          "bodyLatex": "$N = m = 15$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: 9."
+        "note": "sympy: 15."
       }
     },
     "unlim-P12-q078": {
@@ -1822,7 +1822,7 @@
       }
     },
     "unlim-P12-q121": {
-      "conceptSummary": "For an object beyond $2f$, $|m| = f/(u-f) < 1$; the image height is $h_i = |m| \\times h_o$.",
+      "conceptSummary": "The image is real, so its height is $h_i = |m| \\times h_o$ with $|m| = f/(u-f)$ for a concave mirror; $|m|$ above or below 1 sizes the image up or down accordingly.",
       "steps": [
         {
           "stepNumber": 1,
@@ -1842,7 +1842,7 @@
       }
     },
     "unlim-P12-q122": {
-      "conceptSummary": "For an object beyond $2f$, $|m| = f/(u-f) < 1$; the image height is $h_i = |m| \\times h_o$.",
+      "conceptSummary": "The image is real, so its height is $h_i = |m| \\times h_o$ with $|m| = f/(u-f)$ for a concave mirror; $|m|$ above or below 1 sizes the image up or down accordingly.",
       "steps": [
         {
           "stepNumber": 1,
@@ -1862,7 +1862,7 @@
       }
     },
     "unlim-P12-q123": {
-      "conceptSummary": "For an object beyond $2f$, $|m| = f/(u-f) < 1$; the image height is $h_i = |m| \\times h_o$.",
+      "conceptSummary": "The image is real, so its height is $h_i = |m| \\times h_o$ with $|m| = f/(u-f)$ for a concave mirror; $|m|$ above or below 1 sizes the image up or down accordingly.",
       "steps": [
         {
           "stepNumber": 1,
@@ -1882,7 +1882,7 @@
       }
     },
     "unlim-P12-q124": {
-      "conceptSummary": "For an object beyond $2f$, $|m| = f/(u-f) < 1$; the image height is $h_i = |m| \\times h_o$.",
+      "conceptSummary": "The image is real, so its height is $h_i = |m| \\times h_o$ with $|m| = f/(u-f)$ for a concave mirror; $|m|$ above or below 1 sizes the image up or down accordingly.",
       "steps": [
         {
           "stepNumber": 1,
@@ -1927,18 +1927,18 @@
         {
           "stepNumber": 1,
           "title": "Inverse mirror formula",
-          "bodyLatex": "$u = \\dfrac{fv}{v-f} = \\dfrac{20 \\times 60}{60 - 20}$."
+          "bodyLatex": "$u = \\dfrac{fv}{v-f} = \\dfrac{15 \\times 60}{60 - 15}$."
         },
         {
           "stepNumber": 2,
           "title": "Result",
-          "bodyLatex": "$u = 30\\,\\text{cm}$."
+          "bodyLatex": "$u = 20\\,\\text{cm}$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: 30."
+        "note": "sympy: 20."
       }
     },
     "unlim-P12-q127": {
@@ -2017,13 +2017,13 @@
         {
           "stepNumber": 1,
           "title": "Fact",
-          "bodyLatex": "$|f| = R/2 = 20\\ \\text{cm}$ in any medium; reflection ignores the surrounding liquid."
+          "bodyLatex": "$|f| = R/2 = 25\\ \\text{cm}$ in any medium; reflection ignores the surrounding liquid."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: \\text{still 20 cm}."
+        "note": "sympy: \\text{still 25 cm}."
       }
     },
     "unlim-P12-q132": {

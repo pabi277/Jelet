@@ -6803,3 +6803,65 @@ prior units; its --check gate ran standalone) · calibration regenerated +
 Status: built and committed; Step-8 independent review pending. Tracker
 row updated at Step 9 per unit-workflow.
 Build milestone mail ID `1a2d558477a8649f`.
+
+## Phase 20 P12 Step 8 review + Step-9 fixes (2026-12-20)
+
+**Step-8 verdict: CHANGES REQUIRED** on `4fc8f52` (reviewer re-derived all
+keys, ran ≈4,600 fresh-seed draws and the full gate suite; 1 BLOCKER +
+9 MINOR + 2 NIT). Dispositions:
+
+- **BLOCKER fixed — periscope law wrong:** parallel facing mirrors give
+  emergent direction identical to incident (deviation 0°, turns cancel);
+  `360 − 4i` was wrong and shared by generator/SPEC/test/anchor. Template
+  re-cast and renamed `tx_periscope_deviation` → `tx_two_mirror_deviation`
+  (successive same-sense reflections from mirrors inclined at obtuse θ:
+  composed turn 2θ, angle between rays 360°−2θ; vector-verified at author
+  side for the whole pool {100,110,120,135,150,160}). Generator, SPEC,
+  FORMULAS and anchors replaced together; q065–q068 re-keyed.
+- **MINOR image-height concept (q122):** concept line falsely claimed
+  "beyond 2f, |m| < 1" for a between-F-and-C row; reworded regime-neutral
+  (|m| = f/(u−f), real for u > f); docstring likewise.
+- **MINOR convex-nature premise (q136):** "between pole and focus" of a
+  convex mirror is behind the surface (impossible for a real object);
+  row reworded to a real object close to the pole.
+- **MINOR angle-from-images uniqueness:** stem now states
+  "with $360^\circ/\theta$ an integer"; the SPEC judge additionally
+  requires that clause (counts gate), so tampering the printed 360 breaks
+  verification (caught by `test_every_printed_number_matters` on first run).
+- **MINOR rotation axis:** stems now specify "axis perpendicular to the
+  plane of incidence" (the 2θ geometry); SPEC pattern updated.
+- **MINOR pack-row leaks:** `tx_object_distance_from_image` (20,60) was
+  pack MCQ05's triple → (15,60); water row 4's R = 40 cm was MCQ07's
+  radius → 50 cm (gold/options/why updated). Regression guard extended
+  (MCQ05 triple, "40 cm" in statement rows). Build-section claim erratum:
+  the original guard did not cover these two; now asserted.
+- **MINOR inclined-odd duplicate θ:** pool carried θ=40 and θ=72 twice
+  (q077/q079 same question); pool rebalanced and template now dedups by θ
+  (`DEDUP_BY`), shipped θs distinct (asserted).
+- **MINOR at-centre vs R-from-f consistency:** kept. `tx_concave_at_centre_
+  distance` tests image-position coincidence at C (|m| = 1), not the
+  R = 2f arithmetic relation alone; the excluded R-from-f item is pure
+  unit doubling with no optics content. Justification recorded here.
+- **MINOR object-at-focus exclusion reworded:** Step-0's "no finite
+  numeric key" is corrected — a statement variant is feasible; exclusion
+  stands as a deliberate scope cap (the statement family already carries
+  convex-nature/immersion facts; all finite concave position rows are
+  templated). Recorded as scope decision, not impossibility.
+- **MINOR grazing distractor 120°:** `OPTION_HI` 180 → 90 for
+  `tx_grazing_reflection_angle` (reflection angle from the normal cannot
+  exceed 90°). q041's gold+1 pad (141 beside 140) accepted as a standard
+  near-miss distractor.
+- **NITs:** Step-0 Tier-3 list completed here — remaining keyword-sweep
+  paper rows jelet-2022-q057, jelet-2023-q052, jelet-2024-q052,
+  jelet-2025-q060 (P14 lens scope), jelet-2024-q061 (P04) and
+  jelet-2025-q066 (P02) are cross-unit/false-positive, none P12.
+  Tokens file-count 632 vs clean-checkout 582 is the known author-side
+  `__pycache__` artefact; gate outcome unaffected.
+
+**Gates at fix:** verify_bank --all 42/4,376/0 · render_check 42/4,376/0 ·
+check_tokens_and_links PASSED · P12 regression 19/19 · phase17 harness
+40/40 · calibration regenerated after pool changes (capacity 25,180 →
+25,183; P12 499 → 502) + --check EXIT 0 in sync. Tracker untouched pending
+delta re-review.
+
+Status: fixes committed; delta re-review pending.

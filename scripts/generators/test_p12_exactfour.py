@@ -95,7 +95,7 @@ FORMULAS = {
     "tx_moving_mirror_image_speed": lambda v, s: v("object itself moves toward the mirror at $")
                                                 + 2 * v("advances toward an approaching object at $"),
     "tx_min_mirror_height": lambda v, s: v("by a $") / 2,
-    "tx_periscope_deviation": lambda v, s: 360 - 4 * v("incidence angle $i = "),
+    "tx_two_mirror_deviation": lambda v, s: 360 - 2 * v(BS + "theta = "),
     "tx_inclined_images_odd": lambda v, s: sp.Integer(360) // v(BS + "theta = "),
     "tx_inclined_images_noninteger": lambda v, s: sp.Integer(int(sp.floor(360 / v(BS + "theta = ")))),
     "tx_mirror_angle_from_images": lambda v, s: sp.Rational(360, 1) / (v("exactly $") + 1),
@@ -252,13 +252,14 @@ class P12ExactFourRegression(unittest.TestCase):
             ("tx_image_approach_speed", {"v": F(3, 2)}, 3),          # pack MCQ01 numbers
             ("tx_moving_mirror_image_speed", {"a": 4, "b": 1}, 6),   # EX01 (ground speed)
             ("tx_min_mirror_height", {"H": 180, "d": 300}, 90),      # pack MCQ10 numbers
-            ("tx_periscope_deviation", {"i": 45}, 180),
-            ("tx_periscope_deviation", {"i": 60}, 120),
+            ("tx_two_mirror_deviation", {"th": 120}, 120),   # two-mirror turn 240 deg
+            ("tx_two_mirror_deviation", {"th": 150}, 60),
+            ("tx_two_mirror_deviation", {"th": 100}, 160),
             ("tx_inclined_images_odd", {"th": 72}, 5),
             ("tx_inclined_images_odd", {"th": 120}, 3),
             ("tx_inclined_images_noninteger", {"th": 50}, 7),        # pack MCQ03 numbers
-            ("tx_mirror_angle_from_images", {"n": 5}, 60),
-            ("tx_mirror_angle_from_images", {"n": 3}, 90),
+            ("tx_mirror_angle_from_images", {"n": 5, "int360": 1}, 60),
+            ("tx_mirror_angle_from_images", {"n": 3, "int360": 1}, 90),
             ("tx_focal_from_radius", {"R": 40}, 20),                 # pack MCQ07 numbers
             ("tx_convex_image_distance", {"f": 20, "u": 20}, 10),    # PRD05 micro-check
             ("tx_convex_magnification", {"f": 20, "u": 20}, F(1, 2)),
@@ -488,7 +489,7 @@ class P12ExactFourRegression(unittest.TestCase):
         rejected("tx_image_approach_speed", first["tx_image_approach_speed"].replace("steady $", "steady "))
         rejected("tx_moving_mirror_image_speed", first["tx_moving_mirror_image_speed"].replace("advances toward an approaching object", "retreats from an approaching object"))
         rejected("tx_min_mirror_height", first["tx_min_mirror_height"].replace("standing $", "standing "))
-        rejected("tx_periscope_deviation", first["tx_periscope_deviation"].replace("$i = ", "$j = "))
+        rejected("tx_two_mirror_deviation", first["tx_two_mirror_deviation"].replace(BS + "theta = ", BS + "Theta = "))
         rejected("tx_inclined_images_odd", first["tx_inclined_images_odd"].replace(BS + "theta = ", BS + "Theta = "))
         rejected("tx_inclined_images_noninteger", first["tx_inclined_images_noninteger"].replace(BS + "theta = ", BS + "Theta = "))
         rejected("tx_mirror_angle_from_images", first["tx_mirror_angle_from_images"].replace("exactly $", "exactly "))
@@ -601,6 +602,12 @@ class P12ExactFourRegression(unittest.TestCase):
         self.assertNotIn((20, 20), set(P12.P12ConvexMagnification.POOL))
         nonint = {r[0] for r in P12.P12InclinedImagesNoninteger.POOL}
         self.assertNotIn(50, nonint)                                         # pack MCQ03 (theta=50)
+        self.assertNotIn((20, 60), set(P12.P12ObjectDistanceFromImage.POOL))  # pack MCQ05 triple (f,u,v)=(20,30,60)
+        for row in P12.P12MirrorInWater.POOL:
+            self.assertNotIn("40 cm", row[0])                                # pack MCQ07 radius inside statement row
+        odd_thetas = [re.search(BS + BS + "theta = (" + BS + "d+)", q["stemLatex"]).group(1)
+                      for q in self.bank["questions"] if _tpl_of(q) == "tx_inclined_images_odd"]
+        self.assertEqual(len(set(odd_thetas)), 4, odd_thetas)                # Step-8 M7: no theta shipped twice
         pack = json.loads((ROOT / "_data/units/P12.json").read_text())
         pack_stems = {m["stemLatex"] for m in pack["studyPack"]["mcqSelfTest"]}
         pack_stems |= {e["problemLatex"] for e in pack["workedExamples"]}

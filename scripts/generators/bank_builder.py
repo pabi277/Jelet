@@ -446,7 +446,7 @@ PER_TEMPLATE_TPL = {
     "plane_mirror_distance": 4, "inclined_mirrors": 4, "spherical_mirror_v": 4, "spherical_mirror_mag": 4,
     "tx_plane_deviation": 4, "tx_grazing_reflection_angle": 4, "tx_mirror_rotation": 4,
     "tx_image_approach_speed": 4, "tx_moving_mirror_image_speed": 4, "tx_min_mirror_height": 4,
-    "tx_periscope_deviation": 4, "tx_parallel_mirror_images": 4, "tx_lateral_inversion": 4,
+    "tx_two_mirror_deviation": 4, "tx_parallel_mirror_images": 4, "tx_lateral_inversion": 4,
     "tx_inclined_images_odd": 4, "tx_inclined_images_noninteger": 4, "tx_mirror_angle_from_images": 4,
     "tx_focal_from_radius": 4, "tx_convex_image_distance": 4, "tx_convex_magnification": 4,
     "tx_concave_signed_image_distance": 4, "tx_concave_signed_magnification": 4,
