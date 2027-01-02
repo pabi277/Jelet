@@ -1885,6 +1885,16 @@ def _p11_spec(need, compute, words=(), text=False, counts=None, raw=None, option
     return spec
 
 
+def _p12_spec(need, compute, words=(), text=False, counts=None, raw=None, optional=None, **params):
+    """_p09_spec wrapper (P12 alias of the _p11_spec pattern)."""
+    spec = _p09_spec(need, compute, words=words, text=text, counts=counts, **params)
+    if raw:
+        spec["params"].update(raw)
+    if optional:
+        spec["optional"] = optional
+    return spec
+
+
 def _p11_isobaric_judge(p):
     g = _p11_frac(p["gamma"])
     return 1 / g if p["code"] else 1 - 1 / g
@@ -2230,6 +2240,58 @@ def _p10_reason_judge(p, opts):
 
 
 
+_P12_PARALLEL_GOLDS = {
+    'Two plane mirrors face each other in parallel, and a point object is placed between them. The number of images formed altogether is': '\\text{infinitely many}',
+    'A small candle is placed between two large parallel plane mirrors facing each other. Ignoring absorption in the glass, the images formed are': '\\text{infinitely many}',
+    'As the angle between two plane mirrors is made smaller and smaller, the count of images grows without bound. With the mirrors exactly parallel (angle zero) the number of images is': '\\text{infinitely many}',
+    'Two identical plane mirrors are mounted parallel and facing, with an object between them. In the ideal perfectly reflecting limit, the number of distinct images is': '\\text{infinitely many}',
+}
+
+def _p12_parallel_judge(p, opts):
+    if p["ask"] not in _P12_PARALLEL_GOLDS:
+        raise AssertionError(f"P12 tx_parallel_mirror_images stem {p['ask']!r}")
+    return _P12_PARALLEL_GOLDS[p["ask"]]
+
+_P12_LATERAL_GOLDS = {
+    'The image of a printed page in a plane mirror has its left and right interchanged, while up and down are not. This left-right interchange is called': '\\text{lateral inversion}',
+    'An arrow pointing toward the right is placed before a vertical plane mirror. Its image arrow points': '\\text{to the left}',
+    'Which property names the left-right reversal seen in every plane-mirror image?': '\\text{lateral inversion}',
+    "A person raises their right hand before a plane mirror. In the image, the raised hand appears to be the person's": '\\text{left hand}',
+}
+
+def _p12_lateral_judge(p, opts):
+    if p["ask"] not in _P12_LATERAL_GOLDS:
+        raise AssertionError(f"P12 tx_lateral_inversion stem {p['ask']!r}")
+    return _P12_LATERAL_GOLDS[p["ask"]]
+
+_P12_WATER_GOLDS = {
+    'When a concave mirror is placed wholly beneath the surface of water, its focal length there, as compared with in air, is': '\\text{unchanged}',
+    'A convex mirror works in air, and is then taken completely under oil. Its focal length': '\\text{remains unchanged}',
+    "Unlike a lens, a spherical mirror's focal length when immersed in a liquid is": '\\text{unchanged}',
+    'A spherical mirror whose radius of curvature measures 40 cm is lowered under water. The magnitude of its focal length there is': '\\text{still 20 cm}',
+}
+
+def _p12_water_judge(p, opts):
+    if p["ask"] not in _P12_WATER_GOLDS:
+        raise AssertionError(f"P12 tx_mirror_in_water stem {p['ask']!r}")
+    return _P12_WATER_GOLDS[p["ask"]]
+
+_P12_CONVEX_NATURE_GOLDS = {
+    'A real object is placed at an arbitrary distance in front of a convex mirror. The image formed is always': '\\text{virtual, upright and diminished}',
+    'An object beyond the focal point of a convex mirror forms an image that is': '\\text{virtual, upright and diminished}',
+    'An object between the pole and the focus of a convex mirror forms an image that is': '\\text{virtual, upright and diminished}',
+    'For any real object position, the image given by a convex mirror is': '\\text{virtual, upright and diminished}',
+}
+
+def _p12_convex_nature_judge(p, opts):
+    if p["ask"] not in _P12_CONVEX_NATURE_GOLDS:
+        raise AssertionError(f"P12 tx_convex_image_nature stem {p['ask']!r}")
+    return _P12_CONVEX_NATURE_GOLDS[p["ask"]]
+
+def _p12_nonint_judge(p):
+    return sp.Integer(int(sp.floor(360 / p["th"])))
+
+
 SPECS = {
     # E07
     "inverting_gain": {
@@ -2265,6 +2327,101 @@ SPECS = {
         "params": {"f": r"f=(\d+)", "u": r"u=(\d+)"},
         "compute": lambda p: p["f"] / (p["u"] - p["f"]),
     },
+    # P12 Phase-20 tx templates (all Tier-2 canonical; 0 in-repo PYQs tagged P12)
+    "tx_plane_deviation": _p12_spec(
+        ("angle of incidence", "its deviation"),
+        lambda p: 180 - 2 * p["i"],
+        i=r"angle of incidence $i = #^\circ$"),
+    "tx_grazing_reflection_angle": _p12_spec(
+        ("with the mirror surface", "measured from the normal"),
+        lambda p: 90 - p["ts"],
+        ts=r"making an angle of $#^\circ$ with the mirror surface"),
+    "tx_mirror_rotation": _p12_spec(
+        ("incoming ray stays put", "reflected ray swing"),
+        lambda p: 2 * p["th"],
+        th=r"turned through $#^\circ$ about an axis lying"),
+    "tx_image_approach_speed": _p12_spec(
+        ("fixed plane mirror", "approach the walker"),
+        lambda p: 2 * p["v"],
+        v=r"steady $#\,\text{m/s}$"),
+    "tx_moving_mirror_image_speed": _p12_spec(
+        ("advances toward an approaching object", "relative to the ground"),
+        lambda p: p["a"] + 2 * p["b"],
+        b=r"advances toward an approaching object at $#\,\text{m/s}$",
+        a=r"object itself moves toward the mirror at $#\,\text{m/s}$"),
+    "tx_min_mirror_height": _p12_spec(
+        ("vertical plane mirror", "complete image"),
+        lambda p: p["H"] / 2,
+        H=r"by a $#\,\text{cm}$ tall person",
+        d=r"standing $#\,\text{cm}$ away"),
+    "tx_periscope_deviation": _p12_spec(
+        ("two parallel plane mirrors", "total deviation"),
+        lambda p: 360 - 4 * p["i"],
+        i=r"incidence angle $i = #^\circ$"),
+    "tx_parallel_mirror_images": _p12_spec((), _p12_parallel_judge, words=("ask",), text=True, ask=r"&"),
+    "tx_lateral_inversion": _p12_spec((), _p12_lateral_judge, words=("ask",), text=True, ask=r"&"),
+    "tx_inclined_images_odd": _p12_spec(
+        ("between the mirrors", "number of images formed is"),
+        lambda p: sp.Integer(360) // p["th"],
+        th=r"$\theta = #^\circ$"),
+    "tx_inclined_images_noninteger": _p12_spec(
+        ("not on the angle bisector", "number of images formed is"),
+        _p12_nonint_judge,
+        th=r"$\theta = #^\circ$"),
+    "tx_mirror_angle_from_images": _p12_spec(
+        ("angle bisector", "exactly"),
+        lambda p: sp.Rational(360, 1) / (p["n"] + 1),
+        n=r"forms exactly $#$ images"),
+    "tx_focal_from_radius": _p12_spec(
+        ("radius of curvature", "focal length, in magnitude"),
+        lambda p: p["R"] / 2,
+        R=r"spherical mirror is $R = #\,\text{cm}$"),
+    "tx_convex_image_distance": _p12_spec(
+        ("convex mirror", "behind the mirror"),
+        lambda p: p["f"] * p["u"] / (p["f"] + p["u"]),
+        u=r"placed $#\,\text{cm}$ in front of a convex mirror",
+        f=r"focal length $#\,\text{cm}$ (distances are magnitudes)"),
+    "tx_convex_magnification": _p12_spec(
+        ("convex mirror", "magnitude of the linear"),
+        lambda p: p["f"] / (p["f"] + p["u"]),
+        u=r"placed $#\,\text{cm}$ in front of a convex mirror",
+        f=r"focal length $#\,\text{cm}$ (distances are magnitudes)"),
+    "tx_concave_signed_image_distance": _p12_spec(
+        ("Cartesian sign convention", "image distance"),
+        lambda p: p["f"] * p["u"] / (p["u"] - p["f"]),
+        raw={"f": r"\$f = (-\d+)", "u": r"\$u = (-\d+)"}),
+    "tx_concave_signed_magnification": _p12_spec(
+        ("Cartesian", "magnification $m = -v/u$"),
+        lambda p: -p["f"] / (p["u"] - p["f"]),
+        f=r"magnitude $|f| = #\,\text{cm}$",
+        u=r"distance magnitude $|u| = #\,\text{cm}$"),
+    "tx_concave_inside_focus_distance": _p12_spec(
+        ("between the pole and the focus", "behind the mirror at a distance"),
+        lambda p: p["f"] * p["u"] / (p["f"] - p["u"]),
+        u=r"placed $#\,\text{cm}$ from a concave mirror",
+        f=r"focal length $#\,\text{cm}$, between the pole and the focus"),
+    "tx_concave_between_magnification": _p12_spec(
+        ("between its focus and its centre", "magnitude"),
+        lambda p: p["f"] / (p["u"] - p["f"]),
+        u=r"placed $#\,\text{cm}$ in front of a concave mirror",
+        f=r"focal length $#\,\text{cm}$, between its focus and its centre of curvature"),
+    "tx_concave_at_centre_distance": _p12_spec(
+        ("centre of curvature", "distance from the mirror of"),
+        lambda p: 2 * p["f"],
+        f=r"focal length $#\,\text{cm}$. The image is formed at a distance"),
+    "tx_image_height": _p12_spec(
+        ("tall stands", "real image formed is"),
+        lambda p: p["h"] * p["f"] / (p["u"] - p["f"]),
+        h=r"object $#\,\text{cm}$ tall",
+        u=r"stands $#\,\text{cm}$ in front of a concave mirror",
+        f=r"focal length $#\,\text{cm}$. The height of the real image"),
+    "tx_object_distance_from_image": _p12_spec(
+        ("real image", "object distance from the mirror is"),
+        lambda p: p["f"] * p["v"] / (p["v"] - p["f"]),
+        f=r"focal length $#\,\text{cm}$ forms a real image",
+        v=r"forms a real image $#\,\text{cm}$ in front of it"),
+    "tx_mirror_in_water": _p12_spec((), _p12_water_judge, words=("ask",), text=True, ask=r"&"),
+    "tx_convex_image_nature": _p12_spec((), _p12_convex_nature_judge, words=("ask",), text=True, ask=r"&"),
     # C07
     "hardness_caco3": {
         "params": {"ca": r"Ca\}\^\{2\+\}\s*=\s*(\d+)",

@@ -6744,8 +6744,61 @@ no honest text form without inventing geometry.
 (legacy first-four retained byte-identical at original IDs q001–004 /
 q011–014 / q021–024 / q031–034; surplus slots q005–010, q015–020, q025–030,
 q035–040 become permanent holes, never reused; new items q041–q136).
-Unlimited total 4,304 → **4,368**; phase17 harness totals + calibration
+Unlimited total 4,304 → **4,376**; phase17 harness totals + calibration
 capacity change accordingly (fresh gates required).
 
 Status: Step 0 complete; authoring next. Tracker counts updated at build.
 Kickoff mail ID `1a2d5162642f883a`.
+
+## Phase 20 P12 build (2026-12-20) — 24 new templates, bank 40 → 112
+
+**Inventory outcome:** 0 Tier-1 (no JELET paper in the repo tags P12; pack
+`pyqIds` empty) + 24 Tier-2 canonical gap-fill = **24 new templates**; 28
+templates × 4 = **112 questions** (16 retained legacy + 96 new). Unlimited
+total 4,304 → **4,376**; calibration capacity 24,735 → **25,180** (P12 line
+70 → 142). Legacy first-four seeds retained: plane_mirror_distance
+10000/10100/10200/10301, inclined_mirrors 11000/11100/11200/11301,
+spherical_mirror_v 12001/12100/12200/12301, spherical_mirror_mag
+13000/13100/13201/13300 at q001–004/q011–014/q021–024/q031–034 (SHA-256 +
+seed pinned in `test_p12_exactfour.py`, 19 tests); surplus slots are
+permanent holes; new items q041–q136.
+
+**Tier-2 gap-fill (24, all yield 4):** `tx_plane_deviation` ·
+`tx_grazing_reflection_angle` · `tx_mirror_rotation` ·
+`tx_image_approach_speed` · `tx_moving_mirror_image_speed` ·
+`tx_min_mirror_height` · `tx_periscope_deviation` ·
+`tx_parallel_mirror_images` (statement) · `tx_lateral_inversion`
+(statement) · `tx_inclined_images_odd` · `tx_inclined_images_noninteger` ·
+`tx_mirror_angle_from_images` · `tx_focal_from_radius` ·
+`tx_convex_image_distance` · `tx_convex_magnification` ·
+`tx_concave_signed_image_distance` · `tx_concave_signed_magnification` ·
+`tx_concave_inside_focus_distance` · `tx_concave_between_magnification` ·
+`tx_concave_at_centre_distance` · `tx_image_height` ·
+`tx_object_distance_from_image` · `tx_mirror_in_water` (statement) ·
+`tx_convex_image_nature` (statement).
+
+**Design notes:** Cartesian-signed templates (`tx_concave_signed_*`) opt
+into negative options; every other new template offers strictly positive
+options (regression-asserted). The standing distance in
+`tx_min_mirror_height` is a deliberate decoy — trebling it is asserted to
+leave the item verifying (H/2 is distance-independent), unlike every other
+printed datum. First drafts of six stems tracked pack self-test sentence
+skeletons too closely (token Jaccard up to 0.90 vs MCQ01); they were
+reworded structurally before the build (walker/fixed-mirror, advancing
+mirror, mirror-used-by phrasing, incoming-ray phrasing, radius-first
+phrasing, submersion phrasing). Final max Jaccard: 0.68 vs pack items
+(short canonical stems), 0.40 vs any repo paper. Pack self-test rows
+(MCQ01–10 numbers, EX01 (4,1)) are excluded from the pools and asserted in
+the regression.
+
+**Gates at build:** verify_bank --all 42/4,376/0 · render_check 42/4,376/0 ·
+verify_corpus 400/400 · verify_solutions_sympy 400/400 ·
+check_tokens_and_links PASSED (0 findings) · bump_version in sync ·
+P12 regression 19/19 · P11 guard 19/19 · E07 regression 17/17 · node suite
+excl. phase18 269/269 EXIT 0 (phase18-calibration.test.mjs excluded as in
+prior units; its --check gate ran standalone) · calibration regenerated +
+--check EXIT 0 in sync (capacity 25,180) · practice matrix SKIPPED
+(puppeteer-core not installed, as in prior units).
+
+Status: built and committed; Step-8 independent review pending. Tracker
+row updated at Step 9 per unit-workflow.

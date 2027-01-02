@@ -443,6 +443,16 @@ PER_TEMPLATE_TPL = {
     "tx_input_resistance": 4, "tx_noninverting_vo": 4, "tx_feedback_fraction": 4,
     "tx_schmitt_threshold": 4, "tx_comparator_sign": 4, "tx_feedback_current": 4,
     "tx_ideal_specs": 4, "tx_virtual_short": 4, "tx_config_elements": 4, "tx_741_specs": 4,
+    "plane_mirror_distance": 4, "inclined_mirrors": 4, "spherical_mirror_v": 4, "spherical_mirror_mag": 4,
+    "tx_plane_deviation": 4, "tx_grazing_reflection_angle": 4, "tx_mirror_rotation": 4,
+    "tx_image_approach_speed": 4, "tx_moving_mirror_image_speed": 4, "tx_min_mirror_height": 4,
+    "tx_periscope_deviation": 4, "tx_parallel_mirror_images": 4, "tx_lateral_inversion": 4,
+    "tx_inclined_images_odd": 4, "tx_inclined_images_noninteger": 4, "tx_mirror_angle_from_images": 4,
+    "tx_focal_from_radius": 4, "tx_convex_image_distance": 4, "tx_convex_magnification": 4,
+    "tx_concave_signed_image_distance": 4, "tx_concave_signed_magnification": 4,
+    "tx_concave_inside_focus_distance": 4, "tx_concave_between_magnification": 4,
+    "tx_concave_at_centre_distance": 4, "tx_image_height": 4, "tx_object_distance_from_image": 4,
+    "tx_mirror_in_water": 4, "tx_convex_image_nature": 4,
 }
 SEED_BASE = 9000
 SEED_STRIDE_TEMPLATE = 1000   # separate seed windows per template
@@ -451,7 +461,7 @@ MAX_RETRIES = 60
 
 # Units normalized to the owner's exact-four amendment: every type in these units
 # must emit exactly 4 questions and pool exhaustion below four is a hard failure.
-EXACT_FOUR_UNITS = {"M01", "M02", "M03", "M04", "M05", "M06", "M07", "M08", "M09", "M10", "M11", "P01", "P02", "P03", "P04", "P05", "P06", "P07", "P08", "P09", "P10", "P11", "E07"}
+EXACT_FOUR_UNITS = {"M01", "M02", "M03", "M04", "M05", "M06", "M07", "M08", "M09", "M10", "M11", "P01", "P02", "P03", "P04", "P05", "P06", "P07", "P08", "P09", "P10", "P11", "E07", "P12"}
 # Legacy types whose original 10-draw ID blocks are preserved when their unit is
 # normalized: only the first four draws keep their shipped IDs; the six surplus
 # slots per block become holes that are NEVER reassigned to different questions
@@ -492,6 +502,7 @@ LEGACY_ID_SLOTS = {
     "P09": {"linear_expansion", "area_expansion", "volume_expansion", "pendulum_error"},
     "P10": {"stefan_boltzmann", "newton_cooling", "conduction_rate", "compound_bar"},
     "P11": {"thermo_heat", "thermo_internal", "thermo_work_isobaric", "thermo_mayer"},
+    "P12": {"plane_mirror_distance", "inclined_mirrors", "spherical_mirror_v", "spherical_mirror_mag"},
     "E07": {"inverting_gain", "non_inverting_gain", "virtual_ground_vo", "cmrr_db", "opamp_facts"},
 }
 LEGACY_SLOT_WIDTH = 10

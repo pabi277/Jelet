@@ -81,126 +81,6 @@
         "note": "sympy: 2*d = 24 cm."
       }
     },
-    "unlim-P12-q005": {
-      "conceptSummary": "A plane mirror forms a virtual image as far behind the mirror as the object is in front, so object–image separation = $2d$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Image position",
-          "bodyLatex": "Image is $80\\,\\text{cm}$ behind the mirror; object is $80\\,\\text{cm}$ in front."
-        },
-        {
-          "stepNumber": 2,
-          "title": "Separation",
-          "bodyLatex": "Distance $= d + d = 2d = 160\\,\\text{cm}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: 2*d = 160 cm."
-      }
-    },
-    "unlim-P12-q006": {
-      "conceptSummary": "A plane mirror forms a virtual image as far behind the mirror as the object is in front, so object–image separation = $2d$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Image position",
-          "bodyLatex": "Image is $50\\,\\text{cm}$ behind the mirror; object is $50\\,\\text{cm}$ in front."
-        },
-        {
-          "stepNumber": 2,
-          "title": "Separation",
-          "bodyLatex": "Distance $= d + d = 2d = 100\\,\\text{cm}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: 2*d = 100 cm."
-      }
-    },
-    "unlim-P12-q007": {
-      "conceptSummary": "A plane mirror forms a virtual image as far behind the mirror as the object is in front, so object–image separation = $2d$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Image position",
-          "bodyLatex": "Image is $40\\,\\text{cm}$ behind the mirror; object is $40\\,\\text{cm}$ in front."
-        },
-        {
-          "stepNumber": 2,
-          "title": "Separation",
-          "bodyLatex": "Distance $= d + d = 2d = 80\\,\\text{cm}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: 2*d = 80 cm."
-      }
-    },
-    "unlim-P12-q008": {
-      "conceptSummary": "A plane mirror forms a virtual image as far behind the mirror as the object is in front, so object–image separation = $2d$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Image position",
-          "bodyLatex": "Image is $15\\,\\text{cm}$ behind the mirror; object is $15\\,\\text{cm}$ in front."
-        },
-        {
-          "stepNumber": 2,
-          "title": "Separation",
-          "bodyLatex": "Distance $= d + d = 2d = 30\\,\\text{cm}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: 2*d = 30 cm."
-      }
-    },
-    "unlim-P12-q009": {
-      "conceptSummary": "A plane mirror forms a virtual image as far behind the mirror as the object is in front, so object–image separation = $2d$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Image position",
-          "bodyLatex": "Image is $10\\,\\text{cm}$ behind the mirror; object is $10\\,\\text{cm}$ in front."
-        },
-        {
-          "stepNumber": 2,
-          "title": "Separation",
-          "bodyLatex": "Distance $= d + d = 2d = 20\\,\\text{cm}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: 2*d = 20 cm."
-      }
-    },
-    "unlim-P12-q010": {
-      "conceptSummary": "A plane mirror forms a virtual image as far behind the mirror as the object is in front, so object–image separation = $2d$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Image position",
-          "bodyLatex": "Image is $30\\,\\text{cm}$ behind the mirror; object is $30\\,\\text{cm}$ in front."
-        },
-        {
-          "stepNumber": 2,
-          "title": "Separation",
-          "bodyLatex": "Distance $= d + d = 2d = 60\\,\\text{cm}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: 2*d = 60 cm."
-      }
-    },
     "unlim-P12-q011": {
       "conceptSummary": "With the object on the angle bisector and $\\theta$ dividing $360^\\circ$, the number of images is $n = 360/\\theta - 1$.",
       "steps": [
@@ -259,96 +139,6 @@
         "method": "sympy",
         "verifiedAt": "2026-11-28",
         "note": "sympy: 360//theta - 1 = 23."
-      }
-    },
-    "unlim-P12-q015": {
-      "conceptSummary": "With the object on the angle bisector and $\\theta$ dividing $360^\\circ$, the number of images is $n = 360/\\theta - 1$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Apply the formula",
-          "bodyLatex": "$m = \\dfrac{360}{30} = 12$, so $n = m - 1 = 11$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: 360//theta - 1 = 11."
-      }
-    },
-    "unlim-P12-q016": {
-      "conceptSummary": "With the object on the angle bisector and $\\theta$ dividing $360^\\circ$, the number of images is $n = 360/\\theta - 1$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Apply the formula",
-          "bodyLatex": "$m = \\dfrac{360}{18} = 20$, so $n = m - 1 = 19$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: 360//theta - 1 = 19."
-      }
-    },
-    "unlim-P12-q017": {
-      "conceptSummary": "With the object on the angle bisector and $\\theta$ dividing $360^\\circ$, the number of images is $n = 360/\\theta - 1$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Apply the formula",
-          "bodyLatex": "$m = \\dfrac{360}{12} = 30$, so $n = m - 1 = 29$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: 360//theta - 1 = 29."
-      }
-    },
-    "unlim-P12-q018": {
-      "conceptSummary": "With the object on the angle bisector and $\\theta$ dividing $360^\\circ$, the number of images is $n = 360/\\theta - 1$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Apply the formula",
-          "bodyLatex": "$m = \\dfrac{360}{72} = 5$, so $n = m - 1 = 4$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: 360//theta - 1 = 4."
-      }
-    },
-    "unlim-P12-q019": {
-      "conceptSummary": "With the object on the angle bisector and $\\theta$ dividing $360^\\circ$, the number of images is $n = 360/\\theta - 1$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Apply the formula",
-          "bodyLatex": "$m = \\dfrac{360}{36} = 10$, so $n = m - 1 = 9$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: 360//theta - 1 = 9."
-      }
-    },
-    "unlim-P12-q020": {
-      "conceptSummary": "With the object on the angle bisector and $\\theta$ dividing $360^\\circ$, the number of images is $n = 360/\\theta - 1$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Apply the formula",
-          "bodyLatex": "$m = \\dfrac{360}{40} = 9$, so $n = m - 1 = 8$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: 360//theta - 1 = 8."
       }
     },
     "unlim-P12-q021": {
@@ -411,96 +201,6 @@
         "note": "sympy: |v| = u*f/(u-f) = 24 cm."
       }
     },
-    "unlim-P12-q025": {
-      "conceptSummary": "Mirror formula $\\dfrac{1}{f}=\\dfrac{1}{u}+\\dfrac{1}{v}$ gives $|v| = \\dfrac{uf}{u-f}$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Solve for |v|",
-          "bodyLatex": "$\\dfrac{1}{v} = \\dfrac{1}{f} - \\dfrac{1}{u} = \\dfrac{u-f}{uf}$, so $|v| = \\dfrac{uf}{u-f} = \\dfrac{50\\cdot15}{50-15} = \\frac{150}{7}\\,\\text{cm}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: |v| = u*f/(u-f) = 150/7 cm."
-      }
-    },
-    "unlim-P12-q026": {
-      "conceptSummary": "Mirror formula $\\dfrac{1}{f}=\\dfrac{1}{u}+\\dfrac{1}{v}$ gives $|v| = \\dfrac{uf}{u-f}$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Solve for |v|",
-          "bodyLatex": "$\\dfrac{1}{v} = \\dfrac{1}{f} - \\dfrac{1}{u} = \\dfrac{u-f}{uf}$, so $|v| = \\dfrac{uf}{u-f} = \\dfrac{60\\cdot12}{60-12} = 15\\,\\text{cm}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: |v| = u*f/(u-f) = 15 cm."
-      }
-    },
-    "unlim-P12-q027": {
-      "conceptSummary": "Mirror formula $\\dfrac{1}{f}=\\dfrac{1}{u}+\\dfrac{1}{v}$ gives $|v| = \\dfrac{uf}{u-f}$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Solve for |v|",
-          "bodyLatex": "$\\dfrac{1}{v} = \\dfrac{1}{f} - \\dfrac{1}{u} = \\dfrac{u-f}{uf}$, so $|v| = \\dfrac{uf}{u-f} = \\dfrac{60\\cdot15}{60-15} = 20\\,\\text{cm}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: |v| = u*f/(u-f) = 20 cm."
-      }
-    },
-    "unlim-P12-q028": {
-      "conceptSummary": "Mirror formula $\\dfrac{1}{f}=\\dfrac{1}{u}+\\dfrac{1}{v}$ gives $|v| = \\dfrac{uf}{u-f}$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Solve for |v|",
-          "bodyLatex": "$\\dfrac{1}{v} = \\dfrac{1}{f} - \\dfrac{1}{u} = \\dfrac{u-f}{uf}$, so $|v| = \\dfrac{uf}{u-f} = \\dfrac{25\\cdot10}{25-10} = \\frac{50}{3}\\,\\text{cm}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: |v| = u*f/(u-f) = 50/3 cm."
-      }
-    },
-    "unlim-P12-q029": {
-      "conceptSummary": "Mirror formula $\\dfrac{1}{f}=\\dfrac{1}{u}+\\dfrac{1}{v}$ gives $|v| = \\dfrac{uf}{u-f}$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Solve for |v|",
-          "bodyLatex": "$\\dfrac{1}{v} = \\dfrac{1}{f} - \\dfrac{1}{u} = \\dfrac{u-f}{uf}$, so $|v| = \\dfrac{uf}{u-f} = \\dfrac{50\\cdot20}{50-20} = \\frac{100}{3}\\,\\text{cm}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: |v| = u*f/(u-f) = 100/3 cm."
-      }
-    },
-    "unlim-P12-q030": {
-      "conceptSummary": "Mirror formula $\\dfrac{1}{f}=\\dfrac{1}{u}+\\dfrac{1}{v}$ gives $|v| = \\dfrac{uf}{u-f}$.",
-      "steps": [
-        {
-          "stepNumber": 1,
-          "title": "Solve for |v|",
-          "bodyLatex": "$\\dfrac{1}{v} = \\dfrac{1}{f} - \\dfrac{1}{u} = \\dfrac{u-f}{uf}$, so $|v| = \\dfrac{uf}{u-f} = \\dfrac{40\\cdot10}{40-10} = \\frac{40}{3}\\,\\text{cm}$."
-        }
-      ],
-      "verification": {
-        "method": "sympy",
-        "verifiedAt": "2026-11-28",
-        "note": "sympy: |v| = u*f/(u-f) = 40/3 cm."
-      }
-    },
     "unlim-P12-q031": {
       "conceptSummary": "Magnitude $|m| = v/u = f/(u-f)$.",
       "steps": [
@@ -561,94 +261,1844 @@
         "note": "sympy: m = v/u = 1/2."
       }
     },
-    "unlim-P12-q035": {
-      "conceptSummary": "Magnitude $|m| = v/u = f/(u-f)$.",
+    "unlim-P12-q041": {
+      "conceptSummary": "A single plane mirror turns a ray through $\\delta = \\pi - 2i$: rays near normal incidence are sent almost straight back, grazing rays barely turn.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Use v from the mirror formula",
-          "bodyLatex": "$v = 30\\,\\text{cm}$, so $|m| = \\dfrac{v}{u} = \\dfrac{30}{60} = \\frac{1}{2}$."
+          "title": "Deviation formula",
+          "bodyLatex": "$\\delta = 180^\\circ - 2i = 180^\\circ - 2 \\times 20^\\circ$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Result",
+          "bodyLatex": "$\\delta = 140^\\circ$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: m = v/u = 1/2."
+        "note": "sympy: 140."
       }
     },
-    "unlim-P12-q036": {
-      "conceptSummary": "Magnitude $|m| = v/u = f/(u-f)$.",
+    "unlim-P12-q042": {
+      "conceptSummary": "A single plane mirror turns a ray through $\\delta = \\pi - 2i$: rays near normal incidence are sent almost straight back, grazing rays barely turn.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Use v from the mirror formula",
-          "bodyLatex": "$v = \\frac{100}{3}\\,\\text{cm}$, so $|m| = \\dfrac{v}{u} = \\dfrac{\\frac{100}{3}}{50} = \\frac{2}{3}$."
+          "title": "Deviation formula",
+          "bodyLatex": "$\\delta = 180^\\circ - 2i = 180^\\circ - 2 \\times 60^\\circ$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Result",
+          "bodyLatex": "$\\delta = 60^\\circ$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: m = v/u = 2/3."
+        "note": "sympy: 60."
       }
     },
-    "unlim-P12-q037": {
-      "conceptSummary": "Magnitude $|m| = v/u = f/(u-f)$.",
+    "unlim-P12-q043": {
+      "conceptSummary": "A single plane mirror turns a ray through $\\delta = \\pi - 2i$: rays near normal incidence are sent almost straight back, grazing rays barely turn.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Use v from the mirror formula",
-          "bodyLatex": "$v = \\frac{300}{13}\\,\\text{cm}$, so $|m| = \\dfrac{v}{u} = \\dfrac{\\frac{300}{13}}{25} = \\frac{12}{13}$."
+          "title": "Deviation formula",
+          "bodyLatex": "$\\delta = 180^\\circ - 2i = 180^\\circ - 2 \\times 35^\\circ$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Result",
+          "bodyLatex": "$\\delta = 110^\\circ$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: m = v/u = 12/13."
+        "note": "sympy: 110."
       }
     },
-    "unlim-P12-q038": {
-      "conceptSummary": "Magnitude $|m| = v/u = f/(u-f)$.",
+    "unlim-P12-q044": {
+      "conceptSummary": "A single plane mirror turns a ray through $\\delta = \\pi - 2i$: rays near normal incidence are sent almost straight back, grazing rays barely turn.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Use v from the mirror formula",
-          "bodyLatex": "$v = \\frac{150}{7}\\,\\text{cm}$, so $|m| = \\dfrac{v}{u} = \\dfrac{\\frac{150}{7}}{50} = \\frac{3}{7}$."
+          "title": "Deviation formula",
+          "bodyLatex": "$\\delta = 180^\\circ - 2i = 180^\\circ - 2 \\times 30^\\circ$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Result",
+          "bodyLatex": "$\\delta = 120^\\circ$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: m = v/u = 3/7."
+        "note": "sympy: 120."
       }
     },
-    "unlim-P12-q039": {
-      "conceptSummary": "Magnitude $|m| = v/u = f/(u-f)$.",
+    "unlim-P12-q045": {
+      "conceptSummary": "Angles of incidence and reflection are measured from the normal, while the angle with the surface is its complement: $i + \\theta_s = 90^\\circ$ and $r = i$.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Use v from the mirror formula",
-          "bodyLatex": "$v = 24\\,\\text{cm}$, so $|m| = \\dfrac{v}{u} = \\dfrac{24}{40} = \\frac{3}{5}$."
+          "title": "Complement",
+          "bodyLatex": "$i = 90^\\circ - \\theta_s = 90^\\circ - 50^\\circ$, and by the reflection law $r = i$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Result",
+          "bodyLatex": "$r = 40^\\circ$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: m = v/u = 3/5."
+        "note": "sympy: 40."
       }
     },
-    "unlim-P12-q040": {
-      "conceptSummary": "Magnitude $|m| = v/u = f/(u-f)$.",
+    "unlim-P12-q046": {
+      "conceptSummary": "Angles of incidence and reflection are measured from the normal, while the angle with the surface is its complement: $i + \\theta_s = 90^\\circ$ and $r = i$.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Use v from the mirror formula",
-          "bodyLatex": "$v = 20\\,\\text{cm}$, so $|m| = \\dfrac{v}{u} = \\dfrac{20}{30} = \\frac{2}{3}$."
+          "title": "Complement",
+          "bodyLatex": "$i = 90^\\circ - \\theta_s = 90^\\circ - 25^\\circ$, and by the reflection law $r = i$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Result",
+          "bodyLatex": "$r = 65^\\circ$."
         }
       ],
       "verification": {
         "method": "sympy",
         "verifiedAt": "2026-11-28",
-        "note": "sympy: m = v/u = 2/3."
+        "note": "sympy: 65."
+      }
+    },
+    "unlim-P12-q047": {
+      "conceptSummary": "Angles of incidence and reflection are measured from the normal, while the angle with the surface is its complement: $i + \\theta_s = 90^\\circ$ and $r = i$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Complement",
+          "bodyLatex": "$i = 90^\\circ - \\theta_s = 90^\\circ - 15^\\circ$, and by the reflection law $r = i$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Result",
+          "bodyLatex": "$r = 75^\\circ$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 75."
+      }
+    },
+    "unlim-P12-q048": {
+      "conceptSummary": "Angles of incidence and reflection are measured from the normal, while the angle with the surface is its complement: $i + \\theta_s = 90^\\circ$ and $r = i$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Complement",
+          "bodyLatex": "$i = 90^\\circ - \\theta_s = 90^\\circ - 30^\\circ$, and by the reflection law $r = i$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Result",
+          "bodyLatex": "$r = 60^\\circ$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 60."
+      }
+    },
+    "unlim-P12-q049": {
+      "conceptSummary": "Rotating the mirror by $\\theta$ rotates the normal by $\\theta$ as well, so the reflected ray swings by $2\\theta$ — mirrors double angles.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Doubling",
+          "bodyLatex": "The normal turns with the mirror, changing $i$ and $r$ together: the reflected ray turns $2 \\times 10^\\circ$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Result",
+          "bodyLatex": "Turn of the reflected ray $= 20^\\circ$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 20."
+      }
+    },
+    "unlim-P12-q050": {
+      "conceptSummary": "Rotating the mirror by $\\theta$ rotates the normal by $\\theta$ as well, so the reflected ray swings by $2\\theta$ — mirrors double angles.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Doubling",
+          "bodyLatex": "The normal turns with the mirror, changing $i$ and $r$ together: the reflected ray turns $2 \\times 8^\\circ$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Result",
+          "bodyLatex": "Turn of the reflected ray $= 16^\\circ$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 16."
+      }
+    },
+    "unlim-P12-q051": {
+      "conceptSummary": "Rotating the mirror by $\\theta$ rotates the normal by $\\theta$ as well, so the reflected ray swings by $2\\theta$ — mirrors double angles.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Doubling",
+          "bodyLatex": "The normal turns with the mirror, changing $i$ and $r$ together: the reflected ray turns $2 \\times 3^\\circ$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Result",
+          "bodyLatex": "Turn of the reflected ray $= 6^\\circ$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 6."
+      }
+    },
+    "unlim-P12-q052": {
+      "conceptSummary": "Rotating the mirror by $\\theta$ rotates the normal by $\\theta$ as well, so the reflected ray swings by $2\\theta$ — mirrors double angles.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Doubling",
+          "bodyLatex": "The normal turns with the mirror, changing $i$ and $r$ together: the reflected ray turns $2 \\times 15^\\circ$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Result",
+          "bodyLatex": "Turn of the reflected ray $= 30^\\circ$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 30."
+      }
+    },
+    "unlim-P12-q053": {
+      "conceptSummary": "The image is always as far behind the mirror as the person is in front, so the image walks toward the mirror at the same speed $v$ — the gap closes at $2v$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Image motion",
+          "bodyLatex": "The image approaches the mirror at $3\\,\\text{m/s}$ while the walker approaches it at $3\\,\\text{m/s}$ from the other side."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Closing speed",
+          "bodyLatex": "Relative speed $= 2 \\times 3 = 6\\,\\text{m/s}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 6."
+      }
+    },
+    "unlim-P12-q054": {
+      "conceptSummary": "The image is always as far behind the mirror as the person is in front, so the image walks toward the mirror at the same speed $v$ — the gap closes at $2v$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Image motion",
+          "bodyLatex": "The image approaches the mirror at $0.5\\,\\text{m/s}$ while the walker approaches it at $0.5\\,\\text{m/s}$ from the other side."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Closing speed",
+          "bodyLatex": "Relative speed $= 2 \\times 0.5 = 1\\,\\text{m/s}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 1."
+      }
+    },
+    "unlim-P12-q055": {
+      "conceptSummary": "The image is always as far behind the mirror as the person is in front, so the image walks toward the mirror at the same speed $v$ — the gap closes at $2v$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Image motion",
+          "bodyLatex": "The image approaches the mirror at $2.5\\,\\text{m/s}$ while the walker approaches it at $2.5\\,\\text{m/s}$ from the other side."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Closing speed",
+          "bodyLatex": "Relative speed $= 2 \\times 2.5 = 5\\,\\text{m/s}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 5."
+      }
+    },
+    "unlim-P12-q056": {
+      "conceptSummary": "The image is always as far behind the mirror as the person is in front, so the image walks toward the mirror at the same speed $v$ — the gap closes at $2v$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Image motion",
+          "bodyLatex": "The image approaches the mirror at $5\\,\\text{m/s}$ while the walker approaches it at $5\\,\\text{m/s}$ from the other side."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Closing speed",
+          "bodyLatex": "Relative speed $= 2 \\times 5 = 10\\,\\text{m/s}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 10."
+      }
+    },
+    "unlim-P12-q057": {
+      "conceptSummary": "With the object's direction of motion taken as positive, $v_O = a$ and $v_M = -b$; the mirror rule $v_I - v_M = -(v_O - v_M)$ gives $v_I = 2v_M - v_O = -(a + 2b)$, so the image's ground speed is $a + 2b$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Signed velocities",
+          "bodyLatex": "$v_O = 3\\,\\text{m/s}$ and $v_M = -2\\,\\text{m/s}$ in the object's direction; hence $v_I = 2v_M - v_O = -7\\,\\text{m/s}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Ground speed",
+          "bodyLatex": "Speed relative to the ground $= |v_I| = 3 + 2 \\times 2 = 7\\,\\text{m/s}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 7."
+      }
+    },
+    "unlim-P12-q058": {
+      "conceptSummary": "With the object's direction of motion taken as positive, $v_O = a$ and $v_M = -b$; the mirror rule $v_I - v_M = -(v_O - v_M)$ gives $v_I = 2v_M - v_O = -(a + 2b)$, so the image's ground speed is $a + 2b$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Signed velocities",
+          "bodyLatex": "$v_O = 5\\,\\text{m/s}$ and $v_M = -1\\,\\text{m/s}$ in the object's direction; hence $v_I = 2v_M - v_O = -7\\,\\text{m/s}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Ground speed",
+          "bodyLatex": "Speed relative to the ground $= |v_I| = 5 + 2 \\times 1 = 7\\,\\text{m/s}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 7."
+      }
+    },
+    "unlim-P12-q059": {
+      "conceptSummary": "With the object's direction of motion taken as positive, $v_O = a$ and $v_M = -b$; the mirror rule $v_I - v_M = -(v_O - v_M)$ gives $v_I = 2v_M - v_O = -(a + 2b)$, so the image's ground speed is $a + 2b$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Signed velocities",
+          "bodyLatex": "$v_O = 6\\,\\text{m/s}$ and $v_M = -1\\,\\text{m/s}$ in the object's direction; hence $v_I = 2v_M - v_O = -8\\,\\text{m/s}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Ground speed",
+          "bodyLatex": "Speed relative to the ground $= |v_I| = 6 + 2 \\times 1 = 8\\,\\text{m/s}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 8."
+      }
+    },
+    "unlim-P12-q060": {
+      "conceptSummary": "With the object's direction of motion taken as positive, $v_O = a$ and $v_M = -b$; the mirror rule $v_I - v_M = -(v_O - v_M)$ gives $v_I = 2v_M - v_O = -(a + 2b)$, so the image's ground speed is $a + 2b$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Signed velocities",
+          "bodyLatex": "$v_O = 6\\,\\text{m/s}$ and $v_M = -2\\,\\text{m/s}$ in the object's direction; hence $v_I = 2v_M - v_O = -10\\,\\text{m/s}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Ground speed",
+          "bodyLatex": "Speed relative to the ground $= |v_I| = 6 + 2 \\times 2 = 10\\,\\text{m/s}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 10."
+      }
+    },
+    "unlim-P12-q061": {
+      "conceptSummary": "By similar triangles the top and bottom edges of the smallest usable mirror sit at the midpoints of the eye-to-head and eye-to-foot lines, so the mirror needs only half the person's height — the standing distance $300\\,\\text{cm}$ never enters.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Half-height rule",
+          "bodyLatex": "Required height $= H/2 = 85\\,\\text{cm}$, whatever the $300\\,\\text{cm}$ separation."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Result",
+          "bodyLatex": "Minimum mirror height $= 85\\,\\text{cm}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 85."
+      }
+    },
+    "unlim-P12-q062": {
+      "conceptSummary": "By similar triangles the top and bottom edges of the smallest usable mirror sit at the midpoints of the eye-to-head and eye-to-foot lines, so the mirror needs only half the person's height — the standing distance $180\\,\\text{cm}$ never enters.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Half-height rule",
+          "bodyLatex": "Required height $= H/2 = 70\\,\\text{cm}$, whatever the $180\\,\\text{cm}$ separation."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Result",
+          "bodyLatex": "Minimum mirror height $= 70\\,\\text{cm}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 70."
+      }
+    },
+    "unlim-P12-q063": {
+      "conceptSummary": "By similar triangles the top and bottom edges of the smallest usable mirror sit at the midpoints of the eye-to-head and eye-to-foot lines, so the mirror needs only half the person's height — the standing distance $400\\,\\text{cm}$ never enters.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Half-height rule",
+          "bodyLatex": "Required height $= H/2 = 100\\,\\text{cm}$, whatever the $400\\,\\text{cm}$ separation."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Result",
+          "bodyLatex": "Minimum mirror height $= 100\\,\\text{cm}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 100."
+      }
+    },
+    "unlim-P12-q064": {
+      "conceptSummary": "By similar triangles the top and bottom edges of the smallest usable mirror sit at the midpoints of the eye-to-head and eye-to-foot lines, so the mirror needs only half the person's height — the standing distance $220\\,\\text{cm}$ never enters.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Half-height rule",
+          "bodyLatex": "Required height $= H/2 = 95\\,\\text{cm}$, whatever the $220\\,\\text{cm}$ separation."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Result",
+          "bodyLatex": "Minimum mirror height $= 95\\,\\text{cm}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 95."
+      }
+    },
+    "unlim-P12-q065": {
+      "conceptSummary": "Each reflection deviates the ray by $180^\\circ - 2i$, and for parallel mirrors the second incidence equals the first, so the turns add: $\\delta_{total} = 2(180^\\circ - 2i)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "One reflection",
+          "bodyLatex": "Each mirror turns the ray by $180^\\circ - 2 \\times 65^\\circ = 50^\\circ$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Two reflections",
+          "bodyLatex": "Total deviation $= 2 \\times 50^\\circ = 100^\\circ$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 100."
+      }
+    },
+    "unlim-P12-q066": {
+      "conceptSummary": "Each reflection deviates the ray by $180^\\circ - 2i$, and for parallel mirrors the second incidence equals the first, so the turns add: $\\delta_{total} = 2(180^\\circ - 2i)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "One reflection",
+          "bodyLatex": "Each mirror turns the ray by $180^\\circ - 2 \\times 45^\\circ = 90^\\circ$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Two reflections",
+          "bodyLatex": "Total deviation $= 2 \\times 90^\\circ = 180^\\circ$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 180."
+      }
+    },
+    "unlim-P12-q067": {
+      "conceptSummary": "Each reflection deviates the ray by $180^\\circ - 2i$, and for parallel mirrors the second incidence equals the first, so the turns add: $\\delta_{total} = 2(180^\\circ - 2i)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "One reflection",
+          "bodyLatex": "Each mirror turns the ray by $180^\\circ - 2 \\times 70^\\circ = 40^\\circ$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Two reflections",
+          "bodyLatex": "Total deviation $= 2 \\times 40^\\circ = 80^\\circ$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 80."
+      }
+    },
+    "unlim-P12-q068": {
+      "conceptSummary": "Each reflection deviates the ray by $180^\\circ - 2i$, and for parallel mirrors the second incidence equals the first, so the turns add: $\\delta_{total} = 2(180^\\circ - 2i)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "One reflection",
+          "bodyLatex": "Each mirror turns the ray by $180^\\circ - 2 \\times 75^\\circ = 30^\\circ$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Two reflections",
+          "bodyLatex": "Total deviation $= 2 \\times 30^\\circ = 60^\\circ$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 60."
+      }
+    },
+    "unlim-P12-q069": {
+      "conceptSummary": "Facing parallel mirrors re-reflect each other's images endlessly, so the ideal count is unbounded.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Fact",
+          "bodyLatex": "Each image in one mirror acts as an object for the other, so the sequence of images never terminates (ideal mirrors)."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: \\text{infinitely many}."
+      }
+    },
+    "unlim-P12-q070": {
+      "conceptSummary": "Facing parallel mirrors re-reflect each other's images endlessly, so the ideal count is unbounded.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Fact",
+          "bodyLatex": "Successive reflections between the facing mirrors keep generating new images without end; absorption only dims them in practice."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: \\text{infinitely many}."
+      }
+    },
+    "unlim-P12-q071": {
+      "conceptSummary": "Facing parallel mirrors re-reflect each other's images endlessly, so the ideal count is unbounded.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Fact",
+          "bodyLatex": "Every image is re-reflected by the opposite mirror, giving an unending sequence of images in the ideal limit."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: \\text{infinitely many}."
+      }
+    },
+    "unlim-P12-q072": {
+      "conceptSummary": "Facing parallel mirrors re-reflect each other's images endlessly, so the ideal count is unbounded.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Fact",
+          "bodyLatex": "The count $360^\\circ/\\theta - 1$ diverges as $\\theta \\to 0$; parallel mirrors produce an endless row of images."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: \\text{infinitely many}."
+      }
+    },
+    "unlim-P12-q073": {
+      "conceptSummary": "A plane mirror reverses front-to-back; seen by the observer this swaps left and right but not up and down.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Fact",
+          "bodyLatex": "Left-right reversal with unchanged up-down order is lateral inversion, a signature of plane-mirror imaging."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: \\text{lateral inversion}."
+      }
+    },
+    "unlim-P12-q074": {
+      "conceptSummary": "A plane mirror reverses front-to-back; seen by the observer this swaps left and right but not up and down.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Fact",
+          "bodyLatex": "The image person faces the observer, so the raised right hand appears as a left hand — the classic lateral-inversion effect."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: \\text{left hand}."
+      }
+    },
+    "unlim-P12-q075": {
+      "conceptSummary": "A plane mirror reverses front-to-back; seen by the observer this swaps left and right but not up and down.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Fact",
+          "bodyLatex": "A plane mirror reverses front-to-back, which appears as a left-right swap; up-down orientation is preserved."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: \\text{lateral inversion}."
+      }
+    },
+    "unlim-P12-q076": {
+      "conceptSummary": "A plane mirror reverses front-to-back; seen by the observer this swaps left and right but not up and down.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Fact",
+          "bodyLatex": "The mirror reverses the direction parallel to its surface, so a rightward arrow images leftward while an upward arrow stays upward."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: \\text{to the left}."
+      }
+    },
+    "unlim-P12-q077": {
+      "conceptSummary": "Here $m = 360^\\circ/\\theta$ is an odd integer; off the bisector the count is $N = m$, one more than the on-bisector value.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute m",
+          "bodyLatex": "$m = 360^\\circ / 40^\\circ = 9$, an odd integer."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Odd off-bisector rule",
+          "bodyLatex": "$N = m = 9$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 9."
+      }
+    },
+    "unlim-P12-q078": {
+      "conceptSummary": "Here $m = 360^\\circ/\\theta$ is an odd integer; off the bisector the count is $N = m$, one more than the on-bisector value.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute m",
+          "bodyLatex": "$m = 360^\\circ / 120^\\circ = 3$, an odd integer."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Odd off-bisector rule",
+          "bodyLatex": "$N = m = 3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 3."
+      }
+    },
+    "unlim-P12-q079": {
+      "conceptSummary": "Here $m = 360^\\circ/\\theta$ is an odd integer; off the bisector the count is $N = m$, one more than the on-bisector value.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute m",
+          "bodyLatex": "$m = 360^\\circ / 40^\\circ = 9$, an odd integer."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Odd off-bisector rule",
+          "bodyLatex": "$N = m = 9$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 9."
+      }
+    },
+    "unlim-P12-q080": {
+      "conceptSummary": "Here $m = 360^\\circ/\\theta$ is an odd integer; off the bisector the count is $N = m$, one more than the on-bisector value.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute m",
+          "bodyLatex": "$m = 360^\\circ / 72^\\circ = 5$, an odd integer."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Odd off-bisector rule",
+          "bodyLatex": "$N = m = 5$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 5."
+      }
+    },
+    "unlim-P12-q081": {
+      "conceptSummary": "When $m = 360^\\circ/\\theta$ is not an integer only the whole-number part can correspond to distinct image positions: $N = \\lfloor m \\rfloor$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute m",
+          "bodyLatex": "$m = 360^\\circ / 110^\\circ = \\frac{36}{11}$, not an integer."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integer part",
+          "bodyLatex": "Only $3$ images fit, so $N = 3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 3."
+      }
+    },
+    "unlim-P12-q082": {
+      "conceptSummary": "When $m = 360^\\circ/\\theta$ is not an integer only the whole-number part can correspond to distinct image positions: $N = \\lfloor m \\rfloor$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute m",
+          "bodyLatex": "$m = 360^\\circ / 140^\\circ = \\frac{18}{7}$, not an integer."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integer part",
+          "bodyLatex": "Only $2$ images fit, so $N = 2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 2."
+      }
+    },
+    "unlim-P12-q083": {
+      "conceptSummary": "When $m = 360^\\circ/\\theta$ is not an integer only the whole-number part can correspond to distinct image positions: $N = \\lfloor m \\rfloor$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute m",
+          "bodyLatex": "$m = 360^\\circ / 100^\\circ = \\frac{18}{5}$, not an integer."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integer part",
+          "bodyLatex": "Only $3$ images fit, so $N = 3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 3."
+      }
+    },
+    "unlim-P12-q084": {
+      "conceptSummary": "When $m = 360^\\circ/\\theta$ is not an integer only the whole-number part can correspond to distinct image positions: $N = \\lfloor m \\rfloor$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Compute m",
+          "bodyLatex": "$m = 360^\\circ / 80^\\circ = \\frac{9}{2}$, not an integer."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integer part",
+          "bodyLatex": "Only $4$ images fit, so $N = 4$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 4."
+      }
+    },
+    "unlim-P12-q085": {
+      "conceptSummary": "On the bisector the count is $N = m - 1$ with $m = 360^\\circ/\\theta$; hence $m = N + 1$ and $\\theta = 360^\\circ/(N+1)$ (here $N + 1$ is even, as required).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Invert the count",
+          "bodyLatex": "$m = N + 1 = 10$, so $\\theta = 360^\\circ/10$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Result",
+          "bodyLatex": "$\\theta = 36^\\circ$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 36."
+      }
+    },
+    "unlim-P12-q086": {
+      "conceptSummary": "On the bisector the count is $N = m - 1$ with $m = 360^\\circ/\\theta$; hence $m = N + 1$ and $\\theta = 360^\\circ/(N+1)$ (here $N + 1$ is even, as required).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Invert the count",
+          "bodyLatex": "$m = N + 1 = 8$, so $\\theta = 360^\\circ/8$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Result",
+          "bodyLatex": "$\\theta = 45^\\circ$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 45."
+      }
+    },
+    "unlim-P12-q087": {
+      "conceptSummary": "On the bisector the count is $N = m - 1$ with $m = 360^\\circ/\\theta$; hence $m = N + 1$ and $\\theta = 360^\\circ/(N+1)$ (here $N + 1$ is even, as required).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Invert the count",
+          "bodyLatex": "$m = N + 1 = 12$, so $\\theta = 360^\\circ/12$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Result",
+          "bodyLatex": "$\\theta = 30^\\circ$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 30."
+      }
+    },
+    "unlim-P12-q088": {
+      "conceptSummary": "On the bisector the count is $N = m - 1$ with $m = 360^\\circ/\\theta$; hence $m = N + 1$ and $\\theta = 360^\\circ/(N+1)$ (here $N + 1$ is even, as required).",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Invert the count",
+          "bodyLatex": "$m = N + 1 = 6$, so $\\theta = 360^\\circ/6$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Result",
+          "bodyLatex": "$\\theta = 60^\\circ$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 60."
+      }
+    },
+    "unlim-P12-q089": {
+      "conceptSummary": "The focus of a spherical mirror lies midway between the pole and the centre of curvature, so $|f| = R/2$ whatever the mirror's shape.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Half the radius",
+          "bodyLatex": "$|f| = R/2 = 50/2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Result",
+          "bodyLatex": "$|f| = 25\\,\\text{cm}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 25."
+      }
+    },
+    "unlim-P12-q090": {
+      "conceptSummary": "The focus of a spherical mirror lies midway between the pole and the centre of curvature, so $|f| = R/2$ whatever the mirror's shape.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Half the radius",
+          "bodyLatex": "$|f| = R/2 = 44/2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Result",
+          "bodyLatex": "$|f| = 22\\,\\text{cm}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 22."
+      }
+    },
+    "unlim-P12-q091": {
+      "conceptSummary": "The focus of a spherical mirror lies midway between the pole and the centre of curvature, so $|f| = R/2$ whatever the mirror's shape.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Half the radius",
+          "bodyLatex": "$|f| = R/2 = 36/2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Result",
+          "bodyLatex": "$|f| = 18\\,\\text{cm}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 18."
+      }
+    },
+    "unlim-P12-q092": {
+      "conceptSummary": "The focus of a spherical mirror lies midway between the pole and the centre of curvature, so $|f| = R/2$ whatever the mirror's shape.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Half the radius",
+          "bodyLatex": "$|f| = R/2 = 24/2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Result",
+          "bodyLatex": "$|f| = 12\\,\\text{cm}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 12."
+      }
+    },
+    "unlim-P12-q093": {
+      "conceptSummary": "For a convex mirror the focal point is behind the surface, and the mirror formula in magnitudes gives $|v| = fu/(f+u)$ — always less than $f$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Mirror formula",
+          "bodyLatex": "$|v| = \\dfrac{fu}{f+u} = \\dfrac{15 \\times 30}{15 + 30}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Result",
+          "bodyLatex": "$|v| = 10\\,\\text{cm}$ behind the mirror."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 10."
+      }
+    },
+    "unlim-P12-q094": {
+      "conceptSummary": "For a convex mirror the focal point is behind the surface, and the mirror formula in magnitudes gives $|v| = fu/(f+u)$ — always less than $f$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Mirror formula",
+          "bodyLatex": "$|v| = \\dfrac{fu}{f+u} = \\dfrac{20 \\times 30}{20 + 30}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Result",
+          "bodyLatex": "$|v| = 12\\,\\text{cm}$ behind the mirror."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 12."
+      }
+    },
+    "unlim-P12-q095": {
+      "conceptSummary": "For a convex mirror the focal point is behind the surface, and the mirror formula in magnitudes gives $|v| = fu/(f+u)$ — always less than $f$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Mirror formula",
+          "bodyLatex": "$|v| = \\dfrac{fu}{f+u} = \\dfrac{20 \\times 60}{20 + 60}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Result",
+          "bodyLatex": "$|v| = 15\\,\\text{cm}$ behind the mirror."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 15."
+      }
+    },
+    "unlim-P12-q096": {
+      "conceptSummary": "For a convex mirror the focal point is behind the surface, and the mirror formula in magnitudes gives $|v| = fu/(f+u)$ — always less than $f$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Mirror formula",
+          "bodyLatex": "$|v| = \\dfrac{fu}{f+u} = \\dfrac{25 \\times 25}{25 + 25}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Result",
+          "bodyLatex": "$|v| = \\frac{25}{2}\\,\\text{cm}$ behind the mirror."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 25/2."
+      }
+    },
+    "unlim-P12-q097": {
+      "conceptSummary": "With $|v| = fu/(f+u)$ for a convex mirror, $|m| = |v|/u = f/(f+u) < 1$: a convex mirror always shrinks a real object into a diminished virtual image.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Image distance",
+          "bodyLatex": "$|v| = \\dfrac{40 \\times 40}{40 + 40} = 20\\,\\text{cm}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Magnification",
+          "bodyLatex": "$|m| = |v|/u = \\frac{1}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 1/2."
+      }
+    },
+    "unlim-P12-q098": {
+      "conceptSummary": "With $|v| = fu/(f+u)$ for a convex mirror, $|m| = |v|/u = f/(f+u) < 1$: a convex mirror always shrinks a real object into a diminished virtual image.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Image distance",
+          "bodyLatex": "$|v| = \\dfrac{15 \\times 30}{15 + 30} = 10\\,\\text{cm}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Magnification",
+          "bodyLatex": "$|m| = |v|/u = \\frac{1}{3}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 1/3."
+      }
+    },
+    "unlim-P12-q099": {
+      "conceptSummary": "With $|v| = fu/(f+u)$ for a convex mirror, $|m| = |v|/u = f/(f+u) < 1$: a convex mirror always shrinks a real object into a diminished virtual image.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Image distance",
+          "bodyLatex": "$|v| = \\dfrac{30 \\times 15}{30 + 15} = 10\\,\\text{cm}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Magnification",
+          "bodyLatex": "$|m| = |v|/u = \\frac{2}{3}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 2/3."
+      }
+    },
+    "unlim-P12-q100": {
+      "conceptSummary": "With $|v| = fu/(f+u)$ for a convex mirror, $|m| = |v|/u = f/(f+u) < 1$: a convex mirror always shrinks a real object into a diminished virtual image.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Image distance",
+          "bodyLatex": "$|v| = \\dfrac{12 \\times 20}{12 + 20} = \\frac{15}{2}\\,\\text{cm}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Magnification",
+          "bodyLatex": "$|m| = |v|/u = \\frac{3}{8}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 3/8."
+      }
+    },
+    "unlim-P12-q101": {
+      "conceptSummary": "Cartesian signs: concave $f < 0$, real-side object $u < 0$. The mirror equation $1/v + 1/u = 1/f$ then gives a negative $v$ — the image is real, in front.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Mirror equation",
+          "bodyLatex": "$1/v = 1/f - 1/u = 1/(-20) - 1/(-40)$, so $v = \\dfrac{fu}{u-f}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Result",
+          "bodyLatex": "$v = -40\\,\\text{cm}$ (negative: in front of the mirror, real)."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: -40."
+      }
+    },
+    "unlim-P12-q102": {
+      "conceptSummary": "Cartesian signs: concave $f < 0$, real-side object $u < 0$. The mirror equation $1/v + 1/u = 1/f$ then gives a negative $v$ — the image is real, in front.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Mirror equation",
+          "bodyLatex": "$1/v = 1/f - 1/u = 1/(-15) - 1/(-45)$, so $v = \\dfrac{fu}{u-f}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Result",
+          "bodyLatex": "$v = - \\frac{45}{2}\\,\\text{cm}$ (negative: in front of the mirror, real)."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: -45/2."
+      }
+    },
+    "unlim-P12-q103": {
+      "conceptSummary": "Cartesian signs: concave $f < 0$, real-side object $u < 0$. The mirror equation $1/v + 1/u = 1/f$ then gives a negative $v$ — the image is real, in front.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Mirror equation",
+          "bodyLatex": "$1/v = 1/f - 1/u = 1/(-12) - 1/(-60)$, so $v = \\dfrac{fu}{u-f}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Result",
+          "bodyLatex": "$v = -15\\,\\text{cm}$ (negative: in front of the mirror, real)."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: -15."
+      }
+    },
+    "unlim-P12-q104": {
+      "conceptSummary": "Cartesian signs: concave $f < 0$, real-side object $u < 0$. The mirror equation $1/v + 1/u = 1/f$ then gives a negative $v$ — the image is real, in front.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Mirror equation",
+          "bodyLatex": "$1/v = 1/f - 1/u = 1/(-15) - 1/(-30)$, so $v = \\dfrac{fu}{u-f}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Result",
+          "bodyLatex": "$v = -30\\,\\text{cm}$ (negative: in front of the mirror, real)."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: -30."
+      }
+    },
+    "unlim-P12-q105": {
+      "conceptSummary": "The image is real and inverted, so $m$ is negative; in magnitudes $|m| = f/(u-f)$, hence $m = -f/(u-f)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Magnification magnitude",
+          "bodyLatex": "$|m| = f/(u-f) = 10/(30-10) = \\frac{1}{2}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Sign",
+          "bodyLatex": "Inverted real image, so $m = -|m| = - \\frac{1}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: -1/2."
+      }
+    },
+    "unlim-P12-q106": {
+      "conceptSummary": "The image is real and inverted, so $m$ is negative; in magnitudes $|m| = f/(u-f)$, hence $m = -f/(u-f)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Magnification magnitude",
+          "bodyLatex": "$|m| = f/(u-f) = 12/(40-12) = \\frac{3}{7}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Sign",
+          "bodyLatex": "Inverted real image, so $m = -|m| = - \\frac{3}{7}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: -3/7."
+      }
+    },
+    "unlim-P12-q107": {
+      "conceptSummary": "The image is real and inverted, so $m$ is negative; in magnitudes $|m| = f/(u-f)$, hence $m = -f/(u-f)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Magnification magnitude",
+          "bodyLatex": "$|m| = f/(u-f) = 20/(30-20) = 2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Sign",
+          "bodyLatex": "Inverted real image, so $m = -|m| = -2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: -2."
+      }
+    },
+    "unlim-P12-q108": {
+      "conceptSummary": "The image is real and inverted, so $m$ is negative; in magnitudes $|m| = f/(u-f)$, hence $m = -f/(u-f)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Magnification magnitude",
+          "bodyLatex": "$|m| = f/(u-f) = 10/(25-10) = \\frac{2}{3}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Sign",
+          "bodyLatex": "Inverted real image, so $m = -|m| = - \\frac{2}{3}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: -2/3."
+      }
+    },
+    "unlim-P12-q109": {
+      "conceptSummary": "Inside the focal length the reflected rays diverge as if from behind the mirror; in magnitudes $|v| = fu/(f-u)$ with $u < f$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Mirror formula",
+          "bodyLatex": "$|v| = \\dfrac{fu}{f-u} = \\dfrac{30 \\times 20}{30 - 20}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Result",
+          "bodyLatex": "$|v| = 60\\,\\text{cm}$ behind the mirror (virtual, enlarged)."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 60."
+      }
+    },
+    "unlim-P12-q110": {
+      "conceptSummary": "Inside the focal length the reflected rays diverge as if from behind the mirror; in magnitudes $|v| = fu/(f-u)$ with $u < f$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Mirror formula",
+          "bodyLatex": "$|v| = \\dfrac{fu}{f-u} = \\dfrac{15 \\times 10}{15 - 10}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Result",
+          "bodyLatex": "$|v| = 30\\,\\text{cm}$ behind the mirror (virtual, enlarged)."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 30."
+      }
+    },
+    "unlim-P12-q111": {
+      "conceptSummary": "Inside the focal length the reflected rays diverge as if from behind the mirror; in magnitudes $|v| = fu/(f-u)$ with $u < f$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Mirror formula",
+          "bodyLatex": "$|v| = \\dfrac{fu}{f-u} = \\dfrac{30 \\times 10}{30 - 10}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Result",
+          "bodyLatex": "$|v| = 15\\,\\text{cm}$ behind the mirror (virtual, enlarged)."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 15."
+      }
+    },
+    "unlim-P12-q112": {
+      "conceptSummary": "Inside the focal length the reflected rays diverge as if from behind the mirror; in magnitudes $|v| = fu/(f-u)$ with $u < f$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Mirror formula",
+          "bodyLatex": "$|v| = \\dfrac{fu}{f-u} = \\dfrac{20 \\times 15}{20 - 15}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Result",
+          "bodyLatex": "$|v| = 60\\,\\text{cm}$ behind the mirror (virtual, enlarged)."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 60."
+      }
+    },
+    "unlim-P12-q113": {
+      "conceptSummary": "In magnitudes $|m| = f/(u-f)$; with the object between $F$ and $C$ this exceeds 1 — the real image is inverted and enlarged.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Magnification",
+          "bodyLatex": "$|m| = f/(u-f) = 15/(20-15)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Result",
+          "bodyLatex": "$|m| = 3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 3."
+      }
+    },
+    "unlim-P12-q114": {
+      "conceptSummary": "In magnitudes $|m| = f/(u-f)$; with the object between $F$ and $C$ this exceeds 1 — the real image is inverted and enlarged.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Magnification",
+          "bodyLatex": "$|m| = f/(u-f) = 12/(20-12)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Result",
+          "bodyLatex": "$|m| = \\frac{3}{2}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 3/2."
+      }
+    },
+    "unlim-P12-q115": {
+      "conceptSummary": "In magnitudes $|m| = f/(u-f)$; with the object between $F$ and $C$ this exceeds 1 — the real image is inverted and enlarged.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Magnification",
+          "bodyLatex": "$|m| = f/(u-f) = 30/(40-30)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Result",
+          "bodyLatex": "$|m| = 3$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 3."
+      }
+    },
+    "unlim-P12-q116": {
+      "conceptSummary": "In magnitudes $|m| = f/(u-f)$; with the object between $F$ and $C$ this exceeds 1 — the real image is inverted and enlarged.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Magnification",
+          "bodyLatex": "$|m| = f/(u-f) = 20/(30-20)$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Result",
+          "bodyLatex": "$|m| = 2$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 2."
+      }
+    },
+    "unlim-P12-q117": {
+      "conceptSummary": "The centre of curvature sits at $R = 2f$; an object there images onto the centre itself, with $|m| = 1$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Centre position",
+          "bodyLatex": "$R = 2f = 2 \\times 10 = 20\\,\\text{cm}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Result",
+          "bodyLatex": "Image distance $= 20\\,\\text{cm}$, at the centre of curvature."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 20."
+      }
+    },
+    "unlim-P12-q118": {
+      "conceptSummary": "The centre of curvature sits at $R = 2f$; an object there images onto the centre itself, with $|m| = 1$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Centre position",
+          "bodyLatex": "$R = 2f = 2 \\times 12 = 24\\,\\text{cm}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Result",
+          "bodyLatex": "Image distance $= 24\\,\\text{cm}$, at the centre of curvature."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 24."
+      }
+    },
+    "unlim-P12-q119": {
+      "conceptSummary": "The centre of curvature sits at $R = 2f$; an object there images onto the centre itself, with $|m| = 1$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Centre position",
+          "bodyLatex": "$R = 2f = 2 \\times 25 = 50\\,\\text{cm}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Result",
+          "bodyLatex": "Image distance $= 50\\,\\text{cm}$, at the centre of curvature."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 50."
+      }
+    },
+    "unlim-P12-q120": {
+      "conceptSummary": "The centre of curvature sits at $R = 2f$; an object there images onto the centre itself, with $|m| = 1$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Centre position",
+          "bodyLatex": "$R = 2f = 2 \\times 20 = 40\\,\\text{cm}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Result",
+          "bodyLatex": "Image distance $= 40\\,\\text{cm}$, at the centre of curvature."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 40."
+      }
+    },
+    "unlim-P12-q121": {
+      "conceptSummary": "For an object beyond $2f$, $|m| = f/(u-f) < 1$; the image height is $h_i = |m| \\times h_o$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Magnification",
+          "bodyLatex": "$|m| = f/(u-f) = 15/(45-15) = \\frac{1}{2}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Image height",
+          "bodyLatex": "$h_i = |m| \\times 9 = \\frac{9}{2}\\,\\text{cm}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 9/2."
+      }
+    },
+    "unlim-P12-q122": {
+      "conceptSummary": "For an object beyond $2f$, $|m| = f/(u-f) < 1$; the image height is $h_i = |m| \\times h_o$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Magnification",
+          "bodyLatex": "$|m| = f/(u-f) = 20/(30-20) = 2$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Image height",
+          "bodyLatex": "$h_i = |m| \\times 5 = 10\\,\\text{cm}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 10."
+      }
+    },
+    "unlim-P12-q123": {
+      "conceptSummary": "For an object beyond $2f$, $|m| = f/(u-f) < 1$; the image height is $h_i = |m| \\times h_o$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Magnification",
+          "bodyLatex": "$|m| = f/(u-f) = 20/(60-20) = \\frac{1}{2}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Image height",
+          "bodyLatex": "$h_i = |m| \\times 10 = 5\\,\\text{cm}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 5."
+      }
+    },
+    "unlim-P12-q124": {
+      "conceptSummary": "For an object beyond $2f$, $|m| = f/(u-f) < 1$; the image height is $h_i = |m| \\times h_o$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Magnification",
+          "bodyLatex": "$|m| = f/(u-f) = 12/(40-12) = \\frac{3}{7}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Image height",
+          "bodyLatex": "$h_i = |m| \\times 4 = \\frac{12}{7}\\,\\text{cm}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 12/7."
+      }
+    },
+    "unlim-P12-q125": {
+      "conceptSummary": "In magnitudes $1/u = 1/f - 1/v$ for the real-image case, so $u = fv/(v-f)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Inverse mirror formula",
+          "bodyLatex": "$u = \\dfrac{fv}{v-f} = \\dfrac{20 \\times 40}{40 - 20}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Result",
+          "bodyLatex": "$u = 40\\,\\text{cm}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 40."
+      }
+    },
+    "unlim-P12-q126": {
+      "conceptSummary": "In magnitudes $1/u = 1/f - 1/v$ for the real-image case, so $u = fv/(v-f)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Inverse mirror formula",
+          "bodyLatex": "$u = \\dfrac{fv}{v-f} = \\dfrac{20 \\times 60}{60 - 20}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Result",
+          "bodyLatex": "$u = 30\\,\\text{cm}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 30."
+      }
+    },
+    "unlim-P12-q127": {
+      "conceptSummary": "In magnitudes $1/u = 1/f - 1/v$ for the real-image case, so $u = fv/(v-f)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Inverse mirror formula",
+          "bodyLatex": "$u = \\dfrac{fv}{v-f} = \\dfrac{12 \\times 48}{48 - 12}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Result",
+          "bodyLatex": "$u = 16\\,\\text{cm}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 16."
+      }
+    },
+    "unlim-P12-q128": {
+      "conceptSummary": "In magnitudes $1/u = 1/f - 1/v$ for the real-image case, so $u = fv/(v-f)$.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Inverse mirror formula",
+          "bodyLatex": "$u = \\dfrac{fv}{v-f} = \\dfrac{15 \\times 45}{45 - 15}$."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Result",
+          "bodyLatex": "$u = \\frac{45}{2}\\,\\text{cm}$."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: 45/2."
+      }
+    },
+    "unlim-P12-q129": {
+      "conceptSummary": "Reflection occurs at the surface and $f = R/2$ is purely geometric, so immersion cannot change a mirror's focal length.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Fact",
+          "bodyLatex": "Lenses refract, so their power depends on the medium; mirrors only reflect, leaving $f = R/2$ untouched."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: \\text{unchanged}."
+      }
+    },
+    "unlim-P12-q130": {
+      "conceptSummary": "Reflection occurs at the surface and $f = R/2$ is purely geometric, so immersion cannot change a mirror's focal length.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Fact",
+          "bodyLatex": "A mirror's focal length $f = R/2$ is set by its shape alone; immersing it in oil changes nothing."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: \\text{remains unchanged}."
+      }
+    },
+    "unlim-P12-q131": {
+      "conceptSummary": "Reflection occurs at the surface and $f = R/2$ is purely geometric, so immersion cannot change a mirror's focal length.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Fact",
+          "bodyLatex": "$|f| = R/2 = 20\\ \\text{cm}$ in any medium; reflection ignores the surrounding liquid."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: \\text{still 20 cm}."
+      }
+    },
+    "unlim-P12-q132": {
+      "conceptSummary": "Reflection occurs at the surface and $f = R/2$ is purely geometric, so immersion cannot change a mirror's focal length.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Fact",
+          "bodyLatex": "Reflection happens at the surface, so $f = R/2$ stays purely geometric — the medium cannot change it."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: \\text{unchanged}."
+      }
+    },
+    "unlim-P12-q133": {
+      "conceptSummary": "With $f > 0$ in the Cartesian convention, $v > 0$ and $0 < m < 1$ for every real object — virtual, upright, diminished.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Fact",
+          "bodyLatex": "A convex mirror can never invert or enlarge a real object: its image is always virtual, upright and diminished."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: \\text{virtual, upright and diminished}."
+      }
+    },
+    "unlim-P12-q134": {
+      "conceptSummary": "With $f > 0$ in the Cartesian convention, $v > 0$ and $0 < m < 1$ for every real object — virtual, upright, diminished.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Fact",
+          "bodyLatex": "For a convex mirror $f > 0$ (Cartesian), so $v$ comes out positive — behind the mirror — with $0 < m < 1$ at every object distance."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: \\text{virtual, upright and diminished}."
+      }
+    },
+    "unlim-P12-q135": {
+      "conceptSummary": "With $f > 0$ in the Cartesian convention, $v > 0$ and $0 < m < 1$ for every real object — virtual, upright, diminished.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Fact",
+          "bodyLatex": "The image lies between pole and focus behind the mirror: virtual, erect and smaller than the object."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: \\text{virtual, upright and diminished}."
+      }
+    },
+    "unlim-P12-q136": {
+      "conceptSummary": "With $f > 0$ in the Cartesian convention, $v > 0$ and $0 < m < 1$ for every real object — virtual, upright, diminished.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Fact",
+          "bodyLatex": "Every real-object position gives $0 < m < 1$, so the image stays virtual, upright and diminished."
+        }
+      ],
+      "verification": {
+        "method": "sympy",
+        "verifiedAt": "2026-11-28",
+        "note": "sympy: \\text{virtual, upright and diminished}."
       }
     }
   }
