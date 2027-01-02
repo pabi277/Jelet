@@ -6673,3 +6673,78 @@ Status: **E07 DONE (exact-four)** — 27 templates, 108 questions
 Remaining NOT STARTED: P12, C07, C06, P13, P14, P15, C01–C05, C08,
 E01–E06, E08.
 Step-9 closure mail ID `1a2d4f06bf579834`.
+
+## P12 Reflection of Light — preflight + Step 0 survey (2026-12-20)
+
+Unit picked per execution rule (next physics unit in sequence after E07;
+`UNITS_ORDER` position 2). **Baseline:** 4 legacy templates
+(`plane_mirror_distance` 2d separation, `inclined_mirrors` bisector count,
+`spherical_mirror_v` concave |v| for u>2f, `spherical_mirror_mag` concave |m|
+for u>2f), bank 40 Qs (10 each), maxTwelfths 480. Study pack
+`_data/units/P12.json` (Phys-L): 3 sections (plane-mirror laws/kinematics/
+rotation, inclined-mirror counting, spherical mirrors), PRD01–PRD06,
+SF01–SF14, MCQ01–MCQ10 self-test, EX01–EX02; pack `pyqIds`/`practiceQuestions`
+are empty. Drive corpora (JEE/WBJEE) are absent in the sandbox (as recorded
+for prior units); survey mines the in-repo JELET papers
+(`_data/papers/2022–2025.json`) + canonical scope from the study pack.
+
+**Repo PYQ accounting: 0 tagged P12 items.** Full scan of all in-repo papers
+finds zero questions with `unitId == "P12"`, and the pack tags none. A keyword
+scan (mirror/reflection/concave/convex/image) over untagged items returns only
+cross-unit rows, recorded as Tier-3 below. There is therefore **no Tier-1
+(JELET PYQ-backed) type for P12 in the available corpus**; every new template
+is Tier-2 canonical gap-fill, anchored to a specific pack section/formula.
+(Pack MCQs are study self-tests, not PYQs, and are not claimed as Tier-1
+evidence.)
+
+**Tier-2 canonical gap-fill (24) → templates:**
+Plane-mirror laws & kinematics (9): `tx_plane_deviation` (δ=180°−2i, SF02/
+PRD01) · `tx_grazing_reflection_angle` (angle with surface → r=90°−θs, SF01) ·
+`tx_mirror_rotation` (reflected ray turns 2θ, SF11/PRD06) ·
+`tx_image_approach_speed` (stationary mirror, image closes on object at 2v,
+SF04/PRD02) · `tx_moving_mirror_image_speed` (object & mirror both move
+head-on; image ground speed a+2b, EX01) · `tx_min_mirror_height` (H/2,
+distance-independent, SF13) · `tx_periscope_deviation` (two successive
+reflections between parallel mirrors, δ=360°−4i, SF14) ·
+`tx_parallel_mirror_images` (parallel mirrors → infinitely many images,
+PRD03; statement) · `tx_lateral_inversion` (left–right reversal only,
+DEF04; statement).
+Inclined mirrors (3): `tx_inclined_images_odd` (odd m, object off the
+bisector → N=m, SF07) · `tx_inclined_images_noninteger` (N=floor(360/θ),
+SF05) · `tx_mirror_angle_from_images` (inverse: θ=360/(N+1) even-m bisector
+case).
+Spherical mirrors (12): `tx_focal_from_radius` (|f|=R/2, SF08) ·
+`tx_convex_image_distance` (|v|=fu/(f+u), PRD05) ·
+`tx_convex_magnification` (|m|=f/(f+u), PRD05) ·
+`tx_concave_signed_image_distance` (Cartesian signed v, PRD04) ·
+`tx_concave_signed_magnification` (m=−v/u signed, inversions negative,
+SF10) · `tx_concave_inside_focus_distance` (u<f: |v|=fu/(f−u) virtual
+behind mirror) · `tx_concave_between_magnification` (f<u<2f: |m|=f/(u−f)>1)
+· `tx_concave_at_centre_distance` (u=2f → image at 2f) ·
+`tx_image_height` (h·|m| for a real concave image beyond 2f) ·
+`tx_object_distance_from_image` (inverse mirror equation: f and |v| → u) ·
+`tx_mirror_in_water` (f unchanged on submersion, SF12; statement) ·
+`tx_convex_image_nature` (real object → always virtual, upright, diminished,
+PRD05/CMP01; statement).
+
+**Tier-3 excluded (recorded):** jelet-2022-q069 (lens before a plane mirror)
+and jelet-2022-q059 (lens on a plane mirror with liquid) — P14 refraction
+scope, not P12 reflection grows; jelet-2023-q053 (Brewster polarisation) —
+P13 scope. Even-m inclined count with the object anywhere — already covered
+by legacy `inclined_mirrors` (even m is position-independent and the legacy
+pool contains even-m angles). R from f (R=2f) — trivial one-step inverse of
+`tx_focal_from_radius`, a redundant duplicate. Object exactly at the focus
+(image at infinity) — no finite numeric key exists; the concave position
+table is otherwise covered (inside-focus / between-F-and-C / at-centre /
+beyond-centre templates). Image distance behind a plane mirror (=d) —
+trivial duplicate of legacy 2d separation. Figure-only ray-diagram items —
+no honest text form without inventing geometry.
+
+**Target:** 4 legacy + 24 Tier-2 = **28 templates × 4 = 112 questions**
+(legacy first-four retained byte-identical at original IDs q001–004 /
+q011–014 / q021–024 / q031–034; surplus slots q005–010, q015–020, q025–030,
+q035–040 become permanent holes, never reused; new items q041–q136).
+Unlimited total 4,304 → **4,368**; phase17 harness totals + calibration
+capacity change accordingly (fresh gates required).
+
+Status: Step 0 complete; authoring next. Tracker counts updated at build.
