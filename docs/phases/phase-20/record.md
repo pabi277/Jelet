@@ -6621,3 +6621,54 @@ Status: build complete; **pending Step-8 independent review** (prompt
 issued in chat). Tracker stays NOT STARTED until APPROVE + Step 9
 (P10/P11 precedent).
 Build milestone mail ID `1a2d24c621d52aa8`.
+
+## E07 Step-8 APPROVE + Step-9 closure (2026-12-20)
+
+Independent Step-8 review (base `541f7e1`, target `411ceb8` + `4681c70`):
+**APPROVE with minors** (verdict in chat). Reviewer re-derived all Tier-1
+anchors and Tier-2 spot keys from statements, ran a 4,400-draw fresh-seed
+sweep against independent formulas (0 exceptions/mismatches/regime
+violations, max option denominator 100), confirmed legacy retention and
+8-wide pinning, max stem Jaccard 0.118 (legacy template; new ≤ 0.067),
+and re-ran every gate green at the tip (node 271/271 incl. phase18;
+calibration in sync; rebuild byte-identical).
+
+**Fixes landed before closure (minors M1/M2/M4/M6):**
+- M1: `tx_comparator_sign` judge now raises on v+ == v− (was silently
+  returning −V_sat — the shipped key of the equal-input probe).
+- M2: `tx_comparator_angle` judge counts both ask phrases and asserts
+  exactly one ("output is high" XOR "output is low").
+- M6: doubled-backslash LaTeX fixed at source (virtual-short ask
+  `\approx`, 741 concept `\\sim`/`\\,`/`\\text`/`\\Omega` …); shipped-text
+  scan for `\\` now 0 instances (render_check cannot see this class —
+  KaTeX parses `\\` as a line break).
+- M4: `OPTION_POSITIVE` filter on the inherently-positive templates
+  (slew/bandwidth/CMRR-ratio/input-resistance/feedback-fraction/
+  feedback-current — no zero/negative resistance or current options);
+  comparator `OPTION_HI` 360 → 359 (no full-cycle distractor).
+- Regression tests added: `test_judge_regime_guards`,
+  `test_positive_quantity_options_stay_positive` (suite now 17/17).
+
+**Accepted (non-blocking, recorded):**
+- M3: q050 (`tx_phase_config` 0° row) asks the same fact with the same
+  four option labels as jelet-2025-q098, reworded — answerable by recall
+  of the official key. Documented Tier-1 statement variant; the template's
+  other three rows go beyond the official item. Future Tier-1 statement
+  variants should prefer asks the official item does not answer.
+- M5: two slew rows and two Schmitt rows share key values across pool rows
+  (50/π kHz; 3/2 V) — options differ, keys correct; variety only.
+- M7: build-section "632 files scanned" for check_tokens_and_links
+  included author-side `__pycache__`; a clean checkout scans 582. Gate
+  outcome (0 findings) unaffected.
+
+**Gates at closure (author re-runs):** verify_bank --all 42/4,304/0 ·
+render_check 42/4,304/0 · check_tokens_and_links PASSED (0 findings) ·
+bump_version in sync · E07 regression 17/17 · P11 guard 19/19 · node
+suite excl. phase18 269/269 EXIT 0 · calibration regenerated after the
+option-filter changes + --check in sync (capacity 24,736 → 24,735:
+E07 504 → 503 distinct draws).
+
+Status: **E07 DONE (exact-four)** — 27 templates, 108 questions
+(5 legacy retained + 22 new × 4). Tracker updated at Step 9.
+Remaining NOT STARTED: P12, C07, C06, P13, P14, P15, C01–C05, C08,
+E01–E06, E08.

@@ -47,7 +47,7 @@
 
 | Unit | Subject | Title | Baseline tpl | PYQ types (T1) | Gap types (T2) | New tpls | Total tpls | Bank Qs | Status | Commit |
 |:-----|:--------|:------|:------------:|:--------------:|:--------------:|:--------:|:----------:|:-------:|:-------|:-------|
-| E07 | FEEE | Analog Circuits (OP-AMP) | 5 | — | — | — | 5 | 40 | NOT STARTED | — |
+| E07 | FEEE | Analog Circuits (OP-AMP) | 5 | 3 | 19 | 22 | 27 | 108 | DONE (exact-four) | 22 new templates (`3` Tier-1 + `19` Tier-2) on `arena/66b577ec-jelet` (base `541f7e1`, unit `411ceb8`); first FEEE unit normalized — legacy blocks are 8-wide so ID offsets pinned 0/8/16/24/32 (new items from q041), first-four draws byte-identical (SHA-256/seed-pinned in `test_e07_exactfour.py`); independent Step 8 **APPROVE** (2026-12-20; judge-regime guards M1/M2, doubled-LaTeX M6 and positive-option filters M4 fixed at Step 9, M3/M5 accepted and recorded) — closed **DONE** at Step 9 |
 | P12 | PHYS | Reflection of Light | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
 | C07 | CHEM | Water | 4 | — | — | — | 4 | 40 | NOT STARTED | — |
 | M08 | MATH | Partial Differentiation | 4 | 12 | 6 | 18 | 22 | 88 | DONE | Exact-four expansion from base `c65b3ef` (2026-12-08); independent Step 8 Round-3 review returned **APPROVE** on 2026-12-08 (Round-2 blocker remediated in `071e474`) — closed **DONE** |

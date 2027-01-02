@@ -201,7 +201,7 @@ class E07ExactFourRegression(unittest.TestCase):
         F = sp.Rational
         # jelet-2022-q097 (comparator): 6 sin(theta) vs +3 V reference -> high 120 deg
         comp = SPECS["tx_comparator_angle"]["compute"]
-        self.assertEqual(sp.simplify(comp({"vm": sp.Integer(6), "vrefp": sp.Integer(3), "lo": 0}) - 120), 0)
+        self.assertEqual(sp.simplify(comp({"vm": sp.Integer(6), "vrefp": sp.Integer(3), "lo": 0, "hi": 1}) - 120), 0)
         # jelet-2024-q097 (transimpedance): 100 mA, 100 ohm feedback -> -10 V (1k decoy inert)
         trans = SPECS["tx_transimpedance"]["compute"]
         self.assertEqual(sp.simplify(trans({"cur": sp.Integer(100), "rf": sp.Integer(100), "rg": sp.Integer(1000)}) + 10), 0)
@@ -344,6 +344,41 @@ class E07ExactFourRegression(unittest.TestCase):
         # official transimpedance values never all co-occur in one shipped stem
         for q in self.by_tpl["tx_transimpedance"]:
             self.assertNotIn("$100\\,\\text{mA}$", q["stemLatex"])
+
+    def test_judge_regime_guards(self):
+        # Step-8 M1: comparator-sign judge must reject equal inputs (no defined sign)
+        cs = SPECS["tx_comparator_sign"]["compute"]
+        with self.assertRaises(AssertionError):
+            cs({"vp": sp.Integer(8), "vm": sp.Integer(8), "vsat": sp.Integer(10)})
+        self.assertEqual(cs({"vp": sp.Integer(9), "vm": sp.Integer(8), "vsat": sp.Integer(10)}), 10)
+        # Step-8 M2: comparator-angle judge requires exactly one of high/low in the stem
+        ca = SPECS["tx_comparator_angle"]["compute"]
+        base = {"vm": sp.Integer(6), "vrefp": sp.Integer(3)}
+        with self.assertRaises(AssertionError):
+            ca(dict(base, lo=0, hi=0))
+        with self.assertRaises(AssertionError):
+            ca(dict(base, lo=1, hi=1))
+        self.assertEqual(sp.simplify(ca(dict(base, lo=0, hi=1)) - 120), 0)
+
+    def test_positive_quantity_options_stay_positive(self):
+        # Step-8 M4: inherently-positive quantities offer no zero/negative options;
+        # conduction angles stay below one full cycle
+        by_tpl_cls = {tpl: cls for cls, tpl in unit_classes("E07")}
+        for tpl in ("tx_slew_freq", "tx_gain_bandwidth", "tx_cmrr_ratio",
+                    "tx_input_resistance", "tx_feedback_fraction", "tx_feedback_current"):
+            cls = by_tpl_cls[tpl]
+            for seed in range(33000, 33100):
+                q = cls().generate(SeededRNG(seed))
+                for o in q["options"]:
+                    v = _parse_value(o["latex"])
+                    self.assertIsNotNone(v, (tpl, seed))
+                    self.assertGreater(v, 0, (tpl, seed, o["latex"]))
+        cls = by_tpl_cls["tx_comparator_angle"]
+        for seed in range(33000, 33100):
+            q = cls().generate(SeededRNG(seed))
+            for o in q["options"]:
+                v = _parse_value(o["latex"])
+                self.assertTrue(0 < v <= 359, (seed, o["latex"]))
 
     def test_builder_wiring(self):
         self.assertIn("E07", EXACT_FOUR_UNITS)

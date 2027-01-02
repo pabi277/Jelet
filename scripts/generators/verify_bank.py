@@ -1969,6 +1969,8 @@ def _e07_vrefp(s):
 
 
 def _e07_comparator_angle_judge(p):
+    if p["lo"] + p["hi"] != 1:
+        raise AssertionError("E07 comparator-angle: stem must state exactly one of output is high/low")
     vref = p["vrefp"]   # numeric path: _latex_num parses signed ints and n*sqrt(3)
     high = 180 - 2 * sp.deg(sp.asin(vref / p["vm"]))
     return sp.simplify(360 - high) if p["lo"] else sp.simplify(high)
@@ -1982,6 +1984,12 @@ def _e07_saturation_judge(p):
     if abs(ideal) <= p["vsat"]:
         raise AssertionError(f"E07 saturation-clip: ideal {ideal} inside the rails {p['vsat']}")
     return p["vsat"] if ideal > 0 else -p["vsat"]
+
+
+def _e07_comparator_sign_judge(p):
+    if p["vp"] == p["vm"]:
+        raise AssertionError("E07 comparator-sign: v+ == v- has no defined saturation sign")
+    return p["vsat"] if p["vp"] > p["vm"] else -p["vsat"]
 
 
 def _e07_gain_bandwidth_judge(p):
@@ -2022,7 +2030,7 @@ def _e07_ideal_judge(p, opts=None):
 
 
 _E07_VIRTUAL_GOLDS = {
-    'For an op-amp with very large (but finite) open-loop gain, the virtual-short relation $v_- \\\\approx v_+$ holds when': '\\text{negative feedback is applied and the output is not saturated}',
+    'For an op-amp with very large (but finite) open-loop gain, the virtual-short relation $v_- \\approx v_+$ holds when': '\\text{negative feedback is applied and the output is not saturated}',
     'Which condition destroys the virtual-short approximation?': '\\text{positive feedback driving the output into saturation}',
     'In an inverting amplifier with the $+$ input grounded, the inverting-node voltage is approximately': '\\text{0 V (a virtual ground)}',
     'The virtual-short condition $v_- = v_+$ rests on the ideal assumption that the op-amp inputs draw': '\\text{no current}',
@@ -7549,7 +7557,7 @@ SPECS = {
     # E07 Phase-20 tx templates
     "tx_comparator_angle": _e07_spec(
         ("open-loop comparator",), _e07_comparator_angle_judge,
-        counts={"lo": r"output is low"},
+        counts={"lo": r"output is low", "hi": r"output is high"},
         raw={"vrefp": r"reference \$v_- = ([^$]+)\$"},
         vm=r"$v_+ = #\sin\theta$"),
     "tx_transimpedance": _e07_spec(
@@ -7619,7 +7627,7 @@ SPECS = {
         rf=r"$R_f = #\,\text{k}\Omega$ from the output"),
     "tx_comparator_sign": _e07_spec(
         ("open-loop comparator",),
-        lambda p: p["vsat"] if p["vp"] > p["vm"] else -p["vsat"],
+        _e07_comparator_sign_judge,
         vp=r"$v_+ = #$", vm=r"$v_- = #$", vsat=r"$\pm#$"),
     "tx_feedback_current": _e07_spec(
         ("inverting amplifier with",), lambda p: p["vin"] / p["r1"],

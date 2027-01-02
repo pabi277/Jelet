@@ -213,7 +213,7 @@ def _e07_clean(x):
     return x if x.is_Rational else sp.nsimplify(x)
 
 
-def _e07_options(rng, gold, wrong, hi=None):
+def _e07_options(rng, gold, wrong, hi=None, positive=False):
     """Key plus three wrong values, signed-aware. The number of options below
     the key is drawn at random, so the size rank of the key carries no
     information. Template wrongs come first; simple multiples/offsets fill.
@@ -227,7 +227,7 @@ def _e07_options(rng, gold, wrong, hi=None):
     seen, low, high = [gold], [], []
     for x in list(wrong) + pads:
         x = _e07_clean(x)
-        if x in seen or (hi is not None and x > hi):
+        if x in seen or (hi is not None and x > hi) or (positive and x <= 0):
             continue
         if gold.is_Rational and not x.is_Rational:
             continue
@@ -259,6 +259,7 @@ class _E07Table(BaseGenerator):
     unit_id = "E07"; subject_id = "FEEE"
     NAMES = ""; POOL = (); STEM = ""; CONCEPT = ""; STEPS = ()
     OPTION_HI = None   # optional upper bound pruning impossible distractors
+    OPTION_POSITIVE = False   # True when the asked quantity is inherently positive
 
     def stem_text(self, p):
         return self.STEM
@@ -267,7 +268,7 @@ class _E07Table(BaseGenerator):
         raise NotImplementedError
 
     def options(self, rng, p, gold, wrong):
-        return _e07_options(rng, gold, wrong, hi=self.OPTION_HI)
+        return _e07_options(rng, gold, wrong, hi=self.OPTION_HI, positive=self.OPTION_POSITIVE)
 
     def make(self, rng: SeededRNG):
         row = rng.choice(self.POOL)
@@ -298,7 +299,8 @@ class E07ComparatorAngle(_E07Table):
     kind 1 rows print the reference as a multiple of sqrt(3)."""
 
     template = "tx_comparator_angle"; difficulty = "medium"; tags = ["op-amp", "comparator", "conduction-angle"]
-    OPTION_HI = 360
+    OPTION_HI = 359
+    OPTION_POSITIVE = True
     NAMES = "vm vrefc kind ask"
     POOL = [
         (8, 4, 0, 0), (10, 5, 0, 0), (12, 6, 0, 1), (10, -5, 0, 0),
@@ -557,6 +559,7 @@ class E07SlewFreq(_E07Table):
     Asked in kHz so keys print as readable fractions over pi."""
 
     template = "tx_slew_freq"; difficulty = "hard"; tags = ["op-amp", "slew-rate"]
+    OPTION_POSITIVE = True
     NAMES = "sr vm"
     POOL = [("0.5", 5), ("2", 5), ("0.5", 2), ("1", 2), ("0.25", 5), ("1", 10)]
     STEM = (r"An op-amp has slew rate $<sr>\,\text{V}/\mu\text{s}$. The highest frequency "
@@ -580,6 +583,7 @@ class E07GainBandwidth(_E07Table):
     directions (bandwidth from gain; gain from bandwidth)."""
 
     template = "tx_gain_bandwidth"; difficulty = "medium"; tags = ["op-amp", "gain-bandwidth"]
+    OPTION_POSITIVE = True
     NAMES = "kind ft gain bw"
     POOL = [
         (0, 1, 100, 0), (0, 2, 50, 0), (0, 3, 150, 0), (0, 1, 250, 0),
@@ -617,6 +621,7 @@ class E07CMRRRatio(_E07Table):
     the legacy cmrr_db template)."""
 
     template = "tx_cmrr_ratio"; difficulty = "easy"; tags = ["op-amp", "cmrr"]
+    OPTION_POSITIVE = True
     NAMES = "p ac"
     POOL = [(5, "1"), (4, "0.5"), (3, "2"), (5, "10"), (4, "2"), (6, "0.5")]
     STEM = (r"An op-amp has differential gain $A_d = 10^{<p>}$ and common-mode gain "
@@ -636,6 +641,7 @@ class E07InputResistance(_E07Table):
     """Tier 2 — canonical gap-fill (inverting-amp input resistance, SF03)."""
 
     template = "tx_input_resistance"; difficulty = "easy"; tags = ["op-amp", "inverting", "input-resistance"]
+    OPTION_POSITIVE = True
     NAMES = "r1 rf"
     POOL = [(2, 20), (5, 10), (10, 47), (4, 40), (1, 9), (20, 100)]
     STEM = (r"An inverting amplifier has input resistor $R_1 = <r1>\,\text{k}\Omega$ and "
@@ -680,6 +686,7 @@ class E07FeedbackFraction(_E07Table):
     divider, SF04)."""
 
     template = "tx_feedback_fraction"; difficulty = "medium"; tags = ["op-amp", "feedback", "beta"]
+    OPTION_POSITIVE = True
     NAMES = "r1 rf"
     POOL = [(2, 8), (1, 9), (3, 7), (5, 5), (2, 18), (10, 40)]
     STEM = (r"The feedback network of a non-inverting amplifier has "
@@ -746,6 +753,7 @@ class E07FeedbackCurrent(_E07Table):
     """Tier 2 — canonical gap-fill (feedback-resistor current at virtual ground, SF03)."""
 
     template = "tx_feedback_current"; difficulty = "medium"; tags = ["op-amp", "virtual-ground", "current"]
+    OPTION_POSITIVE = True
     NAMES = "vin r1 rf"
     POOL = [(2, 2, 10), (6, 3, 20), (5, 10, 47), (9, 3, 10), (1, 4, 20), (10, 5, 10)]
     STEM = (r"In an inverting amplifier with $R_1 = <r1>\,\text{k}\Omega$, "
@@ -811,7 +819,7 @@ class E07VirtualShort(_E07Table):
     template = "tx_virtual_short"; difficulty = "medium"; tags = ["op-amp", "virtual-short", "concept"]
     NAMES = "ask gold o1 o2 o3 why"
     POOL = [
-        (r"For an op-amp with very large (but finite) open-loop gain, the virtual-short relation $v_- \\approx v_+$ holds when",
+        (r"For an op-amp with very large (but finite) open-loop gain, the virtual-short relation $v_- \approx v_+$ holds when",
          r"\text{negative feedback is applied and the output is not saturated}",
          r"\text{positive feedback is applied}",
          r"\text{the op-amp is used open-loop as a comparator}",
@@ -934,7 +942,7 @@ class E07Specs741(_E07Table):
          "A 741 has $R_{out} \\approx 75\\,\\Omega$ open-loop (near zero closed-loop)."),
     ]
     STEM = r"<ask>"
-    CONCEPT = r"Typical 741: $A_{OL} \\sim 10^5$, $R_{in} \\sim 2\\,\\text{M}\\Omega$, $R_{out} \\sim 75\\,\\Omega$, SR $\\approx 0.5\\,\\text{V}/\\mu\\text{s}$."
+    CONCEPT = r"Typical 741: $A_{OL} \sim 10^5$, $R_{in} \sim 2\,\text{M}\Omega$, $R_{out} \sim 75\,\Omega$, SR $\approx 0.5\,\text{V}/\mu\text{s}$."
     STEPS = [("Fact", r"<why>")]
 
     def solve(self, p):
